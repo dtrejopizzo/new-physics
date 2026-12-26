@@ -1,0 +1,5 @@
+uncycled leakage coefficient below 21.1
+three phase difference classes separated
+sampled Choi completions 1820 including zero, boundary and singular cases
+guarded cut 3.944, signal risk < .0041, missed leakage < .0025
+PASS

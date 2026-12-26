@@ -1,0 +1,7 @@
+endpoint -1 lower line x 1e9 584031007
+E upper and excess x 1e9 582551317 1479691
+TX upper and excess x 1e9 583927362 103646
+endpoint 1 lower line x 1e9 584027926
+E upper and excess x 1e9 582546661 1481265
+TX upper and excess x 1e9 583925037 102889
+PASS

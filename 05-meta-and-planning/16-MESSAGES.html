@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Siete mensajes con el mismo espín · 031</title>
+<style>
+:root{color-scheme:light dark;--bg:#fbfbf6;--ink:#182a31;--muted:#52696c;--line:#c9d3d0;--accent:#007266;--lite:#e6f1eb}
+@media(prefers-color-scheme:dark){:root{--bg:#132023;--ink:#ecf3f1;--muted:#abbdc0;--line:#46595d;--accent:#7ce2c3;--lite:#243735}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.45 system-ui,sans-serif}
+main{width:min(100%,55rem);margin:0 auto;padding:clamp(.9rem,4vw,2.5rem)}
+header,.line{display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap}
+h1{font:normal clamp(1.85rem,5vw,3.1rem)/1.1 Georgia,serif;margin:1rem 0 .65rem}
+p{margin:.6rem 0 1.2rem}
+header{letter-spacing:.07em;font-size:.85rem;text-transform:uppercase}
+a{color:var(--accent)}
+input{accent-color:var(--accent);vertical-align:middle}
+input[type=range]{width:100%;margin:.3rem 0;height:1.6rem}
+input[type=checkbox]{width:1.15rem;height:1.15rem;margin:0}
+label.check{display:flex;align-items:center;gap:.6rem;min-height:2.8rem}
+button{background:transparent;border:1px solid var(--line);color:inherit;border-radius:1.5rem;font:inherit;padding:.5rem 1rem;min-height:2.75rem}
+output,td,th,strong{font-variant-numeric:tabular-nums}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:.9rem;margin:1.2rem 0;border-block:1px solid var(--line);padding:1rem 0}
+.grid strong{display:block;font-size:clamp(1.35rem,4.3vw,2rem);font-weight:550}
+.grid span,footer{color:var(--muted)}
+#gap{font-weight:550}
+table{width:100%;font-size:.925rem;border-collapse:collapse;margin:.8rem 0}
+th,td{text-align:start;border-bottom:1px solid var(--line);padding:.52rem .28rem}
+th{font-weight:550}
+td:last-child,th:last-child{text-align:right}
+td:nth-child(2){font-family:ui-monospace,monospace}
+tr:nth-child(7){background:var(--lite)}
+small,footer{font-size:.875rem}
+small{display:block;color:var(--muted)}
+footer{border-top:1px solid var(--line);margin-top:1.2rem;padding-top:.8rem}
+@media(max-width:460px){.grid{grid-template-columns:1fr}.grid div{display:flex;gap:.45rem;justify-content:space-between;align-items:center}.grid strong{white-space:nowrap}td,th{font-size:.8rem;padding:.43rem .14rem}table{table-layout:fixed}th:nth-child(2){width:38%}td:nth-child(2){font-size:.74rem}td,th{overflow-wrap:anywhere}}
+</style>
+<main>
+<header><span id="tag"></span><button type="button" id="lang">English</button></header>
+<h1 id="title"></h1>
+<p id="intro"></p>
+<div class="line"><label id="rate" for="eta"></label><output id="etaLabel" for="eta"></output></div>
+<input id="eta" type="range" min="0" max="100" step="0.5" value="100">
+<label class="check"><input id="equal" type="checkbox" checked><span id="fair"></span></label>
+<label class="check"><input id="fixed" type="checkbox"><span id="ctrl"></span></label>
+<div aria-live="polite">
+<div class="grid"><div><span id="model"></span><strong id="score"></strong></div><div><span id="ceiling"></span><strong id="limit"></strong></div></div>
+<p id="gap"></p>
+</div>
+<table>
+<thead><tr><th id="msg" scope="col"></th><th id="mode" scope="col"></th><th id="correct" scope="col"></th></tr></thead>
+<tbody id="body"></tbody>
+</table>
+<small id="explain"></small>
+<p id="warning"></p>
+<footer><a id="src" href="../03-research/phase-031-code-union/MESSAGES.md"></a> · <a id="raw" href="../03-research/phase-031-code-union/experiments/seven.txt"></a> · <a id="home" href="06-ASSESSMENT.md"></a></footer>
+</main>
+<script>
+"use strict";
+const by=id=>document.getElementById(id);
+const B=[[0.16267913994,-0.06577000036,0.18781571699,0.05314190002,-0.14285400198,-0.0158671415,0.00014755382],[0.12124324536,-0.01732672469,-0.12807752938,0.12606458971,-0.11129413486,-0.01222121371,-0.00540308625],[0.16440571949,-0.06712445065,-0.05775808754,-0.1982591065,-0.1438780864,0.02710540341,0.00713903078],[0.17624684523,-0.14752274328,-0.00113573341,0.03682923086,-0.03736496021,0.01500777916,0.17973017699],[0.1800272342,-0.15342402193,0.00419478155,-0.0105386397,-0.05801171836,-0.16738985948,-0.07460856566],[0.19536968606,-0.16760348842,-0.00506497975,-0.00722761484,-0.0701946943,0.15337752028,-0.10682862835],[0.00002812972,0.61877142934,0.00002583154,-0.00001035956,0.56359759609,-0.00001248817,-0.00017648132]];
+const codes=[[.69,.20],[-.65,.64],[-.20,-.70],[.07,.81],[-.67,-.30],[.57,-.40]];
+const names=[["tag","031 · Predicción teórica","031 · Model prediction"],["title","Siete mensajes con el mismo espín","Seven messages with the same spin"],["intro","Cada mensaje es igual de probable. Cambiamos la forma de la onda del electrón y dejamos fijo el espín. El receptor usa una sola tabla y desconoce qué mensaje se envió.","All messages are equally likely. The wave packet changes while the spin stays fixed. The receiver uses one lookup table and has no access to the sent label."],["rate","Lecturas que se conservan","Reports retained"],["fair","Aplicar la misma pérdida independiente al modelo de dos niveles","Apply the same independent loss to the two-level benchmark"],["ctrl","Enviar la misma onda para los siete mensajes","Send the same packet for all seven messages"],["model","Acierto con el movimiento","Orbital score"],["ceiling","Máximo con dos niveles","Two-level ceiling"],["msg","Mensaje","Message"],["mode","Componente añadida","Added component"],["correct","Acierto","Correct"],["explain","T indica una copia retrasada, X una desplazada. Se normaliza cada suma con la onda original. Para el mensaje 7 usamos solo T. Cada rechazo cuenta como respuesta 7. En esta ilustración, una lectura perdida se reemplaza por un número al azar del 1 al 7.","T is a delayed copy and X a translated copy. Each sum with the original packet is normalized. Message 7 uses T alone. Every rejection counts as guess 7. This illustration replaces each lost report by a uniform random guess."],["warning","La ventaja puede provenir del movimiento. Para atribuirla a otro grado interno habría que excluir también el reloj, el entorno y la memoria del detector. Los valores son cálculos nominales.","Motion can explain the advantage. Attributing it to an additional internal degree would require ruling out the clock, environment and detector memory too. Values are nominal calculations."],["src","Prueba","Derivation"],["raw","Datos del cálculo","Calculation"],["home","Objetivo","Assessment"]];
+let en=false;
+function number(v,n=3){return v.toFixed(n).replace(".",en?".":",")}
+function pct(x){return number(100*x)+" %"}
+function values(){
+ const eta=Number(by("eta").value)/100;
+ const probs=B.map(([a,...c],j)=>{
+   let p=a;
+   if(!by("fixed").checked){
+     if(j===6)p+=c[0];
+     else{
+       const [r,t]=codes[j],k=Number(j>=3),[x,y,z]=c.slice(3*k),s=r*r+t*t;
+       p+=(x*s+y*r+z*t)/(1+s+2*k*(-.00350208656*r-.0015356715*t));
+     }
+   }
+   return eta*p+(1-eta)/7;
+ });
+ return {eta,probs,score:probs.reduce((a,b)=>a+b,0)/7,limit:(1+(by("equal").checked?eta:1))/7}
+}
+function show(){
+ const {eta,probs,score,limit}=values();
+ by("etaLabel").textContent=number(eta*100,1)+" %";
+ by("score").textContent=pct(score);by("limit").textContent=pct(limit);
+ const gap=(score-limit)*100;
+ by("gap").textContent=(en?"Difference ":"Diferencia ")+(gap>1e-8?"+":"")+number(Math.abs(gap)<1e-8?0:gap)+(en?" percentage points":" puntos porcentuales");
+ by("body").replaceChildren();
+ probs.forEach((p,j)=>{
+   const tr=document.createElement("tr");
+   let desc="T";
+   if(by("fixed").checked)desc="—";
+   else if(j<6){const [r,t]=codes[j];desc=number(r,2)+(t>0?"+":"−")+number(Math.abs(t),2)+"i · "+(j<3?"T":"X")}
+   const id=(j+1)+(j===6?(en?" · Reject":" · Rechazo"):"");
+   [id,desc,pct(p)].forEach((v,i)=>{const el=document.createElement(i?"td":"th");if(!i)el.scope="row";el.textContent=v;tr.append(el)});
+   by("body").append(tr)
+ });
+}
+function translate(){
+ document.documentElement.lang=en?"en":"es";
+ names.forEach(([id,es,eng])=>by(id).textContent=en?eng:es);
+ document.title=by("title").textContent+" · 031";
+ by("lang").textContent=en?"Español":"English";show()
+}
+by("lang").onclick=()=>{en=!en;translate()};
+for(const id of ["eta","equal","fixed"])by(id).addEventListener("input",show);
+translate();
+</script>
+</html>

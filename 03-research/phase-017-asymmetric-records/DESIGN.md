@@ -1,0 +1,29 @@
+# Predeclared comparison beyond reflection
+
+## Record check
+
+12 December 2026. Read the [entry](../../README.md), [rules](../../GUIDELINES.md), [status](../../05-meta-and-planning/02-STATUS.md), [plan](../../05-meta-and-planning/01-PLAN-quantum-uncertainty.md), [routes through 016-20](../../05-meta-and-planning/ROUTES-INDEX.md), [ledger](../../05-meta-and-planning/CLAIMS.md), [objective](../../05-meta-and-planning/05-GOAL.md), [MT2](../phase-016-matched-encodings/SIGNATURE.md), [SA1–SA4](../phase-015-spatial-scores/ALLOCATION.md), [BR2](../phase-014-background-floor/RECEIVER.md) and [prior comparisons](../phase-016-matched-encodings/bibliography/). Project and [original brief](../../01-context/RESEARCH-BRIEF.md) searches covered symmetry, paired capacities, transverse response, nonzero mean, joint measurability and compatibility. Initial web searches on arXiv and Nature covered postprocessing, binary measurement simulation, constrained transport and comparison of experiments. Check the [search record](bibliography/) before inferring priority.
+
+## Question, resources and comparison class
+
+Keep BR2 including the 100 ps aperture, 112 GHz pole, control RMS ceiling two, two transmissions of 0.8 and a third of 0.491479, calibrated orientation, ideal sea and mandatory failure on 000. One incident electron or the separate source-off control. Allow only a stochastic kernel of the raw word independent of input and source flag. Require the complete requested law on all logical inputs. Price any report when the source is off. No optimization over physical pulses or axes.
+
+Use the two MT2 binary successes on the target, with their fixed priors and axes, plus the entire nonfailure effect. For visibility $v=0.133$ write the successful effect density as $t(I+v n\cdot\sigma)d\nu$ on the unit sphere, including lifts to original labels. Here $\nu$ is a probability measure and $0\le t\le0.8$ is centre mass. Retain the complementary effect on failure. Compare at common t or use a declared positive baseline with known scaling to predict feasible t. Account for unequal success probabilities on antipodes. Include discrete and continuous laws. Require no reflection identity of $\nu$. Check the general ball extension when justified.
+
+Test (i) all centered laws including the [finite-energy Zak examples](../phase-016-matched-encodings/ORBITALS.md), (ii) the [temporal aperture](../phase-012-joint-register/) at its original centre mass and at lower yields, and laws with that same total effect, (iii) changing the mean including its transverse component, subject to positivity. Resolve how scope changes across these cases. A counterexample outside (i) or (ii) does not by itself refute the restricted claims. The temporal and spatial codes are alternative isometries. Any altered response, masking, preparation, thinning or frame must be identified.
+
+## Rival hypotheses and method
+
+1. The same summaries suffice. Separate a pointwise bound from the integrated capacities. Derive a mean-dependent criterion and check whether construction of the two transverse splits needs symmetry. Retain all seven charged words individually. Verify the prior decisions including the failure atom. Test equality and slack at zero, branch changes and saturation.
+2. The summaries omit a sign allocation constraint. Search for matched direction laws with different projected or transverse demands. Require exact inputs and prove the gap against all decoders by a separating inequality or a full finite dual. If a reduction fails, isolate the failed condition and give a corrected test or class.
+3. A difference is introduced by coarse binning, an unphysical effect, an altered calibration or treating a sufficient decoder as necessary. Test alternative splits, label lifts and physical compressions. Include an independent calculation and a finite electronic prediction with a rejection criterion. Preserve uncertainties in small residuals and distinguish a model prediction from laboratory evidence.
+
+Record all choices made after inspecting results in a separate section. Keep both manuscripts unchanged.
+
+## Decisions after inspection
+
+12 December 2026. The two-point trial on the equator exposed a forced contribution from 101 even when the projected B pair as a whole was available. Use $t=1/2$ for an interior price test and check the other yields and the feasibility endpoint. Test the temporal obstruction first at its physical centre mass with a secant through the known mean, then solve for a secant also matching the actual rotor tests. Distinguish a new readout on the same aperture from the original analyzer. The trials were selected from analytic constraints and nominal calculations. No empirical data were used.
+
+The active 101 constraint produces a minimum of three affine forms. This motivates a stronger question within the same comparison. Does a single three-state decision recover the missing price on a local family where no prescribed finite collection of binary tests suffices? Test finite and continuous direction measures, all equal-prior tests as side information, a matched finite-order moment list and exact energy and marginal control. Explore an aperture-independent construction of finite decision data sufficient for the whole law on BR2, without assuming two tests suffice. These are post-inspection strengthenings.
+
+The first exploratory temporal secant calculation omitted the transverse square in its norm. It gave the wrong second direction. Restore $1/25$ and check both unit identities in projection. Direct addition of dependent intervals at the forced total load one gave a spurious upper endpoint above one for the rotor-matched secant. Substitute the exact saturated-word identities before testing the remaining slack inequalities. Neither exploratory output is used as evidence.

@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cuatro frecuencias · Four frequencies</title>
+<style>
+:root{--ink:#153444;--teal:#006c63;--rust:#ae451e;--paper:#f7f7f0;--rule:#c8d4d2;--soft:#e2f1ea}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.46 system-ui,sans-serif}
+main{width:min(960px,93%);margin:20px auto 40px}
+header,.row,.legend{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header strong,.tag{font-size:.76rem;color:var(--teal);letter-spacing:.11em;text-transform:uppercase}
+h1{font:600 clamp(32px,5vw,52px)/1.06 Georgia,serif;margin:15px 0}
+p{margin:8px 0 14px}h2,h3{font-size:1.12rem;margin:0 0 8px}h3{font-size:1rem}
+section{margin-top:16px;border:1px solid var(--rule);background:white;border-radius:16px;padding:20px}
+button{font:inherit;cursor:pointer;color:inherit;padding:8px 14px;background:white;border:1px solid #a4c0b9;border-radius:10px}
+button:hover{border-color:var(--teal);background:#f1f9f6}
+button[aria-pressed=true]{background:var(--teal);color:white;border-color:var(--teal)}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #dd8155;outline-offset:3px}
+output,b,td{font-variant-numeric:tabular-nums}output{font-weight:700}
+.control{display:flex;align-items:center;gap:14px}input[type=range]{flex:1;width:100%;min-width:0}
+input{accent-color:var(--teal)}.control button{width:40px;padding:6px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:14px}
+.legend{justify-content:flex-start;gap:18px;margin:14px 0 4px;font-size:.9rem}
+.legend span:before{content:"";display:inline-block;width:23px;border-bottom:3px solid var(--teal);margin:0 7px 4px 0}
+.legend span+span:before{border-bottom:3px dashed var(--rust)}
+svg{display:block;width:100%;height:auto;font-size:14px;fill:var(--ink)}
+.teal{color:var(--teal)}.rust{color:var(--rust)}
+.box{border-radius:12px;background:var(--soft);padding:14px 16px;margin-top:12px}
+small,footer,summary{font-size:.91rem}
+footer,details{margin-top:16px}summary,a{color:var(--teal)}summary{cursor:pointer}
+.switch,.presets{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}
+.presets{grid-template-columns:repeat(4,1fr)}.presets button{padding:6px}
+.controls label{font-size:.94rem;font-weight:600}input[type=range]{height:22px;margin:3px 0 12px}
+.reading{display:grid;grid-template-columns:1fr auto;align-items:center;gap:3px 6px;font-size:.92rem}
+.reading b{font-size:1rem}
+.rail{grid-column:1/-1;height:13px;border-radius:4px;margin:0 0 13px;background:#edf0ec;overflow:hidden}
+.rail div{height:100%;background:var(--teal)}.rail:first-of-type div{background:var(--rust)}
+.rail:last-of-type div{background:#4e6879}
+.result{display:grid;grid-template-columns:minmax(108px,42%) 1fr;gap:12px;align-items:center}
+.result output{display:block;font:600 clamp(20px,3.2vw,29px)/1.3 Georgia,serif;color:var(--teal)}
+.math{font-family:ui-monospace,monospace;font-size:.87rem;overflow-wrap:anywhere}
+.check{display:flex;gap:6px;align-items:center;margin-bottom:10px}
+.check input{width:18px;height:18px;flex:none}
+.muted{color:#496271}.legend{margin-top:6px}
+@media(max-width:680px){.grid{grid-template-columns:1fr;gap:12px}section{padding:14px}main{margin-top:12px}.legend{gap:12px}header strong{font-size:.69rem}.switch button,.presets button{font-size:.88rem;padding:7px 2px}}
+</style></head>
+<body><main>
+<header><strong data-en="Numerical model · 028">Modelo numérico · 028</strong><button id="language">English</button></header>
+<h1 data-en="Four frequencies reveal the state">Cuatro frecuencias revelan el estado</h1>
+<p data-en="An electron can travel in a reference packet f or a shifted copy g. Both have the same energy distribution. How can we tell them apart and detect a superposition?">Un electrón puede viajar en un paquete de referencia f o en una copia desplazada g. Ambos tienen la misma distribución de energía. ¿Cómo distinguirlos y reconocer una superposición?</p>
+<section>
+<h2 data-en="1 · Choose two packets and prepare the electron">1 · Elegí dos paquetes y prepará el electrón</h2>
+<div class="switch"><button id="temporal" aria-pressed="true" data-en="Delay · 100 ps">Retraso · 100 ps</button><button id="spatial" aria-pressed="false" data-en="Translation · 3.75 μm">Traslación · 3,75 μm</button></div>
+<div class="grid">
+<div class="controls">
+<div class="presets"><button id="f">f</button><button id="g">g</button><button id="mix" data-en="Mixture">Mezcla</button><button id="super">f + i g</button></div>
+<div class="row"><label for="weight" data-en="Weight of g before normalization">Peso de g antes de normalizar</label><output for="weight" id="weightOut"></output></div>
+<div class="control"><input type="range" id="weight" min="0" max="100" step="1" value="50"></div>
+<div class="row"><label for="contrast" data-en="Coherence">Coherencia</label><output for="contrast" id="contrastOut"></output></div>
+<div class="control"><input type="range" id="contrast" min="0" max="100" step="1" value="100"></div>
+<div class="row"><label for="phase" data-en="Phase of g relative to f">Fase de g respecto de f</label><output for="phase" id="phaseOut"></output></div>
+<div class="control"><input type="range" id="phase" min="-180" max="180" step="5" value="90"></div>
+</div>
+<div><h3 data-en="Energy density · E/h in GHz">Densidad de energía · E/h en GHz</h3>
+<svg id="plot" viewBox="0 0 410 158" role="img"></svg>
+<div class="legend"><span data-en="Prepared state">Estado preparado</span><span data-en="f or g alone">f o g por separado</span></div>
+<small id="explain"></small></div>
+</div>
+</section>
+<section>
+<h2 data-en="2 · Repeat the same four-outcome measurement">2 · Repetí la misma medición de cuatro resultados</h2>
+<p data-en="A fair coin chooses the test on each electron. One branch compares it with a fresh f through a collision. The other reads its energy and draws a label 0, 1 or 2. A pass and label 0 share the last report.">En cada electrón, una moneda elige entre dos pruebas con igual probabilidad. Una lo compara con un nuevo f mediante una colisión. La otra mide su energía y sortea una etiqueta 0, 1 o 2. La aceptación y la etiqueta 0 comparten el último informe.</p>
+<div class="grid">
+<div>
+<div class="reading">
+<span class="rust" data-en="Collision · rejection">Colisión · rechazo</span><b id="v0"></b><div class="rail"><div id="b0"></div></div>
+<span class="teal" data-en="Energy · label 1">Energía · etiqueta 1</span><b id="v1"></b><div class="rail"><div id="b1"></div></div>
+<span class="teal" data-en="Energy · label 2">Energía · etiqueta 2</span><b id="v2"></b><div class="rail"><div id="b2"></div></div>
+<span data-en="Pass or label 0">Aceptación o etiqueta 0</span><b id="v3"></b><div class="rail"><div id="b3"></div></div>
+</div>
+<label class="check"><input type="checkbox" id="loss"><span data-en="Replace 20% of reports uniformly at random">Reemplazar el 20 % de los informes al azar</span></label>
+<small class="muted" data-en="Expected frequencies per incident. Each full bar represents 100%. The inversion uses unrounded probabilities and corrects for known independent replacement.">Frecuencias esperadas por intento. Cada barra completa representa el 100 %. La inversión usa probabilidades sin redondear y corrige el reemplazo uniforme e independiente conocido.</small>
+</div>
+<div class="box" style="margin:0" aria-live="polite">
+<strong class="tag" data-en="3 · Recovered from the four frequencies">3 · Recuperado de las cuatro frecuencias</strong>
+<div class="result">
+<svg id="wheel" viewBox="0 0 160 160" role="img"></svg>
+<div><small data-en="Weight of g">Peso de g</small><output id="rw"></output>
+<small data-en="Coherence · phase">Coherencia · fase</small><output id="rp"></output></div>
+</div>
+<div class="math" id="complex"></div>
+<small id="message"></small>
+</div></div>
+<div class="box" data-en="Try f and then g. The energy bars stay fixed while the collision changes. Now compare Mixture with f + i g. Their weights match, but coherence shifts probability between the energy labels.">Probá f y después g. Las barras de energía quedan fijas y la colisión cambia. Ahora compará Mezcla con f + i g. Sus pesos coinciden, pero la coherencia redistribuye la probabilidad entre las etiquetas de energía.</div>
+<details><summary data-en="What the calculation assumes">Qué supone el cálculo</summary>
+<p id="pair"></p>
+<p data-en="Let p be the chosen weight, V the coherence and γ the relative phase. Set C = V√(p(1−p)) exp(iγ). Divide the following operator by D = 1 + 2 Re(m₁ C) to give it unit trace.">Sean p el peso elegido, V la coherencia y γ la fase relativa. Usamos C = V√(p(1−p)) exp(iγ). Dividimos este operador por D = 1 + 2 Re(m₁ C) para que su traza sea uno.</p>
+<p class="math">(1−p)|f⟩⟨f| + p|g⟩⟨g| + C|g⟩⟨f| + C*|f⟩⟨g|</p>
+<p data-en="At energy u each label j has probability [1 + cos(θ−2πj/3)]/3. We integrate the three probabilities and both complex moments with 32,768 equal midpoint cells. Inverting the energy labels gives c = C/D, then collision rejection gives b = p/D. The moving vector represents 2C. Its angle gives the phase. The angles −180° and 180° coincide.">A energía u cada etiqueta j tiene probabilidad [1 + cos(θ−2πj/3)]/3. Integramos las tres probabilidades y los dos momentos complejos por puntos medios en 32 768 intervalos iguales. Invertir las etiquetas de energía da c = C/D y el rechazo de la colisión da b = p/D. El vector móvil representa 2C. Su ángulo indica la fase. Los ángulos −180° y 180° coinciden.</p>
+<div class="math" id="params"></div>
+<p data-en="The four reports describe repeated preparations in the promised two-packet space. One electron yields one report. A spatial translation assumes a calibrated transfer of the free packet into the lattice guide that preserves energy and spectral phase.">Los cuatro informes describen preparaciones repetidas en el espacio de los dos paquetes indicados. Cada electrón da un solo informe. La traslación espacial supone una transferencia calibrada del paquete libre a la guía de la red que conserva energía y fase espectral.</p>
+</details>
+</section>
+<footer><b data-en="Numerical illustration · 81 interacting sites">Ilustración numérica · 81 sitios de interacción</b>
+<p data-en="The collision uses calculated probabilities for M = 40, U = 2000. They have no certified error bound. The rigorous length estimate uses a much longer interaction. These ideal model frequencies are predictions for a calibrated detector, without sampling noise.">La colisión usa probabilidades calculadas para M = 40, U = 2000. No tienen cota de error certificada. La estimación rigurosa de longitud usa una interacción mucho más larga. Estas frecuencias del modelo ideal son predicciones para un detector calibrado, sin ruido de muestreo.</p>
+<a href="../03-research/phase-028-orbital-readout/RECOVERY.md">GX1–GX3</a> · <a href="../03-research/phase-028-orbital-readout/experiments/recovery.txt" data-en="Numerical inputs">Datos numéricos</a>
+</footer></main>
+<script>
+"use strict";
+const $=id=>document.getElementById(id), pi=Math.PI;
+const translations=[...document.querySelectorAll("[data-en]")].map(e=>[e,e.textContent]);
+let es=true,space=false;
+const say=(a,b)=>es?a:b;
+const fmt=(x,n=2)=>{const s=(Math.abs(x)<.5*10**(-n)?0:x).toFixed(n);return es?s.replace(".",","):s};
+const percent=(x,n=0)=>fmt(100*x,n)+" %";
+const add=([a,b],[c,d])=>[a+c,b+d],scale=([a,b],x)=>[a*x,b*x],mul=([a,b],[c,d])=>[a*c-b*d,a*d+b*c],conj=([a,b])=>[a,-b],norm=([a,b])=>a*a+b*b;
+const cis=x=>[Math.cos(x),Math.sin(x)],cm=([a,b],n)=>fmt(a,n)+(b<-.5*10**(-n)?" − ":" + ")+fmt(Math.abs(b),n)+"i";
+const angle=(u,sp)=>sp?-32*Math.sqrt(u):2*pi*u,base=u=>Math.cos(pi*(u-1.05)/2)**2;
+const dark=.0000182305;
+function model(sp){
+ const m=[0,0],h=[0,0],weights=[[0,0,0],[0,0,0],[0,0,0]],N=32768;
+ for(let i=0;i<N;i++){
+  const u=.05+2*(i+.5)/N,t=angle(u,sp),w=base(u)*2/N,x=Math.cos(t),y=Math.sin(t);
+  m[0]+=w*x;m[1]+=w*y;h[0]+=w*Math.cos(2*t);h[1]+=w*Math.sin(2*t);
+  for(let j=0;j<3;j++){
+   const a=weights[j],r=w*(1+Math.cos(t-2*pi*j/3))/3;
+   a[0]+=r;a[1]+=r*x;a[2]+=r*y;
+  }
+ }
+ return {m,h,weights,q:sp?.4999926614:.5000002014,z:sp?[-.0000021814,-.0000120340]:[.0000078104,.0000028520]};
+}
+const models=[model(false),model(true)];
+function forward(M,p,C,loss){
+ const D=1+2*mul(M.m,C)[0];
+ const r=M.weights.map(([a,x,y])=>(a+2*(x*C[0]-y*C[1]))/D);
+ const q=(dark*(1-p)+M.q*p+2*mul(M.z,C)[0])/D;
+ return [q/2,r[1]/2,r[2]/2,(1-q+r[0])/2].map(x=>loss?.8*x+.05:x);
+}
+function recover(M,P,loss){
+ const [q,r,s]=P.map(x=>2*(loss?(x-.05)/.8:x));
+ const y=scale(add([1-r-s,0],add(scale(cis(2*pi/3),r),scale(cis(4*pi/3),s))),2);
+ const A=add(M.h,scale(mul(M.m,M.m),-1)),B=1-norm(M.m),t=add(y,scale(M.m,-1));
+ const c=scale(add(mul(conj(A),t),scale(conj(t),-B)),1/(norm(A)-B*B));
+ const b=(q-dark-2*mul(add(M.z,scale(M.m,-dark)),c)[0])/(M.q-dark);
+ const total=1-2*mul(M.m,c)[0];
+ return {p:b/total,C:scale(c,1/total),b,c};
+}
+function draw(M,C,R){
+ let lines="",a="",b="";
+ const den=1+2*mul(M.m,C)[0];
+ for(let j=0;j<5;j++){
+  const x=24+j*90;
+  lines+='<path d="M'+x+' 9V132" stroke="#d7e2e0"/><text x="'+x+'" y="151" text-anchor="middle">'+fmt(.5+5*j,1)+'</text>';
+ }
+ for(let j=0;j<=720;j++){
+  const u=.05+j/360,h=base(u)*60,v=h*(1+2*mul(C,cis(angle(u,space)))[0])/den;
+  const x=(j?"L":"M")+(24+j/2)+" ";
+  a+=x+(132-v).toFixed(3);b+=x+(132-h).toFixed(3);
+ }
+ $("plot").innerHTML=lines+'<path d="M24 132H384" stroke="#78928c"/><path d="'+a+'Z" fill="#e2f1ea"/><path d="'+a+'" fill="none" stroke="#006c63" stroke-width="3"/><path d="'+b+'" fill="none" stroke="#ae451e" stroke-width="2.5" stroke-dasharray="6 4"/>';
+ $("plot").setAttribute("aria-label",$("explain").textContent);
+ const x=80+110*R.C[0],y=80-110*R.C[1];
+ $("wheel").innerHTML='<circle cx="80" cy="80" r="55" fill="white" stroke="#aac9bf"/><path d="M22 80H138M80 22V138" stroke="#aac9bf"/><g text-anchor="middle"><text x="80" y="16">+i</text><text x="80" y="153">−i</text><text x="11" y="85">−1</text><text x="149" y="85">1</text></g><path d="M80 80L'+x+' '+y+'" stroke="#006c63" stroke-width="4"/><circle cx="'+x+'" cy="'+y+'" r="5" fill="#ae451e"/>';
+ $("wheel").setAttribute("aria-label","2C = "+cm(scale(R.C,2),4));
+}
+function update(){
+ const M=models[+space],loss=$("loss").checked;
+ const p=+$("weight").value/100,V=+$("contrast").value/100,deg=+$("phase").value;
+ const C=scale(cis(deg*pi/180),V*Math.sqrt(p*(1-p))),P=forward(M,p,C,loss),R=recover(M,P,loss);
+ const single=p===0||p===1,active=!single&&V>0;
+ $("temporal").setAttribute("aria-pressed",String(!space));$("spatial").setAttribute("aria-pressed",String(space));
+ $("weightOut").textContent=percent(p);
+ $("contrast").disabled=single;$("phase").disabled=!active;
+ $("contrastOut").textContent=single?"—":percent(V);$("phaseOut").textContent=active?deg+"°":"—";
+ $("explain").textContent=active?say("La superposición produce franjas. Mové la fase para desplazarlas.","Superposition makes fringes. Adjust the phase to shift them."):say("Las dos curvas coinciden. El espectro por sí solo no indica cuánto hay de cada paquete.","The curves coincide. The spectrum alone cannot tell the weights apart.");
+ P.forEach((x,i)=>{$("v"+i).textContent=percent(x,4);$("b"+i).style.width=100*x+"%"});
+ const mag=Math.sqrt(norm(R.C)),end=R.p<1e-9||R.p>1-1e-9;
+ const ph=Math.round(Math.atan2(R.C[1],R.C[0])*180/pi);
+ $("rw").textContent=percent(R.p);
+ $("rp").textContent=end?"—":percent(mag/Math.sqrt(R.p*(1-R.p)))+" · "+(mag<1e-9?"—":ph+"°");
+ $("complex").textContent="b = "+fmt(R.b,4)+" · c = "+cm(R.c,4);
+ $("message").textContent=end?say("Solo hay un paquete. No existe una fase relativa.","Only one packet is present. There is no relative phase."):
+ mag<1e-9?say("La mezcla no tiene fase relativa definida.","The mixture has no defined relative phase."):
+ say("La dirección del vector da la fase. Su longitud depende del peso de los paquetes y de su coherencia.","The vector direction gives the phase. Its length depends on the weights and the coherence.");
+ $("pair").textContent="u = ET/h, T = 100 ps. f = cos(π(u − "+fmt(1.05)+")/2), "+fmt(.05)+" ≤ u ≤ "+fmt(2.05)+". g = f exp(iθ), θ = "+(space?"−32√u":"2πu")+". "+
+ (space?say("En este par f y g no son ortogonales. El peso p no es una probabilidad de proyección.","Here f and g are nonorthogonal. Weight p is not a projection probability."):say("En este par f y g son ortogonales.","Here f and g are orthogonal."));
+ $("params").textContent="mⱼ = ∫ |f|² exp(ijθ) du · m₁ = "+cm(M.m,8)+" · m₂ = "+cm(M.h,8)+" · q(f) = "+fmt(dark,10)+" · q(g) = "+fmt(M.q,10)+" · ⟨f|Q|g⟩ = "+cm(M.z,10);
+ draw(M,C,R);
+}
+$("language").onclick=()=>{
+ es=!es;document.documentElement.lang=es?"es":"en";
+ translations.forEach(([e,s])=>e.textContent=es?s:e.dataset.en);
+ $("language").textContent=say("English","Español");update();
+};
+$("temporal").onclick=()=>{space=false;update()};$("spatial").onclick=()=>{space=true;update()};
+for(const [id,w,v,t] of [["f",0,100,90],["g",100,100,90],["mix",50,0,90],["super",50,100,90]]){
+ $(id).onclick=()=>{$("weight").value=w;$("contrast").value=v;$("phase").value=t;update()};
+}
+for(const id of ["weight","contrast","phase"])$(id).oninput=update;
+$("loss").onchange=update;
+update();
+</script>
+</body></html>

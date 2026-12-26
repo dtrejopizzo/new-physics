@@ -1,0 +1,9 @@
+exact grid: widths 2..18, 153 polynomials, 459 resolvent tests passed
+time integral: 24 complex amplitudes passed (absolute tolerance 1e-5)
+N pattern      Simpson8   Simpson16   lower      upper     tail_bound
+16 block       3.5775e-04 3.5775e-04 3.3470e-04 3.8270e-04 1.383e-08
+16 alternating 6.0143e-06 6.0143e-06 5.6084e-06 6.4693e-06 1.383e-08
+32 block       3.4634e-04 3.4634e-04 3.3508e-04 3.5805e-04 1.476e-08
+32 alternating 1.4548e-06 1.4548e-06 1.4053e-06 1.5213e-06 1.476e-08
+64 block       3.4074e-04 3.4074e-04 3.3518e-04 3.4642e-04 1.525e-08
+64 alternating 3.5764e-07 3.5764e-07 3.5152e-07 3.7913e-07 1.525e-08

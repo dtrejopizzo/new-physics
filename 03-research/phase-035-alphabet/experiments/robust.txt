@@ -1,0 +1,7 @@
+directions 450 live vertices 1312800 total 3610192
+score l1 units 459797917509 base price units 803408949385
+peak units 2447595062816232 trace 1
+upper < 0.9992853751
+shifts 0.0214163490 0.0451230056
+common visibility < 0.08 after drift
+PASS

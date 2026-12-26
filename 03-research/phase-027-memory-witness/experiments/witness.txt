@@ -1,0 +1,15 @@
+Fourier rank-budget tests 4545
+one-percent ceiling 0.757141648530
+positive 0.518518518519
+negative 0.462962962963
+reused rows 0.853553390593
+ladder-0 0.633333333333
+ladder-1 0.774754689571
+ladder-2 0.833333333333
+ladder-5 0.888165811786
+ladder-20 0.913297114820
+null mean 0.736550807569
+radius 0.032552472614
+threshold 0.770000000000
+alternative mean 0.822166666667
+Taylor lower bound exceeds 200 True

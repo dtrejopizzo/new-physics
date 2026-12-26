@@ -1,0 +1,18 @@
+1 trace norm upper x 1e6 21184112 threshold lower x 1e9 132755624
+-1 trace norm upper x 1e6 21184112 threshold lower x 1e9 132742834
+chart slack > .0002
+chart slack > .0002
+free common contrast upper x 1e9 67299920
+endpoint 0 cap x 1e6 954980 boxes 2353 leaves 2206 depth 9 tests 31971 raw coarse fine priced 289 1756 161 0 calls 0
+endpoint 0 cap x 1e6 958015 boxes 8625 leaves 8086 depth 10 tests 129439 raw coarse fine priced 332 2195 4691 868 calls 7623
+endpoint 1 cap x 1e6 954980 boxes 2241 leaves 2101 depth 9 tests 30865 raw coarse fine priced 246 1699 156 0 calls 0
+endpoint 1 cap x 1e6 958048 boxes 8241 leaves 7726 depth 10 tests 123845 raw coarse fine priced 292 2403 4390 641 calls 5272
+midpoint 0 cap x 1e6 957546 boxes 11825 leaves 11086 depth 9 tests 181656 raw coarse fine priced 8 6716 4362 0 calls 0
+midpoint 1 cap x 1e6 958800 boxes 11409 leaves 10696 depth 9 tests 175684 raw coarse fine priced 7 6599 4090 0 calls 0
+all scores chart 1 cap x 1e6 957493 boxes 2321 leaves 2176 depth 7 tests 34427 raw coarse fine priced 111 1669 396 0 calls 0
+all scores chart 2 cap x 1e6 957493 boxes 1 leaves 1 depth 0 tests 0 raw coarse fine priced 1 0 0 0 calls 0
+all scores chart 3 cap x 1e6 957493 boxes 1297 leaves 1216 depth 3 tests 17588 raw coarse fine priced 137 1079 0 0 calls 0
+all scores chart 1 cap x 1e6 958747 boxes 2049 leaves 1921 depth 7 tests 30205 raw coarse fine priced 107 1579 235 0 calls 0
+all scores chart 2 cap x 1e6 958747 boxes 1 leaves 1 depth 0 tests 0 raw coarse fine priced 1 0 0 0 calls 0
+all scores chart 3 cap x 1e6 958747 boxes 1233 leaves 1156 depth 3 tests 16599 raw coarse fine priced 136 1016 4 0 calls 0
+PASS

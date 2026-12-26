@@ -1,0 +1,5 @@
+clip upper x 1e12 1
+edge -1 four free priced unpriced x 1e9 822643617 923168746 921239651 923194343
+clip upper x 1e12 35
+edge 1 four free priced unpriced x 1e9 822631428 923187811 921275778 923213921
+PASS

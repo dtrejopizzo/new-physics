@@ -1,0 +1,1330 @@
+% Standalone pdfLaTeX manuscript. No external graphics, shell commands or bibliography processor.
+\documentclass[11pt,a4paper]{article}
+\newcommand{\DoNotLoadEpstopdf}{}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=27mm,top=25mm,bottom=26mm,headheight=15pt,headsep=12pt,footskip=26pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,xcolor,graphicx,tikz}
+\definecolor{ink}{HTML}{163856}
+\definecolor{accent}{HTML}{006F71}
+\definecolor{muted}{HTML}{526779}
+\usepackage[unicode,colorlinks,linkcolor=accent,citecolor=accent,urlcolor=accent,bookmarksnumbered]{hyperref}
+\hypersetup{pdftitle={Globally optimal mode selection for two electron counters},
+ pdfsubject={A sharp one-copy test for the sign of time-energy covariance},pdfauthor={}}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\CC}{\mathbb C}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\id}{\mathbf 1}
+\newcommand{\iu}{\mathrm i}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\ee}{\mathrm e}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\ran}{\operatorname{ran}}
+\newcommand{\Cov}{\operatorname{Cov}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\newcommand{\norm}[1]{\lVert#1\rVert}
+\newcommand{\ket}[1]{|#1\rangle}
+\newcommand{\bra}[1]{\langle#1|}
+\newcommand{\proj}[1]{\ket{#1}\bra{#1}}
+\newcommand{\pacc}{p_{\mathrm{succ}}}
+\newcommand{\Vkeep}{V_{\mathrm{keep}}}
+\newcommand{\Vfull}{V_{\mathrm{full}}}
+\newcommand{\mref}[2]{\href{https://doi.org/#1}{#2}}
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newtheoremstyle{plainpaper}{7pt}{7pt}{\itshape}{}{\color{ink}\bfseries}{.}{.5em}{}
+\theoremstyle{plainpaper}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{0pt}{-3.0ex plus -1ex minus -.2ex}{1.2ex plus .2ex}{\large\sffamily\bfseries\color{ink}}}
+\renewcommand\subsection{\@startsection{subsection}{2}{0pt}{-2.4ex plus -.3ex minus -.2ex}{.8ex plus .2ex}{\normalsize\sffamily\bfseries\color{accent}}}
+\def\ps@paper{\def\@oddhead{\sffamily\small\color{muted}Optimal capture modes\hfil Fermionic state discrimination}\let\@evenhead\@oddhead
+\def\@oddfoot{\sffamily\footnotesize\color{muted}Research manuscript 02\quad $\cdot$\quad 12 December 2026\hfil\thepage}\let\@evenfoot\@oddfoot}
+\makeatother
+\pagestyle{paper}
+\raggedbottom
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{1pt plus .5pt}
+\setlength{\emergencystretch}{1.5em}
+\clubpenalty=9000 \widowpenalty=9000 \displaywidowpenalty=9000
+\allowdisplaybreaks[1]
+\definecolor{warm}{HTML}{B44721}
+\definecolor{tint}{HTML}{F1F6F7}
+\definecolor{grid}{HTML}{C6D4DA}
+\newcommand{\HS}{\mathrm{HS}}
+\newcommand{\spec}{\operatorname{spec}}
+\newcommand{\Rea}{\operatorname{Re}}
+\newcommand{\sech}{\operatorname{sech}}
+\newcommand{\VV}{V_2}
+\newcommand{\refp}{\mathcal J}
+\newcommand{\LL}{\mathcal L}
+\newcommand{\F}{\mathcal F}
+\newcommand{\kk}{\mathrm k}
+\newcommand{\ddt}{\mathrm{d}}
+\begin{document}
+\thispagestyle{plain}
+\noindent{\sffamily\small\color{accent}\bfseries QUANTUM MEASUREMENT\quad / \quad 02\hfill
+\mdseries Research manuscript\quad / \quad 12 December 2026}\par
+\vspace{3pt}\noindent{\color{accent}\rule{\linewidth}{1.1pt}}\par
+\vspace{12pt}
+{\raggedright\sffamily\bfseries\color{ink}\fontsize{24}{28}\selectfont
+Globally optimal mode selection\\
+for two electron counters\par}
+\vspace{8pt}
+{\noindent\sffamily\color{muted}\large A one-copy test for the sign of time--energy covariance\par}
+\vspace{13pt}
+\begingroup\small
+\noindent\textbf{\color{ink}Abstract.}
+Which two orthogonal waveforms should a receiver capture to distinguish
+two known fermionic preparations? We optimize the total variation distance
+of their four joint occupation probabilities over the full one-particle
+Hilbert space. For a symmetric rank-two covariance difference, coupling of
+the signal space to its complement implies a strict loss whenever the
+receiver retains either individually optimal mode. We prove attainment,
+reduce the global comparison at fixed threshold to four real parameters,
+and give a residual bound valid against arbitrary competing subspaces.
+We apply the result to a single electron above a filled chiral channel.
+The two orbitals have identical time and energy densities and opposite
+time--energy covariances. At transmission $4/5$, optimal success rises
+from $0.66486886$ with one best mode retained to $0.66873421$ with
+both free. A matrix spectral measure of the background on the two signal
+lines suffices to compute the optimum. The ideal modes have bounded
+amplitude but can require rapid switching near the aperture edges.
+These are theoretical rates for a specified binary decision.
+\par\endgroup
+\vspace{5pt}
+
+\section{Why move the better counter?}\label{sec:intro}
+
+A receiver has two empty storage levels and one opportunity to capture
+an incoming electron excitation. Suppose the first counter, used alone,
+has the largest possible contrast between the two sources. It is tempting
+to leave its waveform unchanged and optimize only the second. This
+choice misses a contribution to the probability that one level is
+occupied while the other is empty. Changing the first waveform can alter
+the background contribution to that event to first order, at a
+second-order cost in the signal.
+
+The issue is measurable even when the incoming time and energy
+densities coincide. Table~\ref{tab:comparison} gives the scale. The
+electronic inputs, including their phase and the reference sea, are fixed
+throughout. The last three rows distinguish an example, a constrained
+optimum and an unrestricted optimum within the two-counter architecture.
+The last two differ by about 39 correct classifications per 10,000
+balanced trials in expectation. Independent samples from these two separate marginal laws carry
+no label information, whatever the sample size.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular*}{.96\linewidth}{@{\extracolsep{\fill}}lr@{}}
+\toprule
+Information available for the decision & Success (\%)\\
+\midrule
+Separate orbital time and energy densities & 50.000\\
+Two signal modes & 65.120\\
+One explicit tilted setting in the companion study & 65.262\\
+Best pair retaining either individually optimal mode & 66.487\\
+\textbf{Best pair with both modes free} & \textbf{66.873}\\
+\bottomrule
+\end{tabular*}
+\caption{Equal priors and a single preparation. The first row is a
+marginal-information control. The other rows use two occupations,
+the same aperture and clock, and 80\% transmission. All outcomes count.
+The entries are model predictions rounded to 0.001 percentage points.}
+\label{tab:comparison}
+\end{table}
+
+\clearpage
+\subsection{Where the optimization enters}
+
+The largest-difference compression of Zhang and Rajabpour
+\cite[App.~B, Eqs.~(B20)--(B24)]{ZR} selects the two nonzero
+difference modes in our setting. Their work also considers mixed
+truncations and discusses approximation errors. The exact joint-support
+construction in \cite[Sec.~3.6]{ZQ} retains the support needed by
+both correlation matrices, which may be much larger. A general bound on
+full-state trace distance in terms of covariance errors
+\cite[Theorem~1]{Bittel} does not determine the maximizing two-plane.
+All-prior sufficiency \cite{Jencova} asks a different statistical question.
+
+Our companion study \cite[Corollary~3 and Fig.~1]{first} optimized a
+pair containing an individually best occupation and exhibited a simpler
+experimental setting. We derive the constrained benchmark again as part
+of the free optimization. Our result concerns the best two counted
+modes. A collective measurement on all degrees of freedom of the field
+could have a different optimum.
+
+Electron tomography already resolves phase information lost in marginal
+densities. Examples include interference with a reference excitation
+\cite{Jullien}, reconstruction of single-electron coherences
+\cite{Grenier,Bisognin}, and energy filtering at different barrier
+slopes \cite[Figs.~1 and 2]{Fletcher}. Here the preparation is promised
+to be one of two known states. Each trial supplies two compatible charge
+bits from a single fixed receiver. The task is to minimize the probability
+of a wrong label. The promise and the fixed measurement budget matter.
+
+\section{Experiment and objective}\label{sec:model}
+
+Let $\HH$ be a separable complex Hilbert space with inner product
+linear on the right. Consider two equally likely gauge-invariant
+quasifree preparations on the canonical anticommutation relation algebra
+over $\HH$. Their one-particle covariances $K_\pm$ are positive
+contractions. Every covariance, compression and projection used below
+is bounded on its indicated space. We use
+\begin{equation}\label{eq:symmetric}
+ C=(K_++K_-)/2,\qquad
+ K_+-K_-=dD,\qquad D=P_e-P_v,\quad d>0 ,
+\end{equation}
+where $P_z=\proj z$ for a unit vector $z$, and $e,v$ are orthonormal.
+Write $S=\mathrm{span}\{e,v\}$, $P=P_e+P_v$ and $Q=\id-P$.
+Assume an antiunitary involution $\refp$ fixes $C$ under conjugation and
+exchanges $e,v$. In particular $C_{ee}=C_{vv}$, with
+$C_{ab}=\ip a{Cb}$. Define
+\begin{equation}\label{eq:couplings}
+ B=QCQ|_{S^\perp},\qquad r_e=QCe,\quad r_v=QCv.
+\end{equation}
+Then $0\le B\le\id$ and
+$\norm{r_e}=\norm{r_v}\le1/2$, since $\norm{C-\id/2}\le1/2$.
+We explicitly check this symmetry and the strict condition
+$\norm{r_e}>0$ for the electron pair in Section~\ref{sec:electron}.
+
+A receiver chooses an isometry $G_0=[g_1,g_2]\colon\CC^2\to\HH$.
+Independent loss into vacuum with common transmission $0<\eta<1$
+gives the two output covariances $M_\pm=\eta G_0^*K_\pm G_0$.
+The two commuting occupations give words $11,10,01,00$ in that order.
+For either output covariance $M$, Wick's rule gives
+\begin{equation}\label{eq:words}
+ p(M)=(\det M,\ M_{11}-\det M,\ M_{22}-\det M,\ \det(\id-M)).
+\end{equation}
+Indeed the joint occupation is the diagonal product less
+$|M_{12}|^2$. The remaining events follow from the two marginals and
+normalization. This is the two-mode determinant rule for fermion
+counting \cite{Hassler}. See also the electronic two-mode blocks in
+\cite[Eqs.~(27), (31)--(33)]{Roussel}, with the hole bit complemented,
+and the fixed two-site analysis in \cite[Sec.~6.3.2]{deBoer}.
+No trial is discarded.
+
+\clearpage
+For $p_\pm=p(M_\pm)$ the decision rule chooses a more probable label
+at each word. Thus
+\begin{equation}\label{eq:goal}
+ V(G_0)=\tfrac12\sum_b|p_+(b)-p_-(b)|,\qquad
+ \pacc=(1+V)/2,\qquad \VV=\sup_{G_0^*G_0=\id}V(G_0).
+\end{equation}
+A single unit mode $g$ has contrast $\eta d|\ip g{Dg}|$, at most
+$\eta d$, with equality precisely on either eigenline. Define $\Vkeep$
+by restricting the pair to include one such mode, optimizing over both
+choices. Allowing every basis of any plane containing such a line gives
+the same benchmark, as shown next.
+
+\section{Reduction to one signed event}\label{sec:decoder}
+
+\begin{lemma}\label{th:decoder}
+On a fixed two-plane $L$, take an orthonormal eigenbasis $x,y$ of
+the compression of $D$, in decreasing eigenvalue order $t,-u$.
+Then $0\le t,u\le1$. Put
+\[
+ j=\eta(t C_{yy}-u C_{xx}).
+\]
+The maximal $V/(\eta d)$ on this plane equals
+\begin{equation}\label{eq:max}
+ \max\{t,u,t-j,u+j\}.
+\end{equation}
+The eigenbasis occupations attain the maximum even among arbitrary
+measurements of the two output modes.
+\end{lemma}
+\begin{proof}
+Inertia gives at most one eigenvalue of each strict sign. The two
+covariances differ by $\eta d\,\mathrm{diag}(t,-u)$ in this basis.
+Expand the determinants in \eqref{eq:words} around their midpoint.
+In units of $\eta d$ the four differences are
+\begin{equation}\label{eq:diff}
+ (j,\ t-j,\ -u-j,\ j-t+u).
+\end{equation}
+In the number decomposition the density matrix has two scalar sectors
+and a one-particle block $M-\det(M)\id$ in the corresponding convention.
+The off-diagonal entry of this block agrees for both labels.
+The density difference is therefore diagonal. Every measurement acts
+on these differences by a column-stochastic matrix of diagonal effect
+entries and cannot increase their sum of absolute values.
+Since $-u\le j\le t$, the sum of the positive parts in
+\eqref{eq:diff} is $t-j+\max(j,0)+\max(j-t+u,0)$, giving
+\eqref{eq:max}. If $e$ or $v$ is present, it is itself an eigenvector
+of the compression and can be retained.
+\end{proof}
+
+On $S$ the maximum is one in the normalized units. If $tu=0$,
+\eqref{eq:max} is at most one. Conjugating a plane exchanges $t,u$ and
+takes $j$ to $-j$. Hence above one it suffices to maximize
+$F=t-j$. This is the advantage of guessing $+$ on $10$ alone.
+The symmetry preserves the retained-mode constraint. Moreover, if
+$F>1$, then $j=t-F<0$, $j-t+u=u-F<0$ and
+$j\ge-\eta u>-u$. Consequently the other three differences are
+strictly negative. Any nontrivial mixing of the two one-particle
+eigenvectors would combine opposite signs and strictly reduce the
+distance. This also fixes the optimal basis on such a plane up to
+phases and order.
+
+\subsection{Comparison with other receivers}
+
+Asban and Garc\'ia de Abajo \cite[Fig.~4]{Asban} propose temporal-mode
+discrimination by coincidences with a shaped probe electron. Here the
+two storage levels start empty and the only added electron is the
+unknown preparation. Joint estimation of many fermionic observables
+\cite{Majsak} and asymptotic error exponents for quasifree hypotheses
+\cite[Sec.~4.3]{Mos} use different figures of merit. Our variable is
+a single two-dimensional compression with a specified one-trial loss.
+
+\clearpage
+\section{A global theorem for two modes}\label{sec:global}
+
+\begin{theorem}\label{th:main}
+Under \eqref{eq:symmetric} and the stated conjugation symmetry, if
+$QCP\ne0$ then
+\[
+ \eta d<\Vkeep<\VV.
+\]
+Both optima are attained, including in infinite dimension. No
+maximizing plane for $\VV$ contains either individually best mode.
+If $QCP=0$ then $\VV=\Vkeep=\eta d$.
+\end{theorem}
+
+\subsection{Planes as graphs}
+
+For $tu>0$, projection of $L$ onto $S$ is bijective. A vector in its
+kernel would lie in the kernel of the compressed difference.
+Thus $L$ has a unique raw frame $Y=[e+h,v+k]$, $h,k\in S^\perp$.
+Conversely every such graph has an invertible compressed difference.
+Let $X=[h,k]$ and write
+\[
+ M=X^*X=\begin{pmatrix}H&w\\\bar w&K\end{pmatrix},\quad
+ G=\id+M,\quad Z=|w|^2,\quad L_0=\det G.
+\]
+Here $H=\norm h^2$, $K=\norm k^2$, $w=\ip h k$ and $M$ now denotes
+a graph Gram matrix. Define
+\[
+ a_0=2+H+K,\quad s=\sqrt{a_0^2-4Z},\quad
+ \ell=(a_0-s)/2,\qquad R=(a_0+s)/2 .
+\]
+Cauchy--Schwarz gives $s\ge2+|H-K|$, $0\le\ell\le\min(H,K)$ and
+$\ell R=Z$. The compression in the orthonormal frame $YG^{-1/2}$
+is $G^{-1/2}\mathrm{diag}(1,-1)G^{-1/2}$, with trace $(K-H)/L_0$
+and determinant $-1/L_0$. Hence
+\begin{equation}\label{eq:raw}
+ tL_0=1+K-\ell,\quad uL_0=1+H-\ell,\quad
+ j L_0=\eta\big(C_{v+k,v+k}-C_{e+h,e+h}\big).
+\end{equation}
+For the third formula expand the two determinants in the raw frame,
+where $Y^*DY=\mathrm{diag}(1,-1)$. Orthonormalization divides
+both determinants by $L_0$.
+
+\subsection{A threshold in place of a quotient}
+
+For $f>1$ put $T_h=f\id-\eta B$, $T_k=(f-1)\id+\eta B$ on $S^\perp$.
+Both dominate $(f-1)\id$. Define
+\begin{align*}
+ U_f(h)&=2\eta\Rea\ip{r_e}h-\ip h{T_h h},&
+ W_f(k)&=-2\eta\Rea\ip{r_v}k-\ip k{T_k k}.
+\end{align*}
+By \eqref{eq:raw} and equality of the midpoint signal diagonals,
+\begin{align}
+ \Phi_f(X)&:=L_0(F(X)-f)=1-f+U_f(h)+W_f(k)-p_f(M),\label{eq:threshold}\\
+ p_f(M)&= f\det M+\ell=fHK-(f-1/R)Z.\label{eq:penalty}
+\end{align}
+In particular $0\le p_f(M)\le fHK$. The interaction between the
+two columns vanishes if either is zero. This controls the price of
+releasing the retained mode.
+
+\clearpage
+\subsection{The exact constrained value and a strict improvement}
+
+Completing the squares gives
+\begin{align*}
+ m_h(f)&=\eta^2\ip{r_e}{T_h^{-1}r_e},& h_f&=\eta T_h^{-1}r_e,\\
+ m_k(f)&=\eta^2\ip{r_v}{T_k^{-1}r_v},& k_f&=-\eta T_k^{-1}r_v ,
+\end{align*}
+the maxima and maximizers of $U_f,W_f$. Suppose $QCP\ne0$. Then both
+driving terms are nonzero by symmetry. The equation
+\begin{equation}\label{eq:root0}
+ f_0-1=\max\{m_h(f_0),m_k(f_0)\}
+\end{equation}
+has a unique root above one. The right side is positive, continuous,
+decreasing and tends to zero. A graph contains $e$ exactly when $h=0$
+and contains $v$ exactly when $k=0$. Thus \eqref{eq:threshold},
+Lemma~\ref{th:decoder} and symmetry give $\Vkeep=\eta d f_0$,
+including both retained choices in \cite[Eq.~(10)]{first}.
+
+If the $k$ branch wins, including a tie, fix $k=k_{f_0}$ and take
+$h=\epsilon r_e$. Since $\norm{T_h}\le f_0$,
+\begin{equation}\label{eq:witness}
+ \Phi_{f_0}(X)\ge \norm{r_e}^2
+ \left[2\eta\epsilon-f_0(1+\norm k^2)\epsilon^2\right]>0
+\end{equation}
+for sufficiently small positive $\epsilon$. For the other winner take
+$h=h_{f_0}$ and $k=-\epsilon r_v$, using $\norm{T_k}\le f_0$.
+The same argument applies. This proves strict separation even before
+finding an unrestricted maximizer. If $QCP=0$, both linear terms
+vanish, so \eqref{eq:threshold} is negative for every $f>1$.
+The signal plane realizes equality at one.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=4.45cm,y=1.49cm,font=\footnotesize\sffamily]
+ \draw[grid] (0,1)--(2,1);
+ \draw[muted,->] (-.04,0)--(2.12,0);
+ \draw[muted,->] (0,-.03)--(0,1.28);
+ \fill[accent!10] (0,0) plot[domain=0:2,samples=81] (\x,{2*\x-\x*\x})--cycle;
+ \draw[accent,very thick] plot[domain=0:2,samples=81] (\x,{2*\x-\x*\x});
+ \draw[muted,densely dashed] (1,0)--(1,1);
+ \fill[accent] (1,1) circle (1.6pt);
+ \foreach \v in {0,1,2}{\node[below,muted] at (\v,0){$\v$};}
+ \node[left,muted] at (0,1) {$1$};
+ \node[above,accent] at (1,1.05) {Guaranteed gain in threshold};
+ \node[below,ink] at (2.14,0) {$x$};
+\end{tikzpicture}
+\caption{A direction that improves the retained solution. In
+\eqref{eq:witness} set $x=f_0(1+\norm k^2)\epsilon/\eta$.
+Dividing the lower bound by
+$\eta^2\norm{r_e}^2/[f_0(1+\norm k^2)]$ gives $2x-x^2$.
+Any interior point guarantees improvement. The peak maximizes
+this lower bound. The actual score can peak elsewhere.}
+\label{fig:direction}
+\end{figure}
+
+\subsection{Why a maximizing sequence cannot escape}
+
+\begin{lemma}\label{th:penalty}
+For $f\ge1$ the penalty $p_f$ is increasing in the positive semidefinite
+order on two-by-two positive matrices.
+\end{lemma}
+\begin{proof}
+The derivative for the real trace pairing is
+\begin{equation}\label{eq:N}
+ N_f(M)=
+ \begin{pmatrix}
+ fK-\ell/s & -(f-1/s)w\\
+ -(f-1/s)\bar w & fH-\ell/s
+ \end{pmatrix}.
+\end{equation}
+Indeed $\partial_H\ell=\partial_K\ell=-\ell/s$ at fixed $Z$ and
+$\partial_Z\ell=1/s$. The diagonal entries are nonnegative.
+Using $Z=\ell R$ and $R-\ell=s$ gives
+\[
+ \det N_f=f^2\det M+\ell\,[f(s+2)-1]/s\ge0.
+\]
+Thus $N_f$ is positive semidefinite. Integrating the derivative along
+a segment with positive increment proves the assertion, including at
+singular endpoints.
+\end{proof}
+
+\clearpage
+\begin{proof}[Completion of the proof of Theorem~\ref{th:main}]
+For the rest of the proof and the optimization below assume $QCP\ne0$.
+Let $\Psi(f)=\sup_X\Phi_f(X)$ on all pairs of complementary columns,
+with Hilbert--Schmidt norm. Set $R_0=[\eta r_e,-\eta r_v]$. By
+\eqref{eq:threshold},
+\[
+ \Phi_f(X)\le1-f+2\norm{R_0}_{\HS}\norm X_{\HS}
+                  -(f-1)\norm X_{\HS}^2 .
+\]
+Every maximizing sequence has a weakly converging subsequence.
+Passing to a further subsequence, the two-by-two Gram matrices converge
+to $M'\ge X^*X$ for the weak limit $X$. This follows by weak lower
+semicontinuity of the norm of every column combination.
+Lemma~\ref{th:penalty} gives
+$p_f(M')\ge p_f(X^*X)$. The negative quadratic terms are weakly upper
+semicontinuous by taking bounded positive square roots, and the linear
+terms are weakly continuous. Thus $\Psi(f)$ is attained. Any positive
+loss of squared norm would decrease the limiting objective by at least
+$(f-1)\tr(M'-X^*X)$, contradicting maximality.
+
+On compact subintervals of $f>1$, the same bound gives a common ball
+containing all maximizers. The affine slopes in \eqref{eq:threshold}
+are $-L_0\le-1$ and bounded in magnitude on that ball. Thus $\Psi$ is
+continuous, locally Lipschitz and strictly decreasing. It is positive
+at $f_0$ by \eqref{eq:witness}, and at most
+$1-f+m_h(f)+m_k(f)$ for large $f$. Its unique zero $f_*$ yields
+\begin{equation}\label{eq:root}
+ \VV=\eta d f_*,\qquad \max_X\Phi_{f_*}(X)=0 .
+\end{equation}
+Equation~\eqref{eq:threshold} bounds every graph. The excluded singular
+planes and the other label orientation were covered by
+Lemma~\ref{th:decoder}. This proves attainment and the theorem.
+\end{proof}
+
+\section{From the optimum to a pair of waveforms}\label{sec:solve}
+
+For a positive semidefinite Hermitian matrix $N$ put
+\[
+ \mathcal T_f X=[T_h h,T_k k],\qquad
+ \LL_{f,N} X=\mathcal T_f X+XN .
+\]
+These are bounded self-adjoint operators on the two-column Hilbert
+space with trace inner product. The real derivative of $\Phi_f$ has
+gradient $2(R_0-\LL_{f,N_f(M)}X)$. At the optimum the graph satisfies
+\begin{equation}\label{eq:stationary}
+ X=\LL_{f_*,N}^{-1}R_0,\qquad N=N_{f_*}(X^*X),\qquad
+ \Phi_{f_*}(X)=0 .
+\end{equation}
+The inverse norm is at most $1/(f_*-1)$. Conversely the zero condition
+at the global root certifies optimality. Stationarity alone would leave
+other possibilities.
+
+For a solution, diagonalize the compression using \eqref{eq:raw}.
+Explicitly take the vectors
+\begin{equation}\label{eq:vectors}
+ \binom{1}{-t\bar w/(1+t(1+K))},\qquad
+ \binom{-uw/(1+u(1+H))}{1}.
+\end{equation}
+They solve the generalized eigenproblem for $\mathrm{diag}(1,-1)$
+against $G$. Normalize each in the $G$ metric and multiply by $Y$.
+Conjugate reflection and label interchange give the other orientation.
+
+\clearpage
+\subsection{A convergent comparison over four real parameters}
+
+At fixed $1<f\le2$ put $\gamma=f-1$ and $X_N=\LL_{f,N}^{-1}R_0$.
+The following reduction holds even when $f$ is away from the root.
+\begin{proposition}\label{th:net}
+\begin{equation}\label{eq:net}
+ \Psi(f)=\max_{N\ge0,\ \tr N\le f/\gamma^2}\Phi_f(X_N).
+\end{equation}
+A finite net and a controlled approximation of the resolvent give
+converging upper and lower bounds on the optimum whenever the
+signal moments of the midpoint can be computed with error control.
+\end{proposition}
+\begin{proof}
+Every fixed-threshold maximizer satisfies the gradient equation.
+Since $\norm{R_0}_{\HS}\le1$, $\norm{X_N}_{\HS}\le1/\gamma$.
+By \eqref{eq:N} the matrix required at the maximum satisfies
+$\tr N\le f\tr M\le f/\gamma^2$. Each trial on the right of
+\eqref{eq:net} is a valid graph, proving equality.
+
+Write $N=Z_0^2$ with Hermitian $Z_0$. Grid the two real diagonals and
+the real and imaginary parts of its upper off-diagonal in
+$[-2/\gamma,2/\gamma]$ to maximum entry-coordinate error $\epsilon$.
+This covers a square root of every required matrix. Extra trials still
+give feasible values. The Hilbert--Schmidt norms of $Z_0$ and its
+increment are bounded by $2\sqrt6/\gamma$ and $\sqrt6\epsilon$,
+respectively, for points in the box. Thus the matrix error in $N$
+is at most $24\epsilon/\gamma$. The resolvent identity gives a column
+error at most $24\epsilon/\gamma^3$. On the column ball of radius
+$1/\gamma$, the gradient norm of $\Phi_f$ is at most
+\[
+ L_f=2(1+f/\gamma+f/\gamma^3)
+\]
+by \eqref{eq:N}. If the computed grid maximum is $m$ to error
+$b$, then $m-b\le\Psi(f)\le m+b+24L_f\epsilon/\gamma^3$.
+
+For example, take $\Lambda=f+\norm{Z_0}_{\HS}^2$. The spectrum of
+$\LL_{f,N}$ lies in $[\gamma,\Lambda]$, whence
+\[
+ \left\|X_N-\frac1\Lambda\sum_{j=0}^{m_0-1}
+   (\id-\LL_{f,N}/\Lambda)^j R_0\right\|_{\HS}
+ \le\gamma^{-1}(1-\gamma/\Lambda)^{m_0}.
+\]
+The partial sums also lie in the column ball. After expanding
+$Q=\id-P$, their evaluations use only finite products of the
+two-by-two moments $[e,v]^*C^j[e,v]$. The gradient estimate controls
+the series tail. Finally $1\le f_*\le2$ by \eqref{eq:max}. Bisect this
+bracket, evaluating $\Psi$ at its midpoint. If the sign is undecided,
+refine to interval width at most a quarter of the bracket width.
+The slope bound $|f-f_*|\le|\Psi(f)|$ then gives a narrower bracket
+even at exact equality. This algorithm need not be efficient.
+\end{proof}
+
+\noindent\textbf{Why the reduction matters.}
+The aperture sea has continuous spectrum. Successive finite-rank
+approximations need not converge to it in operator norm. Here every
+grid point specifies two full-space vectors by inversion of a
+strictly positive operator. The finite matrix parameter describes the
+penalty derivative, while the resolvent retains the response of the
+entire complement. The next theorem uses this distinction to separate
+search from verification.
+
+\clearpage
+\section{Certifying one trial against all other planes}\label{sec:bound}
+
+We can avoid an expensive grid if a trial passes a curvature test.
+Consider a graph $X$ with $f=F(X)>1$, and set
+\[
+ E=R_0-\LL_{f,N_f(M)}X,\qquad
+ b_*=\frac{|w|}{s}+f\sqrt{\det M},\qquad
+ J_0=\begin{pmatrix}
+ f-\eta-\ell/s & -b_*\\ -b_* & f-1-\ell/s
+ \end{pmatrix}.
+\]
+\begin{theorem}\label{th:certificate}
+If $J_0\ge\mu\id$ with $\mu>0$, then
+\begin{equation}\label{eq:certificate}
+ f\le f_*\le f+\norm E_{\HS}^2/\mu,\qquad
+ \norm{X_*-X}_{\HS}\le2\norm E_{\HS}/\mu
+\end{equation}
+for every maximizing graph $X_*$ of the $t-j$ branch. In particular
+a stationary graph passing this test is the unique maximizer of this
+branch.
+\end{theorem}
+\begin{proof}
+The correction $\ell$ is convex in $M$. Indeed with $z=(2\Rea w,
+2\operatorname{Im}w)$,
+\[
+ s=\sqrt{a_0^2-|z|^2}
+   =\inf_{b\in\RR^2}\{a_0\sqrt{1+|b|^2}-z\cdot b\},
+\]
+attained at $b=z/s$, is concave. The tangent of $\ell$ has diagonal
+$-\ell/s$ and upper off-diagonal $w/s$. For $U=[p,q]$ the Gram
+increment is $X^*U+U^*X+U^*U$. The contribution of the last term to
+the tangent is at least
+\[
+ -(\ell/s)(\norm p^2+\norm q^2)-2|w|\norm p\norm q/s .
+\]
+For the determinant use $\norm{h\wedge k}^2=\det M$. Expand the
+squared norm of $h\wedge k+p\wedge k+h\wedge q+p\wedge q$. After
+subtracting the constant and linear terms the remainder is a
+nonnegative squared norm plus $2\Rea\ip{h\wedge k}{p\wedge q}$,
+bounded below by $-2\sqrt{\det M}\norm p\norm q$. The terms
+$T_h,T_k$ dominate $(f-\eta)\id,(f-1)\id$ respectively.
+Collecting terms and using $\Phi_f(X)=0$ gives the global inequality
+\begin{equation}\label{eq:majorize}
+ \Phi_f(X+U)\le 2\Rea\tr(E^*U)-\mu\norm U_{\HS}^2 .
+\end{equation}
+Maximizing the right side and applying the slope estimate proves the
+value bound. At $X_*$ the left side is nonnegative, proving the radius.
+\end{proof}
+
+For a feasible trial $X=\LL_{a,N_0}^{-1}R_0$ the residual simplifies to
+\begin{equation}\label{eq:residual}
+ E=X\big[(a-f)\id+N_0-N_f(M)\big].
+\end{equation}
+Its norm is bounded by $\sqrt{\tr M}$ times the Frobenius norm of the
+bracket. No spectral complement is discarded. This test concerns
+a signed occupation contrast. The fidelity certificates for a closest
+Slater determinant \cite[Theorems~5 and 7]{Paul} optimize a different
+functional, even when the input is mixed. In particular, a success
+probability numerically above their $2/3$ fidelity threshold gives
+no test of optimality here. Inequality~\eqref{eq:majorize} is the
+required comparison.
+
+\clearpage
+\section{The electron pair and the background}\label{sec:electron}
+
+\subsection{Two indistinguishable marginals}
+
+Use a spin-resolved chiral channel with linear dispersion and an ideal
+zero-temperature Fermi edge at frequency zero. For the Fourier convention
+$\widehat f(\nu)=\int f(t)\exp(2\pi\iu\nu t)\,\dd t$ let $I=(-T/2,T/2)$.
+With $q=\nu T-21/20$ set
+\begin{equation}\label{eq:input}
+ A_j(q)=\id_{[-1,1]}(q)\cos(\pi jq/2),\quad
+ \widehat f_\pm(\nu)=\sqrt{T/2}\,[A_1(q)\pm\iu A_3(q)].
+\end{equation}
+Product-to-sum integration gives two real orthonormal envelopes. The
+orbitals are orthogonal on the line, supported strictly above the edge,
+and have identical frequency densities. Their time densities agree
+since the demodulated inverse transforms of $A_j$ are real and even.
+This is an instance of the Pauli-pair problem \cite{Pauli}. The
+conclusion about 50\% success in Table~\ref{tab:comparison} follows
+by conditioning on the chosen marginal at every draw. It does not
+apply to coherent time-dependent filters.
+
+Write $h_{\rm P}$ for Planck's constant. On the full orbital space
+$L^2(\RR,\dd q)$ use the self-adjoint propagation-time operator
+$T\partial_q/(2\pi\iu)$ on $H^1(\RR)$ and energy multiplication
+$(h_{\rm P}/T)(q+21/20)$ on $\{\psi:q\psi\in L^2\}$.
+These are the Fourier realization of time multiplication and the
+maximal real multiplier. Both profiles vanish at the band edges, so their
+zero extensions belong to both domains. The means are $0$ and
+$21h_{\rm P}/(20T)$. The real inner product of centered images gives
+\begin{equation}\label{eq:cov}
+ \Cov_\pm(t,E)=\pm\frac{h_{\rm P}}{4\pi}
+ \int_{-1}^1 q(A_1 A_3'-A_3 A_1')\,\dd q
+ =\mp\frac{3h_{\rm P}}{8\pi}.
+\end{equation}
+The bracket equals $-(\pi/2)\sin(2\pi q)-\pi\sin(\pi q)$ in the
+interior, so the integral is $1/2-2$. The positive preparation label
+has \emph{negative} covariance. No time operator on a semibounded
+energy space is assumed.
+
+\subsection{Restricting a filled line}
+
+Let $J_I$ extend an aperture function by zero. With $\F$ the line
+Fourier transform, set
+\begin{equation}\label{eq:sea}
+ A=J_I^*\F^*\id_{\nu<0}\F J_I,\quad u_\pm=J_I^* f_\pm,\qquad
+ K_\pm=A+\proj{u_\pm}.
+\end{equation}
+Here $\proj{u_\pm}$ is an unnormalized outer product. Each covariance
+is the compression of a projection because the added orbital is
+orthogonal to the filled sea. In particular the sea is present in
+the observed counts. For $y=2t/T$, use measure $\dd y/2$. The
+dimensionless restricted profiles are
+\[
+ b_j(y)=\int_{-1}^1 A_j(q)\ee^{-\iu\pi y(q+21/20)}\dd q,\qquad
+ u_\pm=(b_1\pm\iu b_3)/\sqrt2 .
+\]
+The physical time-domain waveform is recovered with a factor
+$T^{-1/2}$. A change of $T$ in this scaled family also changes the
+incoming energy scale.
+
+\clearpage
+\subsection{Signal lines and the invariant data}\label{sec:cyclic}
+
+The two profiles are independent after restriction. A linear
+combination vanishing on the aperture would vanish on the line by
+analyticity of the compact-band inverse transform. Orthogonalize as
+$b_1=r_1\alpha$ and $b_3=t_1\alpha+r_3\zeta$ with $r_1,r_3>0$.
+Conjugate reflection $\refp g(t)=\overline{g(-t)}$ fixes both profiles
+and $A$, since it conjugates the Fourier transform at the same
+frequency. Thus $t_1$ is real. Expansion of \eqref{eq:sea} gives
+\begin{equation}\label{eq:signal}
+ d=r_1r_3,\qquad e=(\alpha+\iu\zeta)/\sqrt2,\quad
+ v=(\alpha-\iu\zeta)/\sqrt2,\qquad C=A+\tfrac12\sum_{j=1,3}\proj{b_j}.
+\end{equation}
+The involution exchanges $e,v$ and fixes $C$. Hence $B=QAQ|_{S^\perp}$
+and $r_e=QAe$, $r_v=QAv$. By the continuous spectral representation
+in Appendix~\ref{app:spectrum}, $A$ has no eigenvectors. Compare the
+finite Hilbert transform in \cite[Theorem~1.1(b)]{Curbera}. A nonzero
+finite-dimensional invariant subspace would give an eigenvector.
+Consequently $QAP\ne0$ and Theorem~\ref{th:main} applies.
+
+\begin{proposition}\label{th:inv}
+For this symmetric model, the strength $d$, transmission $\eta$ and
+matrix spectral measure of the sea on the ordered signal lines
+\begin{equation}\label{eq:measure}
+ \Sigma(F)=[e,v]^*\id_F(A)[e,v],\qquad F\subset[0,1]\ \text{Borel},
+\end{equation}
+suffice to determine $\VV$ and $\Vkeep$. A simultaneous change of
+coordinates on the field, or a rephasing of the lines, preserves the
+answer.
+\end{proposition}
+\begin{proof}
+The measure and its cyclic representation are standard
+\cite[Sec.~2.2.1]{Liaw}. Put $J=[e,v]$. The norm of each polynomial
+combination $\sum_j A^jJ c_j$ is determined by the moments
+$\int\lambda^{j+k}\dd\Sigma(\lambda)$. Equality of the measures
+therefore gives an intertwining isometry, onto after closure of these
+spans. The closed span reduces $A$ and contains both driving vectors.
+The quadratic operators on the complement of $S$ preserve the
+intersection with this span. By \eqref{eq:stationary} and invertibility
+every maximizing graph lies in it, as do the two constrained solutions.
+The midpoint signal term cancels from \eqref{eq:raw}. Spectator
+subspaces outside the cyclic span are consequently irrelevant.
+Changing phase conjugates the matrix description by a diagonal unitary
+and leaves the feasible planes and scores unchanged.
+\end{proof}
+
+With $M_j=\int\lambda^j\dd\Sigma$, the matrix $M_2-M_1^2=J^*AQAJ$
+is the Gram matrix of the cross couplings. This explains the first
+variation. The full resolvent then weights the spectrum in choosing
+the best pair. For the vacuum control $A=0$ the gain vanishes.
+The proposition asserts sufficiency for these scores, without claiming
+minimality or universality for unrelated inference tasks.
+
+\clearpage
+\section{Two certified optima}\label{sec:values}
+
+At $\eta=4/5$, use Appendix~\ref{app:compute} to compute $X$ from
+$\LL_{a,N_0}X=R_0$. The following entries are exact decimal trial
+parameters. For the retained setting use $a=1.0904155444972205084$
+and $N_0=0$, and replace the first graph column by zero. For the
+free setting use
+\begin{equation}\label{eq:trial}
+ \begin{aligned}
+ a&=1.1159803384326351418,\qquad
+ N_0=\begin{pmatrix}n&z_0\\\bar z_0&m\end{pmatrix},\\
+ n&=0.2507723971306807285,\qquad m=0.0428920904025266083,\\
+ z_0&=-0.0534703497362226624-0.0106206059459595701\,\iu .
+ \end{aligned}
+\end{equation}
+Both choices yield legitimate gates by \eqref{eq:vectors}. For the
+retained problem the optimized $h$-only threshold at $1.07$ is below
+$-0.02569$, whereas the $k$-only trial scores above $1.09$ in
+normalized units. The latter wins. For each single-column branch the
+optimizer $x_a$ of its threshold has value
+$(1+\norm{x_a}^2)(F_i-a)$. The positive part of this quantity added
+to $a$ is an upper bound on that branch's root by the slope bound.
+Taking the better of the two branches gives the retained bounds below.
+
+For the free trial, $\norm E_{\HS}<7.36\,10^{-14}$ and
+$\lambda_{\min}(J_0)>0.07992$. The upper correction in
+\eqref{eq:certificate} is below $6.8\,10^{-26}$ in normalized score.
+The enclosures include rounding and the tails of the input profiles.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Quantity & Lower bound & Upper bound\\
+\midrule
+$\Vkeep$ & 0.3297377233610763468 & 0.3297377233610763469\\
+$\VV$ & 0.3374684247372617998 & 0.3374684247372617999\\
+Retained success & 0.6648688616805381734 & 0.6648688616805381735\\
+Free success & 0.6687342123686308999 & 0.6687342123686309000\\
+Success gain & 0.0038653506880927265 & 0.0038653506880927266\\
+\bottomrule
+\end{tabular}
+\caption{Global model bounds. The precision describes the mathematical
+calculation. It is unrelated to experimental uncertainty.}
+\label{tab:bounds}
+\end{table}
+
+\begin{corollary}\label{th:unique}
+For the stated pair and transmission there is exactly one maximizing
+plane for each signed branch above one.
+\end{corollary}
+\begin{proof}
+By \eqref{eq:certificate} every maximizing graph of $t-j$ lies within
+$r$ of the free trial in Hilbert--Schmidt norm, where $r$ is the
+unrounded upper bound on $2\norm E_{\HS}/\mu$ and $r<1.8410\,10^{-12}$.
+The change of each Gram entry and of $|w|$ is bounded by
+$(2\sqrt{\tr M}+r)r$. Inflating $H,K,|w|$ by that bound and using
+the enclosed $f_*$ gives $\lambda_{\min}(J_0)>0.07992$ throughout
+the resulting box by Appendix~\ref{app:compute}. At the exact optimizer
+$E=0$, and \eqref{eq:majorize} excludes every other graph.
+Conjugation handles $u+j$. The planes differ since equality of both
+branches above one would imply $t+u>2$. Section~\ref{sec:decoder}
+establishes the remaining basis freedom.
+\end{proof}
+
+\clearpage
+\section{An electronic test}\label{sec:test}
+
+\subsection{Which waveforms should be captured?}
+
+Figure~\ref{fig:gates} shows the eigenmodes constructed from
+\eqref{eq:trial}. The coupler coherently projects the field onto a waveform.
+Each counter measures the occupation of its output mode.
+Keeping only the waveform intensity in time would discard the
+relative phases that implement the receiver. The two output charges
+may be read after the aperture closes.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=13cm,y=0.93cm,font=\footnotesize\sffamily]
+ \foreach \h/\lab in {0/1,-4.6/2}{
+  \begin{scope}[shift={(0,\h)}]
+   \foreach \y in {-1,0,1}{
+     \draw[grid,thin] (-.5,\y)--(.5,\y);
+     \node[left,muted] at (-.5,\y) {$\y$};}
+   \foreach \x in {-.5,-.25,0,.25,.5}{
+     \draw[grid,thin] (\x,-1.58)--(\x,1.58);}
+   \node[anchor=west,ink] at (-.50,1.92) {\bfseries Mode \lab};
+  \end{scope}}
+ \draw[accent,line width=1.1pt] (.13,1.92)--(.18,1.92);
+ \node[anchor=west,ink] at (.18,1.92) {Real};
+ \draw[warm,dashed,line width=1.1pt] (.285,1.92)--(.335,1.92);
+ \node[anchor=west,ink] at (.335,1.92) {Imaginary};
+ \draw[accent,line width=1.0pt] plot coordinates {
+(-0.495,-0.77176) (-0.490,-0.68182) (-0.485,-0.64727) (-0.480,-0.63557) (-0.475,-0.63596) (-0.470,-0.64347) (-0.465,-0.65535) (-0.460,-0.66992) (-0.455,-0.68605) (-0.450,-0.70294) (-0.445,-0.72001) (-0.440,-0.73681) (-0.435,-0.75297) (-0.430,-0.76823) (-0.425,-0.78234) (-0.420,-0.79512) (-0.415,-0.80641) (-0.410,-0.81608) (-0.405,-0.82401) (-0.400,-0.83011) (-0.395,-0.83431) (-0.390,-0.83655) (-0.385,-0.83677) (-0.380,-0.83495) (-0.375,-0.83105) (-0.370,-0.82506) (-0.365,-0.81698) (-0.360,-0.80679) (-0.355,-0.79453) (-0.350,-0.78020) (-0.345,-0.76383) (-0.340,-0.74545) (-0.335,-0.72510) (-0.330,-0.70284) (-0.325,-0.67870) (-0.320,-0.65276) (-0.315,-0.62507) (-0.310,-0.59570) (-0.305,-0.56473) (-0.300,-0.53224) (-0.295,-0.49830) (-0.290,-0.46300) (-0.285,-0.42644) (-0.280,-0.38870) (-0.275,-0.34989) (-0.270,-0.31010) (-0.265,-0.26943) (-0.260,-0.22799) (-0.255,-0.18588) (-0.250,-0.14321) (-0.245,-0.10009) (-0.240,-0.05661) (-0.235,-0.01290) (-0.230,0.03094) (-0.225,0.07480) (-0.220,0.11858) (-0.215,0.16217) (-0.210,0.20545) (-0.205,0.24834) (-0.200,0.29072) (-0.195,0.33251) (-0.190,0.37359) (-0.185,0.41387) (-0.180,0.45327) (-0.175,0.49170) (-0.170,0.52906) (-0.165,0.56528) (-0.160,0.60028) (-0.155,0.63399) (-0.150,0.66633) (-0.145,0.69725) (-0.140,0.72668) (-0.135,0.75456) (-0.130,0.78085) (-0.125,0.80549) (-0.120,0.82846) (-0.115,0.84970) (-0.110,0.86920) (-0.105,0.88692) (-0.100,0.90285) (-0.095,0.91697) (-0.090,0.92927) (-0.085,0.93974) (-0.080,0.94840) (-0.075,0.95523) (-0.070,0.96026) (-0.065,0.96350) (-0.060,0.96498) (-0.055,0.96471) (-0.050,0.96273) (-0.045,0.95907) (-0.040,0.95377) (-0.035,0.94687) (-0.030,0.93843) (-0.025,0.92850) (-0.020,0.91712) (-0.015,0.90436) (-0.010,0.89027) (-0.005,0.87493) (0.000,0.85841) (0.005,0.84076) (0.010,0.82206) (0.015,0.80239) (0.020,0.78182) (0.025,0.76043) (0.030,0.73829) (0.035,0.71549) (0.040,0.69211) (0.045,0.66822) (0.050,0.64391) (0.055,0.61925) (0.060,0.59432) (0.065,0.56921) (0.070,0.54399) (0.075,0.51874) (0.080,0.49353) (0.085,0.46844) (0.090,0.44354) (0.095,0.41889) (0.100,0.39456) (0.105,0.37063) (0.110,0.34714) (0.115,0.32416) (0.120,0.30175) (0.125,0.27995) (0.130,0.25882) (0.135,0.23839) (0.140,0.21872) (0.145,0.19983) (0.150,0.18176) (0.155,0.16455) (0.160,0.14821) (0.165,0.13277) (0.170,0.11825) (0.175,0.10465) (0.180,0.09199) (0.185,0.08028) (0.190,0.06951) (0.195,0.05967) (0.200,0.05077) (0.205,0.04279) (0.210,0.03571) (0.215,0.02952) (0.220,0.02419) (0.225,0.01970) (0.230,0.01601) (0.235,0.01310) (0.240,0.01092) (0.245,0.00944) (0.250,0.00862) (0.255,0.00841) (0.260,0.00876) (0.265,0.00963) (0.270,0.01096) (0.275,0.01271) (0.280,0.01481) (0.285,0.01721) (0.290,0.01986) (0.295,0.02270) (0.300,0.02567) (0.305,0.02872) (0.310,0.03178) (0.315,0.03480) (0.320,0.03773) (0.325,0.04051) (0.330,0.04309) (0.335,0.04541) (0.340,0.04743) (0.345,0.04910) (0.350,0.05037) (0.355,0.05120) (0.360,0.05156) (0.365,0.05140) (0.370,0.05071) (0.375,0.04946) (0.380,0.04762) (0.385,0.04519) (0.390,0.04216) (0.395,0.03853) (0.400,0.03432) (0.405,0.02953) (0.410,0.02421) (0.415,0.01841) (0.420,0.01218) (0.425,0.00560) (0.430,-0.00121) (0.435,-0.00812) (0.440,-0.01496) (0.445,-0.02150) (0.450,-0.02744) (0.455,-0.03240) (0.460,-0.03585) (0.465,-0.03703) (0.470,-0.03487) (0.475,-0.02769) (0.480,-0.01269) (0.485,0.01531) (0.490,0.06788) (0.495,0.18131)
+ };
+ \draw[warm,dashed,line width=1.0pt] plot coordinates {
+(-0.495,-1.33799) (-0.490,-1.35958) (-0.485,-1.34980) (-0.480,-1.32845) (-0.475,-1.30092) (-0.470,-1.26936) (-0.465,-1.23482) (-0.460,-1.19791) (-0.455,-1.15901) (-0.450,-1.11837) (-0.445,-1.07620) (-0.440,-1.03266) (-0.435,-0.98790) (-0.430,-0.94204) (-0.425,-0.89522) (-0.420,-0.84754) (-0.415,-0.79914) (-0.410,-0.75012) (-0.405,-0.70060) (-0.400,-0.65069) (-0.395,-0.60051) (-0.390,-0.55018) (-0.385,-0.49982) (-0.380,-0.44953) (-0.375,-0.39943) (-0.370,-0.34963) (-0.365,-0.30026) (-0.360,-0.25142) (-0.355,-0.20322) (-0.350,-0.15577) (-0.345,-0.10918) (-0.340,-0.06355) (-0.335,-0.01899) (-0.330,0.02441) (-0.325,0.06655) (-0.320,0.10734) (-0.315,0.14668) (-0.310,0.18450) (-0.305,0.22072) (-0.300,0.25525) (-0.295,0.28803) (-0.290,0.31899) (-0.285,0.34807) (-0.280,0.37520) (-0.275,0.40035) (-0.270,0.42345) (-0.265,0.44448) (-0.260,0.46339) (-0.255,0.48015) (-0.250,0.49475) (-0.245,0.50716) (-0.240,0.51737) (-0.235,0.52537) (-0.230,0.53117) (-0.225,0.53476) (-0.220,0.53616) (-0.215,0.53538) (-0.210,0.53245) (-0.205,0.52738) (-0.200,0.52022) (-0.195,0.51100) (-0.190,0.49976) (-0.185,0.48655) (-0.180,0.47143) (-0.175,0.45444) (-0.170,0.43565) (-0.165,0.41512) (-0.160,0.39293) (-0.155,0.36915) (-0.150,0.34385) (-0.145,0.31710) (-0.140,0.28901) (-0.135,0.25964) (-0.130,0.22909) (-0.125,0.19745) (-0.120,0.16480) (-0.115,0.13125) (-0.110,0.09688) (-0.105,0.06179) (-0.100,0.02608) (-0.095,-0.01016) (-0.090,-0.04683) (-0.085,-0.08383) (-0.080,-0.12107) (-0.075,-0.15845) (-0.070,-0.19588) (-0.065,-0.23327) (-0.060,-0.27052) (-0.055,-0.30754) (-0.050,-0.34425) (-0.045,-0.38056) (-0.040,-0.41640) (-0.035,-0.45167) (-0.030,-0.48631) (-0.025,-0.52023) (-0.020,-0.55338) (-0.015,-0.58568) (-0.010,-0.61707) (-0.005,-0.64749) (0.000,-0.67690) (0.005,-0.70523) (0.010,-0.73244) (0.015,-0.75849) (0.020,-0.78335) (0.025,-0.80697) (0.030,-0.82934) (0.035,-0.85043) (0.040,-0.87022) (0.045,-0.88870) (0.050,-0.90586) (0.055,-0.92169) (0.060,-0.93620) (0.065,-0.94939) (0.070,-0.96127) (0.075,-0.97185) (0.080,-0.98115) (0.085,-0.98919) (0.090,-0.99601) (0.095,-1.00162) (0.100,-1.00607) (0.105,-1.00939) (0.110,-1.01163) (0.115,-1.01283) (0.120,-1.01303) (0.125,-1.01229) (0.130,-1.01066) (0.135,-1.00820) (0.140,-1.00496) (0.145,-1.00101) (0.150,-0.99641) (0.155,-0.99121) (0.160,-0.98549) (0.165,-0.97932) (0.170,-0.97275) (0.175,-0.96585) (0.180,-0.95870) (0.185,-0.95135) (0.190,-0.94389) (0.195,-0.93636) (0.200,-0.92885) (0.205,-0.92141) (0.210,-0.91411) (0.215,-0.90702) (0.220,-0.90018) (0.225,-0.89367) (0.230,-0.88754) (0.235,-0.88184) (0.240,-0.87663) (0.245,-0.87195) (0.250,-0.86786) (0.255,-0.86439) (0.260,-0.86159) (0.265,-0.85950) (0.270,-0.85815) (0.275,-0.85757) (0.280,-0.85780) (0.285,-0.85884) (0.290,-0.86073) (0.295,-0.86347) (0.300,-0.86709) (0.305,-0.87160) (0.310,-0.87698) (0.315,-0.88326) (0.320,-0.89042) (0.325,-0.89847) (0.330,-0.90738) (0.335,-0.91715) (0.340,-0.92776) (0.345,-0.93919) (0.350,-0.95142) (0.355,-0.96442) (0.360,-0.97816) (0.365,-0.99261) (0.370,-1.00773) (0.375,-1.02350) (0.380,-1.03987) (0.385,-1.05680) (0.390,-1.07425) (0.395,-1.09217) (0.400,-1.11053) (0.405,-1.12928) (0.410,-1.14838) (0.415,-1.16778) (0.420,-1.18745) (0.425,-1.20734) (0.430,-1.22742) (0.435,-1.24765) (0.440,-1.26800) (0.445,-1.28846) (0.450,-1.30900) (0.455,-1.32962) (0.460,-1.35030) (0.465,-1.37106) (0.470,-1.39189) (0.475,-1.41280) (0.480,-1.43369) (0.485,-1.45426) (0.490,-1.47326) (0.495,-1.48415)
+ };
+ \begin{scope}[shift={(0,-4.6)}]
+ \draw[accent,line width=1.0pt] plot coordinates {
+(-0.495,-1.24284) (-0.490,-1.07646) (-0.485,-0.93545) (-0.480,-0.81142) (-0.475,-0.69942) (-0.470,-0.59665) (-0.465,-0.50141) (-0.460,-0.41262) (-0.455,-0.32957) (-0.450,-0.25175) (-0.445,-0.17881) (-0.440,-0.11048) (-0.435,-0.04659) (-0.430,0.01303) (-0.425,0.06849) (-0.420,0.11988) (-0.415,0.16730) (-0.410,0.21082) (-0.405,0.25051) (-0.400,0.28644) (-0.395,0.31868) (-0.390,0.34729) (-0.385,0.37236) (-0.380,0.39397) (-0.375,0.41219) (-0.370,0.42712) (-0.365,0.43886) (-0.360,0.44749) (-0.355,0.45314) (-0.350,0.45591) (-0.345,0.45593) (-0.340,0.45331) (-0.335,0.44818) (-0.330,0.44069) (-0.325,0.43098) (-0.320,0.41918) (-0.315,0.40544) (-0.310,0.38993) (-0.305,0.37279) (-0.300,0.35419) (-0.295,0.33429) (-0.290,0.31324) (-0.285,0.29123) (-0.280,0.26840) (-0.275,0.24493) (-0.270,0.22099) (-0.265,0.19674) (-0.260,0.17233) (-0.255,0.14795) (-0.250,0.12374) (-0.245,0.09986) (-0.240,0.07648) (-0.235,0.05372) (-0.230,0.03175) (-0.225,0.01070) (-0.220,-0.00929) (-0.215,-0.02810) (-0.210,-0.04560) (-0.205,-0.06167) (-0.200,-0.07620) (-0.195,-0.08910) (-0.190,-0.10027) (-0.185,-0.10963) (-0.180,-0.11708) (-0.175,-0.12258) (-0.170,-0.12605) (-0.165,-0.12745) (-0.160,-0.12673) (-0.155,-0.12387) (-0.150,-0.11883) (-0.145,-0.11161) (-0.140,-0.10220) (-0.135,-0.09061) (-0.130,-0.07685) (-0.125,-0.06096) (-0.120,-0.04295) (-0.115,-0.02288) (-0.110,-0.00081) (-0.105,0.02322) (-0.100,0.04912) (-0.095,0.07682) (-0.090,0.10623) (-0.085,0.13726) (-0.080,0.16980) (-0.075,0.20374) (-0.070,0.23897) (-0.065,0.27535) (-0.060,0.31278) (-0.055,0.35110) (-0.050,0.39017) (-0.045,0.42987) (-0.040,0.47002) (-0.035,0.51050) (-0.030,0.55113) (-0.025,0.59176) (-0.020,0.63224) (-0.015,0.67240) (-0.010,0.71208) (-0.005,0.75112) (0.000,0.78937) (0.005,0.82666) (0.010,0.86283) (0.015,0.89773) (0.020,0.93121) (0.025,0.96312) (0.030,0.99331) (0.035,1.02165) (0.040,1.04799) (0.045,1.07221) (0.050,1.09418) (0.055,1.11379) (0.060,1.13093) (0.065,1.14549) (0.070,1.15738) (0.075,1.16651) (0.080,1.17281) (0.085,1.17621) (0.090,1.17664) (0.095,1.17406) (0.100,1.16843) (0.105,1.15971) (0.110,1.14789) (0.115,1.13296) (0.120,1.11492) (0.125,1.09378) (0.130,1.06957) (0.135,1.04231) (0.140,1.01205) (0.145,0.97886) (0.150,0.94278) (0.155,0.90390) (0.160,0.86230) (0.165,0.81808) (0.170,0.77135) (0.175,0.72222) (0.180,0.67081) (0.185,0.61726) (0.190,0.56172) (0.195,0.50433) (0.200,0.44525) (0.205,0.38465) (0.210,0.32270) (0.215,0.25958) (0.220,0.19548) (0.225,0.13059) (0.230,0.06510) (0.235,-0.00077) (0.240,-0.06684) (0.245,-0.13289) (0.250,-0.19871) (0.255,-0.26409) (0.260,-0.32881) (0.265,-0.39265) (0.270,-0.45541) (0.275,-0.51687) (0.280,-0.57680) (0.285,-0.63501) (0.290,-0.69128) (0.295,-0.74540) (0.300,-0.79716) (0.305,-0.84637) (0.310,-0.89283) (0.315,-0.93635) (0.320,-0.97673) (0.325,-1.01381) (0.330,-1.04741) (0.335,-1.07736) (0.340,-1.10350) (0.345,-1.12567) (0.350,-1.14374) (0.355,-1.15756) (0.360,-1.16699) (0.365,-1.17193) (0.370,-1.17226) (0.375,-1.16786) (0.380,-1.15864) (0.385,-1.14450) (0.390,-1.12535) (0.395,-1.10112) (0.400,-1.07172) (0.405,-1.03707) (0.410,-0.99711) (0.415,-0.95174) (0.420,-0.90088) (0.425,-0.84444) (0.430,-0.78230) (0.435,-0.71431) (0.440,-0.64030) (0.445,-0.56003) (0.450,-0.47319) (0.455,-0.37932) (0.460,-0.27783) (0.465,-0.16782) (0.470,-0.04797) (0.475,0.08380) (0.480,0.23092) (0.485,0.39966) (0.490,0.60313) (0.495,0.87742)
+ };
+ \draw[warm,dashed,line width=1.0pt] plot coordinates {
+(-0.495,0.51575) (-0.490,0.77867) (-0.485,0.91857) (-0.480,1.00675) (-0.475,1.06551) (-0.470,1.10480) (-0.465,1.12996) (-0.460,1.14424) (-0.455,1.14977) (-0.450,1.14806) (-0.445,1.14026) (-0.440,1.12723) (-0.435,1.10969) (-0.430,1.08823) (-0.425,1.06337) (-0.420,1.03554) (-0.415,1.00515) (-0.410,0.97257) (-0.405,0.93813) (-0.400,0.90213) (-0.395,0.86487) (-0.390,0.82662) (-0.385,0.78764) (-0.380,0.74817) (-0.375,0.70845) (-0.370,0.66870) (-0.365,0.62912) (-0.360,0.58993) (-0.355,0.55130) (-0.350,0.51343) (-0.345,0.47647) (-0.340,0.44060) (-0.335,0.40596) (-0.330,0.37270) (-0.325,0.34094) (-0.320,0.31080) (-0.315,0.28241) (-0.310,0.25586) (-0.305,0.23123) (-0.300,0.20862) (-0.295,0.18808) (-0.290,0.16968) (-0.285,0.15347) (-0.280,0.13949) (-0.275,0.12776) (-0.270,0.11830) (-0.265,0.11111) (-0.260,0.10620) (-0.255,0.10355) (-0.250,0.10314) (-0.245,0.10493) (-0.240,0.10889) (-0.235,0.11495) (-0.230,0.12306) (-0.225,0.13315) (-0.220,0.14513) (-0.215,0.15894) (-0.210,0.17446) (-0.205,0.19160) (-0.200,0.21025) (-0.195,0.23030) (-0.190,0.25162) (-0.185,0.27410) (-0.180,0.29759) (-0.175,0.32197) (-0.170,0.34709) (-0.165,0.37282) (-0.160,0.39900) (-0.155,0.42549) (-0.150,0.45215) (-0.145,0.47881) (-0.140,0.50533) (-0.135,0.53156) (-0.130,0.55735) (-0.125,0.58255) (-0.120,0.60700) (-0.115,0.63058) (-0.110,0.65313) (-0.105,0.67451) (-0.100,0.69460) (-0.095,0.71325) (-0.090,0.73035) (-0.085,0.74578) (-0.080,0.75942) (-0.075,0.77116) (-0.070,0.78090) (-0.065,0.78855) (-0.060,0.79403) (-0.055,0.79725) (-0.050,0.79815) (-0.045,0.79667) (-0.040,0.79274) (-0.035,0.78634) (-0.030,0.77742) (-0.025,0.76597) (-0.020,0.75196) (-0.015,0.73539) (-0.010,0.71627) (-0.005,0.69461) (0.000,0.67043) (0.005,0.64378) (0.010,0.61469) (0.015,0.58321) (0.020,0.54942) (0.025,0.51338) (0.030,0.47518) (0.035,0.43490) (0.040,0.39265) (0.045,0.34853) (0.050,0.30266) (0.055,0.25517) (0.060,0.20618) (0.065,0.15584) (0.070,0.10428) (0.075,0.05166) (0.080,-0.00187) (0.085,-0.05614) (0.090,-0.11098) (0.095,-0.16624) (0.100,-0.22173) (0.105,-0.27727) (0.110,-0.33269) (0.115,-0.38781) (0.120,-0.44245) (0.125,-0.49642) (0.130,-0.54954) (0.135,-0.60163) (0.140,-0.65250) (0.145,-0.70199) (0.150,-0.74990) (0.155,-0.79608) (0.160,-0.84035) (0.165,-0.88254) (0.170,-0.92250) (0.175,-0.96007) (0.180,-0.99510) (0.185,-1.02746) (0.190,-1.05699) (0.195,-1.08358) (0.200,-1.10712) (0.205,-1.12747) (0.210,-1.14456) (0.215,-1.15827) (0.220,-1.16853) (0.225,-1.17527) (0.230,-1.17843) (0.235,-1.17794) (0.240,-1.17378) (0.245,-1.16591) (0.250,-1.15431) (0.255,-1.13899) (0.260,-1.11993) (0.265,-1.09717) (0.270,-1.07072) (0.275,-1.04064) (0.280,-1.00697) (0.285,-0.96978) (0.290,-0.92915) (0.295,-0.88516) (0.300,-0.83792) (0.305,-0.78753) (0.310,-0.73413) (0.315,-0.67784) (0.320,-0.61881) (0.325,-0.55719) (0.330,-0.49317) (0.335,-0.42690) (0.340,-0.35858) (0.345,-0.28840) (0.350,-0.21657) (0.355,-0.14331) (0.360,-0.06883) (0.365,0.00662) (0.370,0.08282) (0.375,0.15951) (0.380,0.23643) (0.385,0.31332) (0.390,0.38990) (0.395,0.46591) (0.400,0.54103) (0.405,0.61497) (0.410,0.68743) (0.415,0.75806) (0.420,0.82654) (0.425,0.89250) (0.430,0.95555) (0.435,1.01527) (0.440,1.07121) (0.445,1.12284) (0.450,1.16957) (0.455,1.21065) (0.460,1.24520) (0.465,1.27202) (0.470,1.28945) (0.475,1.29500) (0.480,1.28452) (0.485,1.25021) (0.490,1.17413) (0.495,0.99607)
+ };
+ \foreach \x in {-0.5,-0.25,0,0.25,0.5}{
+  \node[below,muted] at (\x,-1.58) {$\x$};}
+ \node[ink] at (0,-2.40) {Time relative to aperture centre, $t/T$};
+ \end{scope}
+\end{tikzpicture}
+\caption{Dimensionless amplitudes $\sqrt T\,g_i(t)$ of the free trial.
+The phases give positive overlaps with $e,v$, respectively.
+Direct inverse Fourier quadrature on 199 interior points illustrates
+the profiles. Lines join samples. Endpoint limits and a control
+bandwidth cannot be inferred from the plotted samples.}
+\label{fig:gates}
+\end{figure}
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{@{}lcrrrr@{}}
+\toprule
+Pair & Label & $11$ & $10$ & $01$ & $00$\\
+\midrule
+Retained & $+$ & 0.02811623 & 0.49224561 & 0.04478894 & 0.43484923\\
+Retained & $-$ & 0.05545756 & 0.16250788 & 0.24403210 & 0.53800245\\
+Free & $+$ & 0.04573438 & 0.53166811 & 0.03953346 & 0.38306404\\
+Free & $-$ & 0.09150774 & 0.19419969 & 0.24102554 & 0.47326704\\
+\bottomrule
+\end{tabular}
+\caption{Predicted unconditional probabilities for the two feasible
+settings. Guess the positive label only when the first level is
+occupied and the second empty. Success is
+$[1+p_+(10)-p_-(10)]/2$. Rounding may change row sums.}
+\label{tab:counts}
+\end{table}
+
+\noindent Using probabilities before table rounding, the first-bit contrast drops from $0.30239639$ to
+$0.29169506$ when both modes move. The gain comes from the coincidence
+correction $p_-(11)-p_+(11)$, which rises from $0.02734133$ to
+$0.04577336$. The sum of these two contributions is the contrast on
+word $10$. This is why the individually worse first counter can belong
+to the better pair.
+
+\clearpage
+\subsection{Passive realization and bandwidth}\label{sec:passive}
+
+Consider a lossless chiral input--output model with two empty storage
+levels, one input field and one output field. Related chiral transport
+and dot models are discussed in \cite{Stace,Liu}. For an incident
+amplitude $y_{\rm in}$, storage column $x$ and output $y_{\rm out}$ let
+\[
+ \dot x=Lx+B_d y_{\rm in},\quad
+ L=-B_d B_d^*/2-\iu H_d,\quad
+ y_{\rm out}=y_{\rm in}-B_d^*x,\qquad H_d=H_d^* .
+\]
+Here $B_d$ has units of inverse square root time and $H_d$ is in
+angular frequency units. With aperture endpoints $l,r$ and the
+physical profiles, put
+\begin{equation}\label{eq:passive}
+ R(t)=\sqrt{\eta}\binom{\overline{g_1(t)}}{\overline{g_2(t)}},\qquad
+ W(t)=\left(\id-\int_t^r R(s)R(s)^*\dd s\right)^{1/2}.
+\end{equation}
+Then $\sqrt{1-\eta}\,\id\le W\le\id$. Set $B_d=W^{-1}R$ and
+$L=-W^{-1}\dot W$. Differentiating $W^2$ gives
+$L+L^*=-B_dB_d^*$ and determines $H_d=\iu(L-L^*)/2$.
+Integration of $(Wx)'=R y_{\rm in}$ gives the output storage column
+$W(l)x(l)+\int_I R y_{\rm in}\dd t$. Norm balance follows from
+$(\norm x^2)'=|y_{\rm in}|^2-|y_{\rm out}|^2$. For bounded profiles
+the inverse equation can be integrated backwards using the final storage
+and the output field. This gives a one-particle unitary. Its fermionic
+action with empty initial storage yields the covariance and four
+positive measurement effects of Section~\ref{sec:model}, summing to
+identity.
+
+For a common essential upper bound $F_0$ on $|g_1|^2+|g_2|^2$ in
+the two settings one has $\norm{B_d}^2\le4F_0$ and
+$\norm{H_d}\le2F_0$ at $\eta=4/5$. Indeed the inverse to
+$Y\mapsto WY+YW$ sends $Z$ to
+$\int_0^\infty\exp(-uW)Z\exp(-uW)\dd u$, so
+$\norm{\dot W}\le\eta F_0/(2\sqrt{1-\eta})$ almost everywhere.
+Appendix~\ref{app:spectrum} proves boundedness and describes an
+endpoint phase that can wind arbitrarily rapidly.
+
+Use a smooth taper taking values in $[0,1]$, equal to one outside
+two endpoint strips of width $\epsilon T$ and zero near both ends.
+The taper costs at most $b_0=\sqrt{2\epsilon T F_0}$ in isometry norm.
+For $b_0<1$ all singular values change by at most $b_0$.
+Restoring the polar isometry costs at most another $b_0$.
+The covariance then changes by at most $4\eta b_0$ by telescoping
+the compression. This proves approximation as the control resources
+increase. Equal numbers of counters, aperture, clock and loss do not
+establish equal slew limits or control energy.
+
+For example, $T=100$ ps in \eqref{eq:input} means a band from
+$0.5$ to $20.5$ GHz above the edge in energy divided by $h_{\rm P}$.
+Neither the inverse of this width nor the final charge readout duration
+is a calibrated response time of the mode-selective coupler.
+The distinction matters experimentally. In a separate interferometer
+experiment \cite[Fig.~1]{Bart}, a 15.6 ps generator setting produced
+a measured electron pulse width of $35\pm2$ ps. This is evidence for
+calibrating the transfer from a drive to the electron envelope.
+The response required here remains to be determined.
+
+\clearpage
+\subsection{A rival explanation and a prospective test}
+
+An independent Bernoulli model with the same two marginals reproduces
+the gain. In the chosen basis the off-diagonal output entry $l_{12}$
+is common to the two preparations. Replacing the joint probabilities
+by products adds $|l_{12}|^2$ to $11,00$ and subtracts it from $10,01$
+for both labels. Every signed difference survives. A more selective
+check uses
+\[
+ p(11)-[p(11)+p(10)][p(11)+p(01)]=- |l_{12}|^2.
+\]
+The predicted values are $-0.00982084$ for the retained trial and
+$-0.00349949$ for the free trial, for either label. The independent
+model gives zero. Other correlated models can reproduce nonzero
+values. In particular electronic anticorrelation can also have a
+Coulomb origin in collision experiments \cite{Coulomb}.
+
+A validation run would randomize the two settings independently of
+the preparation and blind the decoder. Reset the storage, retain every
+outcome, calibrate charge confusion and determine sources-off
+occupations. Verify the incident coherences independently, including
+holes, timing drift and the spectral edge. Reversing the labels must
+reverse the differences. Removing the signal must give zero contrast.
+Finite temperature changes the admissible incident covariance through
+blocking. Adding an unchanged pure orbital to a thermal sea can
+violate the contraction condition.
+
+For quasifree outputs, a covariance error at most $b$ in operator
+norm changes the state by at most $5b$ in trace distance. Telescoping
+columns bounds each scalar determinant change by $2b$ and the
+one-particle block change in trace norm by $2b+4b$. Sum and halve.
+Outside this class, equal mixtures on $\{00,11\}$ and $\{10,01\}$
+have the same covariance $\id/2$ and disjoint word laws.
+A further charge error with probability $r_0$ costs at most $r_0$
+in success.
+
+For a primary test take $n=2{,}540{,}000$ independent shots in each
+setting-by-label cell. The probability that any cell's empirical
+success differs from its mean by more than $a=0.001$ is bounded by
+$8\exp(-2na^2)<0.05$. Indeed the log moment generating function of a
+centered Bernoulli random variable has second derivative at most $1/4$
+under exponential tilting. Integrate twice, apply exponential Markov at
+$\pm4a$ and sum over four cells. The balanced gain has sampling error
+at most $0.002$ on the resulting event. A separate systematic allowance
+$0.00050$ per setting then leaves a positive margin of $0.000865$
+in the predicted gain. This prospective budget assumes independence
+and calibrated errors. Secondary tests need their own allowances.
+
+\section{Scope of the conclusion}\label{sec:discussion}
+
+The optimal decision uses two commuting occupations to infer one bit
+carried by a phase relation. The aperture couples this decision to a
+common sea. The optimum depends on their joint geometry, even though
+one-body differences outside $S$ vanish. The next operational question
+is how much of the gain survives a measured control response. The
+present calculation neither supplies sharp joint time and energy
+values nor establishes a universal uncertainty law.
+
+\clearpage
+\appendix
+\section{An interval transform and the physical profiles}\label{app:spectrum}
+
+In the $y$ coordinate the sea is half the identity plus $\iu/(2\pi)$
+times the principal-value integral with kernel $1/(y-y')$ against
+$\dd y'$. The sign follows by damping the occupied negative half-line
+in \eqref{eq:sea} and taking the distributional limit.
+Use the single-interval diagonalization of Casini and Huerta
+\cite[Eqs.~(30)--(36)]{Casini}, with conjugated kernel sign. Put
+\[
+ x=\log\frac{1+y}{1-y},\quad y=\tanh(x/2),\qquad
+ (Uf)(x)=\tfrac12\sech(x/2)f(y).
+\]
+This is unitary from $L^2(\dd y/2)$ to $L^2(\dd x)$.
+The principal part becomes convolution with
+$\iu\,\operatorname{csch}(x/2)/(4\pi)$. On smooth interior functions
+the cutoff ratio tends to one. Under unitary Fourier transform with
+kernel $\exp(-\iu s x)/\sqrt{2\pi}$, the multiplier of $A$ and the
+image of the constant profile are
+\begin{equation}\label{eq:lambda}
+ \lambda(s)=(1+\tanh(\pi s))/2,\qquad
+ \widehat{U1}(s)=\sqrt{\pi/2}\sech(\pi s)=\sqrt{\lambda'(s)} .
+\end{equation}
+The second identity follows by beta integration after setting $u=\ee^x$.
+Divide the transform by $\sqrt{\lambda'(s)}$ and use uniform measure on
+$(0,1)$. The spectrum has no point masses. As a sign check, remove the
+carrier from either normalized real-even envelope in \eqref{eq:signal}.
+If its transform in $y$ at kernel $\exp(\iu\pi \nu y)$ with measure
+$\dd y/2$ is $b(\nu)$, the original sea mean is
+$1/2-\int_0^{21/20}|b(\nu)|^2\dd\nu$ by evenness and Plancherel.
+
+Let $P_n(s)$ be the image of $(-\iu y)^n$ in the uniform representation.
+Differentiating the weighted profile in $x$ and integrating by parts gives
+\[
+ P_{-1}=0,\quad P_0=1,\qquad
+ (n+1)P_{n+1}=-2sP_n-nP_{n-1}.
+\]
+The boundary terms decay exponentially. The recurrence gives the
+generating function
+$\sum P_n(s)z^n=(1+z^2)^{-1/2}\exp(-2s\arctan z)$ on $|z|<1$
+by its logarithmic derivative and value at zero.
+
+For $c,c+b>0$, $b=\pm1$, put
+$\sigma=\log(c/(c+b))/(2\pi)$. Multiplication by $1/(c+b\lambda)$
+takes $\sech(\pi s)$ to $\sech(\pi(s-\sigma))/\sqrt{c(c+b)}$.
+If $\exp(-2\sigma\arctan z)=\sum d_l z^l$, translation and inversion
+therefore take $(-\iu y)^n$ under this resolvent to
+\begin{equation}\label{eq:wind}
+ \frac{\ee^{\iu\sigma x}}{\sqrt{c(c+b)}}\sum_{l=0}^n d_l(-\iu y)^{n-l}.
+\end{equation}
+On $|z|=1/2$ Cauchy's estimate gives
+$|d_l|\le2^l\exp(2|\sigma|\operatorname{atanh}(1/2))$.
+The coefficients of $b_j$ in $(-\iu y)^n$ are bounded by $2\cdot7^n/n!$.
+Thus the series after transformation is absolutely uniformly convergent,
+bounded and smooth in the interior. The finite linear combinations
+below inherit boundedness. The derivative of $x$ grows at the edges.
+
+\clearpage
+\section{Resolvents and certified integration}\label{app:compute}
+
+\subsection{A four-dimensional linear solve}
+
+Write $S_0=[\alpha,\zeta]$ and
+$E_0=2^{-1/2}\left(\begin{smallmatrix}1&1\\ \iu&-\iu\end{smallmatrix}\right)$
+so that $S_0E_0=[e,v]$. Use $a>1,N_0\ge0$ as in \eqref{eq:trial}.
+In the uniform spectral representation solve for the raw graph frame
+$Y=S_0E_0+X$ with
+\begin{align}
+ D_0(\lambda)&=\mathrm{diag}(a-\eta\lambda,a-1+\eta\lambda)+N_0,
+ \nonumber\\
+ Y(\lambda)&=S_0(\lambda)W_0D_0(\lambda)^{-1},\qquad S_0^*Y=E_0 .
+ \label{eq:linear}
+\end{align}
+The constraint fixes the signal component. Projecting $YD_0$ onto
+$S^\perp$ gives $\LL_{a,N_0}X=R_0$, including the opposite signs
+of the two driving columns. Conversely this equation forces $YD_0$
+into the signal span. The map sending $W_0$ to the left side of the
+constraint is positive definite on complex two-by-two matrices.
+Its quadratic form is at least $\norm{W_0}_{\HS}^2/
+\sup_\lambda\norm{D_0(\lambda)}$, since $S_0$ is an isometry.
+
+Put $a_1=a+n$, $a_2=a-1+m$, and
+\[
+ \delta=\sqrt{(a_1+a_2)^2-4|z_0|^2},\qquad
+ p=\frac{\delta-a_1+a_2}{2\eta},\qquad q=\frac{\delta+a_1-a_2}{2\eta}.
+\]
+Then $\det D_0=\eta^2(\lambda+p)(q-\lambda)$, with $p>0,q>1$ by
+positivity on the closed interval. Let $d_L=1/(\lambda+p)$ and
+$d_R=1/(q-\lambda)$. The inverse is $d_L T_L+d_R T_R$, with
+\[
+ T_L=\operatorname{adj}D_0(-p)/(\eta\delta),\qquad
+ T_R=\operatorname{adj}D_0(q)/(\eta\delta).
+\]
+With $H_i=S_0^*d_i S_0$, $H_{ij}=S_0^*d_i d_j S_0$, solve
+$\sum_i H_iW_0 T_i=E_0$. Then
+\[
+ H_{LR}=(H_L+H_R)/(p+q),\qquad
+ G=Y^*Y=\sum_{i,j}(W_0 T_i)^*H_{ij} W_0 T_j.
+\]
+To compute $Y^*AY$, replace $H_{LL},H_{RR},H_{LR}$ respectively by
+$H_L-pH_{LL},qH_{RR}-H_R,H_R-pH_{LR}$. To replace a single column
+by its original signal mode use
+$S_0^*AY=(\id-pH_L)W_0T_L+(qH_R-\id)W_0T_R$.
+For the word laws add $\xi_\pm\xi_\pm^*$ to $Y^*AY$, with
+$\xi_\pm=E_0^*(r_1\pm\iu t_1,\pm\iu r_3)^T/\sqrt2$, then apply the
+normalized vectors \eqref{eq:vectors}, multiply by $\eta$ and use
+\eqref{eq:words}.
+
+The same resolvents prove the bounded-amplitude claim for the exact
+optimum. At the global root take $a=f_*$ and $N_0=N_{f_*}(M_*)$.
+The poles remain strictly separated from the physical interval.
+Equation~\eqref{eq:wind} therefore applies to each term of the
+finite combination in \eqref{eq:linear}.
+
+\clearpage
+\subsection{Moments and tails}
+
+Put $z=2\pi s=\log(\lambda/(1-\lambda))$ and
+$M(t)=\pi t/\sin(\pi t)$, continued at zero. For $t$ near zero, beta
+integration and Euler's reflection formula give
+\[
+ \int_0^1\lambda^j\ee^{tz}\dd\lambda
+ =\frac{M(t)}{j+1}\prod_{k=1}^{j}(1+t/k).
+\]
+For $c,c+b>0$, $b=\pm1$, $D_c=\log((c+b)/c)$,
+\begin{equation}\label{eq:moments}
+ \int_0^1\frac{\ee^{tz}}{c+b\lambda}\dd\lambda
+ =M(t)\frac{1-\ee^{-D_c t}}{bt},\qquad
+ \int_0^1\frac{\ee^{tz}}{(c+b\lambda)^2}\dd\lambda
+ =M(t)\frac{\ee^{-D_c t}}{c(c+b)}.
+\end{equation}
+Substitute $u=\lambda/(1-\lambda)$, split
+$1/[(1+u)(c+(c+b)u)]$ into partial fractions, and integrate first on
+$-1<t<0$ using $\int_0^\infty u^t/(1+u)\dd u=-\pi/\sin(\pi t)$.
+Domination on smaller strips $|\Rea t|\le r<1$ gives analytic
+continuation through zero. Negative differentiation in $c$ gives the
+second identity. For polynomials in $z^j/j!$ use the ordinary Taylor
+coefficients on the right.
+
+The calculation of each $b_j$ replaces $\pi$ by its 40-place
+truncation in the raw integral only. Use cosine through degree 68
+(also its degree-69 Taylor polynomial) and exponential through degree
+70, exact polynomial integration in the input frequency, and downward
+rounding of coefficients to a $10^{-36}$ grid. The uniform error is at
+most
+\[
+ 2\left(4\cdot10^{-40}+\frac{5^{70}}{70!}
+                      +2\frac{7^{71}}{71!}\right)+71\cdot10^{-36}<10^{-30}.
+\]
+The phase change is bounded by the first term inside the parentheses.
+The arguments of cosine and exponential have moduli below 5 and 7,
+respectively, and the approximate cosine has modulus at most two.
+By unitarity and raw norms at most one, padding each raw weighted
+matrix entry by $3\cdot10^{-30}\norm{W}_\infty$ for weight $W$
+controls the omitted profiles before Gram--Schmidt. Increasing degrees
+and precision gives arbitrary accuracy at fixed poles.
+
+\subsection{Reproduction}
+
+The accompanying \texttt{certificate.py} uses integer endpoints on a
+$10^{-105}$ grid and outward division and square roots. It bounds
+$\pi$ by Machin's formula with 85 alternating terms. Logarithms use
+power-of-two range reduction and $2\operatorname{atanh}z$ with
+$|z|<1/2$ through power 373, leaving a tail below $10^{-105}$.
+Twenty-five midpoint updates starting at $a=1.1,N_0=0$ propose
+the trials. All proof bounds are evaluated afresh at the final rational
+parameters. With $f_*$ enclosed by \eqref{eq:certificate}, the lower
+eigenvalue check uses
+\[
+ f_*-\ell/s-\tfrac12\left(1+\eta+
+ \sqrt{(1-\eta)^2+4b_*^2}\right)
+\]
+on the inflated box in Corollary~\ref{th:unique}.
+
+\clearpage
+The independent computation \texttt{independent.py} uses sinc profiles,
+direct Fourier quadrature, pointwise matrix inverses and a separate
+Gram--Schmidt solve. Both $(\Delta x,\Delta s)=(0.125,0.04)$ and
+$(0.0625,0.025)$ on $|x|\le68,|s|\le13$ reproduce all 16 probabilities
+to $10^{-8}$. The graphical reconstruction in \texttt{profiles.py}
+uses the same two meshes and requires agreement to $10^{-8}$ at all
+plotted points. These floating calculations are diagnostics.
+
+For the third row of Table~\ref{tab:comparison}, follow
+\cite[Eqs.~(16)--(19)]{first}. Put $w_0=\iu\sqrt3\,y\exp(-\iu\pi y\,21/20)$,
+$z_1=\ip{w_0}{Av}$, $w_1=w_0 z_1/|z_1|$, $c=\ip{w_0}{Aw_0}$
+and $\rho=|z_1|$. Keep $e$ and use
+$v\cos\theta-w_1\sin\theta$ with $\theta=\tfrac12\arctan(2\rho/c)$.
+Here $c\simeq0.13622348454445$ and $\rho\simeq0.04168125670737$.
+The corresponding increment over $(1+\eta d)/2$ is
+$\eta^2d(\sqrt{c^2+4\rho^2}-c)/4$ with
+$d\simeq0.37799548647428$. Equation~\eqref{eq:root0} instead
+optimizes the entire retained class.
+
+\noindent\textbf{Data and review.}
+All inputs are analytic. The accompanying record supplies executable
+checks, archived outputs, source versions and checksums.
+The model predictions have no fitted inputs or laboratory data.
+The priority comparison is limited to the literature examined.
+
+\begin{thebibliography}{24}
+\small\raggedright
+\setlength{\itemsep}{3pt}\setlength{\parsep}{0pt}
+\bibitem{ZR}
+J.~Zhang and M.~A.~Rajabpour,
+Trace distance between fermionic Gaussian states from a truncation method,
+\mref{10.1103/PhysRevA.108.022414}{Phys. Rev. A \textbf{108}, 022414 (2023)}.
+\arxiv{2210.11865v3}.
+
+\bibitem{ZQ}
+J.~Zhang and M.~A.~Rajabpour,
+Subsystem distances between quasiparticle excited states,
+\mref{10.1007/JHEP07(2022)119}{J. High Energy Phys. \textbf{07}, 119 (2022)}.
+\arxiv{2202.11448v2}.
+
+\bibitem{Bittel}
+L.~Bittel, A.~A.~Mele, J.~Eisert and L.~Leone,
+Optimal trace-distance bounds for free-fermionic states: Testing and improved tomography,
+\mref{10.1103/pzx6-nkfb}{PRX Quantum \textbf{6}, 030341 (2025)}.
+\arxiv{2409.17953v3}.
+
+\bibitem{Jencova}
+A.~Jen\v{c}ov\'a,
+Quantum hypothesis testing and sufficient subalgebras,
+\mref{10.1007/s11005-010-0398-0}{Lett. Math. Phys. \textbf{93}, 15--27 (2010)}.
+\arxiv{0810.4045v2}.
+
+\bibitem{first}
+\emph{When do two modes retain all information for fermionic state
+discrimination?} Companion research manuscript 01, version 1.0
+(12 December 2026), unpublished, included in the research archive.
+
+\bibitem{Jullien}
+T.~Jullien, P.~Roulleau, B.~Roche, A.~Cavanna, Y.~Jin and D.~C.~Glattli,
+Quantum tomography of an electron,
+\mref{10.1038/nature13821}{Nature \textbf{514}, 603--607 (2014)}.
+
+\bibitem{Grenier}
+Ch.~Grenier, R.~Herv\'e, E.~Bocquillon, F.~D.~Parmentier, B.~Pla\c{c}ais,
+J.-M.~Berroir, G.~F\`eve and P.~Degiovanni,
+Single-electron quantum tomography in quantum Hall edge channels,
+\mref{10.1088/1367-2630/13/9/093007}{New J. Phys. \textbf{13}, 093007 (2011)}.
+\arxiv{1010.2166v3}.
+
+\bibitem{Bisognin}
+R.~Bisognin \emph{et al.}, Quantum tomography of electrical currents,
+\mref{10.1038/s41467-019-11369-5}{Nat. Commun. \textbf{10}, 3379 (2019)}.
+\arxiv{2003.10748v1}.
+
+\bibitem{Fletcher}
+J.~D.~Fletcher, N.~Johnson, E.~Locane, P.~See, J.~P.~Griffiths, I.~Farrer,
+D.~A.~Ritchie, P.~W.~Brouwer, V.~Kashcheyevs and M.~Kataoka,
+Continuous-variable tomography of solitary electrons,
+\mref{10.1038/s41467-019-13222-1}{Nat. Commun. \textbf{10}, 5298 (2019)}.
+\arxiv{1901.10985v2}.
+
+\bibitem{Hassler}
+F.~Hassler, M.~V.~Suslov, G.~M.~Graf, M.~V.~Lebedev, G.~B.~Lesovik and G.~Blatter,
+Wave-packet formalism of full counting statistics,
+\mref{10.1103/PhysRevB.78.165330}{Phys. Rev. B \textbf{78}, 165330 (2008)}.
+\arxiv{0802.0143v2}.
+
+\bibitem{Roussel}
+B.~Roussel, C.~Cabart, G.~F\`eve, E.~Thibierge and P.~Degiovanni,
+Electron quantum optics as quantum signal processing,
+\mref{10.1002/pssb.201600621}{Phys. Status Solidi B \textbf{254}, 1600621 (2017)}.
+\arxiv{1610.02086v3}.
+
+\bibitem{deBoer}
+J.~de Boer, V.~Godet, J.~Kastikainen and E.~Keski-Vakkuri,
+Quantum hypothesis testing in many-body systems,
+\arxiv{2007.11711v3} (2021).
+
+\bibitem{Asban}
+S.~Asban and F.~J.~Garc\'ia de Abajo,
+Generation, characterization, and manipulation of quantum correlations in electron beams,
+\mref{10.1038/s41534-021-00376-4}{npj Quantum Inf. \textbf{7}, 42 (2021)}. \arxiv{2007.12128v2}.
+
+\bibitem{Majsak}
+J.~Majsak, D.~McNulty and M.~Oszmaniec,
+A simple and efficient joint measurement strategy for estimating fermionic observables and Hamiltonians,
+\mref{10.1038/s41534-025-00957-7}{npj Quantum Inf. \textbf{11}, 61 (2025)}.
+\arxiv{2402.19230v3}.
+
+\bibitem{Mos}
+M.~Mosonyi and G.~Mar\'oti-Zareczky,
+R\'enyi divergences and binary state discrimination error exponents
+for fermionic quasi-free states, preprint \arxiv{2605.31379v2} (2026).
+
+\bibitem{Paul}
+N.~Paul, H.~Zhao and D.~D.~Dai, Learning the closest Slater determinant,
+preprint \arxiv{2607.20623v1} (2026).
+
+\bibitem{Pauli}
+S.~Shkarin,
+On Pauli pairs,
+\mref{10.1063/1.4794087}{J. Math. Phys. \textbf{54}, 032102 (2013)}.
+\arxiv{1209.1225v2}.
+
+\bibitem{Curbera}
+G.~P.~Curbera, S.~Okada and W.~J.~Ricker,
+Fine spectra of the finite Hilbert transform in function spaces,
+\mref{10.1016/j.aim.2021.107597}{Adv. Math. \textbf{380}, 107597 (2021)}.
+\arxiv{1912.09700v2}.
+
+\bibitem{Liaw}
+C.~Liaw and S.~Treil, Matrix measures and finite rank perturbations of self-adjoint operators,
+\arxiv{1806.08856v3} (2019).
+
+\bibitem{Stace}
+T.~M.~Stace, C.~H.~W.~Barnes and G.~J.~Milburn,
+Mesoscopic one-way channels for quantum state transfer via the quantum Hall effect,
+\mref{10.1103/PhysRevLett.93.126804}{Phys. Rev. Lett. \textbf{93}, 126804 (2004)}.
+\arxiv{cond-mat/0401442v1}.
+
+\bibitem{Liu}
+J.~Liu and D.~Segal,
+Dissipation engineering of nonreciprocal quantum dot circuits: An input-output approach,
+\mref{10.1103/PhysRevB.102.125416}{Phys. Rev. B \textbf{102}, 125416 (2020)}.
+\arxiv{2004.05408v1}.
+
+\bibitem{Bart}
+H.~Bartolomei \emph{et al.}, Time-resolved sensing of electromagnetic fields
+with single-electron interferometry,
+\mref{10.1038/s41565-025-01888-2}{Nat. Nanotechnol. \textbf{20}, 596--601 (2025)}.
+\arxiv{2408.12903v1}.
+
+\bibitem{Coulomb}
+J.~D.~Fletcher \emph{et al.}, Time-resolved Coulomb collision of single electrons,
+\mref{10.1038/s41565-023-01369-4}{Nat. Nanotechnol. \textbf{18}, 727--732 (2023)}.
+\arxiv{2210.03473v1}.
+
+\bibitem{Casini}
+H.~Casini and M.~Huerta,
+Reduced density matrix and internal dynamics for multicomponent regions,
+\mref{10.1088/0264-9381/26/18/185005}{Class. Quantum Grav. \textbf{26}, 185005 (2009)}.
+\arxiv{0903.5284v3}.
+\end{thebibliography}
+\end{document}

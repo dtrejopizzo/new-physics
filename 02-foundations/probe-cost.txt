@@ -1,0 +1,6 @@
+excluded launches: 2800000 clean, 4000000 robust
+all transmissions below .98, signed inverse means below 1.09 and 1.072
+both prices positive, null deficit > .1265
+oriented range below 252, cut 12.827, attempts <= 320000016
+continuous count factor below 2.59
+PASS

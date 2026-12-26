@@ -1,0 +1,3 @@
+# Bibliography for signal geometry
+
+Read the opening screen in the [objective](../../../05-meta-and-planning/20-GOAL.md) first. On 26 December 2026 rehashed the cached Google Storage quant-ph index against the recorded SHA-256. Searched titles for state discrimination and incompatibility and inspected the three opening abstracts. Public arXiv searches added qubit joint measurements, unsharp observables and post-measurement information. [Carmeli, Heinosaari and Toigo](https://arxiv.org/abs/1804.09693) study delayed information. [Yu et al.](https://arxiv.org/abs/0805.1538) treat joint qubit observables. These abstract-level leads preclude treating the basic comparison as a novelty claim. No theorem is imported. Read after the [design](../DESIGN.md).

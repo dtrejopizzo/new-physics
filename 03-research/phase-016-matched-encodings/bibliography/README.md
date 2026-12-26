@@ -1,0 +1,7 @@
+# Literature on matched encodings
+
+Start with the [design](../DESIGN.md) and [priority review MP0](PRIORITY.md). A finite qubit example from 2010 already supplies the ambiguity behind the equal-prior comparison. The review separates that precedent from the [spatial constructions](../ORBITALS.md), [blind marginals](../SECTORS.md) and [two calibrated tests](../SIGNATURE.md).
+
+The [archive](../../../00-references/matched-encodings/) lists fourteen original PDFs with version dates, journal links and reading locations. See the [earlier equivalence review](../../phase-009-information-disturbance/bibliography/EQUIVALENCE-REVIEW.md) for all-prior uniqueness and the [previous comparison](../../phase-015-spatial-scores/bibliography/) for the number of scores in a simulation certificate.
+
+Supplementary screen on 12 December 2026 included “Zak transform position momentum marginals identical joint measurement”, “POVMs same trace zero equal priors”, “two cutoffs likelihood ratio zonoid”, “quantum measurement simulability binary prior” and “minimax qubit estimation spherical designs”. Rechecked the earlier arXiv texts for [Aubrun and Lancien](../../../00-references/measurement-equivalence/1309.6003v3.pdf), (1) on p. 2, [Quadeer et al.](../../../00-references/joint-simulation/1808.08984v3.pdf), Theorem 5.1, and [Pantaleoni et al.](../../../00-references/modular-reconstruction/2210.09494v2.pdf), §II. Unread search snippets are excluded as evidence. See [the comparison](PRIORITY.md) for unresolved priority.

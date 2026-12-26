@@ -1,0 +1,10 @@
+# Delayed requests and calibration
+
+Read after the [error catalog](../marginal-error/) and before the [scope review](../../03-research/phase-038-common-accuracy/bibliography/). The following unmodified preprint versions were retrieved from arXiv on 13 December 2026. Consult the listed locations and compare the [hashes](../SHA256SUMS). No datasets or associated code were used.
+
+1. Julio I. de Vicente, *Shared randomness and device-independent dimension witnessing*, 2016, [1611.01105v1](https://arxiv.org/pdf/1611.01105v1), [copy](1611.01105v1.pdf), pp. 2–4, (2), (6) and rank argument. Common bounded message with later binary measurement choice.
+2. Hui-Hui Qin and Shao-Ming Fei, *Optimizing incompatible triple quantum measurements*, 2022, [2205.14561v1](https://arxiv.org/pdf/2205.14561v1), [copy](2205.14561v1.pdf), p. 3, (3)–(4). Contrast summing errors on one qubit state with taking the worst single error.
+3. Arun Kumar Das, Saheli Mukherjee, Debashis Saha, Debarshi Das and A. S. Majumdar, *Classifying Measurement Incompatibility under Classical Pre- and Post-Processing Operations*, 2024, revised 2026, [2401.01236v3](https://arxiv.org/pdf/2401.01236v3), [copy](2401.01236v3.pdf), pp. 4–5, (6), Definitions 1–2. Compare separate classical combinations with an encoder independent of the request.
+4. Mengjie Chen, Chao Gao and Zhao Ren, *A General Decision Theory for Huber’s ε-Contamination Model*, 2015, revised 2017, [1511.04144v2](https://arxiv.org/pdf/1511.04144v2), [copy](1511.04144v2.pdf), pp. 1–2, opening mixture and testing discussion. The two replacement devices in the proof are special contamination alternatives. The paper studies statistical estimation.
+
+Additional original versions already archived are [Bertschinger and Rauh](../measurement-equivalence/1401.3146v1.pdf), [Tendick et al.](../joint-simulation/2205.08546v2.pdf), [Guerini et al.](../decision-count/1705.06343v2.pdf) and [Mariucci](../joint-simulation/1605.03301v1.pdf). See the phase review for locations and uses.

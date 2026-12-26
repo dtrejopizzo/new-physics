@@ -1,0 +1,9 @@
+n 769 half-circle intervals 131072 layers 3079
+outward ceilings: tail2 < 0.000175, matrix < 0.000003
+TV4 < 0.000147 ideal, < 0.0002 with 0.0001 conditional TV
+temporal conditional r0 r1 r2
+ideal 0.44444444 0.37400282 0.18155273
+finite 0.44444464 0.37400266 0.18155270
+spatial conditional r0 r1 r2
+ideal 0.44349114 0.37506106 0.18144780
+finite 0.44349120 0.37506105 0.18144775

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>¿Dónde está la información? · Spin and correlations</title>
+<style>
+:root{--ink:#153444;--teal:#006c63;--rust:#a5421b;--paper:#f7f7f0;--rule:#c8d4d2}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.48 system-ui,sans-serif}main{width:min(920px,93%);margin:18px auto 38px}
+header,.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between}header strong{color:var(--teal);font-size:.78rem;letter-spacing:.1em}
+h1{font:600 clamp(31px,5vw,49px)/1.08 Georgia,serif;max-width:850px;margin:14px 0}p{margin:10px 0 14px}
+button{padding:8px 12px;border:1px solid #acc1bb;background:white;color:inherit;border-radius:10px;cursor:pointer;font:inherit}button:hover{background:#eaf5ef}input:focus-visible,button:focus-visible{outline:3px solid #c36a3b}
+section{background:white;border:1px solid var(--rule);border-radius:15px;padding:20px;margin-top:16px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+
+html:lang(es) [lang=en],html:lang(en) [lang=es]{display:none}
+input{width:100%;margin:16px 0;accent-color:var(--teal)}output,strong,b{font-variant-numeric:tabular-nums}
+output{font-weight:700}header strong{letter-spacing:.1em}button{font-size:.93rem}
+.track{position:relative;height:16px;background:#eee;overflow:hidden;border-radius:4px;margin:8px 0 18px}
+.track div{height:100%;background:#5e7689}.track:after{position:absolute;content:"";left:66.666667%;top:0;bottom:0;border-left:2px dashed #462101}
+#jb{background:var(--teal)}#mb{background:#ab6345}
+.accent{background:#dceee7;color:#0c4d44;padding:15px;border-radius:10px;margin-top:18px}
+table{width:100%;border-collapse:collapse;text-align:center}td,th{border-bottom:1px solid var(--rule);padding:7px 3px;font-variant-numeric:tabular-nums}
+small,footer,summary{font-size:.92rem}footer{margin-top:16px}a,summary{color:var(--teal)}summary{cursor:pointer}h2{font-size:1.12rem;margin:0 0 16px}
+@media(max-width:640px){.grid{grid-template-columns:1fr;gap:16px}section{padding:14px}header strong{font-size:.7rem}}
+</style></head><body><main>
+<header><strong><span lang="es">ESPÍN Y ENTORNO  ·  ZE5</span><span lang="en">SPIN AND ENVIRONMENT  ·  ZE5</span></strong><button id="language">English</button></header>
+<h1><span lang="es">¿Dónde está la información?</span><span lang="en">Where is the information?</span></h1>
+<p><span lang="es">Elegimos al azar uno de tres mensajes. Para escribirlo solo tocamos el espín de un electrón que ya está correlacionado con una memoria externa. ¿Qué parte hay que leer para recuperarlo?</span><span lang="en">Choose one of three messages at random. Write it by acting only on an electron spin already correlated with an external memory. Which part must we read to recover it?</span></p>
+<section>
+<div class="grid">
+<div><div class="row"><label for="p"><span lang="es">Peso del segundo nivel</span><span lang="en">Second level weight</span></label><output id="pv" for="p"></output></div>
+<input type="range" id="p" min="0" max="50" value="50"></div>
+<div><div class="row"><label for="v"><span lang="es">Coherencia conservada</span><span lang="en">Coherence retained</span></label><output id="vv" for="v"></output></div>
+<input type="range" id="v" min="0" max="100" value="100"></div></div>
+<div class="row"><button data-p="0" data-v="100"><span lang="es">Sin correlación</span><span lang="en">No correlation</span></button><button data-p="50" data-v="0"><span lang="es">Fase borrada</span><span lang="en">Phase erased</span></button><button data-p="50" data-v="100"><span lang="es">Par entrelazado</span><span lang="en">Entangled pair</span></button></div>
+</section>
+<section><h2><span lang="es">Probabilidad de identificar el mensaje</span><span lang="en">Chance of identifying the message</span></h2>
+<div class="row"><span lang="es">Solo el espín</span><span lang="en">Spin alone</span><output id="s"></output></div><div class="track"><div id="sb"></div></div><div class="row"><span lang="es">Solo la memoria externa</span><span lang="en">External memory alone</span><output id="m"></output></div><div class="track"><div id="mb"></div></div><div class="row"><span lang="es">Lectura conjunta</span><span lang="en">Joint measurement</span><output id="j"></output></div><div class="track"><div id="jb"></div></div>
+<small><span lang="es">La línea marca el 66,67 %, el máximo si solo se puede usar un sistema aislado de dos niveles. Adivinar da un 33,33 %.</span><span lang="en">The dashed line marks 66.67%, the maximum for an isolated two-level system. A random guess gives 33.33%.</span></small>
+<div class="accent" aria-live="polite" id="result"></div>
+</section>
+<section><h2><span lang="es">Qué ve cada lector por separado</span><span lang="en">What each reader sees separately</span></h2>
+<table><thead><tr><th><span lang="es">Mensaje</span><span lang="en">Message</span></th><th><span lang="es">Espín ↑</span><span lang="en">Spin ↑</span></th><th><span lang="es">Memoria en 0</span><span lang="en">Memory at 0</span></th></tr></thead>
+<tbody><tr><th>A</th><td id="rA"></td><td id="eA"></td></tr><tr><th>B</th><td id="rB"></td><td id="eB"></td></tr><tr><th>C</th><td id="rC"></td><td id="eC"></td></tr></tbody></table>
+<p><span lang="es">Los mensajes A y B difieren por una fase relativa. C cambia qué dos resultados aparecen juntos. La lectura conjunta distingue primero a C y después compara las fases de A y B.</span><span lang="en">Messages A and B differ by a relative phase. C changes which two results occur together. The joint measurement separates C first and then compares the phases of A and B.</span></p>
+<details><summary><span lang="es">Ver los tres estados antes del ruido</span><span lang="en">Show the three states before noise</span></summary>
+<p>A = √(1−p) |↑0⟩ + √p |↓1⟩<br>B = √(1−p) |↑0⟩ − √p |↓1⟩<br>C = √(1−p) |↓0⟩ + √p |↑1⟩</p><small><span lang="es">p es el peso del segundo nivel. El ruido afecta solo a la fase entre 0 y 1.</span><span lang="en">p is the second level weight. Noise affects only the phase between 0 and 1.</span></small></details>
+</section>
+<footer><span lang="es">Ejemplo teórico sin pérdidas. Solo usa el espín habitual y una memoria externa. Un resultado alto, por sí solo, no localiza un componente dentro del electrón.</span><span lang="en">This lossless theoretical example uses ordinary spin and an external memory. A high score alone cannot locate a constituent inside the electron.</span> <a href="../02-foundations/INTERNAL-RECORDS.md"><span lang="es">Demostración</span><span lang="en">Proof</span></a>.</footer>
+</main><script>
+const by=id=>document.getElementById(id);
+let es=true;
+function update(){
+ const p=+by('p').value/100,v=+by('v').value/100;
+ const pct=(x,k=2)=>(x*100).toFixed(k).replace('.',es?',':'.')+' %';
+ by('pv').textContent=pct(p,0);by('vv').textContent=pct(v,0);
+ const rates={s:2*(1-p)/3,m:1/3,j:(2+2*v*Math.sqrt(p*(1-p)))/3};
+ for(const [k,x] of Object.entries(rates)){
+ by(k).textContent=pct(x);by(k+'b').style.width=x*100+'%' }
+ for(const k of 'ABC'){by('r'+k).textContent=pct(k==='C'?p:1-p,0);by('e'+k).textContent=pct(1-p,0)}
+ const pair=p===0?['A y B son idénticos. Leer la memoria no suma información.','A and B are identical. The memory adds no information.']:
+ v===0?['Al borrar la fase, A y B se vuelven idénticos. Las correlaciones aún permiten reconocer C.','Erasing phase makes A and B identical. The correlations still identify C.']:
+ p===.5&&v===1?['Por separado, ambos lectores tienen que adivinar. Juntos distinguen los tres mensajes sin error.','Each separate reader must guess. Joint readout identifies all three messages without error.']:
+ ['El uso de las correlaciones externas permite superar el límite del espín aislado.','External correlations allow the joint reader to exceed the isolated spin limit.'];
+ by('result').textContent=pair[es?0:1];
+}
+by('language').onclick=()=>{es=!es;document.documentElement.lang=es?'es':'en';by('language').textContent=es?'English':'Español';update()};
+for(const button of document.querySelectorAll('[data-p]'))button.onclick=()=>{by('p').value=button.dataset.p;by('v').value=button.dataset.v;update()};
+by('p').oninput=by('v').oninput=update;
+update();
+</script></body></html>

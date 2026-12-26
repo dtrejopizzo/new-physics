@@ -1,0 +1,15 @@
+edge 0 bare x 1e6 535545 535610
+raw lower x 1e6 990092
+edge 1 bare x 1e6 579455 579520
+raw lower x 1e6 990735
+edge 2 bare x 1e6 545347 545380
+memory x 1e6 545457
+raw lower x 1e6 990887
+edge 3 bare x 1e6 535570 535640
+raw lower x 1e6 990075
+edge 4 bare x 1e6 579413 579480
+raw lower x 1e6 990789
+edge 5 bare x 1e6 545452 545490
+memory x 1e6 545556
+raw lower x 1e6 990964
+PASS

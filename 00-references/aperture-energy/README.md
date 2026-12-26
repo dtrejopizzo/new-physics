@@ -1,0 +1,31 @@
+# Interval derivatives, spectral averaging and time observables
+
+Sixteen unchanged arXiv PDFs retrieved on 12 December 2026 using the PDF endpoint. The identifiers and versions follow the first pages. Page numbers below refer to the archived PDFs. Journal links identify related publications. The reading was selective. See the [boundary review](../../03-research/phase-011-temporal-aperture/bibliography/BOUNDARY-REVIEW.md) for the comparisons and [project checksums](../SHA256SUMS) for integrity. The [earlier collection](../finite-aperture/) holds the interval derivative review and optical example.
+
+## Interval measurements and their moments
+
+1. D. A. Dubin, J. Kiukas, J.-P. Pellonpää and K. Ylinen, *Operator integrals and sesquilinear forms*, [2013 v1](https://arxiv.org/abs/1303.1770v1), [PDF](1303.1770v1.pdf), [journal](https://www.sciencedirect.com/science/article/pii/S0022247X13010561). Section 6.1 and Appendix, pp. 16–18, especially Proposition 17, and reference 19 on p. 21. Zero extension, first moment and different second moment domains.
+2. P. Garbaczewski and W. Karwowski, *Canonical Quantization and Impenetrable Barriers*, [2004 v2](https://arxiv.org/abs/math-ph/0310023v2), [PDF](math-ph-0310023v2.pdf), [journal](https://doi.org/10.1119/1.1688784). Page 6 compares continuous Fourier probabilities and discrete momentum in a well.
+3. L. Turko, *Finite Size Universe or Perfect Squash Problem*, [2004 v2](https://arxiv.org/abs/quant-ph/0310128v2), [PDF](quant-ph-0310128v2.pdf), [journal](https://doi.org/10.1063/1.1782671). Pages 5–7, (16)–(30), and p. 10. Dependence of an expansion of a fixed confined wave on the boundary phase.
+4. M. Papageorgiou and J. Pye, *Impact of relativity on particle localizability and ground state entanglement*, [2019 v2](https://arxiv.org/abs/1902.10684v2), [PDF](1902.10684v2.pdf), [journal](https://doi.org/10.1088/1751-8121/ab3593). Pages 18–20, (34)–(38). Position POVM after a cutoff and a family of shifted sampling grids.
+5. K. Abdelkhalek, W. Chemissany, L. Fiedler, G. Mangano and R. Schwonnek, *Optimal uncertainty relations in a modified Heisenberg algebra*, [2016 v2](https://arxiv.org/abs/1607.00081v2), [PDF](1607.00081v2.pdf), [journal](https://doi.org/10.1103/PhysRevD.94.123505). Page 4 before (13), p. 9 near (47), p. 19 reference 25. Restricted position measurement, continuous density and a route to Werner.
+
+## Generalized spectral measures
+
+6. N. Drago and V. Moretti, *The notion of observable and the moment problem for ∗-algebras and their GNS representations*, [2020 v4](https://arxiv.org/abs/1903.07496v4), [PDF](1903.07496v4.pdf), [journal](https://doi.org/10.1007/s11005-020-01277-x). Pages 23–25, Theorem 23, Corollary 24, Definition 25, p. 34 Example 36, pp. 40–41 proof of Theorem 23 and p. 43 reference 1. Two moments characterize compressions of generalized self-adjoint extensions.
+7. C. Fulton, H. Langer and A. Luger, *Mark Krein's Method of Directing Functionals and Singular Potentials*, [2011 v1](https://arxiv.org/abs/1110.6709v1), [PDF](1110.6709v1.pdf), [journal](https://doi.org/10.1002/mana.201100301). Page 2, Definition 2.1 and Theorem 2.2, p. 8 references 14–15. Parseval measures and extensions in larger spaces.
+8. R. T. W. Martin, *Near invariance and symmetric operators*, [2012 v1](https://arxiv.org/abs/1207.2931v1), [PDF](1207.2931v1.pdf), [journal](https://doi.org/10.7153/oam-08-26). Pages 4–5, Theorems 2.2–2.4 and (2.4), p. 11 reference 8. Kreĭn's scalarization of a generalized spectral measure with a specified gauge vector.
+
+## Spectral averaging
+
+9. P. Kuchment, *An overview of periodic elliptic operators*, [2016 v4](https://arxiv.org/abs/1510.00971v4), [PDF](1510.00971v4.pdf), [journal](https://doi.org/10.1090/bull/1528). Pages 20–25, §§4.1–4.3, (4.5), (4.11) and (4.17). Floquet transform, quasiperiodic fibers and direct integral.
+10. A. Blandignères, E. Fricain, F. Gaunard, A. Hartmann and W. T. Ross, *Reverse Carleson Embeddings for Model Spaces*, [2012 v2](https://arxiv.org/abs/1205.3260v2), [PDF](1205.3260v2.pdf), [journal](https://doi.org/10.1112/jlms/jdt018). Pages 7–8, Clark measures and atoms, p. 20, opening of the proof of Theorem 5.12, p. 28 references 13–14. Scalar Aleksandrov disintegration.
+11. R. T. W. Martin, *Unitary perturbations of compressed N-dimensional shifts*, [2011 v1](https://arxiv.org/abs/1107.3439v1), [PDF](1107.3439v1.pdf). Page 9, Theorem 2.2.3, (2.22). Related matrix-valued disintegration with Haar averaging.
+12. C. Lin, F.-H. Zong and D. M. Ceperley, *Twist-averaged Boundary Conditions in Continuum Quantum Monte Carlo*, [2001 v1](https://arxiv.org/abs/cond-mat/0101339v1), [PDF](cond-mat-0101339v1.pdf), [journal](https://doi.org/10.1103/PhysRevE.64.016702). Pages 1–2 and 4–5, §§II–III. Twist-dependent states and grand canonical occupations.
+
+## Positive energy and time
+
+13. I. L. Egusquiza and J. G. Muga, *Free motion time-of-arrival operator and probability distribution*, [1999 v1](https://arxiv.org/abs/quant-ph/9905023v1), [PDF](quant-ph-9905023v1.pdf), [journal](https://doi.org/10.1103/PhysRevA.61.012104). Pages 2–3 and 5–8. Half-line derivative, two energy branches of a free particle, Fourier dilation and temporal covariance.
+14. E. Haapasalo and J.-P. Pellonpää, *Extreme Covariant Quantum Observables in the Case of an Abelian Symmetry Group and a Transitive Value Space*, [2011 v1](https://arxiv.org/abs/1105.1084v1), [PDF](1105.1084v1.pdf), [journal](https://doi.org/10.1063/1.3668317). Pages 11–12, §4, Proposition 4.1, (29)–(31). Free particle covariant observables and the canonical choice.
+15. P. Busch, *The Time-Energy Uncertainty Relation*, [2007 v3](https://arxiv.org/abs/quant-ph/0105049v3), [PDF](quant-ph-0105049v3.pdf), [chapter](https://doi.org/10.1007/978-3-540-73473-4_3). Pages 22–26, especially (3.55). Oscillator phase, arrival time and a continuous bounded energy band.
+16. A. R. H. Smith and M. Ahmadi, *Quantum clocks observe classical and quantum time dilation*, [2021 v3](https://arxiv.org/abs/1904.12390v3), [PDF](1904.12390v3.pdf), [Nature Communications, 2020](https://www.nature.com/articles/s41467-020-18264-4). Pages 2–3 and 6, covariant clock effects and Theorem 1. The archived revision postdates the journal publication.

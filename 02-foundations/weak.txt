@@ -1,0 +1,5 @@
+loss intervals (.003,.004) (.024,.025) and (.042,.044) (.019,.020)
+traceless basis overlap < .32
+cut .995, total attempts 500000 one-sided error < .0012
+signed-law total range < 337, threshold 3.933, attempts <= 500000016 one-sided error < .0041
+PASS

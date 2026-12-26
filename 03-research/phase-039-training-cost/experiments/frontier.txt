@@ -1,0 +1,6 @@
+bright grid 2689 free witness x 1e9 584029467
+E free contrast upper x 1e6 3768 free ceiling and constrained ceiling x 1e9 584054345 582548079
+E signed excess x 1e9 1481388
+TX free contrast upper x 1e6 115923 free ceiling and constrained ceiling x 1e9 584054345 583926131
+TX signed excess x 1e9 103336
+PASS

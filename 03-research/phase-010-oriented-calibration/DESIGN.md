@@ -1,0 +1,33 @@
+# Minimum orientation information at fixed counter access
+
+12 December 2026. Opening decision before the inference and stability tests.
+
+## Record check
+
+Rechecked [the entry point](../../README.md), [rules](../../GUIDELINES.md), [assessment](../../05-meta-and-planning/02-STATUS.md), [plan](../../05-meta-and-planning/01-PLAN-quantum-uncertainty.md), [register](../../05-meta-and-planning/ROUTES-INDEX.md), [ledger](../../05-meta-and-planning/CLAIMS.md), [source brief](../../01-context/RESEARCH-BRIEF.md), [sector identity](../phase-009-information-disturbance/SECTORS.md), [third counter](../phase-009-information-disturbance/THIRD-COUNTER.md) and [previous screen](../phase-009-information-disturbance/bibliography/SECTOR-PRIORITY.md). Searched all project texts and 01-context for extra probes, oriented calibration, phase retrieval, generating functions, principal minors, Gram completion and stability. The [initial literature search](bibliography/) identified prior work on phaseless data, fermionic counting and detector self-calibration. The additional inputs change 009-13/16. The occupied-subset kernel and the full pattern rule do not change. The blind counterexample uses a hidden phase at a third port, directly relevant to the cost of retaining a phase standard.
+
+## Fixed experiment and rival claims
+
+Use the entire class in ID14 with a finite declared number m of ideal recorded output occupations, two orthonormal signal rails and a fixed uncorrelated gauge-invariant quasifree background on the remaining inputs. Passive loss into ignored modes is allowed. Use all words, no postselection or extra mixing of the receiver between calibrations. The base data are the exact distributions on vacuum of the signal, a maximally mixed single extra particle, and both signal modes occupied. An additional probe means one chosen known Bloch vector prepared on the single-electron code, with access to its entire output law. Count distinct oriented preparations beyond those three base laws, not antipodal pairs, analysis routines or individual shots. Discard any labels used to create the base mixture. If kept, charge each oriented input used. State separately whether the base mixed law may be made without a calibrated polarized source.
+
+Use a deterministic strategy which must be correct for every receiver. Allow adaptive choice after preceding probability laws. Separate this guarantee from probability-one success for a randomly chosen setting against a fixed receiver. No entangled ancilla probes, no coherent superpositions across number sectors and no access to the internal scattering matrix. Compare identical register and source resource counts. A shared phase standard must be stated and any degradation priced. Treat exact calibration and statistical estimation separately.
+
+The primary quantity is the least eigenvalue of the per-incident classical Fisher matrix in Euclidean Bloch coordinates at the maximally mixed state. A stronger target is the full word gradient Gram and hence the response up to orthogonal axes. Also test **the actual least eigenspace in the source frame**, including degeneracies. Check whether an independent measurement along a given physical axis can be predicted. Classify the one- and two-counter exceptions. Test all guesses from zero through three additional probes. Three independent directions are the basic linear benchmark. Try to reduce them using pattern constraints, scalar generating polynomials, consistency of signs across words, or restrictions on a passive dilation. Attack generic arguments using zeros, factorization, phases, near-flat eigenspaces and the exact eight-port pair in ID21.
+
+## Error criterion and independent checks
+
+With a fixed finite m, require a uniform modulus or an obstruction for total-variation or per-word errors, including clear constants and conditions for every division. Analyze the effect of a calibrated phase uncertainty or visibility loss and finite independent trials. Distinguish estimating an eigenvalue from inferring an eigendirection without a gap. Compare with direct calibration of all axes. A conditional advantage must name the added resources and error regime. Do not infer sample optimality from a count of distinct inputs.
+
+Test the ID21 pair with exact rational arithmetic. If a stronger discriminating passive pair can be found, record the search as exploratory, validate the final pair separately and require all probabilities, control costs, signal embeddings and margins. Demand a falsifiable electron protocol, comparison with the earlier aperture or modular task and independent numerical or algebraic check. Keep theoretical examples separate from empirical claims. Log changes after inspecting results.
+
+## Secondary questions after the initial algebra
+
+The product-weight representation suggests two extensions before computing any examples. Test whether failures of a single oriented probe can be confined to finitely many axes for each fixed register, including factorable multiaffine amplitudes. Try to bound their number and separate random from guaranteed deterministic calibration. For stability test a family of weak, partially coherent backgrounds. Look for a sharp worst-case exponent in absolute calibration errors when rare words are allowed. Separate this deterministic modulus from any claims about optimal statistical rates.
+
+## Scope adjustment after the one-input argument
+
+The proof for a fixed rank-deficient receiver led to a stronger test. Can the base laws alone tell whether any direction is lost? Check coplanar and collinear marginal gradients separately. A solution needs either two passive networks with equal sector laws and unequal rank or an all-m proof allowing inactive rows. Retain any incomplete result with its exact scope. As a transfer test, compare the distinct-input count against the six-bin modular POVM of 006 with a separately stated classical label channel. The latter is outside the complete-count promise.
+
+## Secondary finite-error check after PA1
+
+The selected tables have strictly positive central masses but some sector probabilities are below 0.0001. Before choosing an error budget, try the two explicitly oriented inputs x and z, along with a held-out y comparison. Take x and y visibility one half using the finite reference of 007 and ideal population transfer along z. Try to certify a strict separation at the 0.06 Fisher line using interval arithmetic for the diagonal lengths and signs on neighboring occupation words. Test a descending precision grid. Report failures on it and distinguish required experimental sampling from sufficiency of a calculation. The two-hypothesis y test and an unrestricted compatible-law certificate are different tasks.

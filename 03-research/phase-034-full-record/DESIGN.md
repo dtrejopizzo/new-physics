@@ -1,0 +1,21 @@
+# Design · Full-record visibility
+
+13 December 2026. Fixed before analysis.
+
+## Record check
+
+Reviewed the [original brief](../../01-context/RESEARCH-BRIEF.md), [plan](../../05-meta-and-planning/01-PLAN-quantum-uncertainty.md), [ledger](../../05-meta-and-planning/CLAIMS.md), full [routes through 033-27](../../05-meta-and-planning/ROUTES-INDEX.md), [CO1](../phase-013-charged-record/ORDER.md), [QN1–3](../phase-032-three-packets/NINE.md), [QL1](../phase-032-three-packets/CONVERSE.md), [SD1–3](../phase-033-single-shot/DUAL.md), [SF1–3](../phase-033-single-shot/FREE.md). Searches of the project and context covered raw measurement, joint simulation, Blackwell order, convex order, Strassen, zonotopes, visibility and complete records. Initial web searches included fixed-parent quantum measurement postprocessing, convex order martingale couplings, comparison of experiments and robustness. [Classical coupling](https://arxiv.org/abs/1404.0999) and CO1 are important precedents. Record the scope of the search separately.
+
+## Model and decision
+
+Freeze QM1 and LF4, the three-dimensional mixed-state domain, one incident electron, one orbital reference, fixed spectator sector, 100 ps scale, pulse, collection and clock, all original settings and their weights. Reveal the same 8625 accepted cells in the order of QN2, one label per trial, plus the original aggregate rejection for all remaining incidents. Charge additional classical storage, keep all rejected shots and use only fresh independent classical randomization after the report. Before optional classical replacement. No changed beam splitter, raw signal phase, extra copy, state-informed programming or separate access to nominal failure causes. Center noise uses the maximally mixed state on the span for each of the QM1 marginals. Distinguish a known fixed recalibrated map within .0005 uniform total variation on the ungrouped probabilities from an unknown map or an error budget only on the former groups.
+
+## Rivals and methods
+
+A redundant receiver may beat the former visibility by resolving discarded directions. It could instead suffer a global probability budget obstruction, or reach the free-parent benchmark. Check the full distributions with normalized positive postprocessing, conditional products for two reported coordinates, and an independent upper test by a signed input contrast, decision game or convex witness. Compare pointwise support tests and finite-bin tests with continuous feasibility. Seek exact conditions and converging bounds with controlled spectral and Fourier tails. Search a tractable subset of positive decoders and certify the retained construction independently, including arithmetic and electronic error propagation. Use phase 033 thresholds as controls and propose a finite electronic bin comparison under matched physical resources. Check invariance under representation changes and the distinction between a lost output, rejection and preparation noise.
+
+A positive outcome means strict separation from the fixed nine reports. It would not imply optimality over other groupings, sample-by-sample sharp values, a physical detector trial or a universal law. The sign and quantitative criteria are in [the phase index](README.md). Record adjustments after inspection.
+
+## Extension after inspection · 13 December 2026
+
+After the first numerical search, the universal rule that assigns a single response state to every cell appeared to have a sharp ceiling near .087416. This is a stronger requirement than producing the requested distributions. Separate the optimal channel in that class from the unrestricted question. Seek a strict improvement without an extra copy, allowing the classical output law to depend on the requested measurement. Test a normalized antisymmetric correction between pairs of directions, verify a uniform inverse bound for all direction pairs and check it independently against the fixed-state dual. A failed tensor inequality or a separation below rounding error is inconclusive. This is a post-inspection secondary test and does not change the primary closing criteria. Test by a coarse bin comparison with 033, accounting for the fact that a few bins alone cannot certify a universal channel or its separation.

@@ -1,0 +1,6 @@
+admissible extent <= 2.6, success radius <= .781
+real matrix caps 519 227 132 units 1e-3, ell below .9972
+center raw information on f exceeds .996 times 4h^2
+escape, curvature, cutoff upper x 1e9 9280758 1142449 23683
+tail lower, failure lower, allowed upper x 1e9 61357693 60191562 58816720
+excluded through 91000000 PASS

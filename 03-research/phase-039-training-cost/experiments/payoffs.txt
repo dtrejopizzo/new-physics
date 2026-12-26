@@ -1,0 +1,10 @@
+edge 2 point 0 upper lower x 1e6 545420 545516
+edge 2 point 1 upper lower x 1e6 545310 545418
+edge 2 fair lower upper, fixed memory upper x 1e9 698894964 698894965 490280469
+edge 2 biased bare upper memory lower x 1e9 1013049117 1013940130
+two calls nodes 898 bare upper and memory lower x 1e8 90340190 90340261
+edge 5 point -1 upper lower x 1e6 545520 545615
+edge 5 point 0 upper lower x 1e6 545420 545516
+edge 5 fair lower upper, fixed memory upper x 1e9 698894964 698894965 490280469
+edge 5 biased bare upper memory lower x 1e9 1012748488 1013676303
+PASS

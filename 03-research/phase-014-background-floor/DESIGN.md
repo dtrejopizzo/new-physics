@@ -1,0 +1,26 @@
+# Minimum false reports on the complete logical law
+
+## Record check
+
+12 December 2026. Read [entry](../../README.md), [guidelines](../../GUIDELINES.md), [assessment](../../05-meta-and-planning/02-STATUS.md), [plan](../../05-meta-and-planning/01-PLAN-quantum-uncertainty.md), [goal](../../05-meta-and-planning/05-GOAL.md), [routes](../../05-meta-and-planning/ROUTES-INDEX.md) through 013-23, [ledger](../../05-meta-and-planning/CLAIMS.md) and [last decision](../phase-013-charged-record/FINAL-MEMO.md). Searched the project and [context](../../01-context/RESEARCH-BRIEF.md) for weak input, source off, dark counts, minimum background, Fermi projector, determinantal tests and false reports. Additional directions and full label constraints activate 013-19, 013-20 and 013-23. The first web screen covered postselection, constrained hypothesis testing, rank-one fermion covariance changes and excess-electron filtering. Read the [previous audits](../phase-013-charged-record/bibliography/) and the [supplement](bibliography/).
+
+## Fixed problem and loss
+
+Keep the two known full-line orbitals, sharp zero-temperature filled channel, one incident electron, equal priors for the auxiliary sign comparison, all logical states for the required response, resolved terminal occupations and no source-status record. The control uses a fresh empty memory, orthonormal zero-trace gates on the 100 ps interval, fixed phase clock, single 112 GHz pole, zero internal Hamiltonian, two transmissions of 4/5 and adjustable third in $[0,4/5]$, joint command RMS at most two. Allow arbitrary complex gates as in [CD1–CD5](../phase-013-charged-record/DRIVE.md). No hardware setting rotation on a trial. A stochastic map of the complete word must send 000 to failure. No postselection.
+
+Use the [JT1–JT2](../phase-012-joint-register/JOINT-TARGET.md) adjacent-rotor target with all its labels and complementary failure. Require $q=1$ and $v=133/1000$ exactly. Minimize probability of **any** report on an otherwise identical run without the extra electron. Keep all incident probabilities unnormalized. Compare to the old MIXED scheme, its 0.3781432 lower bound over every recalibration of its decoder and the global lower floor from [CB1–CB7](../phase-013-charged-record/SOURCE-OFF.md). A fair design improvement must beat the old upper bound. A strict improvement over any decoder on MIXED needs to beat the lower one. Report the extra source-off datum separately from qubit calibration and from the binary sign loss.
+
+## Tests before analysis
+
+1. Test whether the weak-input trace bound is close to sharp once every incident state must produce the required output. Use the orthogonal strong mode, common reporting effect and aperture compression. Try a common effect testing relaxation and a sharper projection loss. Seek a stronger bound even for arbitrary measurements after collection. Check assumptions on correlations with unobserved modes.
+2. For a calibrated register minimize the charged allocation cost on the whole sphere rather than only its integral. Test which directions, scarce words and capacities bind. Derive a rigorous general characterization even if the inner optimization has no strictly feasible solution on a boundary. Examine the phase 013 receiver as a calibration case.
+3. Search physical pulses and the postprocessing jointly. Start with the mixed triple, challenge its reflection symmetry and grouping, and keep rejected trials. Screen in binary64, certify the rounded design by outward or analytic bounds on every row and the exact one-pole cost. Include a direct time calculation independent of the sine formulas. No finite search supplies a global lower bound.
+4. Control the infinite complement and exact yield. A limit must produce a genuine physical optimizer or matching necessary and sufficient conditions at the prescribed point. Disclose whether it gives an effective two-sided rate. Test a physical source-off comparator with systematic assumptions and a finite sample criterion. Distinguish the actual conditional calibration, shot count, pulse coupling and charge integration. No claim of hardware validation or priority.
+
+## Decisions after inspection
+
+Equation (4) of [BF1](FIXED.md) determined the pulse objective after affine rules performed poorly. The chosen smoothing, margins, price exploration and discarded approximations are documented in [BR1](RECEIVER.md). A sharper tail bound was added when the coarse mass bound did not determine unique digital cutoffs. The final anti-symmetry test became a [whole-sphere readout theorem](ROTATION.md) within the fixed capture plane. The finite game and extremal recovery in [BG1–BG2](DUAL.md) address the boundary directly. The 20-bit cutoffs and sample sizes were selected from the calculated gap, before any empirical test.
+
+## Supplementary calibration check
+
+After the zero-slack B allocation was certified, test whether *some* decoder still gives strict separation for all calibrated effects and off laws in an explicit neighborhood, keeping q and v fixed. Allow retuning the decoder to the true parent. This is a separate sufficient sensitivity bound, with a deliberately suboptimal decoder. No change to the nominal optima, physical pulse budget or closure criterion.

@@ -1,0 +1,62 @@
+214 real equations, residual below 1e-40, inverse norm bound 1.5e9, defect below 1e-12
+six full slacks positive and ten positive principal compressions
+active rank-one strings 0 1 2 3 4 7 12 13 14 15
+PASS critical path count 10
+ten-path coefficient at 1e-9 17590482 17590483
+eleven-path coefficient at 1e-9 20945932 20945933
+possible best split strings 12 15
+PASS leading coefficients
+visibility quarters 2
+base 627694932 627694974
+split 0 627955225 627955268
+split 1 627695190 627695233
+split 4 627696201 627696243
+split 12 628028301 628028344
+split 13 627694932 627694975
+gain 333327 333411
+visibility quarters 3
+base 632731999 632732042
+split 0 632998001 632998043
+split 1 632732160 632732202
+split 4 632732808 632732850
+split 12 633068461 633068503
+split 13 632731999 632732042
+gain 336420 336504
+PASS calibrated comparison
+three copies of each row at .5 629647185 629647213
+PASS thirty paths
+matched
+raw (0, 2) 521276717 521284751
+raw (1, 3) 522876226 522884260
+raw (0, 1, 2, 3) 521750822 521758952
+early 522076472 522084506
+gain 317520 333683
+crossed
+raw (0, 2) 636898322 636906356
+raw (1, 3) 642611573 642619607
+raw (0, 1, 2, 3) 623473451 623481582
+early 639754948 639762982
+gain 16273367 16289531
+PASS translated packets
+common 623477556647874 623477556830842
+upper excluding 0 622064598613799
+upper excluding 1 623477487415653
+upper excluding 2 623477487415654
+upper excluding 3 622064598613799
+upper excluding 4 623471796847097
+upper excluding 7 623471796847097
+upper excluding 12 621300280897852
+upper excluding 15 621300280897852
+upper excluding noncore 623477556162399
+fixed 0 623477555085739 623477555255940
+fixed 9/40000 623477556866874 623477557037075
+PASS positive onset
+perturbed upper at 1e-15 623452617057131
+PASS uniform first-order witness
+nearest amplitude .05, paths 570
+exponential ceiling at 1e-12 623807999898
+uniform witness floor at 1e-12 624094519507
+margin floor at 1e-12 31760102
+PASS matched neighbors
+alternating groups: 20 paths, margin floor at 1e-12 4351759540
+PASS alternating test

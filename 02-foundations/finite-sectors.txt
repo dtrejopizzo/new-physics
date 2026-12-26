@@ -1,0 +1,25 @@
+214 real equations, residual below 1e-40, inverse norm bound 1.5e9, defect below 1e-12
+six full slacks positive and ten positive principal compressions
+active rank-one strings 0 1 2 3 4 7 12 13 14 15
+PASS critical path count 10
+ten-path coefficient at 1e-9 17590482 17590483
+eleven-path coefficient at 1e-9 20945932 20945933
+possible best split strings 12 15
+PASS leading coefficients
+Seven phase settings checked
+scale 1e12
+fallback ++ 632557692778 632557692902
+fallback +- 632557693263 632557693387
+fallback contrast 361 608
+paired ++ 624913911589 624913916465
+paired +- 625620843198 625620848074
+paired contrast 706926734 706936484
+paired reverse +- 624206979980 624206984856
+cut margin floor 241843535
+PASS finite triangle discrimination
+population loss 17680183610 17680183691
+alternative loss 979826740 979826821
+alternative ++ 624307232546 624307237421
+alternative +- 624412917725 624412922601
+alternative contrast 105680305 105690055
+PASS alternative control

@@ -1,0 +1,6 @@
+detuning 0 microkelvin example 143
+detuning 1 microkelvin example 14300
+low-tail upper x 1e12 129024
+loaded TV upper x 1e12 840147
+comparator TV upper x 1e12 202100
+PASS

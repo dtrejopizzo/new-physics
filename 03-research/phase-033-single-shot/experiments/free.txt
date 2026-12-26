@@ -1,0 +1,13 @@
+inner and outer remainders below 1e-8 and 1e-7
+time ((-7, 3), (3, 17), (-72, -7))
+window mass x 10^9, floored 979820015
+window mass x 10^9, floored 988444496
+window mass x 10^9, floored 998133733
+p floor x 10^6 988599
+visibility ceiling x 10^6 688904
+position ((-6, 16), (-26, -6), (16, 48))
+window mass x 10^9, floored 975147397
+window mass x 10^9, floored 973782560
+window mass x 10^9, floored 998331985
+p floor x 10^6 982220
+visibility ceiling x 10^6 692244

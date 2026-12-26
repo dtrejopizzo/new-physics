@@ -1,0 +1,4 @@
+grid 577 shared radius x 1e6 367400
+integrated penalty x 1e9 <= 261285
+failure x 1e9 >= 54892790 required <= 54831766
+excludes 35700000 PASS

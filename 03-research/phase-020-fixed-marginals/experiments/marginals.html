@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Equal marginals, different joint records</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f4ee;color:#192f39;font:16px/1.45 -apple-system,system-ui,sans-serif}
+main{width:min(1100px,94%);margin:30px auto}.tag{font:600 12px ui-monospace,monospace;text-transform:uppercase;letter-spacing:.16em;color:#12665b}h1{font:normal clamp(30px,4.3vw,50px)/1.1 Georgia,serif;margin:10px 0 12px}p{margin:0}header p{max-width:810px;color:#4a5c64}
+section{display:grid;grid-template-columns:minmax(0,1fr) 310px;gap:15px;margin-top:22px}article,aside{background:white;border:1px solid #dbe0dc;border-radius:14px;padding:20px}aside{display:flex;flex-direction:column;gap:14px}h2{font-size:17px;margin:0}svg{width:100%;display:block;margin:5px 0}svg text{font:14px -apple-system,system-ui,sans-serif;fill:#445c65}
+.row,.chips{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.chips{justify-content:flex-start;gap:16px;margin:10px 0 0}.chips span{font-size:14px}.chips i{width:22px;display:inline-block;vertical-align:middle;border-top:3px solid #06786d;margin-right:6px}.chips .old{border-top:3px dashed #bb5a23}.chips .area{background:#eef0e4;height:12px;border:1px solid #d5dcc9}
+button{border:1px solid #bbc9c6;background:white;color:#284b4c;font:inherit;font-size:14px;border-radius:7px;padding:5px 10px;cursor:pointer}button[aria-pressed=true]{background:#125753;color:white;border-color:#125753}
+button:focus-visible,input:focus-visible{outline:3px solid #d16624;outline-offset:4px}output{color:#076b63;font-weight:bold;font-variant-numeric:tabular-nums}input{width:100%;accent-color:#06786d;cursor:pointer;margin:12px 0 8px}
+small,.muted,footer{color:#52646a;font-size:14px}.number{color:#12665b;font-weight:600;font-size:22px;font-variant-numeric:tabular-nums}.number span{color:#b3521b}.box{padding-top:12px;border-top:1px solid #e1e5e1}
+table{border-collapse:collapse;width:100%;margin-top:8px;font-size:14px;font-variant-numeric:tabular-nums}th,td{padding:5px 0;text-align:right}td:first-child,th:first-child{text-align:left}.key{padding:12px 14px;background:#edf6f2;border-radius:8px;font-size:15px}footer{margin:15px 0 8px}a{color:#17655d}
+@media(max-width:860px){section{grid-template-columns:1fr}main{margin:18px auto}article,aside{padding:14px}}
+@media(max-width:560px){svg text{font-size:19px}.chips{gap:9px}.chips span{font-size:12px}.chips i{width:16px}.row{font-size:14px}}
+</style></head>
+<body><main>
+<header><div class="tag">Electron observables &nbsp; / &nbsp; 020</div>
+<h1>Equal marginals, different joint records</h1>
+<p>Two energy channels exchange probability at each time. Follow the curves over a full 100 ps cycle. Each channel keeps its total, and adding the channels gives the same time trace.</p></header>
+<section><article>
+<div class="row"><h2 id="view">Joint densities</h2><div><button id="pair" aria-pressed="true">Both rows</button> <button id="delta" aria-pressed="false">Changes</button> <button id="sum" aria-pressed="false">Sum</button></div></div>
+<div class="chips" id="keys"></div>
+<svg id="plot" role="img" aria-label="Time traces of the central energy rows at the selected mixing weight" viewBox="0 0 670 355"></svg>
+<div class="row"><label for="weight">Reported mixing weight λ</label><output id="value" for="weight"></output></div>
+<input id="weight" type="range" min="0" max="100" step="1" value="25">
+<p id="caption" class="muted"></p>
+</article>
+<aside>
+<div><h2>Each row integrated over time</h2><table>
+<thead><tr><th>Index</th><th>Original</th><th>Modified</th></tr></thead>
+<tbody id="rates"></tbody></table></div>
+<div class="key" id="message"></div>
+<div class="box"><h2>Joint event over all weights</h2><div class="number"><span>20.1664%</span> → 20.6998%</div>
+<p class="muted">Count the indicated row in each interval (shading denotes index 0) and count all other outcomes as misses. The selection swaps rows halfway through the weight range.</p></div>
+<div class="box"><h2>Full-state reconstruction</h2><div class="number"><span>2133.30</span> → 2104.63</div><p class="muted">Lower is better. The coefficient uses every input state and all labels, including failure.</p></div>
+</aside></section>
+<footer>Illustration for the equal orbital mixture. Densities are per unit cycle and unit weight, with all incident trials counted. Other energy rows stay fixed. The event rates and the asymptotic worst squared Bloch error use the whole experiment. These are model predictions. <a href="../COUPLING.md">Construction</a> · <a href="coupling.txt">Certified bounds</a></footer>
+</main>
+<script>
+"use strict";
+const $=id=>document.getElementById(id),a=.94828809798251245,c=.05890923473005545,b=.18488393083391875,d=-.26724416616963255;
+const Q=(a*a+c*c+b*b+d*d)/2,L=a*b+c*d,Z=(a*a+c*c-b*b-d*d)/2;
+let mode="pair";
+function eventAt(phi,w){
+ const z=Math.cos(phi),u=Math.sqrt(1-w*w),x=u*z,B=u*u*(1-z*z),G=4*z*z-1;
+ const X=w*B*(-G/4-x*(2*z*z-1)/2),h=w*B*(2*x-1)*G/4;
+ const diff=.4*(Q*x*X+L*X+Z*h);
+ return [.4*(Q+L*x+Z*w),.4*(Q+L*x-Z*w),diff];
+}
+function draw(){
+ const w=1-Number($("weight").value)/50, k=mode==="sum", delta=mode==="delta";
+ $("value").textContent=(Number($("weight").value)/100).toFixed(2);
+ for(const key of ["pair","delta","sum"])$(key).setAttribute("aria-pressed",String(mode===key));
+ $("view").textContent=k?"Sum over energy":delta?"Changes by row":"Joint densities";
+ const chip=(s,cl)=>'<span><i class="'+cl+'"></i>'+s+'</span>';
+ $("keys").innerHTML=k?chip("Original and modified coincide",""):chip(delta?"Index 0":"Modified","")+chip(delta?"Index −1":"Original","old")+(delta?"":chip("Index 0 selected","area"));
+ const X=t=>65+589*t,Y=r=>delta?165-2400*r:k?304-445*r:304-640*r;
+ const text=(x,y,s,align="middle")=>'<text x="'+x+'" y="'+y+'" text-anchor="'+align+'">'+s+'</text>';
+ let out="",lines=[[],[],[],[]],means=[0,0,0,0],peak=0;
+ if(mode==="pair" && w!==0){
+  for(let j=0;j<8;j++){
+   const row=(Math.cos((j+.5)*Math.PI/2)*w<0)?"0":"−1";
+   if(row==="0")out+='<rect x="'+X(j/8)+'" y="32" width="73.7" height="272" fill="#eef0e4"/>';
+   if(![2,4,6].includes(j))out+=text(X((j+([1,3,5].includes(j)?1:.5))/8),22,"m "+row);
+  }
+ }
+ const grid=delta?[-.05,-.025,0,.025,.05]:k?[0,.2,.4,.6]:[0,.1,.2,.3,.4];
+ for(const r of grid)out+='<path d="M65 '+Y(r)+' H654" stroke="'+(r===0?"#93a8ab":"#d6dfdf")+'"/>'+text(55,Y(r)+5,r===0?"0":Number(r.toFixed(3)),"end");
+ for(let j=0;j<=5;j++)out+=text(X(j/5),326,20*j);
+ out+=text(X(.5),351,"Time in the cycle (ps)");
+ for(let i=0;i<=512;i++){
+   const [p,q,g]=eventAt(2*Math.PI*i/512,w),vals=[p,q,p+g,q-g];
+   if(i<512)vals.forEach((v,j)=>means[j]+=v/512);
+   peak=Math.max(peak,Math.abs(g));
+   (k?[p+q]:delta?[-g,g]:vals).forEach((v,j)=>lines[j].push((i?"L":"M")+X(i/512).toFixed(2)+" "+Y(v).toFixed(2)));
+ }
+ for(const j of (k?[0]:delta?[1,0]:[2,3,0,1])){
+   const old=!k&&(delta?j===0:j<2);
+   out+='<path d="'+lines[j].join(" ")+'" stroke="'+(old?"#bb5a23":"#06786d")+'" fill="none" stroke-width="'+(old?2.5:3.4)+'" '+(old?'stroke-dasharray="7 5"':'')+'/>';
+ }
+ $("plot").innerHTML=out;
+ const pct=x=>(x*100).toFixed(3)+"%";
+ $("rates").innerHTML=[0,1].map(j=>'<tr><td>'+(j?"−1":"0")+'</td><td>'+pct(means[j])+'</td><td>'+pct(means[j+2])+'</td></tr>').join("");
+ $("caption").textContent=k?"The traces coincide at every time. Other energy rows are identical in both records.":delta?"At each time the two changes add to zero. Each change also integrates to zero over a cycle.":w===0?"At λ = 0.5 the joint event has a tie on a set of zero measure. Both rows have the same rate.":"The labels above the plot give the index selected for the joint event in each interval. The higher time average belongs to index "+(w>0?"0.":w<0?"−1.":"neither row.");
+ $("message").textContent=peak<1e-10?"At this weight the two rules coincide. Move the slider to 0.25 or 0.75.":"The largest change on this time grid is "+peak.toFixed(4)+" in density. The two changes cancel exactly at each time.";
+ return [peak,Math.max(Math.abs(means[0]-means[2]),Math.abs(means[1]-means[3]))];
+}
+$("weight").oninput=draw;
+for(const key of ["pair","delta","sum"])$(key).onclick=()=>{mode=key;draw()};
+draw();
+</script></body></html>

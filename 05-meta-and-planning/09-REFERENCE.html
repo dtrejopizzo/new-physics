@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Una referencia finita · Finite phase reference</title>
+<style>
+:root{--ink:#163340;--paper:#f7f7f0;--teal:#007467;--rust:#a84823;--line:#c8d3d1}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.48 system-ui,sans-serif}main{width:min(946px,92%);margin:24px auto}header{display:flex;align-items:center;justify-content:space-between;gap:10px}header strong{font-size:.76rem;letter-spacing:.1em;color:var(--teal)}
+h1{font:600 clamp(30px,4vw,45px)/1.06 Georgia,serif;max-width:820px;margin:18px 0 14px}
+p{margin:8px 0 14px}button{cursor:pointer;border:1px solid #9cadaa;background:white;border-radius:9px;padding:9px 12px;color:inherit;font:inherit}button:hover{background:#e9f5ef}button:focus-visible,input:focus-visible{outline:3px solid #d6743b}
+section{background:#fff;border:1px solid var(--line);padding:19px;border-radius:16px;margin:18px 0}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+input{width:100%;margin:16px 0;accent-color:var(--teal)}output{font-variant-numeric:tabular-nums}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}h2{font-size:1rem;margin:0}article output{font-size:clamp(27px,4vw,36px);font-weight:650;color:var(--teal)}article+article output{color:var(--rust)}
+.meter{background:#e4ece9;height:13px;border-radius:3px;overflow:hidden;margin:6px 0 14px}.meter div{height:100%;background:var(--teal)}#gainBar{background:var(--rust)}
+small,footer{font-size:.91rem}strong{font-weight:650}a{color:#00675d}.levels{display:flex;gap:12px;padding:13px 0 6px}.levels>span{flex:1;border-top:3px solid var(--teal);padding:5px 0}.levels>span:nth-child(2){border-color:var(--rust)}.levels output{display:block;font-weight:600}
+@media(max-width:600px){.grid{grid-template-columns:1fr;gap:12px}.levels{font-size:.8rem}section{padding:15px}.row{justify-content:flex-start}button{font-size:.88rem}}
+</style></head><body><main>
+<header><strong id="eyebrow"></strong><button id="language">English</button></header>
+<h1 id="title"></h1><p id="lead"></p>
+<section>
+<div class="row"><label id="setting" for="b"></label><output id="value" for="b"></output></div>
+<input type="range" min="1" max="999999" step="1" value="333333" id="b">
+<div class="row"><button id="weak"></button><button id="equal"></button><button id="peak"></button></div>
+<div class="levels"><span><span class="n">0</span><output id="p0"></output></span><span><span class="n">1</span><output id="p1"></output></span><span><span class="n">2</span><output id="p2"></output></span></div>
+<small id="energy"></small></section>
+<section><div class="grid">
+<article><h2 id="local"></h2><output id="rms"></output><div class="meter"><div></div></div><p id="localText"></p></article>
+<article><h2 id="finite"></h2><output id="gain"></output><div class="meter"><div id="gainBar"></div></div><p id="finiteText"></p></article>
+</div><small id="interpret"></small></section>
+<footer><p id="scope"></p><a href="../03-research/phase-023-reference-limits/SIGNAL.md">QS5–QS7</a> · <a href="06-ASSESSMENT.md" id="back"></a></footer>
+</main><script>
+const get=id=>document.getElementById(id);
+const put=(id,t)=>{get(id).textContent=t};
+let es=true,b=1/3;
+const copy={
+eyebrow:['FÍSICA CUÁNTICA  /  023','QUANTUM PHYSICS  /  023'],
+language:['English','Español'],
+title:['Misma precisión local, distinta capacidad para reconocer un desplazamiento','Same local precision, different ability to recognize a shift'],
+lead:['El mismo electrón y una referencia de tres niveles. Cambiá la probabilidad del nivel intermedio y compará dos preguntas distintas con el mismo presupuesto de energía.','The same electron and a three-level reference. Change the middle-level probability and compare two questions at the same energy budget.'],
+setting:['Probabilidad del nivel 1 en la referencia','Probability of level 1 in the reference'],
+weak:['Nivel 1 casi vacío','Nearly empty level 1'],equal:['Tres niveles iguales','Three equal levels'],peak:['Máxima ventaja','Peak advantage'],
+energy:['La referencia es pura y coherente. Los niveles 0 y 2 tienen igual peso. La media siempre es una excitación.','The reference is pure and coherent. Levels 0 and 2 have equal weight. Mean excitation is always one.'],
+local:['Estimar dos cambios infinitesimales','Estimate two infinitesimal shifts'],
+localText:['Producto mínimo de los errores de estimación de posición y de impulso cerca de cero. Se conserva el 100 % de la precisión óptima local.','Minimum product of the estimation errors for position and momentum shifts near zero. The full local precision is preserved.'],
+finite:['Distinguir entre +4 nm y −4 nm','Distinguish +4 nm from −4 nm'],
+finiteText:['Fracción de la mejor ventaja sobre el azar que queda en esta familia. Con un solo eje conocido, vale 2√(b(1−b)), donde b es la probabilidad del nivel 1.','Fraction of the best advantage over chance retained in this family. For one known axis it is 2√(b(1−b)), where b is the level 1 probability.'],
+interpret:['El 100 % de la ventaja significa conservar toda la mejora sobre un acierto del 50 %. El porcentaje de acierto absoluto depende también de la señal. Cada pregunta permite optimizar su propia medición.','Keeping 100% of the advantage means retaining all the improvement over 50% success. Absolute success also depends on the signal. Each question permits its own optimized measurement.'],
+scope:['Predicción matemática del modelo QS5, con 80 % de eficiencia, escala de 100 nm y señal par de fases preparadas. La precisión local exige distinguir infinitos sectores. Los extremos b = 0 y b = 1 quedan excluidos porque se pierde la sensibilidad lineal. Sin datos experimentales.','Mathematical prediction of QS5 with 80% efficiency, length 100 nm and a phase-shaped even signal. Local precision requires resolving infinitely many sectors. The endpoints b = 0 and b = 1 are excluded because linear sensitivity is lost. No experimental data.'],
+back:['Evaluación del proyecto','Project assessment']};
+function render(){
+ document.documentElement.lang=es?'es':'en';
+ for(const key in copy)put(key,copy[key][es?0:1]);
+ const fmt=(v,d)=>v.toFixed(d).replace('.',es?',':'.');
+ const pct=v=>fmt(100*v,4)+' %';
+ put('value','b = '+fmt(b,6));
+ get('b').setAttribute('aria-valuetext',pct(b));
+ for(let j=0;j<3;j++){put('p'+j,pct(j===1?b:(1-b)/2));document.querySelectorAll('.n')[j].textContent=(es?'Nivel ':'Level ')+j}
+ put('rms',fmt((3-2*Math.sqrt(2))/.8,6)+' ℏ');
+ const gain=2*Math.sqrt(b*(1-b));put('gain',pct(gain));get('gainBar').style.width=100*gain+'%';
+}
+function choose(v){b=v;get('b').value=Math.round(1e6*v);render()}
+get('language').onclick=()=>{es=!es;render()};
+get('weak').onclick=()=>choose(1e-6);get('equal').onclick=()=>choose(1/3);get('peak').onclick=()=>choose(.5);
+get('b').oninput=e=>choose(Number(e.target.value)/1e6);
+render();
+</script></body></html>

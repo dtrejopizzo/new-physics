@@ -1,0 +1,14 @@
+angle 0 cells 2090 contrast lower x 1e9 637677419 C2 upper x 1e9 788847
+angle 30 cells 2130 contrast lower x 1e9 637470942 C2 upper x 1e9 789048
+angle 60 cells 2112 contrast lower x 1e9 637377089 C2 upper x 1e9 789141
+angle 90 cells 2090 contrast lower x 1e9 637509348 C2 upper x 1e9 789032
+angle 120 cells 2065 contrast lower x 1e9 637446667 C2 upper x 1e9 788860
+angle 150 cells 2041 contrast lower x 1e9 637520299 C2 upper x 1e9 788768
+hexagon gap x 1e12 49373300000 drift x 1e9 499800
+hexagon excludes 23600000 B x 1e12 >= 41353472220 threshold x 1e12 <= 41242250105
+raw-EP excludes 20000000 sigma x 1e9 >= 124711153 B x 1e12 >= 71015794931 threshold x 1e12 <= 70867432382
+eight-EP excludes 20900000 sigma x 1e9 >= 127463677 B x 1e12 >= 71007365882 threshold x 1e12 <= 70867432382
+raw-TX excludes 5400000 sigma x 1e9 >= 71091456 B x 1e12 >= 100223257731 threshold x 1e12 <= 100000000001
+table-EP excludes 42900000 sigma x 1e9 >= 182391269 B x 1e12 >= 71009047942 threshold x 1e12 <= 70867432382
+table-TX excludes 49500000 sigma x 1e9 >= 195938801 B x 1e12 >= 71165730225 threshold x 1e12 <= 70867432382
+PASS

@@ -1,0 +1,7 @@
+k 1 flags 5 equal-weight floor x1e9 3313708498
+k 2 flags 10 equal-weight floor x1e9 6422205101
+k 3 flags 10 equal-weight floor x1e9 7318833724
+k 4 flags 5 equal-weight floor x1e9 7748015748
+k 5 flags 1 equal-weight floor x1e9 8000000000
+threshold 7.858, trials 1620000 one-sided error below .000066
+PASS

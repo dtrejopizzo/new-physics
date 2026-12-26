@@ -1,0 +1,3 @@
+# Bibliography
+
+Read after the [design](../DESIGN.md). 26 December 2026. Rehashed the [Google Storage quant-ph index](../../../05-meta-and-planning/20-GOAL.md) with matching SHA-256. Title search for post-measurement information or projective simulability returned 1003.0716, 1804.09693, 2109.03581 and quant-ph/0608014. Checked the [public primary preprint](https://arxiv.org/pdf/2109.03581) and the [archived version and journal details, item 6](../../../00-references/delayed-axis/). Ha, Kim and Kwon, v2, Figure 2 and Theorem 2 cover active triangles and segments. Conditional on charge one, sign priors are reweighted by sector mass. Their general qubit solution is a direct competitor. No priority claimed for three decisions or the existence of a qubit advantage.

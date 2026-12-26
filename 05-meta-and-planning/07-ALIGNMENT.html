@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dos estados, los mismos histogramas</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f6f1;color:#172f38;font:16px/1.47 system-ui,sans-serif}
+main{width:min(1040px,94%);margin:0 auto;padding:30px 0}
+h1,h2,p{margin:0} h1{font:500 clamp(28px,4.5vw,47px)/1.12 Georgia,serif;letter-spacing:-.03em;margin:12px 0}
+p{max-width:82ch;color:#39535c} small,footer{font-size:13px;color:#4f6268}header,section>div,.states,.buttons{display:flex;justify-content:space-between;align-items:center;gap:10px}
+header{border-bottom:1px solid #afbeba;padding-bottom:10px}header span{font-weight:750;text-transform:uppercase;font-size:12px;letter-spacing:.14em}
+button{font:inherit;font-size:14px;background:transparent;color:inherit;padding:5px 10px;border:1px solid #a1b2b0;cursor:pointer;border-radius:6px}
+button:hover,button[aria-pressed=true]{color:white;background:#163844}
+.grid,.states{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px;align-items:stretch}
+section,article{border:1px solid #d4dcd9;background:white;padding:20px;border-radius:12px}
+h2{font-size:16px;letter-spacing:-.015em}article h2{font-size:18px;color:var(--color)}
+input{width:100%;margin:20px 0 9px;accent-color:#16695f;cursor:pointer}
+output{font-variant-numeric:tabular-nums;color:#125c58;font-size:21px;font-weight:700}
+table{width:100%;border-spacing:4px;font-variant-numeric:tabular-nums;margin-top:10px}
+th,td{font-size:14px;text-align:center;padding:7px 1px;font-weight:500;border-radius:4px}
+td[data-v]{font-weight:700;font-size:16px;background:var(--color);color:white;padding:15px 2px}
+th{font-size:13px;color:#465c63}tr:first-child th{padding:2px}
+.total{background:#edf0ec}svg{display:block;width:100%;height:100px}
+aside{margin-top:18px;padding:16px 20px;border-left:4px solid #307264;background:#e3eee9;min-height:78px}
+footer{margin-top:18px}
+@media(max-width:780px){.grid,.states{grid-template-columns:1fr;gap:10px;margin-top:12px}main{padding:15px 0}section,article{padding:14px}td[data-v]{font-size:14px;padding:10px 1px}th,td{font-size:12px}body{font-size:15px}.buttons{gap:3px}.buttons button{font-size:13px}}
+</style></head>
+<body><main>
+<header><span data-en="Electron model · 006">Modelo electrónico · 006</span><button id="lang">English</button></header>
+<h1 data-en="Two states, identical histograms">Dos estados, los mismos histogramas</h1>
+<p data-en="Compare opposite superpositions of two known orbitals. Each incident electron yields a pixel and a phase bin, or a miss. Row and column totals match. The information is in which outcomes occur together.">Comparamos dos superposiciones de signo opuesto en dos orbitales conocidos. Cada electrón da un píxel y un sector de fase, o queda sin detectar. Las filas y las columnas suman lo mismo en ambos estados. La información está en qué resultados aparecen juntos.</p>
+<div class="grid">
+<section><div><h2><label for="d" data-en="Detector offset">Desplazamiento del detector</label></h2><output for="d" id="offset"></output></div>
+<input type="range" id="d" min="0" max="100" value="0" step="0.5">
+<div class="buttons"><button data-d="0">0 nm</button><button data-d="50">50 nm</button><button data-d="100">100 nm</button></div>
+<small data-en="Fixed period of 200 nm. Move the two position pixels.">Período fijo de 200 nm. Mové los dos píxeles de posición.</small></section>
+<section><div><h2 data-en="Relative Fisher information">Información de Fisher relativa</h2><output id="fisher"></output></div>
+<svg role="img" viewBox="0 0 360 102" aria-label="Fisher / Fisher(0)">
+<path d="M38 10H344M38 46H344M38 82H344" stroke="#cedbd9" fill="none"/>
+<g fill="#48616c" font-family="system-ui" font-size="10"><text x="3" y="14">100%</text><text x="18" y="85">0%</text><text x="36" y="98">0</text><text x="184" y="98">50</text><text x="312" y="98">100 nm</text></g>
+<path id="curve" fill="none" stroke="#0d7469" stroke-width="2.6"/><path id="mark" stroke="#384c57" stroke-dasharray="2 3"/><circle id="dot" r="5" fill="#123d46" stroke="white" stroke-width="1.6"/>
+</svg><small data-en="Sensitivity at the mixed state, relative to alignment.">Sensibilidad en el estado mixto central, respecto del alineado.</small></section>
+</div>
+<div class="states" id="states"></div>
+<aside aria-live="polite" id="explain"></aside>
+<footer data-en="Theoretical probabilities per incident electron, including 20% misses. Phase labels are bin centers. Identical repetitions give access to the joint distribution. No individual electron is assigned sharp position and momentum. Basis in Phase 006, Z1–Z4.">Probabilidades teóricas por electrón incidente, con un 20 % de fallos. Los ángulos indican centros de sectores. Para conocer la distribución conjunta hacen falta muchas preparaciones idénticas. Ningún electrón individual recibe valores exactos de posición y momento. Fundamento en la fase 006, Z1–Z4.</footer>
+</main>
+<script>
+'use strict';
+const $=s=>document.getElementById(s), pi=Math.PI, a=Math.sqrt(27/(8*pi*pi+27))
+const attenuation=d=>d===50?0:1-4*d/200+Math.sin(4*pi*d/200)/pi
+const xy=d=>[38+3.06*d,82-72*attenuation(d)**2]
+$('curve').setAttribute('d',Array.from({length:201},(_,i)=>(i?'L':'M')+xy(i/2)).join(' '))
+let en=false
+const pct=(x,n=2)=>(100*x).toFixed(n).replace('.',en?'.':',')+'%'
+function values(d,s){
+  return [1,-1].map(j=>[0,1,2].map(k=>.8/6*(1+s*j*Math.SQRT2*a*Math.cos(k*2*pi/3)*attenuation(d))))
+}
+function draw(){
+ const d=Number($('d').value),[x,y]=xy(d)
+ $('offset').textContent=String(d).replace('.',en?'.':',')+' nm'
+ $('fisher').textContent=pct(attenuation(d)**2,1)
+ $('mark').setAttribute('d','M'+x+' 10V82')
+ $('dot').setAttribute('cx',x);$('dot').setAttribute('cy',y)
+ document.querySelectorAll('[data-d]').forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset.d)===d))
+ $('states').innerHTML=[1,-1].map(s=>{
+ const col=s===1?'13,102,96':'147,66,30', rows=values(d,s)
+ const cells=rows.map((r,i)=>'<tr><th scope="row">'+(i?'B':'A')+'</th>'+r.map(p=>'<td data-v="'+p+'" style="background:rgba('+col+','+(p*4)+');color:'+(p>.144?'white':'#112f37')+'">'+pct(p)+'</td>').join('')+'<td class="total">'+pct(.4,0)+'</td></tr>').join('')
+ return '<article style="--color:rgb('+col+')"><h2>'+(en?'State ':'Estado ')+(s===1?'+x':'−x')+'</h2><table><tr><th>'+(en?'Pixel':'Píxel')+'</th><th>0°</th><th>120°</th><th>240°</th><th>Total</th></tr>'+cells+'<tr class="total"><th>Total</th><td>'+pct(.8/3)+'</td><td>'+pct(.8/3)+'</td><td>'+pct(.8/3)+'</td><td>80%</td></tr></table></article>'
+ }).join('')
+ const u=pct(values(d,1)[0][0]),v=pct(values(d,-1)[0][0])
+ $('explain').textContent=d===50?(en?'At a quarter period all six cells match. Even the paired record loses all state information on this code. At 100 nm the contrast returns with the pixels exchanged.':'A un cuarto de período coinciden las seis celdas. Incluso el registro conjunto pierde toda la información del estado en estos dos orbitales. A 100 nm el contraste vuelve con los píxeles intercambiados.'):(en?'Look at pixel A and phase 0°. Its probability is '+u+' for +x and '+v+' for −x. Move to 50 nm to erase the contrast without changing the states.':'Mirá el píxel A y la fase de 0°. La probabilidad es '+u+' para +x y '+v+' para −x. Probá con 50 nm para borrar el contraste sin cambiar los estados.')
+}
+$('d').oninput=draw
+document.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{$('d').value=b.dataset.d;draw()})
+document.querySelectorAll('[data-en]').forEach(el=>el.dataset.es=el.textContent)
+$('lang').onclick=()=>{en=!en;document.documentElement.lang=en?'en':'es';$('lang').textContent=en?'Español':'English';document.querySelectorAll('[data-en]').forEach(el=>el.textContent=el.dataset[en?'en':'es']);document.title=document.querySelector('h1').textContent;draw()}
+draw()
+</script></body></html>

@@ -1,0 +1,3 @@
+# Bibliography
+
+Read after the [design](../DESIGN.md). 26 December 2026. SHA-256 verified for the [Google Storage quant-ph index](../../../05-meta-and-planning/20-GOAL.md). Searched all titles for post-measurement information, postmeasurement information and optimality conditions for quantum measurements. Hits 1003.0716, 1804.09693, 2109.03581, 2109.04169, 2412.17435 and quant-ph/0608014. Checked [Ha, Kim and Kwon](https://arxiv.org/pdf/2109.03581), v2, Theorem 1 and Eq. 47 on edge solutions, alongside the [phase 044 comparison](../../phase-044-finite-witness/bibliography/). Optimality boundaries in the qubit sector can follow from their general classification. No priority assumed for an asymptotic reformulation.

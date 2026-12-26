@@ -1,0 +1,8 @@
+directions 1260 live vertices 6751582 total 21674585
+score l1 units 459196924588 base price units 805665766261
+peak units 24275446001691520 trace 1
+upper < 0.9999050446
+score floors 14.6406351833 20.6752997732
+counts E T Ttail Tinf 606 527 125 2
+ET visibility < 0.08 after drift
+PASS

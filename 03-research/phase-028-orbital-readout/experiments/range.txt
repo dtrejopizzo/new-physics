@@ -1,0 +1,17 @@
+carrier scale nm^-1 [0.0085280306, 0.0085280307]
+maximum relative k nm^-1 [0.0051516780, 0.0051516781]
+radius nm 10 height meV 61/5
+energy unit meV [11.3730809282, 11.3730809283]
+dimensionless height [1.0727084487, 1.0727084488]
+maximum b [0.0515167801, 0.0515167802]
+radius nm 8 height meV 88/5
+energy unit meV [17.7704389504, 17.7704389505]
+dimensionless height [0.9904088497, 0.9904088498]
+maximum b [0.0412134240, 0.0412134241]
+ratio bounds at D [2.0622485087, 2.7561824257]
+tail coefficient <= 0.0059138432
+negative and positive slopes <= 0.3488223723 0.3561824257
+reference timing error <= 0.0002271448
+square port error <= 0.0002427364 total <= 0.0004698812
+smooth port error <= 0.0002400641 total <= 0.0004672088
+PASS

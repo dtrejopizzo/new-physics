@@ -1,0 +1,13 @@
+reference coefficient [1388.6435031331, 1388.6466040714]
+relative gain ceiling [0.0000000000, 0.0092484442]
+relative gain ceiling without exact code marginals [0.0000000000, 0.0098738122]
+false acceptance ideal [0.0000000000, 0.0072558010]
+null upper on mean count [0.3600000000, 0.3600000000]
+alternative lower on mean count [13.0744200000, 13.0744200000]
+false rejection with drift allowance [0.0000000000, 0.0024992055]
+false rejection from marginal counts [0.0000000000, 0.0080631599]
+false acceptance with drift allowance [0.0000000000, 0.0034884984]
+rotated relative gain [0.0102732332, 0.0102732348]
+affinity after 730000 trials [0.2026613202, 1.0000000000]
+affinity after 400000 trials [0.2096101077, 1.0000000000]
+PASS

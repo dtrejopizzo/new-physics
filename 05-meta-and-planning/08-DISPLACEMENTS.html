@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dos desplazamientos y una medición</title>
+<style>
+:root{--ink:#17303e;--sea:#007567;--paper:#f6f6ef;--line:#ced8d4;--rust:#a34920}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.47 system-ui,sans-serif}
+main{width:min(1000px,93%);margin:0 auto;padding:24px 0}
+h1,h2,p,figure{margin:0}h1{font:500 clamp(30px,4.5vw,48px)/1.12 Georgia,serif;letter-spacing:-.024em;margin:15px 0 9px}
+p{max-width:89ch;color:#415561}small,footer,figcaption{font-size:13px;color:#455c65}
+header,label,.numbers,.actions,.key{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header{border-bottom:1px solid #aabbb4;padding-bottom:10px;font-size:12px;letter-spacing:.13em;font-weight:720;text-transform:uppercase}
+button{padding:6px 11px;font:500 14px system-ui;color:inherit;background:transparent;border:1px solid #97aaa7;border-radius:7px;cursor:pointer}
+button:hover{background:var(--ink);color:white}
+.grid{display:grid;grid-template-columns:1.07fr 1fr;gap:15px;margin:20px 0;align-items:stretch}
+figure,section{background:white;border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}
+h2,label{font-size:16px;font-weight:650}
+svg{display:block;width:100%;margin-top:7px}
+.key{flex-wrap:wrap;justify-content:flex-start;font-size:13px;gap:18px;margin:2px 0 10px}
+.key b:before{display:inline-block;content:'';width:20px;margin-right:7px;vertical-align:middle;border-top:3px solid var(--sea)}
+.key b:last-child:before{border-top:3px dashed var(--rust)}
+input{display:block;width:100%;margin:7px 0 17px;accent-color:var(--sea);cursor:pointer}
+output,strong{font-variant-numeric:tabular-nums;color:var(--sea);font-weight:700;white-space:nowrap}
+output{font-size:19px}
+.numbers{margin:20px 0 13px;gap:6px;border-top:1px solid var(--line);padding-top:14px}
+.numbers div{width:50%}
+strong{display:block;font-size:clamp(21px,2.5vw,28px)}
+#best{color:var(--ink)}
+aside{padding:14px;background:#e5f2ee;border-radius:8px;margin-top:12px;font-size:14px}
+footer{border-top:1px solid var(--line);padding-top:13px}footer b{color:var(--ink)}
+@media(max-width:800px){.grid{grid-template-columns:1fr}.grid section{grid-row:1}main{padding:16px 0}section,figure{padding:15px}label{font-size:14px}body{font-size:15px}.actions button{font-size:13px}.key{gap:7px}input{margin-bottom:11px}.numbers small{font-size:12px}}
+</style></head>
+<body><main>
+<header><span data-en="Local estimation · 022">Estimación local · 022</span><button id="lang">English</button></header>
+<h1 data-en="Two displacements, one measurement">Dos desplazamientos y una medición</h1>
+<p data-en="How precisely can we estimate a small position shift and a momentum kick applied to a known state? Choose the preparation energy and the detection efficiency. Allocate the available information between the two estimates.">¿Con qué precisión podemos estimar un pequeño desplazamiento de posición y un impulso aplicados a un estado conocido? Elegí la energía de preparación y la eficiencia del detector. Repartí la información disponible entre las dos estimaciones.</p>
+<div class="grid">
+<figure>
+<h2 data-en="Attainable Fisher information">Información de Fisher alcanzable</h2>
+<svg id="plot" role="img" aria-label="Fisher, q/L, pL/ℏ" viewBox="0 0 415 345"></svg>
+<div class="key"><b data-en="Optimal frontier">Frontera óptima</b><b data-en="Gaussian bound">Cota gaussiana</b></div>
+<figcaption data-en="The axes show information per incident particle. The shaded triangle is attainable with three labels plus erasure. Above the dashed curve, a single fixed Gaussian probe without a correlated reference cannot suffice.">Los ejes muestran información por partícula incidente. El triángulo sombreado se alcanza con tres resultados más un fallo. Por encima de la curva punteada, una sola sonda gaussiana fija sin referencia correlacionada resulta insuficiente.</figcaption>
+</figure>
+<section>
+<label for="energy"><span data-en="Mean excitation N">Excitación media N</span><output id="N"></output></label>
+<input type="range" min="0" max="4" value="1" step=".05" id="energy">
+<label for="eff"><span data-en="Detection efficiency">Eficiencia de detección</span><output id="eta"></output></label>
+<input type="range" min="10" max="100" value="80" step="1" id="eff">
+<label for="share"><span data-en="Share given to position">Fracción destinada a posición</span><output id="frac"></output></label>
+<input type="range" min="0" max="100" value="50" step="1" id="share">
+<div class="actions"><button id="balance" data-en="Equal split">Reparto igual</button><button id="reset" data-en="First excited state">Primer estado excitado</button></div>
+<div class="numbers"><div><small data-en="Your error product">Producto de errores</small><strong id="product"></strong></div><div><small data-en="Minimum at this energy">Mínimo a esta energía</small><strong id="best"></strong></div></div>
+<small data-en="Products of estimation standard deviations at the origin. Smaller is better. The estimator is locally unbiased.">Productos de desviaciones estándar de estimación en el origen. Cuanto menor, mejor. El estimador es localmente insesgado.</small>
+<aside id="explain" aria-live="polite"></aside>
+</section>
+</div>
+<footer><b data-en="What is being optimized? ">¿Qué se optimiza? </b><span data-en="The probe and analyzer may change with every choice. This slice uses diagonal Fisher matrices for q/L and pL/ℏ, one signal mode, a known phase and independent erasure. The plot rescales with the information budget. The preparation inequality ΔX ΔP ≥ ℏ/2 still holds. These are model predictions from KT3–KT5.">La preparación y el analizador pueden cambiar en cada punto. El gráfico usa matrices de Fisher diagonales para q/L y pL/ℏ, un modo de señal, fase conocida y pérdida independiente. La escala se adapta al presupuesto de información. La relación de preparación ΔX ΔP ≥ ℏ/2 sigue vigente. Son predicciones del modelo KT3–KT5.</span></footer>
+</main>
+<script>
+'use strict'
+const $=id=>document.getElementById(id)
+let en=false
+function values(n,eta,f){
+ const r=(Math.sqrt(n+1)+Math.sqrt(n))**2,t=2*eta*r
+ return {t,x:t*f,y:t*(1-f),min:2/t,prod:f===0||f===1?Infinity:1/(t*Math.sqrt(f*(1-f)))}
+}
+function fmt(x,k=3){return Number.isFinite(x)?x.toFixed(k).replace('.',en?'.':','):'∞'}
+function draw(){
+ const n=+$('energy').value,e=+$('eff').value/100,f=+$('share').value/100
+ const {t,x,y,min,prod}=values(n,e,f)
+ $('N').textContent=fmt(n,2);$('eta').textContent=fmt(e*100,0)+'%';$('frac').textContent=fmt(f*100,0)+'%'
+ $('product').textContent=fmt(prod)+' ℏ';$('best').textContent=fmt(min)+' ℏ'
+ const a=60,b=285,w=305,h=243,xx=z=>a+w*z/t,yy=z=>b-h*z/t
+ let out='<g fill="#314958" font-family="system-ui" font-size="12"><text x="14" y="16">'+(en?'Momentum':'Momento')+'  ·  '+fmt(y,2)+'</text>'
+ out+='<path d="M60 42V285H365Z" fill="#d7efe8"/>'
+ for(let i=0;i<=4;i++){
+ const v=t*i/4,X=xx(v),Y=yy(v)
+ out+='<path d="M'+X+' 42V285 M60 '+Y+'H365" stroke="#c5d4d0" stroke-dasharray="3 3"/>'
+ out+='<text text-anchor="end" x="51" y="'+(Y+4)+'">'+fmt(v,2)+'</text><text text-anchor="middle" x="'+X+'" y="305">'+fmt(v,2)+'</text>'
+ }
+ const curve=[]
+ for(let i=0;i<=300;i++){const X=t*(e/t)**(2-2*i/300);curve.push(xx(X)+','+yy(e*e/X))}
+ out+='<path d="M60 42V285H365" fill="none" stroke="#617982"/><path d="M60 42L365 285" stroke="#007567" stroke-width="3"/><polyline points="'+curve.join(' ')+'" stroke="#a34920" stroke-dasharray="6 4" stroke-width="2.6" fill="none"/>'
+ out+='<path d="M60 '+yy(y)+'H'+xx(x)+'V285" fill="none" stroke="#112e40" stroke-dasharray="3 3"/><circle cx="'+xx(x)+'" cy="'+yy(y)+'" r="6.8" fill="#102f45" stroke="white" stroke-width="2.2"/>'
+ out+='<text x="366" y="334" text-anchor="end">'+(en?'Position':'Posición')+'  ·  '+fmt(x,2)+'</text></g>'
+ $('plot').innerHTML=out
+ $('explain').textContent=!isFinite(prod)?(en?'One direction is missing. Two locally unbiased estimates with finite covariance are impossible.':'Falta una dirección. Es imposible estimar ambas sin sesgo local y con covarianza finita.'):(en?'At this efficiency the fixed Gaussian bound is '+fmt(1/e)+' ℏ. '+(prod<1/e-1e-9?'This point beats the bound.':'This point does not beat the bound.'):'A esta eficiencia la cota para una sonda gaussiana fija es '+fmt(1/e)+' ℏ. '+(prod<1/e-1e-9?'Este punto mejora esa cota.':'Este punto no mejora esa cota.'))
+}
+for(const id of ['energy','eff','share'])$(id).oninput=draw
+$('balance').onclick=()=>{$('share').value=50;draw()}
+$('reset').onclick=()=>{$('energy').value=1;$('eff').value=80;$('balance').click()}
+document.querySelectorAll('[data-en]').forEach(node=>node.dataset.es=node.textContent)
+$('lang').onclick=()=>{en=!en;document.documentElement.lang=en?'en':'es';$('lang').textContent=en?'Español':'English';document.querySelectorAll('[data-en]').forEach(node=>node.textContent=node.dataset[en?'en':'es']);document.title=document.querySelector('h1').textContent;draw()}
+draw()
+</script></body></html>

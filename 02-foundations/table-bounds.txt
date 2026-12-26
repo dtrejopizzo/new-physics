@@ -1,0 +1,8 @@
+primal channel, recovery cap and dual recovery matrix positive
+all 160 conditional probabilities priced, 7.600e-8 < 1-affinity < 7.605e-8
+lower prices in units 1e-15 787314860 -483274678
+reference second moment units 1e-15 152048448
+PASS
+adaptive excluded cap 52500000 equal-prior error above .00223
+stationary sufficient cap 56000000 each error below .0021
+PASS adaptive and stationary margins

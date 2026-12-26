@@ -1,0 +1,8 @@
+# Charged-record programs
+
+These four reviewed, self-contained Python programs use the standard library. No Monte Carlo samples, fitted parameters or third-party routines enter. Read [design](../DESIGN.md), [drive](../DRIVE.md) and [the mixed readout](../MIXED.md) first. From this directory use `python3 -I -S -B screen.py`, then each filename below in order. [Outputs](../experiments/) were saved on CPython 3.9.6, arm64 macOS. For fresh directories and comparison run the [verifier](../../../05-meta-and-planning/verify.py) as documented at the root.
+
+1. [screen.py](screen.py) uses the reviewed 012 Fourier core and the preliminary nine-sine table. It explores nine pairs of grouping rules and smooths five candidates. No rigorous decision relies on optimization accuracy.
+2. [extend.py](extend.py) starts from the rounded nine-sine (3,2) candidate. It prints 15- and 21-sine refinements. The last three arrays are the ordered inputs REFLECTED, PULSES, MIXED in the independent calculations.
+3. [mixed.py](mixed.py) uses outward arithmetic from 012, three-column Gram–Schmidt, exact cell integrals, determinant identities, charges and group inverses, [both frontiers](../FRONTIERS.md), [source-off tests](../SOURCE-OFF.md) and digital thresholds. Inputs GINT and RINT are lower endpoints in units of 10^-16 with a one-unit interval from [JT4](../../phase-012-joint-register/experiments/target.txt).
+4. [temporal.py](temporal.py) independently uses copied integer arrays, full time-domain quadrature, cumulative integration and a direct grouped inverse. See [CI1](../INDEPENDENT.md). The two quadrature orders test stability and sign. The interval certificate establishes the strict feasibility comparisons.

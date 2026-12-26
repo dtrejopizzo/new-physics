@@ -1,0 +1,27 @@
+# Coherent records and the price of choosing a measurement early
+
+**Status** CLOSED on 12 December 2026. The program remains OPEN.
+
+## Record check
+
+Reviewed the [fixed question](README.md), [criteria and later choices](DESIGN.md), [priority](bibliography/PRIORITY.md), [routes 025-1 through 025-21](../../05-meta-and-planning/ROUTES-INDEX.md), [claims](../../05-meta-and-planning/CLAIMS.md), [proofs](CHARGED.md), [controls](TEST.md), [checks](checks/) and [receipts](experiments/). This completes the fixed-marginal comparison requested by [024](../phase-024-delayed-axis/FINAL-MEMO.md). The preparation controls in [composite motion](../../02-foundations/COMPOSITE-MOTION.md) remain in force.
+
+## Answer
+
+**PROVED WA1–WA2.** The [general comparison](MEMORY.md) has two possible losses. A classical preparation label has to work across all detector blocks. An analyzer may instead wait to learn the block before reading a neutral spectator. Even this order can lose information available to a joint measurement. Equality to the joint optimum requires one common steering measurement and subsequent conditional tests attaining all positive-weight block optima with the same answer menu. The reductions to purifications and ensembles have substantial precedents.
+
+**PROVED WC1–WC6.** A neutral qubit strictly beats every classical preparation label for every nonzero finite step in the specified four-report test, although the early-axis optima coincide. The signal is an equal mixture of number levels 0 and 2, displaced along one randomly chosen axis. The analyzer shares a fresh balanced reference on levels 0 and 1. The label commits to both possible sign answers before the axis is disclosed. No spectator survives disclosure. The best refined classical ensemble through step 0.8 consists of the two opposite imaginary superpositions. The quantum advantage survives even over a block-dependent spectator-first protocol. It starts at order $|h|^3$. A diagonal reference removes all sign information here.
+
+**NUMERICAL WE1.** At 80 percent retention and step 0.8, the optimal joint score of 0.783616147 exceeds the best classical 0.766383173 and the ordered 0.771059605. With the axis known beforehand both main competitors can reach 0.796454322. At step 0.04 the joint excess over classical is only about 0.00000448. **NO-GO WE4.** The first five active sectors miss a diagnostic excess of 0.012 over the ordered receiver at step 0.8. They still achieve 0.781939325 with all other trials guessed and counted.
+
+**PROVED WN1–WN4.** The [changed marginal](NO-TOKEN.md) tests timing alone. With parity symmetry on levels 0 through 2, a purifying memory of sufficient dimension, no reference oscillator, four reports and nonzero step, strict advantage occurs exactly when all three populations are positive. Even diagonal preparation flags at fixed forty-five-degree phases fail because a displaced column changes sign. **NUMERICAL WN5.** A different rank-two input permits 0.761819932 with two quantum reports against 0.733730563 with four classical ones at step 0.8. Full-rank examples use a three-state spectator.
+
+**PROVED WT1–WT3, WT5.** For the [temporal test](TEMPORAL.md) the block is a classical charge word and a conditional spectator measurement is already unrestricted after that word. The classical value uses the radius of a set sum and the coherent value uses the sum of the radii. At the classical optimizer one occupation bit suffices classically. Retaining only that bit before the spectator measurement removes the coherent gain. **NUMERICAL WT4.** On plane C the sharp classical ceiling over bases is 0.729119649. A coherent readout in that basis achieves 0.730998575 with two reports and 0.732832634 with four. This task concerns an applied two-rail rotation. The paper's original discrimination ensemble and detector transmission convention are distinct from the spatial erasure model. No global optimization of that coherent basis is asserted.
+
+## Limits and next decision
+
+**PROVED WE5.** The [population bound](TEST.md) controls both rival ceilings even for coherent leakage from the two-level code. **CONDITIONAL WE6.** The count test retains a predicted crossing under the stated additional input tolerances. These supplementary choices followed the first full replay.
+
+**PROVED WE2.** The motional preparation product stays at $3\hbar/2$ for this primary input. Changing the spectator energy representation can destroy the coherent gain. **CONDITIONAL WE3, WT6.** The [spatial test](TEST.md) and [temporal test](TEMPORAL.md) assume calibrated sources, memory and conditional controls. They describe incident counts under declared error budgets. No hardware observation, substructure inference, free coherent clock or universal uncertainty law follows. **CITED WP0.** [Prior work](bibliography/PRIORITY.md) covers the general memory mechanism. Independent priority remains unresolved.
+
+**OPEN.** Can a coherent record still beat every classical preparation strategy when one finite phase reference must pay for both preparation and readout? Require signal motion and the spectator to start free of any unpriced phase, common total input budgets and identical external drives. Specify which remnants of the preparation apparatus may survive to the readout. In particular a retained coherent remnant can be another spectator. Test against all allowed classical strategies and their best allocation. Keep the two articles and the general uncertainty question open to independent review.

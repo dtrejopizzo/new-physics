@@ -1,0 +1,27 @@
+# Design · Two independent TV tolerances
+
+## Record check
+
+13 December 2026. Read the [entry](../../README.md), [rules](../../GUIDELINES.md), [brief](../../01-context/RESEARCH-BRIEF.md), [assessment](../../05-meta-and-planning/02-STATUS.md), [plan](../../05-meta-and-planning/01-PLAN-quantum-uncertainty.md), [routes through 036-22](../../05-meta-and-planning/ROUTES-INDEX.md), [claims](../../05-meta-and-planning/CLAIMS.md), [current goal](../../05-meta-and-planning/05-GOAL.md) and [036 decision](../phase-036-early-request/FINAL-MEMO.md). Searched the project and [context](../../01-context/) for deficiency, approximate sampling, approximate simulation, negative mass, clipped kernel, output error and postprocessing distance. Compare [EY1–3](../phase-036-early-request/STABILITY.md) with [the earlier source review](../phase-012-joint-register/bibliography/SIMULATION-REVIEW.md). Web screening covered total variation for quantum measurement postprocessing, finite outcome measurement uncertainty and signed mass corrections including [1512.00104](https://arxiv.org/abs/1512.00104) and [1604.00382](https://arxiv.org/abs/1604.00382). Track exact comparisons and gaps in [bibliography](bibliography/).
+
+## Decision and resources fixed before numerical work
+
+Use exactly d₉(ET,.08) of EY1. For a fixed encoder, take the supremum over calibrated linear raw POVMs with statewise total variation at most .0005 relative to QN1, then the infimum over normalized marginal decoders informed of the calibration and then the worse of the two marginal errors over all states. Minimize this over all fixed stochastic encoders with eight bright labels plus a separate rejection label. The loss is the half variation norm per marginal. Keep the ET request known, full [QM1](../phase-032-three-packets/MARGINALS.md) state domain, single incident trial, fixed spin, reference, LF4, 100 ps and all other [036 resources](../phase-036-early-request/DESIGN.md). The target on each axis remains 8 percent ideal incident law and 92 percent of its maximally mixed law. Count rejected trials. A joint conditional product can supply both outputs. No hidden message, postselection or per-input calibration. State any finite arithmetic cost separately.
+
+Compare to .0005 **output** TV as specified in the plan. This is an imposed yardstick. The numerical equality with input drift does not follow from a device model. A strict positive finite lower bound and an upper bound on the same side of this threshold settle the scale test. Require both bounds and a refinement argument. Specify events, scale in physical units, tails, uncertainty and what can be tested using a finite sample budget. Give a resource-matched PX control from EX2. No inference from a theoretical bound to achievable experimental precision.
+
+## Opposing predictions and checks
+
+The nine-message obstruction may be substantial at finite resolution. Alternatively the adverse events could have too little mass to matter at this tolerance. A signed inverse does not count as a decoder. Test correction of signed laws, direct approximate simulation and localization of the obstruction on finite events. Include unknown signs of perturbations, randomized assignments, conditioning of inverse maps and failure of injectivity. Compare the full continuum and finite-bin bounds. Test for unphysical tails, unsupported spectral points and confusion of visibility with decision probability. Do not insert the earlier auxiliary trace gap as TV. Preserve failures. Date choices made after inspection. No priority or publication claim.
+
+## Control after inspection · 13 December 2026
+
+Preliminary signed-law searches suggest that the largest pointwise shortfall may sit in a weak region. Test two additional implications. Does the construction produce the energy law and a finite time histogram **exactly** at the same retention and calibration, retaining the exterior as a reported bin? Can even eight reports approach these two observables at .0005 TV? Keep all other decisions. Use T/12 time bins over an integer number of T-wide blocks about the origin and compare finer grids. The binning choices and table are informed by the search. Test the rank obstruction quantitatively on aggregated energy and time events, or mark that extension open. Separate width of a reported time bin from real apparatus speed. A known detection law is required for recalibration.
+
+## Additional robustness check after inspection · 13 December 2026
+
+The preliminary signed masses are small enough that a frozen decoder could plausibly meet the same output tolerance without drift information. Test the stronger quantifier by reserving a common nonnegative part of the nominal marginals, including on the time histogram. Quantify the change in accuracy, and give a finite rounding policy if the margin suffices. This check cannot substitute for the original full calibrated and finite-event tests.
+
+## Digital realization after the scale decision · 13 December 2026
+
+Export the complete 28-bit nominal cutoff arrays in addition to the binary trial. Certify them directly against the rounded nominal response on the finite bin targets. Use the exact worst pair of digital rows to budget arbitrary .0005 raw TV change without recalibration. Keep the fractions, ordering and no-postselection rule of XMT1. This check concerns the finite outputs only. Keep the previous full-axis result separate.

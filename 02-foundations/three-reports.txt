@@ -1,0 +1,3 @@
+Matching principal minors 32
+Projected minors 808/43025 4044/215125
+Difference -4/215125

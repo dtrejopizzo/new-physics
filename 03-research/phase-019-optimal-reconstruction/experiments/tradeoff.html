@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reconstruction and sign contrast · Phase 019</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#172f38;background:#f5f4ef;font:16px/1.5 -apple-system,BlinkMacSystemFont,sans-serif}main{width:min(1060px,94%);margin:32px auto}header,nav,.row,section,.rail{display:flex;align-items:center;justify-content:space-between;gap:12px}.kicker{font:600 12px ui-monospace,monospace;letter-spacing:.13em;color:#12665b;text-transform:uppercase}h1{font:normal clamp(31px,4vw,49px)/1.12 Georgia,serif;margin:10px 0 14px}p{margin:0}.sub{max-width:800px;color:#4b6068}button{border:1px solid #9caeac;font:inherit;color:inherit;background:transparent;cursor:pointer;border-radius:8px;padding:7px 14px}button[aria-pressed=true]{color:white;background:#124d4d;border-color:#124d4d}button:focus-visible,input:focus-visible{outline:3px solid #bf672b;outline-offset:4px}section{margin:24px 0 15px;align-items:stretch;gap:16px}.box{background:white;border:1px solid #d9dfdb;border-radius:14px;padding:20px}article{flex:1;min-width:0}aside{width:315px;display:flex;flex-direction:column;gap:15px}h2{font-size:17px;margin:0 0 4px}svg{display:block;width:100%;margin-top:10px;overflow:visible}svg text{font:14px -apple-system,sans-serif;fill:#4c5e63}.small,footer{font-size:14px;color:#506267}input{width:100%;accent-color:#127569;margin:13px 0 5px;cursor:pointer}.val{font:600 32px/1.25 ui-rounded,-apple-system,sans-serif;color:#135f58;font-variant-numeric:tabular-nums}#title{font-weight:600}.stat{padding-bottom:12px;border-bottom:1px solid #dee4df}.row strong{color:#125f58}#note{font-size:15px}.rail{margin-top:9px;justify-content:flex-start;flex-wrap:wrap}.rail button{font-size:14px;padding:4px 10px}.key{padding-left:14px;border-left:4px solid #bd5c2a}footer{padding:3px 0 16px}a{color:#12665b}
+@media(max-width:810px){header,section{flex-direction:column;align-items:stretch}nav{justify-content:flex-start}aside{width:100%}.box{padding:14px}main{margin:19px auto}svg text{font-size:17px}}@media(max-width:480px){.row{font-size:14px}svg text{font-size:19px}.small{font-size:13px}}
+</style></head>
+<body><main><header><div class="kicker">Electron observables &nbsp; / &nbsp; 019</div><nav aria-label="Encoding"><button id="time" aria-pressed="true">Temporal</button><button id="space" aria-pressed="false">Spatial</button></nav></header>
+<h1>How much precision does a sign cost?</h1>
+<p class="sub">Choose the minimum contrast between two opposite states on one electron. The curve shows how well the same record can reconstruct an unknown state from many independent preparations.</p>
+<section><article class="box"><h2>Reconstruction efficiency</h2><p class="small">Best unconstrained coefficient divided by the best coefficient at the required contrast</p>
+<svg role="img" aria-label="Maximum efficiency versus required fraction of the largest possible total variation" viewBox="0 0 620 315" id="chart"></svg>
+<div class="row"><label for="req">Minimum share of maximum contrast</label><strong id="level"></strong></div>
+<input type="range" id="req" min="0" max="100" step=".01" value="90">
+<div class="rail"><button id="free">Best precision</button><button id="ninety">90% contrast</button><button id="max">Maximum contrast</button></div>
+</article>
+<aside class="box" aria-live="polite"><div class="stat"><div id="title"></div><div class="val" id="prob"></div><div class="small">Correct decision on one copy, equal priors</div></div>
+<div class="stat"><b>Worst squared error coefficient</b><div class="val" id="cost"></div><div class="small" id="eff"></div></div>
+<p id="note"></p><div id="ref" class="small key"></div></aside></section>
+<footer><b>Scope</b> &nbsp; BR2 model · 100 ps · visibility 0.133 · source-off ceiling 0.42 · one common failure outcome. The successful labels may change. A contrast of 90% means 90% of the largest total variation, not 90% correct. The coefficient is the limit of copy count times minimax squared Bloch error. Values use rounded model parameters. <a href="../TRADEOFF.md">Derivation</a> · <a href="precision.txt">Numerical bounds</a></footer>
+</main>
+<script>
+"use strict";
+const $=id=>document.getElementById(id),t=.44781448478566334,a=.09809670225380795,v=.133,b=Math.sqrt(v*v-a*a),rotor=2133.29743061;
+let temporal=true,atBreak=false;
+function draw(){
+ const d=temporal?b:v, u=1/Math.sqrt(temporal?2:3), req=atBreak?u:Number($("req").value)/100, s=Math.max(req,u);
+ const coeff=x=>x>=1?Infinity:temporal?(1+a)/t*((1/(x*x)+1/(1-x*x))/(d*d)+(1-t-t*a)/(a*a)):(1/(x*x)+4/(1-x*x))/(t*d*d);
+ const C=coeff(s), base=coeff(u), eff=x=>base/coeff(Math.max(x,u)),pct=x=>(100*x).toFixed(2)+"%";
+ $("time").setAttribute("aria-pressed",String(temporal));$("space").setAttribute("aria-pressed",String(!temporal));
+ $("level").textContent=pct(req);$("title").textContent=temporal?"Covariance sign":"Coherence sign";
+ $("prob").textContent=((1+t*d*s)*50).toFixed(5)+"%";$("cost").textContent=Number.isFinite(C)?C.toFixed(2):"Unbounded";
+ $("eff").textContent=pct(eff(req))+" of best efficiency";
+ $("note").textContent=req<=u?"An optimal design already supplies "+pct(u)+" of maximum contrast. Its sign accuracy is shown above.":s>=1?"At maximum contrast a direction becomes invisible. The worst squared error is one at every sample size.":"Above "+pct(u)+" of maximum contrast, the other directions lose precision. Each further increase has a strict cost.";
+ $("ref").textContent=temporal?"The diluted rotor gives 50.70791% correct and a coefficient of 2133.30. The optimized record changes its labels.":"The controlled spatial code uses a planar triple with two signs. Its sign test reads a coherence in the encoded state.";
+ const X=x=>68+521*x,Y=y=>254-217*y,L=(x,y,w,z,c="#dce3e1",extra="")=>'<line x1="'+x+'" y1="'+y+'" x2="'+w+'" y2="'+z+'" stroke="'+c+'" '+extra+'/>',
+ T=(x,y,txt,anc="middle")=>'<text x="'+x+'" y="'+y+'" text-anchor="'+anc+'">'+txt+'</text>';
+ let html='<rect x="68" y="37" height="217" width="'+(521*u)+'" fill="#edf8f3"/>';
+ for(let j=0;j<=4;j++){const f=j/4;html+=L(68,Y(f),589,Y(f))+T(56,Y(f)+5,25*j+"%","end")+T(X(f),278,25*j+"%");}
+ html+=T(330,308,"Required contrast")+T(X(u),21,"Limit at "+pct(u))+L(X(u),27,X(u),254,"#60988e",'stroke-dasharray="4 4"');
+ let path="";for(let i=0;i<=500;i++){const x=i/500;path+=(i?"L":"M")+X(x)+","+Y(eff(x));}
+ html+='<path fill="none" stroke="#117465" stroke-width="4" d="'+path+'"/>';
+ if(temporal){const x=X((.5070790997*2-1)/(t*b)),y=Y(base/rotor);html+='<rect x="'+(x-6)+'" y="'+(y-6)+'" width="12" height="12" fill="#bd5c2a"/>'+T(x,y+28,"Diluted rotor");}
+ html+=L(X(req),Y(eff(req)),X(req),254,"#183743",'stroke-dasharray="4 4"')+'<circle cx="'+X(req)+'" cy="'+Y(eff(req))+'" r="7" fill="#142f3a" stroke="white" stroke-width="2"/>';
+ $("chart").innerHTML=html;
+}
+$("req").oninput=()=>{atBreak=false;draw()};$("free").onclick=()=>{atBreak=true;$("req").value=100/Math.sqrt(temporal?2:3);draw()};
+$("ninety").onclick=()=>{$("req").value=90;$("req").oninput()};$("max").onclick=()=>{$("req").value=100;$("req").oninput()};
+$("time").onclick=()=>{temporal=true;atBreak?$("free").click():draw()};$("space").onclick=()=>{temporal=false;atBreak?$("free").click():draw()};draw();
+</script></body></html>

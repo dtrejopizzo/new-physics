@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Espín y movimiento · Dos pruebas con un electrón</title>
+<style>
+:root{color-scheme:light;--ink:#152840;--muted:#41566a;--teal:#076964;--blue:#2c5189;--rust:#a0401d;--rule:#cdd7da;--sheet:#fff;--bg:#f3f6f7}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--ink:#eaf4f7;--muted:#bccad7;--teal:#78ddd5;--blue:#9ab9ff;--rust:#ffb597;--rule:#425466;--sheet:#172633;--bg:#101d27}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,sans-serif}
+main{max-width:990px;margin:2em auto;padding:0 1.1em}h1,h2,p{margin:.35em 0 .6em}h1{font:600 clamp(29px,5vw,46px)/1.1 Georgia,serif;max-width:19em}
+h2{font-size:1.24em;line-height:1.25}p{color:var(--muted)}.k{font-size:13px;text-transform:uppercase;color:var(--teal);letter-spacing:.09em;font-weight:700}
+aside,section{background:var(--sheet);border:1px solid var(--rule);padding:1.3em;border-radius:14px}
+aside,article{display:grid;grid-template-columns:1fr 1fr;gap:1em;margin:1em 0}
+label{font-weight:650}output,strong,summary{font-variant-numeric:tabular-nums}output,strong{float:right}input{display:block;width:100%;margin:.75em 0;accent-color:var(--teal)}
+small{font-size:.85rem;color:var(--muted)}.line{margin-top:1.25em;font-size:1rem}.track{height:13px;border-radius:6px;background:var(--bg);margin:.3em 0;position:relative}
+.fill{border-radius:6px;height:100%;background:var(--teal)}.blue{background:var(--blue)}.edge:after{content:"";position:absolute;top:-4px;bottom:-4px;left:80%;border-left:2px dashed var(--rust)}
+.call{font-size:1.6em;letter-spacing:-.03em;font-weight:650;color:var(--teal);margin:.45em 0 0}
+a,summary{color:var(--teal)}summary{cursor:pointer}footer,details{margin:1.3em 0}
+@media(max-width:720px){aside,article{grid-template-columns:1fr}main{margin:1em auto}section,aside{padding:1em}}
+</style>
+<main>
+<div class="k">Física de un electrón · Modelo ideal</div>
+<h1>¿Dónde está la información que recuperamos?</h1>
+<p>El electrón puede recorrer dos caminos. Su espín y su movimiento pueden estar correlacionados. Cambiá la coherencia y probá qué ocurre cuando el horario de llegada también transmite el mensaje.</p>
+<aside aria-label="Ajustes">
+<div><label for="v">Coherencia del espín <output id="vv" for="v">100 %</output></label>
+<input id="v" type="range" min="0" max="100" value="100"><small>Se aplica a ambas pruebas. Al llegar a cero se pierde la fase relativa.</small></div>
+<div><label for="q">Marca de tiempo <output id="qq" for="q">10 %</output></label>
+<input id="q" type="range" min="0" max="100" value="10"><small>Solo en la segunda prueba. En esta fracción de los intentos el horario identifica el mensaje sin error.</small></div>
+</aside>
+<article aria-live="polite">
+<section><div class="k">01 · Dos signos equiprobables</div><h2>Comparar espín e interferencia</h2>
+<p>Se elige una fase entre dos alternativas. Cada medición aislada da resultados al azar. La coincidencia entre ambas permite adivinar la fase.</p>
+<div class="line">Una sola medición parcial<strong>50 %</strong></div><div class="track"><div class="fill blue" style="width:50%"></div></div>
+<div class="line">Comparando los signos<strong id="binary"></strong></div><div class="track"><div id="bb" class="fill"></div></div>
+<div class="call" id="gain"></div><small>Ganancia en puntos porcentuales al comparar los dos resultados.</small></section>
+<section><div class="k">02 · Cinco mensajes equiprobables</div><h2>Actuar una vez sobre el espín</h2>
+<p>La preparación inicial puede entrelazar espín y movimiento. Se elige el mensaje después. El lector puede medir ambos juntos. El azar da un 20 %.</p>
+<div class="line">Solo se modifica el espín<strong id="five"></strong></div><div class="track edge"><div id="ff" class="fill blue"></div></div>
+<div class="line">Con horario informativo<strong id="tag"></strong></div><div class="track edge"><div id="tt" class="fill"></div></div>
+<div class="call" id="excess"></div><small>Distancia en puntos al máximo ideal del 80 % sin la marca. La línea punteada indica ese máximo.</small></section>
+</article>
+<h2>Qué significaría superar el 80 %</h2>
+<p>Habría que revisar qué más cambió al elegir el mensaje. El horario puede producir ese exceso en un electrón elemental. En un experimento real hay que contar los intentos fallidos y controlar el reloj, los campos, el detector y la incertidumbre estadística.</p>
+<details><summary>Cómo se calculan las probabilidades</summary>
+<p>Si v es la coherencia entre 0 y 1, la probabilidad de acertar el signo es (1 + v)/2. Para los cinco mensajes, con ruido de fase oculto, el óptimo es P = 2(1 + v)/5. Con una fracción q de horarios que identifican el mensaje, el óptimo pasa a q + (1 − q)P.</p>
+<p>Las dos pruebas tienen objetivos y probabilidades de azar diferentes. Ninguna mide simultáneamente posición y momento exactos. Las curvas son predicciones matemáticas sin datos experimentales.</p></details>
+<footer><a href="../02-foundations/INTERNAL-RECORDS.md#one-spin-operation-with-unrestricted-prior-correlations">Demostraciones y supuestos</a> · <a href="06-ASSESSMENT.md">Estado de la investigación</a></footer>
+</main>
+<script>
+"use strict";
+const by=id=>document.getElementById(id);
+function calc(v,q){const two=(1+v)/2,five=2*(1+v)/5;return [two,five,q+(1-q)*five]}
+function num(p){return Number((100*p).toFixed(3)).toLocaleString('es-AR',{maximumFractionDigits:3})}
+function update(){
+ const v=Number(by('v').value)/100,q=Number(by('q').value)/100;
+ const [two,five,tag]=calc(v,q);
+ for(const [key,p] of [['vv',v],['qq',q],['binary',two],['five',five],['tag',tag]])by(key).textContent=num(p)+' %';
+ for(const [key,p] of [['bb',two],['ff',five],['tt',tag]])by(key).style.width=(p*100)+'%';
+ by('gain').textContent='+'+num(two-.5);
+ by('excess').textContent=(tag>.80000001?'+':'')+num(tag-.8);
+}
+for(const key of ['v','q'])by(key).addEventListener('input',update);
+update();
+</script>
+</html>

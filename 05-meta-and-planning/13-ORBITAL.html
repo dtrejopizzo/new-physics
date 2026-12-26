@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>El mensaje en el retraso · A message in the delay</title>
+<style>
+:root{--ink:#153444;--teal:#006c63;--rust:#ae451e;--paper:#f7f7f0;--rule:#c8d4d2;--soft:#e2f1ea}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.46 system-ui,sans-serif}
+main{width:min(960px,93%);margin:20px auto 40px}
+header,.row,.legend{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header strong,.tag{font-size:.76rem;color:var(--teal);letter-spacing:.11em;text-transform:uppercase}
+h1{font:600 clamp(32px,5vw,52px)/1.06 Georgia,serif;margin:15px 0}
+p{margin:8px 0 14px}h2,h3{font-size:1.12rem;margin:0 0 8px}h3{font-size:1rem}
+section{margin-top:16px;border:1px solid var(--rule);background:white;border-radius:16px;padding:20px}
+button{font:inherit;cursor:pointer;color:inherit;padding:8px 14px;background:white;border:1px solid #a4c0b9;border-radius:10px}
+button:hover{border-color:var(--teal);background:#f1f9f6}
+button[aria-pressed=true]{background:var(--teal);color:white;border-color:var(--teal)}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #dd8155;outline-offset:3px}
+output,b,td{font-variant-numeric:tabular-nums}output{font-weight:700}
+.control{display:flex;align-items:center;gap:14px}input[type=range]{flex:1;width:100%;min-width:0}
+input{accent-color:var(--teal)}.control button{width:40px;padding:6px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:14px}
+.legend{justify-content:flex-start;gap:18px;margin:14px 0 4px;font-size:.9rem}
+.legend span:before{content:"";display:inline-block;width:23px;border-bottom:3px solid var(--teal);margin:0 7px 4px 0}
+.legend span+span:before{border-bottom:3px dashed var(--rust)}
+svg{display:block;width:100%;height:auto;font-size:14px;fill:var(--ink)}
+.teal{color:var(--teal)}.rust{color:var(--rust)}
+.box{border-radius:12px;background:var(--soft);padding:14px 16px;margin-top:12px}
+.score{font:600 clamp(32px,5vw,46px)/1.12 Georgia,serif;color:var(--teal);margin:12px 0 4px}
+.score span{font:600 18px system-ui,sans-serif}
+.switch{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0}
+.track{height:13px;background:#d9e4e1;border-radius:4px;position:relative;margin:12px 0 8px}
+.track div{height:100%;background:var(--teal);border-radius:4px}
+.track:after{position:absolute;content:"";left:66.666667%;top:-4px;bottom:-4px;border-left:2px dashed #5d260e}
+small,footer,summary,table{font-size:.91rem}
+table{width:100%;border-collapse:collapse;text-align:center}
+th,td{padding:8px 3px;border-bottom:1px solid var(--rule)}
+td:first-child{font-weight:700;color:var(--teal)}tr:last-child td:first-child{color:var(--rust)}
+.check{display:flex;align-items:center;gap:8px;font-size:.93rem;margin-top:14px}
+.check input{width:18px;height:18px;flex:none}
+footer,details{margin-top:16px}summary,a{color:var(--teal)}summary{cursor:pointer}
+@media(max-width:680px){.grid{grid-template-columns:1fr;gap:12px}section{padding:14px}main{margin-top:12px}.legend{gap:12px}header strong{font-size:.69rem}.switch button{padding:8px;font-size:.92rem}}
+</style>
+</head>
+<body><main>
+<header><strong data-en="Timing and spin · 027">Tiempo y espín · 027</strong><button id="language">English</button></header>
+<h1 data-en="A message in the delay">El mensaje en el retraso</h1>
+<p data-en="A and C send an electron with spin up. B uses spin down. Only C can arrive late. Can you identify three equally likely messages from these two spin states?">A y C envían un electrón con espín hacia arriba. B lo envía con espín hacia abajo. Solo C puede llegar tarde. ¿Podés identificar tres mensajes equiprobables con estos dos estados de espín?</p>
+<section>
+<div class="row"><h2><label for="delay" data-en="1 · Delay message C">1 · Retrasá el mensaje C</label></h2><output id="time" for="delay"></output></div>
+<div class="control"><button id="less" aria-label="Reducir el retraso">−</button><input id="delay" type="range" min="0" max="4" step="1" value="1"><button id="more" aria-label="Aumentar el retraso">+</button></div>
+<div class="legend"><span data-en="A and B · on time">A y B · a tiempo</span><span data-en="C · adjustable delay">C · retraso ajustable</span></div>
+<div class="grid">
+<div><h3 data-en="Arrival profile · ps">Perfil temporal · ps</h3>
+<svg viewBox="0 0 414 160" id="pulse" role="img"></svg></div>
+<div><h3 data-en="Energy histogram · E/h in GHz">Histograma de energía · E/h en GHz</h3>
+<svg viewBox="0 0 414 160" id="energy" role="img"></svg></div>
+</div>
+<small data-en="The curves show the calculated time density and the bars show probabilities in equal energy bins. Delay changes the spectral phase. Each pair of bars stays exactly level, even with finer bins.">Las curvas muestran la densidad temporal calculada y las barras, probabilidades en intervalos iguales de energía. El retraso cambia la fase del espectro. Cada par de barras conserva exactamente la misma altura, incluso con intervalos más finos.</small>
+</section>
+<section>
+<h2 data-en="2 · Choose a fresh reference">2 · Elegí una referencia nueva</h2>
+<p data-en="Both clocks have the same energy limits, mean and variance. The reader must conserve total energy and never reject an on-time packet.">Ambos relojes tienen los mismos límites de energía, media y varianza. El lector debe conservar la energía total y jamás rechazar un paquete puntual.</p>
+<div class="switch"><button id="copy" aria-pressed="true" data-en="Continuous copy">Copia continua</button><button id="ladder" aria-pressed="false" data-en="Three-level clock">Reloj de tres niveles</button></div>
+<div class="grid">
+<div>
+<div class="row"><strong data-en="Rejection of C">Rechazo de C</strong><output id="reject"></output></div>
+<p id="reason"></p>
+<table>
+<thead><tr><th data-en="Message">Mensaje</th><th data-en="Spin">Espín</th><th data-en="Delay">Retraso</th><th data-en="Correct">Acierto</th></tr></thead>
+<tbody><tr><td>A</td><td>↑</td><td>0 ps</td><td id="a"></td></tr><tr><td>B</td><td>↓</td><td>0 ps</td><td id="b"></td></tr><tr><td>C</td><td>↑</td><td id="cTime"></td><td id="c"></td></tr></tbody></table>
+<small data-en="Before any erasure. On ↓ answer B. On ↑ compare the packet with the reference. Answer C if rejected and A if accepted.">Antes de cualquier pérdida. Si el espín es ↓, respondé B. Si es ↑, compará el paquete con la referencia. Respondé C si hay rechazo y A si pasa.</small>
+</div>
+<div class="box" aria-live="polite">
+<strong class="tag" data-en="Correct guesses per incident">Aciertos por intento</strong>
+<div class="score"><output id="frac"></output> <span id="pct"></span></div>
+<div class="track"><div id="bar"></div></div>
+<small data-en="The mark is 2/3, the lossless limit for spin alone.">La marca indica 2/3, el límite del espín solo sin pérdidas.</small>
+<label class="check"><input id="loss" type="checkbox"><span data-en="Erase 20% of answers and guess at random">Perder el 20 % de las respuestas y adivinar al azar</span></label>
+<p id="math"></p>
+</div>
+</div>
+<div class="box" id="meaning"></div>
+<details><summary data-en="Why the two clocks differ">Por qué difieren los dos relojes</summary>
+<p data-en="T = 100 ps. In units of h/T set u = ET/h. Both references span 0.05 to 2.05, have mean μ = 1.05 and variance v = 1/3 − 2/π² ≈ 0.13069. The coherent discrete clock has probabilities v/2, 1−v, v/2 at 0.5, 10.5 and 20.5 GHz. Each spacing adds a whole turn after T. Only a common phase remains.">T = 100 ps. En unidades de h/T usamos u = ET/h. Ambas referencias van de 0,05 a 2,05, con media μ = 1,05 y varianza v = 1/3 − 2/π² ≈ 0,13069. El reloj discreto coherente tiene probabilidades v/2, 1−v, v/2 a 0,5, 10,5 y 20,5 GHz. En un tiempo T cada separación suma una vuelta completa. Solo queda una fase común.</p>
+<p data-en="The matched copy has amplitude φ(u) = cos(π(u−μ)/2) on the band and zero outside. Delay nT multiplies it by exp(2πinu). For every nonzero integer n the two states are orthogonal. The exchange comparison rejects with probability (1−|⟨φ,φₙ⟩|²)/2. This is the score of one particular rule on C.">La copia tiene amplitud φ(u) = cos(π(u−μ)/2) dentro de la banda y cero fuera. El retraso nT la multiplica por exp(2πinu). Para todo entero n distinto de cero los dos estados son ortogonales. La comparación por intercambio rechaza con probabilidad (1−|⟨φ,φₙ⟩|²)/2. Es el resultado de una regla concreta para C.</p>
+<p data-en="Only integer delays are shown. At these delays any invariant reader with the three-level clock gives the same statistics as at zero delay. No such conclusion is assumed for fractional delays. The continuous reference is distinguishable, independent and aligned. Separate calibration trials use all three messages, giving mean rejection 1/6 for a nonzero integer delay with the exchange test.">Solo se muestran retrasos enteros. En ellos cualquier lector invariante con el reloj de tres niveles da las mismas estadísticas que sin retraso. No se supone lo mismo para retrasos fraccionarios. La referencia continua es distinguible, independiente y está alineada. En ensayos de calibración separados se comparan los tres mensajes y el rechazo medio es 1/6 para un retraso entero no nulo con la prueba de intercambio.</p>
+</details>
+</section>
+<footer><span data-en="Ideal theoretical example. The delay carries extra information through the orbital motion of the electron. The score alone cannot establish a third internal state.">Ejemplo teórico ideal. El retraso lleva información adicional en el movimiento orbital del electrón. El acierto por sí solo no demuestra un tercer estado interno.</span>
+<a href="../03-research/phase-027-memory-witness/MOTION.md">WM1, WM4</a> · <a href="../03-research/phase-027-memory-witness/CLOCK.md">YH3</a></footer>
+</main>
+<script>
+"use strict";
+const $=id=>document.getElementById(id),pi=Math.PI;
+const translations=[...document.querySelectorAll("[data-en]")].map(el=>[el,el.textContent]);
+let es=true,continuous=true;
+const say=(a,b)=>es?a:b;
+const num=x=>es?String(x).replace(".",","):String(x);
+const percent=x=>num((100*x).toFixed(x===0||x===1||x===.5?0:2))+" %";
+function axes(labels){
+ return labels.map(([x,t])=>'<path d="M'+x+' 9V128" stroke="#d7e2e0"/><text text-anchor="middle" y="149" x="'+x+'">'+num(t)+'</text>').join("")+'<path d="M12 128H402" stroke="#78928c"/>';
+}
+function draw(n){
+ const teal="#006c63",rust="#ae451e";
+ function path(offset){
+  let d="";
+  for(let i=0;i<=780;i++){
+   const t=i/130-1-offset;
+   const amplitude=Math.abs(Math.abs(t)-.25)<1e-9?pi/4:Math.cos(2*pi*t)/(1-16*t*t);
+   d+=(i?"L":"M")+(12+i/2)+" "+(128-112*amplitude**2).toFixed(3);
+  }
+  return d;
+ }
+ const a=path(0),c=path(n);
+ $("pulse").innerHTML=axes([0,1,2,3,4].map(i=>[77+65*i,100*i]))+
+ '<path fill="#e2f1ea" d="'+a+'V128H12Z"/><path d="'+a+'" stroke="'+teal+'" fill="none" stroke-width="3"/>'+
+ '<path d="'+c+'" stroke="'+rust+'" stroke-dasharray="6 4" fill="none" stroke-width="3"/>';
+ $("pulse").setAttribute("aria-label",say("Los paquetes se separan por ","Packet separation is ")+n*100+" ps");
+ let bars=axes([[26,.5],[207,10.5],[388,20.5]]);
+ const F=x=>(x+Math.sin(pi*x)/pi)/2;
+ for(let i=0;i<24;i++){
+  const x=26+i*362/24, height=112*12*(F((i+1)/12-1)-F(i/12-1));
+  [teal,rust].forEach((color,j)=>bars+='<rect x="'+(x+6*j+1.5)+'" y="'+(128-height)+'" width="5" height="'+height+'" fill="'+color+'"/>');
+ }
+ $("energy").innerHTML=bars;
+ $("energy").setAttribute("aria-label",say("Los 24 intervalos muestran las mismas probabilidades para A, B y C.","All 24 bins show the same probabilities for A, B and C."));
+}
+function update(){
+ const n=Number($("delay").value),loss=$("loss").checked;
+ const r=continuous&&n!==0?.5:0, base=(2+r)/3, score=loss?.8*base+.2/3:base;
+ $("less").setAttribute("aria-label",say("Reducir el retraso","Reduce the delay"));
+ $("more").setAttribute("aria-label",say("Aumentar el retraso","Increase the delay"));
+ $("time").textContent=n+" T  ·  "+100*n+" ps";
+ $("delay").setAttribute("aria-valuetext",100*n+" ps");
+ $("copy").setAttribute("aria-pressed",String(continuous));
+ $("ladder").setAttribute("aria-pressed",String(!continuous));
+ $("less").setAttribute("aria-label",say("Reducir el retraso","Reduce delay"));
+ $("more").setAttribute("aria-label",say("Aumentar el retraso","Increase delay"));
+ $("reason").textContent=n===0?say("A y C son idénticos. Los dos pasan la comparación.","A and C are identical. Both pass the comparison."):continuous?
+ say("La copia sigue a tiempo. El intercambio detecta la diferencia en la mitad de los ensayos con C.","The copy stays on time. The exchange test detects the difference in half the trials with C."):
+ say("A cada múltiplo entero de T el reloj vuelve al mismo estado físico. Con esta referencia el retraso pasa inadvertido.","At every integer multiple of T the clock returns to the same physical state. With this reference the delay goes undetected.");
+ $("reject").textContent=$("c").textContent=percent(r);
+ $("cTime").textContent=100*n+" ps";
+ $("a").textContent=$("b").textContent=percent(1);
+ $("frac").textContent=loss?(r?"11/15":"3/5"):(r?"5/6":"2/3");
+ $("pct").textContent=percent(score);
+ $("bar").style.width=100*score+"%";
+ $("math").textContent=loss?num("0.8")+" × "+(r?"5/6":"2/3")+" + "+num("0.2")+" × 1/3":"(1 + 1 + "+(r?"½":"0")+") / 3";
+ $("meaning").textContent=r?say("C usa el mismo espín que A. El retraso permite recuperar parte de ese tercer mensaje sin cambiar ninguna probabilidad de energía.","C uses the same spin as A. Timing recovers part of that third message without changing any energy probability."):n?
+ say("Probá la copia continua con el mismo retraso. La coincidencia del reloj discreto se demuestra aquí para múltiplos enteros de T.","Try the continuous copy at the same delay. The discrete clock result here applies to integer multiples of T."):
+ say("Sumá 100 ps a C y compará las dos referencias.","Add 100 ps to C and compare the two references.");
+ draw(n);
+}
+$("language").onclick=()=>{
+ es=!es;
+ document.documentElement.lang=es?"es":"en";
+ translations.forEach(([el,s])=>el.textContent=es?s:el.dataset.en);
+ $("language").textContent=say("English","Español");
+ update();
+};
+$("less").onclick=()=>{$("delay").stepDown();update()};
+$("more").onclick=()=>{$("delay").stepUp();update()};
+$("copy").onclick=()=>{continuous=true;update()};
+$("ladder").onclick=()=>{continuous=false;update()};
+$("delay").oninput=$("loss").onchange=update;
+update();
+</script>
+</body>
+</html>

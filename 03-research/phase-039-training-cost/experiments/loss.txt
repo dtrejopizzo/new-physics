@@ -1,0 +1,8 @@
+angle 0 bins 200 price x 1e9 >= 4278614
+angle 60 bins 200 price x 1e9 >= 4221112
+angle 120 bins 201 price x 1e9 >= 4338221
+ratio x 1e9 <= 994441638 overlap x 1e12 >= 41383117700
+ratio x 1e9 <= 995452249 overlap x 1e12 >= 41183163266
+ratio x 1e9 <= 994694291 overlap x 1e12 >= 41333055087
+excludes 26300000 average x 1e12 >= 41299778684 ceiling x 1e12 <= 41242250105
+PASS

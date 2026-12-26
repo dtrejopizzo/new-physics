@@ -1,0 +1,11 @@
+m 2 first distinct Fisher order 1 moment difference 4/9 prior for + 1/6 success difference 1/12
+m 3 first distinct Fisher order 3 moment difference 48/625 prior for + 1/10 success difference 1/80
+m 4 first distinct Fisher order 5 moment difference 1440/117649 prior for + 1/14 success difference 1/448
+m 5 first distinct Fisher order 7 moment difference 8960/4782969 prior for + 1/18 success difference 1/2304
+m 6 first distinct Fisher order 9 moment difference 7257600/25937424601 prior for + 1/22 success difference 1/11264
+m 7 first distinct Fisher order 11 moment difference 958003200/23298085122481 prior for + 1/26 success difference 1/53248
+m 8 first distinct Fisher order 13 moment difference 28700672/4805419921875 prior for + 1/30 success difference 1/245760
+F times 100 [[17, 15, 0], [15, 25, 0], [0, 0, 8]]
+success 3/4 squared survival parameter 1/2
+binary64 nominal singular tolerance 0.00360392 family tail 0.01891179
+PASS

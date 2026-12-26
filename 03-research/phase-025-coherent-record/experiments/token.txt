@@ -1,0 +1,14 @@
+h=1/25, eta=4/5, retained oscillator outputs m=0,...,29
+rank 2 quantum success (2 labels) [0.523419226198, 0.523419226199]
+rank 2 classical success (4 labels) [0.522347006041, 0.522347006042]
+rank 2 gap [0.001072220156, 0.001072220157]
+rank 2 gap, m>=2 replaced by chance in both [0.000673576523, 0.000673576524]
+rank 3 lower bound, binary vs four, delta=1/4096 [0.000725776259, 0.000725776260]
+rank 3 diagonal lower bound, four vs four, p1=1/2 [0.000000255284, 0.000000255285]
+h=4/5, eta=4/5, retained oscillator outputs m=0,...,29
+rank 2 quantum success (2 labels) [0.761819931822, 0.761819931823]
+rank 2 classical success (4 labels) [0.733730563303, 0.733730563304]
+rank 2 gap [0.028089368518, 0.028089368519]
+rank 2 gap, m>=2 replaced by chance in both [0.017853725533, 0.017853725534]
+rank 3 lower bound, binary vs four, delta=1/4096 [0.024465861771, 0.024465861772]
+rank 3 diagonal lower bound, four vs four, p1=1/2 [0.012336719159, 0.012336719160]

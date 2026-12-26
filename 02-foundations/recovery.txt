@@ -1,0 +1,9 @@
+conditional support 10 1 20210005138 20210005139
+incident support 10 1 18942418360 18942418361
+conditional support 1 10 20228767945 20228767946
+incident support 1 10 18960004350 18960004351
+signed gaps above .00082 .009 and real-plane separation above .70
+conditional joint sum 40438773083 40438773084
+conditional classical ceiling 29120881767 29120881768
+two basis test 4000000 incidents, threshold 7.90, one-sided error below .000068
+PASS

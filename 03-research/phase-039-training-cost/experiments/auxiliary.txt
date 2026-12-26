@@ -1,0 +1,4 @@
+dimension 2 count 32 cut 25 errors up, affinity^2 down x 1e9 46458845 39505717 293313136
+dimension 3 count 21 cut 15 errors up, affinity^2 down x 1e9 39176941 47919535 323588678
+count 12300000 bare sum lower, memory worst upper x 1e9 113538386 46687677
+PASS

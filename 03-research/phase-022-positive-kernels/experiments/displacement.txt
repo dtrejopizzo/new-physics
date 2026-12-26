@@ -1,0 +1,11 @@
+product before loss in hbar [0.1715728752, 0.1715728753]
+product after loss in hbar [0.2144660940, 0.2144660941]
+single-mode Gaussian floor in hbar [1.2500000000, 1.2500000000]
+difference constants upper [3.5793229739, 15.7082039325]
+finite non-Gaussian lower [1.3251900081, 1.3251900082]
+finite Gaussian upper [0.7434034652, 0.7434034653]
+gap after allowances [0.9634034652, 1.1051900082]
+error upper [0.0000000000, 0.0073915984]
+incident count 960000
+orthogonality and score diagnostic PASS
+PASS

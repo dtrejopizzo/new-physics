@@ -1,0 +1,5 @@
+transfer x 1e6 upper 234631
+chart 1 cap x 1e6 29700000 boxes 1601 leaves 1501 depth 4 raw 16 tightened 1485
+chart 2 cap x 1e6 29700000 boxes 22673 leaves 21256 depth 7 raw 0 tightened 21256
+chart 3 cap x 1e6 29700000 boxes 8977 leaves 8416 depth 5 raw 0 tightened 8416
+PASS

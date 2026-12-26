@@ -1,0 +1,44 @@
+# Simultaneous prediction from calibrated joint noise
+
+12 December 2026. Opening decisions before analysis.
+
+## Record check
+
+Read the [rules](../../GUIDELINES.md), [status](../../05-meta-and-planning/02-STATUS.md), [plan](../../05-meta-and-planning/01-PLAN-quantum-uncertainty.md), [route register](../../05-meta-and-planning/ROUTES-INDEX.md), [claim ledger](../../05-meta-and-planning/CLAIMS.md), [goal](../../05-meta-and-planning/05-GOAL.md) and [prior decision](../phase-007-finite-reference/FINAL-MEMO.md). Searched project and [context](../../01-context/RESEARCH-BRIEF.md) for displacement estimation, Husimi, phase space, covariant observables, heterodyne, Gaussian noise, Weyl, symplectic capacities, quadratures, Pauli partners, Fisher and Wehrl. [A1](../../02-foundations/FORMS-AND-MEASUREMENTS.md) concerns preparation. Routes 006-1 and 006-4 changed the problem from modular code inversion to a question about sufficient likelihood contrasts. Here the state promise, continuous observable and statistical task all change. 007-8 and 007-9 concern tagged ladders. There will be no hidden charge labels in this experiment. The [initial literature screen](bibliography/) includes prior optimal heterodyne and uncertainty results and recent nonuniqueness claims for quadrature tomography. Nonuniqueness by itself says nothing about a rotation-invariant loss.
+
+## Fixed experiment
+
+One transverse coordinate of a spin-fixed electron on the line, scaled by a calibrated positive length L and momentum $\hbar/L$. Displace the oscillator ground packet in both canonical coordinates by $\Theta\sim N(0,s I_2)$, with $s>0$ the variance in each scaled coordinate and $s=1$ the primary test. Each shot has a freshly drawn shift and one copy. Use a centred Weyl-covariant phase-space POVM with a known positive unit-trace seed, fixed lab axes and oscillator scale, identity gain after declared invertible linear calibration, one independent fresh auxiliary degree, no accessible preparation label. The click efficiency $\eta=4/5$ is a state-independent flagged erasure, with no selection on outcome. All erasures count. No separate unobserved jitter is included unless calibrated and reported as a channel. Use squared Euclidean error summed over both scaled displacement coordinates. Optimize over every decision rule for that seed including randomized rules. Compare both the risk for a specified instrument and bounds over seeds. This is a one-copy inference problem with reproducible priors, not tomography of an unknown state or simultaneous exact values.
+
+Price the seed by its mean oscillator excitation (finite), separately track a hard highest level where used, and match the full oscillator number law, spectrum and scale in the strongest comparison. Do not supply free feedback, squeezing, phase information or a reference outcome. Ideal continuous readout is a mathematical benchmark. Price a finite approximation or a finite contrast, as well as the auxiliary preparation and reference alignment, in the electronic test. The oscillator Hamiltonian defines a resource convention. It need not be the propagation Hamiltonian.
+
+## Hypotheses and decisions
+
+1. Does a gain-normalized covariance ellipsoid, with the probe and loss transported, predict both Gaussian joint-measurement feasibility and optimal inference? Derive the constants, test singular and anisotropic cases, and distinguish prescribed marginal noise from a prescribed joint covariance.
+2. At identical covariance, can non-Gaussian seeds give different optimal risk? Compare the Gaussian law with a finite-energy rival, and seek sharp extremes at fixed isotropic covariance. Require a converse covering the whole admitted class, or a precise negative result with quantitative scope. Test energy hidden in rare high levels.
+3. Stronger rival. Do the **entire two marginal laws**, supplemented by second moments, spectrum and oscillator energy distribution, restore prediction? Seek finite Hermite coherences invisible to the measured marginals and visible in the joint record. First test a finite pair with imaginary coherences on disjoint edges of the same even gap. Test whether any prescribed finite quadrature calibration and any fixed finite moment order suffice. An attempted construction can use angular zeros of the Weyl transform with different radial factors. Distinguish conjugations or reflections with equal risk from changes of the actual experiment.
+4. Derive a sufficient invariant from the calibrated noise and the input ensemble, recover a Gaussian reduction, and test a link to the classical output contrasts in phases 004 and 006. No covariance of a POVM by itself fixes the state update. Leave disturbance and more general objectives open unless proved.
+
+## Methods and controls
+
+Use dilation or Weyl covariance to check the measurement and its marginals, posterior squared-loss optimality and a direct probability comparison. Check scale and prior limits by inequalities. Seek positivity, exact moment matching, phase reversal and tilt controls, all input probabilities including no-click, independent finite arithmetic and an electron readout that could refute the forecast. The main comparison requires an analytic strict gap or outward disjoint optimal-risk intervals at the same setting. A finite-bin diagnostic may test a contrast but cannot by itself prove an optimal-risk inequality. For numerical checks use reviewed deterministic standard-library programs, rational bounds for any sign decided computationally, and independent quadrature or matrix evaluation with stated tolerances. Preserve failed runs. Mark choices added after inspection separately. No laboratory data are assumed.
+
+## Addendum after the analytic proposal, before running the quantitative comparison
+
+For the two-axis case fix the equal mixture of coherent Hermite pairs (0,4) and (1,5). Each diagonal weight is 1/4, with upper-right entries $i/4$ and $\pm i/4$ and their Hermitian conjugates below. Set s = 1 and compare trace Fisher integrals and unconditional Bayes risks. Require strict separation by outward intervals, then compare to a separate floating computation with absolute tolerance $10^{-7}$ at the primary setting. For a finite response, score the sign of $qp(q^2-p^2)$ inside $q^2+p^2\le16$, zero on misses and outside. Test a rotated null. For arbitrary prescribed directions try a common odd homogeneous polynomial with a radial Laguerre multiplier and perturb a full-rank diluted vacuum on a finite subspace. This addendum records choices following the first analytic construction, with no measurement data.
+
+## Second extension after seeing the floating-point results
+
+The favourable s = 1 comparison motivated checking every positive prior by integrating the angular score first and bounding the radial cross term. Test that comparison for the primary setting by interval integration. The signed mask alone is invariant under inversion. It cannot estimate a symmetric vector from one electron. As a separate finite readout retain all eight sectors individually and a grouped overflow, and compare the optimal posterior for those labels directly. This extra readout and its proof were selected after the continuous contrast calculation.
+
+## Enclosure protocol fixed after the independent diagnostic
+
+Enclose the s = 1 continuous risks by Taylor integration of the angularly averaged score through $x=r^2/4=80$, with eighth derivative remainder, outward fixed-point arithmetic and posterior tail inequality. Require widths below $10^{-8}$ and agreement with the direct integration at $10^{-7}$. Refine the mesh or arithmetic if inconclusive. Only the digits justified by the outward interval will be used as certified decimals. The independent integration already supplied exploratory values for these inputs.
+
+## Resolution after the impossibility result
+
+CN7 concerns exact prediction. As an operational check, ask whether a finite independent calibration can still guarantee a specified approximation under the same mean-energy ceiling, with no hard truncation. Use nearest-direction Fourier interpolation under the ground packet envelope, explicit sampling error, a normalized positive surrogate and clipped estimates. Charge all calibration preparations separately, including calibration settings that cannot be read simultaneously on one seed. No optimization of the number of calibration samples is presumed.
+
+## Post-calculation resource check
+
+The lens transfer in 008-13 assumes an independent auxiliary. To separate equal oscillator costs from a stronger control requirement, price the sign switch at the source using exactly addressed, bounded transitions on the four occupied levels. This is an abstract preparation model. It introduces no empirical assumption about resonant selectivity in an actual microscope.

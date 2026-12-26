@@ -1,0 +1,11 @@
+214 real equations, residual below 1e-40, inverse norm bound 1.5e9, defect below 1e-12
+six full slacks positive and ten positive principal compressions
+active rank-one strings 0 1 2 3 4 7 12 13 14 15
+PASS critical path count 10
+ten-path coefficient at 1e-9 17590482 17590483
+eleven-path coefficient at 1e-9 20945932 20945933
+possible best split strings 12 15
+PASS leading coefficients
+151200 assignments, only two leaders (150633741657475844570079787216, 150633741695879914964395725026) runner upper 149812637527909324305656999614 scale 1000000000000000000000000000000
+oriented triples (20487915828340381449831563, 20487923267721118074924644) (-20487923267721118074924644, -20487915828340381449831563) scale 1000000000000000000000000000000
+PASS opposite orientation advantage coefficient above 0.0000408

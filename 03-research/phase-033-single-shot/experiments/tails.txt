@@ -1,0 +1,3 @@
+pi scaled 314159265358979323846264338327950288
+odd m from -203 to 203 inclusive 204
+least computed modulus times 10^12 floored 11873580 at m 203

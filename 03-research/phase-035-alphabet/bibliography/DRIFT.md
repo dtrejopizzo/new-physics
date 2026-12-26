@@ -1,0 +1,15 @@
+# Robust calibration and one-shot simulation
+
+## Record check
+
+13 December 2026, extension of [QA35a–d](PRIORITY.md) motivated by [PL3](../LOWER.md). Read the [design](../DESIGN.md), [route register](../../../05-meta-and-planning/ROUTES-INDEX.md) through 035-28 and [context](../../../01-context/). Queries in the project and context included calibration, measurement replacement, oscillation, dual, adverse drift and rank-two updates. The previous measurement comparison at 034 has positive allocation functions. Here the compressed POVM has a unique dual. The decoder may change after drift.
+
+Web search included arXiv, journal and nature.com results for “operational distance POVMs errors mitigation”, “quantum measurement frame dual tomography optimal robustness”, “adversarial POVM calibration errors”, “measurement robustness worst case POVM simulation dual generalized robustness noise”, “calibrated measurements optimal postprocessing”, “POVM readout errors inverse calibration” and “detector tomography”. Classical searches included Brouwer fixed points and regularized best responses. The latter are unnecessary because [ALR1](../ROBUST.md) maximizes a finite ratio. The [comparison in PL1–2](../LOWER.md) covers the facility-pricing and polytope algorithms. Checked the earlier scope of the two phase-035 price searches against the recalibrated variant.
+
+**CITED ALR0 · KNOWN.** Three distinct precedents matter here.
+
+1. [Guerini et al., arXiv:1705.06343v2](../../../00-references/decision-count/1705.06343v2.pdf), PDF pp. 5–7, white-noise definition and (13). The noisy target family and a common simulator are established ideas. Their simulator need not be selected by a pre-drift encoder of LF4.
+2. [Maciejewski, Zimborás and Oszmaniec, v2](https://arxiv.org/pdf/1907.08518v2#page=3), PDF p. 3, (4)–(6). The operational POVM distance here is their maximum over state-dependent total variations. Their mitigation objective covers correction of aggregate statistics by inversion.
+3. [Aasen et al., Communications Physics 7, 301](https://www.nature.com/articles/s42005-024-01790-8), Introduction, paragraphs on detector tomography and the limitation for single projective outcomes. Read the indexed introduction extract. The direct HTML request did not supply the full article here. Reconstructing a distribution from repeated measurements does not by itself produce one nonnegative normalized sample per trial.
+
+See the [source catalog](../../../00-references/alphabet/README.md). A related lead on average-case rather than worst-case operational distances was screened by abstract only (arXiv:2112.14283). No hardware proposal is added. The retrieved results do not settle this fixed numerical example. There is no completed priority search for the extreme-label inequality, the particular priced certificate or their equivalents. The independent review, broader operator and geometric comparisons, cited and citing chains and conflicting results remain open. No claim is promoted to novel candidate.

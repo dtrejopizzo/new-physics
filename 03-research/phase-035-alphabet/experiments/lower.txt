@@ -1,0 +1,6 @@
+directions 205 live vertices 259276 total 736523
+score l1 units 459995451156 base price units 824087126553
+peak units 2194748739337396 trace 1000000001/1000000000
+upper < 0.9997358254
+cost > 12.125
+PASS

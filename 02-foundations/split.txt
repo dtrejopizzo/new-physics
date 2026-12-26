@@ -1,0 +1,27 @@
+214 real equations, residual below 1e-40, inverse norm bound 1.5e9, defect below 1e-12
+six full slacks positive and ten positive principal compressions
+active rank-one strings 0 1 2 3 4 7 12 13 14 15
+PASS critical path count 10
+ten-path coefficient at 1e-9 17590482 17590483
+eleven-path coefficient at 1e-9 20945932 20945933
+possible best split strings 12 15
+PASS leading coefficients
+visibility quarters 2
+base 627694932 627694974
+split 0 627955225 627955268
+split 1 627695190 627695233
+split 4 627696201 627696243
+split 12 628028301 628028344
+split 13 627694932 627694975
+gain 333327 333411
+visibility quarters 3
+base 632731999 632732042
+split 0 632998001 632998043
+split 1 632732160 632732202
+split 4 632732808 632732850
+split 12 633068461 633068503
+split 13 632731999 632732042
+gain 336420 336504
+PASS calibrated comparison
+three copies of each row at .5 629647185 629647213
+PASS thirty paths

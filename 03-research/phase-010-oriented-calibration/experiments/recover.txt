@@ -1,0 +1,11 @@
+base total cubics x12 z12 y12^2 0 1/128 1/65536
+row 0 network 1 visibility 1 p_y(11*) 19/128 above threshold False
+row 0 network 1 visibility 1/2 p_y(11*) 75/512 above threshold False
+row 0 network -1 visibility 1 p_y(11*) 9/64 above threshold True
+row 0 network -1 visibility 1/2 p_y(11*) 73/512 above threshold True
+base total cubics x12 z12 y12^2 0 135/4096 2025/1048576
+row 1 network 1 visibility 1 p_y(11*) 829/4096 above threshold True
+row 1 network 1 visibility 1/2 p_y(11*) 739/4096 above threshold True
+row 1 network -1 visibility 1 p_y(11*) 469/4096 above threshold False
+row 1 network -1 visibility 1/2 p_y(11*) 559/4096 above threshold False
+PASS. Base rank, full Gram up to reflection and Fisher split.

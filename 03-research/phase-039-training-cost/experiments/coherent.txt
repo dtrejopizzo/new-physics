@@ -1,0 +1,9 @@
+angle 0 cells 2090 contrast lower x 1e9 637942209
+angle 30 cells 2128 contrast lower x 1e9 637718087
+angle 60 cells 2113 contrast lower x 1e9 637624894
+angle 90 cells 2090 contrast lower x 1e9 637782748
+angle 120 cells 2064 contrast lower x 1e9 637742247
+angle 150 cells 2040 contrast lower x 1e9 637811520
+tilt upper x 1e12 170702102 gap lower x 1e12 50370422580
+excludes 26000000 B x 1e12 >= 41415124903 threshold x 1e12 <= 41242250105
+PASS

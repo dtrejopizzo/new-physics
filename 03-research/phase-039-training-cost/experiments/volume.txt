@@ -1,0 +1,9 @@
+cross x 1e9 <= 1230796
+cross x 1e9 <= 862811
+cross x 1e9 <= 1117995
+cross x 1e9 <= 793511
+cross x 1e9 <= 1335782
+cross x 1e9 <= 823158
+TV verified
+failure x 1e9 >= 56135949 required <= 55655301
+excludes 29500000 PASS

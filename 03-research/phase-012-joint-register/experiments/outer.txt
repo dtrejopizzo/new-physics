@@ -1,0 +1,17 @@
+excluded visibility >= 18000000 / 100000000 boxes 161
+excluded visibility >= 16000000 / 100000000 boxes 331
+excluded visibility >= 15000000 / 100000000 boxes 695
+excluded visibility >= 14500000 / 100000000 boxes 1029
+excluded visibility >= 14000000 / 100000000 boxes 1849
+excluded visibility >= 13500000 / 100000000 boxes 5809
+excluded visibility >= 13400000 / 100000000 boxes 10137
+undecided 13300000 12278 [58838818, 58838916, 11754266, 11754356, 7804687, 7804739, 43125000, 43125076]
+undecided 13000000 6143 [61681250, 61681348, 11645332, 11645422, 7231640, 7231693, 43125000, 43125076]
+excluded visibility >= 13325000 / 100000000 boxes 36689
+conjugation invariant planes
+excluded visibility >= 9000000 / 100000000 boxes 601
+using sea compression on the two aperture signals
+excluded visibility >= 13300000 / 100000000 boxes 21615
+excluded visibility >= 13250000 / 100000000 boxes 68749
+undecided 13200000 19370 [60420834, 60420932, 11441332, 11441422, 7234472, 7234525, 43247069, 43247145]
+PASS global 0.1325 real 0.09

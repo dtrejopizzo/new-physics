@@ -1,0 +1,5 @@
+determinant product x 1e12 floor 891
+launches 24300000000 eta x 1e10 93900264
+failure upper x 1e9 14147153 25 20935529
+simple launches 54000000000 failure upper x 1e9 40199220
+PASS

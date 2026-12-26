@@ -1,0 +1,14 @@
+necessary x 1e9 155615917 175410148 199850292
+chart slack > .0002
+chart slack > .0002
+midpoint mass x 1e6 30720 83400 188042 197356 203991 176890 82042 30626 6929
+midpoint scores x 1e6 -2642127 -1382679 -729491 -226517 280540 717778 1420272 2562961 -122559
+mid support lower x 1e9 958041687 958074547 E TX traceless T abs upper x 1e9 7279149 170841129 134284481 149617025
+left support lower x 1e9 958041526 958074463 E TX traceless T abs upper x 1e9 7271227 170872914 134385943 149650083
+right support lower x 1e9 958041687 958074547 E TX traceless T abs upper x 1e9 7279014 170841079 134284481 149617025
+raw majorant 3 1 below 239/100
+raw majorant 3 -1 below 239/100
+raw majorant 4 1 below 104
+endpoint 0 cap x 1e5 95662 boxes 4529 leaves 4246 depth 7 tests 65369 raw coarse fine priced 322 2146 64 1714
+endpoint 1 cap x 1e5 95662 boxes 4801 leaves 4501 depth 7 tests 69638 raw coarse fine priced 312 2272 69 1848
+PASS

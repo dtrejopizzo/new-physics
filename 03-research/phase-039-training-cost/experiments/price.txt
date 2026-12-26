@@ -1,0 +1,13 @@
+band slopes x 1e9 -10803698 -14488808 7119290 15725592 634279313 13761935
+raw-EP J upper x 1e9 162494199 sigma lower x 1e9 124699715
+excluded 18200000 drift x 1e9 481200 overlap lower x 1e12 75771765507
+occupied bins 3349 distortion lower x 1e9 6907003
+eight-EP J upper x 1e9 155587195 sigma lower x 1e9 127393584
+excluded 19100000 drift x 1e9 482800 overlap lower x 1e12 75677514836
+raw-TX J upper x 1e9 951586683 sigma lower x 1e9 70945407
+excluded 5000000 drift x 1e9 493000 overlap lower x 1e12 100150488277
+table-EP J upper x 1e9 76573834 sigma lower x 1e9 182098137
+excluded 40000000 drift x 1e9 374800 overlap lower x 1e12 75144567099
+table-TX J upper x 1e9 158765819 sigma lower x 1e9 195746971
+excluded 46400000 drift x 1e9 355600 overlap lower x 1e12 75041592171
+PASS

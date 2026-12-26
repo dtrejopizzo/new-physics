@@ -1,0 +1,69 @@
+214 real equations, residual below 1e-40, inverse norm bound 1.5e9, defect below 1e-12
+six full slacks positive and ten positive principal compressions
+active rank-one strings 0 1 2 3 4 7 12 13 14 15
+PASS critical path count 10
+ten-path coefficient at 1e-9 17590482 17590483
+eleven-path coefficient at 1e-9 20945932 20945933
+possible best split strings 12 15
+PASS leading coefficients
+Seven phase settings checked
+scale 1e12
+fallback ++ 632557692778 632557692902
+fallback +- 632557693263 632557693387
+fallback contrast 361 608
+paired ++ 624913911589 624913916465
+paired +- 625620843198 625620848074
+paired contrast 706926734 706936484
+paired reverse +- 624206979980 624206984856
+cut margin floor 241843535
+PASS finite triangle discrimination
+population loss 17680183610 17680183691
+alternative loss 979826740 979826821
+alternative ++ 624307232546 624307237421
+alternative +- 624412917725 624412922601
+alternative contrast 105680305 105690055
+PASS alternative control
+Joint score and sensing, scale 1e12
+lambda numerator over 1e7 0
+joint support 632555327233 632555327381
+min success 632555327233 632555327325
+lambda numerator over 1e7 1
+joint support 632555327922 632555328076
+min success 632555327228 632555327320
+flag ++ 206748174038 206748174099
+flag +- 213694205883 213694205944
+contrast 6946031785 6946031906
+cut ppm 210221 margin floor 3362585901 sufficient launches 309544
+lambda numerator over 1e7 30000
+joint support 632578393081 632578393579
+min success 632552910375 632552910467
+flag ++ 328843711633 328843711694
+flag +- 337337947090 337337947151
+contrast 8494235396 8494235517
+cut ppm 333091 margin floor 4136707090 sufficient launches 204531
+lambda numerator over 1e7 100000
+joint support 632650496948 632650497121
+min success 632530295534 632530295627
+flag ++ 266266883245 266266883306
+flag +- 278287024644 278287024705
+contrast 12020141338 12020141459
+cut ppm 272277 margin floor 5899784644 sufficient launches 100554
+lambda numerator over 1e7 300000
+joint support 632927041688 632927041841
+min success 632504504144 632504504237
+flag ++ 240142426004 240142426065
+flag +- 254227010863 254227010924
+contrast 14084584799 14084584920
+cut ppm 247185 margin floor 6931770863 sufficient launches 72842
+PASS joint sensing
+action 0 arm 0 632557692761 632557692853
+event 228283567657 228283567718
+action 0 arm 1 632548224777 632548224870
+event 235360694357 235360694418
+center ppm 231822
+action 1 arm 0 632548225520 632548225612
+event 169303009620 169303009681
+action 1 arm 1 632557693245 632557693337
+event 176126458459 176126458520
+center ppm 172715
+PASS feedback bound

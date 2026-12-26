@@ -1,0 +1,8 @@
+matched independent loss, slack 0 shallow 0.0056938930
+matched independent loss, slack 1/2000 shallow 0.0056834836
+local filter shallow 0.0049937500
+trimer optimum center 0.5082911922, rejection in (.00842867,.00842869)
+rails 1 band 1 columns 7 max entry error < 1e-11
+rails 2 band 2 columns 7 max entry error < 1e-11
+rails 2 band 3 columns 11 max entry error < 1e-11
+rails 3 band 2 columns 9 max entry error < 1e-11

@@ -1,0 +1,8 @@
+tail 65544447 65544448 units 1e-9
+charge 917932 917933 units 1e-9
+cutoff 7972 7973 units 1e-9
+failure bound 64618542 64618543 units 1e-9
+allowed 63847134 63847135 units 1e-9
+excluded through 79000000
+ten-coordinate relaxed gap at 60000000 below -27857143 units 1e-9
+PASS

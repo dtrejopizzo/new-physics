@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lo que revela la memoria · Coherent records</title>
+<style>
+:root{--ink:#153444;--teal:#006c63;--rust:#a5421b;--paper:#f7f7f0;--rule:#c8d4d2}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.48 system-ui,sans-serif}main{width:min(920px,93%);margin:18px auto 38px}
+header,.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between}header strong{color:var(--teal);font-size:.78rem;letter-spacing:.1em}
+h1{font:600 clamp(31px,5vw,49px)/1.08 Georgia,serif;max-width:850px;margin:14px 0}p{margin:10px 0 14px}
+button{padding:8px 12px;border:1px solid #acc1bb;background:white;color:inherit;border-radius:10px;cursor:pointer;font:inherit}button:hover{background:#eaf5ef}input:focus-visible,button:focus-visible{outline:3px solid #c36a3b}
+section{background:white;border:1px solid var(--rule);border-radius:15px;padding:20px;margin-top:16px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+
+html:lang(es) [lang=en],html:lang(en) [lang=es]{display:none}
+header span{font-size:.78rem;letter-spacing:.12em;color:var(--teal);font-weight:700}
+input[type=range]{width:100%;margin:14px 0;accent-color:var(--teal)}output,b,strong{font-variant-numeric:tabular-nums}
+input[type=checkbox]{width:18px;height:18px;vertical-align:middle;accent-color:var(--teal)}
+#gain{color:var(--teal);font:600 clamp(29px,4vw,40px)/1.3 Georgia,serif}
+.track{height:12px;background:#f1f2ef;overflow:hidden;border-radius:3px;margin:6px 0 15px}
+.track div{height:100%;background:var(--teal)}
+#cb{background:var(--rust)}#ob{background:#4c6486}#nb{background:#818b92}
+#bars output{font-weight:700}a{color:var(--teal)}small,footer{font-size:.92rem}
+#bars .row{font-size:.97rem;gap:3px}#bars output{margin-left:auto}
+aside{border-left:4px solid var(--teal);padding-left:14px;margin:18px 0}
+#details{margin-top:14px}.em{font-weight:700}footer{margin-top:14px}
+@media(max-width:640px){.grid{grid-template-columns:1fr;gap:16px}section{padding:14px}h1{font-size:34px}}
+</style></head>
+<body><main>
+<header><span lang="es">MODELO TEÓRICO · 025</span><span lang="en">MODEL PREDICTIONS · 025</span><button id="lang">English</button></header>
+<h1 lang="es">¿Qué revela la memoria del electrón?</h1>
+<h1 lang="en">What does the electron’s memory reveal?</h1>
+<p lang="es">Un solo electrón recibe un desplazamiento o un impulso de signo desconocido. El detector entrega una de cuatro respuestas. Recién después le dicen al lector qué eje se eligió. ¿Con qué frecuencia acierta el signo?</p>
+<p lang="en">A single electron receives either a translation or a kick of unknown sign. The detector sends one of four reports. Only then does the reader learn which axis was chosen. How often is the sign correct?</p>
+<section>
+<div class="grid"><div>
+<div class="row"><label for="n"><span lang="es">Desplazamiento</span><span lang="en">Translation</span></label><output id="nv" for="n"></output></div>
+<input type="range" min="1" max="80" value="80" id="n">
+<div class="row"><button data-s="4">4 nm</button><button data-s="40">40 nm</button><button data-s="80">80 nm</button></div>
+</div><div>
+<div class="row"><label for="a"><span lang="es">Coherencia de la referencia</span><span lang="en">Reference coherence</span></label><output id="av" for="a"></output></div>
+<input type="range" min="0" max="100" value="100" id="a">
+<small lang="es">En el otro eje se aplica un impulso de magnitud </small><small lang="en">On the other axis the kick magnitude is </small><small id="kick"></small>
+</div></div>
+<div id="details"><label><input type="checkbox" id="early"> <span lang="es">Revelar el eje antes de medir</span><span lang="en">Reveal the axis before measuring</span></label></div>
+</section>
+<aside aria-live="polite"><div id="gain"></div>
+<span lang="es">aciertos extra por millón de intentos con lectura conjunta frente al mejor registro clásico</span>
+<span lang="en">extra correct decisions per million incidents using joint readout over the best classical record</span>
+</aside>
+<section id="bars">
+<div class="row"><span lang="es">Sin leer la memoria</span><span lang="en">Memory ignored</span><output id="np"></output></div><div class="track"><div id="nb"></div></div>
+<div class="row"><span lang="es">Mejor registro clásico</span><span lang="en">Best classical description</span><output id="cp"></output></div><div class="track"><div id="cb"></div></div>
+<div class="row"><span lang="es">Excitación total, luego espín, luego movimiento y referencia</span><span lang="en">Total excitation, then spin, then motion and reference</span><output id="op"></output></div><div class="track"><div id="ob"></div></div>
+<div class="row"><span lang="es">Lectura conjunta</span><span lang="en">Joint readout</span><output id="qp"></output></div><div class="track"><div id="qb"></div></div>
+<div class="row"><small lang="es">50 % · azar</small><small lang="en">50% · chance</small><small>80 %</small></div>
+<p id="note"></p>
+</section>
+<p lang="es">En todas las filas el mismo estado de movimiento da <b>ΔX ΔP = 3ℏ/2</b>. El signo describe un cambio aplicado desde afuera. Conocerlo no determina la posición y el impulso iniciales.</p>
+<p lang="en">The same motional state gives <b>ΔX ΔP = 3ℏ/2</b> in every row. The sign concerns an applied change. Knowing it does not determine the initial position and momentum.</p>
+<footer lang="es">Niveles 0 y 2 con igual probabilidad, espín degenerado, referencia independiente 0 y 1 con poblaciones iguales, escala de 100 nm, eficiencia del 80 %, preguntas y signos equiprobables. Se cuentan las pérdidas. Aritmética de navegador con 26 sectores. <a href="../03-research/phase-025-coherent-record/TEST.md">Resultados certificados y límites del experimento</a>.</footer>
+<footer lang="en">Equal occupation of 0 and 2, degenerate spin, independent reference with balanced 0 and 1 populations, 100 nm length scale, 80% efficiency, fair axes and signs. Losses count. Browser arithmetic through sector 26. <a href="../03-research/phase-025-coherent-record/TEST.md">Certified scores and experimental limits</a>.</footer>
+</main><script>
+const by=id=>document.getElementById(id);
+let es=true;
+function scores(n,vis,early) {
+ const v=n*n/20000,sqrt=Math.sqrt;
+ let a=Math.exp(-v/2),b=a*v/Math.SQRT2;
+ let bare=0,cl=0,ord=0,joint=0,known=0;
+ for(let s=1;s<=26;s++){
+  const c=a,d=b;
+  a*=sqrt(v/s);b=a*((s-v)**2-s)/(Math.SQRT2*v);
+  const l=a*c,m=b*d,D=Math.abs(b*c-a*d),A=l+Math.abs(m),B=Math.abs(l+m);
+  const f=(B+D)/Math.sqrt(32);
+  bare+=B/(early?4:Math.sqrt(32));cl+=f;
+  ord+=s<3 && B*D<4*l*Math.abs(m)?A*sqrt(1+D*D/(4*l*Math.abs(m)))/Math.sqrt(32):f;
+  const angle=(x,y)=>2*Math.atan2(Math.min(x,Math.abs(y)),Math.max(x,Math.abs(y)));
+  const q=Math.hypot(a,b)*Math.hypot(c,d)/4;
+  known+=q;joint+=q*Math.cos(Math.max(0,Math.PI/2-angle(a,b)-angle(c,d))/2);
+ }
+ return (early?[bare,known,known,known]:[bare,cl,ord,joint]).map(t=>.5+.8*vis*t)
+}
+function update(){
+ const n=+by('n').value,a=+by('a').value,early=by('early').checked,vals=scores(n,a/100,early);
+ const fmt=(x,d)=>x.toLocaleString(es?'es-AR':'en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+ by('nv').textContent=n+' nm';by('av').textContent=a+' %';
+ by('kick').textContent=fmt(n/100,2)+' ℏ / (100 nm).';
+ 'ncoq'.split('').forEach((k,i)=>{
+  by(k+'p').textContent=fmt(vals[i]*100,6)+' %';
+  by(k+'b').style.width=(vals[i]-.5)*100/.3+'%';
+ });
+ by('gain').textContent=fmt(1e6*(vals[3]-vals[1]),3);
+ const msg=a===0?['Al perder la fase de referencia se pierde el signo en este estado.','Loss of the reference phase hides the sign for this input.']:
+ early?['Dos etiquetas clásicas alcanzan el óptimo si ya se sabe qué eje medir.','Two classical flags attain the optimum when the axis is known.']:
+ ['La lectura conjunta preserva las dos opciones hasta que se fija la respuesta. El espín se consume antes de revelar el eje.','Joint readout keeps both options available until reporting. The spin is consumed before the axis is revealed.'];
+ by('note').textContent=msg[es?0:1];
+}
+by('lang').onclick=()=>{es=!es;document.documentElement.lang=es?'es':'en';by('lang').textContent=es?'English':'Español';update()};
+for(const btn of document.querySelectorAll('[data-s]'))btn.onclick=()=>{by('n').value=btn.dataset.s;update()};
+for(const id of ['n','a','early'])by(id).oninput=update;
+update();
+</script></body></html>

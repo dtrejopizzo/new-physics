@@ -1,0 +1,9 @@
+# Geometry and finite calibration
+
+Three unchanged preprints retrieved from arXiv on 12 December 2026 for [phase 008](../../03-research/phase-008-canonical-noise/bibliography/CALIBRATION-REVIEW.md). Read in order for geometry, the finite-direction obstruction and adjacent information theory. Dates are version stamps. Page numbers count PDF pages. [SHA-256 manifest](../SHA256SUMS) at the reference root.
+
+1. Maurice A. de Gosson, *On the Use of Minimum Volume Ellipsoids and Symplectic Capacities for Studying Classical Uncertainties for Joint Position–Momentum Measurements*. [1008.4877v1](1008.4877v1.pdf), [source](https://arxiv.org/pdf/1008.4877v1), 28 August 2010. Read p. 10, Proposition 4, first formula of (26), and the following paragraph. Capacity of the direct matrix ellipsoid. See the explicit inconsistency check on the second formula in [CN0](../../03-research/phase-008-canonical-noise/CANONICAL.md).
+2. Jukka Kiukas and Jussi Schultz, *Informationally complete sets of Gaussian measurements*. [1308.2083v1](1308.2083v1.pdf), [source](https://arxiv.org/pdf/1308.2083v1), 9 August 2013. Read p. 5 Corollaries 1–2, pp. 7–8 Proposition 4 and its rotated-quadrature consequence. Full-state identification for Gaussian observations and angular density.
+3. S. G. Bobkov, G. P. Chistyakov and F. Götze, *Fisher information and the central limit theorem*. [1204.6650v1](1204.6650v1.pdf), [source](https://arxiv.org/pdf/1204.6650v1), 30 April 2012. Inspected pp. 2–3, Theorem 1.1 and Corollary 1.2 on relative Fisher expansions for normalized sums. An analogy for the Hermite perturbation step, with different variables and limits.
+
+Reuse the [Fang–Hou preprint](../mode-optimization/2612.01046v1.pdf) from [its existing catalog, item 9](../mode-optimization/). See also [Sych et al. and Carmeli et al., items 12–13](../displacement-inference/). No duplicate PDFs.

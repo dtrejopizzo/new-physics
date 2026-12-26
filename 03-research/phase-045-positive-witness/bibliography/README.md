@@ -1,0 +1,3 @@
+# Bibliography
+
+Read after the [design](../DESIGN.md). 26 December 2026. Matched the [Google Storage quant-ph digest](../../../05-meta-and-planning/20-GOAL.md). Screened titles for sufficient subalgebras, recoverability of quantum channels, Helstrom measurement and optimality conditions for quantum state discrimination. Hits 0810.4045, 1710.09343, 2303.11707 and 2403.15308. Public search for Holevo, Yuen, Kennedy, Lax and positive optimality conditions returned [Barnett and Croke, Quantum state discrimination, 2008 preprint](https://arxiv.org/abs/0810.1970). The binary optimality mechanism is standard. This title and abstract screen confers no priority.

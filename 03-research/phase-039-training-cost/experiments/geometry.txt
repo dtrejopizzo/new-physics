@@ -1,0 +1,5 @@
+24 masks above .6381 cross below .0015
+48 directions TV cap .307 radius 13/8
+area x 1e9 <= 784820105
+failure x 1e9 >= 55394481 required <= 54831766
+excludes 33500000 PASS

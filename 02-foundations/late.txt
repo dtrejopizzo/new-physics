@@ -1,0 +1,5 @@
+five-mode null optimum between 3.91227 and 3.91229
+late bit cut 3.9515, .10 rad and .10 flagged fraction, one-sided < .0016
+oblique transfer weight trace in (11.2606,11.2607), both matrix prices positive
+physical cut 11.19455, total range below 375, one-sided < .0022
+PASS

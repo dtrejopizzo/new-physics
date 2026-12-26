@@ -1,0 +1,6 @@
+X slope x 1e9 -40207056 5437163 1695360 959287761 -7258986 3054298 -714850 -412106
+w x 1e3 10 cell p x 1e12 1007346 signed combination lower x 1e6 2172974 ceiling 2
+excess beyond signed x 1e18 348
+w x 1e3 2 cell p x 1e12 863475 signed combination lower x 1e6 1027895 ceiling 1
+excess beyond signed x 1e18 1320
+PASS

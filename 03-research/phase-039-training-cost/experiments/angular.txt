@@ -1,0 +1,11 @@
+shared grid 257 radius x 1e6 382000
+angle 0 bins 257 price x 1e9 >= 5386867
+angle 60 bins 257 price x 1e9 >= 5332605
+angle 120 bins 257 price x 1e9 >= 5438318
+ratio x 1e9 <= 989135928 overlap x 1e12 >= 40951238238
+ratio x 1e9 <= 990272866 overlap x 1e12 >= 40726575461
+ratio x 1e9 <= 988883275 overlap x 1e12 >= 41001300255
+separate average x 1e12 >= 40893037984 ceiling x 1e12 <= 41242250105
+joint increment x 1e12 >= 405437489
+excludes 26700000 joint average x 1e12 >= 41298475474
+PASS

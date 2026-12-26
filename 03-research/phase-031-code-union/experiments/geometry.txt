@@ -1,0 +1,5 @@
+T orthogonalized modulus in (0,.0000151), contrast > .5635
+X orthogonalized modulus in (0,.000090), contrast > .5635
+projected norm gamma < .000092
+slack 0 monitor-only K > 131 fixed-receiver neighborhood K > 14000
+slack 1/2000 monitor-only K > 21 fixed-receiver neighborhood K > 2170

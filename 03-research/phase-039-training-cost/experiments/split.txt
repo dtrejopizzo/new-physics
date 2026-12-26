@@ -1,0 +1,6 @@
+mean before costs x 1e12 >= 39804415351
+space, time x 1e12 <= 224403263 675355
+shared credit x 1e12 >= 1665994376
+mean x 1e12 >= 41245331110 ceiling x 1e12 <= 41242250105
+excludes 27320000
+PASS

@@ -1,0 +1,5 @@
+# Reference systems and prior work
+
+12 December 2026. First read [the earlier reconstruction audit](../../phase-006-modular-reconstruction/bibliography/SEARCH.md). The opening search included U(1) phase reference, finite token, qubit discrimination, twirling, number sectors, optimal sine states, quantum Fisher information and noisy phase calibration on arXiv and the web. [Bounded reference communication](https://arxiv.org/abs/0812.5040), [reference degradation](https://arxiv.org/abs/quant-ph/0602069), [imperfect quantum reference frames](https://arxiv.org/abs/1404.6421) and [interferometry under superselection](https://arxiv.org/abs/2501.16670) are priority challenges. No novelty clearance.
+
+Read [the theoretical audit](PRIORITY.md) with the [20 archived sources](../../../00-references/finite-reference/), then [the electronic comparison](ELECTRON-REVIEW.md) with the [16 source files](../../../00-references/phase-calibration/). The design predates the partial-record threshold. Its supplementary search is in the [extension](../PARTIAL-RECORD.md). Search results do not constitute independent priority review.

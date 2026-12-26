@@ -1,0 +1,25 @@
+# Full three-packet tomography with a fixed rejection
+
+13 December 2026, before evaluating the eight-coordinate response.
+
+## Record check
+
+Read the [entry](../../README.md), [rules](../../GUIDELINES.md), [status](../../05-meta-and-planning/02-STATUS.md), [backward plan](../../05-meta-and-planning/01-PLAN-quantum-uncertainty.md), [routes through 031-23](../../05-meta-and-planning/ROUTES-INDEX.md), [claims](../../05-meta-and-planning/CLAIMS.md), [goal](../../05-meta-and-planning/05-GOAL.md), [brief](../../01-context/RESEARCH-BRIEF.md), both manuscripts and the Paper 02 priority review, [031 decision](../phase-031-code-union/FINAL-MEMO.md), [US1–US3](../phase-031-code-union/SEVEN.md), [UG1–UG7](../phase-031-code-union/GEOMETRY.md), [LF1–LF4](../phase-030-local-readout/FILTER.md) and the preceding programs. Local and inherited searches included three-packet, nine reports or outcomes, qutrit, complete measurements, compatible observables, distinguishability norm, cross coherence and unknown codes. Web checks included tomography at nine outcomes, fixed effects, time bins, electron measurements and distinguishability norms. [Heinosaari, Mazzarella and Wolf, preprint v3 p. 4](../../00-references/local-readout/1109.5478v3.pdf) cover the dimension argument. [Aubrun and Lancien, preprint p. 2](https://arxiv.org/pdf/1309.6003#page=2) discuss the norm. Extend the [priority comparison](bibliography/). This changes the promise and the alphabet of 031-23.
+
+## Fixed apparatus and hypothesis
+
+Use all density operators in the span of the original f, its T-delayed alternative and its translation by 32 natural lengths, with the same energy band, quadratic spectral interface and Gram matrix as US1. Repeated identical preparations, one incident signal and one independent matched electron per shot. Spin and any additional spectators are traced out. The target is the orbital density operator. A detector reporting only these three packets cannot identify a microscopic constituent.
+
+Keep the two guides, 100 ps scale, masks and collection time, the same mixture over 26 or fewer local layers and all raw cells, one rejection including every failed collection. Demand the full LF4 ideal rejection test on the continuum. Try a deterministic table of eight bright labels on the 8625 cells. Allow classical stochastic processing if necessary and charge it. No further quantum setting or input-dependent control. Require the nominal result and the calibrated neighborhood with at most .0005 total variation on **all** incident states under a fixed linear spectator-independent law. Allow matching monitoring slack there. Check the separate known 4/5 retention with a common replacement after monitoring. Count every outcome.
+
+## Decision and rival explanations
+
+1. The two additional cross terms may be dependent or invisible, especially with real reflections or dephasing. Test full rank on traceless differences in the actual nonorthogonal frame. Seek an explicit blind pair, including a control on the earlier seven-outcome assignment.
+2. A nominal full rank may be useless after calibration. Bound the worst trace distance divided by report variation over all differences and all allowed calibrated maps. At nine reports test all 36 output pairs with numerical error. Compare with 6.65 on the prior restricted family. Seek a coefficient below 14 before erasure as a performance target, separate from the finite-inverse decision. Seek a converse over every grouping or a constructive converging optimization. Distinguish optimal count and optimal conditioning.
+3. A different apparatus could give the same data on the earlier codes. Examine what a calibration on the two families alone can certify using positivity and what additional probes are needed. Compare with a model in which the states have no simultaneous delay and translation coherence. Use normalized delayed plus translated states at signs ±1 and ±i, independent relative phases, a fixed-spin control and explicit shot and systematic margins. State what conclusions transfer to energy–time and position–momentum inference with resource changes specified.
+
+Document exploratory and post-inspection choices. No assumption of novelty, working device or application beyond the detector. No paper at this step.
+
+## Dated extension after inspecting the bright table
+
+13 December 2026. The nominal rank test has passed. Now ask if either target pair alone requires all eight real directions. Are the two **separate** continuum laws of X and P jointly injective on the restricted three-packet density operators? Test the same question for the energy law and the full-line temporal mode of [GX1](../phase-028-orbital-readout/RECOVERY.md), with the physical meaning of time limited to this calibrated Fourier profile. As a rival, look for Pauli partners in or near the span. Require a proof for all mixed inputs or an explicit equal-law pair, with a finite-resolution control. This is a stronger identification question than reporting a pair of means. It does not change the original criterion.

@@ -1,0 +1,13 @@
+reduced denominators through 120: equal 59 split 2133
+quarter variance in cell units: > 2569/10000 and <= 159856/359991 < 4/9
+quarter refined upper bound 668/1511 ratio 1503/1511
+third variance in cell units: 9/16
+100 ps cell in microelectronvolts: 41.35667697
+Gaussian sigma/cell 0.10000000 folded TV 0.5710875547 0.5710876149
+Gaussian sigma/cell 0.25000000 folded TV 0.1854452878 0.1854452195
+Gaussian sigma/cell 0.28867513 folded TV 0.1228867942 0.1228868124
+Gaussian sigma/cell 0.50000000 folded TV 0.00457849694 0.004578495257
+Gaussian sigma/cell 1.00000000 folded TV 1.703141901e-09 1.703141273e-09
+periodic trial R 0.500000 derivative variance 0.1464466094
+Dirichlet ground R 0.500000 derivative variance 0.2500000000
+PASS

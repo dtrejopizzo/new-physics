@@ -1,0 +1,19 @@
+# Finite observation with all incidents retained
+
+12 December 2026, before numerical work.
+
+## Record check
+
+Read the entry point, permanent rules, [plan](../../05-meta-and-planning/01-PLAN-quantum-uncertainty.md), [status](../../05-meta-and-planning/02-STATUS.md), [goal](../../05-meta-and-planning/05-GOAL.md), [brief](../../01-context/RESEARCH-BRIEF.md), [ledger](../../05-meta-and-planning/CLAIMS.md), [routes](../../05-meta-and-planning/ROUTES-INDEX.md) through 028-35, both manuscripts and their comparison record, and [phase 028](../phase-028-orbital-readout/). Project and context search terms included finite observation time, late outputs, finite leads, delay, parity, quantum walks, truncation, Lieb–Robinson, arrival, time window, dark port and collection. Earlier finite bounds use a length estimate or sampled integrals. Here the time and collection channels change. The deadline and a controlled remainder are the reopening conditions of 028-28, 028-31 and 028-34. Web precheck covered finite graph scattering and truncation bounds, propagators, high interaction bands and mirror chains. [Childs et al., pp. 30–33](../../00-references/guide-interference/1205.3782v2.pdf) is a benchmark. See [search record](bibliography/) for extended checks.
+
+## Resources and competing claims
+
+Use the empty two-guide contact of [GL1–3](../phase-028-orbital-readout/COLLISION.md), T = 100 ps, J = 2, initially M = 40 and U = 2000 in h/T units. Keep both directions, independent identical-orbital reference, arbitrary spectator dimension, path sign and two inversion parities. Counterpropagate opposite inputs with the original cosine in energy. Allow finite lead endpoints, a synchronized start, a clocked stop and coherent spatial recombination on mirrored output sites. Charge timed intervention and any energy resolution. No unlimited readout, silent collection of late carriers or release of the label before reporting.
+
+- H1. The leakage lower bound and the dark input survive a finite readout with missed electrons assigned rejection. Test truncated input masks, symmetry at finite time and measured availability at the deadline. Rival H0 is a loss of sensitivity due to unused, trapped or slow modes. Look for a long delay that defeats any claim uniform over arbitrary states. Use U off as a matched control.
+- H2. A short calibrated circuit supports [GX2](../phase-028-orbital-readout/RECOVERY.md) on the 100 ps delay and the distinct translation by 32 natural lengths. Test both populations, phase, nonorthogonal overlap, the orbital compression, finite bin or finite control price and an independent held-out superposition. Compare a hidden-label passive strategy at matched timing, including failures. Exclude any assertion of instantaneous sharp values.
+- H3. Finite switching or imperfect spectral transfer can itself be the resource. Price the change in readout class, bound source, propagation and measurement errors, and test whether calibration of probabilities alone suffices. Give a counterexample if the unrestricted passive comparison no longer holds.
+
+## Decision and checks
+
+Fix targets before exploration. Aim for at least one quarter of leakage before systematic errors, total rejection below 0.005 on the target in the specified model and four-report total-variation inverse coefficient below 25 before independent loss. Seek the stronger [GT1–2](../phase-028-orbital-readout/TRIAL.md) tolerances separately. Include the trial error calculation if the budget changes. A nonzero coefficient smaller than one quarter requires a new statistical decision. Inspect residuals independently. Use deterministic, reproducible checks with controlled precision, tail, domains, support, incident probabilities, times and clocks. State parameter choices made after first inspection. No new manuscript or hardware claim.

@@ -1,0 +1,3 @@
+principal cosines squared in (.132,.133), (.487,.489), spectral gap > .70
+filter < 3.863, control 3.984, cut 3.924, one-sided error < .000004 at 1600000
+PASS

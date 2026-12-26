@@ -1,0 +1,7 @@
+shared grid 513 radius x 1e6 377000
+mean before space cost x 1e12 >= 39893807437
+discounted space cost x 1e12 <= 215496993
+shared credit x 1e12 >= 1579168606
+mean x 1e12 >= 41257479050 ceiling x 1e12 <= 41242250105
+excludes 27270000
+PASS

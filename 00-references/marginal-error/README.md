@@ -1,0 +1,17 @@
+# Marginal accuracy with bounded reporting
+
+13 December 2026. Read after [the earlier catalog](../alphabet/), then see the [phase review](../../03-research/phase-037-marginal-error/bibliography/). The first five entries are original, unmodified arXiv PDFs retrieved that day from the source links. Versions are the consulted preprints, including accepted manuscripts. See the [checksums](../SHA256SUMS). Only the indicated parts were checked. No experimental data or code from the articles were used.
+
+1. Takayuki Miyadera and Hideki Imai, *Heisenberg’s uncertainty principle for simultaneous measurement of positive-operator-valued measures* (2008). [0809.1714v3](0809.1714v3.pdf), [source](https://arxiv.org/pdf/0809.1714v3), §II p. 2, state supremum of distributional distances for two approximate marginals.
+2. Filip B. Maciejewski, Zoltán Zimborás and Michał Oszmaniec, *Mitigation of readout noise in near-term quantum devices by classical post-processing based on detector tomography* (2020). [1907.08518v2](1907.08518v2.pdf), [source](https://arxiv.org/pdf/1907.08518v2), pp. 3, 7, (3)–(6), (24)–(27), event norms, error amplification and projection of frequency estimates.
+3. Aadil Oufkir, Michael X. Cao, Hao-Chung Cheng and Mario Berta, *Exponents for Shared Randomness-Assisted Channel Simulation* (2024). [2410.07051v1](2410.07051v1.pdf), [source](https://arxiv.org/pdf/2410.07051v1), pp. 4–6, (6)–(11), Fig. 1 and Proposition 1, worst-input simulation and communication assistance.
+4. Ziqing Guo, Jan Balewski, Steven Rayan, Kewen Xiao and Ziwen Pan, *ShardQ: Hardware-Aware Circuit Cutting and Recomposition for Quantum Data Encoding* (2026). [2511.05492v4](2511.05492v4.pdf), [source](https://arxiv.org/pdf/2511.05492v4), p. 6, Algorithm 2 and (19)–(20), clipping signed estimates and tracking negativity.
+5. Runlong Liao, Baiyu Su, Lizhang Chen and Qiang Liu, *Signed Rectified Flow: Negativity-Controlled Generation* (2026). [2607.18516v2](2607.18516v2.pdf), [source](https://arxiv.org/pdf/2607.18516v2), Appendix B, p. 18, Proposition B.1, exact TV projection cost of a unit-mass signed density.
+ 
+## Additional sources read online
+
+6. Shizuo Kakutani, *A generalization of Brouwer’s fixed point theorem* (1941), [Duke Math. J. 8, 457–459](https://doi.org/10.1215/S0012-7094-41-00838-4), [scan](https://www.math.ucdavis.edu/~deloera/TEACHING/READINGSEMINAR/PAPERS/kakutanioriginal.pdf), p. 457, definition and Theorem 1 on a simplex. Web text accessible in part. Direct download returned HTTP 403. For the exact compact convex version see John Stalker, [MAU34804, Lecture 13](https://www.maths.tcd.ie/~stalker/34804/lecture_13.pdf), 23 February 2026, Theorem 5.4, statement and opening reduction by retraction.
+7. Stéphane Gaubert and Zheng Qu, *Dobrushin’s ergodicity coefficient for Markov operators on cones*, [preprint 1307.4649v3](https://arxiv.org/pdf/1307.4649v3), 2014, p. 1, §1, stochastic matrix and worst-pair contraction formula. The common-mass estimate needed here is also derived directly.
+8. For kernel comparison, see the [joint simulation catalog](../joint-simulation/) and [EY0](../../03-research/phase-036-early-request/STABILITY.md), especially Mariucci, 1605.03301v1, Definitions 2.1–2.6.
+
+9. Saugata Basu, *Algorithms in Real Algebraic Geometry: A Survey*, [preprint 1409.1534v1](https://arxiv.org/pdf/1409.1534v1), 2014, p. 5, Theorem 2.1 and §2.1.1. The real-field decision procedure used in the theoretical refinement argument is effective. No implementation was imported.

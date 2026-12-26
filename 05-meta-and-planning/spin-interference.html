@@ -1,0 +1,64 @@
+<div id="spin-ref-test" lang="es">
+  <style>
+    #spin-ref-test{font-family:system-ui,sans-serif;color:var(--foreground,CanvasText);background:var(--background,Canvas);color-scheme:light dark;max-width:48rem;display:grid;gap:1em;margin:auto}
+    #spin-ref-test h3{font-weight:500;margin:0}
+    #spin-ref-test .ref-probe{display:grid;gap:.5em}
+    #spin-ref-test .ref-branch{display:grid;gap:.35em}
+    #spin-ref-test .ref-measure{display:grid;grid-template-columns:1fr auto;gap:.5em;align-items:center;font-variant-numeric:tabular-nums}
+    #spin-ref-test .ref-measure output{font-weight:500}
+    #spin-ref-test .ref-separator{border:0;width:100%;margin:0;border-top:1px solid var(--border,color-mix(in srgb,currentColor 18%,transparent))}
+    #spin-ref-test .ref-scale{display:block;height:.55em;overflow:hidden;border-radius:.25em;background:color-mix(in srgb,currentColor 9%,transparent)}
+    #spin-ref-test .ref-value{display:block;height:100%;background:var(--viz-series-1,Highlight)}
+    #spin-ref-test .ref-input{width:100%;margin:0}
+    #spin-ref-test .ref-pair{display:grid;gap:1em;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr))}
+    #spin-ref-test .ref-note{color:var(--muted-foreground,CanvasText);font-variant-numeric:tabular-nums}
+  </style>
+  <h3>Dos causas de una misma señal</h3>
+  <div class="ref-probe">
+    <label class="form-label ref-measure" for="ref-click">Clics en la salida de prueba <output id="ref-signal" for="ref-click">75 %</output></label>
+    <input id="ref-click" class="form-range ref-input" type="range" min="0" max="75" step="1" value="75">
+    <span class="ref-scale" aria-hidden="true"><span class="ref-value" id="ref-testbar" style="width:75%"></span></span>
+  </div>
+  <hr class="ref-separator">
+  <div class="ref-note text-small">Control con las operaciones apagadas · Probabilidad de volver a la salida de referencia</div>
+  <div class="ref-pair" aria-live="polite">
+    <div class="ref-branch">
+      <div>Espín y memoria externa</div>
+      <div class="ref-note text-small" id="ref-memory">Memoria activa en el 100 %</div>
+      <div class="ref-measure"><span class="ref-scale" aria-hidden="true"><span class="ref-value" style="width:100%"></span></span><output>100 %</output></div>
+    </div>
+    <div class="ref-branch">
+      <div>Espín y error de fase</div>
+      <div class="ref-note text-small" id="ref-angle">Desfase de 120°</div>
+      <div class="ref-measure"><span class="ref-scale" aria-hidden="true"><span class="ref-value" id="ref-returnbar" style="width:25%"></span></span><output id="ref-return">25 %</output></div>
+    </div>
+  </div>
+  <script>
+  (function(){
+    const root=document.getElementById("spin-ref-test");
+    const get=id=>root.querySelector("#ref-"+id);
+    const slider=get("click");
+    const fmt=x=>x.toLocaleString("es-AR",{maximumFractionDigits:1});
+    function draw(value){
+      if(!Number.isInteger(value)||value<0||value>75)return;
+      slider.value=String(value);
+      slider.setAttribute("aria-valuetext",fmt(value)+" %");
+      get("signal").textContent=fmt(value)+" %";
+      get("memory").textContent="Memoria activa en el "+fmt(100*value/75)+" %";
+      get("angle").textContent="Desfase de "+fmt(360*Math.asin(Math.sqrt(value/100))/Math.PI)+"°";
+      get("return").textContent=fmt(100-value)+" %";
+      get("testbar").style.width=value+"%";
+      get("returnbar").style.width=(100-value)+"%";
+    }
+    function restore(state){draw(state?.modelContent?.testPercent??75)}
+    slider.addEventListener("input",()=>draw(slider.valueAsNumber));
+    slider.addEventListener("change",()=>{
+      const testPercent=slider.valueAsNumber;
+      draw(testPercent);
+      window.openai?.setWidgetState?.({modelContent:{testPercent},privateContent:null})?.catch(()=>{});
+    });
+    window.addEventListener("openai:set_globals",e=>restore(e.detail?.globals?.widgetState));
+    restore(window.openai?.widgetState);
+  })();
+  </script>
+</div>

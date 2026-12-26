@@ -1,0 +1,11 @@
+bright 1 worst projected fraction < 448 / 1000
+bright 2 worst projected fraction < 454 / 1000
+bright 3 worst projected fraction < 479 / 1000
+bright 4 worst projected fraction < 536 / 1000
+bright 5 worst projected fraction < 702 / 1000
+bright 6 worst projected fraction < 621 / 1000
+bright 7 worst projected fraction < 886 / 1000
+bright 8 worst projected fraction < 473 / 1000
+nominal bright inverse column norm < 246, physical < 250
+old and Re TX residual ceilings in 1e-12 units 333 51
+probability floor >= .000020, exact correction < .0000025

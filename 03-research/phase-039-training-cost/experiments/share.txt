@@ -1,0 +1,10 @@
+rejection probability x 1e12 585300797308
+residual squared lower x 1e9 136000000
+X slope x 1e9 -40207056 5437163 1695360 959287761 -7258986 3054298 -714850 -412106
+inverse 1-norm upper x 1e6 63431510
+nominal coefficients x 1e6 36743 1373 62554 -106573 -117429 72698 8409496 7471849
+exact l1 upper x 1e6 16278724 excess lower x 1e12 513213661
+calibrated l1 upper x 1e6 17158124 excess lower x 1e12 461954639
+variance benchmarks x 1e6 1721 1476 1291 1380 5422 3179 7262 6814
+validation pairs 10000000 excess x 1e6 > 370
+PASS

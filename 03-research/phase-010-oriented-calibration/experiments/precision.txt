@@ -1,0 +1,15 @@
+t 1/8 L1 1/16 lower 1/12288 y upper 0.030932030932
+t 1/64 L1 1/1024 lower 1/98304 y upper 0.0028015797886
+t 1/4096 L1 1/4194304 lower 1/6291456 y upper 4.0740726476e-05
+t 1/16777216 L1 1/70368744177664 lower 1/25769803776 y upper 9.9341104824e-09
+radius 1/1000 plus edges minus edges
+radius 3/10000 plus minors minus minors
+radius 1/10000 plus minors minus minors
+radius 3/100000 plus certified minus minors
+radius 1/100000 plus certified minus certified
+radius 3/1000000 plus certified minus certified
+radius 1/1000000 plus certified minus certified
+finite test tail 0.044435986
+forty cells sufficient shots per preparation 230554965883
+marginal design tail 0.041732250 conservative floor 2/125
+PASS

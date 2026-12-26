@@ -1,0 +1,8 @@
+binary cutoffs 11 10 01 00 263103 282001 225875 97452 of 1048576
+label 1 ideal 0.2074793737 rounded 0.2074793927
+label -1 ideal 0.1958494771 rounded 0.1958494080
+difference 0.0116298966
+two sign cells 1000000 each, sampling tail < 0.0014
+four calibration cells 20000000 each, TV tail < 0.0026
+cross-check recalibrated at TV <= 0.002 and v=0.11
+PASS

@@ -1,0 +1,11 @@
+matched raw moment 0 1.0000000000
+matched raw moment 1 1.0500000000
+matched raw moment 2 1.2331909660
+integer delays checked 8
+matched rejection 0.5000000000
+timing bound 0.0002271447
+delayed successes 5/6 11/15
+conditional projection -3 1/2
+conditional projection 3 1/5
+conditional projection -1 1/20
+binary digit pairs at depth 8 65536

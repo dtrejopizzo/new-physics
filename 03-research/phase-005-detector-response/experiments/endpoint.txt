@@ -1,0 +1,8 @@
+modulus at zero [0.424413181578, 0.424413181579]
+closed panels 128
+uniform lower bound for edge factor modulus 0.240256981295
+signal d [0.377995486474, 0.377995486475]
+signed trace [0.631295163567, 0.631295163568]
+signed determinant [-0.008996121017, -0.008996121016]
+overlap singular value sum [0.659179844661, 0.659179844662]
+real-plane trace cap [1.329589922330, 1.329589922331]

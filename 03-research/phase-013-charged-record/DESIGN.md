@@ -1,0 +1,35 @@
+# Design for a mandatory empty flag
+
+## Record check
+
+12 December 2026. Read [routes](../../05-meta-and-planning/ROUTES-INDEX.md) through 012-20, [ledger](../../05-meta-and-planning/CLAIMS.md), [goal](../../05-meta-and-planning/05-GOAL.md), [decision](../phase-012-joint-register/FINAL-MEMO.md), [plan](../../05-meta-and-planning/01-PLAN-quantum-uncertainty.md) and [status](../../05-meta-and-planning/02-STATUS.md). Searched the project and [brief E2–E3](../../01-context/RESEARCH-BRIEF.md) for third counter, charged effects, postprocessing, convex order, empty flag or register, tagging and false clicks. Routes 009-12 to 009-16 and 010-9 concern calibration. The new outcomes trigger 012-6 and 012-8, with 012-19 as the spatial test. The initial web screen covered postprocessing, lossy measurements, Blackwell order, submeasures and filled-channel counting. See [reviews](bibliography/) for sources and limitations.
+
+## Fixed decision and comparisons
+
+One incident two-orbital state as in [JT1–JT2](../phase-012-joint-register/JOINT-TARGET.md) with an initially empty passive memory, four fifths transmission on each of the original two levels, fixed carrier, 100 ps gate, 112 GHz common single pole and zero internal Hamiltonian as in [005](../phase-005-detector-response/CAPTURE.md). Keep a sharp filled sea, independent reset, resolved occupations and no prior label, switching, postselection or other input. Allow a third orthogonal gate with adjustable transmission at most four fifths. Compare first with the same joint command RMS ceiling 2. Also price three equal transmissions of four fifths allowing additional drive and state the minimum overhead or controlled bounds. Report any other resource change separately.
+
+The primary nonfailure target is the original adjacent-rotor measure with effects $\mu(dy)(I+a(y)\cdot\sigma)$, including its efficiency, multiplied by an additional yield factor $0\le q\le1$ and with $a$ scaled by $0\le v\le1$. Use the **unnormalized** measure on nonfailure and the unique complementary failure. Actual central yield is $q\int d\mu$. The spatial rival is JR17 with its independent loss. Fix a single stochastic map from all raw words to labels, with the empty word mapped to failure. Test all incident states. Also report the off-source nonfailure probability and contrast with the stronger demand of zero false reports. A charged word evidences charge, with no assumption about the charge's origin.
+
+## Falsification and analysis plan
+
+Compare the bare sphere inclusion to the resource-constrained convex order of the effect measures. Search for a counterexample at fixed hull. Seek a sharp frontier for general calibrated parents, including singular cases, then a variational description with compactness or controlled approximants for the physical class. Compare two versus three levels, strict zero background versus positive tolerance and the spatial pilot. Try first an independent weakly coupled third gate and then genuinely mixed gates. A null result on a finite basis alone cannot exclude all pulses.
+
+Certify the nonzero witness, gate orthogonality, cost, probabilities, cone inclusion and integrated row capacities analytically or by outward bounds independent of any floating search. Use the full aperture projection and true occupied compression. Retain all eight counts and a null. Require at least one finite event, a source-off control and a quantitative rejection rule. A small signal or large background can make a formally positive construction impractical. Document search and failed starts, model limits, control units, supplementary choices and changes of criterion. No prior claim of novelty or device realization.
+
+## First mixed search specification
+
+After the independent-flag reduction, test a correlated assignment. Choose $x,y,z$ orthonormal over real coefficients on odd sines and imaginary coefficients on even sines. Use $(x\pm i y)/\sqrt2$ at four fifths and z at adjustable transmission. Treat the events 11*, 10*, 01*, 001 as a first tetrahedron, with 000 mandatory failure. Test other groupings if needed. Invert the four **unnormalized** rows, test the whole signal sphere, then integrate the row requirements against the projected target mass. Require $q=1$ before claiming the full reference yield. Look for $v=0.11$, then try to exceed the unrestricted two-counter outer bound 0.1325. Compare the spatial record, with a possible smaller q. Use the weighted DR3 price first. Reevaluate a tighter bound for reflection-symmetric gates separately if necessary. Initial numerical trials use the phase 012 nine-sine seed and deterministic coordinate changes. Preserve rounded winners, failed runs and any changes of cost. A local maximizer cannot certify an upper bound.
+
+## Amendments after the first screens
+
+The rough command bound yielded scores around 0.1145. Reoptimize with the complete reflection bound from CD2, expand the promising group from 9 to 15 and 21 sines, and assess CD8 on a price-relaxed candidate. Fix the group $11*,100,010,001$, report failure on unused words and use unrounded and 20-bit rates. The first 21-mode relaxation at squared price target 4.029 missed the budget in two time quadratures. A reduction of its transmission alone lost the full-yield requirement. Retain this failure. The intermediate 4.013 target is an exploratory choice. A rigorous price certificate below 4 remains mandatory.
+
+After inspecting normalized rows, check whether splitting 111 from 110 near a limiting direction reaches a supporting plane of **all seven** charged words. At the validated mixed setting try a witness for a source-off probability floor from the integrated target on all words, allowing arbitrary stochastic decoders. For a finite contrast use $v=0.133$ if certified and repeat on independent time grids. For the logical spatial control compare the largest possible coexistence of yield and radius to the temporal frontier at the same receiver. The associated priority search includes the classical order with omitted mass.
+
+## Source-off converse after inspection
+
+The mixed rates were high with the source off. Challenge the interpretation as a flag for the excess electron using the closest source-on pure input, even allowing arbitrary measurements on the captured modes. Compare trace distance for a rank-one quasifree update with the weaker logical direction of the aperture. This extra test was chosen after the fixed-register dual. It is outside the original two-sign discrimination loss. Search history and scope are in the source review.
+
+## Final check on the price-independent floor
+
+The first reading of CB1 left equality as a possible next test. As part of the closing audit, check for a strict uniform margin from the endpoint data in [EP1](../phase-005-detector-response/ENDPOINT.md) and the weighted derivative estimate of CD3. Compare the weak input to the actual collected component. Require an explicit trace inequality and positive gap for the original finite pole. This does not change either yield definition or the prescribed detector family.

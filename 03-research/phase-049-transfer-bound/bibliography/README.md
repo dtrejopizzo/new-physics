@@ -1,0 +1,3 @@
+# Bibliography
+
+Read after the [design](../DESIGN.md). 26 December 2026. Rehashed the [Google Storage quant-ph index](../../../05-meta-and-planning/20-GOAL.md). Searched titles for uncertainty with joint measurement, quantum estimation, discrimination, Fisher information or simultaneous measurement. Leads include 2609.31311, quant-ph/0310070 and quant-ph/0502035. Public comparison searched wave-particle duality, trace norm, off-diagonal block and path distinguishability. [0710.0179](https://arxiv.org/abs/0710.0179) and [1006.2037](https://arxiv.org/abs/1006.2037) are related leads. No novelty inference for the disk inequality. Need comparison to pinching and trace-norm block bounds.

@@ -1,0 +1,30 @@
+# Calibration, independent optimization and a falsifiable comparison
+
+## Record check
+
+12 December 2026. Checked the [design and deviations](DESIGN.md), [route history](../../05-meta-and-planning/ROUTES-INDEX.md), [source comparisons](bibliography/), [JT4](../phase-012-joint-register/experiments/target.txt), [BR2](../phase-014-background-floor/RECEIVER.md), [mandatory load](../phase-014-background-floor/experiments/certificate.txt), [SC1](../phase-015-spatial-scores/checks/spatial.py) and [the digital rule](../phase-016-matched-encodings/DIGITAL.md). Searches covered individual capacities, sign restoration, conditional coin averaging and background calibration. These are model calculations without fitted parameters, random seeds or experimental data.
+
+## AC1 · NUMERICAL · Enclosures under one calibration
+
+Use [calibrated.py](checks/calibrated.py) for [AP](PAIR.md), [AT](TEMPORAL.md) and [AN](TERNARY.md), and [rays.py](checks/rays.py) for [AM](MENU.md). The five integer rows F,A,B+,C+,G are the phase 015 BR2 lower endpoints in units of $10^{-19}$ with the upper endpoint one unit higher, except exact symmetry zeros. The other two rows reverse the y component. The on-state coefficient order is center,x,z,y followed by the separate off probability. JT4 Gram entries 11,13,33 and the first two rows use one-unit cells of width $10^{-16}$. The mandatory temporal A load interval is copied from the phase 014 certificate at 19 decimal places. The 100 ps clock and 112 GHz pole specify a single physical model. The interval widths reflect arithmetic enclosures and prior bounds, not device drift.
+
+All interval endpoints are integers scaled by $10^{120}$. Products take extremal endpoints, reciprocals exclude zero, square roots use integer floor and ceiling, and the displayed 16-place endpoints round outwards. Tests for proximity to structural zeros or coincidences are regression checks only. The identities follow from the active constraints in the proofs. In particular the missing transverse square in an early chord calculation and the over-wide dependent sum at unit load were corrected as recorded in [DESIGN](DESIGN.md). The [saved output](experiments/calibrated.txt) gives the P and R endpoints 0.595456412056 and 0.609711998266 to 12 places, gap 0.000418327196 at half mass, and the peak gap 0.000549875834 near mass 0.514218585977. The two strict signs at the circle in AN3 and the individual word margins are checked separately. [The ray output](experiments/rays.txt) also records the four offsets, triple tie and two negative plane minima used in AM4. The checks cover this calibration and the hypotheses of the cited proofs only.
+
+## AC2 · NUMERICAL · Seven individual words without the projected ansatz
+
+[Independent optimizer](checks/independent.py) and [results](experiments/independent.txt). Use midpoint inputs and truncate $\sqrt{159}$ down at 24 decimal places. Optimize with exact rational arithmetic until binary64 output formatting. The variables are each word's successful probabilities per label, seven failure slacks and t. Impose the four effect equations separately for every label and each word budget with its own slack. Veto 000. Start at zero yield, use Bland pivots and lexicographic reduced costs, and check the final primal vector against the original equalities. First maximize yield and break ties by price. Recursively minimize price minus secant slope times yield. A strict improvement finds a vertex below the chord, and equality certifies the segment by convexity. This discovers three segments in each case before comparing with the analytic breakpoints.
+
+All six positive vertices in yield agree within $10^{-13}$ with the rounded AP predictions. The direct temporal LP at the physical mass gives 0.36962411917500 and 0.36946277572512 for Example I of AT5. This check shares the calibration and mathematical model. It does not replace the interval proof, compute the exact rotor integral or independently check hardware.
+
+## AC3 · CONDITIONAL · Spatial target labels on the temporal register
+
+Under the BR2 and independent-trial conditions of [AT6](TEMPORAL.md), simulate the paired logical effects on the same electronic register at $t=1/2$. The [line codes](ZAK.md) provide a separate interpretation. This firmware does not convert a temporal electron into a spatial wave packet. For a uniform 20-bit integer starting at zero, output label one below the first cutoff, label two from there up to but excluding the total cutoff, and failure otherwise. On 000 always fail. Compare all trials without conditioning on reports.
+
+| Cutoff | 111 | 110 | 101 | 011 | 100 | 010 | 001 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| First | 64078 | 0 | 1048576 | 678049 | 195938 | 0 | 812122 |
+| Total | 134182 | 128320 | 1048576 | 1048576 | 666753 | 666753 | 812122 |
+
+The [rounding check](experiments/calibrated.txt) puts each cutoff strictly in one nearest-integer cell. For a logical Bloch vector s the ideal first-event probability is $(1+v n_1\cdot s)/4$, where $n_1=(-0.8,0.6,0)$. Total report probability is 0.5 for all logical inputs and about 0.46565667 on independent source-off trials. The first-event difference for inputs $+y,-y$ is 0.0399 and for $+x,-x$ is $-0.0532$. A control that forgets the y sign in R and groups its two negative-x labels has zero y contrast. The two strategies agree in x contrast.
+
+Interleave the four signed inputs and source off, blinded to firmware. For P estimate both event frequencies on each input and the total off frequency. With $10^6$ independent stationary trials per preparation the [bounded Bernoulli argument](../phase-011-temporal-aperture/ELECTRON-TEST.md) gives joint error probability at most $18e^{-12.5}<0.000068$ for tolerance 0.0025 per frequency. With independently bounded systematic error 0.00025 and rounding at most $2^{-21}$ per frequency, reject a discrepancy above 0.00276 or any 000 report. This checks sign transfer and total load. These tolerances cannot resolve the much smaller optimal price gap. See AT6 for a separate paired off-word statistic and sample requirement. No experimental outcome is inferred.

@@ -1,0 +1,6 @@
+# Endpoint constraints and polynomial approximation
+
+Read K16 to compare the signal model, then D26 for the discrete weight. The second resource is a versioned web reference, without an archived local copy.
+
+1. **K16** — Hikaru Kawasaki, Kumpei Torigoe, Masaya Ohta and Katsumi Yamashita, *Matrix decomposition of N-continuous OFDM suitable for FPGA implementation* (2016). [Journal PDF](kawasaki-2016.pdf), [original](https://www.jstage.jst.go.jp/article/comex/5/1/5_2015XBL0160/_pdf), [IEICE Communications Express 5, 1–6](https://doi.org/10.1587/comex.2015XBL0160), 13 January version. Section 2, (1)–(3), pp. 2–3. **CITED** Derivative matching across adjacent multicarrier symbols is expressed as linear constraints on the coefficients. Our endpoints couple to zero on both sides. Their N denotes derivative order.
+2. **D26** — T. H. Koornwinder, R. Wong, R. Koekoek, R. F. Swarttouw and W. P. Reinhardt, *Orthogonal Polynomials*, NIST Digital Library of Mathematical Functions, [Chapter 18](https://dlmf.nist.gov/18), online v1.2.8 (2026). [§18.19, Table 18.19.1, Hahn row](https://dlmf.nist.gov/18.19#T1). **CITED** The parameters zero and zero give constant weight on the integer grid from 0 to the upper index inclusive. Compare with upper index W−1 here. The phase derives the norm for its own polynomial scaling.

@@ -1,0 +1,15 @@
+outward endpoints, scale 1e10
+supremal axial component 5623449876 5623449887
+supremal relative gain 2409973979 2409974025
+supremal information 2529855081 2529855091
+resonant axial component 5623447749 5623447802
+resonant relative gain 2409964590 2409964820
+resonant information 2529853167 2529853215
+relative-gain gap 9160 9435
+label flip 511670488 511670531
+cut 4268570018 4268570040
+start residual 80.738336 -23 -22
+start residual 80.738337 53 54
+coherence residual 240.43129 -73 -72
+coherence residual 240.43132 111 112
+PASS joint pole and dephasing

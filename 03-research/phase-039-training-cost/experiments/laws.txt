@@ -1,0 +1,22 @@
+probe percent 88
+Gram guard x 1e12 7439393 signed upper x 1e12 9537107
+E cells 4010 mass lower x 1e9 141970111 sum lower x 1e12 359210481
+T cells 982 mass lower x 1e9 8091615 sum lower x 1e12 49990237
+X cells 941 mass lower x 1e9 7684657 sum lower x 1e12 41421848
+max cells 4010 mass lower x 1e9 141970111 sum lower x 1e12 390159719
+joint cells 4010 mass lower x 1e9 141970111 sum lower x 1e12 406154619
+winning cells 3083 0 926 0 1 0 0 price lower x 1e12 50769327 factor over signed 5
+variance floors x 1e9 4007473 3653326 3278464 3241588 10400881 6758290 2700951 2361366
+mean square lower x 1e12 2990645412
+separation x 1e12 2988646050 2989560398 excludes 3100000 overlap lower x 1e12 101836532519
+probe percent 99
+Gram guard x 1e12 765835137 signed upper x 1e12 70230
+E cells 3605 mass lower x 1e9 117546414 sum lower x 1e12 940539050
+T cells 365 mass lower x 1e9 1303028 sum lower x 1e12 79507009
+X cells 355 mass lower x 1e9 1205784 sum lower x 1e12 75830073
+max cells 3605 mass lower x 1e9 117546414 sum lower x 1e12 940539050
+joint cells 3605 mass lower x 1e9 117546414 sum lower x 1e12 1010075288
+winning cells 3313 0 224 0 68 0 0 price lower x 1e12 126259411 factor over signed 1797
+variance floors x 1e9 4107077 3779511 2802467 2572485 9878729 5998048 599446 666710
+mean square lower x 1e12 2316402310
+PASS

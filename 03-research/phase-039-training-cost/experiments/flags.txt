@@ -1,0 +1,12 @@
+ET squared norm upper 331
+X rows x 1e9 -40207056 5437163 1695360 959287761 -7258986 3054298 -714850 -412106
+X rows x 1e9 948314853 40142818 -71903175 -40456590 582504 2236903 -662879 -862857
+PX squared norm upper 302
+flag trace upper x 1e12 22626
+inverse combination 34 norm2 677
+word contrast at 4 x 1e9 354041795
+word contrast at 6 x 1e9 457319639
+FI ratio ceilings x 1e9 998484038 999620722 15748032
+free first count 7195 common error at 7200 x 1e9 >= 50111426
+fixed excludes 329500 affinity squared x 1e9 >= 190029207
+PASS

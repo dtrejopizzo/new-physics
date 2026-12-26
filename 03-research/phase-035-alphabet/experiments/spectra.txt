@@ -1,0 +1,8 @@
+tests 25 cost 10.99
+domain leaves max_depth
+T-tail 54 2
+X-tail 56 2
+E 971 3
+X 5142 4
+T 84224 11
+PASS

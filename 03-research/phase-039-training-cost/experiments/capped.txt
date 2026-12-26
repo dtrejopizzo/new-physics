@@ -1,0 +1,5 @@
+aligned continuum lower relative volume 3216960860352263125403/7064402500000000000000 times scale^10
+all angular guards upper radius 1.04
+75000000 ideal gap upper in 1e-9 units -8750944
+79000000 ideal gap upper in 1e-9 units -17381935
+PASS

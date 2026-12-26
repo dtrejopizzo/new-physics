@@ -1,0 +1,16 @@
+references 1 ports 2
+target, covered        0 1
+orthogonal or uncovered 1/2 1/2
+d 2 random subset, false 1/4 gap 1/4
+d 3 random subset, false 1/3 gap 1/6
+references 2 ports 3
+target, covered        0 1/2 1/2
+orthogonal or uncovered 1/3 1/3 1/3
+d 2 random subset, false 0 gap 1/3
+d 3 random subset, false 1/9 gap 2/9
+references 3 ports 4
+target, covered        0 1/3 1/3 1/3
+orthogonal or uncovered 1/4 1/4 1/4 1/4
+d 3 random subset, false 0 gap 1/4
+effect error below 1/2000 timing below 99/500000
+trials 3000000 threshold 39/50 radius 9/250 each tail below 1/200

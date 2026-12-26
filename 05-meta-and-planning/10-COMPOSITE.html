@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>¿Dónde queda la incertidumbre? · Collective motion</title>
+<style>
+:root{--ink:#153444;--teal:#006c63;--rust:#a5421b;--paper:#f7f7f0;--rule:#c8d4d2}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.48 system-ui,sans-serif}main{width:min(920px,93%);margin:18px auto 38px}
+header,.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between}header strong{color:var(--teal);font-size:.78rem;letter-spacing:.1em}
+h1{font:600 clamp(31px,5vw,49px)/1.08 Georgia,serif;max-width:850px;margin:14px 0}p{margin:10px 0 14px}
+button{padding:8px 12px;border:1px solid #acc1bb;background:white;color:inherit;border-radius:10px;cursor:pointer;font:inherit}button:hover{background:#eaf5ef}input:focus-visible,button:focus-visible{outline:3px solid #c36a3b}
+section{background:white;border:1px solid var(--rule);border-radius:15px;padding:20px;margin-top:16px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+input[type=range]{width:100%;margin:14px 0;accent-color:var(--teal)}
+input[type=checkbox]{width:18px;height:18px;vertical-align:middle;accent-color:var(--teal)}output,.num{font-weight:650;font-variant-numeric:tabular-nums}
+output{color:var(--teal)}small,footer,summary{font-size:.91rem}footer{margin:10px 0}details{margin:16px 0}summary{cursor:pointer;color:var(--teal);font-weight:650}
+table{border-collapse:collapse;width:100%;font-size:1rem}th,td{padding:11px 4px;border-bottom:1px solid var(--rule);text-align:right}tr>:first-child{text-align:left;width:46%}td{font-variant-numeric:tabular-nums}thead{font-size:.89rem}table tr:last-child td{font-weight:700}
+.badge{background:#e5f4ef;color:#005f54;padding:14px;border-radius:9px;font-weight:650}
+canvas{width:100%;height:125px;display:block}a{color:var(--teal)}.keys{display:flex;gap:15px;flex-wrap:wrap;font-size:.9rem}.keys span{border-left:10px solid var(--teal);padding-left:6px}.keys span:nth-child(2){border-color:var(--rust)}
+@media(max-width:620px){.grid{grid-template-columns:1fr;gap:16px}table{font-size:.9rem}section{padding:14px}tr>:first-child{width:39%}thead{font-size:.8rem}button{padding:7px 9px}header strong{letter-spacing:.04em}}
+</style></head>
+<body><main>
+<header><strong id="series"></strong><button id="lang">English</button></header>
+<h1 id="title"></h1><p id="lead"></p>
+<section class="grid"><div><div class="row"><label for="n" id="parts"></label><output id="nv" for="n"></output></div>
+<input type="range" id="n" min="1" max="2000" step="1" value="100">
+<div class="row"><button data-n="1">1</button><button data-n="2">2</button><button data-n="100">100</button><button data-n="2000">2000</button></div></div>
+<div><div class="row"><label for="a" id="drift"></label><output id="av" for="a"></output></div>
+<input type="range" id="a" min="0" max="100" step="1" value="20">
+<small id="hint"></small></div></section>
+<section>
+<div class="row"><strong id="profile"></strong><label><input id="show" type="checkbox" checked> <span id="toggle"></span></label></div>
+<canvas id="graph" height="145" role="img" aria-describedby="legend"></canvas>
+<div class="keys"><span id="green"></span><span id="orange"></span></div>
+<p><small id="legend"></small></p>
+<table><thead><tr><th id="quantity"></th><th id="hidden"></th><th id="seen"></th></tr></thead><tbody>
+<tr><td id="position"></td><td id="r0"></td><td id="r1"></td></tr>
+<tr><td id="momentum"></td><td id="p0"></td><td id="p1"></td></tr>
+<tr><td id="velocity"></td><td id="v0"></td><td id="v1"></td></tr>
+<tr><td id="product"></td><td id="z0"></td><td id="z1"></td></tr>
+</tbody></table>
+<p class="badge" id="verdict"></p>
+<details><summary id="why"></summary><p id="math"></p><p id="assumptions"></p></details>
+</section>
+<footer><a href="../02-foundations/COMPOSITE-MOTION.md" id="proof"></a> · <a href="../03-research/phase-024-delayed-axis/INTERNAL.md" id="tag"></a></footer>
+</main>
+<script>
+const by=id=>document.getElementById(id), put=(id,v)=>by(id).textContent=v;
+let es=true;
+const copy={
+series:['MOVIMIENTO COLECTIVO  /  024','COLLECTIVE MOTION  /  024'],lang:['English','Español'],
+title:['¿Dónde queda la incertidumbre de un objeto compuesto?','Where does uncertainty go in a composite object?'],
+lead:['Imaginá partículas de igual masa en paquetes gaussianos independientes. Aumentá su número y mirá qué cambia para el conjunto.','Imagine equal masses in independent Gaussian packets. Increase their number and see how the collective motion changes.'],
+parts:['Número de partículas','Number of particles'],drift:['Variación inicial a','Initial variation a'],
+hint:['Cada preparación puede empezar a la izquierda o a la derecha y con un impulso común de signo aleatorio. Una etiqueta guarda ambos signos.','Each preparation can start left or right with a common kick of random sign. A tag stores both signs.'],
+profile:['Posición del centro de masa','Center-of-mass position'],toggle:['Superponer curva corregida','Overlay corrected curve'],
+green:['Con la etiqueta','With the tag'],orange:['Sin leer la etiqueta','Without reading the tag'],
+legend:['Las curvas muestran la distribución de la posición en unidades de la anchura individual. Al leer la etiqueta se descuenta el desplazamiento conocido. La escala horizontal se adapta a las curvas.','Curves show the position distribution in units of one packet width. Reading the tag subtracts the known offset. Horizontal scale adapts to the curves.'],
+quantity:['Dispersión','Spread'],hidden:['Sin etiqueta','Tag hidden'],seen:['Con etiqueta','Tag read'],
+position:['Posición ΔR','Position ΔR'],momentum:['Momento total ΔP','Total momentum ΔP'],velocity:['Velocidad ΔV','Velocity ΔV'],product:['ΔR ΔP en ℏ/2','ΔR ΔP in ℏ/2'],
+verdict:['Una vez leída la etiqueta, el producto queda en ℏ/2 para cualquier número de partículas. La velocidad y el momento total se comportan de manera distinta.','Once the tag is read, the product remains ℏ/2 at any particle count. Velocity and total momentum behave differently.'],
+why:['Supuestos, unidades y cálculo','Assumptions, units and calculation'],
+math:['Cada partícula tiene masa m y dispersiones σ y ℏ/(2σ). La tabla divide las dispersiones por σ, ℏ/(2σ) y ℏ/(2mσ), respectivamente. Para N partículas, con la etiqueta, ΔR y ΔV valen 1/√N y ΔP vale √N en estas unidades.','Each particle has mass m and spreads σ and ℏ/(2σ). The table divides the spreads by σ, ℏ/(2σ) and ℏ/(2mσ), respectively. For N particles, after reading the tag, ΔR and ΔV are 1/√N and ΔP is √N in these units.'],
+assumptions:['Las medias por partícula son ±aσ y ±aℏ/(2σ). Sin la etiqueta se agrega a² a la varianza normalizada de posición y N²a² a la de momento. Es un ejemplo no relativista de preparación, sin datos experimentales. La etiqueta puede ser clásica. El modelo no describe los componentes de un protón.','Per-particle means are ±aσ and ±aℏ/(2σ). Without the tag add a² to normalized position variance and N²a² to momentum variance. This nonrelativistic preparation example uses no experimental data. The tag can be classical. The model does not describe proton constituents.'],
+proof:['Derivación','Derivation'],tag:['Ejemplo de inferencia','Inference example']};
+function render(){
+ document.documentElement.lang=es?'es':'en';
+ for(const id in copy)put(id,copy[id][es?0:1]);
+ const n=+by('n').value,a=+by('a').value/100,s=1/Math.sqrt(n);
+ const f=(v,d=4)=>v.toFixed(d).replace('.',es?',':'.');
+ put('nv',n);put('av',f(a,2));
+ for(const i of [0,1]){
+ const w=Math.hypot(s,i?0:a);
+ put('r'+i,f(w));put('p'+i,f(n*w));put('v'+i,f(w));put('z'+i,f(n*w*w,3))}
+ const c=by('graph'),ctx=c.getContext('2d'),w=c.clientWidth,h=c.clientHeight,ratio=window.devicePixelRatio||1;
+ c.width=w*ratio;c.height=h*ratio;ctx.scale(ratio,ratio);
+ const lim=a+4*s,gauss=x=>Math.exp(-.5*(x/s)**2);
+ ctx.lineWidth=1;ctx.strokeStyle='#9daba7';ctx.beginPath();ctx.moveTo(0,h-23);ctx.lineTo(w,h-23);ctx.stroke();
+ ctx.fillStyle='#234654';ctx.font='12px system-ui';
+ for(const j of [-1,0,1]){ctx.textAlign=j<0?'left':j>0?'right':'center';ctx.fillText(f(lim*j,2),w*(j+1)/2,h-5)}
+ for(let i=0;i<=(by('show').checked?1:0);i++){
+ ctx.beginPath();ctx.strokeStyle=i?'#007268':'#b3471c';ctx.lineWidth=i?2.5:3;ctx.setLineDash(i?[6,3]:[]);
+ for(let j=0;j<=w;j+=.5){const x=(2*j/w-1)*lim,y=i?gauss(x):.5*(gauss(x-a)+gauss(x+a));ctx.lineTo(j,h-23-y*(h-32))}
+ ctx.stroke()}
+}
+for(const id of ['n','a','show']) by(id).oninput=render;
+document.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{by('n').value=b.dataset.n;render()});
+by('lang').onclick=()=>{es=!es;render()};
+window.addEventListener('resize',render);render();
+</script></body></html>

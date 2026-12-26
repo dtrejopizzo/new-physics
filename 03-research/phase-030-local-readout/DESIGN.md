@@ -1,0 +1,27 @@
+# Locality after free propagation
+
+13 December 2026. Protocol before the depth calculation.
+
+## Record check
+
+Read the current [entry](../../README.md), [rules](../../GUIDELINES.md), [status](../../05-meta-and-planning/02-STATUS.md), [plan](../../05-meta-and-planning/01-PLAN-quantum-uncertainty.md), [goal](../../05-meta-and-planning/05-GOAL.md), [brief](../../01-context/RESEARCH-BRIEF.md), [ledger](../../05-meta-and-planning/CLAIMS.md), both papers and their priority records, [routes through 029-24](../../05-meta-and-planning/ROUTES-INDEX.md), [NC1](../phase-029-finite-collection/CAPTURE.md), [NP1–5](../phase-029-finite-collection/PASSIVE.md), [ND1–4](../phase-029-finite-collection/DECISION.md) and their checks. Project and context searches included nearest neighbor, causal cone, light cone, circuit depth, local control, compact readout, mode sorting, verification operator and folded geometry. Reopening condition for 029-17 and 029-18 is the new local circuit restriction. Route 029-24 precludes uncalibrated throughput substitution. Initial literature search paired local circuit and optics depth with single-particle verification, W states, spectral gaps and light cones. Start with the [mesh and propagation precedents](../phase-029-finite-collection/bibliography/PRIORITY.md). Record additional sources [here](bibliography/).
+
+## Experiment fixed in advance
+
+Use the free contact-off instrument NP1, cosine f, T = 100 ps, matched independent reference, one electron per guide, arbitrary spectators, time −32 to +80, finite chains, masks and loss on either occurrence. Count a missed load or collection as rejection. For the stored signal use the folded ladder with columns j = 41 through 384, one row for each sign of position. Equal arm phases can be recombined locally. Count a layer as disjoint arbitrary number-preserving two-mode unitaries along a row between adjacent columns or on the two sites in one column. Price extra vacuum tracks explicitly in any enlargement. No transfer of electrons or entangling control between the two guides. The reference carries no message. It can be read independently. Require a fixed prior choice of circuit or a random choice independent of the input. Allow full classical processing of the count record. No hidden postselection, feedback from the unobserved signal, or access to the message. The phase and storage clocks are resources.
+
+Seek rejection effect Q at least one quarter of the orthogonal complement of f on the full incident orbital space, with aligned rejection at most .005 before systematic error. Test the tighter .000141 and .000043 thresholds separately. State which estimates apply to the nominal signal band and to wider inputs. Use the same 300 ps after capture of the outputs as in NC3 including storage, rotations and final counts. Convert control norm 200 to physical units under an explicit gate convention. Charge fixed routing and reporting separately. Preserve the .0005 probability-error accounting for applying the monitored trial.
+
+## Rivals and decision
+
+H1. Phase information can only propagate finitely far. Bound all local readers using their simultaneous sensitivity to two inputs or to small phase ramps. Try to evade this by randomizing the local readout. A large orbital deviation with a small observed gap is the falsifier of a shallow apparatus.
+
+H2. A full coherent sorter may be unnecessarily costly. Compare local packet compression, shortened sorting and overlapping tests with global mode selection. Rule out a false positive by a vector in an untested direction, including the complement of both earlier codes. Bound continuum errors with a contraction argument. Separate a worst-case verifier from binary discrimination.
+
+H3. A common geometric quantity could predict the cost on a scalable family and on the physical input. Test a case with exact support, charge any additional rails, and look for a counterexample with the same coarse observable. Report calibrated delay and translation predictions, control sensitivity, and which steps of a stronger universal claim fail.
+
+A positive decision requires both bounds for this apparatus plus a controlled scalability or extremal result. Preserve an unresolved exact optimum. Tag numerical versus analytic claims, record any new choice after inspecting data, and keep all outputs and checks reproducible. No paper or hardware claim.
+
+## Additional test after inspecting the two-outcome result
+
+13 December 2026. The alternating local construction suggested retaining the bright output location. This extension comes after the rejection estimates and before grouping the accepted sites. It changes neither gates nor the binary test. Compare [NP2](../phase-029-finite-collection/PASSIVE.md), [ND1–2](../phase-029-finite-collection/DECISION.md), [JP5](../phase-029-finite-collection/bibliography/PRIORITY.md) and the route register. Searches included single-setting tomography, informational completeness, quantum walks, four outcomes and simultaneous verification and reconstruction. Try a common rule on both codes with one failure report and three accepted reports. Test the rival that the required sensitivity removes one phase quadrature. Demand any stable full-rank inverse, aiming for a trace-distance to TV coefficient below 14 before independent loss. Check the withheld superposition and compare the two signs of its complex phase. All grouping choices after inspecting a law are exploratory, verified on the fixed analytic inputs. No apparatus-specific fit is used.

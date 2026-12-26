@@ -1,0 +1,4 @@
+drift factors .712 and .792, longitudinal above .04993 and transverse below .001194
+two-axis squared norm below .1772, weighted drift factors .2995 .2991 and .4708 .2356
+24 masks above .6387 with cross below .00044
+PASS
