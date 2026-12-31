@@ -10208,3 +10208,10 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | MM2151E | Uniform calibrated upper certificate. | PROVED | DERIVED | [Proof](../03-research/phase-2151-memory-match/LAW.md) |
 | MM2151F | Both asymptotic savings exceed 14 percent. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2151-memory-match/LAW.md) |
 | MM2151G | Finite memory-matched separation open. | OPEN | DERIVED | [Proof](../03-research/phase-2151-memory-match/LAW.md) |
+| ST2152A | Two-port quantum memory allowed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2152-sphere-transfer/LAW.md) |
+| ST2152B | Event likelihood has a uniform curvature floor. | PROVED | DERIVED | [Proof](../03-research/phase-2152-sphere-transfer/LAW.md) |
+| ST2152C | Ball record dominated by sphere record. | PROVED | DERIVED | [Proof](../03-research/phase-2152-sphere-transfer/LAW.md) |
+| ST2152D | Finite lower bound with memory. | PROVED | DERIVED | [Proof](../03-research/phase-2152-sphere-transfer/LAW.md) |
+| ST2152E | Finite Fourier witness tolerates record variation. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2152-sphere-transfer/LAW.md) |
+| ST2152F | Stressed savings at least 24 and 97 ppm. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2152-sphere-transfer/LAW.md) |
+| ST2152G | Finite macroscopic gate open. | OPEN | DERIVED | [Proof](../03-research/phase-2152-sphere-transfer/LAW.md) |

@@ -64962,3 +64962,59 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Local limits.
 - **Reopens if** Priced prior.
 - **Where** [Proof](../03-research/phase-2151-memory-match/LAW.md)
+
+### 2152-1 — Model
+- **Target** Which comparison?
+- **Idea** Fix a weak ball. Match sample counts.
+- **Outcome** CONDITIONAL. Two-port quantum memory allowed.
+- **Why it stops** Fixed interface.
+- **Reopens if** Other ports.
+- **Where** [Proof](../03-research/phase-2152-sphere-transfer/LAW.md)
+
+### 2152-2 — Curvature
+- **Target** Adaptive curvature?
+- **Idea** Freeze classical histories. Whiten product Laplacian.
+- **Outcome** PROVED. Event likelihood has a uniform curvature floor.
+- **Why it stops** Independent attachments.
+- **Reopens if** Coherent loader.
+- **Where** [Proof](../03-research/phase-2152-sphere-transfer/LAW.md)
+
+### 2152-3 — Transfer
+- **Target** Sphere prior?
+- **Idea** Integrate spherical means. Compare sinc profile.
+- **Outcome** PROVED. Ball record dominated by sphere record.
+- **Why it stops** Small radius.
+- **Reopens if** New curvature.
+- **Where** [Proof](../03-research/phase-2152-sphere-transfer/LAW.md)
+
+### 2152-4 — Converse
+- **Target** Arbitrary decisions?
+- **Idea** Integrate gradient. Bound posterior moment.
+- **Outcome** PROVED. Finite lower bound with memory.
+- **Why it stops** Minimum bath.
+- **Reopens if** Stronger prior.
+- **Where** [Proof](../03-research/phase-2152-sphere-transfer/LAW.md)
+
+### 2152-5 — Witness
+- **Target** Finite witness?
+- **Idea** Scale pointer mean. Project to ball.
+- **Outcome** CONDITIONAL. Finite Fourier witness tolerates record variation.
+- **Why it stops** Specified controls.
+- **Reopens if** Measured drift.
+- **Where** [Proof](../03-research/phase-2152-sphere-transfer/LAW.md)
+
+### 2152-6 — Numbers
+- **Target** Separation?
+- **Idea** Replay Bernstein controls. Compare rational bounds.
+- **Outcome** NUMERICAL. Stressed savings at least 24 and 97 ppm.
+- **Why it stops** Weak signals.
+- **Reopens if** Larger radius.
+- **Where** [Proof](../03-research/phase-2152-sphere-transfer/LAW.md)
+
+### 2152-7 — Scale
+- **Target** Scale?
+- **Idea** Contrast annuli. Test larger signals.
+- **Outcome** OPEN. Finite macroscopic gate open.
+- **Why it stops** Small certified margin.
+- **Reopens if** Different radius or channel.
+- **Where** [Proof](../03-research/phase-2152-sphere-transfer/LAW.md)

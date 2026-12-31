@@ -1,0 +1,9 @@
+transfer upper 1e-14, carry sum thousandths upper 2134
+a b millionths, variance and range upper 48991 11175 292 86
+9/10 3/10 279/10000 (0, 0, 2) relative ppm 44
+lower, upper, stressed upper in 1e-16 8996986304 8996585052 8996765775
+stressed relative saving ppm floor 24
+a b millionths, variance and range upper 60328 13797 234 69
+1 3/10 279/10000 (0, 0, 2) relative ppm 118
+lower, upper, stressed upper in 1e-16 8991498041 8990436641 8990617364
+stressed relative saving ppm floor 97

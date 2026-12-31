@@ -4416,3 +4416,5 @@ c0f658ee262ca830c28c7868a970e15cd0467e6fb574ba884b4f72390b4a932c  03-research/ph
 148c24a3d653c36195cf9ce888e29a5b95799c123c310e9d879f00f70ca10a9d  03-research/phase-2150-adaptive-envelope/experiments/control.txt
 3be665445538a2a26494feeb2dead7de789a4f3a95ef311df16e80a20cd8e03a  03-research/phase-2151-memory-match/checks/control.py
 95277a37fe29ac1095f0d2479e9f699754a6411394f097cffc72dd5af164ccbb  03-research/phase-2151-memory-match/experiments/control.txt
+0e6b46ce450c47bf4285b39f5b36d84a6f99ca8c3d801fed3a87254e685cfb66  03-research/phase-2152-sphere-transfer/checks/control.py
+2d481817d57573dc97e5e9dece50960700c17d3a8b02bfb8f88617b1ca68291b  03-research/phase-2152-sphere-transfer/experiments/control.txt
