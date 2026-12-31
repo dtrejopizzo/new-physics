@@ -61306,3 +61306,195 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Finite tests.
 - **Reopens if** Other floors.
 - **Where** [Proof](../03-research/phase-2093-shared-gains/LAW.md)
+
+### 2094-1 — Access
+- **Target** Replica replacement?
+- **Idea** Measure local populations. Share gain across an anchor.
+- **Outcome** CONDITIONAL. A full-rank local anchor spanning the source rank removes pilot replicas under columnwise gain matching. Hidden weight causes square-root ambiguity.
+- **Why it stops** Trusted anchor.
+- **Reopens if** Row-dependent loss.
+- **Where** [Proof](../03-research/phase-2094-anchor-tomography/LAW.md)
+
+### 2094-2 — Fibre
+- **Target** Exact fibre?
+- **Idea** Eliminate the anchor. Normalize whitened columns.
+- **Outcome** PROVED. Residual PSD matrices and admissible gains parameterize every completion.
+- **Why it stops** Invertible anchor.
+- **Reopens if** Singular anchor.
+- **Where** [Proof](../03-research/phase-2094-anchor-tomography/LAW.md)
+
+### 2094-3 — Leakage
+- **Target** Rank leakage?
+- **Idea** Compare Gram factors. Match attenuated states.
+- **Outcome** PROVED. Worst trace ambiguity has square-root order for gain floor at most one half.
+- **Why it stops** Unknown hidden weight.
+- **Reopens if** Additional correlations.
+- **Where** [Proof](../03-research/phase-2094-anchor-tomography/LAW.md)
+
+### 2094-4 — Risk
+- **Target** Finite cost?
+- **Idea** Project local estimates. Bound direction errors.
+- **Outcome** PROVED. Explicit trace risk includes all local settings.
+- **Why it stops** Calibrated populations.
+- **Reopens if** Noisy diagonals.
+- **Where** [Proof](../03-research/phase-2094-anchor-tomography/LAW.md)
+
+### 2094-5 — Adaptive
+- **Target** Adaptive rate?
+- **Idea** Flip one phase bit. Average setting counts.
+- **Outcome** PROVED. Pure binary score minimax order is min(1,d/√N) at the stated floors.
+- **Why it stops** Restricted access.
+- **Reopens if** Joint instruments.
+- **Where** [Proof](../03-research/phase-2094-anchor-tomography/LAW.md)
+
+### 2094-6 — Rows
+- **Target** Independent rows?
+- **Idea** Exchange two amplitudes. Compensate losses.
+- **Outcome** NO-GO. Rank two admits a row-gain collision.
+- **Why it stops** No mixing.
+- **Reopens if** Anchor rotations.
+- **Where** [Proof](../03-research/phase-2094-anchor-tomography/LAW.md)
+
+### 2094-7 — Aperture
+- **Target** Continuum?
+- **Idea** Compress to finite packets. Control trace tail.
+- **Outcome** CONDITIONAL. Pointwise aperture recovery under uniform floors and full anchor rank.
+- **Why it stops** No uniform tail.
+- **Reopens if** Energy bound.
+- **Where** [Proof](../03-research/phase-2094-anchor-tomography/LAW.md)
+
+### 2094-8 — Replay
+- **Target** Replay?
+- **Idea** Check rational examples. Round errors upward.
+- **Outcome** NUMERICAL. Five collisions and four budgets checked.
+- **Why it stops** Finite tests.
+- **Reopens if** Other budgets.
+- **Where** [Proof](../03-research/phase-2094-anchor-tomography/LAW.md)
+
+### 2095-1 — Rate
+- **Target** Thermal rate?
+- **Idea** Route the anchor. Compare gain widths.
+- **Outcome** CONDITIONAL. Signed routing matches post-control gains. Thermal two-mode minimax trace error scales as N^(−1/2) plus √w N^(−1/4) for gain width w.
+- **Why it stops** Fixed mode count.
+- **Reopens if** More accessible modes.
+- **Where** [Proof](../03-research/phase-2095-thermal-anchor/LAW.md)
+
+### 2095-2 — Routing
+- **Target** Gain matching?
+- **Idea** Rotate into one port. Randomize its sign.
+- **Outcome** PROVED. Finite signed pulses remove other row contributions in expectation.
+- **Why it stops** Control before loss.
+- **Reopens if** Earlier attenuation.
+- **Where** [Proof](../03-research/phase-2095-thermal-anchor/LAW.md)
+
+### 2095-3 — Blank
+- **Target** Blank cost?
+- **Idea** Subtract source-off means. Count settings.
+- **Outcome** PROVED. All finite data coordinates admit root-N RMS estimates.
+- **Why it stops** Stable response.
+- **Reopens if** Blank mismatch.
+- **Where** [Proof](../03-research/phase-2095-thermal-anchor/LAW.md)
+
+### 2095-4 — Inverse
+- **Target** State inverse?
+- **Idea** Fit feasible data. Compare lengths and directions.
+- **Outcome** PROVED. Trace modulus bounded by order ε plus √(wε).
+- **Why it stops** Fixed anchor floor.
+- **Reopens if** Degenerate anchor.
+- **Where** [Proof](../03-research/phase-2095-thermal-anchor/LAW.md)
+
+### 2095-5 — Band
+- **Target** Continuum pair?
+- **Idea** Orthogonalize two projections. Dephase after mixing.
+- **Outcome** PROVED. Positive-band injection yields a full-rank thermal output with affine diagonals.
+- **Why it stops** Two output modes.
+- **Reopens if** Other observations.
+- **Where** [Proof](../03-research/phase-2095-thermal-anchor/LAW.md)
+
+### 2095-6 — Collective
+- **Target** Collective rate?
+- **Idea** Match attenuated coherences. Compare purifications.
+- **Outcome** PROVED. Collective detection cannot improve the crossover order in this experiment.
+- **Why it stops** No coherent calibrator.
+- **Reopens if** Additional thermal modes.
+- **Where** [Proof](../03-research/phase-2095-thermal-anchor/LAW.md)
+
+### 2095-7 — Order
+- **Target** Wrong order?
+- **Idea** Attenuate before rotation. Compare cross scores.
+- **Outcome** NO-GO. Later mixing cannot separate the earlier collision.
+- **Why it stops** Cross scores.
+- **Reopens if** Pre-loss control.
+- **Where** [Proof](../03-research/phase-2095-thermal-anchor/LAW.md)
+
+### 2095-8 — Replay
+- **Target** Replay?
+- **Idea** Match rational coherences. Check routing.
+- **Outcome** NUMERICAL. Twelve pairs and four identities checked.
+- **Why it stops** Finite fixtures.
+- **Reopens if** Other responses.
+- **Where** [Proof](../03-research/phase-2095-thermal-anchor/LAW.md)
+
+### 2096-1 — Rate
+- **Target** Reference threshold?
+- **Idea** Add a dark packet. Compare nuisance classes.
+- **Outcome** PROVED. A third thermal mode restores root-N recovery at fixed nonzero strength. Known and uncertain strengths have distinct weak-reference transitions.
+- **Why it stops** Three-mode model.
+- **Reopens if** Interacting source.
+- **Where** [Proof](../03-research/phase-2096-thermal-reference/LAW.md)
+
+### 2096-2 — Embedding
+- **Target** Physical embedding?
+- **Idea** Use the thermal kernel jump. Tune a passive port.
+- **Outcome** PROVED. A signal-dark thermal reference exists within the aperture.
+- **Why it stops** Positive temperature.
+- **Reopens if** Other dispersions.
+- **Where** [Proof](../03-research/phase-2096-thermal-reference/LAW.md)
+
+### 2096-3 — Blank
+- **Target** Blank information?
+- **Idea** Count coincidences. Preserve pre-flip determinants.
+- **Outcome** PROVED. Five settings access both attenuated amplitudes and reference power.
+- **Why it stops** Quasifree inputs.
+- **Reopens if** Connected terms.
+- **Where** [Proof](../03-research/phase-2096-thermal-reference/LAW.md)
+
+### 2096-4 — Inverse
+- **Target** Upper rate?
+- **Idea** Fit feasible moments. Compare phase and scale.
+- **Outcome** PROVED. Uncertain strength costs one extra inverse power in gain estimation.
+- **Why it stops** Known diagonals.
+- **Reopens if** Calibration drift.
+- **Where** [Proof](../03-research/phase-2096-thermal-reference/LAW.md)
+
+### 2096-5 — Minors
+- **Target** Collective information?
+- **Idea** Expand matrix units. Track all minors.
+- **Outcome** PROVED. The mixed coherence product also enters the full state.
+- **Why it stops** Three modes.
+- **Reopens if** Additional monitors.
+- **Where** [Proof](../03-research/phase-2096-thermal-reference/LAW.md)
+
+### 2096-6 — Collective
+- **Target** Sharpness?
+- **Idea** Match attenuated coherences. Bound purifications.
+- **Outcome** PROVED. Collective detection obeys the same crossover orders.
+- **Why it stops** Specified nuisance box.
+- **Reopens if** Known coherence input.
+- **Where** [Proof](../03-research/phase-2096-thermal-reference/LAW.md)
+
+### 2096-7 — Weak
+- **Target** Weak limit?
+- **Idea** Shrink the reference. Compare to gain width.
+- **Outcome** NO-GO. Fourth-root penalty survives sufficiently weak references at fixed width.
+- **Why it stops** Single flipped mode.
+- **Reopens if** Shared flips.
+- **Where** [Proof](../03-research/phase-2096-thermal-reference/LAW.md)
+
+### 2096-8 — Replay
+- **Target** Replay?
+- **Idea** Compute all minors. Compare paired outputs.
+- **Outcome** NUMERICAL. Forty rational pairs passed.
+- **Why it stops** Finite fixtures.
+- **Reopens if** Other backgrounds.
+- **Where** [Proof](../03-research/phase-2096-thermal-reference/LAW.md)

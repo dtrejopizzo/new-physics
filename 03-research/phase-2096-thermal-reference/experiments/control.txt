@@ -1,0 +1,10 @@
+1 4 four matched pairs passed
+1 6 four matched pairs passed
+1 8 four matched pairs passed
+1 10 four matched pairs passed
+1 12 four matched pairs passed
+2 4 four matched pairs passed
+2 6 four matched pairs passed
+2 8 four matched pairs passed
+2 10 four matched pairs passed
+2 12 four matched pairs passed

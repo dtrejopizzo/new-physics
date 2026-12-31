@@ -172,3 +172,9 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2092](../03-research/phase-2092-random-rails/LAW.md) Random spatial routing bounds mean contrast loss by half the sum of squared bank exposures. Shared random drift can invalidate pair calibration. Priority open.
 
 [2093](../03-research/phase-2093-shared-gains/LAW.md) Conditional replica calibration achieves root-N error with a logarithmic hard pilot cap. A fixed cap leaves exact ambiguity in the score model. Priority open.
+
+[2094](../03-research/phase-2094-anchor-tomography/LAW.md) A full-rank local anchor spanning the source rank removes pilot replicas under columnwise gain matching. Hidden weight causes square-root ambiguity. Priority open.
+
+[2095](../03-research/phase-2095-thermal-anchor/LAW.md) Signed routing matches post-control gains. Thermal two-mode minimax trace error scales as N^(−1/2) plus √w N^(−1/4) for gain width w. Priority open.
+
+[2096](../03-research/phase-2096-thermal-reference/LAW.md) A third thermal mode restores root-N recovery at fixed nonzero strength. Known and uncertain strengths have distinct weak-reference transitions. Priority open.

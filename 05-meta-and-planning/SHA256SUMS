@@ -4300,3 +4300,9 @@ cbce945266e5fccf412bd6a71e983835ea398e54a41665a2b7f42380aca3d50e  03-research/ph
 af5d28a206ec8a2ea53b04a6cb44fa977f768c4c5e96ae13a2da8d8a504cb0d6  03-research/phase-2092-random-rails/experiments/control.txt
 2e07d6d6c4f5e8c7fccb8226c24f4e09895ebcda0c9f1a73678b2fc7d4ecde42  03-research/phase-2093-shared-gains/checks/control.py
 d8c3151bb9daf2aa3b90ca4cc2b3c4ddb91fbf9cd0811209c1c833b05577cbd8  03-research/phase-2093-shared-gains/experiments/control.txt
+314215c48808a28769e9d46dd43106f7eca889ce4d2ba38211cfa23e87c096a3  03-research/phase-2094-anchor-tomography/checks/control.py
+1931be9c1663887ee71748225bf91f8a7f6ce622d66cb1544befc1715646d39c  03-research/phase-2094-anchor-tomography/experiments/control.txt
+2ced5910cf08ba2f44d3afa2763ba6f1f4185a18fb64680dd80ea04e1afeae95  03-research/phase-2095-thermal-anchor/checks/control.py
+5a846819b3a485ee99bd5b09db4ccff6da1acad5ca1d81d2b97de02fdbf796fb  03-research/phase-2095-thermal-anchor/experiments/control.txt
+5ecb9c9e669510d5d11fd95c140a697e2a3840c70bb64503a219ec2b7def0bf0  03-research/phase-2096-thermal-reference/checks/control.py
+1ff1fac66a4a960db355bd803beaa7ae11c05aa5e23463377a09024806e42049  03-research/phase-2096-thermal-reference/experiments/control.txt

@@ -1,0 +1,2 @@
+# Index screen
+2026-12-31 GS arxiv-kb-tex listados/physics/quant-ph/quant-ph-2025.md titles matching thermal metrology, quantum thermometry, self calibration and fermionic tomography. First five were thermometry entries including Optimal strategies for transient and equilibrium quantum thermometry using Gaussian and non-Gaussian probes. Index only, no imported results. Priority open for weak identification, reference calibration and fermionic interferometry. Continue to design.

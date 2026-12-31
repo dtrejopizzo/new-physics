@@ -17,6 +17,9 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2096-thermal-reference/checks/control.py": ("5ecb9c9e669510d5d11fd95c140a697e2a3840c70bb64503a219ec2b7def0bf0", "03-research/phase-2096-thermal-reference/experiments/control.txt"),
+    "03-research/phase-2095-thermal-anchor/checks/control.py": ("2ced5910cf08ba2f44d3afa2763ba6f1f4185a18fb64680dd80ea04e1afeae95", "03-research/phase-2095-thermal-anchor/experiments/control.txt"),
+    "03-research/phase-2094-anchor-tomography/checks/control.py": ("314215c48808a28769e9d46dd43106f7eca889ce4d2ba38211cfa23e87c096a3", "03-research/phase-2094-anchor-tomography/experiments/control.txt"),
     "03-research/phase-2093-shared-gains/checks/control.py": ("2e07d6d6c4f5e8c7fccb8226c24f4e09895ebcda0c9f1a73678b2fc7d4ecde42", "03-research/phase-2093-shared-gains/experiments/control.txt"),
     "03-research/phase-2092-random-rails/checks/control.py": ("13002151587881b0971bfa2655bbe9544652d2dcd7cabf94223c85149e5c5e64", "03-research/phase-2092-random-rails/experiments/control.txt"),
     "03-research/phase-2091-charge-echo/checks/control.py": ("9083201d88d5e80a1cada8fed424821d312d8f5542a48ef2cb3bd8f5bdb99b95", "03-research/phase-2091-charge-echo/experiments/control.txt"),

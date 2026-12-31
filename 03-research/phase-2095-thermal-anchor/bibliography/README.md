@@ -1,0 +1,2 @@
+# Index screen
+2026-12-31 GS arxiv-kb-tex listados/physics/quant-ph/quant-ph-2025.md titles matching tomography with noise, noisy tomography, randomized measurement or detector error. First five include Adaptive-depth randomized measurement for fermionic observables and Shallow randomized measurement in noisy quantum devices. Index only, no imported results. Full priority audit including boundary tomography and nuisance parameters open. Continue to design.

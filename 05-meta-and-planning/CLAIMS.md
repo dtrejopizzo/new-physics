@@ -9751,3 +9751,27 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | SG2093F | Pointwise aperture consistency with uniform floors and diagonal access. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2093-shared-gains/LAW.md) |
 | SG2093G | Uncapped mean is 915 long path uses per signal. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2093-shared-gains/LAW.md) |
 | SG2093H | Five collisions and cost bounds checked. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2093-shared-gains/LAW.md) |
+| AT2094A | A full-rank local anchor spanning the source rank removes pilot replicas under columnwise gain matching. Hidden weight causes square-root ambiguity. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2094-anchor-tomography/LAW.md) |
+| AT2094B | Residual PSD matrices and admissible gains parameterize every completion. | PROVED | DERIVED | [Proof](../03-research/phase-2094-anchor-tomography/LAW.md) |
+| AT2094C | Worst trace ambiguity has square-root order for gain floor at most one half. | PROVED | DERIVED | [Proof](../03-research/phase-2094-anchor-tomography/LAW.md) |
+| AT2094D | Explicit trace risk includes all local settings. | PROVED | DERIVED | [Proof](../03-research/phase-2094-anchor-tomography/LAW.md) |
+| AT2094E | Pure binary score minimax order is min(1,d/√N) at the stated floors. | PROVED | DERIVED | [Proof](../03-research/phase-2094-anchor-tomography/LAW.md) |
+| AT2094F | Rank two admits a row-gain collision. | NO-GO | DERIVED | [Proof](../03-research/phase-2094-anchor-tomography/LAW.md) |
+| AT2094G | Pointwise aperture recovery under uniform floors and full anchor rank. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2094-anchor-tomography/LAW.md) |
+| AT2094H | Five collisions and four budgets checked. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2094-anchor-tomography/LAW.md) |
+| TA2095A | Signed routing matches post-control gains. Thermal two-mode minimax trace error scales as N^(−1/2) plus √w N^(−1/4) for gain width w. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2095-thermal-anchor/LAW.md) |
+| TA2095B | Finite signed pulses remove other row contributions in expectation. | PROVED | DERIVED | [Proof](../03-research/phase-2095-thermal-anchor/LAW.md) |
+| TA2095C | All finite data coordinates admit root-N RMS estimates. | PROVED | DERIVED | [Proof](../03-research/phase-2095-thermal-anchor/LAW.md) |
+| TA2095D | Trace modulus bounded by order ε plus √(wε). | PROVED | DERIVED | [Proof](../03-research/phase-2095-thermal-anchor/LAW.md) |
+| TA2095E | Positive-band injection yields a full-rank thermal output with affine diagonals. | PROVED | DERIVED | [Proof](../03-research/phase-2095-thermal-anchor/LAW.md) |
+| TA2095F | Collective detection cannot improve the crossover order in this experiment. | PROVED | DERIVED | [Proof](../03-research/phase-2095-thermal-anchor/LAW.md) |
+| TA2095G | Later mixing cannot separate the earlier collision. | NO-GO | DERIVED | [Proof](../03-research/phase-2095-thermal-anchor/LAW.md) |
+| TA2095H | Twelve pairs and four identities checked. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2095-thermal-anchor/LAW.md) |
+| TR2096A | A third thermal mode restores root-N recovery at fixed nonzero strength. Known and uncertain strengths have distinct weak-reference transitions. | PROVED | DERIVED | [Proof](../03-research/phase-2096-thermal-reference/LAW.md) |
+| TR2096B | A signal-dark thermal reference exists within the aperture. | PROVED | DERIVED | [Proof](../03-research/phase-2096-thermal-reference/LAW.md) |
+| TR2096C | Five settings access both attenuated amplitudes and reference power. | PROVED | DERIVED | [Proof](../03-research/phase-2096-thermal-reference/LAW.md) |
+| TR2096D | Uncertain strength costs one extra inverse power in gain estimation. | PROVED | DERIVED | [Proof](../03-research/phase-2096-thermal-reference/LAW.md) |
+| TR2096E | The mixed coherence product also enters the full state. | PROVED | DERIVED | [Proof](../03-research/phase-2096-thermal-reference/LAW.md) |
+| TR2096F | Collective detection obeys the same crossover orders. | PROVED | DERIVED | [Proof](../03-research/phase-2096-thermal-reference/LAW.md) |
+| TR2096G | Fourth-root penalty survives sufficiently weak references at fixed width. | NO-GO | DERIVED | [Proof](../03-research/phase-2096-thermal-reference/LAW.md) |
+| TR2096H | Forty rational pairs passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2096-thermal-reference/LAW.md) |
