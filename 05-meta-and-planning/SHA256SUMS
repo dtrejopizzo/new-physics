@@ -4418,3 +4418,5 @@ c0f658ee262ca830c28c7868a970e15cd0467e6fb574ba884b4f72390b4a932c  03-research/ph
 95277a37fe29ac1095f0d2479e9f699754a6411394f097cffc72dd5af164ccbb  03-research/phase-2151-memory-match/experiments/control.txt
 0e6b46ce450c47bf4285b39f5b36d84a6f99ca8c3d801fed3a87254e685cfb66  03-research/phase-2152-sphere-transfer/checks/control.py
 2d481817d57573dc97e5e9dece50960700c17d3a8b02bfb8f88617b1ca68291b  03-research/phase-2152-sphere-transfer/experiments/control.txt
+46046c0f73fad8b90807b1b6adcf9a25daa9f16a4a57d718d90f2595ed5f03d4  03-research/phase-2153-phase-flag/checks/control.py
+041281858111a2382bd421b550482960f928d2655340436d053050103572a03f  03-research/phase-2153-phase-flag/experiments/control.txt

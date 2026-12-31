@@ -1,0 +1,2 @@
+# Search
+2026-12-31 GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md title scan for collective measurement, two-copy tomography and environment-assisted estimation. Leads include Experimental demonstration of a multi-particle collective measurement for optimal quantum state estimation and Environment-Assisted Generation of Non-Gaussian Wavepacket Quantum States. No claim imported. Treat environment correction and collective tomography as prior-art targets. Full-text priority and patents open.

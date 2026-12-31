@@ -65018,3 +65018,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Small certified margin.
 - **Reopens if** Different radius or channel.
 - **Where** [Proof](../03-research/phase-2152-sphere-transfer/LAW.md)
+
+### 2153-1 — Model
+- **Target** What geometry?
+- **Idea** Change both plateaus. Directly monitor the spectator.
+- **Outcome** CONDITIONAL. Changed fixed collision and direct routing.
+- **Why it stops** Ideal transfer.
+- **Reopens if** Device model.
+- **Where** [Proof](../03-research/phase-2153-phase-flag/LAW.md)
+
+### 2153-2 — Reference
+- **Target** Reference?
+- **Idea** Erase the flag. Bound individual information.
+- **Outcome** PROVED. Complete dephasing permits classical reduction at fair occupation.
+- **Why it stops** No coherent bypass.
+- **Reopens if** Phase offset.
+- **Where** [Proof](../03-research/phase-2153-phase-flag/LAW.md)
+
+### 2153-3 — Contrast
+- **Target** Calibration?
+- **Idea** Randomize on no click. Equalize conditional contrast.
+- **Outcome** PROVED. No occupation prior needed.
+- **Why it stops** Known losses.
+- **Reopens if** Gain drift.
+- **Where** [Proof](../03-research/phase-2153-phase-flag/LAW.md)
+
+### 2153-4 — Pair
+- **Target** Pair risk?
+- **Idea** Measure parallel spinors. Charge every loss.
+- **Outcome** PROVED. Explicit uniform finite risk.
+- **Why it stops** Ideal pair gates.
+- **Reopens if** Other effects.
+- **Where** [Proof](../03-research/phase-2153-phase-flag/LAW.md)
+
+### 2153-5 — Budget
+- **Target** Budget?
+- **Idea** Dilate seven outcomes. Charge conditional errors.
+- **Outcome** CONDITIONAL. At most 100000 explicit electrons.
+- **Why it stops** External hardware excluded.
+- **Reopens if** Full costing.
+- **Where** [Proof](../03-research/phase-2153-phase-flag/LAW.md)
+
+### 2153-6 — Numbers
+- **Target** Savings?
+- **Idea** Compare rational bounds. Round adverse drift.
+- **Outcome** NUMERICAL. At .98 stressed savings exceed 15 percent.
+- **Why it stops** Specified noise.
+- **Reopens if** Shared faults.
+- **Where** [Proof](../03-research/phase-2153-phase-flag/LAW.md)
+
+### 2153-7 — Control
+- **Target** Quantum origin?
+- **Idea** Replace spectator by a classical flag. Compare probabilities.
+- **Outcome** PROVED. Classical sign noise reproduces the input.
+- **Why it stops** Diagonal bath.
+- **Reopens if** Coherent flag.
+- **Where** [Proof](../03-research/phase-2153-phase-flag/LAW.md)
+
+### 2153-8 — Gate
+- **Target** Gate?
+- **Idea** Test phase errors. Price heralds.
+- **Outcome** OPEN. Feasibility open.
+- **Why it stops** Conditional architecture.
+- **Reopens if** Shared noise model.
+- **Where** [Proof](../03-research/phase-2153-phase-flag/LAW.md)

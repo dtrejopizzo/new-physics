@@ -1,0 +1,5 @@
+scaled lower millionths 8413695
+capture 9/10 scaled upper millionths 9360831 saving ppm floor -112571 stressed ppm floor -197732
+capture 19/20 scaled upper millionths 7527471 saving ppm floor 105331 stressed ppm floor 41116
+capture 49/50 scaled upper millionths 6642945 saving ppm floor 210460 stressed ppm floor 155997
+capture 1 scaled upper millionths 6126178 saving ppm floor 271880 stressed ppm floor 222992

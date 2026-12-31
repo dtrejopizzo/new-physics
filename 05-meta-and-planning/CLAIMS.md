@@ -10215,3 +10215,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | ST2152E | Finite Fourier witness tolerates record variation. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2152-sphere-transfer/LAW.md) |
 | ST2152F | Stressed savings at least 24 and 97 ppm. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2152-sphere-transfer/LAW.md) |
 | ST2152G | Finite macroscopic gate open. | OPEN | DERIVED | [Proof](../03-research/phase-2152-sphere-transfer/LAW.md) |
+| PF2153A | Changed fixed collision and direct routing. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2153-phase-flag/LAW.md) |
+| PF2153B | Complete dephasing permits classical reduction at fair occupation. | PROVED | DERIVED | [Proof](../03-research/phase-2153-phase-flag/LAW.md) |
+| PF2153C | No occupation prior needed. | PROVED | DERIVED | [Proof](../03-research/phase-2153-phase-flag/LAW.md) |
+| PF2153D | Explicit uniform finite risk. | PROVED | DERIVED | [Proof](../03-research/phase-2153-phase-flag/LAW.md) |
+| PF2153E | At most 100000 explicit electrons. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2153-phase-flag/LAW.md) |
+| PF2153F | At .98 stressed savings exceed 15 percent. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2153-phase-flag/LAW.md) |
+| PF2153G | Classical sign noise reproduces the input. | PROVED | DERIVED | [Proof](../03-research/phase-2153-phase-flag/LAW.md) |
+| PF2153H | Feasibility open. | OPEN | DERIVED | [Proof](../03-research/phase-2153-phase-flag/LAW.md) |
