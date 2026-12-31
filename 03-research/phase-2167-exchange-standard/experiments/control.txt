@@ -1,0 +1,5 @@
+1000 pilot pairs, scaled center and ball upper thousandths 5280 7775
+2000 pilot pairs, scaled center and ball upper thousandths 5573 6821
+3000 pilot pairs, scaled center and ball upper thousandths 5901 6733
+4000 pilot pairs, scaled center and ball upper thousandths 6270 6894
+5000 pilot pairs, scaled center and ball upper thousandths 6688 7187

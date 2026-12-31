@@ -318,3 +318,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2165](../03-research/phase-2165-additive-flags/LAW.md) Additive flag weights reduce the ideal center risk constant by over 42 percent at half occupation and minimize it among phase-robust local influences for this record. Priority open.
 
 [2166](../03-research/phase-2166-paid-phase/LAW.md) Charging 1600 transverse standards still reduces finite center risk by over fifteen percent versus the additive estimator under the ideal shared interface. Priority open.
+
+[2167](../03-research/phase-2167-exchange-standard/LAW.md) Unknown correlated pairs provide a relative phase standard and uniform reconstruction without known transverse inputs under the specified source law. Priority open.

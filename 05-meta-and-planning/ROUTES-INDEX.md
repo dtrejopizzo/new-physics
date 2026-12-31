@@ -65914,3 +65914,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Exact transfer assumed.
 - **Reopens if** Mismatched transfer.
 - **Where** [Proof](../03-research/phase-2166-paid-phase/LAW.md)
+
+### 2167-1 — Source
+- **Target** Source?
+- **Idea** Specify two chiral channels. Keep unknown marginals.
+- **Outcome** CONDITIONAL. Correlated input resource.
+- **Why it stops** Preparation assumed.
+- **Reopens if** Source data.
+- **Where** [Proof](../03-research/phase-2167-exchange-standard/LAW.md)
+
+### 2167-2 — Embedding
+- **Target** Embedding?
+- **Idea** Mix singlet and local states. Load channel packets.
+- **Outcome** PROVED. Positive entangled family with continuum embedding.
+- **Why it stops** Ideal loader.
+- **Reopens if** Imperfect capture.
+- **Where** [Proof](../03-research/phase-2167-exchange-standard/LAW.md)
+
+### 2167-3 — Phase
+- **Target** Phase?
+- **Idea** Measure exchange. Keep ordered flags.
+- **Outcome** PROVED. Sine signal proportional to correlation strength.
+- **Why it stops** Stable rotations.
+- **Reopens if** Different collisions.
+- **Where** [Proof](../03-research/phase-2167-exchange-standard/LAW.md)
+
+### 2167-4 — Nuisance
+- **Target** Nuisance?
+- **Idea** Estimate strength and occupation. Bound ratio.
+- **Outcome** PROVED. Uniform transfer calibration.
+- **Why it stops** Known correlation form.
+- **Reopens if** Tensor uncertainty.
+- **Where** [Proof](../03-research/phase-2167-exchange-standard/LAW.md)
+
+### 2167-5 — Variance
+- **Target** Variance?
+- **Idea** Expand parallel effects. Split occupations.
+- **Outcome** PROVED. Matched counts suppressed.
+- **Why it stops** Isotropic anticorrelation.
+- **Reopens if** Anisotropy.
+- **Where** [Proof](../03-research/phase-2167-exchange-standard/LAW.md)
+
+### 2167-6 — Risk
+- **Target** Risk?
+- **Idea** Reserve calibration pairs. Project estimate.
+- **Outcome** PROVED. Inverse sample size upper rate.
+- **Why it stops** Changed source.
+- **Reopens if** Matched comparison.
+- **Where** [Proof](../03-research/phase-2167-exchange-standard/LAW.md)
+
+### 2167-7 — Schedule
+- **Target** Schedule?
+- **Idea** Enclose roots. Price paired inputs.
+- **Outcome** NUMERICAL. Scaled risk below 6.733 at 3000 reference pairs.
+- **Why it stops** Ideal apparatus.
+- **Reopens if** Measured hardware.
+- **Where** [Proof](../03-research/phase-2167-exchange-standard/LAW.md)
+
+### 2167-8 — Attribution
+- **Target** Attribution?
+- **Idea** Test separable streams. Vary correlations.
+- **Outcome** OPEN. Entanglement advantage open.
+- **Why it stops** No matched lower bound.
+- **Reopens if** Separable converse.
+- **Where** [Proof](../03-research/phase-2167-exchange-standard/LAW.md)

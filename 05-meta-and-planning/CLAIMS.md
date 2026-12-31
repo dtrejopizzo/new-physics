@@ -10327,3 +10327,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | PP2166F | No-reference locally unbiased finite floor V. | PROVED | DERIVED | [Proof](../03-research/phase-2166-paid-phase/LAW.md) |
 | PP2166G | Over fifteen percent finite center reduction with 1600 standards. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2166-paid-phase/LAW.md) |
 | PP2166H | Preparation sensitivity open. | OPEN | DERIVED | [Proof](../03-research/phase-2166-paid-phase/LAW.md) |
+| ES2167A | Correlated input resource. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2167-exchange-standard/LAW.md) |
+| ES2167B | Positive entangled family with continuum embedding. | PROVED | DERIVED | [Proof](../03-research/phase-2167-exchange-standard/LAW.md) |
+| ES2167C | Sine signal proportional to correlation strength. | PROVED | DERIVED | [Proof](../03-research/phase-2167-exchange-standard/LAW.md) |
+| ES2167D | Uniform transfer calibration. | PROVED | DERIVED | [Proof](../03-research/phase-2167-exchange-standard/LAW.md) |
+| ES2167E | Matched counts suppressed. | PROVED | DERIVED | [Proof](../03-research/phase-2167-exchange-standard/LAW.md) |
+| ES2167F | Inverse sample size upper rate. | PROVED | DERIVED | [Proof](../03-research/phase-2167-exchange-standard/LAW.md) |
+| ES2167G | Scaled risk below 6.733 at 3000 reference pairs. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2167-exchange-standard/LAW.md) |
+| ES2167H | Entanglement advantage open. | OPEN | DERIVED | [Proof](../03-research/phase-2167-exchange-standard/LAW.md) |

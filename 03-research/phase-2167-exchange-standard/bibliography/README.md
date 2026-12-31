@@ -1,0 +1,2 @@
+# Screen before proof
+2026-12-31 GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md. Singlet phase, reference-frame independent, correlation spectroscopy and entangled calibration title search surfaced “Quantum Memory Enhanced Multipoint Correlation Spectroscopy for Statistically Polarized NMR” and a reference-frame independent key distribution title. No theorem imported. Singlet metrology, relational frames and differential interferometry require broader priority review. No novelty claim.
