@@ -64610,3 +64610,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Single class.
 - **Reopens if** Ordered metric.
 - **Where** [Proof](../03-research/phase-2145-radial-control/LAW.md)
+
+### 2146-1 — Model
+- **Target** What comparison?
+- **Idea** Fix weak radius. Take size first.
+- **Outcome** CONDITIONAL. Same retained experiment and ideal access.
+- **Why it stops** Local regime.
+- **Reopens if** Different access.
+- **Where** [Proof](../03-research/phase-2146-cubic-residual/LAW.md)
+
+### 2146-2 — Metric
+- **Target** Which metric?
+- **Idea** Center one cycle. Polarize cubic words.
+- **Outcome** PROVED. Real ordered Gram is positive.
+- **Why it stops** Faithful center.
+- **Reopens if** Support change.
+- **Where** [Proof](../03-research/phase-2146-cubic-residual/LAW.md)
+
+### 2146-3 — Bound
+- **Target** All-record bound?
+- **Idea** Use sphere prior. Bound analytic residual.
+- **Outcome** PROVED. Cubic trial controls the unrestricted gain.
+- **Why it stops** Small radius.
+- **Reopens if** Next order.
+- **Where** [Proof](../03-research/phase-2146-cubic-residual/LAW.md)
+
+### 2146-4 — Cubic
+- **Target** Missing directions?
+- **Idea** Decompose distinct cycles. Compare characteristic coefficients.
+- **Outcome** PROVED. Only cubic Wick component survives.
+- **Why it stops** Balanced cycles.
+- **Reopens if** Alternate loading.
+- **Where** [Proof](../03-research/phase-2146-cubic-residual/LAW.md)
+
+### 2146-5 — Primitive
+- **Target** Joint accessibility?
+- **Idea** Factor species and space. Integrate the symmetric tensor.
+- **Outcome** PROVED. A single quartic generates all three corrections.
+- **Why it stops** Ideal controls.
+- **Reopens if** Restricted hardware.
+- **Where** [Proof](../03-research/phase-2146-cubic-residual/LAW.md)
+
+### 2146-6 — Attainment
+- **Target** Attainment?
+- **Idea** Approximate by Fourier words. Complete the residual square.
+- **Outcome** PROVED. The coefficient equals the cubic norm squared.
+- **Why it stops** Iterated limits.
+- **Reopens if** Finite size.
+- **Where** [Proof](../03-research/phase-2146-cubic-residual/LAW.md)
+
+### 2146-7 — Numbers
+- **Target** Noncommuting advantage?
+- **Idea** Contract two species. Bound restricted inverse.
+- **Outcome** NUMERICAL. Gain coefficient exceeds 2.16 times the radial supremum.
+- **Why it stops** Lower certificate.
+- **Reopens if** Full solve.
+- **Where** [Proof](../03-research/phase-2146-cubic-residual/LAW.md)
+
+### 2146-8 — Audit
+- **Target** Audit?
+- **Idea** Check unrestricted inverse. Price mesh.
+- **Outcome** OPEN. Numerical enclosure and independent review open.
+- **Why it stops** Two species evaluated.
+- **Reopens if** Full inverse certificate.
+- **Where** [Proof](../03-research/phase-2146-cubic-residual/LAW.md)

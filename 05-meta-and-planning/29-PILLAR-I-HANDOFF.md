@@ -276,3 +276,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2144](../03-research/phase-2144-coherent-kick/LAW.md) A coherent rotation beats arbitrary processing of the specified nine-pointer record at eighth order in weak radius. Priority open.
 
 [2145](../03-research/phase-2145-radial-control/LAW.md) The isotropic Fourier class has exact eighth-order supremum a w²/810 and a finite control above 99.6 percent of it. Priority open.
+
+[2146](../03-research/phase-2146-cubic-residual/LAW.md) A cubic metric solve characterizes the unrestricted eighth-order gain. Two species already exceed the single-triple supremum by a factor above 2.16. Priority open.

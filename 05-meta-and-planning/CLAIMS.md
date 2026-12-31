@@ -10164,3 +10164,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | RC2145F | Finite control exceeds 99.6 percent of supremum. | PROVED | DERIVED | [Proof](../03-research/phase-2145-radial-control/LAW.md) |
 | RC2145G | Finite coefficients above 32498 and 44732 trillionths. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2145-radial-control/LAW.md) |
 | RC2145H | Global coefficient open. | OPEN | DERIVED | [Proof](../03-research/phase-2145-radial-control/LAW.md) |
+| CR2146A | Same retained experiment and ideal access. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2146-cubic-residual/LAW.md) |
+| CR2146B | Real ordered Gram is positive. | PROVED | DERIVED | [Proof](../03-research/phase-2146-cubic-residual/LAW.md) |
+| CR2146C | Cubic trial controls the unrestricted gain. | PROVED | DERIVED | [Proof](../03-research/phase-2146-cubic-residual/LAW.md) |
+| CR2146D | Only cubic Wick component survives. | PROVED | DERIVED | [Proof](../03-research/phase-2146-cubic-residual/LAW.md) |
+| CR2146E | A single quartic generates all three corrections. | PROVED | DERIVED | [Proof](../03-research/phase-2146-cubic-residual/LAW.md) |
+| CR2146F | The coefficient equals the cubic norm squared. | PROVED | DERIVED | [Proof](../03-research/phase-2146-cubic-residual/LAW.md) |
+| CR2146G | Gain coefficient exceeds 2.16 times the radial supremum. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2146-cubic-residual/LAW.md) |
+| CR2146H | Numerical enclosure and independent review open. | OPEN | DERIVED | [Proof](../03-research/phase-2146-cubic-residual/LAW.md) |

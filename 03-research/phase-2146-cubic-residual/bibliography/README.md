@@ -1,0 +1,2 @@
+# Search
+2026-12-31 GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md title scan for quantum Gaussian, multiparameter estimation and Wick theorem. Leads include Multiparameter estimation with an array of entangled atomic sensors and Multiparameter estimation with position-momentum correlated Gaussian probes. No external claims used. Priority pending including quantum Bayes perturbation and local asymptotic theory.

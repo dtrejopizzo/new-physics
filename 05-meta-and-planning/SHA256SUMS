@@ -4404,3 +4404,5 @@ bc1f0f6ecaaab021e50c6cc535c6ef615ff177e7bdf14d909cda553462f8eee7  03-research/ph
 96eb97a292567899ffb0ebfb1d7372e33f0c3d1e548085ddb95ef5c5919fbe57  03-research/phase-2144-coherent-kick/experiments/control.txt
 5b1aa04aabda4acd06faf22a965c34b642bab1e40604c13dc0e700ca811a28e4  03-research/phase-2145-radial-control/checks/control.py
 d41fa3fdff91ce4549a3bf72b10fc320424831f070a1ea534dfbcc84910a1409  03-research/phase-2145-radial-control/experiments/control.txt
+6aa7a156acc08cd2cd7cbfc9d1ca791a5c8712f2fa626b6b0bdf2177108e3629  03-research/phase-2146-cubic-residual/checks/control.py
+2e48017c972132a18ff2bec800f5fc356a66d32467922d233bc14922c63aea43  03-research/phase-2146-cubic-residual/experiments/control.txt
