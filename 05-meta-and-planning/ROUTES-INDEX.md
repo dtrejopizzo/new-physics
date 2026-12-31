@@ -62330,3 +62330,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Nuisance polynomial unevaluated.
 - **Reopens if** Rectangle bounds.
 - **Where** [Proof](../03-research/phase-2109-fixed-scores/LAW.md)
+
+### 2110-1 — Comparison
+- **Target** Finite comparison?
+- **Idea** Price direct pilots. Compare radial thresholds.
+- **Outcome** CONDITIONAL. Paid collective reconstruction at 100000 shots beats the adaptive one-copy RMS bounds at .9 and 1 under ideal coherent control.
+- **Why it stops** Local ball and ideal gates.
+- **Reopens if** Control costs.
+- **Where** [Proof](../03-research/phase-2110-endpoint-risk/LAW.md)
+
+### 2110-2 — Generators
+- **Target** Generators?
+- **Idea** Round entries. Check pivots.
+- **Outcome** PROVED. Explicit charge-preserving generators have norm below 1.000001.
+- **Why it stops** Two filters.
+- **Reopens if** Other settings.
+- **Where** [Proof](../03-research/phase-2110-endpoint-risk/LAW.md)
+
+### 2110-3 — Angles
+- **Target** Common angles?
+- **Idea** Expand conjugations. Average signs.
+- **Outcome** PROVED. Gaussian contraction distinguishes site and batch products.
+- **Why it stops** Single batch.
+- **Reopens if** Adaptive order.
+- **Where** [Proof](../03-research/phase-2110-endpoint-risk/LAW.md)
+
+### 2110-4 — Nuisance
+- **Target** Nuisance?
+- **Idea** Group corner draws. Bound coefficients.
+- **Outcome** PROVED. Bidegree four covers the whole bath box.
+- **Why it stops** Fixed gains.
+- **Reopens if** Nonlinear pilots.
+- **Where** [Proof](../03-research/phase-2110-endpoint-risk/LAW.md)
+
+### 2110-5 — Error
+- **Target** Truncation?
+- **Idea** Bound derivatives. Propagate RMS.
+- **Outcome** PROVED. Squared risk error below 1e-8.
+- **Why it stops** Specified precision.
+- **Reopens if** Other variance.
+- **Where** [Proof](../03-research/phase-2110-endpoint-risk/LAW.md)
+
+### 2110-6 — Endpoints
+- **Target** Endpoints?
+- **Idea** Evaluate both radii. Compare bounds.
+- **Outcome** NUMERICAL. Raw RMS ceilings .014376 and .013475 include pilot variance.
+- **Why it stops** Model only.
+- **Reopens if** Independent replication.
+- **Where** [Proof](../03-research/phase-2110-endpoint-risk/LAW.md)
+
+### 2110-7 — Storage
+- **Target** Storage?
+- **Idea** Round shifts. Clip reports.
+- **Outcome** PROVED. 186 persistent data qubits suffice with RMS increment below .000003.
+- **Why it stops** Exact gates.
+- **Reopens if** Device restrictions.
+- **Where** [Proof](../03-research/phase-2110-endpoint-risk/LAW.md)
+
+### 2110-8 — Realization
+- **Target** Realization?
+- **Idea** Identify unpriced controls. Separate targets.
+- **Outcome** OPEN. Hardware advantage remains open.
+- **Why it stops** No gate model.
+- **Reopens if** Cumulative error bound.
+- **Where** [Proof](../03-research/phase-2110-endpoint-risk/LAW.md)

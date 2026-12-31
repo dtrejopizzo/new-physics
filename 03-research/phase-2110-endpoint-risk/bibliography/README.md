@@ -1,0 +1,2 @@
+# Endpoint screen
+2026-12-31. Project and context search for endpoint polynomial returned [2109](../../phase-2109-fixed-scores/LAW.md). GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md title search for tomography calibration, collective tomography and finite-sample tomography returned “Generalized collective quantum tomography: algorithm design, optimization, and validation”. Title only. No outside theorem used. Full texts, journals and citation chains remain pending for priority.

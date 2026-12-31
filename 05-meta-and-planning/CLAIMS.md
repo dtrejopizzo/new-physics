@@ -9879,3 +9879,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | FS2109F | A necessary noise cap covers random common gains. | PROVED | DERIVED | [Proof](../03-research/phase-2109-fixed-scores/LAW.md) |
 | FS2109G | One batch at V=100 survives at .9 and 1 with 11248 pilots. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2109-fixed-scores/LAW.md) |
 | FS2109H | Uniform separation remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2109-fixed-scores/LAW.md) |
+| ER2110A | Paid collective reconstruction at 100000 shots beats the adaptive one-copy RMS bounds at .9 and 1 under ideal coherent control. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2110-endpoint-risk/LAW.md) |
+| ER2110B | Explicit charge-preserving generators have norm below 1.000001. | PROVED | DERIVED | [Proof](../03-research/phase-2110-endpoint-risk/LAW.md) |
+| ER2110C | Gaussian contraction distinguishes site and batch products. | PROVED | DERIVED | [Proof](../03-research/phase-2110-endpoint-risk/LAW.md) |
+| ER2110D | Bidegree four covers the whole bath box. | PROVED | DERIVED | [Proof](../03-research/phase-2110-endpoint-risk/LAW.md) |
+| ER2110E | Squared risk error below 1e-8. | PROVED | DERIVED | [Proof](../03-research/phase-2110-endpoint-risk/LAW.md) |
+| ER2110F | Raw RMS ceilings .014376 and .013475 include pilot variance. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2110-endpoint-risk/LAW.md) |
+| ER2110G | 186 persistent data qubits suffice with RMS increment below .000003. | PROVED | DERIVED | [Proof](../03-research/phase-2110-endpoint-risk/LAW.md) |
+| ER2110H | Hardware advantage remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2110-endpoint-risk/LAW.md) |

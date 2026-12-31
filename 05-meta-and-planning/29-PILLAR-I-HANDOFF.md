@@ -204,3 +204,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2108](../03-research/phase-2108-radial-bias/LAW.md) Radial bias improves all three one-copy bounds but Gaussian noise still obstructs the raw certificate. Priority open.
 
 [2109](../03-research/phase-2109-fixed-scores/LAW.md) Fixed scores reduce raw risk to two endpoint polynomials with direct calibration and a necessary pointer noise budget. Priority open.
+
+[2110](../03-research/phase-2110-endpoint-risk/LAW.md) Paid collective reconstruction at 100000 shots beats the adaptive one-copy RMS bounds at .9 and 1 under ideal coherent control. Priority open.

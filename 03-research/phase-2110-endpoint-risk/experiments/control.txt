@@ -1,0 +1,7 @@
+9/10 center 189441 189462 13765 14410
+9/10 edge 206620 206641 14376 14410
+matched oracle diagnostic 206234
+1 center 166511 166532 12905 13640
+1 edge 181553 181574 13475 13640
+matched oracle diagnostic 180976
+persistent bits 186 RMS transfer < 3 millionths
