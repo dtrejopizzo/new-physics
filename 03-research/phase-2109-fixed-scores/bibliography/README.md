@@ -1,0 +1,2 @@
+# Calibration screen
+2026-12-31. Project and context pointer variance search and [2106](../../phase-2106-streaming-scores/LAW.md) through [2108](../../phase-2108-radial-bias/LAW.md). GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md title search for collective tomography, weak measurement estimation and self-calibrating tomography found “Generalized collective quantum tomography: algorithm design, optimization, and validation”. Title only. Full texts, journals, prior years and citation chains pending. No external result used.

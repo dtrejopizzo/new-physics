@@ -9871,3 +9871,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | RB2108F | Raw squared loss floor increases by 3V/(mn). | PROVED | DERIVED | [Proof](../03-research/phase-2108-radial-bias/LAW.md) |
 | RB2108G | Radial bias improves all three one-copy bounds but Gaussian noise still obstructs the raw certificate. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2108-radial-bias/LAW.md) |
 | RB2108H | Projected advantage remains undecided. | OPEN | DERIVED | [Proof](../03-research/phase-2108-radial-bias/LAW.md) |
+| FS2109A | One common randomized frame preserves radial loss after averaging. | PROVED | DERIVED | [Proof](../03-research/phase-2109-fixed-scores/LAW.md) |
+| FS2109B | Local coefficients retain intercept and slope covariance. | PROVED | DERIVED | [Proof](../03-research/phase-2109-fixed-scores/LAW.md) |
+| FS2109C | Raw risk is affine in squared radius. | PROVED | DERIVED | [Proof](../03-research/phase-2109-fixed-scores/LAW.md) |
+| FS2109D | A scalar pilot estimates the mean trace response. | PROVED | DERIVED | [Proof](../03-research/phase-2109-fixed-scores/LAW.md) |
+| FS2109E | Adjacent divisors around a continuous minimizer suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2109-fixed-scores/LAW.md) |
+| FS2109F | A necessary noise cap covers random common gains. | PROVED | DERIVED | [Proof](../03-research/phase-2109-fixed-scores/LAW.md) |
+| FS2109G | One batch at V=100 survives at .9 and 1 with 11248 pilots. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2109-fixed-scores/LAW.md) |
+| FS2109H | Uniform separation remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2109-fixed-scores/LAW.md) |

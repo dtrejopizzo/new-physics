@@ -202,3 +202,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2107](../03-research/phase-2107-risk-obstruction/LAW.md) At 100000 shots the raw ordered-score certificate cannot beat any unweighted scalar prior bound at the three tested efficiencies. Priority open.
 
 [2108](../03-research/phase-2108-radial-bias/LAW.md) Radial bias improves all three one-copy bounds but Gaussian noise still obstructs the raw certificate. Priority open.
+
+[2109](../03-research/phase-2109-fixed-scores/LAW.md) Fixed scores reduce raw risk to two endpoint polynomials with direct calibration and a necessary pointer noise budget. Priority open.

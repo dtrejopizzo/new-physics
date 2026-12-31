@@ -4330,3 +4330,5 @@ a1e498161a62b70f63edc9ac8984a35903e77d8f4739b31781070fb4988abd63  03-research/ph
 d30bb4e9c2fd81e120958bb09ee6a544190d3dbcdd0e9855188318914ff03078  03-research/phase-2107-risk-obstruction/experiments/control.txt
 3ce5b25a37ffb00fad5a81d6c021b740deeafa8d127359a55ac2bf2014266889  03-research/phase-2108-radial-bias/checks/control.py
 281c446d109280c58c90bde45b6e1e398656ac878d0b41ad7dd8b36b3ea0b394  03-research/phase-2108-radial-bias/experiments/control.txt
+22ed31b5bc61e5ac72e38fe27a9da427c65cbdbf92003e9e8cd1b4a447b01f22  03-research/phase-2109-fixed-scores/checks/control.py
+639e8297c3a4cb915ac4221820c0e295ea65729cd241c716a6a217984abe8dc5  03-research/phase-2109-fixed-scores/experiments/control.txt

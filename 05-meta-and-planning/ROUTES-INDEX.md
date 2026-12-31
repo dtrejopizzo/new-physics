@@ -62266,3 +62266,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** No projected enclosure.
 - **Reopens if** Bounded reconstruction.
 - **Where** [Proof](../03-research/phase-2108-radial-bias/LAW.md)
+
+### 2109-1 — Protocol
+- **Target** Protocol?
+- **Idea** Freeze generators. Rotate the outer frame.
+- **Outcome** PROVED. One common randomized frame preserves radial loss after averaging.
+- **Why it stops** Isotropic loss.
+- **Reopens if** Directional weights.
+- **Where** [Proof](../03-research/phase-2109-fixed-scores/LAW.md)
+
+### 2109-2 — Disturbance
+- **Target** Disturbance?
+- **Idea** Condition on angles. Keep common fluctuations.
+- **Outcome** PROVED. Local coefficients retain intercept and slope covariance.
+- **Why it stops** Gaussian pointers.
+- **Reopens if** Other instruments.
+- **Where** [Proof](../03-research/phase-2109-fixed-scores/LAW.md)
+
+### 2109-3 — Risk
+- **Target** Risk?
+- **Idea** Sum marginal moments. Average the frame.
+- **Outcome** PROVED. Raw risk is affine in squared radius.
+- **Why it stops** Before clipping.
+- **Reopens if** Nonlinear loss.
+- **Where** [Proof](../03-research/phase-2109-fixed-scores/LAW.md)
+
+### 2109-4 — Calibration
+- **Target** Calibration?
+- **Idea** Randomize signed probes. Read one local score.
+- **Outcome** PROVED. A scalar pilot estimates the mean trace response.
+- **Why it stops** Known input access.
+- **Reopens if** Unavailable probes.
+- **Where** [Proof](../03-research/phase-2109-fixed-scores/LAW.md)
+
+### 2109-5 — Batches
+- **Target** Batches?
+- **Idea** Separate angle and readout terms. Optimize the convex maximum.
+- **Outcome** PROVED. Adjacent divisors around a continuous minimizer suffice.
+- **Why it stops** Fixed variance and gain.
+- **Reopens if** Memory constraints.
+- **Where** [Proof](../03-research/phase-2109-fixed-scores/LAW.md)
+
+### 2109-6 — Exposure
+- **Target** Exposure?
+- **Idea** Keep the first slope. Minimize the remaining quadratic.
+- **Outcome** PROVED. A necessary noise cap covers random common gains.
+- **Why it stops** Fixed matched generators.
+- **Reopens if** Unequal gains.
+- **Where** [Proof](../03-research/phase-2109-fixed-scores/LAW.md)
+
+### 2109-7 — Screen
+- **Target** Paid screen?
+- **Idea** Invert the floor. Round upward.
+- **Outcome** NUMERICAL. One batch at V=100 survives at .9 and 1 with 11248 pilots.
+- **Why it stops** Necessary only.
+- **Reopens if** Full risk enclosure.
+- **Where** [Proof](../03-research/phase-2109-fixed-scores/LAW.md)
+
+### 2109-8 — Verdict
+- **Target** Finite verdict?
+- **Idea** Price pilot variance. Retain disturbance.
+- **Outcome** OPEN. Uniform separation remains open.
+- **Why it stops** Nuisance polynomial unevaluated.
+- **Reopens if** Rectangle bounds.
+- **Where** [Proof](../03-research/phase-2109-fixed-scores/LAW.md)
