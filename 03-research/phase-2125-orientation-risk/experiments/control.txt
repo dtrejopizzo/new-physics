@@ -1,0 +1,8 @@
+a b millionths, variance and range upper 48991 11175 292 86
+low gain bracket -1 cross billionths 60428 -13710
+low gain bracket 1 cross billionths 60470 -9761
+transition radius millionths 50766 54600
+a b millionths, variance and range upper 60328 13797 234 69
+low gain bracket -1 cross billionths 52824 -13955
+low gain bracket 1 cross billionths 52861 -10489
+transition radius millionths 50012 54023

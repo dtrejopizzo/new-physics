@@ -63290,3 +63290,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Response test only.
 - **Reopens if** Full risk law.
 - **Where** [Proof](../03-research/phase-2124-response-price/LAW.md)
+
+### 2125-1 — Record
+- **Target** Which comparison?
+- **Idea** Hold the gain rule fixed. Reuse all tags.
+- **Outcome** CONDITIONAL. Raw risk changes through two moments.
+- **Why it stops** Gaussian line.
+- **Reopens if** Physical transfer.
+- **Where** [Proof](../03-research/phase-2125-orientation-risk/LAW.md)
+
+### 2125-2 — Response
+- **Target** Which coefficients?
+- **Idea** Average conjugations. Pair loaded derivatives.
+- **Outcome** PROVED. Three coefficients suffice for the cross term.
+- **Why it stops** Balanced loaders.
+- **Reopens if** Other frames.
+- **Where** [Proof](../03-research/phase-2125-orientation-risk/LAW.md)
+
+### 2125-3 — Risk
+- **Target** Calibration?
+- **Idea** Separate index collisions. Sum the same-site terms.
+- **Outcome** PROVED. The risk increment is quadratic with affine radial coefficients.
+- **Why it stops** Fixed gain rule.
+- **Reopens if** Other estimators.
+- **Where** [Proof](../03-research/phase-2125-orientation-risk/LAW.md)
+
+### 2125-4 — Oracle
+- **Target** Oracle rule?
+- **Idea** Complete the square. Integrate over radii.
+- **Outcome** PROVED. The optimal scalar depends on the radial prior only through its second moment.
+- **Why it stops** Fixed bath and gain.
+- **Reopens if** Dependent coefficients.
+- **Where** [Proof](../03-research/phase-2125-orientation-risk/LAW.md)
+
+### 2125-5 — Enclosure
+- **Target** Continuum check?
+- **Idea** Bound exponential tails. Cover the gain interval.
+- **Outcome** PROVED. Certified envelopes reduce the test to affine roots.
+- **Why it stops** Minimum product.
+- **Reopens if** Other baths.
+- **Where** [Proof](../03-research/phase-2125-orientation-risk/LAW.md)
+
+### 2125-6 — Switch
+- **Target** Where is the switch?
+- **Idea** Enclose both roots. Round outward.
+- **Outcome** NUMERICAL. Both switches lie between .050012 and .054600.
+- **Why it stops** Raw risk.
+- **Reopens if** Independent audit.
+- **Where** [Proof](../03-research/phase-2125-orientation-risk/LAW.md)
+
+### 2125-7 — Dominance
+- **Target** Uniform improvement?
+- **Idea** Mix two radii. Cancel the linear term.
+- **Outcome** NO-GO. Only zero constant subtraction minimizes worst incremental loss.
+- **Why it stops** Fixed baseline.
+- **Reopens if** Signal-dependent coefficients.
+- **Where** [Proof](../03-research/phase-2125-orientation-risk/LAW.md)
+
+### 2125-8 — Minimax
+- **Target** Worst absolute loss?
+- **Idea** Refit gain. Compare suprema.
+- **Outcome** OPEN. Joint minimax design remains open.
+- **Why it stops** Incremental test.
+- **Reopens if** Matched absolute risk calculation.
+- **Where** [Proof](../03-research/phase-2125-orientation-risk/LAW.md)

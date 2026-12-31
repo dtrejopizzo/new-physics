@@ -4362,3 +4362,5 @@ c53340305b34f27e1249add8a7e0d739ef7f1a2e2ea4057ebca6455ef4402b0e  03-research/ph
 0b024082a77160c1741928758bcfd7ea5282ea5078dc3ff7a3c8af0619ef1368  03-research/phase-2123-tag-covariance/experiments/control.txt
 a22c37bdc632fb4c35136172e5bfab390c7791f45378b4604e33a1a3b385aa7f  03-research/phase-2124-response-price/checks/control.py
 07a2496bbc8dd2b90e8f7a0966b56d8cc31c51a9d8f06b98b154f268e87d3179  03-research/phase-2124-response-price/experiments/control.txt
+f9b19d528068258a9e2b513cd171703be5027c4a71b761860aaf8664505d637c  03-research/phase-2125-orientation-risk/checks/control.py
+47de3ff8005857e43b2f6356f10bc68b5a1baa1ff7b693a41ef3134623533ec1  03-research/phase-2125-orientation-risk/experiments/control.txt

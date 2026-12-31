@@ -234,3 +234,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2123](../03-research/phase-2123-tag-covariance/LAW.md) Ordered reuse tightens RMS ceilings to .01396772 and .01306104. Orientation predicts central noise but shifts response. Priority open.
 
 [2124](../03-research/phase-2124-response-price/LAW.md) Unknown gain prevents exact orientation compensation. A fixed-product first-pointer test prices the residual. Priority open.
+
+[2125](../03-research/phase-2125-orientation-risk/LAW.md) The optimal orientation correction reverses sign with radius. No nonzero constant dominates the raw ordered estimator. Priority open.

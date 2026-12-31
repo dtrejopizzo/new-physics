@@ -9999,3 +9999,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | RP2124F | Relative residual exceeds four percent at both captures. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2124-response-price/LAW.md) |
 | RP2124G | A proportional unbiased coefficient has a sharp binomial variance floor. | PROVED | DERIVED | [Proof](../03-research/phase-2124-response-price/LAW.md) |
 | RP2124H | Biased subtraction remains unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2124-response-price/LAW.md) |
+| OR2125A | Raw risk changes through two moments. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2125-orientation-risk/LAW.md) |
+| OR2125B | Three coefficients suffice for the cross term. | PROVED | DERIVED | [Proof](../03-research/phase-2125-orientation-risk/LAW.md) |
+| OR2125C | The risk increment is quadratic with affine radial coefficients. | PROVED | DERIVED | [Proof](../03-research/phase-2125-orientation-risk/LAW.md) |
+| OR2125D | The optimal scalar depends on the radial prior only through its second moment. | PROVED | DERIVED | [Proof](../03-research/phase-2125-orientation-risk/LAW.md) |
+| OR2125E | Certified envelopes reduce the test to affine roots. | PROVED | DERIVED | [Proof](../03-research/phase-2125-orientation-risk/LAW.md) |
+| OR2125F | Both switches lie between .050012 and .054600. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2125-orientation-risk/LAW.md) |
+| OR2125G | Only zero constant subtraction minimizes worst incremental loss. | NO-GO | DERIVED | [Proof](../03-research/phase-2125-orientation-risk/LAW.md) |
+| OR2125H | Joint minimax design remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2125-orientation-risk/LAW.md) |
