@@ -4266,3 +4266,9 @@ c0ee3ac74498f48e49580dc0cd6d046f62ec984c599eaf2dca95ddff59548b49  03-research/ph
 f43919a2d509040c069bda8ebc3f4742a03fd2228094ae4e499012b09caa6728  03-research/phase-2075-plane-defect/experiments/control.txt
 623edcf04ac3db024216fc8e199c867d958f95d01880f92a307899e57da373b6  03-research/phase-2076-one-excess/checks/control.py
 6ecc2a6d5a467d8cfcf7c0a45da2f18f238da1992a3a8167ff9c126800f88ec3  03-research/phase-2076-one-excess/experiments/control.txt
+93c948b1488c85678bb2621c2f5f4a40912295b8f2f9651488305dacde817bee  03-research/phase-2077-arrival-envelope/checks/control.py
+5291f71f6faa4e020dbb53856f748c863c63bfd6600ca0f4836fb7bd758a7785  03-research/phase-2077-arrival-envelope/experiments/control.txt
+d654ef4b2f839a4b9c9719b53bb2a9e7988df2713b7ba7ad16cd65481a72c258  03-research/phase-2078-fast-arrivals/checks/control.py
+5938fa82ba515a5790524565c78930b7d1efc06b31804a288cc94700a704241e  03-research/phase-2078-fast-arrivals/experiments/control.txt
+4ed1f80e112c0cfd88058a94b9fd83aaa855ca18cf3294f757954096adf3a219  03-research/phase-2079-aperture-threshold/checks/control.py
+b882e7d91aee38f73045f5960260afa2a65e27e901a00edbac37a2c60c55cdf4  03-research/phase-2079-aperture-threshold/experiments/control.txt

@@ -1,0 +1,2 @@
+# Index screen
+2026-12-31 GS arxiv-kb-tex listados/physics/quant-ph/quant-ph-2025.md, titles on quantum tomography, infinite-dimensional tomography or time-bandwidth. First five included Efficient quantum tomography of a polynomial subspace and Learning quantum tomography from incomplete measurements. No external result used. Index screen only, independent priority open. Read design and linked earlier rates.

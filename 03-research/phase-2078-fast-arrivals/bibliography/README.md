@@ -1,0 +1,2 @@
+# Index screen
+2026-12-31 GS arxiv-kb-tex listados/physics/quant-ph/quant-ph-2025.md. Title patterns Paley.Wiener, Ingham, time.frequency concentration, uncertainty principles and bandlimited returned no lines. This narrow physics index cannot settle classical harmonic-analysis priority. Treat the logarithmic integral and compact-support constructions as classical methods. Independent bibliography and optimal recovery audit open. Read design next.

@@ -9615,3 +9615,27 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | OE2076F | Excess squared risk bounded by inverse conditioning to fourth power over samples with a contrast factor. | PROVED | DERIVED | [Proof](../03-research/phase-2076-one-excess/LAW.md) |
 | OE2076G | Exact identification coexists with minimax trace loss one at finite N. | PROVED | DERIVED | [Proof](../03-research/phase-2076-one-excess/LAW.md) |
 | OE2076H | 2145 ordered pairs passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2076-one-excess/LAW.md) |
+| AE2077A | Uniform tightness is necessary and sufficient. | PROVED | DERIVED | [Proof](../03-research/phase-2077-arrival-envelope/LAW.md) |
+| AE2077B | Output image totally bounded. | PROVED | DERIVED | [Proof](../03-research/phase-2077-arrival-envelope/LAW.md) |
+| AE2077C | Single smooth rows synthesize polynomial probes. | PROVED | DERIVED | [Proof](../03-research/phase-2077-arrival-envelope/LAW.md) |
+| AE2077D | Uniform tail-dependent upper bound. | PROVED | DERIVED | [Proof](../03-research/phase-2077-arrival-envelope/LAW.md) |
+| AE2077E | Square root of tail envelope at log N over log log N gives the order. | PROVED | DERIVED | [Proof](../03-research/phase-2077-arrival-envelope/LAW.md) |
+| AE2077F | Chebyshev remainder controls sea output distance. | PROVED | DERIVED | [Proof](../03-research/phase-2077-arrival-envelope/LAW.md) |
+| AE2077G | Rms example risk above .235908. | PROVED | DERIVED | [Proof](../03-research/phase-2077-arrival-envelope/LAW.md) |
+| AE2077H | Order seven gives the certificate. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2077-arrival-envelope/LAW.md) |
+| FA2078A | A logarithmic integral separates possible fast tails from empty classes. Every admissible slack class studied here has subpolynomial fixed-aperture recovery. | PROVED | DERIVED | [Proof](../03-research/phase-2078-fast-arrivals/LAW.md) |
+| FA2078B | Finite logarithmic integral required. | PROVED | DERIVED | [Proof](../03-research/phase-2078-fast-arrivals/LAW.md) |
+| FA2078C | Arbitrarily narrow windows attain the envelope up to constants. | PROVED | DERIVED | [Proof](../03-research/phase-2078-fast-arrivals/LAW.md) |
+| FA2078D | Fixed windows control shifted tails. | PROVED | DERIVED | [Proof](../03-research/phase-2078-fast-arrivals/LAW.md) |
+| FA2078E | Log risk order matches exponent at log N over log log N. | PROVED | DERIVED | [Proof](../03-research/phase-2078-fast-arrivals/LAW.md) |
+| FA2078F | No uniform positive polynomial exponent for these slack classes. | NO-GO | DERIVED | [Proof](../03-research/phase-2078-fast-arrivals/LAW.md) |
+| FA2078G | Risk above .434642 for the loose square-root envelope. | PROVED | DERIVED | [Proof](../03-research/phase-2078-fast-arrivals/LAW.md) |
+| FA2078H | Seven moments and risk floor pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2078-fast-arrivals/LAW.md) |
+| AT2079A | Polynomial trace recovery requires and suffices that the gate-edge decay exponent grows at least logarithmically. Regular variation gives the exact sample exponent. | PROVED | DERIVED | [Proof](../03-research/phase-2079-aperture-threshold/LAW.md) |
+| AT2079B | Fixed attenuation and bounded slew suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2079-aperture-threshold/LAW.md) |
+| AT2079C | Interpolation scale obtained uniformly. | PROVED | DERIVED | [Proof](../03-research/phase-2079-aperture-threshold/LAW.md) |
+| AT2079D | Aperture and parametric floors match log orders. | PROVED | DERIVED | [Proof](../03-research/phase-2079-aperture-threshold/LAW.md) |
+| AT2079E | Regular variation gives half the clipped gate exponent. | PROVED | DERIVED | [Proof](../03-research/phase-2079-aperture-threshold/LAW.md) |
+| AT2079F | Square-root tails saturate at squared log gate scale. | PROVED | DERIVED | [Proof](../03-research/phase-2079-aperture-threshold/LAW.md) |
+| AT2079G | Risk above .488602 at half-width four and 100000 trials. | PROVED | DERIVED | [Proof](../03-research/phase-2079-aperture-threshold/LAW.md) |
+| AT2079H | Four apertures verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2079-aperture-threshold/LAW.md) |

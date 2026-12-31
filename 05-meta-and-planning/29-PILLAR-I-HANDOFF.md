@@ -138,3 +138,9 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2075](../03-research/phase-2075-plane-defect/LAW.md) The exact unrestricted contrast radius is the sine of the sum of principal angles capped at a right angle. Zero cross coherence changes the small-angle order. Priority open.
 
 [2076](../03-research/phase-2076-one-excess/LAW.md) One positive-band electron has a largest-angle contrast radius in real geometry. Full aperture access identifies the state exactly but unrestricted finite-copy minimax trace loss is one. Priority open.
+
+[2077](../03-research/phase-2077-arrival-envelope/LAW.md) Uniform arrival tightness exactly characterizes consistency. Doubling tails give matching rates and the rms example has risk above .235908 at 100000 shots. Priority open.
+
+[2078](../03-research/phase-2078-fast-arrivals/LAW.md) A logarithmic integral separates possible fast tails from empty classes. Every admissible slack class studied here has subpolynomial fixed-aperture recovery. Priority open.
+
+[2079](../03-research/phase-2079-aperture-threshold/LAW.md) Polynomial trace recovery requires and suffices that the gate-edge decay exponent grows at least logarithmically. Regular variation gives the exact sample exponent. Priority open.

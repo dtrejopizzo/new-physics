@@ -60218,3 +60218,195 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Finite checks.
 - **Reopens if** Other geometry.
 - **Where** [Proof](../03-research/phase-2076-one-excess/LAW.md)
+
+### 2077-1 — Threshold
+- **Target** Threshold?
+- **Idea** Compare time tails with compactness. Grant collective access.
+- **Outcome** PROVED. Uniform tightness is necessary and sufficient.
+- **Why it stops** Compact band.
+- **Reopens if** Variable band.
+- **Where** [Proof](../03-research/phase-2077-arrival-envelope/LAW.md)
+
+### 2077-2 — Necessity
+- **Target** Necessity?
+- **Idea** Approximate commutators by finite rank. Pack separated inputs.
+- **Outcome** PROVED. Output image totally bounded.
+- **Why it stops** One excitation.
+- **Reopens if** Multiple charges.
+- **Where** [Proof](../03-research/phase-2077-arrival-envelope/LAW.md)
+
+### 2077-3 — Slew
+- **Target** Slew?
+- **Idea** Taper a moment solution. Invert the loader.
+- **Outcome** PROVED. Single smooth rows synthesize polynomial probes.
+- **Why it stops** Complex drives.
+- **Reopens if** Restricted phase.
+- **Where** [Proof](../03-research/phase-2077-arrival-envelope/LAW.md)
+
+### 2077-4 — Estimate
+- **Target** Reconstruction?
+- **Idea** Polarize with off trials. Regularize by rank.
+- **Outcome** PROVED. Uniform tail-dependent upper bound.
+- **Why it stops** Known gain.
+- **Reopens if** Unknown response.
+- **Where** [Proof](../03-research/phase-2077-arrival-envelope/LAW.md)
+
+### 2077-5 — Rate
+- **Target** Matching rate?
+- **Idea** Cancel moments with bumps. Iterate doubling.
+- **Outcome** PROVED. Square root of tail envelope at log N over log log N gives the order.
+- **Why it stops** Large enough envelope constant.
+- **Reopens if** Faster tails.
+- **Where** [Proof](../03-research/phase-2077-arrival-envelope/LAW.md)
+
+### 2077-6 — Converse
+- **Target** Collective converse?
+- **Idea** Interpolate Fourier kernel. Bound local cross terms.
+- **Outcome** PROVED. Chebyshev remainder controls sea output distance.
+- **Why it stops** Fixed aperture.
+- **Reopens if** Moving gate.
+- **Where** [Proof](../03-research/phase-2077-arrival-envelope/LAW.md)
+
+### 2077-7 — Budget
+- **Target** Finite budget?
+- **Idea** Use sine modes. Price all signal shots.
+- **Outcome** PROVED. Rms example risk above .235908.
+- **Why it stops** Normalized units.
+- **Reopens if** Other duration.
+- **Where** [Proof](../03-research/phase-2077-arrival-envelope/LAW.md)
+
+### 2077-8 — Replay
+- **Target** Replay?
+- **Idea** Round square roots outwards. Search integer orders.
+- **Outcome** NUMERICAL. Order seven gives the certificate.
+- **Why it stops** Finite search.
+- **Reopens if** Sharper witnesses.
+- **Where** [Proof](../03-research/phase-2077-arrival-envelope/LAW.md)
+
+### 2078-1 — Boundary
+- **Target** Fast envelopes?
+- **Idea** Classify feasibility. Price tomography.
+- **Outcome** PROVED. A logarithmic integral separates possible fast tails from empty classes. Every admissible slack class studied here has subpolynomial fixed-aperture recovery.
+- **Why it stops** Slack and regularity.
+- **Reopens if** Critical prefactor.
+- **Where** [Proof](../03-research/phase-2078-fast-arrivals/LAW.md)
+
+### 2078-2 — Necessity
+- **Target** Necessary decay?
+- **Idea** Map to a disk. Integrate log modulus.
+- **Outcome** PROVED. Finite logarithmic integral required.
+- **Why it stops** Compact band.
+- **Reopens if** Different spectrum.
+- **Where** [Proof](../03-research/phase-2078-fast-arrivals/LAW.md)
+
+### 2078-3 — Windows
+- **Target** Existence?
+- **Idea** Convolve small displacements. Form spectral plateaus.
+- **Outcome** PROVED. Arbitrarily narrow windows attain the envelope up to constants.
+- **Why it stops** Large prefactors.
+- **Reopens if** Optimal prefactor.
+- **Where** [Proof](../03-research/phase-2078-fast-arrivals/LAW.md)
+
+### 2078-4 — Packets
+- **Target** Hard packets?
+- **Idea** Modulate a plateau. Cancel moments.
+- **Outcome** PROVED. Fixed windows control shifted tails.
+- **Why it stops** Doubling exponent.
+- **Reopens if** Irregular decay.
+- **Where** [Proof](../03-research/phase-2078-fast-arrivals/LAW.md)
+
+### 2078-5 — Rate
+- **Target** Rate?
+- **Idea** Compare witness weight with synthesis. Mix to fit slack.
+- **Outcome** PROVED. Log risk order matches exponent at log N over log log N.
+- **Why it stops** Fixed aperture.
+- **Reopens if** Growing gate.
+- **Where** [Proof](../03-research/phase-2078-fast-arrivals/LAW.md)
+
+### 2078-6 — Polynomial
+- **Target** Polynomial recovery?
+- **Idea** Use integral necessity. Compare with log sample size.
+- **Outcome** NO-GO. No uniform positive polynomial exponent for these slack classes.
+- **Why it stops** Full-state loss.
+- **Reopens if** Additional restrictions.
+- **Where** [Proof](../03-research/phase-2078-fast-arrivals/LAW.md)
+
+### 2078-7 — Example
+- **Target** Finite test?
+- **Idea** Translate identical spectra. Use finite differences.
+- **Outcome** PROVED. Risk above .434642 for the loose square-root envelope.
+- **Why it stops** Illustrative envelope.
+- **Reopens if** Triggered source.
+- **Where** [Proof](../03-research/phase-2078-fast-arrivals/LAW.md)
+
+### 2078-8 — Replay
+- **Target** Replay?
+- **Idea** Check support and cancellation. Bound the tail.
+- **Outcome** NUMERICAL. Seven moments and risk floor pass.
+- **Why it stops** One example.
+- **Reopens if** Other bands.
+- **Where** [Proof](../03-research/phase-2078-fast-arrivals/LAW.md)
+
+### 2079-1 — Threshold
+- **Target** Gate criterion?
+- **Idea** Compare fast tails with sample size. Price capture.
+- **Outcome** PROVED. Polynomial trace recovery requires and suffices that the gate-edge decay exponent grows at least logarithmically. Regular variation gives the exact sample exponent.
+- **Why it stops** Slack classes.
+- **Reopens if** Memory noise.
+- **Where** [Proof](../03-research/phase-2079-aperture-threshold/LAW.md)
+
+### 2079-2 — Wide
+- **Target** Wide gates?
+- **Idea** Taper time rows. Subtract background.
+- **Outcome** PROVED. Fixed attenuation and bounded slew suffice.
+- **Why it stops** Stable apparatus.
+- **Reopens if** Loss during storage.
+- **Where** [Proof](../03-research/phase-2079-aperture-threshold/LAW.md)
+
+### 2079-3 — Narrow
+- **Target** Narrow gates?
+- **Idea** Scale moment inversion. Balance statistical cost.
+- **Outcome** PROVED. Interpolation scale obtained uniformly.
+- **Why it stops** Complex controls.
+- **Reopens if** Real controls.
+- **Where** [Proof](../03-research/phase-2079-aperture-threshold/LAW.md)
+
+### 2079-4 — Lower
+- **Target** Converse?
+- **Idea** Cancel moments. Compare mixture labels.
+- **Outcome** PROVED. Aperture and parametric floors match log orders.
+- **Why it stops** Mixed states.
+- **Reopens if** Pure-only class.
+- **Where** [Proof](../03-research/phase-2079-aperture-threshold/LAW.md)
+
+### 2079-5 — Exponent
+- **Target** Exact exponent?
+- **Idea** Translate a packet past the gate. Match taper loss.
+- **Outcome** PROVED. Regular variation gives half the clipped gate exponent.
+- **Why it stops** Slack prefactor.
+- **Reopens if** Irregular exponents.
+- **Where** [Proof](../03-research/phase-2079-aperture-threshold/LAW.md)
+
+### 2079-6 — Exposure
+- **Target** Exposure?
+- **Idea** Substitute example envelopes. Price sequential duration.
+- **Outcome** PROVED. Square-root tails saturate at squared log gate scale.
+- **Why it stops** Fixed bandwidth.
+- **Reopens if** Other clocks.
+- **Where** [Proof](../03-research/phase-2079-aperture-threshold/LAW.md)
+
+### 2079-7 — Budget
+- **Target** Finite test?
+- **Idea** Pack spectral shifts. Cancel fourteen moments.
+- **Outcome** PROVED. Risk above .488602 at half-width four and 100000 trials.
+- **Why it stops** Loose envelope.
+- **Reopens if** Stricter timing.
+- **Where** [Proof](../03-research/phase-2079-aperture-threshold/LAW.md)
+
+### 2079-8 — Replay
+- **Target** Replay?
+- **Idea** Check support. Enclose collective floors.
+- **Outcome** NUMERICAL. Four apertures verified.
+- **Why it stops** Finite search.
+- **Reopens if** Other durations.
+- **Where** [Proof](../03-research/phase-2079-aperture-threshold/LAW.md)

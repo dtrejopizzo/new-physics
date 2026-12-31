@@ -17,6 +17,9 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2079-aperture-threshold/checks/control.py": ("4ed1f80e112c0cfd88058a94b9fd83aaa855ca18cf3294f757954096adf3a219", "03-research/phase-2079-aperture-threshold/experiments/control.txt"),
+    "03-research/phase-2078-fast-arrivals/checks/control.py": ("d654ef4b2f839a4b9c9719b53bb2a9e7988df2713b7ba7ad16cd65481a72c258", "03-research/phase-2078-fast-arrivals/experiments/control.txt"),
+    "03-research/phase-2077-arrival-envelope/checks/control.py": ("93c948b1488c85678bb2621c2f5f4a40912295b8f2f9651488305dacde817bee", "03-research/phase-2077-arrival-envelope/experiments/control.txt"),
     "03-research/phase-2076-one-excess/checks/control.py": ("623edcf04ac3db024216fc8e199c867d958f95d01880f92a307899e57da373b6", "03-research/phase-2076-one-excess/experiments/control.txt"),
     "03-research/phase-2075-plane-defect/checks/control.py": ("4ad465ac7eda61592e0967dc88e7b69d5a4cd3899c3a04591ecd48ec9b910d27", "03-research/phase-2075-plane-defect/experiments/control.txt"),
     "03-research/phase-2074-real-routing/checks/control.py": ("9da5181ebc081c916b4506d59826833e6dca0191a9abe7d8768214a7f4b9b7fc", "03-research/phase-2074-real-routing/experiments/control.txt"),

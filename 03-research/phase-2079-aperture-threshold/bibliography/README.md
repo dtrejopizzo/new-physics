@@ -1,0 +1,2 @@
+# Prior screen
+2026-12-31 GS arxiv-kb-tex listados/physics/quant-ph/quant-ph-2025.md. Titles matching continuous tomography in either order, time-bandwidth and quantum state estimation. First four hits included Unorthodox parallelization for Bayesian quantum state estimation and Experimental demonstration of a multi-particle collective measurement for optimal quantum state estimation. No external lemma imported. Index only. Independent priority pending. Continue to design.
