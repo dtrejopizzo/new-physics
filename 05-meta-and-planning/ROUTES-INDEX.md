@@ -63418,3 +63418,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Separate lower bounds.
 - **Reopens if** Continuum upper and matched prior.
 - **Where** [Proof](../03-research/phase-2126-joint-minimax/LAW.md)
+
+### 2127-1 — Record
+- **Target** Resources?
+- **Idea** Fix all acquisition settings. Vary classical coefficients.
+- **Outcome** CONDITIONAL. The two families share the same 99600 unknown preparations.
+- **Why it stops** Line experiment.
+- **Reopens if** Memory transfer.
+- **Where** [Proof](../03-research/phase-2127-unknown-bath/LAW.md)
+
+### 2127-2 — Coordinates
+- **Target** Unknown bath?
+- **Idea** Transform the gain before mixing. Count degrees.
+- **Outcome** PROVED. Bath and radial degrees are at most four, four and two.
+- **Why it stops** Affine gain.
+- **Reopens if** Changed family.
+- **Where** [Proof](../03-research/phase-2127-unknown-bath/LAW.md)
+
+### 2127-3 — Error
+- **Target** Precision?
+- **Idea** Polarize corner products. Bound the shear.
+- **Outcome** PROVED. Common matrix error is at most two trillionths.
+- **Why it stops** Specified implementation.
+- **Reopens if** Other scores.
+- **Where** [Proof](../03-research/phase-2127-unknown-bath/LAW.md)
+
+### 2127-4 — Prior
+- **Target** Lower bound?
+- **Idea** Mix three configurations. Subtract a diagonal allowance.
+- **Outcome** PROVED. Exact prior minima bound all real coefficients.
+- **Why it stops** Prior need not be optimal.
+- **Reopens if** Sharper prior.
+- **Where** [Proof](../03-research/phase-2127-unknown-bath/LAW.md)
+
+### 2127-5 — Continuum
+- **Target** Upper bound?
+- **Idea** Invert Bernstein evaluation. Homogenize gain.
+- **Outcome** PROVED. The entire nuisance box is covered.
+- **Why it stops** Polynomial model.
+- **Reopens if** Other readout.
+- **Where** [Proof](../03-research/phase-2127-unknown-bath/LAW.md)
+
+### 2127-6 — Contacts
+- **Target** Contacts?
+- **Idea** Test opposite corners. Add the missing high-gain point.
+- **Outcome** ARGUED. Three configurations supply candidate priors.
+- **Why it stops** Exact active set unproved.
+- **Reopens if** Contact analysis.
+- **Where** [Proof](../03-research/phase-2127-unknown-bath/LAW.md)
+
+### 2127-7 — Savings
+- **Target** Strict sign?
+- **Idea** Compare common fits. Check disjoint intervals.
+- **Outcome** NUMERICAL. Full-box savings exceed 55 billionths at both captures.
+- **Why it stops** Raw risk.
+- **Reopens if** Independent audit.
+- **Where** [Proof](../03-research/phase-2127-unknown-bath/LAW.md)
+
+### 2127-8 — Memory
+- **Target** Physical gap?
+- **Idea** Separate projection and wrapping. Transfer both sides.
+- **Outcome** OPEN. Finite-memory strict comparison remains open.
+- **Why it stops** Unbounded coefficients.
+- **Reopens if** Moment transfer.
+- **Where** [Proof](../03-research/phase-2127-unknown-bath/LAW.md)

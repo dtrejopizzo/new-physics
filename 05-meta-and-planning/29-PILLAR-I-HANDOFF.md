@@ -238,3 +238,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2125](../03-research/phase-2125-orientation-risk/LAW.md) The optimal orientation correction reverses sign with radius. No nonzero constant dominates the raw ordered estimator. Priority open.
 
 [2126](../03-research/phase-2126-joint-minimax/LAW.md) A gradient mixture decides joint minimax improvement. Matched orientation refits strictly improve both fixed-corner radial risks. Priority open.
+
+[2127](../03-research/phase-2127-unknown-bath/LAW.md) A single orientation fit per capture strictly improves worst raw risk across the unknown stationary bath and gain box. Priority open.

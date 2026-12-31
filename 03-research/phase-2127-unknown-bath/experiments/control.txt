@@ -1,0 +1,8 @@
+a b millionths, variance and range upper 48991 11175 292 86
+dimension 2 outward trillionths 194152258 194154905 max control (0, 0, 2)
+dimension 3 outward trillionths 194089609 194092021 max control (0, 0, 2)
+saving lower trillionths 60238
+a b millionths, variance and range upper 60328 13797 234 69
+dimension 2 outward trillionths 169636443 169638067 max control (0, 0, 2)
+dimension 3 outward trillionths 169579465 169580952 max control (0, 0, 2)
+saving lower trillionths 55491

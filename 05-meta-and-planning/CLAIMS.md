@@ -10015,3 +10015,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | JM2126F | Endpoint lower and global radial upper give matched enclosures. | PROVED | DERIVED | [Proof](../03-research/phase-2126-joint-minimax/LAW.md) |
 | JM2126G | Squared risk savings exceed 55 billionths for each capture at the corner. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2126-joint-minimax/LAW.md) |
 | JM2126H | Full-box numerical sign unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2126-joint-minimax/LAW.md) |
+| UB2127A | The two families share the same 99600 unknown preparations. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2127-unknown-bath/LAW.md) |
+| UB2127B | Bath and radial degrees are at most four, four and two. | PROVED | DERIVED | [Proof](../03-research/phase-2127-unknown-bath/LAW.md) |
+| UB2127C | Common matrix error is at most two trillionths. | PROVED | DERIVED | [Proof](../03-research/phase-2127-unknown-bath/LAW.md) |
+| UB2127D | Exact prior minima bound all real coefficients. | PROVED | DERIVED | [Proof](../03-research/phase-2127-unknown-bath/LAW.md) |
+| UB2127E | The entire nuisance box is covered. | PROVED | DERIVED | [Proof](../03-research/phase-2127-unknown-bath/LAW.md) |
+| UB2127F | Three configurations supply candidate priors. | ARGUED | DERIVED | [Proof](../03-research/phase-2127-unknown-bath/LAW.md) |
+| UB2127G | Full-box savings exceed 55 billionths at both captures. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2127-unknown-bath/LAW.md) |
+| UB2127H | Finite-memory strict comparison remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2127-unknown-bath/LAW.md) |
