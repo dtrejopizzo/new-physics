@@ -1,0 +1,2 @@
+# Pointer screen
+2026-12-31. Project and context search for wrapped, periodic and Fourier pointers. [1761](../../phase-1761-gaussian-memory/DESIGN.md) concerns sign sums. [2106](../../phase-2106-streaming-scores/LAW.md) uses translate spans. GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md title search for finite pointers, continuous variable qubits, memory tomography and weak measurement pointers returned “Controllable Non-Hermitianity in Continuous-Variable Qubits”. Title only. No external result used. Full texts and broader priority audit pending.

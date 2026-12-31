@@ -9887,3 +9887,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | ER2110F | Raw RMS ceilings .014376 and .013475 include pilot variance. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2110-endpoint-risk/LAW.md) |
 | ER2110G | 186 persistent data qubits suffice with RMS increment below .000003. | PROVED | DERIVED | [Proof](../03-research/phase-2110-endpoint-risk/LAW.md) |
 | ER2110H | Hardware advantage remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2110-endpoint-risk/LAW.md) |
+| FR2111A | Three 12-qubit Fourier registers preserve the finite separation under bounded Gaussian phase diffusion and residual record errors. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2111-fourier-registers/LAW.md) |
+| FR2111B | Twelve controlled evolutions implement each update. | PROVED | DERIVED | [Proof](../03-research/phase-2111-fourier-registers/LAW.md) |
+| FR2111C | Balanced conditional means vanish at the center. | PROVED | DERIVED | [Proof](../03-research/phase-2111-fourier-registers/LAW.md) |
+| FR2111D | Coherent alias amplitudes sum below 6e-11 before normalization. | PROVED | DERIVED | [Proof](../03-research/phase-2111-fourier-registers/LAW.md) |
+| FR2111E | Raw risk transfer costs less than 1e-8. | PROVED | DERIVED | [Proof](../03-research/phase-2111-fourier-registers/LAW.md) |
+| FR2111F | Noisy RMS ceilings .014401 and .013624 beat both comparators. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2111-fourier-registers/LAW.md) |
+| FR2111G | Record variation costs at most four radius squared times variation. | PROVED | DERIVED | [Proof](../03-research/phase-2111-fourier-registers/LAW.md) |
+| FR2111H | Shorter coherent blocks remain open. | OPEN | DERIVED | [Proof](../03-research/phase-2111-fourier-registers/LAW.md) |

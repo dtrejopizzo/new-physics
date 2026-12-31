@@ -1,0 +1,2 @@
+variance 1 step rms millionths 3356 tv 3/100000 rms upper millionths 14401 threshold 14410
+variance 8 step rms millionths 9494 tv 1/10000 rms upper millionths 13624 threshold 13640

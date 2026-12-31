@@ -62394,3 +62394,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** No gate model.
 - **Reopens if** Cumulative error bound.
 - **Where** [Proof](../03-research/phase-2110-endpoint-risk/LAW.md)
+
+### 2111-1 — Memory
+- **Target** Memory?
+- **Idea** Bound spectral extent. Compare noisy risks.
+- **Outcome** CONDITIONAL. Three 12-qubit Fourier registers preserve the finite separation under bounded Gaussian phase diffusion and residual record errors.
+- **Why it stops** Specific noise model.
+- **Reopens if** Hardware constraints.
+- **Where** [Proof](../03-research/phase-2111-fourier-registers/LAW.md)
+
+### 2111-2 — Control
+- **Target** Control?
+- **Idea** Factor binary shifts. Commute random phases.
+- **Outcome** PROVED. Twelve controlled evolutions implement each update.
+- **Why it stops** Score primitives.
+- **Reopens if** Elementary synthesis.
+- **Where** [Proof](../03-research/phase-2111-fourier-registers/LAW.md)
+
+### 2111-3 — Aliasing
+- **Target** Aliasing?
+- **Idea** Condition on momenta. Cancel odd terms.
+- **Outcome** PROVED. Balanced conditional means vanish at the center.
+- **Why it stops** Real bath.
+- **Reopens if** Complex coherence.
+- **Where** [Proof](../03-research/phase-2111-fourier-registers/LAW.md)
+
+### 2111-4 — Wrapping
+- **Target** Wrapping?
+- **Idea** Bound tile amplitudes. Normalize the periodization.
+- **Outcome** PROVED. Coherent alias amplitudes sum below 6e-11 before normalization.
+- **Why it stops** Specified circumference.
+- **Reopens if** Smaller cells.
+- **Where** [Proof](../03-research/phase-2111-fourier-registers/LAW.md)
+
+### 2111-5 — Readout
+- **Target** Readout?
+- **Idea** Project frequencies. Preserve two moments.
+- **Outcome** PROVED. Raw risk transfer costs less than 1e-8.
+- **Why it stops** Exact terminal observable.
+- **Reopens if** Restricted readout.
+- **Where** [Proof](../03-research/phase-2111-fourier-registers/LAW.md)
+
+### 2111-6 — Thresholds
+- **Target** Thresholds?
+- **Idea** Price diffusion. Round RMS upward.
+- **Outcome** NUMERICAL. Noisy RMS ceilings .014401 and .013624 beat both comparators.
+- **Why it stops** Model only.
+- **Reopens if** Different noise.
+- **Where** [Proof](../03-research/phase-2111-fourier-registers/LAW.md)
+
+### 2111-7 — Faults
+- **Target** Other faults?
+- **Idea** Telescope channels. Bound projected loss.
+- **Outcome** PROVED. Record variation costs at most four radius squared times variation.
+- **Why it stops** Worst case.
+- **Reopens if** Structured gate errors.
+- **Where** [Proof](../03-research/phase-2111-fourier-registers/LAW.md)
+
+### 2111-8 — Coherence
+- **Target** Coherence?
+- **Idea** Count arrivals. Separate physical time.
+- **Outcome** OPEN. Shorter coherent blocks remain open.
+- **Why it stops** No pulse schedule.
+- **Reopens if** Shared-angle batch bounds.
+- **Where** [Proof](../03-research/phase-2111-fourier-registers/LAW.md)
