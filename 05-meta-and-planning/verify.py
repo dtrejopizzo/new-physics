@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2155-terminal-tetrahedron/checks/control.py": ("e13745e61e6e98b725d67899f0917ab543861ea4298ff4d982aa24a52b2e779a", "03-research/phase-2155-terminal-tetrahedron/experiments/control.txt"),
     "03-research/phase-2154-shared-offset/checks/control.py": ("ba93fa08f399297802586e6cfe4f6881767506f4f43b3924c903cbf2ee9eb0f2", "03-research/phase-2154-shared-offset/experiments/control.txt"),
     "03-research/phase-2153-phase-flag/checks/control.py": ("46046c0f73fad8b90807b1b6adcf9a25daa9f16a4a57d718d90f2595ed5f03d4", "03-research/phase-2153-phase-flag/experiments/control.txt"),
     "03-research/phase-2152-sphere-transfer/checks/control.py": ("0e6b46ce450c47bf4285b39f5b36d84a6f99ca8c3d801fed3a87254e685cfb66", "03-research/phase-2152-sphere-transfer/experiments/control.txt"),

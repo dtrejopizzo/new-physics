@@ -10231,3 +10231,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | SO2154F | At most 11482 operations per pair. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2154-shared-offset/LAW.md) |
 | SO2154G | At .98 more than ten percent survives even for fixed nearby occupations. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2154-shared-offset/LAW.md) |
 | SO2154H | Hardware gate open. | OPEN | DERIVED | [Proof](../03-research/phase-2154-shared-offset/LAW.md) |
+| TT2155A | Four rails under SO2154 inputs. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2155-terminal-tetrahedron/LAW.md) |
+| TT2155B | Singlet alone fills A. | PROVED | DERIVED | [Proof](../03-research/phase-2155-terminal-tetrahedron/LAW.md) |
+| TT2155C | Four tetrahedral effects. | PROVED | DERIVED | [Proof](../03-research/phase-2155-terminal-tetrahedron/LAW.md) |
+| TT2155D | Coin cancels quadratic bias. | PROVED | DERIVED | [Proof](../03-research/phase-2155-terminal-tetrahedron/LAW.md) |
+| TT2155E | SO2154 bound survives. | PROVED | DERIVED | [Proof](../03-research/phase-2155-terminal-tetrahedron/LAW.md) |
+| TT2155F | Fourteen gates under switchable controls. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2155-terminal-tetrahedron/LAW.md) |
+| TT2155G | Half budget permits 1/280000 per primitive. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2155-terminal-tetrahedron/LAW.md) |
+| TT2155H | Physical feasibility open. | OPEN | DERIVED | [Proof](../03-research/phase-2155-terminal-tetrahedron/LAW.md) |

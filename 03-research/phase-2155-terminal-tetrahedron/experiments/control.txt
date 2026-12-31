@@ -1,0 +1,2 @@
+4 product rays and controlled Hadamard blocks verified
+280000 gates 80000 electron cap

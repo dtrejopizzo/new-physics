@@ -65146,3 +65146,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** No device calibration.
 - **Reopens if** Specialized readout.
 - **Where** [Proof](../03-research/phase-2154-shared-offset/LAW.md)
+
+### 2155-1 — Interface
+- **Target** Interface?
+- **Idea** Fix survivors. Allow adjacent gates.
+- **Outcome** CONDITIONAL. Four rails under SO2154 inputs.
+- **Why it stops** Storage assumed.
+- **Reopens if** Different controls.
+- **Where** [Proof](../03-research/phase-2155-terminal-tetrahedron/LAW.md)
+
+### 2155-2 — Sort
+- **Target** Sort?
+- **Idea** Decode Bell states. Route one word.
+- **Outcome** PROVED. Singlet alone fills A.
+- **Why it stops** Ideal gates.
+- **Reopens if** Leakage model.
+- **Where** [Proof](../03-research/phase-2155-terminal-tetrahedron/LAW.md)
+
+### 2155-3 — Effects
+- **Target** Effects?
+- **Idea** Mix triplets. Factor amplitudes.
+- **Outcome** PROVED. Four tetrahedral effects.
+- **Why it stops** Two survivors.
+- **Reopens if** Different readout.
+- **Where** [Proof](../03-research/phase-2155-terminal-tetrahedron/LAW.md)
+
+### 2155-4 — Bias
+- **Target** Bias?
+- **Idea** Test one orientation. Randomize parity.
+- **Outcome** PROVED. Coin cancels quadratic bias.
+- **Why it stops** Fair coin.
+- **Reopens if** Biased randomizer.
+- **Where** [Proof](../03-research/phase-2155-terminal-tetrahedron/LAW.md)
+
+### 2155-5 — Risk
+- **Target** Risk?
+- **Idea** Match moments. Transfer variation.
+- **Outcome** PROVED. SO2154 bound survives.
+- **Why it stops** Uniform loss.
+- **Reopens if** Unequal survival.
+- **Where** [Proof](../03-research/phase-2155-terminal-tetrahedron/LAW.md)
+
+### 2155-6 — Price
+- **Target** Price?
+- **Idea** Fuse frames. Count ramps.
+- **Outcome** CONDITIONAL. Fourteen gates under switchable controls.
+- **Why it stops** Unpriced overhead.
+- **Reopens if** Device timing.
+- **Where** [Proof](../03-research/phase-2155-terminal-tetrahedron/LAW.md)
+
+### 2155-7 — Tolerance
+- **Target** Tolerance?
+- **Idea** Split error. Telescope gates.
+- **Outcome** NUMERICAL. Half budget permits 1/280000 per primitive.
+- **Why it stops** Sufficient only.
+- **Reopens if** Measured errors.
+- **Where** [Proof](../03-research/phase-2155-terminal-tetrahedron/LAW.md)
+
+### 2155-8 — Device
+- **Target** Device?
+- **Idea** Test storage. Constrain pulses.
+- **Outcome** OPEN. Physical feasibility open.
+- **Why it stops** No calibration.
+- **Reopens if** Joint fault model.
+- **Where** [Proof](../03-research/phase-2155-terminal-tetrahedron/LAW.md)

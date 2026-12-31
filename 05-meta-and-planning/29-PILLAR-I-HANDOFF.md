@@ -294,3 +294,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2153](../03-research/phase-2153-phase-flag/LAW.md) A changed phase-flag channel certifies over 15 percent stressed risk savings at .98 capture with 40000 signals, conditional on ideal dephasing for the reference. Priority open.
 
 [2154](../03-research/phase-2154-shared-offset/LAW.md) Shared phase offsets up to .2 radians allow over ten percent finite savings at .98 capture under conditional variation and terminal charge checks. Priority open.
+
+[2155](../03-research/phase-2155-terminal-tetrahedron/LAW.md) Four rails and fourteen adjacent gates suffice for the same terminal risk bound under ideal synthesis and the stated fault budget. Priority open.

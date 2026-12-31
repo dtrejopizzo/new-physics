@@ -1,0 +1,2 @@
+# Priority screen
+2026-12-31. GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md title search for collective measurement, collective SIC, two-copy estimation and tetrahedral measurement surfaced “Experimental demonstration of a multi-particle collective measurement for optimal quantum state estimation”. Title only, no theorem imported. Read the design then the local derivation. Treat collective tetrahedral estimation as prior art. Fermionic circuit equivalence, other years, full texts, citations and patents remain unaudited.

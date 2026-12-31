@@ -4422,3 +4422,5 @@ c0f658ee262ca830c28c7868a970e15cd0467e6fb574ba884b4f72390b4a932c  03-research/ph
 041281858111a2382bd421b550482960f928d2655340436d053050103572a03f  03-research/phase-2153-phase-flag/experiments/control.txt
 ba93fa08f399297802586e6cfe4f6881767506f4f43b3924c903cbf2ee9eb0f2  03-research/phase-2154-shared-offset/checks/control.py
 7b90f9259e44f7e97ccfdcc67729e4bd182b218b22090b8d38cd696571b21439  03-research/phase-2154-shared-offset/experiments/control.txt
+e13745e61e6e98b725d67899f0917ab543861ea4298ff4d982aa24a52b2e779a  03-research/phase-2155-terminal-tetrahedron/checks/control.py
+77c15758e10c766b8e61fd487d4beb40cddca7dd7a7d75ed3852e9f44ac604b2  03-research/phase-2155-terminal-tetrahedron/experiments/control.txt
