@@ -64730,3 +64730,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Coefficient only.
 - **Reopens if** Explicit synthesis.
 - **Where** [Proof](../03-research/phase-2147-spectral-width/LAW.md)
+
+### 2148-1 — Model
+- **Target** Which cost?
+- **Idea** Fix the retained inputs. Price the added stage.
+- **Outcome** CONDITIONAL. Ideal capture and final pointers excluded.
+- **Why it stops** Interface.
+- **Reopens if** Full protocol.
+- **Where** [Proof](../03-research/phase-2148-priced-kick/LAW.md)
+
+### 2148-2 — Target
+- **Target** Target?
+- **Idea** Invert two-species Gram. Polarize four radial terms.
+- **Outcome** PROVED. Explicit quartic primitive.
+- **Why it stops** Two species.
+- **Reopens if** Full primitive.
+- **Where** [Proof](../03-research/phase-2148-priced-kick/LAW.md)
+
+### 2148-3 — Mesh
+- **Target** Mesh?
+- **Idea** Approximate by cosines. Average cubic errors.
+- **Outcome** PROVED. Quadratic fractional error bound.
+- **Why it stops** Fixed mesh.
+- **Reopens if** Tighter cost.
+- **Where** [Proof](../03-research/phase-2148-priced-kick/LAW.md)
+
+### 2148-4 — Synthesis
+- **Target** Local synthesis?
+- **Idea** Conjugate a rail flip. Compose symmetric sweeps.
+- **Outcome** PROVED. 576 rotations preserve coefficient.
+- **Why it stops** Asymptotic.
+- **Reopens if** Finite size.
+- **Where** [Proof](../03-research/phase-2148-priced-kick/LAW.md)
+
+### 2148-5 — Layout
+- **Target** Layout?
+- **Idea** Read charge. Sweep an ancillary rail.
+- **Outcome** PROVED. Linear gate and storage budgets.
+- **Why it stops** Serial architecture.
+- **Reopens if** Alternate routing.
+- **Where** [Proof](../03-research/phase-2148-priced-kick/LAW.md)
+
+### 2148-6 — Time
+- **Target** Time?
+- **Idea** Bound ramps. Telescope errors.
+- **Outcome** CONDITIONAL. Parametric slew and error prescription.
+- **Why it stops** Assumed controls.
+- **Reopens if** Device data.
+- **Where** [Proof](../03-research/phase-2148-priced-kick/LAW.md)
+
+### 2148-7 — Numbers
+- **Target** Fractions?
+- **Idea** Enclose mesh cost. Count primitives.
+- **Outcome** NUMERICAL. Over 97 percent retained for both designs.
+- **Why it stops** Coefficient only.
+- **Reopens if** Measured risk.
+- **Where** [Proof](../03-research/phase-2148-priced-kick/LAW.md)
+
+### 2148-8 — Next
+- **Target** Next?
+- **Idea** Test overhead reduction. Price finite errors.
+- **Outcome** OPEN. Realizable advantage open.
+- **Why it stops** No shot guarantee.
+- **Reopens if** Control bound.
+- **Where** [Proof](../03-research/phase-2148-priced-kick/LAW.md)

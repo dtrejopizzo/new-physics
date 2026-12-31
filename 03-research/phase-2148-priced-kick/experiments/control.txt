@@ -1,0 +1,3 @@
+90 fraction lower ppm 981575 Fourier budget upper 116614
+100 fraction lower ppm 979033 Fourier budget upper 130900
+layers 576 controlled passes 1152 rails 697202 gates 3332716178

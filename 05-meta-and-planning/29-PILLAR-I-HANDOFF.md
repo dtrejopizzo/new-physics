@@ -280,3 +280,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2146](../03-research/phase-2146-cubic-residual/LAW.md) A cubic metric solve characterizes the unrestricted eighth-order gain. Two species already exceed the single-triple supremum by a factor above 2.16. Priority open.
 
 [2147](../03-research/phase-2147-spectral-width/LAW.md) A score-weighted spectral integral evaluates the cubic inverse. Two species are sharp exactly at constant absolute frequency. Priority open.
+
+[2148](../03-research/phase-2148-priced-kick/LAW.md) A 48-harmonic rotation keeps over 97 percent of the weak coefficient with a serial linear-size circuit under ideal charge controls. Priority open.

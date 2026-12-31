@@ -10179,3 +10179,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | SW2147E | Identical moments allow distinct cubic gains. | PROVED | DERIVED | [Proof](../03-research/phase-2147-spectral-width/LAW.md) |
 | SW2147F | Two species retain over 98 percent of both coefficients. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2147-spectral-width/LAW.md) |
 | SW2147G | Finite control budget open. | OPEN | DERIVED | [Proof](../03-research/phase-2147-spectral-width/LAW.md) |
+| PK2148A | Ideal capture and final pointers excluded. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2148-priced-kick/LAW.md) |
+| PK2148B | Explicit quartic primitive. | PROVED | DERIVED | [Proof](../03-research/phase-2148-priced-kick/LAW.md) |
+| PK2148C | Quadratic fractional error bound. | PROVED | DERIVED | [Proof](../03-research/phase-2148-priced-kick/LAW.md) |
+| PK2148D | 576 rotations preserve coefficient. | PROVED | DERIVED | [Proof](../03-research/phase-2148-priced-kick/LAW.md) |
+| PK2148E | Linear gate and storage budgets. | PROVED | DERIVED | [Proof](../03-research/phase-2148-priced-kick/LAW.md) |
+| PK2148F | Parametric slew and error prescription. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2148-priced-kick/LAW.md) |
+| PK2148G | Over 97 percent retained for both designs. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2148-priced-kick/LAW.md) |
+| PK2148H | Realizable advantage open. | OPEN | DERIVED | [Proof](../03-research/phase-2148-priced-kick/LAW.md) |
