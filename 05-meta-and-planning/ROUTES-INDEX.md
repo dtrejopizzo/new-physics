@@ -64226,3 +64226,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Known bath only.
 - **Reopens if** Nuisance chart.
 - **Where** [Proof](../03-research/phase-2139-commuting-symbols/LAW.md)
+
+### 2140-1 — Model
+- **Target** Which scaling?
+- **Idea** Use intermediate radii. Scale split separately.
+- **Outcome** CONDITIONAL. Known nominal sequence with unknown local offsets.
+- **Why it stops** Interior.
+- **Reopens if** Boundary.
+- **Where** [Proof](../03-research/phase-2140-split-price/LAW.md)
+
+### 2140-2 — Split
+- **Target** Confounding?
+- **Idea** Average rotated tangents. Project split score.
+- **Outcome** PROVED. Only radial information drops.
+- **Why it stops** Local shell.
+- **Reopens if** Different design.
+- **Where** [Proof](../03-research/phase-2140-split-price/LAW.md)
+
+### 2140-3 — Converse
+- **Target** Biased rules?
+- **Idea** Integrate against box priors. Bound information.
+- **Outcome** PROVED. All-record lower bound is trace inverse effective information.
+- **Why it stops** Iterated limits.
+- **Reopens if** Finite box.
+- **Where** [Proof](../03-research/phase-2140-split-price/LAW.md)
+
+### 2140-4 — Scores
+- **Target** Efficient scores?
+- **Idea** Remove split. Average mixed forms.
+- **Outcome** PROVED. Mean commutators vanish.
+- **Why it stops** Balanced.
+- **Reopens if** Different loaders.
+- **Where** [Proof](../03-research/phase-2140-split-price/LAW.md)
+
+### 2140-5 — Attainment
+- **Target** Attainment?
+- **Idea** Couple weak pointers. Bound rotation errors.
+- **Outcome** PROVED. One joint record matches the limit.
+- **Why it stops** Ideal control.
+- **Reopens if** Resource bounds.
+- **Where** [Proof](../03-research/phase-2140-split-price/LAW.md)
+
+### 2140-6 — Oracle
+- **Target** Oracle comparison?
+- **Idea** Compare Schur complements. Undo scaling.
+- **Outcome** PROVED. Oracle information gap is extensive.
+- **Why it stops** Fixed interior bath.
+- **Reopens if** External pilot.
+- **Where** [Proof](../03-research/phase-2140-split-price/LAW.md)
+
+### 2140-7 — Numbers
+- **Target** Constants?
+- **Idea** Solve Gram forms. Round outwards.
+- **Outcome** NUMERICAL. Risk rises by 3.6868–3.6869 percent and 2.5029–2.5030 percent.
+- **Why it stops** Specified bath.
+- **Reopens if** Other baths.
+- **Where** [Proof](../03-research/phase-2140-split-price/LAW.md)
+
+### 2140-8 — Adaptation
+- **Target** Adaptation?
+- **Idea** Separate shell and center. Consider pilots.
+- **Outcome** OPEN. Unknown nominal sequence open.
+- **Why it stops** Local construction.
+- **Reopens if** Pilot design.
+- **Where** [Proof](../03-research/phase-2140-split-price/LAW.md)

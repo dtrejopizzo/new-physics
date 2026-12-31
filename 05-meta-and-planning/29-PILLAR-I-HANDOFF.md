@@ -264,3 +264,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2138](../03-research/phase-2138-orbit-readout/LAW.md) A signal-independent joint readout matches the transverse Fisher deficit order 1+n t² and keeps central pair loss bounded. Priority open.
 
 [2139](../03-research/phase-2139-commuting-symbols/LAW.md) One collective record matches total three-score Fisher loss order 1+n t² and realizes local leading risk 3/(na) at shrinking radius with known bath. Priority open.
+
+[2140](../03-research/phase-2140-split-price/LAW.md) An unresolved bath split raises sharp local minimax risk through the radial direction on intermediate shrinking shells. Priority open.

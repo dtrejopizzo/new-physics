@@ -1,0 +1,16 @@
+capture 9/10
+a millionths 207212 207213
+c millionths 51094 51095
+d millionths 126506 126507
+radial millionths 186576 186577
+known millionths 14477870 14477871
+unknown millionths 15011642 15011643
+relative excess millionths 36868 36869
+capture 1
+a millionths 238118 238119
+c millionths 49960 49961
+d millionths 150082 150083
+radial millionths 221487 221488
+known millionths 12598761 12598762
+unknown millionths 12914105 12914106
+relative excess millionths 25029 25030

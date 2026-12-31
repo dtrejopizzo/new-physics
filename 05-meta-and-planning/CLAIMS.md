@@ -10116,3 +10116,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | CS2139F | Total order matches and local risk has leading coefficient 3/a. | PROVED | DERIVED | [Proof](../03-research/phase-2139-commuting-symbols/LAW.md) |
 | CS2139G | Dual diagonal exceeds .16 in magnitude. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2139-commuting-symbols/LAW.md) |
 | CS2139H | Unknown bath open. | OPEN | DERIVED | [Proof](../03-research/phase-2139-commuting-symbols/LAW.md) |
+| SP2140A | Known nominal sequence with unknown local offsets. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2140-split-price/LAW.md) |
+| SP2140B | Only radial information drops. | PROVED | DERIVED | [Proof](../03-research/phase-2140-split-price/LAW.md) |
+| SP2140C | All-record lower bound is trace inverse effective information. | PROVED | DERIVED | [Proof](../03-research/phase-2140-split-price/LAW.md) |
+| SP2140D | Mean commutators vanish. | PROVED | DERIVED | [Proof](../03-research/phase-2140-split-price/LAW.md) |
+| SP2140E | One joint record matches the limit. | PROVED | DERIVED | [Proof](../03-research/phase-2140-split-price/LAW.md) |
+| SP2140F | Oracle information gap is extensive. | PROVED | DERIVED | [Proof](../03-research/phase-2140-split-price/LAW.md) |
+| SP2140G | Risk rises by 3.6868–3.6869 percent and 2.5029–2.5030 percent. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2140-split-price/LAW.md) |
+| SP2140H | Unknown nominal sequence open. | OPEN | DERIVED | [Proof](../03-research/phase-2140-split-price/LAW.md) |

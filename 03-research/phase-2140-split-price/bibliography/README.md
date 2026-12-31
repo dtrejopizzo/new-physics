@@ -1,0 +1,2 @@
+# Search
+2026-12-31 GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md title scan for nuisance, singular quantum estimation and quantum Fisher information matrix. Leads include Hybrid Cramér-Rao bound for Quantum Bayes-Point Estimation with Nuisance Parameters and Quantum Fisher information matrix via its classical counterpart from random measurements. No external results used. Dedicated priority including singular experiments remains open.
