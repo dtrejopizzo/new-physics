@@ -1,0 +1,6 @@
+weights -7 18 -10 35
+2/5 J,9/J millionths 131715 68328990 center lower, shrink upper, direct upper 26139 23705 26361
+9/10 J,9/J millionths 337543 26663195 center lower, shrink upper, direct upper 16328 15682 16411
+response defect exceeds millionths 2974
+1 J,9/J millionths 384759 23391216 center lower, shrink upper, direct upper 15294 14759 15361
+response defect exceeds millionths 2751

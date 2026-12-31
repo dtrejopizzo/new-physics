@@ -9951,3 +9951,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | CH2118F | Matching lower rate and .0049 response obstruction at weak signal. | PROVED | DERIVED | [Proof](../03-research/phase-2118-charge-harmonic/LAW.md) |
 | CH2118G | Finite pilot-free incident separation remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2118-charge-harmonic/LAW.md) |
 | CH2118H | Both response gaps exceed .017 and central chi coefficients are below .118. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2118-charge-harmonic/LAW.md) |
+| BT2119A | Pilot-free unit first-order response forces the sharp longitudinal risk constant even for collective receivers. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2119-blind-tangent/LAW.md) |
+| BT2119B | The derivative splits into constant, g and reciprocal g terms. | PROVED | DERIVED | [Proof](../03-research/phase-2119-blind-tangent/LAW.md) |
+| BT2119C | The collective lower constant is 9/J*. | PROVED | DERIVED | [Proof](../03-research/phase-2119-blind-tangent/LAW.md) |
+| BT2119D | The ratio estimator attains the regular constant. | PROVED | DERIVED | [Proof](../03-research/phase-2119-blind-tangent/LAW.md) |
+| BT2119E | A finite response defect is necessary to reach the tested thresholds. | PROVED | DERIVED | [Proof](../03-research/phase-2119-blind-tangent/LAW.md) |
+| BT2119F | A pilot-free finite risk guarantee survives unknown bath coherence. | PROVED | DERIVED | [Proof](../03-research/phase-2119-blind-tangent/LAW.md) |
+| BT2119G | Biased RMS ceilings .015682 and .014759 hold at .9 and 1. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2119-blind-tangent/LAW.md) |
+| BT2119H | Unrestricted pilot-free advantage remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2119-blind-tangent/LAW.md) |

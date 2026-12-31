@@ -62906,3 +62906,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Specified filters.
 - **Reopens if** Independent review.
 - **Where** [Proof](../03-research/phase-2118-charge-harmonic/LAW.md)
+
+### 2119-1 — Risk
+- **Target** Regular risk?
+- **Idea** Compare central derivatives. Match the longitudinal receiver.
+- **Outcome** CONDITIONAL. Pilot-free unit first-order response forces the sharp longitudinal risk constant even for collective receivers.
+- **Why it stops** Trace response tends to one.
+- **Reopens if** Biased responses.
+- **Where** [Proof](../03-research/phase-2119-blind-tangent/LAW.md)
+
+### 2119-2 — Tangent
+- **Target** Transverse tangent?
+- **Idea** Fix a product fiber. Differentiate one attachment.
+- **Outcome** PROVED. The derivative splits into constant, g and reciprocal g terms.
+- **Why it stops** Unknown inputs only.
+- **Reopens if** Coherent probes.
+- **Where** [Proof](../03-research/phase-2119-blind-tangent/LAW.md)
+
+### 2119-3 — Converse
+- **Target** Converse?
+- **Idea** Interpolate three baths. Apply information contraction.
+- **Outcome** PROVED. The collective lower constant is 9/J*.
+- **Why it stops** Regular class.
+- **Reopens if** No regularity.
+- **Where** [Proof](../03-research/phase-2119-blind-tangent/LAW.md)
+
+### 2119-4 — Attainment
+- **Target** Attainment?
+- **Idea** Use simultaneous scores. Control projected derivatives.
+- **Outcome** PROVED. The ratio estimator attains the regular constant.
+- **Why it stops** Asymptotic.
+- **Reopens if** Finite risk.
+- **Where** [Proof](../03-research/phase-2119-blind-tangent/LAW.md)
+
+### 2119-5 — Penalty
+- **Target** Penalty?
+- **Idea** Fix a fiber. Bound weight variation.
+- **Outcome** PROVED. A finite response defect is necessary to reach the tested thresholds.
+- **Why it stops** Normalized trace.
+- **Reopens if** Other tolerances.
+- **Where** [Proof](../03-research/phase-2119-blind-tangent/LAW.md)
+
+### 2119-6 — Construction
+- **Target** Construction?
+- **Idea** Balance directions. Shrink a fixed score.
+- **Outcome** PROVED. A pilot-free finite risk guarantee survives unknown bath coherence.
+- **Why it stops** Upper bound only.
+- **Reopens if** Optimized bias.
+- **Where** [Proof](../03-research/phase-2119-blind-tangent/LAW.md)
+
+### 2119-7 — Receipts
+- **Target** Receipts?
+- **Idea** Check vertex information. Round risks outward.
+- **Outcome** NUMERICAL. Biased RMS ceilings .015682 and .014759 hold at .9 and 1.
+- **Why it stops** Local ball.
+- **Reopens if** Other filters.
+- **Where** [Proof](../03-research/phase-2119-blind-tangent/LAW.md)
+
+### 2119-8 — Unrestricted
+- **Target** Unrestricted gain?
+- **Idea** Separate regularity. Seek a finite comparison.
+- **Outcome** OPEN. Unrestricted pilot-free advantage remains open.
+- **Why it stops** No biased converse.
+- **Reopens if** Multi-state test.
+- **Where** [Proof](../03-research/phase-2119-blind-tangent/LAW.md)
