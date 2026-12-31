@@ -1,0 +1,2 @@
+# Screen
+2026-12-31. Read before proof. Local context and project screened for intrinsic phase risk and sine quadrature. GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md first four phase estimation or Bayesian estimation title matches included Optical phase estimation via homodyne measurement in the presence of saturation effect of photodetectors and Heisenberg-limited calibration of entangling gates with robust phase estimation. Title screen only, no theorem imported. Independent priority audit pending.

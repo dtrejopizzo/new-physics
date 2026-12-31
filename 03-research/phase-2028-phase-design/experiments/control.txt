@@ -1,0 +1,5 @@
+half-contrast lower approximation in millionths 9524
+ref and additional cosine times 1e6 126237 34825
+endpoint excesses per unit gain in thousandths (259,261), (169,171)
+optimized endpoint direct <0.93 times fixed coherent
+261 exact identities checked

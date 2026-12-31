@@ -1,0 +1,9 @@
+0 0 lower millionths 1079
+0 1 lower millionths 1017
+0 2 lower millionths 1112
+1 0 lower millionths 8715
+1 1 lower millionths 8734
+1 2 lower millionths 8912
+2 0 lower millionths 15801
+2 1 lower millionths 15900
+2 2 lower millionths 16158

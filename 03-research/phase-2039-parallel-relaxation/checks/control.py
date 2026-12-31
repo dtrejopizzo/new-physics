@@ -1,0 +1,182 @@
+from fractions import Fraction as F
+from math import factorial as fac, comb
+pi=F(3141592653589793,10**15)
+def atan(q,n):
+    return sum(F((-1)**j,(2*j+1)*q**(2*j+1)) for j in range(n))
+assert pi<16*atan(5,16)-4*atan(239,5)<16*atan(5,15)-4*atan(239,6)<pi+F(1,10**15)
+# K=integral e(t)cos(xt)dt, keeping 12 terms of each factor.
+def mom(j):
+    return F(2,j+1) if j%2==0 else F(0)
+K=[(-1)**i*sum((-1)**j*(pi/2)**(2*j)*mom(2*i+2*j)/fac(2*j) for j in range(12))/fac(2*i) for i in range(12)]
+err=2*(F(1,2*10**15)+F(8,5)**24/fac(24)+F(2,fac(24)))
+assert err<F(1,10**13)
+def absolute_moment(n):
+    return sum(2*c*(F(1,2*i+n+1)-F(1,2*i+n+3)) for i,c in enumerate(K))
+def cosine(j):
+    return sum(F((-1)**i,fac(2*i))*absolute_moment(2*i+j) for i in range(12))
+a,b=absolute_moment(0),absolute_moment(2)
+c,d=cosine(0),cosine(2)
+det=7*(b*c-a*d)
+pref=F(72,100)*F(15,32)/(2*pi)
+print('half-contrast lower approximation in millionths',pref*det*F(173205,100000)*10**6//4)
+B=7*b-a
+D=7*d-c
+p0=F(8,10)*F(67,1000)+pref*(a*a+c*c+F(3,4)*(B*B+D*D))/4
+extra=pref*F(173206,100000)*(a*B+c*D)/4
+print('ref and additional cosine times 1e6',p0*10**6//1,extra*10**6//1)
+assert all(abs(x)<3 for x in (a,b,c,d))
+assert B*a+D*c>0 and 0<det<2
+l,h=F(173205,100000),F(173206,100000)
+assert l*l<3<h*h
+pad=F(1,10**8)
+A=2*(p0-F(8,10)*F(67,1000))
+# Work in scaled integers after constructing response polynomials.
+import math
+Q=10**10
+def rounded(x):return F(round(x*Q),Q)
+r=F(8660254038,Q)
+assert (r-1/F(Q))**2<F(3,4)<(r+1/F(Q))**2
+u=[rounded((-1)**i*absolute_moment(2*i)/fac(2*i)) if not j else 0 for i in range(9) for j in range(2)][:-1]
+v=[rounded(r*(7*(-1)**(i//2)*absolute_moment(i+2)/fac(i)-x)) if not i%2 else 0 for i,x in enumerate(u)]
+def flip(x):
+    return [(-1)**i*sum(comb(j,i)*x[j] for j in range(i,len(x))) for i in range(len(x))]
+assert F(324068,10**6)<(2*extra*l/h-pad)/(A+pad+2*extra*l/h-pad)
+assert (2*extra+pad)/(A-pad+2*extra+pad)<F(324072,10**6)
+u=u[::2];v=v[::2]
+for z in (u,v):
+    assert sum(map(abs,z))<5 and sum(i*abs(x) for i,x in enumerate(z))<5
+def response(z,axis):
+    return {(i,0) if not axis else (0,i):a for i,a in enumerate(flip(z) if axis else z)}
+U=[response(u,i) for i in range(2)]
+W=[response(v,i) for i in range(2)]
+def combine(a,b,scale=1):
+    return {k:a.get(k,0)+scale*b.get(k,0) for k in a.keys()|b.keys()}
+def prod(a,b):
+    c={}
+    for (i,j),x in a.items():
+        for (l,m),y in b.items():
+            k=i+l,j+m
+            c[k]=c.get(k,0)+x*y
+    return c
+polys=[]
+for i,j in [(0,0),(1,1),(0,1)]:
+    X=prod(combine(U[i],W[i]),combine(U[j],W[j]))
+    Y=combine(prod(U[i],W[j]),prod(W[i],U[j]))
+    polys.extend([X,combine({k:F(324070,10**6)*x for k,x in X.items()},Y,-1)])
+polys.append(combine(prod(W[0],U[1]),prod(U[0],W[1]),-1))
+def control(z,i,j):
+    return F(9,10)*pref*sum(x*F(comb(i,a)*comb(j,b),comb(16,a+b)*comb(a+b,a)) for (a,b),x in z.items() if a<=i and b<=j)
+coeff=[[control(z,0,0) for z in polys]]
+from math import isqrt
+class I:
+    __slots__=('a','b')
+    def __init__(s,a,b=None):s.a=a;s.b=a if b is None else b
+    def __add__(s,o):return I(s.a+o.a,s.b+o.b)
+    def __neg__(s):return I(-s.b,-s.a)
+    def __sub__(s,o):return I(s.a-o.b,s.b-o.a)
+    def __mul__(s,o):
+        a,b,c,d=s.a*o.a,s.a*o.b,s.b*o.a,s.b*o.b
+        return I(min(a,b,c,d)//Q,-(-max(a,b,c,d)//Q))
+    def __truediv__(s,o):
+        assert o.a>0
+        return s*I(Q*Q//o.b,-(-Q*Q//o.a))
+    def sq(s):
+        return I((0 if s.a<=0<=s.b else min(s.a*s.a,s.b*s.b))//Q,-(-max(s.a*s.a,s.b*s.b)//Q))
+    def root(s):
+        assert s.a>=0
+        return I(isqrt(Q*s.a),isqrt(Q*s.b)+1)
+def box(pair):
+    return I(math.floor(pair[0]*Q)-50000,math.ceil(pair[1]*Q)+50000)
+ep=[[box((z,z)) for z in coeff[0]]]
+
+one=I(Q)
+k=I(3240680000,3240720000)
+def phase(t):
+    u=t.sq()
+    sin=t*(one-u/I(6*Q)*(one-u/I(20*Q)*(one-u/I(42*Q)*(one-u/I(72*Q)*I(Q-Q//100,Q)))))
+    a=u/I(2*Q)*(one-u/I(12*Q)*(one-u/I(30*Q)*(one-u/I(56*Q)*I(Q-Q//100,Q))))
+    l=one-k*a
+    return a/l,sin/l.sq(),sin/l,(one-(one-k)*a)/l.sq()
+def rows(data,phase):
+    a,b,c,d=phase
+    return [(x+y*a,y*b,z+w*a,w*b,e+f*a,f*b,g*c,g*d) for x,y,z,w,e,f,g in data]
+def cap(row,s,t):
+    a,b,c,d,e,f,g,h=row
+    x=(a*s+b*t).b;y=(c*s+d*t).b
+    real=e*s+f*t
+    norm=real.sq()+(g*s+h*t).sq()
+    z=norm.root().b
+    if z<=max(x,y):M=max(0,x,y)
+    else:M=max(0,-((x*y-z*z)//(2*z-x-y)))
+    if real.b<=0 or 100*real.b**2<=81*Q*norm.a:return M
+    return -(-M*1017**2//10**6)
+def polygon(data,end):
+    l=0 if end else -max(cap(row,-one,I(0)) for row in data)
+    r=max(cap(row,one,I(0)) for row in data)
+    slopes=[-500,-300,-200,-150,-120,-100,-85,-75,-65,-55,-50,-45,-40,-35,-30,-25,-20,-15,-10,-5,0,5,10,15,20,25,30,35,40,45,50,55,60,65,70,75,80,90,100,120,150,200,300,500]
+    hull=[]
+    for i in slopes:
+        s=I(i*Q//1000)
+        y=1000*max(cap(row,s,t) for row in data for t in (one,-one))
+        if i>0:r=min(r,F(y,i))
+        while hull:
+            j,z,w=hull[-1]
+            a=F(y-z,i-j)
+            if a>w:break
+            hull.pop()
+        hull.append((i,y,a if hull else F(l)))
+    pts=[]
+    for i,y,a in hull:
+        if a>=r:break
+        pts.append((a,F(y-i*a,1000)))
+        last=i,y
+    pts.append((F(r),F(last[1]-last[0]*r,1000)))
+    assert all(y>=0 for x,y in pts)
+    return [(int(x//1),int(math.ceil(y))+1) for x,y in pts]+[(int(math.ceil(x)),int(math.ceil(y))+1) for x,y in pts if x.denominator!=1]
+def score(a,d,b,e):
+    k=Q*54//1000;j=Q-k
+    u=a+b
+    h=k*j-k*u
+    assert min(h+a*Q,h+b*Q,k+u,j-u)>0
+    v=d+e
+    return (j*v*v//(j-u)+k*v*v//(k+u)+(Q*d-k*v)**2//(h+Q*a)+(Q*e-k*v)**2//(h+Q*b)+4)
+def check(i):
+    t=I(i*Q//100,(i+1)*Q//100)
+    ph=phase(t)
+    e=polygon(rows(ep,ph),True)
+    return max(score(a,d,b,s*f) for a,d in e for b,f in e for s in (-1,1))
+def mass(i):
+    a=F(i,80);b=F(i+1,80)
+    return b-a+sum((-1)**j*(pi if j%2 else pi+F(1,10**15))**(2*j)*(b**(2*j+1)-a**(2*j+1))/fac(2*j+1) for j in range(11))
+J=sum(F(check(i),Q**2)*mass(i) for i in range(80))
+floor=1/(100000*J+F(987,100)/F(4,5)**2)
+print('prior average upper billionths',1+J*10**9//1,'risk lower millionths',floor*10**6//1)
+print('slab bounds in millionths',*[check(i)//10**14+1 for i in range(0,80,10)])
+assert floor>F(6254,10**6)
+# Slope -0.022 at reflection
+a,_,c,_,e,_,_,g=rows(ep,phase(I(0)))[0]
+s=I(22*Q//1000)
+x=-(s*a);y=-(s*c);z=((s*e).sq()+g.sq()).root()
+alpha=(z-y)/(z+z-x-y)
+beta=one-alpha
+cosine=-(s*e/z)
+assert -Q//4<cosine.a<=cosine.b<-23*Q//100
+T=alpha.sq()*a+beta.sq()*c+I(2*Q)*alpha*beta*e*cosine
+D=I(2*Q)*alpha*beta*g.sq()/z
+assert T.a>72*Q//1000 and T.b<74*Q//1000 and D.a>83*Q//10000
+b=F(54,1000)
+p=b+F(148,1000)
+info=(2*F(83,10000))**2*((1-b)/(1-p+F(4,1000))+b/p+(1-2*b)**2/(p+b-2*p*b))
+assert info>F(133,100000)
+print('duplicated support lower millionths',info*10**6//1)
+# Bounds for common row coordinates
+assert F(1,10)-F(5,144)<F(66,1000)
+assert 2*F(66,1000)+F(66,1000)**2/4<2*F(1,10)*F(3,4)
+m=F(8,100)**2
+n=F(96,100)**2
+assert min(m*(1-m),n*(1-n))*F(8,5)>F(1,100)
+assert F(23,100)*(1-F(5,4)*m)*n-(1-n)-F(6,5)*m>F(12,100)
+assert n**2-2*F(1,4)*(1-n)>F(12,100)
+assert (1-F(5,4)*m)**2-2*F(1,4)*F(6,5)*m>F(12,100)
+q=F(2,1000)
+assert max(2-F(1,100)+2*q,2-2*q*F(12,100))/(1-q*q)<F(19996,10000)

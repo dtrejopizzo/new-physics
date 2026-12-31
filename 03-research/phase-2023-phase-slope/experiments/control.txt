@@ -1,0 +1,5 @@
+gain floor units 1e-6 83972
+false alarm exponent lower 18/5
+reference miss exponent lower 114921/25000
+unknown error exponent lower 4068289/625000
+nominal half-contrast strictly between 0.0839 and 0.0841

@@ -1,0 +1,2 @@
+# Search record
+2026-12-31. Local routes, prior phases and context searched for Dirichlet tomography, bandwidth tomography and bandwidth polarization. [2017](../../phase-2017-calibrated-rate/LAW.md) is the direct predecessor. GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md title search for bandwidth, temporal mode tomography and constrained tomography surfaced Quantum communication over bandwidth-and-time-limited channels. Metadata lead only, no external theorem invoked. Inverse problems, measurement design and citation chains remain unscreened. Priority OPEN.

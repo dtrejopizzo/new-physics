@@ -1,0 +1,3 @@
+# Prior decision rule
+## Record check
+[Search](bibliography/), routes 2042-5 to 7. First try to defeat the previous example with a fixed unitary. Then test different local shape directions using real determinant-one block changes and asymmetric fixed clocks. Permit any randomized passive design with seven active delays per shot and a separate CPTP channel per design. Require one channel family for the stationary nuisance box. Test thermal sector preservation, constant-output channels, rank collapse, coherent feedback of a classical setting label, exact compact-band realization and closure of mixtures. Distinguish one-copy simulation from Fisher, asymptotic recovery or a hardware-scale advantage.

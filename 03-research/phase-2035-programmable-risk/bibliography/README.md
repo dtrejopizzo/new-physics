@@ -1,0 +1,2 @@
+# Search
+2026-12-31. Project including context screened for programmable angles and adaptive combiners. GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md title search for adaptive interferometry, minimax estimation and optimal interferometry returned Bayesian Frequency Metrology with Optimal Ramsey Interferometry in Optical Atomic Clocks. Metadata only. No priority claim. Read before proof.

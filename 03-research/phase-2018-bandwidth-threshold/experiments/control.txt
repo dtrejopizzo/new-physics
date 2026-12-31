@@ -1,0 +1,3 @@
+TV squared upper 25/686 risk squared lower 1344/15625
+polarization exact
+weighted Gram lower bound m=1..16

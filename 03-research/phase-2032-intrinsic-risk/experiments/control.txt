@@ -1,0 +1,7 @@
+half-contrast lower approximation in millionths 9524
+ref and additional cosine times 1e6 126237 34825
+[1452741, 696504, 696508, 190489, 190490]
+lower millionths 6894
+moments [1000000001, 1, 7500001, 5251, 168754, 394, 6329] 19200
+leading millionths 6577
+risk upper millionths 6790

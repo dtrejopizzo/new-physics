@@ -1,0 +1,3 @@
+# Before bounding the threshold
+## Record check
+[Search](bibliography/). Reopen 2032-6 under imperfect storage. Compare always-stored two modes after identical vacuum attenuation with always-direct totals in the same stationary experiment, including arbitrary randomized sign and off schedules. Freeze the transmissivity for each decision problem. Test strict monotonicity via thinning and strict improvement of a Bayes decision. Check for least favorable priors hiding all information. Certify the high end by the stored ratio estimator and the low end by a stored converse versus paid direct off trials. Do not assert uniqueness for a hybrid bypass.

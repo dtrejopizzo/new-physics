@@ -1,0 +1,3 @@
+contacts 8 response scale 21/20 wait 3/4
+extreme masses 565/23 585/23 relative split 2/115
+determinant squared ratio 13221/13225

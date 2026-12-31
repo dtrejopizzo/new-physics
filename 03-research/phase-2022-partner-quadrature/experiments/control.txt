@@ -1,0 +1,9 @@
+central floor in 1e-8 units 12678045
+central floor in 1e-8 units -8513588
+central floor in 1e-8 units -1927930
+central floor in 1e-8 units -2891579
+ideal signed contrast in (0.0106,0.011), reference mean <0.013
+exponent lower 1936/625
+exponent lower 27272544/5523875
+exponent lower 262113408/62931875
+derivative and combined miss margins passed

@@ -1,0 +1,7 @@
+2 moments zero, pilot rms squared 24/5 floor log2 factorial factor 15
+4 moments zero, pilot rms squared 384/23 floor log2 factorial factor 23
+8 moments zero, pilot rms squared 6144/95 floor log2 factorial factor 32
+16 moments zero, pilot rms squared 98304/383 floor log2 factorial factor 33
+32 moments zero, pilot rms squared 1572864/1535 floor log2 factorial factor 3
+64 moments zero, pilot rms squared 25165824/6143 floor log2 factorial factor -121
+fixed pilot rms squared 5/2, endpoint eigenvalues checked k=3..128

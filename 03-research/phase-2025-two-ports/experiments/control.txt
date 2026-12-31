@@ -1,0 +1,8 @@
+signed-law controls 2197
+direct probability controls 729
+synchronous upper 12/625 partner bounds 1908/78125 396/15625 staggered lower 22477/625000
+exponent lower 6098 /1000
+exponent lower 25992 /1000
+exponent lower 5248 /1000
+exponent lower 48672 /1000
+exponent lower 5164 /1000

@@ -1,0 +1,2 @@
+# Screen
+2026-12-31. Read before proof. Local context and project screened for asymmetric attenuation, late-only records and one-sided thinning. GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md title filter for fermion loss, asymmetric loss and quantum Bayesian estimation returned Neural Network Assisted Fermionic Compression Encoding: A Lossy-QSCI Framework for Resource-Efficient Ground-State Simulations. Metadata only. No priority clearance. Proof uses elementary finite matrix arguments.

@@ -1,0 +1,4 @@
+# Prior work screen
+2026-12-31. Read after design. Local route and context search for calibrated Sobolev inversion, prolate minimax and aperture loglog found [601](../../phase-601-moment-minimax/FINAL-MEMO.md) and its [sources](../../phase-601-moment-minimax/bibliography/). Direct aperture rates and moment cancellation are antecedents. GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2017.md matched 1709.10073 and superresolution topics. The math-ph 2020 title scan for Fourier synthesis gave no exact match. These are index checks only. No external theorem used or source text relied upon. Nonlinear inverse problems, approximate calibration, full texts and citation chains remain unaudited. Priority OPEN.
+
+Fixed pilot extension, same date. No title hit for Christoffel or Legendre polynomials in GS listados/physics/math-ph/math-ph-2024.md and no local endpoint Christoffel pilot match. Limited terminology only. No priority inference.

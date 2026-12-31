@@ -1,0 +1,4 @@
+7 determinant -177547776000 weights 81/674 40/337 58/337 60/337 58/337 40/337 81/674
+8 determinant -1335398400000 weights 5/138 86/575 74/575 64/345 64/345 74/575 86/575 5/138
+endpoint support 7 early mass 565/23
+endpoint support 7 early mass 585/23

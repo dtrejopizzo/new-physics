@@ -1,0 +1,3 @@
+# Target and scope
+## Record check
+[Screen](bibliography/). Routes 2027-3 to 8 and 2030-7. Exploratory algebra suggested a constant mean path. Freeze the estimand U=gS sin θ, half the excess occupation difference delivered to the receiver, on the full CC2027 box and phase range. This is a component of reconstruction, not intrinsic phase. Compare balanced labeled sample contrast with all adaptive sign and off schedules for unlabeled totals at the same apparatus. Use a cosine-squared prior along a constant V path so even perfect baseline knowledge cannot exploit the cosine variation. Require strict separation with rational bounds. Check whether a small shrinkage or a sharper prior average is needed. Allow biased estimators.

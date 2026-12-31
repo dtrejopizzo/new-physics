@@ -1,0 +1,5 @@
+half-contrast lower approximation in millionths 9524
+ref and additional cosine times 1e6 126237 34825
+bright increments A,C,S in thousandths (145,146), (69,70), (19,19.3)
+zero-phase ratio lower 598/535
+comparison margin above 4545 millionths, exponent above 4744 thousandths

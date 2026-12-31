@@ -1,0 +1,3 @@
+half-contrast lower approximation in millionths 9524
+ref and additional cosine times 1e6 126237 34825
+minimum envelope slack in millionths, residual and synchronous 18 211

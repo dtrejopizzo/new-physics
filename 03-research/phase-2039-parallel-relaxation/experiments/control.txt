@@ -1,0 +1,5 @@
+half-contrast lower approximation in millionths 9524
+ref and additional cosine times 1e6 126237 34825
+prior average upper billionths 1444728 risk lower millionths 6254
+slab bounds in millionths 1361 1376 1407 1454 1520 1608 1721 1866
+duplicated support lower millionths 1334

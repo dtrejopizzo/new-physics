@@ -1,0 +1,1 @@
+radius 1/100000000000000000000000 loss ceiling in trillionths 61

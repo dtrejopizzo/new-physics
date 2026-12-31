@@ -1,0 +1,5 @@
+spectral margin above target 200039/49914225
+spectral margin above target 13948441/4891594050
+TV squared upper 30108672/539196875
+real contraction identities passed
+100 exterior modes per rail sufficient at stress cap

@@ -1,0 +1,2 @@
+spectral floor 1/50 TV squared below 60217344/539196875 risk above 6/25
+spectral floor 11/100 TV squared below 10948608/539196875 risk above 31/100

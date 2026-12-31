@@ -1,0 +1,6 @@
+swap 0 upper millionths 197101
+swap 1/100 upper millionths 200084
+swap 1/50 upper millionths 203139
+swap 3/100 upper millionths 206268
+direct lower millionths 200601
+unknown swap upper millionths 200027

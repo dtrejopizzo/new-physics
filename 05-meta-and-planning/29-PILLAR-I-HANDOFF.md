@@ -18,3 +18,57 @@ Rechecked the two vulnerable steps in HS1831. In B the Schwarz sandwich must app
 Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for independent review. In particular compare HS1831B with sufficient subalgebras and compression results, including cited and citing sources. GS token renewal failed. Move active development to II and III. Require one common background law, anomalous pairing, an explicit aperture and identifiable classes without a binary promise. IV follows calibrated rates and bandwidth accounting.
 
 [2016](../03-research/phase-2016-paired-fibres/LAW.md) Calibrated paired rail counts identify the packet ray when both active pieces overlap in signal mass. Unbounded delays forbid uniform finite-shot recovery on the full band sphere. Priority open.
+
+[2017](../03-research/phase-2017-calibrated-rate/LAW.md) For Lipschitz paired masks and fixed overlap and efficiency floors, minimax ray error has order log log N over log N including calibration. One fixed finite-rms pilot suffices. Priority open.
+
+[2018](../03-research/phase-2018-bandwidth-threshold/LAW.md) Consistency holds exactly when N times squared clipped excess bandwidth energy diverges. At excess at most 1/25 and up to 100000 attempts worst expected ray loss exceeds 0.29. Priority open.
+
+[2019](../03-research/phase-2019-coincident-memory/LAW.md) Two captured rails and quantum memory retain the single-count minimax order. Worst ray error exceeds 0.27 at slack at most 1/25 and up to 100000 shots, even with a finite-rank exterior. Priority open.
+
+[2020](../03-research/phase-2020-equilibrium-capture/LAW.md) The calibrated two-mode order survives a fixed zero-temperature input sea and a lower energy edge. At small slack and 100000 shots worst expected ray error exceeds 0.24, or 0.31 under the near-edge conditions. Priority open.
+
+[2021](../03-research/phase-2021-spectral-collision/LAW.md) A three-control spectral collision restores uniform calibrated reconstruction at zero gate slack. Discarding the partner leaves an exact classical random-phase simulation. Priority open.
+
+[2022](../03-research/phase-2022-partner-quadrature/LAW.md) Partner coincidence resolves a continuous Pauli sign with combined model error below five percent at 100000 paired trials for absolute sine at least 0.6. The matched conditional phase null is blind. Priority open.
+
+[2023](../03-research/phase-2023-phase-slope/LAW.md) A folded spectral phase attains the sharp slope-limited one-use sign contrast even against retained auxiliaries. At unit slope 4000 single-electron trials suffice under 0.01 probability drift and the stated sine margin. Priority open.
+
+[2024](../03-research/phase-2024-passive-delay/LAW.md) Two endpoint arms attain the sharp one-port parallel delay frontier through R=1. At R=1 the charged 100000-attempt protocol passes under 0.0005 conditional probability drift and the stated sine margin. Priority open.
+
+[2025](../03-research/phase-2025-two-ports/LAW.md) Synchronous outputs cannot improve the one-port optimum. Two staggered counts exceed the specified partner contrast at a total observation span of 1.5 aperture lengths. Priority open.
+
+[2026](../03-research/phase-2026-span-frontier/LAW.md) The shared-span sign frontier reduces to at most thirteen arms. Count distance stays flat through span 1.006T while coherent distance improves for every positive clock separation allowed. Priority open.
+
+[2027](../03-research/phase-2027-calibrated-clocks/LAW.md) At the fixed endpoint receiver coherent readout strictly improves the asymptotic minimax phase constant after learning common gain and background. At phase zero efficient information rises by more than eleven percent. Priority open.
+
+[2028](../03-research/phase-2028-phase-design/LAW.md) Local phase design admits a finite variational law. Synchronous optima agree while reoptimized two-arm endpoint counts retain below 93 percent of fixed coherent information. The unrestricted gap remains open. Priority open.
+
+[2029](../03-research/phase-2029-global-separation/LAW.md) At reflection phase, optimized coherent information strictly exceeds optimized direct information for all allowed parallel designs at span 1.5T. Priority open.
+
+[2030](../03-research/phase-2030-robust-score/LAW.md) A fixed conjugate pair achieves the reflection maximin Fisher value and separates worst-case information on a tiny interval without pilot trials. Priority open.
+
+[2031](../03-research/phase-2031-contrast-risk/LAW.md) At 100000 shots the stored label lowers minimax delivered contrast risk by at least 1.7 percent at fixed geometry, with strict separation surviving one percent unknown symmetric swaps. Priority open.
+
+[2032](../03-research/phase-2032-intrinsic-risk/LAW.md) At fixed clocks ideal storage reduces minimax intrinsic phase MSE by over one percent on ±0.8 radians at 100000 trials. Priority open.
+
+[2033](../03-research/phase-2033-memory-crossing/LAW.md) Common vacuum transmission has a unique phase-risk crossover between 53 and 99 percent for mandatory storage versus direct counting. Priority open.
+
+[2034](../03-research/phase-2034-staggered-loss/LAW.md) Unequal vacuum transmissions define a continuous strictly decreasing risk boundary for arbitrary pair readouts with classical feedback. Priority open.
+
+[2035](../03-research/phase-2035-programmable-risk/LAW.md) At fixed endpoint clocks ideal storage beats all adaptive two-arm direct angles in minimax phase MSE at 100000 trials. Priority open.
+
+[2036](../03-research/phase-2036-slew-frontier/LAW.md) Peak and slew limited storage has a unique lifetime crossover against adaptive programmable two-arm direct counts. Priority open.
+
+[2037](../03-research/phase-2037-free-clocks/LAW.md) The priced two-mode advantage survives arbitrary adaptive direct clock centers and angles at fixed endpoint delays. Priority open.
+
+[2038](../03-research/phase-2038-free-delays/LAW.md) The finite phase-risk separation survives adaptive two-arm delays, clocks and angles at 0.996 balanced survival. Priority open.
+
+[2039](../03-research/phase-2039-parallel-relaxation/LAW.md) Arbitrary parallel paths have phase risk above 0.006254. A joint multiplier excludes a spurious duplicated support. Priority open.
+
+[2040](../03-research/phase-2040-coupled-support/LAW.md) A rank-two dual preserves every linear support and coupled cuts raise the arbitrary-path risk floor to 0.006339. Priority open.
+
+[2041](../03-research/phase-2041-seven-delays/LAW.md) Seven active delays suffice for scalar Fisher optimization and eight reproduce the complete two-mode response. Priority open.
+
+[2042](../03-research/phase-2042-sharp-support/LAW.md) Seven active delays can be necessary for a linear slope and eight for coherent response matching, even with two fixed clocks and a tailored compact-band packet. Priority open.
+
+[2043](../03-research/phase-2043-channel-obstruction/LAW.md) A tailored eight-delay measurement resists randomized seven-delay simulation with arbitrary pair POVMs, although direct counts match. Priority open.

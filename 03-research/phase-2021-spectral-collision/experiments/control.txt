@@ -1,0 +1,3 @@
+distinct recovered triples 2448
+Taylor cutoffs checked through k=1000
+64 rational phase controls passed

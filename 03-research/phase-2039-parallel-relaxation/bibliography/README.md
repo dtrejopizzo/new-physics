@@ -1,0 +1,2 @@
+# Search
+2026-12-31. Project and context screened for arbitrary path Fisher bounds, nonprojective receivers and rank-one duals. GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md title filter for multiport interferometry, passive Fisher and multipath metrology returned What is a Gaussian channel, and when is it physically implementable using a multiport interferometer? Metadata only. No priority inference. Read with design.

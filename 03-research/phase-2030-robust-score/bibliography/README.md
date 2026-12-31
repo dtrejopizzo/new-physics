@@ -1,0 +1,2 @@
+# Search
+2026-12-31. Read before design. Project including context screened for phase neighborhood and uniform phase interval. GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md first three matches for nuisance parameter or adaptive phase estimation include Hybrid Cramér-Rao bound for Quantum Bayes-Point Estimation with Nuisance Parameters. Abstract uses prior integration unlike our deterministic box. Metadata only, no imported theorem or priority clearance.

@@ -1,0 +1,2 @@
+# Search
+2026-12-31. Read with design. Project and context screened for slew-limited rotation, adaptive pulse duration and programmable storage. GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md title screen on slew rate, bandwidth control and time optimal quantum control returned Noise-aware Time-optimal Quantum Control and Real-time optimal quantum control for atomic magnetometers with decoherence. Index only. No priority clearance or external theorem used.

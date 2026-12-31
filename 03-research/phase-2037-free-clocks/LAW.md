@@ -1,0 +1,42 @@
+# Continuous clock control in a finite phase experiment
+## Record check
+[Design](DESIGN.md), [screen](bibliography/), [angle bound](../phase-2035-programmable-risk/LAW.md), [physical competitor](../phase-2036-slew-frontier/LAW.md). The secant construction, polygon slopes and subdivisions were selected after exploratory calculations. Priority open.
+
+## FC2037A · PROVED · Enlarged experiment
+Keep the IR2032 source and nuisance box, |θ|≤0.8, N=100000, squared error in intrinsic phase. Keep two propagation delays 0 and 1 in half-aperture units and a frequency-independent lossless splitter and recombiner. Now allow both direct gate centers independently anywhere in [0,1] as well as all angles and off trials, chosen before each trial using previous classical outcomes. The gates are on distinct ports. Retuning is free. Let P₁ be the direct minimax risk.
+Use the PR2035A path b=0.054, g=0.9/l, l=1−k(1−cos θ), k=C/(A+C). For each output let t be its rank-one excess and d its path derivative with controls fixed. For two outputs put s=t₁+t₂ and e=d₁+d₂. Their four probabilities are
+    (1−b)(1−b−s), b(b+s), b(1−b)+t₁−bs, b(1−b)+t₂−bs.
+All probabilities and their derivatives are affine in the two row pairs. Hence the information sum of squared derivatives divided by probabilities is jointly convex wherever all four probabilities are positive, by weighted Cauchy–Schwarz. The argument applies to synthetic row pairs if these four inequalities hold, even without a physical state realizing the synthetic rows.
+
+## FC2037B · PROVED · Exact secant reduction
+Write R(h)=(t,d) for one row with center h, holding the complex arm coefficients fixed. For 0<h≤1/2 set
+    S(h)=R(0)+(R(h)−R(0))/(2h).
+Then R(h)=(1−2h)R(0)+2h S(h). For the other half reflect h and interchange the two arm coefficients. Apply both interpolations independently. The endpoint-endpoint term uses the actual same splitter and recombiner, so the two rows retain their orthogonality constraints on that term. In the other terms allow independent row coefficients with sum of moduli ≤1 by splitter-column and recombiner-row Cauchy–Schwarz. This relaxation also covers interchanged coefficients. No claim of physical implementation of S is needed.
+
+## FC2037C · PROVED · Endpoint cases
+Distinct endpoints reduce by port exchange to PR2035D. For coincident endpoints keep both gated arms before recombination and grant arbitrary quantum readout. A common gate commutes with the output mixing. If the splitter imbalance is x in [−1,1], the total excess is V+xZ in PR2035A notation (exchange arms at center one) with derivative xH. The bright occupation is λ=b+V+xZ. Its derivative contributes (xH)²/[λ(1−λ)]. The determinant of the captured vector and its derivative has modulus √(1−x²)gS/2, by differentiating the two endpoint amplitudes in PR2035A. The gain derivative is parallel and drops out. The single-sector score formula of FD2028A therefore gives the upper bound
+    (xH)²/[λ(1−λ)] + (1−x²)(gS)²/[b+(1−2b)λ].
+Section H encloses this below the same envelope over all imbalances.
+
+## FC2037D · PROVED · Row matrices
+Let u(h),v(h) be the real cosine moments of PD2024A for the constant and phase components, with the factor √3/2 included in v and the common prefactor P=0.72·15/(32·2π) excluded. Form columns U=(u(h),u(1−h)), W=(v(h),v(1−h)). For a complex coefficient row the excess is the quadratic form of the outer product of U+exp(iθ)W times 0.9P/l. Define real matrices
+    X=0.9P(U+W)(U+W)ᵀ, Y=kX−0.9P(UWᵀ+WUᵀ), Z=0.9P(WUᵀ−UWᵀ).
+Its real and imaginary parts are X+Y(1−cos θ)/l and Z sin θ/l, with derivatives Y sin θ/l² and Z[1−(1−k)(1−cos θ)]/l². Conjugating row conventions only changes the sign of both imaginary parts. The secant acts linearly on these seven independent real entries of X,Y,Z. Negative phases are covered by conjugating the optical settings and negating derivatives.
+
+## FC2037E · PROVED · Polygon support
+For a linear functional αt+βd let x,y bound its two diagonal entries from above and z bound the off-diagonal modulus. For coefficient moduli summing to one its maximum is bounded by the maximum of
+    x a²+y(1−a)²+2za(1−a), 0≤a≤1.
+This equals max(x,y) if z≤max(x,y), and (z²−xy)/(2z−x−y) otherwise by completing the square. Include zero to allow shorter rows. Use horizontal bounds from ±t and finitely many bounds αt+|d|≤cα obtained by maximizing over both signs. Their intersection contains every row. Its upper boundary is the lower envelope of the lines cα−αt. Sorted increasing α gives decreasing slopes, so remove the last line whenever the next intersection precedes its starting point. The new line is already lower at that point and stays lower to the right. Reflect the resulting vertices for the lower boundary.
+The check rounds each vertex outward to a pair of adjacent horizontal integers with upward-rounded absolute height, taking both signs. Their convex hull contains the polygon. It checks positivity and the information bound of A for every vertex pair with at least one secant, exploiting simultaneous sign reversal and row exchange. Thus B extends the bound to all continuous clock choices, without assuming the maximum occurs at endpoint clocks.
+
+## FC2037F · PROVED · Finite risk
+For every direct setting the conditional path information is at most
+    10^(−6)(1293+35|θ|+500θ²).
+Use the same prior, conditional score sum and bias-inclusive integration by parts as PR2035D. It follows that P₁>0.006677 radians squared. The SF2036F stored receiver with balanced survival at least 0.996 has risk below 0.006669 on the entire nuisance box. The separation remains strict with continuously programmable direct centers. These bounds compare worst risks and do not determine the optimizing clocks.
+
+## FC2037G · PROVED · Lifetime consequence
+Since P₁ is at most the paid direct bound 0.011100, the same strict lifetime argument of SF2036D–F gives a unique crossover against this enlarged comparator. Its lifetime is at least the earlier crossover because minimizing over more direct actions cannot raise risk. This is a comparison at the specified apertures and fixed delays with memory time charged through vacuum loss. Variable propagation delays, extra arms, thermal noise and a macroscopic separation are unresolved.
+
+## FC2037H · NUMERICAL · Reproduction and error budget
+[Code](checks/control.py), [output](experiments/control.txt). Use the IR2032H cosine integral enclosure. The Taylor series for u,v in h are truncated through degree 16. For clarity, each absolute moment error from the kernel is below 10^(−12) by integrating the uniform kernel error. The integrand weight has total mass at most 4 and |7x²−1|≤6. Thus degree-16 truncation and its first derivative cost at most 24/17! each on [0,1] by alternating remainders. Each retained power coefficient differs by less than 4·10^(−9), including rounding to 10^(−10), the inherited moment error and the square root error below 10^(−10). Summing nine coefficients and their degree weights bounds function error by 4·10^(−8) and derivative error by 4·10^(−7) (sum of even degrees 72). Reflection preserves these uniform bounds. The computed functions and first derivatives have absolute bound 5 by coefficient sums. For any product of two such functions, value error is below 5·10^(−7) and derivative error below 5·10^(−6) by the product rule. Taking a secant therefore costs less than 3·10^(−6) per product by the mean value theorem. Multiplication by 0.9P<0.05 and addition of at most four products for X,Z or six for Y costs below 10^(−6) including π rounding. Replacing k in Y by 0.324070 costs below 2·10^(−6) times the secant X bound, below one by the polynomial enclosure. Padding every entry by 5·10^(−6) suffices.
+For a power polynomial z the secant has constant z₀+z₁/2 and subsequent coefficients z_{j+1}/2. Convert to degree-31 Bernstein form on [0,1/2] and subdivide four times at midpoints. Convexity of the Bernstein basis bounds each closed interval by extreme coefficients. The phase factors use PR2035H's alternating enclosures on 80 slabs. All subsequent interval operations round outward at scale 10¹⁰. The four cell scores are floored separately in squared scale units and four units added. The synchronous calculation uses 40 closed imbalance cells per phase slab. The smallest certified slacks for residual and synchronous cases are in the output. The distinct-endpoint case inherits the separate PR2035 certificate.

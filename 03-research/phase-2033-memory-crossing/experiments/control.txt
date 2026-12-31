@@ -1,0 +1,13 @@
+lower millionths 6894
+moments [1000000001, 1, 7700001, 5468, 177874, 421, 6849] 20172
+leading millionths 6664
+risk upper millionths 6887
+direct upper millionths 11668
+stored lower millionths 9/20 12710
+stored lower millionths 12/25 11987
+stored lower millionths 1/2 11543
+linear correction bias millionths 1409 upper millionths 11096
+stored chord lower millionths 1/2 11871
+stored chord lower millionths 51/100 11654
+stored chord lower millionths 13/25 11443
+stored chord lower millionths 53/100 11239

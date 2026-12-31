@@ -1,0 +1,8 @@
+half-contrast lower approximation in millionths 9524
+ref and additional cosine times 1e6 126237 34825
+exponent lower 4422 /1000
+exponent lower 3388 /1000
+exponent lower 4193 /1000
+exponent lower 5488 /1000
+exponent lower 4305 /1000
+all sign, reference and phase margins passed

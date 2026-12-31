@@ -1,0 +1,2 @@
+# Search
+2026-12-31. Local context and project searched for seven delays, rank-two dual and simultaneous support planes. GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md title screen on measurement optimization, Fisher semidefinite methods and dual estimation yielded Variational Probe and Measurement Optimization for Structured Phase Estimation and Discrete Flow-Based Generative Models for Measurement Optimization in Quantum Computing. Metadata only. No priority claim. Read with design.

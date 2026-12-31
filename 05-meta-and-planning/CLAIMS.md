@@ -9137,3 +9137,218 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | PF2016E | Worst expected projector distance is at least one half for every finite budget. | NO-GO | DERIVED | [Proof](../03-research/phase-2016-paired-fibres/LAW.md) |
 | PF2016F | The alignment cost is controlled by inverse overlap norm after piece recovery. | PROVED | DERIVED | [Proof](../03-research/phase-2016-paired-fibres/LAW.md) |
 | PF2016G | Exact mask controls passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2016-paired-fibres/LAW.md) |
+| CR2017A | Matching log log N over log N order. | PROVED | DERIVED | [Proof](../03-research/phase-2017-calibrated-rate/LAW.md) |
+| CR2017B | Expected projected error is O(m N^(-1/4)). | PROVED | DERIVED | [Proof](../03-research/phase-2017-calibrated-rate/LAW.md) |
+| CR2017C | The continuation term is o(1/k). | PROVED | DERIVED | [Proof](../03-research/phase-2017-calibrated-rate/LAW.md) |
+| CR2017D | All four rays yield O(1/k) risk including off shots. | PROVED | DERIVED | [Proof](../03-research/phase-2017-calibrated-rate/LAW.md) |
+| CR2017E | Adaptive minimax lower bound matches. | PROVED | DERIVED | [Proof](../03-research/phase-2017-calibrated-rate/LAW.md) |
+| CR2017F | Without a slope bound worst risk is at least one half. | NO-GO | DERIVED | [Proof](../03-research/phase-2017-calibrated-rate/LAW.md) |
+| CR2017G | The auxiliary small remainder test fails at 32 and passes at 64. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2017-calibrated-rate/LAW.md) |
+| CR2017H | Fixed quadratic pilot retains the calibrated order. | PROVED | DERIVED | [Proof](../03-research/phase-2017-calibrated-rate/LAW.md) |
+| BT2018A | The minimum rms cap is pi/2 in scaled units. | PROVED | DERIVED | [Proof](../03-research/phase-2018-bandwidth-threshold/LAW.md) |
+| BT2018B | Ray noise scales with inverse fourth root of effective shots up to degree factors. | PROVED | DERIVED | [Proof](../03-research/phase-2018-bandwidth-threshold/LAW.md) |
+| BT2018C | The fixed pilot upper order holds at effective shots. | PROVED | DERIVED | [Proof](../03-research/phase-2018-bandwidth-threshold/LAW.md) |
+| BT2018D | Signal probability differences are bounded by slack over 196 at small slack. | PROVED | DERIVED | [Proof](../03-research/phase-2018-bandwidth-threshold/LAW.md) |
+| BT2018E | Matching lower orders hold with adaptive gates. | PROVED | DERIVED | [Proof](../03-research/phase-2018-bandwidth-threshold/LAW.md) |
+| BT2018F | Risk exceeds 0.29 for slack at most 1/25. | NO-GO | DERIVED | [Proof](../03-research/phase-2018-bandwidth-threshold/LAW.md) |
+| BT2018G | Exact probability and Gram checks passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2018-bandwidth-threshold/LAW.md) |
+| CM2019A | The same effective sample order applies. | PROVED | DERIVED | [Proof](../03-research/phase-2019-coincident-memory/LAW.md) |
+| CM2019B | The full two-mode state is affine in the packet projector. | PROVED | DERIVED | [Proof](../03-research/phase-2019-coincident-memory/LAW.md) |
+| CM2019C | A uniform spectral floor holds for the counterfamily. | PROVED | DERIVED | [Proof](../03-research/phase-2019-coincident-memory/LAW.md) |
+| CM2019D | Variation is at most the derived square-root cost. | PROVED | DERIVED | [Proof](../03-research/phase-2019-coincident-memory/LAW.md) |
+| CM2019E | The effective sample lower rate holds for arbitrary retained memory. | PROVED | DERIVED | [Proof](../03-research/phase-2019-coincident-memory/LAW.md) |
+| CM2019F | Worst loss exceeds 0.27 in the stress regime. | NO-GO | DERIVED | [Proof](../03-research/phase-2019-coincident-memory/LAW.md) |
+| CM2019G | Finite checks passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2019-coincident-memory/LAW.md) |
+| CM2019H | One hundred exterior modes per rail suffice at the stress cap. | PROVED | DERIVED | [Proof](../03-research/phase-2019-coincident-memory/LAW.md) |
+| EC2020A | All calibrated excess probabilities survive. | PROVED | DERIVED | [Proof](../03-research/phase-2020-equilibrium-capture/LAW.md) |
+| EC2020B | Two-mode density is fixed by the particle-hole covariance. | PROVED | DERIVED | [Proof](../03-research/phase-2020-equilibrium-capture/LAW.md) |
+| EC2020C | The covariance floor is 0.02 at small slack. | PROVED | DERIVED | [Proof](../03-research/phase-2020-equilibrium-capture/LAW.md) |
+| EC2020D | A 0.11 floor holds in the near-edge range. | PROVED | DERIVED | [Proof](../03-research/phase-2020-equilibrium-capture/LAW.md) |
+| EC2020E | Transcript variation is bounded by the covariance-scale estimate. | PROVED | DERIVED | [Proof](../03-research/phase-2020-equilibrium-capture/LAW.md) |
+| EC2020F | The effective sample order survives the fixed sea. | PROVED | DERIVED | [Proof](../03-research/phase-2020-equilibrium-capture/LAW.md) |
+| EC2020G | Worst error exceeds 0.31 under the near-edge stress conditions. | NO-GO | DERIVED | [Proof](../03-research/phase-2020-equilibrium-capture/LAW.md) |
+| EC2020H | Rational bounds passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2020-equilibrium-capture/LAW.md) |
+| SC2021A | The collision commutes with both spectral energies. | PROVED | DERIVED | [Proof](../03-research/phase-2021-spectral-collision/LAW.md) |
+| SC2021B | The data are transforms of finite pushed measures. | PROVED | DERIVED | [Proof](../03-research/phase-2021-spectral-collision/LAW.md) |
+| SC2021C | The calibrated packet ray is identifiable. | PROVED | DERIVED | [Proof](../03-research/phase-2021-spectral-collision/LAW.md) |
+| SC2021D | Uniform consistency includes pilot and off trials. | PROVED | DERIVED | [Proof](../03-research/phase-2021-spectral-collision/LAW.md) |
+| SC2021E | The log log over log lower bound persists. | PROVED | DERIVED | [Proof](../03-research/phase-2021-spectral-collision/LAW.md) |
+| SC2021F | Separate delay scans cannot separate the constructed Pauli family. | NO-GO | DERIVED | [Proof](../03-research/phase-2021-spectral-collision/LAW.md) |
+| SC2021G | All retained records admit the matched random-phase simulation. | NO-GO | DERIVED | [Proof](../03-research/phase-2021-spectral-collision/LAW.md) |
+| SC2021H | 2448 triples and 64 phase controls passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2021-spectral-collision/LAW.md) |
+| PQ2022A | Signal duration squared is below sixteen. | PROVED | DERIVED | [Proof](../03-research/phase-2022-partner-quadrature/LAW.md) |
+| PQ2022B | Both marginals are blind to the sign. | PROVED | DERIVED | [Proof](../03-research/phase-2022-partner-quadrature/LAW.md) |
+| PQ2022C | The signed coincidence is G times sine. | PROVED | DERIVED | [Proof](../03-research/phase-2022-partner-quadrature/LAW.md) |
+| PQ2022D | Matched conditional responses cannot see the sign. | PROVED | DERIVED | [Proof](../03-research/phase-2022-partner-quadrature/LAW.md) |
+| PQ2022E | The gain exceeds 0.0061 after loss. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2022-partner-quadrature/LAW.md) |
+| PQ2022F | False alarm and combined alternative failure are each below five percent in scope. | PROVED | DERIVED | [Proof](../03-research/phase-2022-partner-quadrature/LAW.md) |
+| PQ2022G | Arbitrary joint tables remain simulable. | NO-GO | DERIVED | [Proof](../03-research/phase-2022-partner-quadrature/LAW.md) |
+| PQ2022H | The exact rational checks passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2022-partner-quadrature/LAW.md) |
+| PS2023A | The trace distance is the trace norm of the click difference. | PROVED | DERIVED | [Proof](../03-research/phase-2023-phase-slope/LAW.md) |
+| PS2023B | The folded ramp is sharp even for coherent auxiliary paths at slopes up to pi over two. | PROVED | DERIVED | [Proof](../03-research/phase-2023-phase-slope/LAW.md) |
+| PS2023C | Even constant-speed real geodesics are exactly optimal for positive slope and sine. | PROVED | DERIVED | [Proof](../03-research/phase-2023-phase-slope/LAW.md) |
+| PS2023D | Unit-slope gain is between 0.0839 and 0.0841. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2023-phase-slope/LAW.md) |
+| PS2023E | The one-body total variation exceeds six times the specified partner value. | NO-GO | DERIVED | [Proof](../03-research/phase-2023-phase-slope/LAW.md) |
+| PS2023F | The exact scalar consistency threshold is the minimum nominal half-contrast. | PROVED | DERIVED | [Proof](../03-research/phase-2023-phase-slope/LAW.md) |
+| PS2023G | 4000 trials suffice at unit slope and sine margin 0.6 with 0.01 drift. | PROVED | DERIVED | [Proof](../03-research/phase-2023-phase-slope/LAW.md) |
+| PS2023H | With 0.006 residual error the smooth mask meets the envelope. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2023-phase-slope/LAW.md) |
+| PD2024A | The measured transfer has variation budget one in delay space. | PROVED | DERIVED | [Proof](../03-research/phase-2024-passive-delay/LAW.md) |
+| PD2024B | The delay curve lies inside its endpoint ellipse for R at most one. | PROVED | DERIVED | [Proof](../03-research/phase-2024-passive-delay/LAW.md) |
+| PD2024C | Only endpoint delays with equal weights and quadrature saturate at positive R in scope. | PROVED | DERIVED | [Proof](../03-research/phase-2024-passive-delay/LAW.md) |
+| PD2024D | An exact folded ramp is impossible in this class. | NO-GO | DERIVED | [Proof](../03-research/phase-2024-passive-delay/LAW.md) |
+| PD2024E | Unit-delay half-contrast lies between 0.0095 and 0.0096. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2024-passive-delay/LAW.md) |
+| PD2024F | The specified partner record wins this restricted one-use comparison. | PROVED | DERIVED | [Proof](../03-research/phase-2024-passive-delay/LAW.md) |
+| PD2024G | Under 0.0005 drift both errors fall below five percent in scope. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2024-passive-delay/LAW.md) |
+| PD2024H | Combined 0.0006 phase and scaled delay suffices with other settings ideal. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2024-passive-delay/LAW.md) |
+| TP2025A | The captured covariance is a scalar plus one outer product. | PROVED | DERIVED | [Proof](../03-research/phase-2025-two-ports/LAW.md) |
+| TP2025B | Half trace distance equals the operator norm of the covariance difference. | PROVED | DERIVED | [Proof](../03-research/phase-2025-two-ports/LAW.md) |
+| TP2025C | The synchronous optimum equals the one-port value for any finite port count. | PROVED | DERIVED | [Proof](../03-research/phase-2025-two-ports/LAW.md) |
+| TP2025D | Opposite endpoint clocks attain twice the one-port distance times one minus background. | PROVED | DERIVED | [Proof](../03-research/phase-2025-two-ports/LAW.md) |
+| TP2025E | Two coherent captures attain twice the one-port distance. | PROVED | DERIVED | [Proof](../03-research/phase-2025-two-ports/LAW.md) |
+| TP2025F | Staggering reverses the ordering but extends the observation span. | PROVED | DERIVED | [Proof](../03-research/phase-2025-two-ports/LAW.md) |
+| TP2025G | Under 0.001 joint drift and the sine margin 60000 preparations suffice for failure below 0.03. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2025-two-ports/LAW.md) |
+| TP2025H | All rational controls passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2025-two-ports/LAW.md) |
+| SF2026A | The count objective reduces to a sum and a single-row baseline. | PROVED | DERIVED | [Proof](../03-research/phase-2026-span-frontier/LAW.md) |
+| SF2026B | At most eleven weighted and two empty arms suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2026-span-frontier/LAW.md) |
+| SF2026C | The count sum has a sharp matrix dual at fixed clocks. | PROVED | DERIVED | [Proof](../03-research/phase-2026-span-frontier/LAW.md) |
+| SF2026D | Count distance stays flat through s=0.012. | PROVED | DERIVED | [Proof](../03-research/phase-2026-span-frontier/LAW.md) |
+| SF2026E | Every positive allowed separation gives strict coherent improvement. | PROVED | DERIVED | [Proof](../03-research/phase-2026-span-frontier/LAW.md) |
+| SF2026F | Count equality lies in (0.12,0.71) and coherent equality in (0.045,0.71). | PROVED | DERIVED | [Proof](../03-research/phase-2026-span-frontier/LAW.md) |
+| SF2026G | Both normalized approximation errors are at most 288/(5m). | PROVED | DERIVED | [Proof](../03-research/phase-2026-span-frontier/LAW.md) |
+| SF2026H | 4851 tables and comparison margins passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2026-span-frontier/LAW.md) |
+| CC2027A | Direct counts erase the single-particle label. | PROVED | DERIVED | [Proof](../03-research/phase-2027-calibrated-clocks/LAW.md) |
+| CC2027B | Two signal settings identify phase, background and gain. | PROVED | DERIVED | [Proof](../03-research/phase-2027-calibrated-clocks/LAW.md) |
+| CC2027C | Optimized efficient information is strictly higher for labels. | PROVED | DERIVED | [Proof](../03-research/phase-2027-calibrated-clocks/LAW.md) |
+| CC2027D | The asymptotic minimax constant is the maximum inverse optimized information. | PROVED | DERIVED | [Proof](../03-research/phase-2027-calibrated-clocks/LAW.md) |
+| CC2027E | The efficient information ratio exceeds 1.11. | PROVED | DERIVED | [Proof](../03-research/phase-2027-calibrated-clocks/LAW.md) |
+| CC2027F | With ideal storage and stationary nuisance 100000 trials guarantee error at most 0.55 radians with probability above 0.95. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2027-calibrated-clocks/LAW.md) |
+| CC2027G | Synchronous direct hardware can absorb a fixed mode rotation. | NO-GO | DERIVED | [Proof](../03-research/phase-2027-calibrated-clocks/LAW.md) |
+| CC2027H | Rational checks passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2027-calibrated-clocks/LAW.md) |
+| FD2028A | Both information objectives have explicit two-mode forms. | PROVED | DERIVED | [Proof](../03-research/phase-2028-phase-design/LAW.md) |
+| FD2028B | The calibrated local optimum is the maximum over thirteen-arm reductions. | PROVED | DERIVED | [Proof](../03-research/phase-2028-phase-design/LAW.md) |
+| FD2028C | The fixed-score design admits an exact positive matrix dual. | PROVED | DERIVED | [Proof](../03-research/phase-2028-phase-design/LAW.md) |
+| FD2028D | Both readouts attain the same sharp synchronous information. | PROVED | DERIVED | [Proof](../03-research/phase-2028-phase-design/LAW.md) |
+| FD2028E | Balanced splitting and quadrature are optimal at fixed combiner weight. | PROVED | DERIVED | [Proof](../03-research/phase-2028-phase-design/LAW.md) |
+| FD2028F | Endpoint direct optimum is below 0.93 times fixed coherent information. | PROVED | DERIVED | [Proof](../03-research/phase-2028-phase-design/LAW.md) |
+| FD2028G | The global gap remains undecided. | OPEN | DERIVED | [Proof](../03-research/phase-2028-phase-design/LAW.md) |
+| FD2028H | Endpoint intervals and 261 identities passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2028-phase-design/LAW.md) |
+| GS2029A | The quadratic score matrix has nonpositive determinant. | PROVED | DERIVED | [Proof](../03-research/phase-2029-global-separation/LAW.md) |
+| GS2029B | Saturation forces F≤J. | PROVED | DERIVED | [Proof](../03-research/phase-2029-global-separation/LAW.md) |
+| GS2029C | Absolute sum is below 1.017. | PROVED | DERIVED | [Proof](../03-research/phase-2029-global-separation/LAW.md) |
+| GS2029D | One phase cosine controls the envelope. | PROVED | DERIVED | [Proof](../03-research/phase-2029-global-separation/LAW.md) |
+| GS2029E | J≤0.996 F_*. | PROVED | DERIVED | [Proof](../03-research/phase-2029-global-separation/LAW.md) |
+| GS2029F | Near optimum counts lose at least 6e-10 of F. | PROVED | DERIVED | [Proof](../03-research/phase-2029-global-separation/LAW.md) |
+| GS2029G | At reflection phase, optimized coherent information strictly exceeds optimized direct information for all allowed parallel designs at span 1.5T. | PROVED | DERIVED | [Proof](../03-research/phase-2029-global-separation/LAW.md) |
+| GS2029H | Nine exact floors exceed 0.001. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2029-global-separation/LAW.md) |
+| RS2030A | Unit gain amplitude is below 0.575 at zero. | PROVED | DERIVED | [Proof](../03-research/phase-2030-robust-score/LAW.md) |
+| RS2030B | High background and low gain maximize normalized variance. | PROVED | DERIVED | [Proof](../03-research/phase-2030-robust-score/LAW.md) |
+| RS2030C | A fixed pair attains the reflection maximin value. | PROVED | DERIVED | [Proof](../03-research/phase-2030-robust-score/LAW.md) |
+| RS2030D | Population inversion is unique locally. | PROVED | DERIVED | [Proof](../03-research/phase-2030-robust-score/LAW.md) |
+| RS2030E | A common record gives a nuisance-orthogonal witness. | PROVED | DERIVED | [Proof](../03-research/phase-2030-robust-score/LAW.md) |
+| RS2030F | Relative information loss below 1e-10 on the certified interval. | PROVED | DERIVED | [Proof](../03-research/phase-2030-robust-score/LAW.md) |
+| RS2030G | A fixed conjugate pair achieves the reflection maximin Fisher value and separates worst-case information on a tiny interval without pilot trials. | PROVED | DERIVED | [Proof](../03-research/phase-2030-robust-score/LAW.md) |
+| RS2030H | Relative loss below 61 trillionths. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2030-robust-score/LAW.md) |
+| CR2031A | U is a continuous occupation response. | PROVED | DERIVED | [Proof](../03-research/phase-2031-contrast-risk/LAW.md) |
+| CR2031B | Scaled risk is at most 0.1971. | PROVED | DERIVED | [Proof](../03-research/phase-2031-contrast-risk/LAW.md) |
+| CR2031C | The full contrast path to ±0.013 is feasible. | PROVED | DERIVED | [Proof](../03-research/phase-2031-contrast-risk/LAW.md) |
+| CR2031D | Conditional information obeys a decreasing convex envelope. | PROVED | DERIVED | [Proof](../03-research/phase-2031-contrast-risk/LAW.md) |
+| CR2031E | Direct scaled risk exceeds 0.2006. | PROVED | DERIVED | [Proof](../03-research/phase-2031-contrast-risk/LAW.md) |
+| CR2031F | Scaled risk stays below 0.2001 through one percent common swaps. | PROVED | DERIVED | [Proof](../03-research/phase-2031-contrast-risk/LAW.md) |
+| CR2031G | The bounds overlap at three percent. | OPEN | DERIVED | [Proof](../03-research/phase-2031-contrast-risk/LAW.md) |
+| CR2031H | Rational contrast inequalities pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2031-contrast-risk/LAW.md) |
+| IR2032A | The population ratio is gain independent. | PROVED | DERIVED | [Proof](../03-research/phase-2032-intrinsic-risk/LAW.md) |
+| IR2032B | Direct phase risk exceeds 0.006894. | PROVED | DERIVED | [Proof](../03-research/phase-2032-intrinsic-risk/LAW.md) |
+| IR2032C | A pilot-free estimator uses both bits. | PROVED | DERIVED | [Proof](../03-research/phase-2032-intrinsic-risk/LAW.md) |
+| IR2032D | Exceptional probability below 1e-11. | PROVED | DERIVED | [Proof](../03-research/phase-2032-intrinsic-risk/LAW.md) |
+| IR2032E | Denominator errors admit explicit finite bounds. | PROVED | DERIVED | [Proof](../03-research/phase-2032-intrinsic-risk/LAW.md) |
+| IR2032F | At fixed clocks ideal storage reduces minimax intrinsic phase MSE by over one percent on ±0.8 radians at 100000 trials. | PROVED | DERIVED | [Proof](../03-research/phase-2032-intrinsic-risk/LAW.md) |
+| IR2032G | The raw ratio envelope fails to separate risks. | OPEN | DERIVED | [Proof](../03-research/phase-2032-intrinsic-risk/LAW.md) |
+| IR2032H | Stored phase risk below 0.006820. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2032-intrinsic-risk/LAW.md) |
+| MC2033A | Common vacuum loss thins both labels independently. | PROVED | DERIVED | [Proof](../03-research/phase-2033-memory-crossing/LAW.md) |
+| MC2033B | Minimax risk is continuous with least favorable priors. | PROVED | DERIVED | [Proof](../03-research/phase-2033-memory-crossing/LAW.md) |
+| MC2033C | Mandatory memory risk decreases strictly with transmission. | PROVED | DERIVED | [Proof](../03-research/phase-2033-memory-crossing/LAW.md) |
+| MC2033D | Stored risk below 0.006887 at 99 percent. | PROVED | DERIVED | [Proof](../03-research/phase-2033-memory-crossing/LAW.md) |
+| MC2033E | Direct risk below 0.011100. | PROVED | DERIVED | [Proof](../03-research/phase-2033-memory-crossing/LAW.md) |
+| MC2033F | Stored risk above 0.011239 at 53 percent. | PROVED | DERIVED | [Proof](../03-research/phase-2033-memory-crossing/LAW.md) |
+| MC2033G | Common vacuum transmission has a unique phase-risk crossover between 53 and 99 percent for mandatory storage versus direct counting. | PROVED | DERIVED | [Proof](../03-research/phase-2033-memory-crossing/LAW.md) |
+| MC2033H | Both rational comparisons pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2033-memory-crossing/LAW.md) |
+| SL2034A | Unequal positive losses generally yield noncommuting states. | PROVED | DERIVED | [Proof](../03-research/phase-2034-staggered-loss/LAW.md) |
+| SL2034B | Equality forces score intertwining. | PROVED | DERIVED | [Proof](../03-research/phase-2034-staggered-loss/LAW.md) |
+| SL2034C | No informative one-shot optimum survives extra early loss. | PROVED | DERIVED | [Proof](../03-research/phase-2034-staggered-loss/LAW.md) |
+| SL2034D | Minimax risk decreases strictly in each transmission. | PROVED | DERIVED | [Proof](../03-research/phase-2034-staggered-loss/LAW.md) |
+| SL2034E | Early transmission 0.15 gives risk above 0.011187. | PROVED | DERIVED | [Proof](../03-research/phase-2034-staggered-loss/LAW.md) |
+| SL2034F | Unequal vacuum transmissions define a continuous strictly decreasing risk boundary for arbitrary pair readouts with classical feedback. | PROVED | DERIVED | [Proof](../03-research/phase-2034-staggered-loss/LAW.md) |
+| SL2034G | Exponential survival along fixed waits gives a single crossing. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2034-staggered-loss/LAW.md) |
+| SL2034H | The 15 percent certificate separates risks. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2034-staggered-loss/LAW.md) |
+| PR2035A | The path has explicit endpoint derivatives. | PROVED | DERIVED | [Proof](../03-research/phase-2035-programmable-risk/LAW.md) |
+| PR2035B | Two coordinates and one direction suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2035-programmable-risk/LAW.md) |
+| PR2035C | The orientation envelope is exact. | PROVED | DERIVED | [Proof](../03-research/phase-2035-programmable-risk/LAW.md) |
+| PR2035D | Adaptive direct risk exceeds 0.006677. | PROVED | DERIVED | [Proof](../03-research/phase-2035-programmable-risk/LAW.md) |
+| PR2035E | Signed moments sharpen ratio control. | PROVED | DERIVED | [Proof](../03-research/phase-2035-programmable-risk/LAW.md) |
+| PR2035F | Stored risk below 0.006632. | PROVED | DERIVED | [Proof](../03-research/phase-2035-programmable-risk/LAW.md) |
+| PR2035G | At fixed endpoint clocks ideal storage beats all adaptive two-arm direct angles in minimax phase MSE at 100000 trials. | PROVED | DERIVED | [Proof](../03-research/phase-2035-programmable-risk/LAW.md) |
+| PR2035H | 48906 rectangles certify the phase envelope. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2035-programmable-risk/LAW.md) |
+| SF2036A | The programmable risk lies between 0.006677 and 0.011100. | PROVED | DERIVED | [Proof](../03-research/phase-2036-slew-frontier/LAW.md) |
+| SF2036B | Triangular and trapezoidal pulses attain minimum duration. | PROVED | DERIVED | [Proof](../03-research/phase-2036-slew-frontier/LAW.md) |
+| SF2036C | One angle and one attenuation fraction suffice with discrete settings. | PROVED | DERIVED | [Proof](../03-research/phase-2036-slew-frontier/LAW.md) |
+| SF2036D | One-shot optimal Bayes risk strictly decreases for nonconstant phase priors. | PROVED | DERIVED | [Proof](../03-research/phase-2036-slew-frontier/LAW.md) |
+| SF2036E | Peak and slew limited storage has a unique lifetime crossover against adaptive programmable two-arm direct counts. | PROVED | DERIVED | [Proof](../03-research/phase-2036-slew-frontier/LAW.md) |
+| SF2036F | Survival 0.996 suffices at the balanced pulse. | PROVED | DERIVED | [Proof](../03-research/phase-2036-slew-frontier/LAW.md) |
+| SF2036G | At AT=4 and JT²=16 lifetime 240T suffices. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2036-slew-frontier/LAW.md) |
+| SF2036H | Risk below 0.006669 beats the programmable floor. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2036-slew-frontier/LAW.md) |
+| FC2037A | The path information is jointly convex on positive cells. | PROVED | DERIVED | [Proof](../03-research/phase-2037-free-clocks/LAW.md) |
+| FC2037B | Endpoint and synthetic secant pairs suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2037-free-clocks/LAW.md) |
+| FC2037C | Synchronous endpoint information stays below the envelope. | PROVED | DERIVED | [Proof](../03-research/phase-2037-free-clocks/LAW.md) |
+| FC2037D | Seven real coefficient functions suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2037-free-clocks/LAW.md) |
+| FC2037E | All residual products have positive cells and bounded information. | PROVED | DERIVED | [Proof](../03-research/phase-2037-free-clocks/LAW.md) |
+| FC2037F | The priced two-mode advantage survives arbitrary adaptive direct clock centers and angles at fixed endpoint delays. | PROVED | DERIVED | [Proof](../03-research/phase-2037-free-clocks/LAW.md) |
+| FC2037G | The crossover persists and cannot move earlier. | PROVED | DERIVED | [Proof](../03-research/phase-2037-free-clocks/LAW.md) |
+| FC2037H | The residual and synchronous cases clear the envelope. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2037-free-clocks/LAW.md) |
+| FD2038A | Two independent triangles suffice with actual corner assignments. | PROVED | DERIVED | [Proof](../03-research/phase-2038-free-delays/LAW.md) |
+| FD2038B | A common degree-16 net represents the moment polynomials. | PROVED | DERIVED | [Proof](../03-research/phase-2038-free-delays/LAW.md) |
+| FD2038C | Residual mass is s+0.15s(1−s). | PROVED | DERIVED | [Proof](../03-research/phase-2038-free-delays/LAW.md) |
+| FD2038D | Exact corners survive the polynomial approximation. | PROVED | DERIVED | [Proof](../03-research/phase-2038-free-delays/LAW.md) |
+| FD2038E | All residual cells are positive and meet the common information envelope. | PROVED | DERIVED | [Proof](../03-research/phase-2038-free-delays/LAW.md) |
+| FD2038F | The finite phase-risk separation survives adaptive two-arm delays, clocks and angles at 0.996 balanced survival. | PROVED | DERIVED | [Proof](../03-research/phase-2038-free-delays/LAW.md) |
+| FD2038G | Additional path corner constraints remain unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2038-free-delays/LAW.md) |
+| FD2038H | 153 controls and 80 phase slabs certify the residual bound. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2038-free-delays/LAW.md) |
+| PA2039A | Common-delay columns represent the continuum. | PROVED | DERIVED | [Proof](../03-research/phase-2039-parallel-relaxation/LAW.md) |
+| PA2039B | Endpoint support is exact for overlap cosine at most 0.9. | PROVED | DERIVED | [Proof](../03-research/phase-2039-parallel-relaxation/LAW.md) |
+| PA2039C | Arbitrary direct phase risk exceeds 0.006254. | PROVED | DERIVED | [Proof](../03-research/phase-2039-parallel-relaxation/LAW.md) |
+| PA2039D | The relaxed information exceeds 0.001334 at reflection. | NO-GO | KILLED | [Proof](../03-research/phase-2039-parallel-relaxation/LAW.md) |
+| PA2039E | A common multiplier bounds the exposed pair. | PROVED | DERIVED | [Proof](../03-research/phase-2039-parallel-relaxation/LAW.md) |
+| PA2039F | The physical sum is below 1.9996 times the one-row optimum. | PROVED | DERIVED | [Proof](../03-research/phase-2039-parallel-relaxation/LAW.md) |
+| PA2039G | All-path risk ordering remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2039-parallel-relaxation/LAW.md) |
+| PA2039H | Prior information below 0.001444728. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2039-parallel-relaxation/LAW.md) |
+| CS2040A | Arbitrary linear row scores have a continuum dual. | PROVED | DERIVED | [Proof](../03-research/phase-2040-coupled-support/LAW.md) |
+| CS2040B | Two columns suffice for the dual infimum. | PROVED | DERIVED | [Proof](../03-research/phase-2040-coupled-support/LAW.md) |
+| CS2040C | Unequal slopes admit common normalized factors under the stated sign condition. | PROVED | DERIVED | [Proof](../03-research/phase-2040-coupled-support/LAW.md) |
+| CS2040D | The rotated overlap has a uniform delay bound. | PROVED | DERIVED | [Proof](../03-research/phase-2040-coupled-support/LAW.md) |
+| CS2040E | The coupled bound improves the common cap for 0<u<s. | PROVED | DERIVED | [Proof](../03-research/phase-2040-coupled-support/LAW.md) |
+| CS2040F | Arbitrary direct phase risk exceeds 0.006339. | PROVED | DERIVED | [Proof](../03-research/phase-2040-coupled-support/LAW.md) |
+| CS2040G | The ordering remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2040-coupled-support/LAW.md) |
+| CS2040H | Prior information below 0.001423205. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2040-coupled-support/LAW.md) |
+| SD2041A | Each such column is local to its own block. | PROVED | DERIVED | [Proof](../03-research/phase-2041-seven-delays/LAW.md) |
+| SD2041B | Regularized dual factors exist with invertible correlation. | PROVED | DERIVED | [Proof](../03-research/phase-2041-seven-delays/LAW.md) |
+| SD2041C | Six real equations suffice on the exposed face for two two-dimensional blocks. | PROVED | DERIVED | [Proof](../03-research/phase-2041-seven-delays/LAW.md) |
+| SD2041D | At most seven active delays suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2041-seven-delays/LAW.md) |
+| SD2041E | Eight active delays preserve both complex blocks exactly. | PROVED | DERIVED | [Proof](../03-research/phase-2041-seven-delays/LAW.md) |
+| SD2041F | The entire captured state is preserved uniformly in phase and gain. | PROVED | DERIVED | [Proof](../03-research/phase-2041-seven-delays/LAW.md) |
+| SD2041G | The ordering remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2041-seven-delays/LAW.md) |
+| SD2041H | Arbitrary direct risk exceeds 0.006353. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2041-seven-delays/LAW.md) |
+| SH2042A | Total phase slope is a linear support. | PROVED | DERIVED | [Proof](../03-research/phase-2042-sharp-support/LAW.md) |
+| SH2042B | Six real moments vanish at saturation. | PROVED | DERIVED | [Proof](../03-research/phase-2042-sharp-support/LAW.md) |
+| SH2042C | All seven or eight contact weights are forced for the respective objectives. | PROVED | DERIVED | [Proof](../03-research/phase-2042-sharp-support/LAW.md) |
+| SH2042D | Only the designated contacts saturate. | PROVED | DERIVED | [Proof](../03-research/phase-2042-sharp-support/LAW.md) |
+| SH2042E | Smooth positive-energy packet realizations exist. | PROVED | DERIVED | [Proof](../03-research/phase-2042-sharp-support/LAW.md) |
+| SH2042F | Seven delays per setting simulate direct counts but cannot match the eight-delay coherent state. | PROVED | DERIVED | [Proof](../03-research/phase-2042-sharp-support/LAW.md) |
+| SH2042G | Seven-delay Fisher necessity is unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2042-sharp-support/LAW.md) |
+| SH2042H | Both determinants and the two seven-delay endpoints pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2042-sharp-support/LAW.md) |
+| CO2043A | A fixed rotation repairs the symmetric example. | NO-GO | DERIVED | [Proof](../03-research/phase-2043-channel-obstruction/LAW.md) |
+| CO2043B | Asymmetric contacts admit a smooth compact-band realization. | PROVED | DERIVED | [Proof](../03-research/phase-2043-channel-obstruction/LAW.md) |
+| CO2043C | Only two mass patterns survive with invertible amplitude matrices. | PROVED | DERIVED | [Proof](../03-research/phase-2043-channel-obstruction/LAW.md) |
+| CO2043D | Forbidden sectors vanish on every positive-weight branch almost surely. | PROVED | DERIVED | [Proof](../03-research/phase-2043-channel-obstruction/LAW.md) |
+| CO2043E | Each orthogonal effect must be a projector. | PROVED | DERIVED | [Proof](../03-research/phase-2043-channel-obstruction/LAW.md) |
+| CO2043F | A tailored eight-delay measurement resists randomized seven-delay simulation with arbitrary pair POVMs, although direct counts match. | PROVED | DERIVED | [Proof](../03-research/phase-2043-channel-obstruction/LAW.md) |
+| CO2043G | No finite shot guarantee yet. | OPEN | DERIVED | [Proof](../03-research/phase-2043-channel-obstruction/LAW.md) |
+| CO2043H | The determinant ratio is 13221/13225. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2043-channel-obstruction/LAW.md) |

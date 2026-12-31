@@ -1,0 +1,3 @@
+# Before testing
+## Record check
+[Screen](bibliography/), 2034-7 and 2035-7. Keep the two-clock sign and off family for mandatory storage with optional passive early and late attenuation before a controlled shared rotation. Compare against the more flexible adaptive PR2035 direct family. Price zero-ended pulses by peak transverse rate and slew, charging exponential vacuum loss throughout. Allow partial rotations and zero duration. Test a plateau caused by the noiseless late mode. Seek a finite-dimensional action reduction, strict ordering via the last trial, a low-lifetime exclusion and a high-lifetime guarantee with the same finite 100000 shots.
