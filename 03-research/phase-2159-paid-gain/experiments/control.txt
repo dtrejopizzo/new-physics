@@ -1,0 +1,12 @@
+192 39232 0 bad ppt upper 853684 savings ppm floor 86248
+192 39232 10 bad ppt upper 853684 savings ppm floor 77917
+192 39232 50 bad ppt upper 853684 savings ppm floor 37174
+192 39232 100 bad ppt upper 853684 savings ppm floor -30448
+256 38976 0 bad ppt upper 5102 savings ppm floor 80896
+256 38976 10 bad ppt upper 5102 savings ppm floor 72565
+256 38976 50 bad ppt upper 5102 savings ppm floor 31820
+256 38976 100 bad ppt upper 5102 savings ppm floor -35805
+384 38464 0 bad ppt upper 1 savings ppm floor 69222
+384 38464 10 bad ppt upper 1 savings ppm floor 60889
+384 38464 50 bad ppt upper 1 savings ppm floor 20140
+384 38464 100 bad ppt upper 1 savings ppm floor -47489

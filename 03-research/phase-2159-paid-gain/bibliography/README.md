@@ -1,0 +1,2 @@
+# Title screen
+2026-12-31 GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md searched for robust phase estimation, gate calibration, coherent error amplification and quantum drift. Lead “Heisenberg-limited calibration of entangling gates with robust phase estimation”. No external theorem used. Repetition calibration treated as prior art. Full texts, other years, citation chains and priority unaudited.

@@ -10263,3 +10263,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | PL2158F | At most 46 slots. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2158-positive-loops/LAW.md) |
 | PL2158G | At least 10.3355 percent for specified faults. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2158-positive-loops/LAW.md) |
 | PL2158H | Drift remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2158-positive-loops/LAW.md) |
+| PG2159A | Two banks with bounded transfer mismatch. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2159-paid-gain/LAW.md) |
+| PG2159B | Correct sign bounds baseline residual by .003. | PROVED | DERIVED | [Proof](../03-research/phase-2159-paid-gain/LAW.md) |
+| PG2159C | Failure price bounded after projection. | PROVED | DERIVED | [Proof](../03-research/phase-2159-paid-gain/LAW.md) |
+| PG2159D | Slot drift costs at most seven pi times its envelope per compilation. | PROVED | DERIVED | [Proof](../03-research/phase-2159-paid-gain/LAW.md) |
+| PG2159E | Unconditional paid risk bound. | PROVED | DERIVED | [Proof](../03-research/phase-2159-paid-gain/LAW.md) |
+| PG2159F | 79232 electrons suffice in the model. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2159-paid-gain/LAW.md) |
+| PG2159G | At least 7.7917 percent at ten ppm. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2159-paid-gain/LAW.md) |
+| PG2159H | One pilot length aliases baselines separated by 1/24. | NO-GO | DERIVED | [Proof](../03-research/phase-2159-paid-gain/LAW.md) |

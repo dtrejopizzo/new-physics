@@ -65402,3 +65402,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Unmeasured variations.
 - **Reopens if** Drift model.
 - **Where** [Proof](../03-research/phase-2158-positive-loops/LAW.md)
+
+### 2159-1 — Clock
+- **Target** Clock?
+- **Idea** Separate epochs. Charge pilots.
+- **Outcome** CONDITIONAL. Two banks with bounded transfer mismatch.
+- **Why it stops** Exogenous drift.
+- **Reopens if** Adaptive faults.
+- **Where** [Proof](../03-research/phase-2159-paid-gain/LAW.md)
+
+### 2159-2 — Trim
+- **Target** Trim?
+- **Idea** Repeat a half turn. Trim by sign.
+- **Outcome** PROVED. Correct sign bounds baseline residual by .003.
+- **Why it stops** Coarse range.
+- **Reopens if** Wider offsets.
+- **Where** [Proof](../03-research/phase-2159-paid-gain/LAW.md)
+
+### 2159-3 — Failure
+- **Target** Failure?
+- **Idea** Tilt bounded readings. Union four tests.
+- **Outcome** PROVED. Failure price bounded after projection.
+- **Why it stops** Independent pilots.
+- **Reopens if** Dependent pilots.
+- **Where** [Proof](../03-research/phase-2159-paid-gain/LAW.md)
+
+### 2159-4 — Slots
+- **Target** Slots?
+- **Idea** Integrate angular error. Sum the word.
+- **Outcome** PROVED. Slot drift costs at most seven pi times its envelope per compilation.
+- **Why it stops** Area errors.
+- **Reopens if** Axis drift.
+- **Where** [Proof](../03-research/phase-2159-paid-gain/LAW.md)
+
+### 2159-5 — Risk
+- **Target** Risk?
+- **Idea** Scale variance. Include bad pilots.
+- **Outcome** PROVED. Unconditional paid risk bound.
+- **Why it stops** Known transfer envelope.
+- **Reopens if** Learned envelope.
+- **Where** [Proof](../03-research/phase-2159-paid-gain/LAW.md)
+
+### 2159-6 — Timing
+- **Target** Timing?
+- **Idea** Allocate pilot slots. Count spectators.
+- **Outcome** CONDITIONAL. 79232 electrons suffice in the model.
+- **Why it stops** Unverified timing.
+- **Reopens if** Measured contrast.
+- **Where** [Proof](../03-research/phase-2159-paid-gain/LAW.md)
+
+### 2159-7 — Margin
+- **Target** Margin?
+- **Idea** Enclose the exponential. Compare full reference.
+- **Outcome** NUMERICAL. At least 7.7917 percent at ten ppm.
+- **Why it stops** Model comparison.
+- **Reopens if** Other transfer bounds.
+- **Where** [Proof](../03-research/phase-2159-paid-gain/LAW.md)
+
+### 2159-8 — Alias
+- **Target** Alias?
+- **Idea** Shift the baseline. Compare records.
+- **Outcome** NO-GO. One pilot length aliases baselines separated by 1/24.
+- **Why it stops** Fixed repetition.
+- **Reopens if** Multiple lengths.
+- **Where** [Proof](../03-research/phase-2159-paid-gain/LAW.md)

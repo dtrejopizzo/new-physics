@@ -4430,3 +4430,5 @@ c2baffbafe8fb73632ab652991819681965985cca8b6d272637f0399c6115dae  03-research/ph
 0a9a02669d6c6fb0a83bc5dfb744a641252730f784eeedf402c7f949b8d63a02  03-research/phase-2157-complementary-turns/experiments/control.txt
 3c5b4bd3d1c85ba1451dd578c181bbc03a953a334c2d1438268c6dbcf823dd21  03-research/phase-2158-positive-loops/checks/control.py
 18f06ab922537c983b686406fe29917b5e2c53c90a903d93b1013f2beeb8087e  03-research/phase-2158-positive-loops/experiments/control.txt
+7554ab29c7ed526ed5b2e9416c32b3231af7e15fd63ed04fa5a04c7d56c2de81  03-research/phase-2159-paid-gain/checks/control.py
+1b517c0049811f7526821ace76d464bc0d8ca1879716738449325c2d3620929e  03-research/phase-2159-paid-gain/experiments/control.txt
