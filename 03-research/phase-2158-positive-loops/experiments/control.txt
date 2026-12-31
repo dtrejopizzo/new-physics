@@ -1,0 +1,7 @@
+15 9 18 5 savings ppm floor 109774
+15 9 18 7 savings ppm floor 98342
+15 9 18 10 savings ppm floor 60391
+20 9 18 5 savings ppm floor 103355
+2 XTTYXY YXYTTX 7
+3 XTTTYXY YXYTTTX 8
+4 XTTTTYXY YXYTTTTX 9

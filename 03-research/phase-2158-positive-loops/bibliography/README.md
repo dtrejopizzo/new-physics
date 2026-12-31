@@ -1,0 +1,2 @@
+# Screening before proof
+2026-12-31 GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md. Title screen for dynamically corrected gates, Eulerian decoupling, composite pulses and robust quantum gates included “An automated geometric space curve approach for designing dynamically corrected gates” and “A Fundamental Bound for Robust Quantum Gate Control”. No result imported. Pulse control is prior art. Equivalence, full texts, older literature and citations remain open.

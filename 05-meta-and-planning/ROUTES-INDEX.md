@@ -65338,3 +65338,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Unknown transfer.
 - **Reopens if** Asymmetric model.
 - **Where** [Proof](../03-research/phase-2157-complementary-turns/LAW.md)
+
+### 2158-1 — Alphabet
+- **Target** Alphabet?
+- **Idea** Choose cube frames. Use perpendicular half turns.
+- **Outcome** CONDITIONAL. Positive commands suffice as alphabet.
+- **Why it stops** Axis control.
+- **Reopens if** Restricted axes.
+- **Where** [Proof](../03-research/phase-2158-positive-loops/LAW.md)
+
+### 2158-2 — Compilation
+- **Target** Compilation?
+- **Idea** Prepend full turns. Reverse toggled errors.
+- **Outcome** PROVED. Opposite gains need no matching.
+- **Why it stops** Stable repeats.
+- **Reopens if** Drifting repeats.
+- **Where** [Proof](../03-research/phase-2158-positive-loops/LAW.md)
+
+### 2158-3 — Residual
+- **Target** Residual?
+- **Idea** Average commutators. Bound third derivatives.
+- **Outcome** PROVED. Quadratic averaged control bound.
+- **Why it stops** Averaged only.
+- **Reopens if** Correlated branches.
+- **Where** [Proof](../03-research/phase-2158-positive-loops/LAW.md)
+
+### 2158-4 — Coaxial
+- **Target** Coaxial?
+- **Idea** Repeat the target. Differentiate gain.
+- **Outcome** NO-GO. Positive coaxial repeats alone fail.
+- **Why it stops** Bounded length.
+- **Reopens if** Noncommuting controls.
+- **Where** [Proof](../03-research/phase-2158-positive-loops/LAW.md)
+
+### 2158-5 — Risk
+- **Target** Risk?
+- **Idea** Condition on nominal choices. Transfer trace distance.
+- **Outcome** PROVED. Joint risk certificate with four randomized compilations.
+- **Why it stops** Ideal counts.
+- **Reopens if** Detector errors.
+- **Where** [Proof](../03-research/phase-2158-positive-loops/LAW.md)
+
+### 2158-6 — Schedule
+- **Target** Schedule?
+- **Idea** Pad all branches. Charge longer holds.
+- **Outcome** CONDITIONAL. At most 46 slots.
+- **Why it stops** Model timing.
+- **Reopens if** Measured switching.
+- **Where** [Proof](../03-research/phase-2158-positive-loops/LAW.md)
+
+### 2158-7 — Comparison
+- **Target** Comparison?
+- **Idea** Use rational bounds. Floor savings.
+- **Outcome** NUMERICAL. At least 10.3355 percent for specified faults.
+- **Why it stops** No hardware test.
+- **Reopens if** Other noise bounds.
+- **Where** [Proof](../03-research/phase-2158-positive-loops/LAW.md)
+
+### 2158-8 — Drift
+- **Target** Drift?
+- **Idea** Test repeated controls. Price calibration.
+- **Outcome** OPEN. Drift remains open.
+- **Why it stops** Unmeasured variations.
+- **Reopens if** Drift model.
+- **Where** [Proof](../03-research/phase-2158-positive-loops/LAW.md)

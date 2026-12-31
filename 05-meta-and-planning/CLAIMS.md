@@ -10255,3 +10255,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | CT2157F | One ns frame slots with headroom. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2157-complementary-turns/LAW.md) |
 | CT2157G | At least 11.6266 percent under stated envelopes. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2157-complementary-turns/LAW.md) |
 | CT2157H | Sign-specific calibration open. | OPEN | DERIVED | [Proof](../03-research/phase-2157-complementary-turns/LAW.md) |
+| PL2158A | Positive commands suffice as alphabet. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2158-positive-loops/LAW.md) |
+| PL2158B | Opposite gains need no matching. | PROVED | DERIVED | [Proof](../03-research/phase-2158-positive-loops/LAW.md) |
+| PL2158C | Quadratic averaged control bound. | PROVED | DERIVED | [Proof](../03-research/phase-2158-positive-loops/LAW.md) |
+| PL2158D | Positive coaxial repeats alone fail. | NO-GO | DERIVED | [Proof](../03-research/phase-2158-positive-loops/LAW.md) |
+| PL2158E | Joint risk certificate with four randomized compilations. | PROVED | DERIVED | [Proof](../03-research/phase-2158-positive-loops/LAW.md) |
+| PL2158F | At most 46 slots. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2158-positive-loops/LAW.md) |
+| PL2158G | At least 10.3355 percent for specified faults. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2158-positive-loops/LAW.md) |
+| PL2158H | Drift remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2158-positive-loops/LAW.md) |

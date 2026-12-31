@@ -300,3 +300,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2156](../03-research/phase-2156-rotation-shield/LAW.md) Private cube rotations protect the mean quadratically against blind coherent errors and certify over eleven percent savings under specified pair storage noise. Priority open.
 
 [2157](../03-research/phase-2157-complementary-turns/LAW.md) Complementary turns and unequal storage retain over eleven percent savings under branch-matched one percent control errors. Priority open.
+
+[2158](../03-research/phase-2158-positive-loops/LAW.md) Positive loops tolerate independent command gains up to half a percent with over ten percent savings under specified storage noise. Priority open.
