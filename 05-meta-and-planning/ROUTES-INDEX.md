@@ -61498,3 +61498,195 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Finite fixtures.
 - **Reopens if** Other backgrounds.
 - **Where** [Proof](../03-research/phase-2096-thermal-reference/LAW.md)
+
+### 2097-1 — Rate
+- **Target** Non-Gaussian rate?
+- **Idea** Add unknown connected moments. Compare record classes.
+- **Outcome** PROVED. Joint middle occupation and outer interference preserve the thermal reference rates without Wick. Isolated pairs can lose root-N recovery.
+- **Why it stops** Independent inputs.
+- **Reopens if** Coherent collisions.
+- **Where** [Proof](../03-research/phase-2097-connected-reference/LAW.md)
+
+### 2097-2 — Exchange
+- **Target** Exchange identity?
+- **Idea** Expand the splitter. Subtract the blank.
+- **Outcome** PROVED. The joint difference equals yc minus xb.
+- **Why it stops** Stable background.
+- **Reopens if** Drift.
+- **Where** [Proof](../03-research/phase-2097-connected-reference/LAW.md)
+
+### 2097-3 — Estimator
+- **Target** Observable estimator?
+- **Idea** Count commuting outputs. Fit moments.
+- **Outcome** PROVED. Twelve groups attain the two reference rates.
+- **Why it stops** Coherent outer mixer.
+- **Reopens if** Control loss.
+- **Where** [Proof](../03-research/phase-2097-connected-reference/LAW.md)
+
+### 2097-4 — Gibbs
+- **Target** Interacting example?
+- **Idea** Perturb pair populations. Exponentiate the sectors.
+- **Outcome** PROVED. Repulsive quartic Gibbs background realizes negative cumulant.
+- **Why it stops** Packet interaction.
+- **Reopens if** Local dynamics.
+- **Where** [Proof](../03-research/phase-2097-connected-reference/LAW.md)
+
+### 2097-5 — Collective
+- **Target** Sharpness?
+- **Idea** Expand changed minors. Match nuisance pairs.
+- **Outcome** PROVED. Both lower rates hold at fixed nonzero cumulant.
+- **Why it stops** Three outputs.
+- **Reopens if** More reference rows.
+- **Where** [Proof](../03-research/phase-2097-connected-reference/LAW.md)
+
+### 2097-6 — Pairs
+- **Target** Pair access?
+- **Idea** Compensate coincidence power. Compare reduced states.
+- **Outcome** NO-GO. Pair-only access retains fourth-root error at fixed unknown strength and cumulant uncertainty.
+- **Why it stops** One pair per copy.
+- **Reopens if** Joint output.
+- **Where** [Proof](../03-research/phase-2097-connected-reference/LAW.md)
+
+### 2097-7 — Stability
+- **Target** Stability?
+- **Idea** Perturb a four-point term. Preserve bilinears.
+- **Outcome** CONDITIONAL. Source-dependent background can bias the exchange identity.
+- **Why it stops** No background monitor.
+- **Reopens if** Independent control.
+- **Where** [Proof](../03-research/phase-2097-connected-reference/LAW.md)
+
+### 2097-8 — Replay
+- **Target** Replay?
+- **Idea** Expand CAR actions. Compare rational moments.
+- **Outcome** NUMERICAL. Six compensated pairs and twelve exchange tests passed.
+- **Why it stops** Finite fixtures.
+- **Reopens if** Other inputs.
+- **Where** [Proof](../03-research/phase-2097-connected-reference/LAW.md)
+
+### 2098-1 — Rate
+- **Target** Collision rate?
+- **Idea** Insert a density pulse. Compare collision visibility classes.
+- **Outcome** PROVED. Occupation-resolved hopping separates a coherent collision phase. The weak-reference rate depends on the product of reference strength and collision visibility.
+- **Why it stops** Smeared packets.
+- **Reopens if** Spatial scattering.
+- **Where** [Proof](../03-research/phase-2098-coherent-collision/LAW.md)
+
+### 2098-2 — Pulse
+- **Target** Finite control?
+- **Idea** Integrate a bounded quartic pulse. Price its slew.
+- **Outcome** CONDITIONAL. Exact conditional phase for isolated packet storage.
+- **Why it stops** No propagation.
+- **Reopens if** Traveling fields.
+- **Where** [Proof](../03-research/phase-2098-coherent-collision/LAW.md)
+
+### 2098-3 — Tag
+- **Target** Phase separation?
+- **Idea** Toggle source sign. Resolve spectator occupation.
+- **Outcome** PROVED. H minus U removes collision phase and UV equals gain squared times rT.
+- **Why it stops** Stable inputs.
+- **Reopens if** Correlated pulse.
+- **Where** [Proof](../03-research/phase-2098-coherent-collision/LAW.md)
+
+### 2098-4 — Estimator
+- **Target** Count risk?
+- **Idea** Fit eight groups. Compare moments.
+- **Outcome** PROVED. RMS bounded by root-N plus the smaller weak-reference penalty.
+- **Why it stops** Vacancy floor.
+- **Reopens if** Near saturation.
+- **Where** [Proof](../03-research/phase-2098-coherent-collision/LAW.md)
+
+### 2098-5 — Selection
+- **Target** Full outputs?
+- **Idea** Select by packet charge. Classify double coherences.
+- **Outcome** PROVED. Four moments control the interacting lower family.
+- **Why it stops** Fixed diagonal bath.
+- **Reopens if** Further outputs.
+- **Where** [Proof](../03-research/phase-2098-coherent-collision/LAW.md)
+
+### 2098-6 — Collective
+- **Target** Sharp rate?
+- **Idea** Compensate both attenuations. Bound purifications.
+- **Outcome** PROVED. Collective detection has the same minimax order.
+- **Why it stops** Declared controls.
+- **Reopens if** Extra probes.
+- **Where** [Proof](../03-research/phase-2098-coherent-collision/LAW.md)
+
+### 2098-7 — Blind
+- **Target** Blindness?
+- **Idea** Randomize the pulse. Fill the spectator.
+- **Outcome** NO-GO. Zero visibility restores fourth-root loss and full occupancy can hide phase exactly.
+- **Why it stops** Unknown pulse.
+- **Reopens if** Independent monitoring.
+- **Where** [Proof](../03-research/phase-2098-coherent-collision/LAW.md)
+
+### 2098-8 — Replay
+- **Target** Replay?
+- **Idea** Expand CAR actions. Compare rational moments.
+- **Outcome** NUMERICAL. Sixteen tagged collision cases passed.
+- **Why it stops** Real fixtures.
+- **Reopens if** Complex cases.
+- **Where** [Proof](../03-research/phase-2098-coherent-collision/LAW.md)
+
+### 2099-1 — Drive
+- **Target** Spatial interaction?
+- **Idea** Load chiral envelopes. Integrate along characteristics.
+- **Outcome** CONDITIONAL. A bounded finite-range drive implements a spatial phase.
+- **Why it stops** Linear chiral propagation.
+- **Reopens if** Positive-energy projection.
+- **Where** [Proof](../03-research/phase-2099-chiral-return/LAW.md)
+
+### 2099-2 — Original
+- **Target** Original filters?
+- **Idea** Separate retained shapes. Measure the bypass population.
+- **Outcome** PROVED. Return overlap governs the original minimax order.
+- **Why it stops** Fixed shapes.
+- **Reopens if** New filters.
+- **Where** [Proof](../03-research/phase-2099-chiral-return/LAW.md)
+
+### 2099-3 — Converse
+- **Target** Collective limit?
+- **Idea** Compare to a phase mixture. Track diagonal leakage.
+- **Outcome** PROVED. Leakage changes the lower test only at population order.
+- **Why it stops** Discarded ports.
+- **Reopens if** Resolved loss.
+- **Where** [Proof](../03-research/phase-2099-chiral-return/LAW.md)
+
+### 2099-4 — Entangled
+- **Target** Zero return?
+- **Idea** Program lobe phases. Compute row overlaps.
+- **Outcome** PROVED. An entangled zero-return pair has equal Schmidt weights.
+- **Why it stops** Driven interaction.
+- **Reopens if** Static potentials.
+- **Where** [Proof](../03-research/phase-2099-chiral-return/LAW.md)
+
+### 2099-5 — Recovery
+- **Target** Recovery?
+- **Idea** Measure selected tags. Eliminate unknown overlap.
+- **Outcome** PROVED. A nonvanishing weighted overlap restores root-N order at fixed reference.
+- **Why it stops** Shared gain.
+- **Reopens if** Different gains.
+- **Where** [Proof](../03-research/phase-2099-chiral-return/LAW.md)
+
+### 2099-6 — Design
+- **Target** Filter design?
+- **Idea** Bound phase variation. Select largest bins.
+- **Outcome** PROVED. One extra pair suffices for bounded gradients.
+- **Why it stops** Ideal filtering.
+- **Reopens if** Finite slew.
+- **Where** [Proof](../03-research/phase-2099-chiral-return/LAW.md)
+
+### 2099-7 — Ramp
+- **Target** Arbitrary gradients?
+- **Idea** Ramp the phase. Test Fourier tails.
+- **Outcome** NO-GO. Finite menus lack a uniform overlap floor.
+- **Why it stops** Fixed filters.
+- **Reopens if** Adaptive menus.
+- **Where** [Proof](../03-research/phase-2099-chiral-return/LAW.md)
+
+### 2099-8 — Replay
+- **Target** Replay?
+- **Idea** Compute Eisenstein products. Check leakage.
+- **Outcome** NUMERICAL. Exact zero return and squared certificate 1/54 verified.
+- **Why it stops** Lobe examples.
+- **Reopens if** Other envelopes.
+- **Where** [Proof](../03-research/phase-2099-chiral-return/LAW.md)

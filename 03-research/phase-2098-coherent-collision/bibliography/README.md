@@ -1,0 +1,2 @@
+# Preliminary index
+2026-12-31 GS arxiv-kb-tex listados/physics/quant-ph/quant-ph-2025.md. Title search collisional model, fermionic interferometry, electron controlled phase and collision model. First five included Transient Dynamics and Homogenization in Incoherent Collision Models and Non-positive energy quasidistributions in coherent collision models. No result imported. Index only. Independent priority review including mesoscopic dephasing pending. Continue to design.

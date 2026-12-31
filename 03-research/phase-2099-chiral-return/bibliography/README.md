@@ -1,0 +1,2 @@
+# Index screen
+2026-12-31 GS arxiv-kb-tex listados/physics/quant-ph/quant-ph-2025.md. Two-particle scattering, chiral interaction, wavepacket scattering and photon scattering title search returned three titles including Entanglement spectrum and Schmidt mode evolution during two-particle scattering. Index only. No imported results. Priority open for multimode scattering and passive calibration. Continue to design.

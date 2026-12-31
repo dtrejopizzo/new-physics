@@ -178,3 +178,9 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2095](../03-research/phase-2095-thermal-anchor/LAW.md) Signed routing matches post-control gains. Thermal two-mode minimax trace error scales as N^(−1/2) plus √w N^(−1/4) for gain width w. Priority open.
 
 [2096](../03-research/phase-2096-thermal-reference/LAW.md) A third thermal mode restores root-N recovery at fixed nonzero strength. Known and uncertain strengths have distinct weak-reference transitions. Priority open.
+
+[2097](../03-research/phase-2097-connected-reference/LAW.md) Joint middle occupation and outer interference preserve the thermal reference rates without Wick. Isolated pairs can lose root-N recovery. Priority open.
+
+[2098](../03-research/phase-2098-coherent-collision/LAW.md) Occupation-resolved hopping separates a coherent collision phase. The weak-reference rate depends on the product of reference strength and collision visibility. Priority open.
+
+[2099](../03-research/phase-2099-chiral-return/LAW.md) Chiral deformation can erase return to the original filters. A second filter pair restores root-N precision under fixed gradient and reference bounds. Priority open.

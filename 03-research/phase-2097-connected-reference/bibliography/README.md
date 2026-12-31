@@ -1,0 +1,2 @@
+# Index screen
+2026-12-31 GS arxiv-kb-tex listados/physics/quant-ph/quant-ph-2025.md title search for fermionic tomography or correlations, non-Gaussian fermions and higher-order coherence. First five included Measuring Non-Gaussian Magic in Fermions and Fermionic-Adapted Shadow Tomography for dynamical correlation functions. Index only. No external result imported. Priority open including exchange interference and connected correlation subtraction. Continue to design.

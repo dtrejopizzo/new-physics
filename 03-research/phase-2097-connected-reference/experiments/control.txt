@@ -1,0 +1,6 @@
+1/8 1/8 16673/17680 compensated
+1/8 1/16 16673/17680 compensated
+1/4 1/8 4385/4624 compensated
+1/4 1/16 4385/4624 compensated
+1/2 1/8 1313/1360 compensated
+1/2 1/16 1313/1360 compensated

@@ -1,0 +1,4 @@
+-1 four exact tag and exchange cases
+0 four exact tag and exchange cases
+1/3 four exact tag and exchange cases
+1 four exact tag and exchange cases

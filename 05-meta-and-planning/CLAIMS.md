@@ -9775,3 +9775,27 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | TR2096F | Collective detection obeys the same crossover orders. | PROVED | DERIVED | [Proof](../03-research/phase-2096-thermal-reference/LAW.md) |
 | TR2096G | Fourth-root penalty survives sufficiently weak references at fixed width. | NO-GO | DERIVED | [Proof](../03-research/phase-2096-thermal-reference/LAW.md) |
 | TR2096H | Forty rational pairs passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2096-thermal-reference/LAW.md) |
+| CR2097A | Joint middle occupation and outer interference preserve the thermal reference rates without Wick. Isolated pairs can lose root-N recovery. | PROVED | DERIVED | [Proof](../03-research/phase-2097-connected-reference/LAW.md) |
+| CR2097B | The joint difference equals yc minus xb. | PROVED | DERIVED | [Proof](../03-research/phase-2097-connected-reference/LAW.md) |
+| CR2097C | Twelve groups attain the two reference rates. | PROVED | DERIVED | [Proof](../03-research/phase-2097-connected-reference/LAW.md) |
+| CR2097D | Repulsive quartic Gibbs background realizes negative cumulant. | PROVED | DERIVED | [Proof](../03-research/phase-2097-connected-reference/LAW.md) |
+| CR2097E | Both lower rates hold at fixed nonzero cumulant. | PROVED | DERIVED | [Proof](../03-research/phase-2097-connected-reference/LAW.md) |
+| CR2097F | Pair-only access retains fourth-root error at fixed unknown strength and cumulant uncertainty. | NO-GO | DERIVED | [Proof](../03-research/phase-2097-connected-reference/LAW.md) |
+| CR2097G | Source-dependent background can bias the exchange identity. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2097-connected-reference/LAW.md) |
+| CR2097H | Six compensated pairs and twelve exchange tests passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2097-connected-reference/LAW.md) |
+| CC2098A | Occupation-resolved hopping separates a coherent collision phase. The weak-reference rate depends on the product of reference strength and collision visibility. | PROVED | DERIVED | [Proof](../03-research/phase-2098-coherent-collision/LAW.md) |
+| CC2098B | Exact conditional phase for isolated packet storage. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2098-coherent-collision/LAW.md) |
+| CC2098C | H minus U removes collision phase and UV equals gain squared times rT. | PROVED | DERIVED | [Proof](../03-research/phase-2098-coherent-collision/LAW.md) |
+| CC2098D | RMS bounded by root-N plus the smaller weak-reference penalty. | PROVED | DERIVED | [Proof](../03-research/phase-2098-coherent-collision/LAW.md) |
+| CC2098E | Four moments control the interacting lower family. | PROVED | DERIVED | [Proof](../03-research/phase-2098-coherent-collision/LAW.md) |
+| CC2098F | Collective detection has the same minimax order. | PROVED | DERIVED | [Proof](../03-research/phase-2098-coherent-collision/LAW.md) |
+| CC2098G | Zero visibility restores fourth-root loss and full occupancy can hide phase exactly. | NO-GO | DERIVED | [Proof](../03-research/phase-2098-coherent-collision/LAW.md) |
+| CC2098H | Sixteen tagged collision cases passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2098-coherent-collision/LAW.md) |
+| DR2099A | A bounded finite-range drive implements a spatial phase. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2099-chiral-return/LAW.md) |
+| DR2099B | Return overlap governs the original minimax order. | PROVED | DERIVED | [Proof](../03-research/phase-2099-chiral-return/LAW.md) |
+| DR2099C | Leakage changes the lower test only at population order. | PROVED | DERIVED | [Proof](../03-research/phase-2099-chiral-return/LAW.md) |
+| DR2099D | An entangled zero-return pair has equal Schmidt weights. | PROVED | DERIVED | [Proof](../03-research/phase-2099-chiral-return/LAW.md) |
+| DR2099E | A nonvanishing weighted overlap restores root-N order at fixed reference. | PROVED | DERIVED | [Proof](../03-research/phase-2099-chiral-return/LAW.md) |
+| DR2099F | One extra pair suffices for bounded gradients. | PROVED | DERIVED | [Proof](../03-research/phase-2099-chiral-return/LAW.md) |
+| DR2099G | Finite menus lack a uniform overlap floor. | NO-GO | DERIVED | [Proof](../03-research/phase-2099-chiral-return/LAW.md) |
+| DR2099H | Exact zero return and squared certificate 1/54 verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2099-chiral-return/LAW.md) |

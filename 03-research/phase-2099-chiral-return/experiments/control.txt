@@ -1,0 +1,5 @@
+zero return, two equal weights, squared certificate 1/54
+return, leakage 0 1
+return, leakage 3/5 16/25
+return, leakage 4/5 9/25
+return, leakage 1 0

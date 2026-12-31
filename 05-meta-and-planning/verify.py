@@ -17,6 +17,9 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2099-chiral-return/checks/control.py": ("c896d8460e80ee7636383863a43063586add1c53e17fc834864cb132d278984a", "03-research/phase-2099-chiral-return/experiments/control.txt"),
+    "03-research/phase-2098-coherent-collision/checks/control.py": ("c43b75fcfed9f42f1c3a0380ddbb11435e76682bfbeaa5acb1b31152d10e1206", "03-research/phase-2098-coherent-collision/experiments/control.txt"),
+    "03-research/phase-2097-connected-reference/checks/control.py": ("9fd25cc90789ffab49832a5cd82864da79a7081653155dbe1e0e9a42c144cf98", "03-research/phase-2097-connected-reference/experiments/control.txt"),
     "03-research/phase-2096-thermal-reference/checks/control.py": ("5ecb9c9e669510d5d11fd95c140a697e2a3840c70bb64503a219ec2b7def0bf0", "03-research/phase-2096-thermal-reference/experiments/control.txt"),
     "03-research/phase-2095-thermal-anchor/checks/control.py": ("2ced5910cf08ba2f44d3afa2763ba6f1f4185a18fb64680dd80ea04e1afeae95", "03-research/phase-2095-thermal-anchor/experiments/control.txt"),
     "03-research/phase-2094-anchor-tomography/checks/control.py": ("314215c48808a28769e9d46dd43106f7eca889ce4d2ba38211cfa23e87c096a3", "03-research/phase-2094-anchor-tomography/experiments/control.txt"),
