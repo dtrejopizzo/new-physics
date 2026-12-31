@@ -246,3 +246,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2129](../03-research/phase-2129-record-replacement/LAW.md) At twenty ppm record variation, orientation saves at least 5.83% and 4.87% of worst raw squared error. Projection changes the benchmark. Priority open.
 
 [2130](../03-research/phase-2130-projected-replacement/LAW.md) After local projection, twenty ppm record contamination changes relative orientation advantage by less than 0.16 percentage points. Priority open.
+
+[2131](../03-research/phase-2131-projection-transform/LAW.md) Scalar slice laws recover projected risk with shared calibration. The retained angular and mask integrals remain unevaluated. Priority open.

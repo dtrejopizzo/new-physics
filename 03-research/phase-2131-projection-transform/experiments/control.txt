@@ -1,0 +1,4 @@
+support envelope thousandths upper 1946
+frequencies 6000 exponent lower 33 line truncation times 1e18 upper 2
+finite transfer times 1e12 upper 10
+multi-batch mask remainder times 1e12 upper 38

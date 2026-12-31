@@ -63674,3 +63674,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Missing directional tails.
 - **Reopens if** Tail certificate.
 - **Where** [Proof](../03-research/phase-2130-projected-replacement/LAW.md)
+
+### 2131-1 — Record
+- **Target** Which settings?
+- **Idea** Condition on frame. Retain leave-out gains.
+- **Outcome** CONDITIONAL. The raw vector depends on total and local counts.
+- **Why it stops** Balanced experiment.
+- **Reopens if** Other schedules.
+- **Where** [Proof](../03-research/phase-2131-projection-transform/LAW.md)
+
+### 2131-2 — Slices
+- **Target** Projection?
+- **Idea** Average scalar slices. Integrate along the axis.
+- **Outcome** PROVED. Two scalar functions exactly recover projected loss.
+- **Why it stops** Three coordinates.
+- **Reopens if** Other dimension.
+- **Where** [Proof](../03-research/phase-2131-projection-transform/LAW.md)
+
+### 2131-3 — Counts
+- **Target** Tag dependence?
+- **Idea** Mark batch counts. Extract total degree.
+- **Outcome** PROVED. Coefficient extraction retains intra-batch correlations.
+- **Why it stops** Independent batches.
+- **Reopens if** Dependent settings.
+- **Where** [Proof](../03-research/phase-2131-projection-transform/LAW.md)
+
+### 2131-4 — Damping
+- **Target** Decay?
+- **Idea** Condition on commuting tags. Bound Gaussian overlap.
+- **Outcome** PROVED. A count cutoff supplies uniform transform decay for the displayed fits.
+- **Why it stops** Zero gains excluded.
+- **Reopens if** Other fits.
+- **Where** [Proof](../03-research/phase-2131-projection-transform/LAW.md)
+
+### 2131-5 — Period
+- **Target** Wrapping?
+- **Idea** Bound coordinate tails. Split the gain.
+- **Outcome** PROVED. Period four suffices with explicitly priced tails.
+- **Why it stops** Chosen coefficients.
+- **Reopens if** Different resources.
+- **Where** [Proof](../03-research/phase-2131-projection-transform/LAW.md)
+
+### 2131-6 — Frequency
+- **Target** Frequency tail?
+- **Idea** Integrate by parts. Sum the Gaussian envelope.
+- **Outcome** PROVED. A finite frequency formula retains angular information.
+- **Why it stops** Angular quadrature pending.
+- **Reopens if** Faster reduction.
+- **Where** [Proof](../03-research/phase-2131-projection-transform/LAW.md)
+
+### 2131-7 — Readout
+- **Target** Readout?
+- **Idea** Freeze midpoint labels. Separate single-batch masks.
+- **Outcome** PROVED. Finite transfer avoids differentiating projection.
+- **Why it stops** Single-batch costs required.
+- **Reopens if** Mask integration.
+- **Where** [Proof](../03-research/phase-2131-projection-transform/LAW.md)
+
+### 2131-8 — Precision
+- **Target** Precision?
+- **Idea** Bound remainders. Test slice identities.
+- **Outcome** NUMERICAL. Transfer and multi-batch remainder together cost less than five times ten to the minus eleven for the tested fits.
+- **Why it stops** Retained transforms pending.
+- **Reopens if** Independent review.
+- **Where** [Proof](../03-research/phase-2131-projection-transform/LAW.md)

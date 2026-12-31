@@ -10047,3 +10047,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | PR2130F | The increment bounds survive minimization. | PROVED | DERIVED | [Proof](../03-research/phase-2130-projected-replacement/LAW.md) |
 | PR2130G | Relative advantage changes by less than 0.16 percentage points. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2130-projected-replacement/LAW.md) |
 | PR2130H | Strict projected advantage unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2130-projected-replacement/LAW.md) |
+| PT2131A | The raw vector depends on total and local counts. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2131-projection-transform/LAW.md) |
+| PT2131B | Two scalar functions exactly recover projected loss. | PROVED | DERIVED | [Proof](../03-research/phase-2131-projection-transform/LAW.md) |
+| PT2131C | Coefficient extraction retains intra-batch correlations. | PROVED | DERIVED | [Proof](../03-research/phase-2131-projection-transform/LAW.md) |
+| PT2131D | A count cutoff supplies uniform transform decay for the displayed fits. | PROVED | DERIVED | [Proof](../03-research/phase-2131-projection-transform/LAW.md) |
+| PT2131E | Period four suffices with explicitly priced tails. | PROVED | DERIVED | [Proof](../03-research/phase-2131-projection-transform/LAW.md) |
+| PT2131F | A finite frequency formula retains angular information. | PROVED | DERIVED | [Proof](../03-research/phase-2131-projection-transform/LAW.md) |
+| PT2131G | Finite transfer avoids differentiating projection. | PROVED | DERIVED | [Proof](../03-research/phase-2131-projection-transform/LAW.md) |
+| PT2131H | Transfer and multi-batch remainder together cost less than five times ten to the minus eleven for the tested fits. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2131-projection-transform/LAW.md) |

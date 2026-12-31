@@ -1,0 +1,2 @@
+# Screen
+2026-12-31. GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md title scan for characteristic function, projected tomography, Radon transform and full counting statistics. Leads include Measuring full counting statistics in a trapped-ion quantum simulator and Deterministic Equations for Feedback Control of Open Quantum Systems III. Title scope only. No imported results. Priority and full texts pending.
