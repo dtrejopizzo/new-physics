@@ -4470,3 +4470,5 @@ cd8c05f0f5681dc50f8aa332822776945bdaff94e7675dee084e9c73d2f630b0  03-research/ph
 8a59c1bc5b705c93741fffce36704de63ce15cfbc64cb42f1cd28724727fdd71  03-research/phase-2177-loss-converse/experiments/control.txt
 13bce78686f6382d20fef7b649584f72417056505b6cdcc63911e70e9918694d  03-research/phase-2178-adaptive-readout/checks/control.py
 fbd66c560f9d60f364d6181ac9326096f4d661e9a83ed627878c5613280ac71b  03-research/phase-2178-adaptive-readout/experiments/control.txt
+22164f30ff03e1e900184986370c9a66a15e33cd7499018cf33a8ccb4e7dbd44  03-research/phase-2179-singlet-feedback/checks/control.py
+78b4ee5982f39561c12942e88c5ce83973376b6d7b6e4c598219edce66b91875  03-research/phase-2179-singlet-feedback/experiments/control.txt

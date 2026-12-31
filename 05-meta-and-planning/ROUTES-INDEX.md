@@ -66682,3 +66682,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Bounds overlap.
 - **Reopens if** Estimate attenuation.
 - **Where** [Proof](../03-research/phase-2178-adaptive-readout/LAW.md)
+
+### 2179-1 — Scope
+- **Target** Scope?
+- **Idea** Keep the adaptive menu. Lower the efficiency guarantee.
+- **Outcome** CONDITIONAL. Matched adaptive experiment.
+- **Why it stops** Trusted gates.
+- **Reopens if** Gate error.
+- **Where** [Proof](../03-research/phase-2179-singlet-feedback/LAW.md)
+
+### 2179-2 — Prefixes
+- **Target** Prefixes?
+- **Idea** Center rotated products. Use the relative rotation axis.
+- **Outcome** PROVED. Effective prefixes depend on lost sensitivity.
+- **Why it stops** Fixed tensor.
+- **Reopens if** Variable tensor.
+- **Where** [Proof](../03-research/phase-2179-singlet-feedback/LAW.md)
+
+### 2179-3 — Trace
+- **Target** Adaptive trace?
+- **Idea** Bound directional inflation. Maximize before integration.
+- **Outcome** PROVED. Improved radial converse.
+- **Why it stops** Trace relaxation.
+- **Reopens if** Matrix envelope.
+- **Where** [Proof](../03-research/phase-2179-singlet-feedback/LAW.md)
+
+### 2179-4 — Feedback
+- **Target** Feedback?
+- **Idea** Thin discordant clicks. Use remaining pairs for corrected readout.
+- **Outcome** PROVED. Exact conditional attenuation and singlet formulas.
+- **Why it stops** Stable rates.
+- **Reopens if** Drift.
+- **Where** [Proof](../03-research/phase-2179-singlet-feedback/LAW.md)
+
+### 2179-5 — Dependence
+- **Target** Dependence?
+- **Idea** Remove diagonal products. Keep singlet covariance.
+- **Outcome** PROVED. Finite shared calibration bound.
+- **Why it stops** Independent pairs.
+- **Reopens if** Correlated preparation.
+- **Where** [Proof](../03-research/phase-2179-singlet-feedback/LAW.md)
+
+### 2179-6 — Coverage
+- **Target** Coverage?
+- **Idea** Enclose the gain endpoints. Price pilot and empty counts.
+- **Outcome** PROVED. Continuous parameter enclosure.
+- **Why it stops** Fixed divisor coefficients.
+- **Reopens if** Retuning.
+- **Where** [Proof](../03-research/phase-2179-singlet-feedback/LAW.md)
+
+### 2179-7 — Gap
+- **Target** Gap?
+- **Idea** Compare rational ceilings. Use the adaptive floor.
+- **Outcome** NUMERICAL. Separation above .51 percent with efficiencies from .95 at h from .695.
+- **Why it stops** Strong singlet baseline.
+- **Reopens if** Wider input class.
+- **Where** [Proof](../03-research/phase-2179-singlet-feedback/LAW.md)
+
+### 2179-8 — Source
+- **Target** Source envelope?
+- **Idea** Check weaker singlets. Retain overlap.
+- **Outcome** OPEN. Full input class open.
+- **Why it stops** Unknown baseline.
+- **Reopens if** Estimate from double clicks.
+- **Where** [Proof](../03-research/phase-2179-singlet-feedback/LAW.md)

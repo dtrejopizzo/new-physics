@@ -10423,3 +10423,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | AR2178F | Joint finite error bound. | PROVED | DERIVED | [Proof](../03-research/phase-2178-adaptive-readout/LAW.md) |
 | AR2178G | Over 4.8 percent separation at .99 and h at least .695. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2178-adaptive-readout/LAW.md) |
 | AR2178H | Original adaptive range unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2178-adaptive-readout/LAW.md) |
+| SC2179A | Matched adaptive experiment. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2179-singlet-feedback/LAW.md) |
+| SC2179B | Effective prefixes depend on lost sensitivity. | PROVED | DERIVED | [Proof](../03-research/phase-2179-singlet-feedback/LAW.md) |
+| SC2179C | Improved radial converse. | PROVED | DERIVED | [Proof](../03-research/phase-2179-singlet-feedback/LAW.md) |
+| SC2179D | Exact conditional attenuation and singlet formulas. | PROVED | DERIVED | [Proof](../03-research/phase-2179-singlet-feedback/LAW.md) |
+| SC2179E | Finite shared calibration bound. | PROVED | DERIVED | [Proof](../03-research/phase-2179-singlet-feedback/LAW.md) |
+| SC2179F | Continuous parameter enclosure. | PROVED | DERIVED | [Proof](../03-research/phase-2179-singlet-feedback/LAW.md) |
+| SC2179G | Separation above .51 percent with efficiencies from .95 at h from .695. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2179-singlet-feedback/LAW.md) |
+| SC2179H | Full input class open. | OPEN | DERIVED | [Proof](../03-research/phase-2179-singlet-feedback/LAW.md) |
