@@ -9935,3 +9935,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | CG2116F | RMS below .01440944 and .01363983 at the two settings. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2116-common-gain/LAW.md) |
 | CG2116G | Positive half-percent gain defeats the raw comparison. | NO-GO | DERIVED | [Proof](../03-research/phase-2116-common-gain/LAW.md) |
 | CG2116H | Unmatched calibration remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2116-common-gain/LAW.md) |
+| SG2117A | Independent pilot and data gains preserve the conditional separation, and direct pilots can omit all earlier-angle rotations. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2117-split-gains/LAW.md) |
+| SG2117B | The direct probe uses zero-angle moments. | PROVED | DERIVED | [Proof](../03-research/phase-2117-split-gains/LAW.md) |
+| SG2117C | Only data response carries the translation multiplier. | PROVED | DERIVED | [Proof](../03-research/phase-2117-split-gains/LAW.md) |
+| SG2117D | Bidegree 70 by 68 covers the gain dependence. | PROVED | DERIVED | [Proof](../03-research/phase-2117-split-gains/LAW.md) |
+| SG2117E | Both protocols beat the adaptive thresholds across the tested boxes. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2117-split-gains/LAW.md) |
+| SG2117F | No fixed scalar beats the thresholds for the raw design. | NO-GO | DERIVED | [Proof](../03-research/phase-2117-split-gains/LAW.md) |
+| SG2117G | 59 pilot primitives remain sufficient. | PROVED | DERIVED | [Proof](../03-research/phase-2117-split-gains/LAW.md) |
+| SG2117H | Total charge alone cannot identify the direct pilot response. | NO-GO | DERIVED | [Proof](../03-research/phase-2117-split-gains/LAW.md) |

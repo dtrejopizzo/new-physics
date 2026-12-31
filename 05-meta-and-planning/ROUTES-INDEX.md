@@ -62778,3 +62778,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Single multiplier.
 - **Reopens if** Bivariate enclosure.
 - **Where** [Proof](../03-research/phase-2116-common-gain/LAW.md)
+
+### 2117-1 — Gains
+- **Target** Independent gains?
+- **Idea** Split physical paths. Enclose the rectangle.
+- **Outcome** CONDITIONAL. Independent pilot and data gains preserve the conditional separation, and direct pilots can omit all earlier-angle rotations.
+- **Why it stops** Static multipliers.
+- **Reopens if** Time variation.
+- **Where** [Proof](../03-research/phase-2117-split-gains/LAW.md)
+
+### 2117-2 — Probe
+- **Target** Direct probe?
+- **Idea** Measure the nominal spectrum. Retune the intercept.
+- **Outcome** PROVED. The direct probe uses zero-angle moments.
+- **Why it stops** Known inputs.
+- **Reopens if** Unknown sources.
+- **Where** [Proof](../03-research/phase-2117-split-gains/LAW.md)
+
+### 2117-3 — Risk
+- **Target** Risk?
+- **Idea** Condition on nuisances. Separate gain moments.
+- **Outcome** PROVED. Only data response carries the translation multiplier.
+- **Why it stops** Nominal spectral labels.
+- **Reopens if** Scaled labels.
+- **Where** [Proof](../03-research/phase-2117-split-gains/LAW.md)
+
+### 2117-4 — Enclosure
+- **Target** Certificate?
+- **Idea** Shift both axes. Sum absolute deviations.
+- **Outcome** PROVED. Bidegree 70 by 68 covers the gain dependence.
+- **Why it stops** Order 34.
+- **Reopens if** Other variances.
+- **Where** [Proof](../03-research/phase-2117-split-gains/LAW.md)
+
+### 2117-5 — Margins
+- **Target** Margins?
+- **Idea** Compare radial endpoints. Include storage errors.
+- **Outcome** NUMERICAL. Both protocols beat the adaptive thresholds across the tested boxes.
+- **Why it stops** Conditional controls.
+- **Reopens if** Hardware audit.
+- **Where** [Proof](../03-research/phase-2117-split-gains/LAW.md)
+
+### 2117-6 — Fixed
+- **Target** Fixed gain?
+- **Idea** Test two bath corners. Separate by convexity.
+- **Outcome** NO-GO. No fixed scalar beats the thresholds for the raw design.
+- **Why it stops** No clipping or data-dependent gain.
+- **Reopens if** Self-calibration.
+- **Where** [Proof](../03-research/phase-2117-split-gains/LAW.md)
+
+### 2117-7 — Counts
+- **Target** Counts?
+- **Idea** Delete pilot conjugations. Keep spectral readout.
+- **Outcome** PROVED. 59 pilot primitives remain sufficient.
+- **Why it stops** Ideal gates.
+- **Reopens if** Different encoding.
+- **Where** [Proof](../03-research/phase-2117-split-gains/LAW.md)
+
+### 2117-8 — Calibration
+- **Target** Self-calibration?
+- **Idea** Inspect charge records. Test injectivity.
+- **Outcome** NO-GO. Total charge alone cannot identify the direct pilot response.
+- **Why it stops** Bath dependence is off diagonal in this model.
+- **Reopens if** Joint charge and pointer data.
+- **Where** [Proof](../03-research/phase-2117-split-gains/LAW.md)

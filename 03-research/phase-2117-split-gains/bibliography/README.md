@@ -1,0 +1,2 @@
+# Calibration screen
+2026-12-31. Project and context search for pilot conjugations found [2113](../../phase-2113-charge-switch/LAW.md) and [2116](../../phase-2116-common-gain/LAW.md). GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md title screen for calibration with tomography and robust quantum estimation returned no hits. No external result used. Other years, full texts and priority review pending.

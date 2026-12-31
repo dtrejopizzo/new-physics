@@ -218,3 +218,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2115](../03-research/phase-2115-paired-drift/LAW.md) Paired reversals cancel static storage offsets and preserve both separations with seven-microradian paired drift and RMS kicks. Priority open.
 
 [2116](../03-research/phase-2116-common-gain/LAW.md) Common score amplitude errors within 0.3 percent preserve both conditional risk gaps with retuned intercepts. Priority open.
+
+[2117](../03-research/phase-2117-split-gains/LAW.md) Independent pilot and data gains preserve the conditional separation, and direct pilots can omit all earlier-angle rotations. Priority open.

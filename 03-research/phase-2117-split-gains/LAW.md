@@ -1,0 +1,40 @@
+# Separate actuators and direct calibration
+## Record check
+[Design](DESIGN.md), [screen](bibliography/), [CG2116](../phase-2116-common-gain/LAW.md), [PD2115](../phase-2115-paired-drift/LAW.md), [FS2109](../phase-2109-fixed-scores/LAW.md). The direct intercepts and fixed-gain test points were chosen after inspection. Priority open.
+
+## SG2117A · CONDITIONAL · Two admissible implementations
+Keep the 96000 data copies, 4000 independent known pilots, radius, bath rectangle, short batches, gain convention and physical error allowances of CG2116. Let c multiply the unwrapped score interactions on the signal path and let h multiply the earlier random-angle conjugations on the pilot path. Both are fixed over a run. Their values need not be statistically independent. The bounds hold pointwise throughout the Cartesian product.
+
+At capture .9 and 1 respectively, for |c−1|≤.003 and |h−1|≤.005 the projected worst RMS is below .01440946 and .01363986. Alternatively remove the earlier pilot conjugations entirely (h=0) and change the gain intercepts as in B. Then, for the same data interval, the bounds are .01440942 and .01363971. Both pairs beat .014410 and .013640 under the stated model. This is not a comparison of the actual risks of the two protocols.
+
+## SG2117B · PROVED · Direct probe
+Use the random known signed axis and signed permutation of FS2109D. In the direct version immediately measure the corresponding nominal score spectrum after loading and propagation. The sign-weighted result has first two moments t(0), w(0), where the argument is the earlier-angle multiplier. Indeed the signed subtraction isolates the slope in the queried direction while the unsigned second moment averages the two opposite states to the central state. This preserves charge resolution and final orbital counting. It removes Gaussian angle draws and the need for a shared pulse scale on the two paths. It does not eliminate known state preparation or the requirement to implement the nominal measurement basis.
+
+Set G=A+C mean(U) with C=−12,−10 respectively. For the two-actuator design keep A=7.892,7.057. For direct pilots use 7.926,7.092. These add the lower-corner nominal change −C[t(0)−t(1)] rounded down in thousandths using the calculated coefficients. This compensates a calibration change at one design point only. The full box is checked separately.
+
+## SG2117C · PROVED · Bivariate law
+Use K(c,x) from CG2116C with x the squared radius. The upper polynomial before rounding has the form
+
+    x − 2x c t(c)[A+C t(h)]
+      + K(c,x) ([A+C t(h)]²+C²[w(h)−t(h)²]/4000).
+
+Equality for the exact moments holds at the diffusion cap. This follows from independence of pilot and data preparations conditional on their common nuisance, with the two separately scaled angle laws. In particular replacing both t values by the pilot response would change the bias. Retain both radial endpoints and the full degree-four Bernstein expansion in each bath variable.
+
+## SG2117D · PROVED · Enclosure
+The [replay](checks/control.py) inherits the integer moment expansion of CG2116. It first shifts each data polynomial about c=1 and each pilot polynomial about h=1, or takes only the constant coefficient in unshifted h for direct pilots. The data moment K has degree at most 70 and the pilot second gain moment at most 68. Outer products preserve their distinct coordinates. For each of the 25 bath coefficients, let b_ij denote the resulting centered coefficients. Bound it by b_00 plus the sum of |b_ij| .003^i .005^j over all other pairs. This includes mixed powers and allows opposite signs of the two offsets. The maximum bounds the full rectangle by Bernstein positivity.
+
+All angle multipliers have magnitude at most 1.005, so CG2116E's commutator, rounding and pointer tail bounds still apply separately. The direct pilot case has no earlier-angle remainder. An initial check using the narrower common-gain pilot upper guard .239 failed for direct unit capture. The replay instead checks the full enclosure inside (.141,.26). After rounding t is at least .14 and below .261, so both mean gains are positive and their maxima are at the lower endpoint. Including the finite pilot variance gives RMS gain ≤6.3 and the absolute report gain stays below 25. Hence the same paired drift, offset and residual terms apply. No change to the physical nuisance box was made.
+
+## SG2117E · NUMERICAL · Receipts
+[Output](experiments/control.txt) gives the four corner changes t(0)−t(1) in millionths rounded down. True denotes direct pilots. Each cap row gives polynomial ceiling in billionths, full ceiling in ten-billionths, RMS ceiling in hundred-millionths and benchmark in millionths. The extra .005 data diagnostic for direct pilots reports a downward raw lower bound at the upper bath corner and a truncated approximate polynomial envelope over the wider symmetric data interval, both in billionths. It is not a certification of that interval. In particular the adverse common-gain example of CG2116G used different pilots and intercepts.
+
+## SG2117F · NO-GO · One fixed scalar cannot replace calibration in this raw comparison
+Freeze the data design including n=96000, set c=1, take the outer sphere and full allowed Gaussian diffusion with no added kicks, and use the real-line unprojected estimate with fixed scalar gain z. Its squared risk is the convex quadratic x−2xt(1)z+K(1,x)z². At capture .9 set the cut to 5.7, at unit capture to 5. The replay tests these cuts directly using the data moments with the 10^(−8) error allowance, also valid at the neighboring gains of magnitude below six. At the lower bath corner risk exceeds the corresponding squared threshold at the cut and strictly decreases at cut+.05. By convexity every z at or below the cut fails there. At the upper corner the same argument with cut−.05 excludes all z at or above the cut. Output gives lower bounds at each cut in billionths. Independent random gains with a bath-independent distribution cannot help by Jensen. This does not exclude data-dependent normalization, clipping, reallocating pilots to data or another receiver.
+
+## SG2117G · PROVED · Control consequence
+The direct design needs only a finite classical choice of probe axis, sign and orientation followed by the charge-resolved spectral readout of CS2113D. The LR2114 upper count of 59 pilot primitives remains sufficient. Distinct gain errors are removed from the pilot conjugations by deleting them. Source, spectral-basis and detector errors outside the multiplier contract still draw on the original residual allowance.
+
+## SG2117H · NO-GO · Charge-only calibration
+Post-analysis corollary. For every fixed incident state and allowed loader rotation, the probability of total output charge q is the sum of the diagonal entries in its sector. In [OM2104B](../phase-2104-output-mixing/LAW.md) and [TI2103A](../phase-2103-triple-information/LAW.md) all dependence on g and b in the fixed output model is off diagonal. Thus the charge law is identical at the two bath corners. The pointer gates commute with charge, so summing out the pointer outcomes gives the same joint charge probabilities as measuring charge first on the independent triples. The conclusion also holds by conditioning successively for settings chosen from past charges alone.
+
+Nevertheless the mean direct pilot response differs between the two corners at each capture. If equal, the nominal direct gains would have equal means. Replacing them by this common deterministic mean could only improve raw real-line risk by convexity and pilot independence. The direct upper certificate already beats the two thresholds at nominal gain before projection, contradicting F. Therefore no charge-only statistic identifies that response uniformly. This does not exclude gains correlated with the data through conditioning, charge-assisted use of pointer outcomes, or reconstruction of incident coordinates from charges. Next test whether the joint charge and pointer law distinguishes the two nuisance directions at zero and nonzero signal.
