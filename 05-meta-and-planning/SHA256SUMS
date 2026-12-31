@@ -4462,3 +4462,5 @@ f99fb6de9fd155949783c8107380295f7f3bb426b5286db86aa7980f8c31e2f4  03-research/ph
 58acf0c8677d0522b3518e4f61f7c9473680229c84639cbc9b8727795b1771b5  03-research/phase-2173-random-routing/experiments/control.txt
 eb2fd9161c2089aa0fd5b0954b438f9783e24bd548cc77cb406b9301f73f158b  03-research/phase-2174-coincidence-inverse/checks/control.py
 e842b24ba47da7fe9cd5c082314c2f84d07433993bbf619a3146c4c85eb507db  03-research/phase-2174-coincidence-inverse/experiments/control.txt
+12744160a1089f62f3fcdf93171983f8a2d13775695f192d558a1388f9526ccb  03-research/phase-2175-phase-cost/checks/control.py
+1aac484b9737117628cb3ab0ffdcb648801301196b0f5b7d4439edad971e38c8  03-research/phase-2175-phase-cost/experiments/control.txt

@@ -10391,3 +10391,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | CI2174F | Joint inverse sample size squared risk. | PROVED | DERIVED | [Proof](../03-research/phase-2174-coincidence-inverse/LAW.md) |
 | CI2174G | State RMS below .027527 without separate calibration. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2174-coincidence-inverse/LAW.md) |
 | CI2174H | Efficiency frontier open. | OPEN | DERIVED | [Proof](../03-research/phase-2174-coincidence-inverse/LAW.md) |
+| PC2175A | Local two-sign comparison. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2175-phase-cost/LAW.md) |
+| PC2175B | Odd source and even nuisance scores at zero. | PROVED | DERIVED | [Proof](../03-research/phase-2175-phase-cost/LAW.md) |
+| PC2175C | Exact simultaneous local floor in isotropic model. | PROVED | DERIVED | [Proof](../03-research/phase-2175-phase-cost/LAW.md) |
+| PC2175D | Half-angle ratio identifies phase. | PROVED | DERIVED | [Proof](../03-research/phase-2175-phase-cost/LAW.md) |
+| PC2175E | Sublinear divergent pilots attain oracle local limit for isotropic sources. | PROVED | DERIVED | [Proof](../03-research/phase-2175-phase-cost/LAW.md) |
+| PC2175F | Bounded overlapping exchange block cannot attain both oracle limits. | NO-GO | DERIVED | [Proof](../03-research/phase-2175-phase-cost/LAW.md) |
+| PC2175G | Uniform assisted local limit below 5.000426. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2175-phase-cost/LAW.md) |
+| PC2175H | Whole-ball gap open. | OPEN | DERIVED | [Proof](../03-research/phase-2175-phase-cost/LAW.md) |

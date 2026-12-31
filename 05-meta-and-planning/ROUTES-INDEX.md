@@ -66426,3 +66426,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Unused redundancy.
 - **Reopens if** Joint likelihood.
 - **Where** [Proof](../03-research/phase-2174-coincidence-inverse/LAW.md)
+
+### 2175-1 — Scope
+- **Target** Scope?
+- **Idea** Keep detector labels. Use local alternatives.
+- **Outcome** CONDITIONAL. Local two-sign comparison.
+- **Why it stops** Trusted interface.
+- **Reopens if** Other records.
+- **Where** [Proof](../03-research/phase-2175-phase-cost/LAW.md)
+
+### 2175-2 — Cells
+- **Target** Cells?
+- **Idea** Condition on flags. Separate parity.
+- **Outcome** PROVED. Odd source and even nuisance scores at zero.
+- **Why it stops** Discrete ambiguity.
+- **Reopens if** Nonzero polarization.
+- **Where** [Proof](../03-research/phase-2175-phase-cost/LAW.md)
+
+### 2175-3 — Sign
+- **Target** Sign?
+- **Idea** Subtract opposite scores. Project residuals.
+- **Outcome** PROVED. Exact simultaneous local floor in isotropic model.
+- **Why it stops** Derivative constraints.
+- **Reopens if** Exchange data.
+- **Where** [Proof](../03-research/phase-2175-phase-cost/LAW.md)
+
+### 2175-4 — Resolution
+- **Target** Resolution?
+- **Idea** Restore site sign. Divide by singlet contrast.
+- **Outcome** PROVED. Half-angle ratio identifies phase.
+- **Why it stops** Stable source.
+- **Reopens if** Varying rotation.
+- **Where** [Proof](../03-research/phase-2175-phase-cost/LAW.md)
+
+### 2175-5 — Cost
+- **Target** Cost?
+- **Idea** Fit independent pilots. Average influences.
+- **Outcome** PROVED. Sublinear divergent pilots attain oracle local limit for isotropic sources.
+- **Why it stops** Local alternatives.
+- **Reopens if** Global rate.
+- **Where** [Proof](../03-research/phase-2175-phase-cost/LAW.md)
+
+### 2175-6 — Pilots
+- **Target** Fixed pilots?
+- **Idea** Restrict to common mass. Compare oracle influences.
+- **Outcome** NO-GO. Bounded overlapping exchange block cannot attain both oracle limits.
+- **Why it stops** Predetermined split.
+- **Reopens if** Adaptive instruments.
+- **Where** [Proof](../03-research/phase-2175-phase-cost/LAW.md)
+
+### 2175-7 — Numbers
+- **Target** Numbers?
+- **Idea** Enclose all occupancy intervals. Evaluate opposite signs.
+- **Outcome** NUMERICAL. Uniform assisted local limit below 5.000426.
+- **Why it stops** Asymptotic.
+- **Reopens if** Finite analysis.
+- **Where** [Proof](../03-research/phase-2175-phase-cost/LAW.md)
+
+### 2175-8 — Next
+- **Target** Next?
+- **Idea** Price bias away from zero. Include calibration.
+- **Outcome** OPEN. Whole-ball gap open.
+- **Why it stops** Finite costs.
+- **Reopens if** Joint bound.
+- **Where** [Proof](../03-research/phase-2175-phase-cost/LAW.md)

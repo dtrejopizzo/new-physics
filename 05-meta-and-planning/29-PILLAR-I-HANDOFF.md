@@ -334,3 +334,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2173](../03-research/phase-2173-random-routing/LAW.md) Random spectator routing balances unequal detectors, but the sufficient mean precision cannot be learned uniformly from 100000 ordinary count trials. Priority open.
 
 [2174](../03-research/phase-2174-coincidence-inverse/LAW.md) Four coincidence cells jointly identify the incident vector, occupancy and unequal spectator efficiencies without separate calibration under the correlated source promise. Priority open.
+
+[2175](../03-research/phase-2175-phase-cost/LAW.md) Unknown detector rates are locally learnable without leading cost. A phase sign alias raises the coincidence-only center floor and sparse exchange pilots remove it. Priority open.
