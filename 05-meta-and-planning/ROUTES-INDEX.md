@@ -60794,3 +60794,195 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Finite examples.
 - **Reopens if** Other links.
 - **Where** [Proof](../03-research/phase-2085-vacancy-code/LAW.md)
+
+### 2086-1 — Transfer
+- **Target** Finite-pulse transfer?
+- **Idea** Rotate vacancies directly. Bound common trajectories.
+- **Outcome** PROVED. Finite collective rotations preserve an inverse-width coherence exponent with continuous loss during repair. Endpoint access remains open.
+- **Why it stops** Collective gates.
+- **Reopens if** Physical gate decomposition.
+- **Where** [Proof](../03-research/phase-2086-driven-vacancy/LAW.md)
+
+### 2086-2 — Blocks
+- **Target** Block control?
+- **Idea** Resolve hidden occupied sets. Rotate matched sectors.
+- **Outcome** PROVED. Peak and slew independent of width.
+- **Why it stops** Projector control.
+- **Reopens if** Local interactions.
+- **Where** [Proof](../03-research/phase-2086-driven-vacancy/LAW.md)
+
+### 2086-3 — Jumps
+- **Target** Jump law?
+- **Idea** Normalize by full branch. Remove shared signs.
+- **Outcome** PROVED. Two amplitudes obey a real jump flow.
+- **Why it stops** Equal rates.
+- **Reopens if** Unequal rates.
+- **Where** [Proof](../03-research/phase-2086-driven-vacancy/LAW.md)
+
+### 2086-4 — Signs
+- **Target** Negative paths?
+- **Idea** Stop on depleted sectors. Bound polar angle.
+- **Outcome** PROVED. Transfers nonnegative and good transfers above one half.
+- **Why it stops** Fixed cutoff.
+- **Reopens if** Other pulses.
+- **Where** [Proof](../03-research/phase-2086-driven-vacancy/LAW.md)
+
+### 2086-5 — Mean
+- **Target** Mean error?
+- **Idea** Cancel jump drift. Bound disabled events.
+- **Outcome** PROVED. Per-stage deficit at most .04/m plus ten bad bounds.
+- **Why it stops** Specified duration.
+- **Reopens if** Longer exposures.
+- **Where** [Proof](../03-research/phase-2086-driven-vacancy/LAW.md)
+
+### 2086-6 — Path
+- **Target** Path error?
+- **Idea** Condition bank lifetimes. Apply Jensen to log amplitudes.
+- **Outcome** PROVED. Exponential lower bound without independence of stages.
+- **Why it stops** Fresh banks.
+- **Reopens if** Correlated baths.
+- **Where** [Proof](../03-research/phase-2086-driven-vacancy/LAW.md)
+
+### 2086-7 — Timing
+- **Target** Timing?
+- **Idea** Price two banks. Check caps.
+- **Outcome** CONDITIONAL. Under the collective gate assumptions 256 sites per bank retain above .924006 after 100 transfers.
+- **Why it stops** No endpoint cost.
+- **Reopens if** Finite readout.
+- **Where** [Proof](../03-research/phase-2086-driven-vacancy/LAW.md)
+
+### 2086-8 — Replay
+- **Target** Replay?
+- **Idea** Bound probabilities. Round exponential below.
+- **Outcome** NUMERICAL. Five widths checked.
+- **Why it stops** Rational bounds.
+- **Reopens if** Other durations.
+- **Where** [Proof](../03-research/phase-2086-driven-vacancy/LAW.md)
+
+### 2087-1 — Interface
+- **Target** Endpoint closure?
+- **Idea** Attach singleton banks. Bound the measured coefficient.
+- **Outcome** CONDITIONAL. Finite lossy endpoint pulses convert vacancy transport into a count difference and retain polynomial achievability under collective controls and known gain.
+- **Why it stops** Known gain.
+- **Reopens if** Independent calibration.
+- **Where** [Proof](../03-research/phase-2087-vacancy-endpoints/LAW.md)
+
+### 2087-2 — Flags
+- **Target** Tagging?
+- **Idea** Rotate neutral labels conditionally. Retain charge symmetry.
+- **Outcome** PROVED. Two lossy flags cost one survival factor.
+- **Why it stops** Ideal neutral labels.
+- **Reopens if** Label errors.
+- **Where** [Proof](../03-research/phase-2087-vacancy-endpoints/LAW.md)
+
+### 2087-3 — Jumps
+- **Target** Jump signs?
+- **Idea** Stop on singleton depletion. Compare jump contractions.
+- **Outcome** PROVED. Good endpoint transfer at least .88 times the growth factor.
+- **Why it stops** Uniform loss.
+- **Reopens if** Unequal rates.
+- **Where** [Proof](../03-research/phase-2087-vacancy-endpoints/LAW.md)
+
+### 2087-4 — Readout
+- **Target** Measurement?
+- **Idea** Balance two modes. Take the count difference.
+- **Outcome** PROVED. Population errors cancel without postselection.
+- **Why it stops** Equal detector efficiency.
+- **Reopens if** Detector drift.
+- **Where** [Proof](../03-research/phase-2087-vacancy-endpoints/LAW.md)
+
+### 2087-5 — Gain
+- **Target** Gain computation?
+- **Idea** Track count-conditioned moments. Compose boundary maps.
+- **Outcome** PROVED. Finite linear evolution gives the model gain.
+- **Why it stops** Known parameters.
+- **Reopens if** Calibration data.
+- **Where** [Proof](../03-research/phase-2087-vacancy-endpoints/LAW.md)
+
+### 2087-6 — Recovery
+- **Target** Source estimation?
+- **Idea** Polarize short pieces. Charge all settings.
+- **Outcome** CONDITIONAL. Finite endpoint duration preserves logarithmic width sufficiency for square-root tails.
+- **Why it stops** Collective operations.
+- **Reopens if** Local gate implementation.
+- **Where** [Proof](../03-research/phase-2087-vacancy-endpoints/LAW.md)
+
+### 2087-7 — Price
+- **Target** Cost?
+- **Idea** Count supplies and labels. Include alignment.
+- **Outcome** CONDITIONAL. Contrast above .615373 at 256 sites and 100 bulk transfers.
+- **Why it stops** Conditional device.
+- **Reopens if** Measured controls.
+- **Where** [Proof](../03-research/phase-2087-vacancy-endpoints/LAW.md)
+
+### 2087-8 — Replay
+- **Target** Replay?
+- **Idea** Round endpoint constants. Reuse path bounds.
+- **Outcome** NUMERICAL. Ten bounds passed.
+- **Why it stops** Model only.
+- **Reopens if** Other widths.
+- **Where** [Proof](../03-research/phase-2087-vacancy-endpoints/LAW.md)
+
+### 2088-1 — Protocol
+- **Target** Calibration?
+- **Idea** Test simultaneous paths. Retain unequal gains.
+- **Outcome** CONDITIONAL. Three independent positive transfer paths allow local pilot calibration without a protected delayed reference. Common phase drift remains invisible.
+- **Why it stops** Phase convention.
+- **Reopens if** Independent phase audit.
+- **Where** [Proof](../03-research/phase-2088-pilot-triangle/LAW.md)
+
+### 2088-2 — Identity
+- **Target** Gain identity?
+- **Idea** Measure output and bypass. Combine three pair means.
+- **Outcome** PROVED. Unknown preparation survival cancels.
+- **Why it stops** Common terminal scale.
+- **Reopens if** Different readouts.
+- **Where** [Proof](../03-research/phase-2088-pilot-triangle/LAW.md)
+
+### 2088-3 — Menu
+- **Target** Menu minimum?
+- **Idea** Solve log equations. Test bipartite shifts.
+- **Outcome** PROVED. Odd cycles identify independent interior gains.
+- **Why it stops** Pair means.
+- **Reopens if** Additional controls.
+- **Where** [Proof](../03-research/phase-2088-pilot-triangle/LAW.md)
+
+### 2088-4 — Risk
+- **Target** Finite risk?
+- **Idea** Clip log estimates. Split pilot noise and signal.
+- **Outcome** PROVED. Uniform calibrated MSE bound derived.
+- **Why it stops** Independent samples.
+- **Reopens if** Correlated drift.
+- **Where** [Proof](../03-research/phase-2088-pilot-triangle/LAW.md)
+
+### 2088-5 — Budget
+- **Target** Shot budget?
+- **Idea** Allocate five pilot groups. Price signal and blank.
+- **Outcome** NUMERICAL. RMS below .050216 for one captured quadrature under specified gains.
+- **Why it stops** No hardware receipt.
+- **Reopens if** Measured inputs.
+- **Where** [Proof](../03-research/phase-2088-pilot-triangle/LAW.md)
+
+### 2088-6 — Recovery
+- **Target** State recovery?
+- **Idea** Calibrate distant pairs separately. Reduce useful duration.
+- **Outcome** CONDITIONAL. Polynomial achievability survives with three positive paths.
+- **Why it stops** Trusted loader.
+- **Reopens if** Transfer phase drift.
+- **Where** [Proof](../03-research/phase-2088-pilot-triangle/LAW.md)
+
+### 2088-7 — Gauge
+- **Target** Phase gauge?
+- **Idea** Apply common rotations. Test correlated signs.
+- **Outcome** NO-GO. Relative pilots miss common phase.
+- **Why it stops** Single-arm signal.
+- **Reopens if** Absolute reference.
+- **Where** [Proof](../03-research/phase-2088-pilot-triangle/LAW.md)
+
+### 2088-8 — Converse
+- **Target** Pilot converse?
+- **Idea** Perturb one dephasing channel. Bound likelihood ratios.
+- **Outcome** PROVED. Relative penalty inverse squared in gain is unavoidable in the pair model.
+- **Why it stops** Dephasing family.
+- **Reopens if** Other pilots.
+- **Where** [Proof](../03-research/phase-2088-pilot-triangle/LAW.md)

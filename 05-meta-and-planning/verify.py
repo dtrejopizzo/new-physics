@@ -17,6 +17,9 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2088-pilot-triangle/checks/control.py": ("cbce945266e5fccf412bd6a71e983835ea398e54a41665a2b7f42380aca3d50e", "03-research/phase-2088-pilot-triangle/experiments/control.txt"),
+    "03-research/phase-2087-vacancy-endpoints/checks/control.py": ("0b70899b4f1f3e15c560587f1e846a89d978ecb3fb9a39e8d1c89ca33fbcf167", "03-research/phase-2087-vacancy-endpoints/experiments/control.txt"),
+    "03-research/phase-2086-driven-vacancy/checks/control.py": ("2f1598367c40e5f52db6882c8f2588bd02a9da6801b3637e8f0c75f3242c94f0", "03-research/phase-2086-driven-vacancy/experiments/control.txt"),
     "03-research/phase-2085-vacancy-code/checks/control.py": ("d54ced59b8e0f7d944f6058480443fba7f3b293f4d33febd8218829d3489a6fa", "03-research/phase-2085-vacancy-code/experiments/control.txt"),
     "03-research/phase-2084-charge-memory/checks/control.py": ("d66d8e3452f936d9d355d1acb901daca4053d72539d8deeb871e8506f392935c", "03-research/phase-2084-charge-memory/experiments/control.txt"),
     "03-research/phase-2083-dense-reads/checks/control.py": ("a5b82ebc88ce933eda09850720a1edda6ceed1a84facbc8ca1f7dbc2ecd3a997", "03-research/phase-2083-dense-reads/experiments/control.txt"),

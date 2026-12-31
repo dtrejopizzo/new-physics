@@ -156,3 +156,9 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2084](../03-research/phase-2084-charge-memory/LAW.md) Polynomial recovery in the cell receiver is governed jointly by aperture and the smaller of thermal and charged-memory decay rates. Priority open.
 
 [2085](../03-research/phase-2085-vacancy-code/LAW.md) The charged memory width divides the effective loss rate in the polynomial recovery criterion. A neutral-labeled vacancy code attains the single-link affinity. Priority open.
+
+[2086](../03-research/phase-2086-driven-vacancy/LAW.md) Finite collective rotations preserve an inverse-width coherence exponent with continuous loss during repair. Endpoint access remains open. Priority open.
+
+[2087](../03-research/phase-2087-vacancy-endpoints/LAW.md) Finite lossy endpoint pulses convert vacancy transport into a count difference and retain polynomial achievability under collective controls and known gain. Priority open.
+
+[2088](../03-research/phase-2088-pilot-triangle/LAW.md) Three independent positive transfer paths allow local pilot calibration without a protected delayed reference. Common phase drift remains invisible. Priority open.

@@ -4284,3 +4284,9 @@ d66d8e3452f936d9d355d1acb901daca4053d72539d8deeb871e8506f392935c  03-research/ph
 7491efae814eeaa0b10464603f1375cfff6d62ec8895d9c6320e49572101d208  03-research/phase-2084-charge-memory/experiments/control.txt
 d54ced59b8e0f7d944f6058480443fba7f3b293f4d33febd8218829d3489a6fa  03-research/phase-2085-vacancy-code/checks/control.py
 0c81f3f217b1a390dfff6daee515dad23c7a8d447618ed8f80ef879f01bce081  03-research/phase-2085-vacancy-code/experiments/control.txt
+2f1598367c40e5f52db6882c8f2588bd02a9da6801b3637e8f0c75f3242c94f0  03-research/phase-2086-driven-vacancy/checks/control.py
+8702d46ce9fe1bdb8b21dcb502341db5f5cb90d7e6e206102ed2a4a1e5bb425f  03-research/phase-2086-driven-vacancy/experiments/control.txt
+0b70899b4f1f3e15c560587f1e846a89d978ecb3fb9a39e8d1c89ca33fbcf167  03-research/phase-2087-vacancy-endpoints/checks/control.py
+66630dbdb447ccdf746f5194c9988baa09266ad949c4be826fcf21455a542d0a  03-research/phase-2087-vacancy-endpoints/experiments/control.txt
+cbce945266e5fccf412bd6a71e983835ea398e54a41665a2b7f42380aca3d50e  03-research/phase-2088-pilot-triangle/checks/control.py
+33bd854ae39af61859043c17753f6446d37b4c7415fd8a826b8b6379abe5aadd  03-research/phase-2088-pilot-triangle/experiments/control.txt

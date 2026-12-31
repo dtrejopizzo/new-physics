@@ -9687,3 +9687,27 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | VC2085F | Width and aperture conditions suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2085-vacancy-code/LAW.md) |
 | VC2085G | 64 modes retain above .978345798 at .9 survival per link. | PROVED | DERIVED | [Proof](../03-research/phase-2085-vacancy-code/LAW.md) |
 | VC2085H | 192 width-survival cases checked. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2085-vacancy-code/LAW.md) |
+| DV2086A | Finite collective rotations preserve an inverse-width coherence exponent with continuous loss during repair. Endpoint access remains open. | PROVED | DERIVED | [Proof](../03-research/phase-2086-driven-vacancy/LAW.md) |
+| DV2086B | Peak and slew independent of width. | PROVED | DERIVED | [Proof](../03-research/phase-2086-driven-vacancy/LAW.md) |
+| DV2086C | Two amplitudes obey a real jump flow. | PROVED | DERIVED | [Proof](../03-research/phase-2086-driven-vacancy/LAW.md) |
+| DV2086D | Transfers nonnegative and good transfers above one half. | PROVED | DERIVED | [Proof](../03-research/phase-2086-driven-vacancy/LAW.md) |
+| DV2086E | Per-stage deficit at most .04/m plus ten bad bounds. | PROVED | DERIVED | [Proof](../03-research/phase-2086-driven-vacancy/LAW.md) |
+| DV2086F | Exponential lower bound without independence of stages. | PROVED | DERIVED | [Proof](../03-research/phase-2086-driven-vacancy/LAW.md) |
+| DV2086G | Under the collective gate assumptions 256 sites per bank retain above .924006 after 100 transfers. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2086-driven-vacancy/LAW.md) |
+| DV2086H | Five widths checked. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2086-driven-vacancy/LAW.md) |
+| VE2087A | Finite lossy endpoint pulses convert vacancy transport into a count difference and retain polynomial achievability under collective controls and known gain. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2087-vacancy-endpoints/LAW.md) |
+| VE2087B | Two lossy flags cost one survival factor. | PROVED | DERIVED | [Proof](../03-research/phase-2087-vacancy-endpoints/LAW.md) |
+| VE2087C | Good endpoint transfer at least .88 times the growth factor. | PROVED | DERIVED | [Proof](../03-research/phase-2087-vacancy-endpoints/LAW.md) |
+| VE2087D | Population errors cancel without postselection. | PROVED | DERIVED | [Proof](../03-research/phase-2087-vacancy-endpoints/LAW.md) |
+| VE2087E | Finite linear evolution gives the model gain. | PROVED | DERIVED | [Proof](../03-research/phase-2087-vacancy-endpoints/LAW.md) |
+| VE2087F | Finite endpoint duration preserves logarithmic width sufficiency for square-root tails. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2087-vacancy-endpoints/LAW.md) |
+| VE2087G | Contrast above .615373 at 256 sites and 100 bulk transfers. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2087-vacancy-endpoints/LAW.md) |
+| VE2087H | Ten bounds passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2087-vacancy-endpoints/LAW.md) |
+| PT2088A | Three independent positive transfer paths allow local pilot calibration without a protected delayed reference. Common phase drift remains invisible. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2088-pilot-triangle/LAW.md) |
+| PT2088B | Unknown preparation survival cancels. | PROVED | DERIVED | [Proof](../03-research/phase-2088-pilot-triangle/LAW.md) |
+| PT2088C | Odd cycles identify independent interior gains. | PROVED | DERIVED | [Proof](../03-research/phase-2088-pilot-triangle/LAW.md) |
+| PT2088D | Uniform calibrated MSE bound derived. | PROVED | DERIVED | [Proof](../03-research/phase-2088-pilot-triangle/LAW.md) |
+| PT2088E | RMS below .050216 for one captured quadrature under specified gains. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2088-pilot-triangle/LAW.md) |
+| PT2088F | Polynomial achievability survives with three positive paths. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2088-pilot-triangle/LAW.md) |
+| PT2088G | Relative pilots miss common phase. | NO-GO | DERIVED | [Proof](../03-research/phase-2088-pilot-triangle/LAW.md) |
+| PT2088H | Relative penalty inverse squared in gain is unavoidable in the pair model. | PROVED | DERIVED | [Proof](../03-research/phase-2088-pilot-triangle/LAW.md) |

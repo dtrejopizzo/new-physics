@@ -1,0 +1,2 @@
+# Prior screen
+2026-12-31 GS arxiv-kb-tex listados/physics/quant-ph/quant-ph-2025.md. Titles on continuous error correction, fault-tolerant fermions, covariant error correction and finite-time correction included Optimizing continuous-time quantum error correction for Markovian and non-Markovian noise models. No external theorem imported. Broader covariant-code priority audit open. Read design next.
