@@ -4370,3 +4370,5 @@ db30747908ab2e173a121fcc5d771a01694dd3aa83d5786b17bef0605dccc130  03-research/ph
 3dc76f0a9915dfb99b2407b4a6c236a5c8ee16db08b6cb5db407c72ea1440a1f  03-research/phase-2127-unknown-bath/experiments/control.txt
 f9e2adb51c0b467f6bf5aebec05d5a0e8139c507a07f375aeda9581268d61df0  03-research/phase-2128-finite-risk/checks/control.py
 52e34cdbc1d278720f1024f457f8534a61575639a9afef471a95db6c86c47825  03-research/phase-2128-finite-risk/experiments/control.txt
+bfa7300a7ab3e6f80befabf20a145c87cd6e4e88c85d0db15da30d392c7aea55  03-research/phase-2129-record-replacement/checks/control.py
+18416b2e6c329eaec275d9e7faa198bf698889c4c0e018424e8c7cfd6010a670  03-research/phase-2129-record-replacement/experiments/control.txt

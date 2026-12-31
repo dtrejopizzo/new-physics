@@ -1,0 +1,17 @@
+transfer upper 1e-14, carry sum thousandths upper 2134
+a b millionths, variance and range upper 48991 11175 292 86
+capture 9/10 joint pre-TV upper trillionths 274278580 range squared millionths 16445665
+ppm 15 baseline lower, joint upper, saving lower trillionths 541731292 520963542 20767750
+ppm 20 baseline lower, joint upper, saving lower trillionths 640563225 603191863 37371363
+joint lower and baseline upper trillionths 603086073 640609159
+relative saving lower basis points 583
+old joint attack term billionths 11554593
+ppm 25 baseline lower, joint upper, saving lower trillionths 732381825 685420183 46961642
+a b millionths, variance and range upper 60328 13797 234 69
+capture 1 joint pre-TV upper trillionths 222124416 range squared millionths 13868254
+ppm 15 baseline lower, joint upper, saving lower trillionths 444159465 430148223 14011242
+ppm 20 baseline lower, joint upper, saving lower trillionths 525089643 499489492 25600151
+joint lower and baseline upper trillionths 499425625 525127355
+relative saving lower basis points 487
+old joint attack term billionths 7368513
+ppm 25 baseline lower, joint upper, saving lower trillionths 601463992 568830761 32633231

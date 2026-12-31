@@ -1,0 +1,2 @@
+# Screen
+2026-12-31. GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md title query on contamination, robust tomography and adversarial estimation returned Robust Lindbladian Tomography for Cyclic Quantum Gates, Robustness of Magic in the quantum Ising chain via Quantum Monte Carlo tomography and Robustness analysis in static and dynamic quantum state tomography. No external result imported. Full text and priority pending.

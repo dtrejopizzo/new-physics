@@ -63546,3 +63546,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Witness-only charge.
 - **Reopens if** Matched adversarial analysis.
 - **Where** [Proof](../03-research/phase-2128-finite-risk/LAW.md)
+
+### 2129-1 — Record
+- **Target** Which budget?
+- **Idea** Restore full-record variation. Keep phase costs.
+- **Outcome** CONDITIONAL. Both families face the same residual adversary.
+- **Why it stops** Valid reports.
+- **Reopens if** Different corruption model.
+- **Where** [Proof](../03-research/phase-2129-record-replacement/LAW.md)
+
+### 2129-2 — Range
+- **Target** Maximum report?
+- **Idea** Use leave-out convexity. Enumerate six signed directions.
+- **Outcome** PROVED. Sixty-four vertices give the exact maximum report norm.
+- **Why it stops** Balanced loaders.
+- **Reopens if** Other rotations.
+- **Where** [Proof](../03-research/phase-2129-record-replacement/LAW.md)
+
+### 2129-3 — Attacks
+- **Target** Lower attack?
+- **Idea** Replace the whole record. Mix target directions.
+- **Outcome** PROVED. Two attacks per family suffice for a prior bound.
+- **Why it stops** Not asserted optimal.
+- **Reopens if** Sharper prior.
+- **Where** [Proof](../03-research/phase-2129-record-replacement/LAW.md)
+
+### 2129-4 — Lower
+- **Target** All coefficients?
+- **Idea** Perturb Gram matrices. Minimize exactly.
+- **Outcome** PROVED. The robust lower certificate is concave in the budget.
+- **Why it stops** Fixed priors.
+- **Reopens if** Other losses.
+- **Where** [Proof](../03-research/phase-2129-record-replacement/LAW.md)
+
+### 2129-5 — Upper
+- **Target** Upper transfer?
+- **Idea** Bound phase damage. Charge the exact range envelope.
+- **Outcome** PROVED. Fixed-witness upper bounds are affine in the budget.
+- **Why it stops** Fixed estimator.
+- **Reopens if** Projected rule.
+- **Where** [Proof](../03-research/phase-2129-record-replacement/LAW.md)
+
+### 2129-6 — Countertest
+- **Target** Previous fit?
+- **Idea** Set all tags. Align extreme labels.
+- **Outcome** NUMERICAL. Old raw fits lose to the zero estimator under replacement.
+- **Why it stops** Raw reports only.
+- **Reopens if** Bounded decision.
+- **Where** [Proof](../03-research/phase-2129-record-replacement/LAW.md)
+
+### 2129-7 — Savings
+- **Target** Matched advantage?
+- **Idea** Bracket both families. Extend by concavity.
+- **Outcome** NUMERICAL. At twenty ppm relative raw savings exceed 5.83 and 4.87 percent respectively.
+- **Why it stops** No projected comparison.
+- **Reopens if** Independent audit.
+- **Where** [Proof](../03-research/phase-2129-record-replacement/LAW.md)
+
+### 2129-8 — Projection
+- **Target** Bounded loss?
+- **Idea** Project the old fit. Cap replacement damage.
+- **Outcome** OPEN. A projected witness beats both raw families but projected ordering is open.
+- **Why it stops** Nonquadratic decision.
+- **Reopens if** Boundary analysis.
+- **Where** [Proof](../03-research/phase-2129-record-replacement/LAW.md)

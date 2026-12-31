@@ -10031,3 +10031,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | FR2128F | A paired-error upper bound applies to both joint witnesses. | PROVED | DERIVED | [Proof](../03-research/phase-2128-finite-risk/LAW.md) |
 | FR2128G | Robust raw savings exceed two billionths at both captures under the tightened contract. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2128-finite-risk/LAW.md) |
 | FR2128H | Original variation budget unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2128-finite-risk/LAW.md) |
+| RR2129A | Both families face the same residual adversary. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2129-record-replacement/LAW.md) |
+| RR2129B | Sixty-four vertices give the exact maximum report norm. | PROVED | DERIVED | [Proof](../03-research/phase-2129-record-replacement/LAW.md) |
+| RR2129C | Two attacks per family suffice for a prior bound. | PROVED | DERIVED | [Proof](../03-research/phase-2129-record-replacement/LAW.md) |
+| RR2129D | The robust lower certificate is concave in the budget. | PROVED | DERIVED | [Proof](../03-research/phase-2129-record-replacement/LAW.md) |
+| RR2129E | Fixed-witness upper bounds are affine in the budget. | PROVED | DERIVED | [Proof](../03-research/phase-2129-record-replacement/LAW.md) |
+| RR2129F | Old raw fits lose to the zero estimator under replacement. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2129-record-replacement/LAW.md) |
+| RR2129G | At twenty ppm relative raw savings exceed 5.83 and 4.87 percent respectively. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2129-record-replacement/LAW.md) |
+| RR2129H | A projected witness beats both raw families but projected ordering is open. | OPEN | DERIVED | [Proof](../03-research/phase-2129-record-replacement/LAW.md) |
