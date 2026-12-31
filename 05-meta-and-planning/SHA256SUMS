@@ -4244,3 +4244,9 @@ faf95a21ac72b8a83e23bab31bcb5e5eb0208cca4fd1f6c27c763b7a54c8a1d7  03-research/ph
 0831cafbcf3609f190ecfca6d3aa1f959215fca9068fc84fc8fab402ba0ca343  03-research/phase-2064-score-messages/experiments/control.txt
 7330258235997f24c822388dd4bcdab16baed900ec867473d45018d4ff961241  03-research/phase-2065-feedback-time/checks/control.py
 591e565184eb5e83499d0ccee35ee8a0cbf749b39791ff30ea64bfe5a686adcd  03-research/phase-2065-feedback-time/experiments/control.txt
+26d692c00f1eea28f8fdd02b8867936369595adfb8dd0d520d50dfd278c62811  03-research/phase-2066-sign-calibration/checks/control.py
+faa3db15606331eb48ec67868086853d67f3fe81b524413ace06fbe09d607091  03-research/phase-2066-sign-calibration/experiments/control.txt
+d8206ed9092f6126b0c5dd4a05d285fb90ebdaf3c35b9a607d455614db4ab7cb  03-research/phase-2067-sign-drift/checks/control.py
+d32abfd58d6b60f0b7d274ca84fe4889166c1741e4dfc36befe74a4ea8021d54  03-research/phase-2067-sign-drift/experiments/control.txt
+47da457339e147b5be4908869fa13d5a4bf572f1b07ff7f26306de11ad2d3fa5  03-research/phase-2068-angle-risk/checks/control.py
+9d5fb0e5fd41ff072b08fb4d5c8c31e1f839fd05a635484091ff65b84b559db2  03-research/phase-2068-angle-risk/experiments/control.txt

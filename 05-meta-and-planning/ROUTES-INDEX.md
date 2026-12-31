@@ -59514,3 +59514,195 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Local certificate.
 - **Reopens if** Other parameters.
 - **Where** [Proof](../03-research/phase-2065-feedback-time/LAW.md)
+
+### 2066-1 — Signs
+- **Target** What is compared?
+- **Idea** Randomize conjugate settings. Compare local slopes.
+- **Outcome** PROVED. A same-sample 100000-shot statistic beats the matched immediate local ceiling uniformly over stationary gain and background at zero phase with .9997 survival.
+- **Why it stops** Fixed captures.
+- **Reopens if** Other geometries.
+- **Where** [Proof](../03-research/phase-2066-sign-calibration/LAW.md)
+
+### 2066-2 — Cells
+- **Target** Nuisance coupling?
+- **Idea** Resolve eight cells. Condition on unsigned labels.
+- **Outcome** PROVED. The null phase score is nuisance orthogonal.
+- **Why it stops** Stationary symmetry.
+- **Reopens if** Sign drift.
+- **Where** [Proof](../03-research/phase-2066-sign-calibration/LAW.md)
+
+### 2066-3 — Moments
+- **Target** Additional shots?
+- **Idea** Invert two occupation moments. Clip the root.
+- **Outcome** PROVED. Background and gain are identifiable from the same records.
+- **Why it stops** Zero phase.
+- **Reopens if** Nonzero phase.
+- **Where** [Proof](../03-research/phase-2066-sign-calibration/LAW.md)
+
+### 2066-4 — Statistic
+- **Target** Observable sensitivity?
+- **Idea** Weight by pooled counts. Project the score.
+- **Outcome** PROVED. One statistic requires no true nuisance values.
+- **Why it stops** Local slope.
+- **Reopens if** Finite angles.
+- **Where** [Proof](../03-research/phase-2066-sign-calibration/LAW.md)
+
+### 2066-5 — Cost
+- **Target** Finite cost?
+- **Idea** Bound inverse counts. Use unconditional calibration error.
+- **Outcome** PROVED. The same-sample error obeys E.
+- **Why it stops** Independent shots.
+- **Reopens if** Temporal dependence.
+- **Where** [Proof](../03-research/phase-2066-sign-calibration/LAW.md)
+
+### 2066-6 — Ceiling
+- **Target** Immediate comparison?
+- **Idea** Differentiate the waiting cost. Use a wedge determinant.
+- **Outcome** PROVED. All adaptive immediate local measurements obey the stated ceiling.
+- **Why it stops** No joint storage.
+- **Reopens if** Collective measurements.
+- **Where** [Proof](../03-research/phase-2066-sign-calibration/LAW.md)
+
+### 2066-7 — Margin
+- **Target** Uniform margin?
+- **Idea** Subtract calibration costs. Restore the packet scale.
+- **Outcome** PROVED. Advantage exceeds 91 billionths per preparation.
+- **Why it stops** Calibrated control.
+- **Reopens if** Drift.
+- **Where** [Proof](../03-research/phase-2066-sign-calibration/LAW.md)
+
+### 2066-8 — Replay
+- **Target** Certificate?
+- **Idea** Enclose all parameters. Check the minimum.
+- **Outcome** NUMERICAL. 2560 rectangles pass.
+- **Why it stops** Specified box.
+- **Reopens if** Other parameters.
+- **Where** [Proof](../03-research/phase-2066-sign-calibration/LAW.md)
+
+### 2067-1 — Drift
+- **Target** Sign shifts?
+- **Idea** Separate nuisance spaces. Charge the same control time.
+- **Outcome** PROVED. Sign-specific nuisance reverses the old local comparison. Two corrected axes restore it and number moments identify phase on the full interval.
+- **Why it stops** Stationary per sign.
+- **Reopens if** Time drift.
+- **Where** [Proof](../03-research/phase-2067-sign-drift/LAW.md)
+
+### 2067-2 — Table
+- **Target** Joint scores?
+- **Idea** Differentiate the diagonal masses. Add the transverse entry.
+- **Outcome** PROVED. Four columns specify each outcome.
+- **Why it stops** Zero phase.
+- **Reopens if** Away from zero.
+- **Where** [Proof](../03-research/phase-2067-sign-drift/LAW.md)
+
+### 2067-3 — Wedge
+- **Target** Immediate ceiling?
+- **Idea** Fix the paid minimizing tangent. Use the score wedge.
+- **Outcome** PROVED. The same direction bounds adaptive immediate strategies.
+- **Why it stops** Classical feedback.
+- **Reopens if** Quantum storage.
+- **Where** [Proof](../03-research/phase-2067-sign-drift/LAW.md)
+
+### 2067-4 — Loss
+- **Target** Vacuum loss?
+- **Idea** Predict thinned scores. Bound the cross loss.
+- **Outcome** PROVED. The corrected local margin exceeds .005 in normalized units.
+- **Why it stops** Matched capture.
+- **Reopens if** Other allocations.
+- **Where** [Proof](../03-research/phase-2067-sign-drift/LAW.md)
+
+### 2067-5 — Reversal
+- **Target** Old axes robust?
+- **Idea** Evaluate both projected scores. Compare a common slope.
+- **Outcome** NO-GO. The immediate slope wins by over .125 normalized.
+- **Why it stops** Independent nuisance directions.
+- **Reopens if** Shared parameters.
+- **Where** [Proof](../03-research/phase-2067-sign-drift/LAW.md)
+
+### 2067-6 — Inverse
+- **Target** Global recovery?
+- **Idea** Invert moments. Use the monotone phase response.
+- **Outcome** PROVED. Phase and sign-specific parameters are identifiable.
+- **Why it stops** Specified packet.
+- **Reopens if** Nonstationary drift.
+- **Where** [Proof](../03-research/phase-2067-sign-drift/LAW.md)
+
+### 2067-7 — Risk
+- **Target** Finite risk?
+- **Idea** Form a signed difference. Clip the sine estimate.
+- **Outcome** PROVED. Risk below .185126 square radians at 100000 shots.
+- **Why it stops** No ordering.
+- **Reopens if** Single-sector use.
+- **Where** [Proof](../03-research/phase-2067-sign-drift/LAW.md)
+
+### 2067-8 — Checks
+- **Target** Certificate?
+- **Idea** Propagate affine remainders. Bisect boxes.
+- **Outcome** NUMERICAL. 401 and 2048 rectangles verified.
+- **Why it stops** Model only.
+- **Reopens if** Other parameters.
+- **Where** [Proof](../03-research/phase-2067-sign-drift/LAW.md)
+
+### 2068-1 — Risk
+- **Target** Risk ordering?
+- **Idea** Bracket the three records. Compare separated endpoints.
+- **Outcome** PROVED. Both full records beat totals-only minimax risk. The fixed feedback axes lose at a nonzero phase and the full minimax ordering remains open.
+- **Why it stops** Fixed captures.
+- **Reopens if** Tighter full bounds.
+- **Where** [Proof](../03-research/phase-2068-angle-risk/LAW.md)
+
+### 2068-2 — Cells
+- **Target** Finite-angle law?
+- **Idea** Project the packet matrix. Keep late conditioning.
+- **Outcome** PROVED. Eight cell probabilities follow at arbitrary phase.
+- **Why it stops** Single excess.
+- **Reopens if** Other backgrounds.
+- **Where** [Proof](../03-research/phase-2068-angle-risk/LAW.md)
+
+### 2068-3 — Reversal
+- **Target** Local extrapolation?
+- **Idea** Choose a nonzero angle. Project out nuisance derivatives.
+- **Outcome** NO-GO. A feasible immediate axis beats the fixed paid axes for each sign.
+- **Why it stops** Specific controls.
+- **Reopens if** Retuned feedback.
+- **Where** [Proof](../03-research/phase-2068-angle-risk/LAW.md)
+
+### 2068-4 — Rules
+- **Target** Explicit estimator?
+- **Idea** Combine singles with totals. Cancel known offsets.
+- **Outcome** PROVED. Two fixed statistics use all shots.
+- **Why it stops** Linear rules.
+- **Reopens if** Nonlinear estimators.
+- **Where** [Proof](../03-research/phase-2068-angle-risk/LAW.md)
+
+### 2068-5 — Uniform
+- **Target** Uniform upper?
+- **Idea** Reduce to extreme gains. Interpolate in angle.
+- **Outcome** PROVED. Paid risk below .0267 and immediate below .0244.
+- **Why it stops** Upper bounds.
+- **Reopens if** Sharper estimator.
+- **Where** [Proof](../03-research/phase-2068-angle-risk/LAW.md)
+
+### 2068-6 — Totals
+- **Target** Totals floor?
+- **Idea** Fix a gain path. Integrate the score.
+- **Outcome** PROVED. Totals-only risk exceeds .027136.
+- **Why it stops** Matched packet.
+- **Reopens if** Different geometry.
+- **Where** [Proof](../03-research/phase-2068-angle-risk/LAW.md)
+
+### 2068-7 — Full
+- **Target** Full floor?
+- **Idea** Grant quantum register access. Bound its score.
+- **Outcome** PROVED. Both full risks exceed .011376.
+- **Why it stops** Lower bound only.
+- **Reopens if** Stronger prior.
+- **Where** [Proof](../03-research/phase-2068-angle-risk/LAW.md)
+
+### 2068-8 — Replay
+- **Target** Arithmetic?
+- **Idea** Check intervals. Enclose derivative and risk brackets.
+- **Outcome** NUMERICAL. Two signed reversals and both separated comparisons pass.
+- **Why it stops** Model only.
+- **Reopens if** Other nuisance ranges.
+- **Where** [Proof](../03-research/phase-2068-angle-risk/LAW.md)

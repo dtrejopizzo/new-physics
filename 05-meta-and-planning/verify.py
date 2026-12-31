@@ -17,6 +17,9 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2068-angle-risk/checks/control.py": ("47da457339e147b5be4908869fa13d5a4bf572f1b07ff7f26306de11ad2d3fa5", "03-research/phase-2068-angle-risk/experiments/control.txt"),
+    "03-research/phase-2067-sign-drift/checks/control.py": ("d8206ed9092f6126b0c5dd4a05d285fb90ebdaf3c35b9a607d455614db4ab7cb", "03-research/phase-2067-sign-drift/experiments/control.txt"),
+    "03-research/phase-2066-sign-calibration/checks/control.py": ("26d692c00f1eea28f8fdd02b8867936369595adfb8dd0d520d50dfd278c62811", "03-research/phase-2066-sign-calibration/experiments/control.txt"),
     "03-research/phase-2065-feedback-time/checks/control.py": ("7330258235997f24c822388dd4bcdab16baed900ec867473d45018d4ff961241", "03-research/phase-2065-feedback-time/experiments/control.txt"),
     "03-research/phase-2064-score-messages/checks/control.py": ("faf95a21ac72b8a83e23bab31bcb5e5eb0208cca4fd1f6c27c763b7a54c8a1d7", "03-research/phase-2064-score-messages/experiments/control.txt"),
     "03-research/phase-2063-diffuse-tail/checks/control.py": ("b48f1a2f9d3c24d6e2171121326b4b852bd011654426bbb458fc1cc477a6776a", "03-research/phase-2063-diffuse-tail/experiments/control.txt"),

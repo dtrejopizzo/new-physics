@@ -1,0 +1,2 @@
+plugin upper millionths 23789
+grid 160 16 floored diagnostics: margin gap mismatch wait calibration (millionths), indices 5069 61390 5211 8529 42579 0 15

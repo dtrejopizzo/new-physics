@@ -1,0 +1,8 @@
+-1 True 547198 597724
+-1 False 599608 665772
+1 True 545905 578077
+1 False 617266 659045
+grid upper millionths True 26141
+grid upper millionths False 23788
+total-only lower millionths 27136
+full lower millionths 11376

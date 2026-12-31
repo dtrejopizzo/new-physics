@@ -116,3 +116,9 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2064](../03-research/phase-2064-score-messages/LAW.md) Conditional score axes determine the exact feedback alphabet. One bit saves 2/π of the leading no-feedback deficit for equal splits. Priority open.
 
 [2065](../03-research/phase-2065-feedback-time/LAW.md) One-bit feedback survives finite slew and vacuum loss at long lifetime on matched captured modes. Fixed lifetime loses under unlimited splitting. Priority open.
+
+[2066](../03-research/phase-2066-sign-calibration/LAW.md) A same-sample 100000-shot statistic beats the matched immediate local ceiling uniformly over stationary gain and background at zero phase with .9997 survival. Priority open.
+
+[2067](../03-research/phase-2067-sign-drift/LAW.md) Sign-specific nuisance reverses the old local comparison. Two corrected axes restore it and number moments identify phase on the full interval. Priority open.
+
+[2068](../03-research/phase-2068-angle-risk/LAW.md) Both full records beat totals-only minimax risk. The fixed feedback axes lose at a nonzero phase and the full minimax ordering remains open. Priority open.

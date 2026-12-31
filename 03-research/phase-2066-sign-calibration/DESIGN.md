@@ -1,0 +1,3 @@
+# Design
+## Record check
+[Routes](../../05-meta-and-planning/ROUTES-INDEX.md), project and context searches for nuisance orthogonality and balanced signs, [screen](bibliography/). Randomize conjugate settings independently. At zero phase compare squared mean slope divided by variance against the immediate Fisher ceiling. Estimate nuisance and cell weights on the same shots, bounding dependence by sign conditioning. Target the entire stationary box. Charge common vacuum loss and pulse duration. Explore transmission and correction angles before locking the certificate. No claim of global minimax improvement.

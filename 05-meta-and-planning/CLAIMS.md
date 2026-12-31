@@ -9527,3 +9527,27 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | FT2065F | One-bit feedback survives finite slew and vacuum loss at long lifetime on matched captured modes. Fixed lifetime loses under unlimited splitting. | PROVED | DERIVED | [Proof](../03-research/phase-2065-feedback-time/LAW.md) |
 | FT2065G | The crossover scale is about 93.4 n W under the assumed model. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2065-feedback-time/LAW.md) |
 | FT2065H | Long-lifetime margin at least 435 billionths. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2065-feedback-time/LAW.md) |
+| SC2066A | A same-sample 100000-shot statistic beats the matched immediate local ceiling uniformly over stationary gain and background at zero phase with .9997 survival. | PROVED | DERIVED | [Proof](../03-research/phase-2066-sign-calibration/LAW.md) |
+| SC2066B | The null phase score is nuisance orthogonal. | PROVED | DERIVED | [Proof](../03-research/phase-2066-sign-calibration/LAW.md) |
+| SC2066C | Background and gain are identifiable from the same records. | PROVED | DERIVED | [Proof](../03-research/phase-2066-sign-calibration/LAW.md) |
+| SC2066D | One statistic requires no true nuisance values. | PROVED | DERIVED | [Proof](../03-research/phase-2066-sign-calibration/LAW.md) |
+| SC2066E | The same-sample error obeys E. | PROVED | DERIVED | [Proof](../03-research/phase-2066-sign-calibration/LAW.md) |
+| SC2066F | All adaptive immediate local measurements obey the stated ceiling. | PROVED | DERIVED | [Proof](../03-research/phase-2066-sign-calibration/LAW.md) |
+| SC2066G | Advantage exceeds 91 billionths per preparation. | PROVED | DERIVED | [Proof](../03-research/phase-2066-sign-calibration/LAW.md) |
+| SC2066H | 2560 rectangles pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2066-sign-calibration/LAW.md) |
+| SD2067A | Sign-specific nuisance reverses the old local comparison. Two corrected axes restore it and number moments identify phase on the full interval. | PROVED | DERIVED | [Proof](../03-research/phase-2067-sign-drift/LAW.md) |
+| SD2067B | Four columns specify each outcome. | PROVED | DERIVED | [Proof](../03-research/phase-2067-sign-drift/LAW.md) |
+| SD2067C | The same direction bounds adaptive immediate strategies. | PROVED | DERIVED | [Proof](../03-research/phase-2067-sign-drift/LAW.md) |
+| SD2067D | The corrected local margin exceeds .005 in normalized units. | PROVED | DERIVED | [Proof](../03-research/phase-2067-sign-drift/LAW.md) |
+| SD2067E | The immediate slope wins by over .125 normalized. | NO-GO | DERIVED | [Proof](../03-research/phase-2067-sign-drift/LAW.md) |
+| SD2067F | Phase and sign-specific parameters are identifiable. | PROVED | DERIVED | [Proof](../03-research/phase-2067-sign-drift/LAW.md) |
+| SD2067G | Risk below .185126 square radians at 100000 shots. | PROVED | DERIVED | [Proof](../03-research/phase-2067-sign-drift/LAW.md) |
+| SD2067H | 401 and 2048 rectangles verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2067-sign-drift/LAW.md) |
+| AR2068A | Both full records beat totals-only minimax risk. The fixed feedback axes lose at a nonzero phase and the full minimax ordering remains open. | PROVED | DERIVED | [Proof](../03-research/phase-2068-angle-risk/LAW.md) |
+| AR2068B | Eight cell probabilities follow at arbitrary phase. | PROVED | DERIVED | [Proof](../03-research/phase-2068-angle-risk/LAW.md) |
+| AR2068C | A feasible immediate axis beats the fixed paid axes for each sign. | NO-GO | DERIVED | [Proof](../03-research/phase-2068-angle-risk/LAW.md) |
+| AR2068D | Two fixed statistics use all shots. | PROVED | DERIVED | [Proof](../03-research/phase-2068-angle-risk/LAW.md) |
+| AR2068E | Paid risk below .0267 and immediate below .0244. | PROVED | DERIVED | [Proof](../03-research/phase-2068-angle-risk/LAW.md) |
+| AR2068F | Totals-only risk exceeds .027136. | PROVED | DERIVED | [Proof](../03-research/phase-2068-angle-risk/LAW.md) |
+| AR2068G | Both full risks exceed .011376. | PROVED | DERIVED | [Proof](../03-research/phase-2068-angle-risk/LAW.md) |
+| AR2068H | Two signed reversals and both separated comparisons pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2068-angle-risk/LAW.md) |
