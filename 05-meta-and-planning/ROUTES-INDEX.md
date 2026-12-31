@@ -66362,3 +66362,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Unpriced precision.
 - **Reopens if** Joint estimator.
 - **Where** [Proof](../03-research/phase-2173-random-routing/LAW.md)
+
+### 2174-1 — Interface
+- **Target** Interface?
+- **Idea** Use all pairs. Keep physical labels.
+- **Outcome** CONDITIONAL. No separate pilots.
+- **Why it stops** Trusted loading.
+- **Reopens if** Signal loss changes.
+- **Where** [Proof](../03-research/phase-2174-coincidence-inverse/LAW.md)
+
+### 2174-2 — Cells
+- **Target** Cells?
+- **Idea** Condition on counts. Average assignments.
+- **Outcome** PROVED. Four singlet equations cancel skew.
+- **Why it stops** Equal source marginals.
+- **Reopens if** Unequal sources.
+- **Where** [Proof](../03-research/phase-2174-coincidence-inverse/LAW.md)
+
+### 2174-3 — Inverse
+- **Target** Inverse?
+- **Idea** Take a second difference. Invert vacancy ratios.
+- **Outcome** PROVED. Both efficiencies identified under the promise.
+- **Why it stops** Featureless rival fails.
+- **Reopens if** Unknown correlations.
+- **Where** [Proof](../03-research/phase-2174-coincidence-inverse/LAW.md)
+
+### 2174-4 — State
+- **Target** State?
+- **Idea** Compare extreme cells. Eliminate rotated input.
+- **Outcome** PROVED. Direct vector inverse.
+- **Why it stops** Common phase.
+- **Reopens if** Different rotations.
+- **Where** [Proof](../03-research/phase-2174-coincidence-inverse/LAW.md)
+
+### 2174-5 — Counts
+- **Target** Counts?
+- **Idea** Control cell sizes. Bound signed ratios.
+- **Outcome** PROVED. Finite posterior vacancy risk.
+- **Why it stops** Independent pairs.
+- **Reopens if** Dependent pairs.
+- **Where** [Proof](../03-research/phase-2174-coincidence-inverse/LAW.md)
+
+### 2174-6 — Risk
+- **Target** Risk?
+- **Idea** Propagate fitted weights. Project estimates.
+- **Outcome** PROVED. Joint inverse sample size squared risk.
+- **Why it stops** Conservative constants.
+- **Reopens if** Efficient fit.
+- **Where** [Proof](../03-research/phase-2174-coincidence-inverse/LAW.md)
+
+### 2174-7 — Numbers
+- **Target** Numbers?
+- **Idea** Bound exponential tails. Round up.
+- **Outcome** NUMERICAL. State RMS below .027527 without separate calibration.
+- **Why it stops** No risk gap certified.
+- **Reopens if** Improved estimator.
+- **Where** [Proof](../03-research/phase-2174-coincidence-inverse/LAW.md)
+
+### 2174-8 — Next
+- **Target** Next?
+- **Idea** Exploit other cells. Bound nuisance cost.
+- **Outcome** OPEN. Efficiency frontier open.
+- **Why it stops** Unused redundancy.
+- **Reopens if** Joint likelihood.
+- **Where** [Proof](../03-research/phase-2174-coincidence-inverse/LAW.md)

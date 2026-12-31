@@ -10383,3 +10383,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | RR2173F | Below 5.771152 at 250 ppm mean tolerance. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2173-random-routing/LAW.md) |
 | RR2173G | 100000 counts insufficient for uniform 95 percent accuracy at 250 ppm. | NO-GO | DERIVED | [Proof](../03-research/phase-2173-random-routing/LAW.md) |
 | RR2173H | Joint inference open. | OPEN | DERIVED | [Proof](../03-research/phase-2173-random-routing/LAW.md) |
+| CI2174A | No separate pilots. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2174-coincidence-inverse/LAW.md) |
+| CI2174B | Four singlet equations cancel skew. | PROVED | DERIVED | [Proof](../03-research/phase-2174-coincidence-inverse/LAW.md) |
+| CI2174C | Both efficiencies identified under the promise. | PROVED | DERIVED | [Proof](../03-research/phase-2174-coincidence-inverse/LAW.md) |
+| CI2174D | Direct vector inverse. | PROVED | DERIVED | [Proof](../03-research/phase-2174-coincidence-inverse/LAW.md) |
+| CI2174E | Finite posterior vacancy risk. | PROVED | DERIVED | [Proof](../03-research/phase-2174-coincidence-inverse/LAW.md) |
+| CI2174F | Joint inverse sample size squared risk. | PROVED | DERIVED | [Proof](../03-research/phase-2174-coincidence-inverse/LAW.md) |
+| CI2174G | State RMS below .027527 without separate calibration. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2174-coincidence-inverse/LAW.md) |
+| CI2174H | Efficiency frontier open. | OPEN | DERIVED | [Proof](../03-research/phase-2174-coincidence-inverse/LAW.md) |

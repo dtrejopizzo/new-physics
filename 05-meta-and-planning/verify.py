@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2174-coincidence-inverse/checks/control.py": ("eb2fd9161c2089aa0fd5b0954b438f9783e24bd548cc77cb406b9301f73f158b", "03-research/phase-2174-coincidence-inverse/experiments/control.txt"),
     "03-research/phase-2173-random-routing/checks/control.py": ("f99fb6de9fd155949783c8107380295f7f3bb426b5286db86aa7980f8c31e2f4", "03-research/phase-2173-random-routing/experiments/control.txt"),
     "03-research/phase-2172-exchange-symmetry/checks/control.py": ("3669f38abdde405ac9a0c6d3876b552448d7e3672550e7e4d36f226b7f8ba0ee", "03-research/phase-2172-exchange-symmetry/experiments/control.txt"),
     "03-research/phase-2171-coupled-gap/checks/control.py": ("0be8f849f910094099b29d86919893292a9e6e87fe3c08ed313c25b0c1848ba5", "03-research/phase-2171-coupled-gap/experiments/control.txt"),

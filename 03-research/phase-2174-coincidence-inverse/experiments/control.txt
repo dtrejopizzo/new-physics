@@ -1,0 +1,5 @@
+g 940/993 bad ppt upper 522517120
+vacancy scaled upper thousandths 10619 rms ppm upper 16293
+state scaled upper thousandths 30309 rms ppm upper 27527
+occupation scaled upper thousandths 6304 rms ppm upper 12554
+efficiency scaled upper thousandths 17883 rms ppm upper 21144

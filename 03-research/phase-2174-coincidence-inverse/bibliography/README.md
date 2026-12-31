@@ -1,0 +1,2 @@
+# Record screen
+2026-12-31 GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md title screen for detector self-calibration, absolute detector calibration, quantum detector tomography and coincidence calibration found “Gradient-descent methods for scalable quantum detector tomography”. No imported result. Coincidence calibration treated as prior art. Full texts, equivalents and priority open.

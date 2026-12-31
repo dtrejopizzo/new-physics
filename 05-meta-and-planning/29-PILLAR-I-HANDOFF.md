@@ -332,3 +332,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2172](../03-research/phase-2172-exchange-symmetry/LAW.md) Exchange symmetry replaces isotropy by a singlet fraction bound for the fixed-tensor two-instrument comparison under equal flag efficiencies. Priority open.
 
 [2173](../03-research/phase-2173-random-routing/LAW.md) Random spectator routing balances unequal detectors, but the sufficient mean precision cannot be learned uniformly from 100000 ordinary count trials. Priority open.
+
+[2174](../03-research/phase-2174-coincidence-inverse/LAW.md) Four coincidence cells jointly identify the incident vector, occupancy and unequal spectator efficiencies without separate calibration under the correlated source promise. Priority open.
