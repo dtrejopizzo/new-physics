@@ -62714,3 +62714,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** No response enclosure.
 - **Reopens if** Joint pilot and data bounds.
 - **Where** [Proof](../03-research/phase-2115-paired-drift/LAW.md)
+
+### 2116-1 — Gain
+- **Target** Gain contract?
+- **Idea** Scale score interactions. Keep pilot labels.
+- **Outcome** CONDITIONAL. Common score amplitude errors within 0.3 percent preserve both conditional risk gaps with retuned intercepts.
+- **Why it stops** Static common response.
+- **Reopens if** Distinct gains.
+- **Where** [Proof](../03-research/phase-2116-common-gain/LAW.md)
+
+### 2116-2 — Realization
+- **Target** Realization?
+- **Idea** Scale unwrapped phases. Trace pilot controls.
+- **Outcome** PROVED. Scaling before modular reduction realizes the intended channel.
+- **Why it stops** Shared actuator model.
+- **Reopens if** Separate compilation.
+- **Where** [Proof](../03-research/phase-2116-common-gain/LAW.md)
+
+### 2116-3 — Risk
+- **Target** Risk?
+- **Idea** Price response and disturbance. Retain additive noise.
+- **Outcome** PROVED. Pilot means omit the final translation factor.
+- **Why it stops** Nominal labels.
+- **Reopens if** Different probe.
+- **Where** [Proof](../03-research/phase-2116-common-gain/LAW.md)
+
+### 2116-4 — Enclosure
+- **Target** Enclosure?
+- **Idea** Collect powers. Shift about unity.
+- **Outcome** PROVED. Degree 138 suffices for the approximate gain polynomial.
+- **Why it stops** Order 34.
+- **Reopens if** Other variances.
+- **Where** [Proof](../03-research/phase-2116-common-gain/LAW.md)
+
+### 2116-5 — Errors
+- **Target** Errors?
+- **Idea** Check the larger interval. Transfer storage costs.
+- **Outcome** PROVED. Taylor and wrapping budgets remain sufficient.
+- **Why it stops** Declared domain.
+- **Reopens if** Wider uncertainty.
+- **Where** [Proof](../03-research/phase-2116-common-gain/LAW.md)
+
+### 2116-6 — Margins
+- **Target** Margins?
+- **Idea** Maximize coefficient bounds. Compare radial thresholds.
+- **Outcome** NUMERICAL. RMS below .01440944 and .01363983 at the two settings.
+- **Why it stops** Model only.
+- **Reopens if** Independent audit.
+- **Where** [Proof](../03-research/phase-2116-common-gain/LAW.md)
+
+### 2116-7 — Larger
+- **Target** Larger gain?
+- **Idea** Fix the upper bath. Evaluate the edge.
+- **Outcome** NO-GO. Positive half-percent gain defeats the raw comparison.
+- **Why it stops** Unprojected estimator.
+- **Reopens if** Bounded reconstruction.
+- **Where** [Proof](../03-research/phase-2116-common-gain/LAW.md)
+
+### 2116-8 — Independent
+- **Target** Independent gains?
+- **Idea** Separate actuator paths. Retain pilot uncertainty.
+- **Outcome** OPEN. Unmatched calibration remains open.
+- **Why it stops** Single multiplier.
+- **Reopens if** Bivariate enclosure.
+- **Where** [Proof](../03-research/phase-2116-common-gain/LAW.md)

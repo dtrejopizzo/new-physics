@@ -9927,3 +9927,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | PD2115F | Static bit offsets can drive the estimate to the boundary. | NO-GO | DERIVED | [Proof](../03-research/phase-2115-paired-drift/LAW.md) |
 | PD2115G | Unrestricted sign-dependent offsets defeat cancellation. | NO-GO | DERIVED | [Proof](../03-research/phase-2115-paired-drift/LAW.md) |
 | PD2115H | Common overrotation remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2115-paired-drift/LAW.md) |
+| CG2116A | Common score amplitude errors within 0.3 percent preserve both conditional risk gaps with retuned intercepts. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2116-common-gain/LAW.md) |
+| CG2116B | Scaling before modular reduction realizes the intended channel. | PROVED | DERIVED | [Proof](../03-research/phase-2116-common-gain/LAW.md) |
+| CG2116C | Pilot means omit the final translation factor. | PROVED | DERIVED | [Proof](../03-research/phase-2116-common-gain/LAW.md) |
+| CG2116D | Degree 138 suffices for the approximate gain polynomial. | PROVED | DERIVED | [Proof](../03-research/phase-2116-common-gain/LAW.md) |
+| CG2116E | Taylor and wrapping budgets remain sufficient. | PROVED | DERIVED | [Proof](../03-research/phase-2116-common-gain/LAW.md) |
+| CG2116F | RMS below .01440944 and .01363983 at the two settings. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2116-common-gain/LAW.md) |
+| CG2116G | Positive half-percent gain defeats the raw comparison. | NO-GO | DERIVED | [Proof](../03-research/phase-2116-common-gain/LAW.md) |
+| CG2116H | Unmatched calibration remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2116-common-gain/LAW.md) |

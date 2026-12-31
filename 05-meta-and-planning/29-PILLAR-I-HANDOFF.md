@@ -216,3 +216,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2114](../03-research/phase-2114-local-readout/LAW.md) A 67-mode adjacent layout removes the unary bank and preserves both conditional risk separations. Priority open.
 
 [2115](../03-research/phase-2115-paired-drift/LAW.md) Paired reversals cancel static storage offsets and preserve both separations with seven-microradian paired drift and RMS kicks. Priority open.
+
+[2116](../03-research/phase-2116-common-gain/LAW.md) Common score amplitude errors within 0.3 percent preserve both conditional risk gaps with retuned intercepts. Priority open.

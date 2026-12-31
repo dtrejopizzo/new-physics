@@ -4344,3 +4344,5 @@ f5de5cec20d516d24127c217ed66f42394387ccbf7a23dc0795b17f2eaa0cee5  03-research/ph
 753dd6aff37bb6b8abca7adf2a5e0ff7db6a35d7cec7ec1c81a6863a454f5948  03-research/phase-2114-local-readout/experiments/control.txt
 4ebd9af8c61b9a0f9977a627e20b5eaab114710f1ea14e2df8e6beb315278628  03-research/phase-2115-paired-drift/checks/control.py
 69f46cf12902fa1a5fc99dd55b6face5609bfe42b17a6a6d4491d2b23a3b0a06  03-research/phase-2115-paired-drift/experiments/control.txt
+0950f39292bdd3d31dffe3c145f1e0802c5a9049748f5d75fa2d4e5d221440aa  03-research/phase-2116-common-gain/checks/control.py
+053af2a33adfe80e8e5c8879509902b20fa2e4268926c5517f39b679b0b6c180  03-research/phase-2116-common-gain/experiments/control.txt

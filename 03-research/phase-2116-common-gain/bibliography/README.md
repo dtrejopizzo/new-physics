@@ -1,0 +1,2 @@
+# Gain screen
+2026-12-31. Project and context common overrotation search, then [2112](../../phase-2112-short-batches/LAW.md) and [2115](../../phase-2115-paired-drift/LAW.md). GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md title search for overrotation, coherent control errors and tomography calibration returned no matching titles. Limited title screen only. No outside theorem used. Full texts and wider priority audit pending.
