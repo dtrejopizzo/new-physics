@@ -1,0 +1,13 @@
+matrix boxes 555
+matrix boxes 443
+matrix boxes 407
+matrix boxes 451
+matrix boxes 385
+matrix boxes 311
+matrix boxes 253
+matrix boxes 241
+matrix boxes 249
+matrix boxes 329
+matrix boxes 237
+upper ceiling millionths 5714439 scaled gamma mse 386789
+reduction ppm floor 11342

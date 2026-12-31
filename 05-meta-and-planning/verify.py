@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2171-coupled-gap/checks/control.py": ("0be8f849f910094099b29d86919893292a9e6e87fe3c08ed313c25b0c1848ba5", "03-research/phase-2171-coupled-gap/experiments/control.txt"),
     "03-research/phase-2170-matrix-converse/checks/control.py": ("a3b2cde8c9ca6d812417b37afddd5cd0f28f43016b77dd0bf329fffb03aa5721", "03-research/phase-2170-matrix-converse/experiments/control.txt"),
     "03-research/phase-2169-free-tensors/checks/control.py": ("a26007e8f9761524ae94e87cc45c537b0b480ea1f86b83a2a2396d7bf0628f4a", "03-research/phase-2169-free-tensors/experiments/control.txt"),
     "03-research/phase-2168-separable-gap/checks/control.py": ("c0574980d3d15c2387cceddddad52920123439b547ccf0e67d1147ff4128b88a", "03-research/phase-2168-separable-gap/experiments/control.txt"),

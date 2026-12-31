@@ -66170,3 +66170,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Prior information.
 - **Reopens if** Broader certificate.
 - **Where** [Proof](../03-research/phase-2170-matrix-converse/LAW.md)
+
+### 2171-1 — Scope
+- **Target** Scope?
+- **Idea** Restore original strength. Grant free allocation.
+- **Outcome** CONDITIONAL. Matched menu with trusted hardware.
+- **Why it stops** Fixed tensor.
+- **Reopens if** Different resources.
+- **Where** [Proof](../03-research/phase-2171-coupled-gap/LAW.md)
+
+### 2171-2 — Coupling
+- **Target** Coupling?
+- **Idea** Use trace dual direction. Bound singular norm.
+- **Outcome** PROVED. Mixed denominator floor linked to matched sum.
+- **Why it stops** Product mixtures.
+- **Reopens if** Different constraints.
+- **Where** [Proof](../03-research/phase-2171-coupled-gap/LAW.md)
+
+### 2171-3 — Cover
+- **Target** Cover?
+- **Idea** Split trace. Propagate prefix constraints.
+- **Outcome** PROVED. Eleven slabs suffice for continuous coverage.
+- **Why it stops** Conservative bounds.
+- **Reopens if** Sharper coupling.
+- **Where** [Proof](../03-research/phase-2171-coupled-gap/LAW.md)
+
+### 2171-4 — Calibration
+- **Target** Calibration?
+- **Idea** Condition on flags. Average discordant records.
+- **Outcome** PROVED. Signed sine signal without narrow strength.
+- **Why it stops** Finite bias.
+- **Reopens if** Changed phase law.
+- **Where** [Proof](../03-research/phase-2171-coupled-gap/LAW.md)
+
+### 2171-5 — Cost
+- **Target** Cost?
+- **Idea** Shift binomial sums. Condition bias.
+- **Outcome** PROVED. Explicit finite transfer risk.
+- **Why it stops** Independent pairs.
+- **Reopens if** Correlated shots.
+- **Where** [Proof](../03-research/phase-2171-coupled-gap/LAW.md)
+
+### 2171-6 — Upper
+- **Target** Upper?
+- **Idea** Use axial weights. Charge 2200 pairs.
+- **Outcome** PROVED. Uniform paid risk formula.
+- **Why it stops** Trusted terminal.
+- **Reopens if** Detector mismatch.
+- **Where** [Proof](../03-research/phase-2171-coupled-gap/LAW.md)
+
+### 2171-7 — Gap
+- **Target** Gap?
+- **Idea** Enclose both risks. Certify free menu.
+- **Outcome** NUMERICAL. Original source below 5.714439 against floor above 5.78.
+- **Why it stops** Two instruments.
+- **Reopens if** Other menus.
+- **Where** [Proof](../03-research/phase-2171-coupled-gap/LAW.md)
+
+### 2171-8 — Next
+- **Target** Next?
+- **Idea** Vary tensor shape. Test signed exchange.
+- **Outcome** OPEN. Anisotropy open.
+- **Why it stops** Isotropic source.
+- **Reopens if** Tensor perturbations.
+- **Where** [Proof](../03-research/phase-2171-coupled-gap/LAW.md)

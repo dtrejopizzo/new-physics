@@ -326,3 +326,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2169](../03-research/phase-2169-free-tensors/LAW.md) Arbitrary fixed separable tensors have a strict risk gap at a common 6000-pair exchange allocation. Free allocation remains open. Priority open.
 
 [2170](../03-research/phase-2170-matrix-converse/LAW.md) Matrix information separates a stronger paired source from all fixed separable tensors with free allocation inside the two-instrument menu. Priority open.
+
+[2171](../03-research/phase-2171-coupled-gap/LAW.md) The original correlation interval beats free allocation in the fixed-tensor two-instrument comparison by over 1.13 percent. Priority open.

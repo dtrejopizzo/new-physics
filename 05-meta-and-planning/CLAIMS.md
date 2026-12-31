@@ -10359,3 +10359,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | MC2170F | Paid upper formula at 2500 calibration pairs. | PROVED | DERIVED | [Proof](../03-research/phase-2170-matrix-converse/LAW.md) |
 | MC2170G | Over 1.6754 percent for specified stronger source. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2170-matrix-converse/LAW.md) |
 | MC2170H | Original interval remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2170-matrix-converse/LAW.md) |
+| CG2171A | Matched menu with trusted hardware. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2171-coupled-gap/LAW.md) |
+| CG2171B | Mixed denominator floor linked to matched sum. | PROVED | DERIVED | [Proof](../03-research/phase-2171-coupled-gap/LAW.md) |
+| CG2171C | Eleven slabs suffice for continuous coverage. | PROVED | DERIVED | [Proof](../03-research/phase-2171-coupled-gap/LAW.md) |
+| CG2171D | Signed sine signal without narrow strength. | PROVED | DERIVED | [Proof](../03-research/phase-2171-coupled-gap/LAW.md) |
+| CG2171E | Explicit finite transfer risk. | PROVED | DERIVED | [Proof](../03-research/phase-2171-coupled-gap/LAW.md) |
+| CG2171F | Uniform paid risk formula. | PROVED | DERIVED | [Proof](../03-research/phase-2171-coupled-gap/LAW.md) |
+| CG2171G | Original source below 5.714439 against floor above 5.78. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2171-coupled-gap/LAW.md) |
+| CG2171H | Anisotropy open. | OPEN | DERIVED | [Proof](../03-research/phase-2171-coupled-gap/LAW.md) |
