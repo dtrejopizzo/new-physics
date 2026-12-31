@@ -10148,3 +10148,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | WE2143F | All-record risk matches through order six. | PROVED | DERIVED | [Proof](../03-research/phase-2143-weak-envelope/LAW.md) |
 | WE2143G | Both capture settings pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2143-weak-envelope/LAW.md) |
 | WE2143H | Eighth-order gap open. | OPEN | DERIVED | [Proof](../03-research/phase-2143-weak-envelope/LAW.md) |
+| CK2144A | Same retained inputs. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2144-coherent-kick/LAW.md) |
+| CK2144B | Position laws converge in total variation at the corner. | PROVED | DERIVED | [Proof](../03-research/phase-2144-coherent-kick/LAW.md) |
+| CK2144C | Sphere Bayes risk bounds all processing. | PROVED | DERIVED | [Proof](../03-research/phase-2144-coherent-kick/LAW.md) |
+| CK2144D | Collective POVMs realize the limiting rule. | PROVED | DERIVED | [Proof](../03-research/phase-2144-coherent-kick/LAW.md) |
+| CK2144E | Base corner and sphere maximize for small radii. | PROVED | DERIVED | [Proof](../03-research/phase-2144-coherent-kick/LAW.md) |
+| CK2144F | Strict eighth-order advantage. | PROVED | DERIVED | [Proof](../03-research/phase-2144-coherent-kick/LAW.md) |
+| CK2144G | Both coefficients exceed 10⁻¹⁵. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2144-coherent-kick/LAW.md) |
+| CK2144H | Sharp coefficient open. | OPEN | DERIVED | [Proof](../03-research/phase-2144-coherent-kick/LAW.md) |

@@ -64482,3 +64482,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** No coefficient yet.
 - **Reopens if** Cubic correction.
 - **Where** [Proof](../03-research/phase-2143-weak-envelope/LAW.md)
+
+### 2144-1 — Model
+- **Target** Which comparison?
+- **Idea** Fix the nine positions. Allow arbitrary joint competitors.
+- **Outcome** CONDITIONAL. Same retained inputs.
+- **Why it stops** Ideal control.
+- **Reopens if** Device constraints.
+- **Where** [Proof](../03-research/phase-2144-coherent-kick/LAW.md)
+
+### 2144-2 — Variation
+- **Target** Fine-scale information?
+- **Idea** Bound Fourier tails. Replace pilot law.
+- **Outcome** PROVED. Position laws converge in total variation at the corner.
+- **Why it stops** Specified receiver.
+- **Reopens if** Other pointers.
+- **Where** [Proof](../03-research/phase-2144-coherent-kick/LAW.md)
+
+### 2144-3 — Floor
+- **Target** Classical floor?
+- **Idea** Average sphere signals. Reduce Gaussian likelihood.
+- **Outcome** PROVED. Sphere Bayes risk bounds all processing.
+- **Why it stops** Corner.
+- **Reopens if** Different priors.
+- **Where** [Proof](../03-research/phase-2144-coherent-kick/LAW.md)
+
+### 2144-4 — Rotation
+- **Target** Physical lift?
+- **Idea** Rotate with a bounded cosine. Transfer finite words.
+- **Outcome** PROVED. Collective POVMs realize the limiting rule.
+- **Why it stops** Ideal unitaries.
+- **Reopens if** Bandwidth cap.
+- **Where** [Proof](../03-research/phase-2144-coherent-kick/LAW.md)
+
+### 2144-5 — Worst
+- **Target** Worst bath?
+- **Idea** Differentiate shifted Gaussian integrals. Compare vertices.
+- **Outcome** PROVED. Base corner and sphere maximize for small radii.
+- **Why it stops** Small radii.
+- **Reopens if** Explicit range.
+- **Where** [Proof](../03-research/phase-2144-coherent-kick/LAW.md)
+
+### 2144-6 — Sign
+- **Target** Signed correction?
+- **Idea** Use midpoint posterior curvature. Bound quadratic cost.
+- **Outcome** PROVED. Strict eighth-order advantage.
+- **Why it stops** Specific readout.
+- **Reopens if** Optimal coefficient.
+- **Where** [Proof](../03-research/phase-2144-coherent-kick/LAW.md)
+
+### 2144-7 — Numbers
+- **Target** Coefficient?
+- **Idea** Solve central scores. Bound phase derivative.
+- **Outcome** NUMERICAL. Both coefficients exceed 10⁻¹⁵.
+- **Why it stops** Asymptotic.
+- **Reopens if** Finite budget.
+- **Where** [Proof](../03-research/phase-2144-coherent-kick/LAW.md)
+
+### 2144-8 — Comparison
+- **Target** Optimality?
+- **Idea** Compare rotations. Price controls.
+- **Outcome** OPEN. Sharp coefficient open.
+- **Why it stops** Single rotation.
+- **Reopens if** Larger class.
+- **Where** [Proof](../03-research/phase-2144-coherent-kick/LAW.md)

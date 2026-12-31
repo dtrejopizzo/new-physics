@@ -272,3 +272,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2142](../03-research/phase-2142-lifted-record/LAW.md) One nine-output record has a Gaussian weak-signal risk formula and retains sharp intermediate risk without a lower radius. Priority open.
 
 [2143](../03-research/phase-2143-weak-envelope/LAW.md) Radius-dependent processing of the lifted record matches all-record weak minimax risk through sixth order for the fixed designs. Priority open.
+
+[2144](../03-research/phase-2144-coherent-kick/LAW.md) A coherent rotation beats arbitrary processing of the specified nine-pointer record at eighth order in weak radius. Priority open.
