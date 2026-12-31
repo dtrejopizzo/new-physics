@@ -10439,3 +10439,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | SA2180F | Ideal power below .948711 at .687 and above .970167 at .686. | PROVED | DERIVED | [Proof](../03-research/phase-2180-source-audit/LAW.md) |
 | SA2180G | Double-click power below .611584 at .686. | NO-GO | DERIVED | [Proof](../03-research/phase-2180-source-audit/LAW.md) |
 | SA2180H | Power above .999698 at .70 against h at most .65. | PROVED | DERIVED | [Proof](../03-research/phase-2180-source-audit/LAW.md) |
+| LA2181A | Uniform whole-record test. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2181-lossy-audit/LAW.md) |
+| LA2181B | Nine-atom family physical over the ball. | PROVED | DERIVED | [Proof](../03-research/phase-2181-lossy-audit/LAW.md) |
+| LA2181C | Finite product overlap inequality. | PROVED | DERIVED | [Proof](../03-research/phase-2181-lossy-audit/LAW.md) |
+| LA2181D | Power at most .904244 at size .05 with 20000 pairs. | NO-GO | DERIVED | [Proof](../03-research/phase-2181-lossy-audit/LAW.md) |
+| LA2181E | Pair count times squared h gap must exceed 4.508 for gaps through .014. | PROVED | DERIVED | [Proof](../03-research/phase-2181-lossy-audit/LAW.md) |
+| LA2181F | At least 1165 known-occupied trials needed if that is the only supplement at 20000 pairs. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2181-lossy-audit/LAW.md) |
+| LA2181G | Power above .95 with original signal survival. | PROVED | DERIVED | [Proof](../03-research/phase-2181-lossy-audit/LAW.md) |
+| LA2181H | 100000 pairs suffice for standalone certification. | PROVED | DERIVED | [Proof](../03-research/phase-2181-lossy-audit/LAW.md) |

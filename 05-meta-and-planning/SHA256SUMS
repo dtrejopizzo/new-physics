@@ -4474,3 +4474,5 @@ fbd66c560f9d60f364d6181ac9326096f4d661e9a83ed627878c5613280ac71b  03-research/ph
 78b4ee5982f39561c12942e88c5ce83973376b6d7b6e4c598219edce66b91875  03-research/phase-2179-singlet-feedback/experiments/control.txt
 5885ce97072d13e01d14170b492a7ff2721a323463baca5d51498e0e0cc2c804  03-research/phase-2180-source-audit/checks/control.py
 337d7fea747de3b66911b1d659b8888f82580a3ff72754b1f913712ed45a4f8d  03-research/phase-2180-source-audit/experiments/control.txt
+a692f9c35230b0d1ba46cf99af907053327daa0164b7b7ba848ae1bb608207d0  03-research/phase-2181-lossy-audit/checks/control.py
+4e0050f8f56cd43dbc4107154ac4d901177dcfa4ab9cbc4d6e5b90ae706ef710  03-research/phase-2181-lossy-audit/experiments/control.txt

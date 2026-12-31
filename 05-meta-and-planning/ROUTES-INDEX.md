@@ -66810,3 +66810,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Weaker than the risk premise.
 - **Reopens if** Joint full record.
 - **Where** [Proof](../03-research/phase-2180-source-audit/LAW.md)
+
+### 2181-1 — Scope
+- **Target** Scope?
+- **Idea** Give access to all post-collision registers. Keep occupations hidden.
+- **Outcome** CONDITIONAL. Uniform whole-record test.
+- **Why it stops** Fixed channel.
+- **Reopens if** Pre-collision access.
+- **Where** [Proof](../03-research/phase-2181-lossy-audit/LAW.md)
+
+### 2181-2 — Path
+- **Target** Physical path?
+- **Idea** Match click rates. Diagonalize conditional outputs.
+- **Outcome** PROVED. Nine-atom family physical over the ball.
+- **Why it stops** Center reduction.
+- **Reopens if** Other collision axes.
+- **Where** [Proof](../03-research/phase-2181-lossy-audit/LAW.md)
+
+### 2181-3 — Overlap
+- **Target** Testing bound?
+- **Idea** Tilt the likelihood. Bound its mean and variance.
+- **Outcome** PROVED. Finite product overlap inequality.
+- **Why it stops** One-sided bound.
+- **Reopens if** Sharper tail.
+- **Where** [Proof](../03-research/phase-2181-lossy-audit/LAW.md)
+
+### 2181-4 — Whole record
+- **Target** Whole record?
+- **Idea** Compare path endpoints. Grant collective readout.
+- **Outcome** NO-GO. Power at most .904244 at size .05 with 20000 pairs.
+- **Why it stops** Unknown nuisance.
+- **Reopens if** Extra labels.
+- **Where** [Proof](../03-research/phase-2181-lossy-audit/LAW.md)
+
+### 2181-5 — Resolution
+- **Target** Resolution?
+- **Idea** Interpolate channel polynomials. Control affinity along the path.
+- **Outcome** PROVED. Pair count times squared h gap must exceed 4.508 for gaps through .014.
+- **Why it stops** Specified path.
+- **Reopens if** New path.
+- **Where** [Proof](../03-research/phase-2181-lossy-audit/LAW.md)
+
+### 2181-6 — Calibration
+- **Target** External price?
+- **Idea** Tensor in calibration laws. Bisect certified counts.
+- **Outcome** NUMERICAL. At least 1165 known-occupied trials needed if that is the only supplement at 20000 pairs.
+- **Why it stops** Independent samples.
+- **Reopens if** Mixed calibration.
+- **Where** [Proof](../03-research/phase-2181-lossy-audit/LAW.md)
+
+### 2181-7 — Control
+- **Target** Control?
+- **Idea** Reveal true occupations and rotation. Undo collisions.
+- **Outcome** PROVED. Power above .95 with original signal survival.
+- **Why it stops** Additional labels.
+- **Reopens if** Partial labels.
+- **Where** [Proof](../03-research/phase-2181-lossy-audit/LAW.md)
+
+### 2181-8 — Budget
+- **Target** Sufficient budget?
+- **Idea** Keep double clicks. Use an exact randomized test.
+- **Outcome** PROVED. 100000 pairs suffice for standalone certification.
+- **Why it stops** Audit only.
+- **Reopens if** Joint reconstruction.
+- **Where** [Proof](../03-research/phase-2181-lossy-audit/LAW.md)

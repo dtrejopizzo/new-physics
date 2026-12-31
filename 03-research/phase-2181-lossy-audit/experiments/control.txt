@@ -1,0 +1,11 @@
+all pairs total error floor / power ceiling in millionths 145756 904244
+extra pair last extra count excluded by bound 5859
+flag last extra count excluded by bound 2231
+occupation last extra count excluded by bound 26434
+efficiency last extra count excluded by bound 1164
+revealed occupations 14161 958964 958965
+family coefficients upper trillionths 40244836 745275
+family 20000 total error floor / power ceiling in millionths 125712 924288
+family 23000 total error floor / power ceiling in millionths 101636 948364
+family 24000 total error floor / power ceiling in millionths 94811 955189
+100000 pairs double click 14008 957307 957308

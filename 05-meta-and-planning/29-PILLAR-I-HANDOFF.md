@@ -346,3 +346,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2179](../03-research/phase-2179-singlet-feedback/LAW.md) Shared singlet calibration gives a ceiling 3.079348 against adaptive floor 3.095374 at efficiencies from .95 and input singlet mass from .77125. Priority open.
 
 [2180](../03-research/phase-2180-source-audit/LAW.md) Double clicks calibrate a reconstruction gap at singlet mass .7645 but cannot alone certify that premise at size .05 and power .95. Priority open.
+
+[2181](../03-research/phase-2181-lossy-audit/LAW.md) Even collective post-collision readout cannot certify h above .686 uniformly at 20000 pairs. The model requires at least 25860 pairs and 100000 suffice for an audit alone. Priority open.
