@@ -4290,3 +4290,7 @@ d54ced59b8e0f7d944f6058480443fba7f3b293f4d33febd8218829d3489a6fa  03-research/ph
 66630dbdb447ccdf746f5194c9988baa09266ad949c4be826fcf21455a542d0a  03-research/phase-2087-vacancy-endpoints/experiments/control.txt
 cbce945266e5fccf412bd6a71e983835ea398e54a41665a2b7f42380aca3d50e  03-research/phase-2088-pilot-triangle/checks/control.py
 33bd854ae39af61859043c17753f6446d37b4c7415fd8a826b8b6379abe5aadd  03-research/phase-2088-pilot-triangle/experiments/control.txt
+6da16649bd4f8f993b72a89a26263c57ccde96ca9b97d0a384e72459d49a6f23  03-research/phase-2089-local-phase-pilots/checks/control.py
+7f9a6c46b610087379aa0fd9ffdcf4a19d3feb3679dd58f58e90543d46fd720a  03-research/phase-2089-local-phase-pilots/experiments/control.txt
+3efd46be350a831239516b0ef5e5fc025028a46db5057fe9e7c1d3924303c3c4  03-research/phase-2090-drift-geometry/checks/control.py
+8ef029ca3d48170b272af0b8ddfd6215d5f5b4c7213205fcaac7f4bcbe7c7f13  03-research/phase-2090-drift-geometry/experiments/control.txt

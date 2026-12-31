@@ -9711,3 +9711,19 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | PT2088F | Polynomial achievability survives with three positive paths. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2088-pilot-triangle/LAW.md) |
 | PT2088G | Relative pilots miss common phase. | NO-GO | DERIVED | [Proof](../03-research/phase-2088-pilot-triangle/LAW.md) |
 | PT2088H | Relative penalty inverse squared in gain is unavoidable in the pair model. | PROVED | DERIVED | [Proof](../03-research/phase-2088-pilot-triangle/LAW.md) |
+| LP2089A | Local simultaneous pilots remove shared charge drift with order H plus H squared over log N particles per long binary measurement under known pilot visibility. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2089-local-phase-pilots/LAW.md) |
+| LP2089B | Unit phasor has an unbiased binary estimator. | PROVED | DERIVED | [Proof](../03-research/phase-2089-local-phase-pilots/LAW.md) |
+| LP2089C | Uniform calibrated MSE bound obtained. | PROVED | DERIVED | [Proof](../03-research/phase-2089-local-phase-pilots/LAW.md) |
+| LP2089D | Polynomial sufficiency survives with growing local resources. | PROVED | DERIVED | [Proof](../03-research/phase-2089-local-phase-pilots/LAW.md) |
+| LP2089E | Pilot-only calibration runs cannot track fresh uniform drift. | NO-GO | DERIVED | [Proof](../03-research/phase-2089-local-phase-pilots/LAW.md) |
+| LP2089F | Adaptive independent binary probes require the stated order. | PROVED | DERIVED | [Proof](../03-research/phase-2089-local-phase-pilots/LAW.md) |
+| LP2089G | RMS below .082567 with 591360000 short pilots. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2089-local-phase-pilots/LAW.md) |
+| LP2089H | Four allocations checked. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2089-local-phase-pilots/LAW.md) |
+| DG2090A | Fixed pilot risk is governed by a constrained residual harmonic. Alternating drift can reduce reference cost while a common offset retains the full order. | PROVED | DERIVED | [Proof](../03-research/phase-2090-drift-geometry/LAW.md) |
+| DG2090B | Harmonic estimator achieves the order. | PROVED | DERIVED | [Proof](../03-research/phase-2090-drift-geometry/LAW.md) |
+| DG2090C | Haar averaging bounds every posterior harmonic. | PROVED | DERIVED | [Proof](../03-research/phase-2090-drift-geometry/LAW.md) |
+| DG2090D | Constrained variance determines the polynomial threshold. | PROVED | DERIVED | [Proof](../03-research/phase-2090-drift-geometry/LAW.md) |
+| DG2090E | Matching pilot order for equal integer and real costs. | PROVED | DERIVED | [Proof](../03-research/phase-2090-drift-geometry/LAW.md) |
+| DG2090F | Uniform residuals defeat insufficient local probes. | NO-GO | DERIVED | [Proof](../03-research/phase-2090-drift-geometry/LAW.md) |
+| DG2090G | Combined 100000 units give RMS at most .106401 under alternating noise. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2090-drift-geometry/LAW.md) |
+| DG2090H | Allocations and 24 checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2090-drift-geometry/LAW.md) |

@@ -1,0 +1,2 @@
+# Screen
+2026-12-31 GS arxiv-kb-tex listados/physics/quant-ph/quant-ph-2025.md. Title queries correlated phase noise, distributed quantum sensing and multiparameter phase estimation. Five distributed sensing hits including Experimental distributed quantum sensing in a noisy environment. Index only. No outside result imported. Classical harmonic inference and sensing priority review open. Continue to design.

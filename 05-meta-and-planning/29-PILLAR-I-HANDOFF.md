@@ -162,3 +162,7 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2087](../03-research/phase-2087-vacancy-endpoints/LAW.md) Finite lossy endpoint pulses convert vacancy transport into a count difference and retain polynomial achievability under collective controls and known gain. Priority open.
 
 [2088](../03-research/phase-2088-pilot-triangle/LAW.md) Three independent positive transfer paths allow local pilot calibration without a protected delayed reference. Common phase drift remains invisible. Priority open.
+
+[2089](../03-research/phase-2089-local-phase-pilots/LAW.md) Local simultaneous pilots remove shared charge drift with order H plus H squared over log N particles per long binary measurement under known pilot visibility. Priority open.
+
+[2090](../03-research/phase-2090-drift-geometry/LAW.md) Fixed pilot risk is governed by a constrained residual harmonic. Alternating drift can reduce reference cost while a common offset retains the full order. Priority open.

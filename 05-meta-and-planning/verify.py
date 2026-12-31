@@ -17,6 +17,8 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2090-drift-geometry/checks/control.py": ("3efd46be350a831239516b0ef5e5fc025028a46db5057fe9e7c1d3924303c3c4", "03-research/phase-2090-drift-geometry/experiments/control.txt"),
+    "03-research/phase-2089-local-phase-pilots/checks/control.py": ("6da16649bd4f8f993b72a89a26263c57ccde96ca9b97d0a384e72459d49a6f23", "03-research/phase-2089-local-phase-pilots/experiments/control.txt"),
     "03-research/phase-2088-pilot-triangle/checks/control.py": ("cbce945266e5fccf412bd6a71e983835ea398e54a41665a2b7f42380aca3d50e", "03-research/phase-2088-pilot-triangle/experiments/control.txt"),
     "03-research/phase-2087-vacancy-endpoints/checks/control.py": ("0b70899b4f1f3e15c560587f1e846a89d978ecb3fb9a39e8d1c89ca33fbcf167", "03-research/phase-2087-vacancy-endpoints/experiments/control.txt"),
     "03-research/phase-2086-driven-vacancy/checks/control.py": ("2f1598367c40e5f52db6882c8f2588bd02a9da6801b3637e8f0c75f3242c94f0", "03-research/phase-2086-driven-vacancy/experiments/control.txt"),

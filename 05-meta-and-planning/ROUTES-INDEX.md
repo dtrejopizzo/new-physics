@@ -60986,3 +60986,131 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Dephasing family.
 - **Reopens if** Other pilots.
 - **Where** [Proof](../03-research/phase-2088-pilot-triangle/LAW.md)
+
+### 2089-1 — Cost
+- **Target** Reference cost?
+- **Idea** Track short phase increments. Match a pilot lower bound.
+- **Outcome** CONDITIONAL. Local simultaneous pilots remove shared charge drift with order H plus H squared over log N particles per long binary measurement under known pilot visibility.
+- **Why it stops** Classical binary pilots.
+- **Reopens if** Structured drift.
+- **Where** [Proof](../03-research/phase-2089-local-phase-pilots/LAW.md)
+
+### 2089-2 — Offset
+- **Target** Offset model?
+- **Idea** Integrate the charge difference. Measure local fringes.
+- **Outcome** PROVED. Unit phasor has an unbiased binary estimator.
+- **Why it stops** Trusted bypass.
+- **Reopens if** Bypass drift.
+- **Where** [Proof](../03-research/phase-2089-local-phase-pilots/LAW.md)
+
+### 2089-3 — Estimator
+- **Target** Correction?
+- **Idea** Multiply independent averages. Project final hopping.
+- **Outcome** PROVED. Uniform calibrated MSE bound obtained.
+- **Why it stops** Common offset.
+- **Reopens if** Spatial mismatch.
+- **Where** [Proof](../03-research/phase-2089-local-phase-pilots/LAW.md)
+
+### 2089-4 — Recovery
+- **Target** Full recovery?
+- **Idea** Charge short particles to each long trial. Adjust the gate.
+- **Outcome** PROVED. Polynomial sufficiency survives with growing local resources.
+- **Why it stops** Parallel probes.
+- **Reopens if** Throughput cap.
+- **Where** [Proof](../03-research/phase-2089-local-phase-pilots/LAW.md)
+
+### 2089-5 — Blanks
+- **Target** Separate shots?
+- **Idea** Randomize one unobserved phase. Average the bit.
+- **Outcome** NO-GO. Pilot-only calibration runs cannot track fresh uniform drift.
+- **Why it stops** Binary signal.
+- **Reopens if** Correlated phases.
+- **Where** [Proof](../03-research/phase-2089-local-phase-pilots/LAW.md)
+
+### 2089-6 — Converse
+- **Target** Necessity?
+- **Idea** Factor posterior harmonics. Bound transcript divergence.
+- **Outcome** PROVED. Adaptive independent binary probes require the stated order.
+- **Why it stops** Classical pilot model.
+- **Reopens if** Coherent probes.
+- **Where** [Proof](../03-research/phase-2089-local-phase-pilots/LAW.md)
+
+### 2089-7 — Budget
+- **Target** Budget?
+- **Idea** Evaluate the corrected quadrature. Count pilot particles.
+- **Outcome** NUMERICAL. RMS below .082567 with 591360000 short pilots.
+- **Why it stops** Stated parameters.
+- **Reopens if** Measured visibility.
+- **Where** [Proof](../03-research/phase-2089-local-phase-pilots/LAW.md)
+
+### 2089-8 — Replay
+- **Target** Replay?
+- **Idea** Enclose pilot moments. Check rounding.
+- **Outcome** NUMERICAL. Four allocations checked.
+- **Why it stops** Finite tests.
+- **Reopens if** Other widths.
+- **Where** [Proof](../03-research/phase-2089-local-phase-pilots/LAW.md)
+
+### 2090-1 — Criterion
+- **Target** Fixed pilot criterion?
+- **Idea** Set integer phases. Match the residual harmonic.
+- **Outcome** PROVED. Fixed pilot risk is governed by a constrained residual harmonic. Alternating drift can reduce reference cost while a common offset retains the full order.
+- **Why it stops** Binary record.
+- **Reopens if** Other measurements.
+- **Where** [Proof](../03-research/phase-2090-drift-geometry/LAW.md)
+
+### 2090-2 — Rule
+- **Target** Attainment?
+- **Idea** Multiply signed phasors. Invert residual mean.
+- **Outcome** PROVED. Harmonic estimator achieves the order.
+- **Why it stops** Known residual law.
+- **Reopens if** Unknown law.
+- **Where** [Proof](../03-research/phase-2090-drift-geometry/LAW.md)
+
+### 2090-3 — Lower
+- **Target** Adaptive lower bound?
+- **Idea** Expand leaves. Integrate latent phases.
+- **Outcome** PROVED. Haar averaging bounds every posterior harmonic.
+- **Why it stops** Independent residual draws.
+- **Reopens if** Intertrial dependence.
+- **Where** [Proof](../03-research/phase-2090-drift-geometry/LAW.md)
+
+### 2090-4 — Gaussian
+- **Target** Gaussian case?
+- **Idea** Evaluate the characteristic function. Compare drift patterns.
+- **Outcome** PROVED. Constrained variance determines the polynomial threshold.
+- **Why it stops** Known covariance.
+- **Reopens if** Unknown covariance.
+- **Where** [Proof](../03-research/phase-2090-drift-geometry/LAW.md)
+
+### 2090-5 — Growing
+- **Target** Growing budget?
+- **Idea** Shift the torus contour. Use the real dual.
+- **Outcome** PROVED. Matching pilot order for equal integer and real costs.
+- **Why it stops** Integrality gap.
+- **Reopens if** Other row sets.
+- **Where** [Proof](../03-research/phase-2090-drift-geometry/LAW.md)
+
+### 2090-6 — Blind
+- **Target** Blind cases?
+- **Idea** Hide residual phases. Test telescoping.
+- **Outcome** NO-GO. Uniform residuals defeat insufficient local probes.
+- **Why it stops** No long pilot.
+- **Reopens if** Additional references.
+- **Where** [Proof](../03-research/phase-2090-drift-geometry/LAW.md)
+
+### 2090-7 — Budget
+- **Target** Budget?
+- **Idea** Price one short segment. Include pilot uses.
+- **Outcome** CONDITIONAL. Combined 100000 units give RMS at most .106401 under alternating noise.
+- **Why it stops** Assumed signs.
+- **Reopens if** Physical echo.
+- **Where** [Proof](../03-research/phase-2090-drift-geometry/LAW.md)
+
+### 2090-8 — Replay
+- **Target** Replay?
+- **Idea** Bound exponential moments. Test integer examples.
+- **Outcome** NUMERICAL. Allocations and 24 checks pass.
+- **Why it stops** Finite tests.
+- **Reopens if** Other geometries.
+- **Where** [Proof](../03-research/phase-2090-drift-geometry/LAW.md)
