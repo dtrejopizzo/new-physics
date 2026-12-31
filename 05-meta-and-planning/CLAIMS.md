@@ -10239,3 +10239,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | TT2155F | Fourteen gates under switchable controls. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2155-terminal-tetrahedron/LAW.md) |
 | TT2155G | Half budget permits 1/280000 per primitive. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2155-terminal-tetrahedron/LAW.md) |
 | TT2155H | Physical feasibility open. | OPEN | DERIVED | [Proof](../03-research/phase-2155-terminal-tetrahedron/LAW.md) |
+| RS2156A | Stationary blind readout model. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2156-rotation-shield/LAW.md) |
+| RS2156B | Scalar response exactly. | PROVED | DERIVED | [Proof](../03-research/phase-2156-rotation-shield/LAW.md) |
+| RS2156C | Loss at most three times squared norm error. | PROVED | DERIVED | [Proof](../03-research/phase-2156-rotation-shield/LAW.md) |
+| RS2156D | Pair depolarization multiplies slope exponentially. | PROVED | DERIVED | [Proof](../03-research/phase-2156-rotation-shield/LAW.md) |
+| RS2156E | Joint finite bound without fitted slope. | PROVED | DERIVED | [Proof](../03-research/phase-2156-rotation-shield/LAW.md) |
+| RS2156F | Two pulse errors sum in norm. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2156-rotation-shield/LAW.md) |
+| RS2156G | Over eleven percent at thirty milliradians and .01 exposure. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2156-rotation-shield/LAW.md) |
+| RS2156H | Frame-aware coherent errors can give linear bias. | PROVED | DERIVED | [Proof](../03-research/phase-2156-rotation-shield/LAW.md) |

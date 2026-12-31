@@ -1,0 +1,5 @@
+0 0 savings ppm floor 159266
+20 5 savings ppm floor 140862
+30 10 savings ppm floor 113631
+40 10 savings ppm floor 87699
+50 20 savings ppm floor 6678

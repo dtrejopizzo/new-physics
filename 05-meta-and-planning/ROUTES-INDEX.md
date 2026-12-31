@@ -65210,3 +65210,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** No calibration.
 - **Reopens if** Joint fault model.
 - **Where** [Proof](../03-research/phase-2155-terminal-tetrahedron/LAW.md)
+
+### 2156-1 — Interface
+- **Target** Fault model?
+- **Idea** Rotate pairs. Hide the frame.
+- **Outcome** CONDITIONAL. Stationary blind readout model.
+- **Why it stops** Ideal frame.
+- **Reopens if** Frame leakage.
+- **Where** [Proof](../03-research/phase-2156-rotation-shield/LAW.md)
+
+### 2156-2 — Response
+- **Target** Response?
+- **Idea** Average polynomials. Trace derivatives.
+- **Outcome** PROVED. Scalar response exactly.
+- **Why it stops** Two copies.
+- **Reopens if** More copies.
+- **Where** [Proof](../03-research/phase-2156-rotation-shield/LAW.md)
+
+### 2156-3 — Stability
+- **Target** Stability?
+- **Idea** Bound row leakage. Sum spectral deficits.
+- **Outcome** PROVED. Loss at most three times squared norm error.
+- **Why it stops** Blind errors.
+- **Reopens if** Sharper row constraints.
+- **Where** [Proof](../03-research/phase-2156-rotation-shield/LAW.md)
+
+### 2156-4 — Memory
+- **Target** Memory?
+- **Idea** Average input. Integrate generator.
+- **Outcome** PROVED. Pair depolarization multiplies slope exponentially.
+- **Why it stops** Sector noise.
+- **Reopens if** Local generator.
+- **Where** [Proof](../03-research/phase-2156-rotation-shield/LAW.md)
+
+### 2156-5 — Risk
+- **Target** Risk?
+- **Idea** Center slope. Bound variance.
+- **Outcome** PROVED. Joint finite bound without fitted slope.
+- **Why it stops** Known capture.
+- **Reopens if** Capture drift.
+- **Where** [Proof](../03-research/phase-2156-rotation-shield/LAW.md)
+
+### 2156-6 — Timing
+- **Target** Timing?
+- **Idea** Price angular error. Integrate exposure.
+- **Outcome** CONDITIONAL. Two pulse errors sum in norm.
+- **Why it stops** Ideal orbitals.
+- **Reopens if** Other generators.
+- **Where** [Proof](../03-research/phase-2156-rotation-shield/LAW.md)
+
+### 2156-7 — Savings
+- **Target** Savings?
+- **Idea** Evaluate rational bounds. Floor savings.
+- **Outcome** NUMERICAL. Over eleven percent at thirty milliradians and .01 exposure.
+- **Why it stops** Model only.
+- **Reopens if** Device data.
+- **Where** [Proof](../03-research/phase-2156-rotation-shield/LAW.md)
+
+### 2156-8 — Blindness
+- **Target** Blindness?
+- **Idea** Conjugate a rotation. Track transverse bias.
+- **Outcome** PROVED. Frame-aware coherent errors can give linear bias.
+- **Why it stops** Unrestricted frame dependence.
+- **Reopens if** Constrained controls.
+- **Where** [Proof](../03-research/phase-2156-rotation-shield/LAW.md)

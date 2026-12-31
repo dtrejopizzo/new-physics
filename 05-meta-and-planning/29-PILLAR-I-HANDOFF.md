@@ -296,3 +296,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2154](../03-research/phase-2154-shared-offset/LAW.md) Shared phase offsets up to .2 radians allow over ten percent finite savings at .98 capture under conditional variation and terminal charge checks. Priority open.
 
 [2155](../03-research/phase-2155-terminal-tetrahedron/LAW.md) Four rails and fourteen adjacent gates suffice for the same terminal risk bound under ideal synthesis and the stated fault budget. Priority open.
+
+[2156](../03-research/phase-2156-rotation-shield/LAW.md) Private cube rotations protect the mean quadratically against blind coherent errors and certify over eleven percent savings under specified pair storage noise. Priority open.
