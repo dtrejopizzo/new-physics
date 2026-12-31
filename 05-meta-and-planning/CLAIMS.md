@@ -10399,3 +10399,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | PC2175F | Bounded overlapping exchange block cannot attain both oracle limits. | NO-GO | DERIVED | [Proof](../03-research/phase-2175-phase-cost/LAW.md) |
 | PC2175G | Uniform assisted local limit below 5.000426. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2175-phase-cost/LAW.md) |
 | PC2175H | Whole-ball gap open. | OPEN | DERIVED | [Proof](../03-research/phase-2175-phase-cost/LAW.md) |
+| PA2176A | Unknown efficiencies with a lower envelope. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2176-polar-contrast/LAW.md) |
+| PA2176B | Efficiency affects only contrast radius. | PROVED | DERIVED | [Proof](../03-research/phase-2176-polar-contrast/LAW.md) |
+| PA2176C | Finite angular error bound. | PROVED | DERIVED | [Proof](../03-research/phase-2176-polar-contrast/LAW.md) |
+| PA2176D | Finite whole-ball guarantee. | PROVED | DERIVED | [Proof](../03-research/phase-2176-polar-contrast/LAW.md) |
+| PA2176E | Continuous rate coverage. | PROVED | DERIVED | [Proof](../03-research/phase-2176-polar-contrast/LAW.md) |
+| PA2176F | Gap above .72 percent for both efficiencies at least .98. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2176-polar-contrast/LAW.md) |
+| PA2176G | Fixed radial divisor has unavoidable error. | PROVED | DERIVED | [Proof](../03-research/phase-2176-polar-contrast/LAW.md) |
+| PA2176H | Full .95 interval gap open. | OPEN | DERIVED | [Proof](../03-research/phase-2176-polar-contrast/LAW.md) |

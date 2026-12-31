@@ -336,3 +336,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2174](../03-research/phase-2174-coincidence-inverse/LAW.md) Four coincidence cells jointly identify the incident vector, occupancy and unequal spectator efficiencies without separate calibration under the correlated source promise. Priority open.
 
 [2175](../03-research/phase-2175-phase-cost/LAW.md) Unknown detector rates are locally learnable without leading cost. A phase sign alias raises the coincidence-only center floor and sparse exchange pilots remove it. Priority open.
+
+[2176](../03-research/phase-2176-polar-contrast/LAW.md) A paid half-angle contrast bounds whole-ball risk below 6.9351 for unknown efficiencies from .95 and separates fixed separable tensors from .98. Priority open.

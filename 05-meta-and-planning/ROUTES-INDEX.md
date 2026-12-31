@@ -66490,3 +66490,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Finite costs.
 - **Reopens if** Joint bound.
 - **Where** [Proof](../03-research/phase-2175-phase-cost/LAW.md)
+
+### 2176-1 — Allocation
+- **Target** Allocation?
+- **Idea** Reserve exchange pairs. Keep physical detector cells.
+- **Outcome** CONDITIONAL. Unknown efficiencies with a lower envelope.
+- **Why it stops** Trusted terminal.
+- **Reopens if** Measurement error.
+- **Where** [Proof](../03-research/phase-2176-polar-contrast/LAW.md)
+
+### 2176-2 — Direction
+- **Target** Direction?
+- **Idea** Subtract extreme means. Factor the phase.
+- **Outcome** PROVED. Efficiency affects only contrast radius.
+- **Why it stops** Common rotation.
+- **Reopens if** Unequal rotations.
+- **Where** [Proof](../03-research/phase-2176-polar-contrast/LAW.md)
+
+### 2176-3 — Pilot
+- **Target** Pilot?
+- **Idea** Pool discordant signs. Clip the sine.
+- **Outcome** PROVED. Finite angular error bound.
+- **Why it stops** Fixed envelope.
+- **Reopens if** New controls.
+- **Where** [Proof](../03-research/phase-2176-polar-contrast/LAW.md)
+
+### 2176-4 — Risk
+- **Target** Risk?
+- **Idea** Condition on counts. Combine polar errors.
+- **Outcome** PROVED. Finite whole-ball guarantee.
+- **Why it stops** Fixed radius.
+- **Reopens if** Fitted radius.
+- **Where** [Proof](../03-research/phase-2176-polar-contrast/LAW.md)
+
+### 2176-5 — Coverage
+- **Target** Coverage?
+- **Idea** Use separate convexity. Check four corners.
+- **Outcome** PROVED. Continuous rate coverage.
+- **Why it stops** Rectangle relaxation.
+- **Reopens if** Joint rate constraints.
+- **Where** [Proof](../03-research/phase-2176-polar-contrast/LAW.md)
+
+### 2176-6 — Margin
+- **Target** Margin?
+- **Idea** Price 2000 exchange pairs. Compare bounds.
+- **Outcome** NUMERICAL. Gap above .72 percent for both efficiencies at least .98.
+- **Why it stops** Lower rates unresolved.
+- **Reopens if** Improved radius.
+- **Where** [Proof](../03-research/phase-2176-polar-contrast/LAW.md)
+
+### 2176-7 — Bias
+- **Target** Bias?
+- **Idea** Compare endpoint errors. Equalize them.
+- **Outcome** PROVED. Fixed radial divisor has unavoidable error.
+- **Why it stops** Fixed divisor only.
+- **Reopens if** Estimate from data.
+- **Where** [Proof](../03-research/phase-2176-polar-contrast/LAW.md)
+
+### 2176-8 — Next
+- **Target** Next?
+- **Idea** Fit radial contrast. Price covariance.
+- **Outcome** OPEN. Full .95 interval gap open.
+- **Why it stops** Bounds overlap.
+- **Reopens if** Joint estimation.
+- **Where** [Proof](../03-research/phase-2176-polar-contrast/LAW.md)
