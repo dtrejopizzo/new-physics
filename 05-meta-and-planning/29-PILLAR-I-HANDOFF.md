@@ -340,3 +340,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2176](../03-research/phase-2176-polar-contrast/LAW.md) A paid half-angle contrast bounds whole-ball risk below 6.9351 for unknown efficiencies from .95 and separates fixed separable tensors from .98. Priority open.
 
 [2177](../03-research/phase-2177-loss-converse/LAW.md) With unknown spectator efficiencies from .95, cross fitting gives a scaled minimax ceiling 6.547732 against a fixed-axis separable floor 6.616969. Priority open.
+
+[2178](../03-research/phase-2178-adaptive-readout/LAW.md) Adaptive local rotations admit a separable floor 2.980743 against a paired ceiling 2.836814 at efficiency at least .99 and singlet mass at least .77125. Priority open.

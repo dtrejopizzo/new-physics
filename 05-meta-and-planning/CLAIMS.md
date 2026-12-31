@@ -10415,3 +10415,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | LC2177F | Finite variance envelope. | PROVED | DERIVED | [Proof](../03-research/phase-2177-loss-converse/LAW.md) |
 | LC2177G | Over one percent certified separation. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2177-loss-converse/LAW.md) |
 | LC2177H | Adaptive basis comparison unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2177-loss-converse/LAW.md) |
+| AR2178A | Adaptive pair experiment. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2178-adaptive-readout/LAW.md) |
+| AR2178B | Directional loss enters the effective prefix. | PROVED | DERIVED | [Proof](../03-research/phase-2178-adaptive-readout/LAW.md) |
+| AR2178C | Effective second prefix at least 13/15. | PROVED | DERIVED | [Proof](../03-research/phase-2178-adaptive-readout/LAW.md) |
+| AR2178D | Uniform adaptive trace converse. | PROVED | DERIVED | [Proof](../03-research/phase-2178-adaptive-readout/LAW.md) |
+| AR2178E | Residual phase and magnitude bounds. | PROVED | DERIVED | [Proof](../03-research/phase-2178-adaptive-readout/LAW.md) |
+| AR2178F | Joint finite error bound. | PROVED | DERIVED | [Proof](../03-research/phase-2178-adaptive-readout/LAW.md) |
+| AR2178G | Over 4.8 percent separation at .99 and h at least .695. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2178-adaptive-readout/LAW.md) |
+| AR2178H | Original adaptive range unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2178-adaptive-readout/LAW.md) |

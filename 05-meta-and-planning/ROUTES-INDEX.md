@@ -66618,3 +66618,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Axes fixed here.
 - **Reopens if** Allow controls.
 - **Where** [Proof](../03-research/phase-2177-loss-converse/LAW.md)
+
+### 2178-1 — Menu
+- **Target** Which controls?
+- **Idea** Allow separate rotations. Keep the fresh coin.
+- **Outcome** CONDITIONAL. Adaptive pair experiment.
+- **Why it stops** Trusted storage.
+- **Reopens if** Delayed control.
+- **Where** [Proof](../03-research/phase-2178-adaptive-readout/LAW.md)
+
+### 2178-2 — Sensitivity
+- **Target** Line score?
+- **Idea** Combine local axes. Normalize the denominator.
+- **Outcome** PROVED. Directional loss enters the effective prefix.
+- **Why it stops** Product vertices.
+- **Reopens if** Other terminals.
+- **Where** [Proof](../03-research/phase-2178-adaptive-readout/LAW.md)
+
+### 2178-3 — Tradeoff
+- **Target** Two lines?
+- **Idea** Resolve the top direction. Price sensitivity lost by opposing axes.
+- **Outcome** PROVED. Effective second prefix at least 13/15.
+- **Why it stops** Cube frame.
+- **Reopens if** Other frames.
+- **Where** [Proof](../03-research/phase-2178-adaptive-readout/LAW.md)
+
+### 2178-4 — History
+- **Target** History?
+- **Idea** Bound scores pointwise. Integrate the radial remainder.
+- **Outcome** PROVED. Uniform adaptive trace converse.
+- **Why it stops** Trace relaxation.
+- **Reopens if** Matrix control.
+- **Where** [Proof](../03-research/phase-2178-adaptive-readout/LAW.md)
+
+### 2178-5 — Pilot
+- **Target** Pilot?
+- **Idea** Estimate the half angle. Flip each clicked register.
+- **Outcome** PROVED. Residual phase and magnitude bounds.
+- **Why it stops** Stable rates.
+- **Reopens if** Drift model.
+- **Where** [Proof](../03-research/phase-2178-adaptive-readout/LAW.md)
+
+### 2178-6 — Risk
+- **Target** Risk?
+- **Idea** Cancel skew by assignment. Use the independent pilot.
+- **Outcome** PROVED. Joint finite error bound.
+- **Why it stops** Ideal rotations.
+- **Reopens if** Pulse errors.
+- **Where** [Proof](../03-research/phase-2178-adaptive-readout/LAW.md)
+
+### 2178-7 — Separation
+- **Target** Separation?
+- **Idea** Compare rational bounds. Test nuisance envelopes.
+- **Outcome** NUMERICAL. Over 4.8 percent separation at .99 and h at least .695.
+- **Why it stops** Sufficient range.
+- **Reopens if** Wider class.
+- **Where** [Proof](../03-research/phase-2178-adaptive-readout/LAW.md)
+
+### 2178-8 — Boundary
+- **Target** Original range?
+- **Idea** Retain all losses. Inspect the uniform ceiling.
+- **Outcome** OPEN. Original adaptive range unresolved.
+- **Why it stops** Bounds overlap.
+- **Reopens if** Estimate attenuation.
+- **Where** [Proof](../03-research/phase-2178-adaptive-readout/LAW.md)
