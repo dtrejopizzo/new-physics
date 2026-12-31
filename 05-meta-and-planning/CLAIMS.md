@@ -10140,3 +10140,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | LR2142F | Same rule reaches K. | PROVED | DERIVED | [Proof](../03-research/phase-2142-lifted-record/LAW.md) |
 | LR2142G | Minimum above .00099 at endpoints. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2142-lifted-record/LAW.md) |
 | LR2142H | All-record weak minimax open. | OPEN | DERIVED | [Proof](../03-research/phase-2142-lifted-record/LAW.md) |
+| WE2143A | Full rectangle and balanced design. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2143-weak-envelope/LAW.md) |
+| WE2143B | Response dominates variance. | PROVED | DERIVED | [Proof](../03-research/phase-2143-weak-envelope/LAW.md) |
+| WE2143C | Linear processing attains the rational envelope and beats the old rule on small balls. | PROVED | DERIVED | [Proof](../03-research/phase-2143-weak-envelope/LAW.md) |
+| WE2143D | Improvement bounded by weighted residuals. | PROVED | DERIVED | [Proof](../03-research/phase-2143-weak-envelope/LAW.md) |
+| WE2143E | Residual norm is fourth order uniformly. | PROVED | DERIVED | [Proof](../03-research/phase-2143-weak-envelope/LAW.md) |
+| WE2143F | All-record risk matches through order six. | PROVED | DERIVED | [Proof](../03-research/phase-2143-weak-envelope/LAW.md) |
+| WE2143G | Both capture settings pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2143-weak-envelope/LAW.md) |
+| WE2143H | Eighth-order gap open. | OPEN | DERIVED | [Proof](../03-research/phase-2143-weak-envelope/LAW.md) |

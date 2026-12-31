@@ -64418,3 +64418,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Upper construction.
 - **Reopens if** Converse.
 - **Where** [Proof](../03-research/phase-2142-lifted-record/LAW.md)
+
+### 2143-1 — Model
+- **Target** Which limit?
+- **Idea** Fix the scaled ball. Take size first.
+- **Outcome** CONDITIONAL. Full rectangle and balanced design.
+- **Why it stops** Fixed capture.
+- **Reopens if** Changed design.
+- **Where** [Proof](../03-research/phase-2143-weak-envelope/LAW.md)
+
+### 2143-2 — Geometry
+- **Target** Worst corner?
+- **Idea** Test fixed scores. Project onto lifted scores.
+- **Outcome** PROVED. Response dominates variance.
+- **Why it stops** Specified filters.
+- **Reopens if** Other settings.
+- **Where** [Proof](../03-research/phase-2143-weak-envelope/LAW.md)
+
+### 2143-3 — Upper
+- **Target** Upper risk?
+- **Idea** Shrink by radius. Compare corner values.
+- **Outcome** PROVED. Linear processing attains the rational envelope and beats the old rule on small balls.
+- **Why it stops** Asymptotic.
+- **Reopens if** Higher orders.
+- **Where** [Proof](../03-research/phase-2143-weak-envelope/LAW.md)
+
+### 2143-4 — Bayes
+- **Target** Unrestricted lower bound?
+- **Idea** Use six prior points. Complete operator squares.
+- **Outcome** PROVED. Improvement bounded by weighted residuals.
+- **Why it stops** Trial operators.
+- **Reopens if** Better prior.
+- **Where** [Proof](../03-research/phase-2143-weak-envelope/LAW.md)
+
+### 2143-5 — Tail
+- **Target** Uniform tail?
+- **Idea** Continue product polynomial. Bound single insertions.
+- **Outcome** PROVED. Residual norm is fourth order uniformly.
+- **Why it stops** Small radius.
+- **Reopens if** Next coefficient.
+- **Where** [Proof](../03-research/phase-2143-weak-envelope/LAW.md)
+
+### 2143-6 — Trial
+- **Target** Trial value?
+- **Idea** Average second moments. Compare the upper bound.
+- **Outcome** PROVED. All-record risk matches through order six.
+- **Why it stops** Order eight unknown.
+- **Reopens if** Higher expansion.
+- **Where** [Proof](../03-research/phase-2143-weak-envelope/LAW.md)
+
+### 2143-7 — Numbers
+- **Target** Vertices?
+- **Idea** Solve fixed scores. Check bilinear endpoints.
+- **Outcome** NUMERICAL. Both capture settings pass.
+- **Why it stops** Specified rectangle.
+- **Reopens if** New controls.
+- **Where** [Proof](../03-research/phase-2143-weak-envelope/LAW.md)
+
+### 2143-8 — Comparison
+- **Target** Separation?
+- **Idea** Compare nonlinear corrections. Test score sufficiency.
+- **Outcome** OPEN. Eighth-order gap open.
+- **Why it stops** No coefficient yet.
+- **Reopens if** Cubic correction.
+- **Where** [Proof](../03-research/phase-2143-weak-envelope/LAW.md)

@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2143-weak-envelope/checks/control.py": ("1eee14958badbca7660e44ed6b72e63e120c96baaef394e97f6172f6bfa58a19", "03-research/phase-2143-weak-envelope/experiments/control.txt"),
     "03-research/phase-2142-lifted-record/checks/control.py": ("137071d6d5f33dfc62339857e56a6dcd7cf0b748df21436fe79e5081677b238e", "03-research/phase-2142-lifted-record/experiments/control.txt"),
     "03-research/phase-2141-paid-pilot/checks/control.py": ("3308aa5b5f669672eaf67acb255f242ec94b521c70090e52fe50e4f2be676db3", "03-research/phase-2141-paid-pilot/experiments/control.txt"),
     "03-research/phase-2140-split-price/checks/control.py": ("bb4576039636a5cc01ab199a37fa8086d4ecd10f2f2e0d020624cdc04f1a93cd", "03-research/phase-2140-split-price/experiments/control.txt"),

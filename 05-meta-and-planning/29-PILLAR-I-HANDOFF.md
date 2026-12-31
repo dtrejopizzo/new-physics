@@ -270,3 +270,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2141](../03-research/phase-2141-paid-pilot/LAW.md) A paid pilot attains the split-adjusted leading risk uniformly on intermediate annuli without a nominal direction or bath. Priority open.
 
 [2142](../03-research/phase-2142-lifted-record/LAW.md) One nine-output record has a Gaussian weak-signal risk formula and retains sharp intermediate risk without a lower radius. Priority open.
+
+[2143](../03-research/phase-2143-weak-envelope/LAW.md) Radius-dependent processing of the lifted record matches all-record weak minimax risk through sixth order for the fixed designs. Priority open.

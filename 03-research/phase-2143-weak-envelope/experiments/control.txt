@@ -1,0 +1,10 @@
+9/10 1/2 9/80 response variance support millionths 157565 157565 157565
+a bounds billionths 157565084 157565085
+9/10 1/2 9/40 response variance support millionths 172320 160271 184368
+9/10 1 9/80 response variance support millionths 191331 160271 222390
+9/10 1 9/40 response variance support millionths 206968 165685 248251
+1 1/2 9/80 response variance support millionths 181738 181738 181738
+a bounds billionths 181738248 181738249
+1 1/2 9/40 response variance support millionths 201629 185268 217991
+1 1 9/80 response variance support millionths 218912 185268 252555
+1 1 9/40 response variance support millionths 239678 192329 287027

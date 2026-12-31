@@ -4398,3 +4398,5 @@ bb4576039636a5cc01ab199a37fa8086d4ecd10f2f2e0d020624cdc04f1a93cd  03-research/ph
 63e0c2a6671497ad217234c38e35818fb6126141685992a8ec2e1c78a962190c  03-research/phase-2141-paid-pilot/experiments/control.txt
 137071d6d5f33dfc62339857e56a6dcd7cf0b748df21436fe79e5081677b238e  03-research/phase-2142-lifted-record/checks/control.py
 d64001d228d1f10f59d6574b080d12d908942830c040f2ba809d7d06bfe74136  03-research/phase-2142-lifted-record/experiments/control.txt
+1eee14958badbca7660e44ed6b72e63e120c96baaef394e97f6172f6bfa58a19  03-research/phase-2143-weak-envelope/checks/control.py
+47f4f2c89c5f5a4ca16c7a8bb73ae5cea742d7c031855c00f06027b8f8182a7e  03-research/phase-2143-weak-envelope/experiments/control.txt
