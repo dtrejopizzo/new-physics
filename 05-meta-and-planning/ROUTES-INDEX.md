@@ -60410,3 +60410,195 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Finite search.
 - **Reopens if** Other durations.
 - **Where** [Proof](../03-research/phase-2079-aperture-threshold/LAW.md)
+
+### 2080-1 — Clocks
+- **Target** Lifetime threshold?
+- **Idea** Compare terminal clocks. Bound trace risk.
+- **Outcome** PROVED. Selectable timing is limited by log sample size divided by decay rate. Compulsory end reading also requires a strict latency margin for polynomial recovery.
+- **Why it stops** One register.
+- **Reopens if** Intermediate records.
+- **Where** [Proof](../03-research/phase-2080-capture-lifetime/LAW.md)
+
+### 2080-2 — Row
+- **Target** Loss inversion?
+- **Idea** Preweight rows. Use attenuated variance.
+- **Outcome** PROVED. Effective sample size pays number survival.
+- **Why it stops** Known rate.
+- **Reopens if** Unknown loss.
+- **Where** [Proof](../03-research/phase-2080-capture-lifetime/LAW.md)
+
+### 2080-3 — Upper
+- **Target** Construction?
+- **Idea** Cap the useful gate. Rescale controls.
+- **Outcome** PROVED. Polynomial recovery inside both thresholds.
+- **Why it stops** Complex control.
+- **Reopens if** Additional transfer constraints.
+- **Where** [Proof](../03-research/phase-2080-capture-lifetime/LAW.md)
+
+### 2080-4 — Packets
+- **Target** Localized packets?
+- **Idea** Convolve spectra. Use sinc attenuation.
+- **Outcome** PROVED. Exponential suppression on one scale preserves common tails.
+- **Why it stops** Varying packets.
+- **Reopens if** Fixed packet.
+- **Where** [Proof](../03-research/phase-2080-capture-lifetime/LAW.md)
+
+### 2080-5 — Adaptive
+- **Target** Adaptive limit?
+- **Idea** Separate two packets. Split terminal times.
+- **Outcome** PROVED. Memory bounds the selectable log-risk order.
+- **Why it stops** No output access.
+- **Reopens if** Parallel banks.
+- **Where** [Proof](../03-research/phase-2080-capture-lifetime/LAW.md)
+
+### 2080-6 — Compulsory
+- **Target** Late limit?
+- **Idea** Simulate clicks with erased labels. Bound affinity.
+- **Outcome** PROVED. Late read loses polynomial rates at the latency threshold.
+- **Why it stops** Mixed classes.
+- **Reopens if** Pure source restriction.
+- **Where** [Proof](../03-research/phase-2080-capture-lifetime/LAW.md)
+
+### 2080-7 — Finite
+- **Target** Finite risk?
+- **Idea** Shift compact spectra. Bound overlap.
+- **Outcome** PROVED. Risk exceeds .497019 for the stated broad class.
+- **Why it stops** Loose timing.
+- **Reopens if** Tighter sources.
+- **Where** [Proof](../03-research/phase-2080-capture-lifetime/LAW.md)
+
+### 2080-8 — Replay
+- **Target** Replay?
+- **Idea** Test supports. Enclose damping.
+- **Outcome** NUMERICAL. Finite witness passes.
+- **Why it stops** Illustrative rate.
+- **Reopens if** Other clocks.
+- **Where** [Proof](../03-research/phase-2080-capture-lifetime/LAW.md)
+
+### 2081-1 — Separation
+- **Target** Sequential advantage?
+- **Idea** Compare two read times with passive banks. Price full-state trace risk.
+- **Outcome** PROVED. Two sequential short reads on a sharp sea restore the ideal aperture exponent. A common terminal passive bank with fixed positive loss cannot achieve polynomial recovery.
+- **Why it stops** Sharp stationary sea.
+- **Reopens if** Thermal correlations.
+- **Where** [Proof](../03-research/phase-2081-sequential-sea/LAW.md)
+
+### 2081-2 — Bank
+- **Target** Parallel limit?
+- **Idea** Contract early inputs. Bound transition functionals.
+- **Outcome** PROVED. Terminal bank size cannot remove fixed loss.
+- **Why it stops** Uniform damping.
+- **Reopens if** Protected direction.
+- **Where** [Proof](../03-research/phase-2081-sequential-sea/LAW.md)
+
+### 2081-3 — Exchange
+- **Target** Bit content?
+- **Idea** Subtract sea determinants. Average rank-one updates.
+- **Outcome** PROVED. Coincidence isolates the imaginary excess.
+- **Why it stops** One excitation.
+- **Reopens if** Multiple excitations.
+- **Where** [Proof](../03-research/phase-2081-sequential-sea/LAW.md)
+
+### 2081-4 — Control
+- **Target** Controls?
+- **Idea** Split into short pieces. Calibrate with blanks.
+- **Outcome** PROVED. Per-pair error scales at most quadratically in gate length over root group size.
+- **Why it stops** Stable apparatus.
+- **Reopens if** Calibration drift.
+- **Where** [Proof](../03-research/phase-2081-sequential-sea/LAW.md)
+
+### 2081-5 — Mirror
+- **Target** Missing quadrature?
+- **Idea** Reflect energy. Taper the kernel.
+- **Outcome** PROVED. Positive band projection recovers both components up to tail error.
+- **Why it stops** Disjoint mirror bands.
+- **Reopens if** Band overlap.
+- **Where** [Proof](../03-research/phase-2081-sequential-sea/LAW.md)
+
+### 2081-6 — Rate
+- **Target** Rate?
+- **Idea** Count groups. Match the ideal lower bound.
+- **Outcome** PROVED. Two short reads attain the ideal polynomial exponent.
+- **Why it stops** Subpower overhead.
+- **Reopens if** Finite sample constants.
+- **Where** [Proof](../03-research/phase-2081-sequential-sea/LAW.md)
+
+### 2081-7 — Vacuum
+- **Target** Vacuum?
+- **Idea** Remove sea. Test separated packets.
+- **Outcome** NO-GO. Two vacuum counts lose the polynomial advantage.
+- **Why it stops** Short captures.
+- **Reopens if** Other references.
+- **Where** [Proof](../03-research/phase-2081-sequential-sea/LAW.md)
+
+### 2081-8 — Replay
+- **Target** Replay?
+- **Idea** Invert coincidence laws. Compare vacuum.
+- **Outcome** NUMERICAL. 272 inversions passed.
+- **Why it stops** Algebra only.
+- **Reopens if** Physical row tests.
+- **Where** [Proof](../03-research/phase-2081-sequential-sea/LAW.md)
+
+### 2082-1 — Threshold
+- **Target** Thermal threshold?
+- **Idea** Mix a separate thermal input. Compare gate and cooling.
+- **Outcome** PROVED. A purely thermal reference requires both aperture and cooling thresholds for polynomial recovery. Up to logarithmically many adaptive local reads cannot remove either requirement.
+- **Why it stops** Short disjoint reads.
+- **Reopens if** Dense records.
+- **Where** [Proof](../03-research/phase-2082-thermal-reads/LAW.md)
+
+### 2082-2 — Source
+- **Target** Valid source?
+- **Idea** Use a passive splitter. Expand minors.
+- **Outcome** PROVED. Affine determinant response survives thermal occupation.
+- **Why it stops** Separate lines.
+- **Reopens if** Direct injection.
+- **Where** [Proof](../03-research/phase-2082-thermal-reads/LAW.md)
+
+### 2082-3 — Upper
+- **Target** Sufficiency?
+- **Idea** Price calibrated inversion. Cap the useful gate.
+- **Outcome** PROVED. Two reads suffice inside the threshold.
+- **Why it stops** Fixed thermal scale per experiment.
+- **Reopens if** Unknown temperature drift.
+- **Where** [Proof](../03-research/phase-2082-thermal-reads/LAW.md)
+
+### 2082-4 — Cofactors
+- **Target** Chains?
+- **Idea** Conjugate the reference. Bound deleted minors.
+- **Outcome** PROVED. Cofactors decay in center separation.
+- **Why it stops** Exponential prefactor in row count.
+- **Reopens if** Dimension-free estimate.
+- **Where** [Proof](../03-research/phase-2082-thermal-reads/LAW.md)
+
+### 2082-5 — Adaptive
+- **Target** Adaptive converse?
+- **Idea** Separate packets. Sum conditional leaves.
+- **Outcome** PROVED. Logarithmic depth cannot evade thermal loss.
+- **Why it stops** Classical records.
+- **Reopens if** Denser schedule.
+- **Where** [Proof](../03-research/phase-2082-thermal-reads/LAW.md)
+
+### 2082-6 — Scale
+- **Target** Example?
+- **Idea** Substitute power envelopes. Compare rates.
+- **Outcome** PROVED. Square-root tails require inverse-log cooling.
+- **Why it stops** Fast tails.
+- **Reopens if** Other classes.
+- **Where** [Proof](../03-research/phase-2082-thermal-reads/LAW.md)
+
+### 2082-7 — Mixture
+- **Target** Any hot component?
+- **Idea** Add a sharp fraction. Check sign.
+- **Outcome** NO-GO. Residual sharp occupation restores ideal rate.
+- **Why it stops** Independent calibrated mixture.
+- **Reopens if** Unknown sharp weight.
+- **Where** [Proof](../03-research/phase-2082-thermal-reads/LAW.md)
+
+### 2082-8 — Replay
+- **Target** Replay?
+- **Idea** Verify cofactor transport. Bound one term.
+- **Outcome** NUMERICAL. Ninety identities verified.
+- **Why it stops** Algebra only.
+- **Reopens if** Other kernels.
+- **Where** [Proof](../03-research/phase-2082-thermal-reads/LAW.md)

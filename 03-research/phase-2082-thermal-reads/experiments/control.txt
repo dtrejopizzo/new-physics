@@ -1,0 +1,6 @@
+cofactor identities 2 4
+cofactor identities 3 9
+cofactor identities 4 16
+cofactor identities 5 25
+cofactor identities 6 36
+sum bound for separated cofactors only < 1e-10

@@ -9639,3 +9639,27 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | AT2079F | Square-root tails saturate at squared log gate scale. | PROVED | DERIVED | [Proof](../03-research/phase-2079-aperture-threshold/LAW.md) |
 | AT2079G | Risk above .488602 at half-width four and 100000 trials. | PROVED | DERIVED | [Proof](../03-research/phase-2079-aperture-threshold/LAW.md) |
 | AT2079H | Four apertures verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2079-aperture-threshold/LAW.md) |
+| CL2080A | Selectable timing is limited by log sample size divided by decay rate. Compulsory end reading also requires a strict latency margin for polynomial recovery. | PROVED | DERIVED | [Proof](../03-research/phase-2080-capture-lifetime/LAW.md) |
+| CL2080B | Effective sample size pays number survival. | PROVED | DERIVED | [Proof](../03-research/phase-2080-capture-lifetime/LAW.md) |
+| CL2080C | Polynomial recovery inside both thresholds. | PROVED | DERIVED | [Proof](../03-research/phase-2080-capture-lifetime/LAW.md) |
+| CL2080D | Exponential suppression on one scale preserves common tails. | PROVED | DERIVED | [Proof](../03-research/phase-2080-capture-lifetime/LAW.md) |
+| CL2080E | Memory bounds the selectable log-risk order. | PROVED | DERIVED | [Proof](../03-research/phase-2080-capture-lifetime/LAW.md) |
+| CL2080F | Late read loses polynomial rates at the latency threshold. | PROVED | DERIVED | [Proof](../03-research/phase-2080-capture-lifetime/LAW.md) |
+| CL2080G | Risk exceeds .497019 for the stated broad class. | PROVED | DERIVED | [Proof](../03-research/phase-2080-capture-lifetime/LAW.md) |
+| CL2080H | Finite witness passes. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2080-capture-lifetime/LAW.md) |
+| SS2081A | Two sequential short reads on a sharp sea restore the ideal aperture exponent. A common terminal passive bank with fixed positive loss cannot achieve polynomial recovery. | PROVED | DERIVED | [Proof](../03-research/phase-2081-sequential-sea/LAW.md) |
+| SS2081B | Terminal bank size cannot remove fixed loss. | PROVED | DERIVED | [Proof](../03-research/phase-2081-sequential-sea/LAW.md) |
+| SS2081C | Coincidence isolates the imaginary excess. | PROVED | DERIVED | [Proof](../03-research/phase-2081-sequential-sea/LAW.md) |
+| SS2081D | Per-pair error scales at most quadratically in gate length over root group size. | PROVED | DERIVED | [Proof](../03-research/phase-2081-sequential-sea/LAW.md) |
+| SS2081E | Positive band projection recovers both components up to tail error. | PROVED | DERIVED | [Proof](../03-research/phase-2081-sequential-sea/LAW.md) |
+| SS2081F | Two short reads attain the ideal polynomial exponent. | PROVED | DERIVED | [Proof](../03-research/phase-2081-sequential-sea/LAW.md) |
+| SS2081G | Two vacuum counts lose the polynomial advantage. | NO-GO | DERIVED | [Proof](../03-research/phase-2081-sequential-sea/LAW.md) |
+| SS2081H | 272 inversions passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2081-sequential-sea/LAW.md) |
+| TR2082A | A purely thermal reference requires both aperture and cooling thresholds for polynomial recovery. Up to logarithmically many adaptive local reads cannot remove either requirement. | PROVED | DERIVED | [Proof](../03-research/phase-2082-thermal-reads/LAW.md) |
+| TR2082B | Affine determinant response survives thermal occupation. | PROVED | DERIVED | [Proof](../03-research/phase-2082-thermal-reads/LAW.md) |
+| TR2082C | Two reads suffice inside the threshold. | PROVED | DERIVED | [Proof](../03-research/phase-2082-thermal-reads/LAW.md) |
+| TR2082D | Cofactors decay in center separation. | PROVED | DERIVED | [Proof](../03-research/phase-2082-thermal-reads/LAW.md) |
+| TR2082E | Logarithmic depth cannot evade thermal loss. | PROVED | DERIVED | [Proof](../03-research/phase-2082-thermal-reads/LAW.md) |
+| TR2082F | Square-root tails require inverse-log cooling. | PROVED | DERIVED | [Proof](../03-research/phase-2082-thermal-reads/LAW.md) |
+| TR2082G | Residual sharp occupation restores ideal rate. | NO-GO | DERIVED | [Proof](../03-research/phase-2082-thermal-reads/LAW.md) |
+| TR2082H | Ninety identities verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2082-thermal-reads/LAW.md) |

@@ -1,0 +1,2 @@
+# Literature scope
+2026-12-31 GS arxiv-kb-tex listados/physics/quant-ph/quant-ph-2025.md. Title patterns thermal fermion, electron quantum optics, thermal coherence and finite-temperature interferometry. Hits on spin contrast in matter-wave interferometry and ultrafast quantum gates. No external theorem imported from snippets. Read the design and the earlier full thermal-kernel derivation. Independent priority review outstanding.

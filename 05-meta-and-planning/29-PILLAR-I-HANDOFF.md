@@ -144,3 +144,9 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2078](../03-research/phase-2078-fast-arrivals/LAW.md) A logarithmic integral separates possible fast tails from empty classes. Every admissible slack class studied here has subpolynomial fixed-aperture recovery. Priority open.
 
 [2079](../03-research/phase-2079-aperture-threshold/LAW.md) Polynomial trace recovery requires and suffices that the gate-edge decay exponent grows at least logarithmically. Regular variation gives the exact sample exponent. Priority open.
+
+[2080](../03-research/phase-2080-capture-lifetime/LAW.md) Selectable timing is limited by log sample size divided by decay rate. Compulsory end reading also requires a strict latency margin for polynomial recovery. Priority open.
+
+[2081](../03-research/phase-2081-sequential-sea/LAW.md) Two sequential short reads on a sharp sea restore the ideal aperture exponent. A common terminal passive bank with fixed positive loss cannot achieve polynomial recovery. Priority open.
+
+[2082](../03-research/phase-2082-thermal-reads/LAW.md) A purely thermal reference requires both aperture and cooling thresholds for polynomial recovery. Up to logarithmically many adaptive local reads cannot remove either requirement. Priority open.

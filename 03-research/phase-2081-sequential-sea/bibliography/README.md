@@ -1,0 +1,2 @@
+# Search scope
+2026-12-31 GS arxiv-kb-tex listados/physics/quant-ph/quant-ph-2025.md, title queries fermionic interferometry, electron quantum optics, fermion tomography and Hanbury Brown. Hits included Fermionic-Adapted Shadow Tomography for dynamical correlation functions, an optical Hanbury Brown-Twiss title and Ultrafast quantum gates with fully quantized free-electron quantum optics. Index only. No imported result. Independent priority including electron interferometry and reference tomography open. Read design next.

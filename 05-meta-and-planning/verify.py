@@ -17,6 +17,9 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2082-thermal-reads/checks/control.py": ("3efad5147968141d357d92d4d358656dadf8ed6ba5cb215f3e777e6c0ccf4171", "03-research/phase-2082-thermal-reads/experiments/control.txt"),
+    "03-research/phase-2081-sequential-sea/checks/control.py": ("4e21b4eaafc75661557d2de5c40ad25b49e4cbd6883d0f60b82ac1ccfbc06d37", "03-research/phase-2081-sequential-sea/experiments/control.txt"),
+    "03-research/phase-2080-capture-lifetime/checks/control.py": ("e11ba0fda3c9ab446691516fb17a202af4586d4ab735cc47628f87c7f9a62108", "03-research/phase-2080-capture-lifetime/experiments/control.txt"),
     "03-research/phase-2079-aperture-threshold/checks/control.py": ("4ed1f80e112c0cfd88058a94b9fd83aaa855ca18cf3294f757954096adf3a219", "03-research/phase-2079-aperture-threshold/experiments/control.txt"),
     "03-research/phase-2078-fast-arrivals/checks/control.py": ("d654ef4b2f839a4b9c9719b53bb2a9e7988df2713b7ba7ad16cd65481a72c258", "03-research/phase-2078-fast-arrivals/experiments/control.txt"),
     "03-research/phase-2077-arrival-envelope/checks/control.py": ("93c948b1488c85678bb2621c2f5f4a40912295b8f2f9651488305dacde817bee", "03-research/phase-2077-arrival-envelope/experiments/control.txt"),
