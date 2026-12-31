@@ -17,6 +17,9 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2105-collective-scores/checks/control.py": ("aea344c3adba96077ceb705bf4f3d60d44387e762e4976ce03c41b40117d7caa", "03-research/phase-2105-collective-scores/experiments/control.txt"),
+    "03-research/phase-2104-output-mixing/checks/control.py": ("49ecdf8386a3c42446c8b9ef76d97ae2967615cbddf794da6c483a9c115d89b8", "03-research/phase-2104-output-mixing/experiments/control.txt"),
+    "03-research/phase-2103-triple-information/checks/control.py": ("8ac6db8da1429b319f43263c0385a7dd0e124936dd8dc546ae5e8f105608c85f", "03-research/phase-2103-triple-information/experiments/control.txt"),
     "03-research/phase-2102-rotated-loader/checks/control.py": ("990d5b0db136390fccab0572343ac6e60d5589127130d7b19862c02fa3a3580a", "03-research/phase-2102-rotated-loader/experiments/control.txt"),
     "03-research/phase-2101-state-budget/checks/control.py": ("edabfa04519a960b99a34e27df868a0c75a1451d5d726acb54606c07952e3139", "03-research/phase-2101-state-budget/experiments/control.txt"),
     "03-research/phase-2100-priced-filters/checks/control.py": ("a131797bb3711ac04a91a37ec3726c3edc62f70c17434b0b6f8470d1da7f0577", "03-research/phase-2100-priced-filters/experiments/control.txt"),

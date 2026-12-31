@@ -1,0 +1,2 @@
+# Index screen
+2026-12-31 GS arxiv-kb-tex listados/physics/quant-ph/quant-ph-2025.md. Fisher information measurement, optimal measurement estimation and quantum state estimation title queries. First five include Tight tradeoff relation and optimal measurement for multiparameter quantum estimation and Experimental demonstration of a multi-particle collective measurement for optimal quantum state estimation. Index only. No imported result. Independent priority open. Continue to design.

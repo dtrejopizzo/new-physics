@@ -1,0 +1,2 @@
+# Index screen
+2026-12-31 GS arxiv-kb-tex listados/physics/quant-ph/quant-ph-2025.md. Collective measurement, Holevo bound and quantum local asymptotic title queries returned Experimental demonstration of a multi-particle collective measurement for optimal quantum state estimation. Index only. No theorem imported. Independent review of quantum local asymptotic normality, weak commutativity and collective estimation pending. Continue to design.

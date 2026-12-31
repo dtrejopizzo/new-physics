@@ -61882,3 +61882,195 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Finite tests.
 - **Reopens if** Other transmissions.
 - **Where** [Proof](../03-research/phase-2102-rotated-loader/LAW.md)
+
+### 2103-1 — Law
+- **Target** Joint law?
+- **Idea** Condition on occupations. Trace unused outputs.
+- **Outcome** PROVED. A three-bit likelihood removes both unknown coherences.
+- **Why it stops** Direct counts.
+- **Reopens if** Output interference.
+- **Where** [Proof](../03-research/phase-2103-triple-information/LAW.md)
+
+### 2103-2 — Filter
+- **Target** Optimal filter?
+- **Idea** Decompose by spectator occupation. Reveal the label.
+- **Outcome** PROVED. Endpoint filters suffice at the center.
+- **Why it stops** One signal filter.
+- **Reopens if** Multiple filters.
+- **Where** [Proof](../03-research/phase-2103-triple-information/LAW.md)
+
+### 2103-3 — Adaptive
+- **Target** Adaptive rate?
+- **Idea** Bound trace by endpoint scores. Shrink the prior.
+- **Outcome** PROVED. Asymptotic squared minimax constant is nine over optimal central information.
+- **Why it stops** Fixed experiment.
+- **Reopens if** Other controls.
+- **Where** [Proof](../03-research/phase-2103-triple-information/LAW.md)
+
+### 2103-4 — Estimator
+- **Target** Attainment?
+- **Idea** Use tetrahedral axes. Shrink the score.
+- **Outcome** PROVED. A physical estimator attains the rate and a finite upper bound.
+- **Why it stops** No finite equality.
+- **Reopens if** Better finite lower bound.
+- **Where** [Proof](../03-research/phase-2103-triple-information/LAW.md)
+
+### 2103-5 — Ratio
+- **Target** Uniform ratio?
+- **Idea** Clear denominators. Certify polynomial signs.
+- **Outcome** PROVED. With matched loader rotations the alternate filter improves central direct-count Fisher trace by less than 2.51 percent at every efficiency.
+- **Why it stops** Fixed bath diagonals.
+- **Reopens if** Different backgrounds.
+- **Where** [Proof](../03-research/phase-2103-triple-information/LAW.md)
+
+### 2103-6 — Finite
+- **Target** Finite order?
+- **Idea** Bound adaptive risk. Compare 100000-shot intervals.
+- **Outcome** NUMERICAL. Finite RMS intervals overlap at .4 and .9.
+- **Why it stops** Not ordered.
+- **Reopens if** Sharper risk.
+- **Where** [Proof](../03-research/phase-2103-triple-information/LAW.md)
+
+### 2103-7 — Limit
+- **Target** Large gain?
+- **Idea** Compare asymptotic constants. Allow adaptive filters.
+- **Outcome** NO-GO. Changing the filter alone cannot give a large asymptotic direct-count advantage.
+- **Why it stops** No terminal mixing.
+- **Reopens if** Coherent mixing.
+- **Where** [Proof](../03-research/phase-2103-triple-information/LAW.md)
+
+### 2103-8 — Replay
+- **Target** Replay?
+- **Idea** Enumerate bit laws. Check rational signs.
+- **Outcome** NUMERICAL. Twelve budgets and both sign certificates passed.
+- **Why it stops** Specified model.
+- **Reopens if** Other responses.
+- **Where** [Proof](../03-research/phase-2103-triple-information/LAW.md)
+
+### 2104-1 — Optimum
+- **Target** Terminal optimum?
+- **Idea** Bound all POVMs. Construct a robust readout.
+- **Outcome** PROVED. At three efficiencies a fixed two-port mixer attains the single-copy minimax limit. Its information gain over optimized direct counting is below 1.7 percent.
+- **Why it stops** One copy.
+- **Reopens if** Collective access.
+- **Where** [Proof](../03-research/phase-2104-output-mixing/LAW.md)
+
+### 2104-2 — Blocks
+- **Target** Output blocks?
+- **Idea** Order by charge. Subtract occupied moments.
+- **Outcome** PROVED. Longitudinal and transverse derivatives obtained.
+- **Why it stops** Fixed bath.
+- **Reopens if** Other inputs.
+- **Where** [Proof](../03-research/phase-2104-output-mixing/LAW.md)
+
+### 2104-3 — POVM
+- **Target** Every POVM?
+- **Idea** Resolve charge. Test transverse matrix inequalities.
+- **Outcome** PROVED. First occupation resolution suffices at the least favorable center.
+- **Why it stops** Tested efficiencies.
+- **Reopens if** Other loss rates.
+- **Where** [Proof](../03-research/phase-2104-output-mixing/LAW.md)
+
+### 2104-4 — Attainment
+- **Target** Attainment?
+- **Idea** Solve the longitudinal score equation. Rotate two ports.
+- **Outcome** PROVED. The alternate vertex maximizes central information.
+- **Why it stops** Fixed bath endpoint.
+- **Reopens if** Uncertain bath.
+- **Where** [Proof](../03-research/phase-2104-output-mixing/LAW.md)
+
+### 2104-5 — Calibration
+- **Target** Calibration?
+- **Idea** Use a second score. Match its mean to the slope.
+- **Outcome** PROVED. The same counts correct the unknown response.
+- **Why it stops** Stationary visibility.
+- **Reopens if** Drift.
+- **Where** [Proof](../03-research/phase-2104-output-mixing/LAW.md)
+
+### 2104-6 — Risk
+- **Target** Uniform risk?
+- **Idea** Balance orientations. Control the ratio remainder.
+- **Outcome** PROVED. Asymptotic minimax squared constant is nine over optimal central information.
+- **Why it stops** Asymptotic.
+- **Reopens if** Finite risk.
+- **Where** [Proof](../03-research/phase-2104-output-mixing/LAW.md)
+
+### 2104-7 — Limit
+- **Target** Large gain?
+- **Idea** Compare optimal information. Price the nuisance.
+- **Outcome** NO-GO. One-copy output mixing cannot give a large asymptotic gain in this box.
+- **Why it stops** Three outputs.
+- **Reopens if** Collective records.
+- **Where** [Proof](../03-research/phase-2104-output-mixing/LAW.md)
+
+### 2104-8 — Replay
+- **Target** Replay?
+- **Idea** Use matrix polynomials. Test affine endpoints.
+- **Outcome** NUMERICAL. Nine vertex checks passed.
+- **Why it stops** Specified settings.
+- **Reopens if** Different efficiencies.
+- **Where** [Proof](../03-research/phase-2104-output-mixing/LAW.md)
+
+### 2105-1 — Gain
+- **Target** Collective gain?
+- **Idea** Price pilots. Compare local risks.
+- **Outcome** CONDITIONAL. Ideal collective readout improves local asymptotic squared-risk ratios to 1.35–1.42 relative to adaptive one-copy detection with paid pilots.
+- **Why it stops** Ideal quantum memory.
+- **Reopens if** Finite batches.
+- **Where** [Proof](../03-research/phase-2105-collective-scores/LAW.md)
+
+### 2105-2 — Converse
+- **Target** Converse?
+- **Idea** Bound product scores. Integrate a shrinking prior.
+- **Outcome** PROVED. Trace information controls adaptive collective risk.
+- **Why it stops** Classical input choices.
+- **Reopens if** Coherent inputs.
+- **Where** [Proof](../03-research/phase-2105-collective-scores/LAW.md)
+
+### 2105-3 — Filter
+- **Target** Filter geometry?
+- **Idea** Invert the transverse blocks. Align overlap phases.
+- **Outcome** PROVED. Two real filter coordinates suffice for the central trace supremum.
+- **Why it stops** One selected filter.
+- **Reopens if** More outputs.
+- **Where** [Proof](../03-research/phase-2105-collective-scores/LAW.md)
+
+### 2105-4 — Balance
+- **Target** Nuisance?
+- **Idea** Estimate two pilot moments. Balance signed permutations.
+- **Outcome** PROVED. Sublinear calibration and balanced rotations remove the central intercept.
+- **Why it stops** Stable bath.
+- **Reopens if** Pilot restrictions.
+- **Where** [Proof](../03-research/phase-2105-collective-scores/LAW.md)
+
+### 2105-5 — Pointer
+- **Target** Attainment?
+- **Idea** Measure three totals weakly. Control marginal disturbance.
+- **Outcome** PROVED. Growing batches attain the constructive local constant.
+- **Why it stops** Ideal pointers.
+- **Reopens if** Finite memory.
+- **Where** [Proof](../03-research/phase-2105-collective-scores/LAW.md)
+
+### 2105-6 — Enclosure
+- **Target** Enclosure?
+- **Idea** Freeze transverse coefficients. Bound each rectangle.
+- **Outcome** PROVED. Convex bounds cover the complete overlap disk.
+- **Why it stops** Three efficiencies.
+- **Reopens if** Other settings.
+- **Where** [Proof](../03-research/phase-2105-collective-scores/LAW.md)
+
+### 2105-7 — Size
+- **Target** Size?
+- **Idea** Compare information constants. Round outward.
+- **Outcome** NUMERICAL. Squared-risk ratios exceed 1.35 at the three settings.
+- **Why it stops** Shrinking neighborhood.
+- **Reopens if** Whole ball.
+- **Where** [Proof](../03-research/phase-2105-collective-scores/LAW.md)
+
+### 2105-8 — Replay
+- **Target** Replay?
+- **Idea** Enumerate rational cells. Verify upper bounds.
+- **Outcome** NUMERICAL. All three filter enclosures passed.
+- **Why it stops** Inherited blocks.
+- **Reopens if** Independent verification.
+- **Where** [Proof](../03-research/phase-2105-collective-scores/LAW.md)

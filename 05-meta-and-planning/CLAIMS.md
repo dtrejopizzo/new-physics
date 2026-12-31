@@ -9823,3 +9823,27 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | RL2102F | Axis error .01 still yields RMS below .050948 at .4 capture. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2102-rotated-loader/LAW.md) |
 | RL2102G | Known downstream channels admit register emulation. | PROVED | DERIVED | [Proof](../03-research/phase-2102-rotated-loader/LAW.md) |
 | RL2102H | Two budgets and axis bounds checked. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2102-rotated-loader/LAW.md) |
+| TI2103A | A three-bit likelihood removes both unknown coherences. | PROVED | DERIVED | [Proof](../03-research/phase-2103-triple-information/LAW.md) |
+| TI2103B | Endpoint filters suffice at the center. | PROVED | DERIVED | [Proof](../03-research/phase-2103-triple-information/LAW.md) |
+| TI2103C | Asymptotic squared minimax constant is nine over optimal central information. | PROVED | DERIVED | [Proof](../03-research/phase-2103-triple-information/LAW.md) |
+| TI2103D | A physical estimator attains the rate and a finite upper bound. | PROVED | DERIVED | [Proof](../03-research/phase-2103-triple-information/LAW.md) |
+| TI2103E | With matched loader rotations the alternate filter improves central direct-count Fisher trace by less than 2.51 percent at every efficiency. | PROVED | DERIVED | [Proof](../03-research/phase-2103-triple-information/LAW.md) |
+| TI2103F | Finite RMS intervals overlap at .4 and .9. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2103-triple-information/LAW.md) |
+| TI2103G | Changing the filter alone cannot give a large asymptotic direct-count advantage. | NO-GO | DERIVED | [Proof](../03-research/phase-2103-triple-information/LAW.md) |
+| TI2103H | Twelve budgets and both sign certificates passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2103-triple-information/LAW.md) |
+| OM2104A | At three efficiencies a fixed two-port mixer attains the single-copy minimax limit. Its information gain over optimized direct counting is below 1.7 percent. | PROVED | DERIVED | [Proof](../03-research/phase-2104-output-mixing/LAW.md) |
+| OM2104B | Longitudinal and transverse derivatives obtained. | PROVED | DERIVED | [Proof](../03-research/phase-2104-output-mixing/LAW.md) |
+| OM2104C | First occupation resolution suffices at the least favorable center. | PROVED | DERIVED | [Proof](../03-research/phase-2104-output-mixing/LAW.md) |
+| OM2104D | The alternate vertex maximizes central information. | PROVED | DERIVED | [Proof](../03-research/phase-2104-output-mixing/LAW.md) |
+| OM2104E | The same counts correct the unknown response. | PROVED | DERIVED | [Proof](../03-research/phase-2104-output-mixing/LAW.md) |
+| OM2104F | Asymptotic minimax squared constant is nine over optimal central information. | PROVED | DERIVED | [Proof](../03-research/phase-2104-output-mixing/LAW.md) |
+| OM2104G | One-copy output mixing cannot give a large asymptotic gain in this box. | NO-GO | DERIVED | [Proof](../03-research/phase-2104-output-mixing/LAW.md) |
+| OM2104H | Nine vertex checks passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2104-output-mixing/LAW.md) |
+| CS2105A | Ideal collective readout improves local asymptotic squared-risk ratios to 1.35–1.42 relative to adaptive one-copy detection with paid pilots. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2105-collective-scores/LAW.md) |
+| CS2105B | Trace information controls adaptive collective risk. | PROVED | DERIVED | [Proof](../03-research/phase-2105-collective-scores/LAW.md) |
+| CS2105C | Two real filter coordinates suffice for the central trace supremum. | PROVED | DERIVED | [Proof](../03-research/phase-2105-collective-scores/LAW.md) |
+| CS2105D | Sublinear calibration and balanced rotations remove the central intercept. | PROVED | DERIVED | [Proof](../03-research/phase-2105-collective-scores/LAW.md) |
+| CS2105E | Growing batches attain the constructive local constant. | PROVED | DERIVED | [Proof](../03-research/phase-2105-collective-scores/LAW.md) |
+| CS2105F | Convex bounds cover the complete overlap disk. | PROVED | DERIVED | [Proof](../03-research/phase-2105-collective-scores/LAW.md) |
+| CS2105G | Squared-risk ratios exceed 1.35 at the three settings. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2105-collective-scores/LAW.md) |
+| CS2105H | All three filter enclosures passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2105-collective-scores/LAW.md) |

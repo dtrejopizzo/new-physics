@@ -190,3 +190,9 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2101](../03-research/phase-2101-state-budget/LAW.md) With fixed loading and blind gains, the alternate filter at 40 percent capture bounds whole-state RMS by .208392 versus an original-port floor of .25. Priority open.
 
 [2102](../03-research/phase-2102-rotated-loader/LAW.md) The .25 floor fails with programmable loading or paid pilots. At 40 percent capture one rotated counter achieves RMS at most .028620. Priority open.
+
+[2103](../03-research/phase-2103-triple-information/LAW.md) With matched loader rotations the alternate filter improves central direct-count Fisher trace by less than 2.51 percent at every efficiency. Priority open.
+
+[2104](../03-research/phase-2104-output-mixing/LAW.md) At three efficiencies a fixed two-port mixer attains the single-copy minimax limit. Its information gain over optimized direct counting is below 1.7 percent. Priority open.
+
+[2105](../03-research/phase-2105-collective-scores/LAW.md) Ideal collective readout improves local asymptotic squared-risk ratios to 1.35–1.42 relative to adaptive one-copy detection with paid pilots. Priority open.
