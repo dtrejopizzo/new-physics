@@ -63930,3 +63930,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Unconstrained mean profile.
 - **Reopens if** Interior distortion bound.
 - **Where** [Proof](../03-research/phase-2134-radial-equalizer/LAW.md)
+
+### 2135-1 — Record
+- **Target** Which records?
+- **Idea** Fix the nominal subexperiment. Condition on the frame.
+- **Outcome** CONDITIONAL. Independent batches admit a tensor bound.
+- **Why it stops** No quantum memory between batches.
+- **Reopens if** Other memory.
+- **Where** [Proof](../03-research/phase-2135-curvature-floor/LAW.md)
+
+### 2135-2 — Supports
+- **Target** Same-batch dependence?
+- **Idea** Split derivative supports. Bound sandwiched Grams.
+- **Outcome** PROVED. One contraction controls every order simultaneously.
+- **Why it stops** Affine product inputs.
+- **Reopens if** Correlated sources.
+- **Where** [Proof](../03-research/phase-2135-curvature-floor/LAW.md)
+
+### 2135-3 — Hierarchy
+- **Target** Shared transcript?
+- **Idea** Tensor contractions. Apply Leibniz coefficients.
+- **Outcome** PROVED. All positive orders contribute to one variance lower bound.
+- **Why it stops** Fixed batches.
+- **Reopens if** Equality analysis.
+- **Where** [Proof](../03-research/phase-2135-curvature-floor/LAW.md)
+
+### 2135-4 — Curvature
+- **Target** Curvature?
+- **Idea** Average mean functions. Compute axial Hessians.
+- **Outcome** PROVED. The radial relaxation includes two curvature squares.
+- **Why it stops** Second-order truncation.
+- **Reopens if** More orders.
+- **Where** [Proof](../03-research/phase-2135-curvature-floor/LAW.md)
+
+### 2135-5 — Shells
+- **Target** Shell price?
+- **Idea** Pair with orthogonal polynomials. Keep endpoint slopes.
+- **Outcome** PROVED. A finite quadratic lower bound covers smooth means.
+- **Why it stops** Shell averaging.
+- **Reopens if** Higher moments.
+- **Where** [Proof](../03-research/phase-2135-curvature-floor/LAW.md)
+
+### 2135-6 — Elimination
+- **Target** Rounding?
+- **Idea** Eliminate in order. Subtract diagonal tolerances.
+- **Outcome** PROVED. Directed elimination certifies the selected shell prior.
+- **Why it stops** Not prior optimality.
+- **Reopens if** Other meshes.
+- **Where** [Proof](../03-research/phase-2135-curvature-floor/LAW.md)
+
+### 2135-7 — Floors
+- **Target** Strict improvement?
+- **Idea** Compare nominal floors. Apply replacement.
+- **Outcome** NUMERICAL. Both second-order floors exceed first-order upper witnesses.
+- **Why it stops** No projected sign.
+- **Reopens if** Independent audit.
+- **Where** [Proof](../03-research/phase-2135-curvature-floor/LAW.md)
+
+### 2135-8 — Equality
+- **Target** Saturation?
+- **Idea** Separate score contraction from tensor bounds. Test equality.
+- **Outcome** OPEN. Attainability under a shared measurement remains open.
+- **Why it stops** Relaxed lower bound.
+- **Reopens if** Equality characterization.
+- **Where** [Proof](../03-research/phase-2135-curvature-floor/LAW.md)

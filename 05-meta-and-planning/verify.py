@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2135-curvature-floor/checks/control.py": ("38da21c425a6f38d4998a2f66f1b370d0607df9a662515509a3e9d8a534d1551", "03-research/phase-2135-curvature-floor/experiments/control.txt"),
     "03-research/phase-2134-radial-equalizer/checks/control.py": ("287f694167ff33a366aa32908180c754957c23ed3e05095cce9f9b0132eccc23", "03-research/phase-2134-radial-equalizer/experiments/control.txt"),
     "03-research/phase-2133-tail-tilt/checks/control.py": ("58df42f61cc290b2d31c12baf4f7586360224b88939c8a6d7299b9fd713c01fb", "03-research/phase-2133-tail-tilt/experiments/control.txt"),
     "03-research/phase-2132-boundary-exclusion/checks/control.py": ("bbff0eb674f321263b544ce6e2d5f78bc1d72af85f6641390e38c5e627d52606", "03-research/phase-2132-boundary-exclusion/experiments/control.txt"),

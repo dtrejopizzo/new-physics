@@ -4382,3 +4382,5 @@ e4fb3c44d9820c6c3fdaafb041bba957db1a952f206cbe40d78153e67b35acd3  03-research/ph
 73a58f70cd9e30f922413bbcd2668363f1fa28813c3fcecd59d3082c96e4f5da  03-research/phase-2133-tail-tilt/experiments/control.txt
 287f694167ff33a366aa32908180c754957c23ed3e05095cce9f9b0132eccc23  03-research/phase-2134-radial-equalizer/checks/control.py
 8c5f96f169c5f978196dbe724324b59609eeb627410f50936055169c0f454e1d  03-research/phase-2134-radial-equalizer/experiments/control.txt
+38da21c425a6f38d4998a2f66f1b370d0607df9a662515509a3e9d8a534d1551  03-research/phase-2135-curvature-floor/checks/control.py
+b9ac30bd5924ae25f69e55c8c621f4632b1136dedc3fad2860793ac749bb7a31  03-research/phase-2135-curvature-floor/experiments/control.txt

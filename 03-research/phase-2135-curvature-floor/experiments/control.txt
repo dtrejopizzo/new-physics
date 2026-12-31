@@ -1,0 +1,6 @@
+setting 0 beta millionths lower 9396 q billionths lower 2611309213
+nominal floor, excess over first-order witness, robust floor in trillionths 165868256 1512243 165928184
+relative ceiling basis points 1408
+setting 1 beta millionths lower 8229 q billionths lower 2648375004
+nominal floor, excess over first-order witness, robust floor in trillionths 145847214 1134688 145907543
+relative ceiling basis points 1351

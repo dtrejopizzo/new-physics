@@ -10079,3 +10079,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | RE2134F | Both families inherit the contaminated lower bound. | PROVED | DERIVED | [Proof](../03-research/phase-2134-radial-equalizer/LAW.md) |
 | RE2134G | Savings cannot exceed 14.93 and 14.24 percent respectively. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2134-radial-equalizer/LAW.md) |
 | RE2134H | Projected ordering remains open beyond this relaxation. | OPEN | DERIVED | [Proof](../03-research/phase-2134-radial-equalizer/LAW.md) |
+| CF2135A | Independent batches admit a tensor bound. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2135-curvature-floor/LAW.md) |
+| CF2135B | One contraction controls every order simultaneously. | PROVED | DERIVED | [Proof](../03-research/phase-2135-curvature-floor/LAW.md) |
+| CF2135C | All positive orders contribute to one variance lower bound. | PROVED | DERIVED | [Proof](../03-research/phase-2135-curvature-floor/LAW.md) |
+| CF2135D | The radial relaxation includes two curvature squares. | PROVED | DERIVED | [Proof](../03-research/phase-2135-curvature-floor/LAW.md) |
+| CF2135E | A finite quadratic lower bound covers smooth means. | PROVED | DERIVED | [Proof](../03-research/phase-2135-curvature-floor/LAW.md) |
+| CF2135F | Directed elimination certifies the selected shell prior. | PROVED | DERIVED | [Proof](../03-research/phase-2135-curvature-floor/LAW.md) |
+| CF2135G | Both second-order floors exceed first-order upper witnesses. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2135-curvature-floor/LAW.md) |
+| CF2135H | Attainability under a shared measurement remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2135-curvature-floor/LAW.md) |
