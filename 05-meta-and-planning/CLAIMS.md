@@ -10295,3 +10295,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | HM2162F | Equal endpoint weights maximize local projected information. | PROVED | DERIVED | [Proof](../03-research/phase-2162-hidden-motion/LAW.md) |
 | HM2162G | Success below 53.12 percent even at radius .15. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2162-hidden-motion/LAW.md) |
 | HM2162H | Cross-state ambiguity open. | OPEN | DERIVED | [Proof](../03-research/phase-2162-hidden-motion/LAW.md) |
+| SF2163A | Shared response model. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2163-silent-frames/LAW.md) |
+| SF2163B | Frame words are empty. | PROVED | DERIVED | [Proof](../03-research/phase-2163-silent-frames/LAW.md) |
+| SF2163C | Moment ratio removes occupation and phase. | PROVED | DERIVED | [Proof](../03-research/phase-2163-silent-frames/LAW.md) |
+| SF2163D | Strong monotonicity at least .1842. | PROVED | DERIVED | [Proof](../03-research/phase-2163-silent-frames/LAW.md) |
+| SF2163E | Different sources cannot give identical labeled laws under shared response. | PROVED | DERIVED | [Proof](../03-research/phase-2163-silent-frames/LAW.md) |
+| SF2163F | Equal laws imply diameter bound twice H. | PROVED | DERIVED | [Proof](../03-research/phase-2163-silent-frames/LAW.md) |
+| SF2163G | Expected hits below .359 and separate-response diameter below .006368 at 20 mrad. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2163-silent-frames/LAW.md) |
+| SF2163H | Direct flag estimator open. | OPEN | DERIVED | [Proof](../03-research/phase-2163-silent-frames/LAW.md) |

@@ -65658,3 +65658,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Same-state tests.
 - **Reopens if** Different source alternatives.
 - **Where** [Proof](../03-research/phase-2162-hidden-motion/LAW.md)
+
+### 2163-1 — Scope
+- **Target** Scope?
+- **Idea** Retain labels. Separate gain and terminal faults.
+- **Outcome** CONDITIONAL. Shared response model.
+- **Why it stops** Common hardware.
+- **Reopens if** Different responses.
+- **Where** [Proof](../03-research/phase-2163-silent-frames/LAW.md)
+
+### 2163-2 — Bypass
+- **Target** Bypass?
+- **Idea** Select identity inputs. Cancel paired signs.
+- **Outcome** PROVED. Frame words are empty.
+- **Why it stops** Rare labels.
+- **Reopens if** Forced bypass.
+- **Where** [Proof](../03-research/phase-2163-silent-frames/LAW.md)
+
+### 2163-3 — Bath
+- **Target** Bath?
+- **Idea** Weight clicks negatively. Cancel occupied sites.
+- **Outcome** PROVED. Moment ratio removes occupation and phase.
+- **Why it stops** Known efficiency.
+- **Reopens if** Unequal efficiencies.
+- **Where** [Proof](../03-research/phase-2163-silent-frames/LAW.md)
+
+### 2163-4 — Inverse
+- **Target** Inverse?
+- **Idea** Bound nonlinear remainder. Perturb pullbacks.
+- **Outcome** PROVED. Strong monotonicity at least .1842.
+- **Why it stops** Small ball.
+- **Reopens if** Larger radius.
+- **Where** [Proof](../03-research/phase-2163-silent-frames/LAW.md)
+
+### 2163-5 — Equality
+- **Target** Equality?
+- **Idea** Compare signed moments. Bound variation.
+- **Outcome** PROVED. Different sources cannot give identical labeled laws under shared response.
+- **Why it stops** Tiny coefficient.
+- **Reopens if** Other records.
+- **Where** [Proof](../03-research/phase-2163-silent-frames/LAW.md)
+
+### 2163-6 — Hardware
+- **Target** Different hardware?
+- **Idea** Average ordinary reports. Bound displacement.
+- **Outcome** PROVED. Equal laws imply diameter bound twice H.
+- **Why it stops** Tracking assumptions.
+- **Reopens if** Sharper nuisance bound.
+- **Where** [Proof](../03-research/phase-2163-silent-frames/LAW.md)
+
+### 2163-7 — Exposure
+- **Target** Exposure?
+- **Idea** Count selected words. Bound empty samples.
+- **Outcome** NUMERICAL. Expected hits below .359 and separate-response diameter below .006368 at 20 mrad.
+- **Why it stops** No finite inversion claim.
+- **Reopens if** Changed allocation.
+- **Where** [Proof](../03-research/phase-2163-silent-frames/LAW.md)
+
+### 2163-8 — Next
+- **Target** Next?
+- **Idea** Force bypass. Price lost pairs.
+- **Outcome** OPEN. Direct flag estimator open.
+- **Why it stops** Variance unknown.
+- **Reopens if** Explicit estimator.
+- **Where** [Proof](../03-research/phase-2163-silent-frames/LAW.md)

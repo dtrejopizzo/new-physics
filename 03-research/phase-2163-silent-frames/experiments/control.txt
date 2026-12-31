@@ -1,0 +1,6 @@
+47/100 expected hits millionths 284858 no hit probability ppm lower 715141
+1/2 expected hits millionths 320776 no hit probability ppm lower 679223
+53/100 expected hits millionths 358825 no hit probability ppm lower 641174
+TV coefficient floor in trillionths 133
+10 ambiguity diameter ppm upper 5821
+20 ambiguity diameter ppm upper 6368

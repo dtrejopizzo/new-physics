@@ -310,3 +310,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2161](../03-research/phase-2161-tracked-banks/LAW.md) Six refreshed groups preserve over four percent paid savings for Lipschitz gain drift under the specified timing and storage assumptions. Priority open.
 
 [2162](../03-research/phase-2162-hidden-motion/LAW.md) Even the corrected quantum outputs cannot uniformly resolve hidden gain excursions. Opposite tents have optimal success below 53.12 percent in the selected group. Priority open.
+
+[2163](../03-research/phase-2163-silent-frames/LAW.md) Empty frame words separate source laws under common terminal response despite gain drift, but expected hits stay below one. Priority open.

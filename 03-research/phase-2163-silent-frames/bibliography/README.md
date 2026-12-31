@@ -1,0 +1,2 @@
+# Title screen before proof
+2026-12-31 GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md. Self-calibrating, blind tomography, gate set tomography and quantum detector tomography search surfaced “Context-aware gate set tomography: Improving the self-consistent characterization of trapped-ion universal gate sets by leveraging non-Markovianity” and “Gradient-descent methods for scalable quantum detector tomography”. No theorem imported. Full texts and priority open.
