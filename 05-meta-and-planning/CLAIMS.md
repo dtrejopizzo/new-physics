@@ -9911,3 +9911,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | CS2113F | Upper counts are 14455200 and 17220000 pair phases. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2113-charge-switch/LAW.md) |
 | CS2113G | Site time admits an explicit layered schedule. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2113-charge-switch/LAW.md) |
 | CS2113H | Local terminal realization remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2113-charge-switch/LAW.md) |
+| LR2114A | A 67-mode adjacent layout removes the unary bank and preserves both conditional risk separations. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2114-local-readout/LAW.md) |
+| LR2114B | 10149 adjacent primitives suffice per pointer. | PROVED | DERIVED | [Proof](../03-research/phase-2114-local-readout/LAW.md) |
+| LR2114C | 521 primitives suffice per signal triple. | PROVED | DERIVED | [Proof](../03-research/phase-2114-local-readout/LAW.md) |
+| LR2114D | Local adaptive counts realize continuous position effects. | PROVED | DERIVED | [Proof](../03-research/phase-2114-local-readout/LAW.md) |
+| LR2114E | 36 bits per read suffice for both margins. | PROVED | DERIVED | [Proof](../03-research/phase-2114-local-readout/LAW.md) |
+| LR2114F | Full gate counts below 58 million preserve the two thresholds under budget. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2114-local-readout/LAW.md) |
+| LR2114G | A sufficient per-primitive allocation is 1e-13 half diamond distance. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2114-local-readout/LAW.md) |
+| LR2114H | Practical local fault tolerance remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2114-local-readout/LAW.md) |

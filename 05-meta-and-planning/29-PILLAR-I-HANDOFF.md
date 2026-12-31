@@ -212,3 +212,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2112](../03-research/phase-2112-short-batches/LAW.md) Resettable 30-qubit memory preserves the model separation with coherent batches of 600 or 384 arrivals at .9 or unit capture. Priority open.
 
 [2113](../03-research/phase-2113-charge-switch/LAW.md) Passive gates fail a full-domain score update test, while pair occupation phases suffice with at most 99 links per data arrival plus bank transfers. Priority open.
+
+[2114](../03-research/phase-2114-local-readout/LAW.md) A 67-mode adjacent layout removes the unary bank and preserves both conditional risk separations. Priority open.

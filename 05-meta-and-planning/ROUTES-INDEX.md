@@ -62586,3 +62586,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** No layout.
 - **Reopens if** Local synthesis.
 - **Where** [Proof](../03-research/phase-2113-charge-switch/LAW.md)
+
+### 2114-1 — Layout
+- **Target** Layout?
+- **Idea** Group pointer pairs. Route the triple.
+- **Outcome** CONDITIONAL. A 67-mode adjacent layout removes the unary bank and preserves both conditional risk separations.
+- **Why it stops** Retained stage only.
+- **Reopens if** Device geometry.
+- **Where** [Proof](../03-research/phase-2114-local-readout/LAW.md)
+
+### 2114-2 — Preparation
+- **Target** Preparation?
+- **Idea** Compute prefix masses. Compile Gray rotations.
+- **Outcome** PROVED. 10149 adjacent primitives suffice per pointer.
+- **Why it stops** Exact angles.
+- **Reopens if** Simpler taper.
+- **Where** [Proof](../03-research/phase-2114-local-readout/LAW.md)
+
+### 2114-3 — Site
+- **Target** Site?
+- **Idea** Cross rails. Undo permutations.
+- **Outcome** PROVED. 521 primitives suffice per signal triple.
+- **Why it stops** Serial schedule.
+- **Reopens if** Parallel gates.
+- **Where** [Proof](../03-research/phase-2114-local-readout/LAW.md)
+
+### 2114-4 — Read
+- **Target** Read?
+- **Idea** Shift Fourier bases. Resolve outcome bits.
+- **Outcome** PROVED. Local adaptive counts realize continuous position effects.
+- **Why it stops** Random offset.
+- **Reopens if** No feedback.
+- **Where** [Proof](../03-research/phase-2114-local-readout/LAW.md)
+
+### 2114-5 — Digits
+- **Target** Digits?
+- **Idea** Couple offsets. Bound phase change.
+- **Outcome** PROVED. 36 bits per read suffice for both margins.
+- **Why it stops** Offset only.
+- **Reopens if** Restricted randomness.
+- **Where** [Proof](../03-research/phase-2114-local-readout/LAW.md)
+
+### 2114-6 — Costs
+- **Target** Costs?
+- **Idea** Enumerate crossings. Compare risks.
+- **Outcome** NUMERICAL. Full gate counts below 58 million preserve the two thresholds under budget.
+- **Why it stops** Conditional errors.
+- **Reopens if** Other schedules.
+- **Where** [Proof](../03-research/phase-2114-local-readout/LAW.md)
+
+### 2114-7 — Precision
+- **Target** Precision?
+- **Idea** Telescope faults. Price serial timing.
+- **Outcome** CONDITIONAL. A sufficient per-primitive allocation is 1e-13 half diamond distance.
+- **Why it stops** Worst-case.
+- **Reopens if** Structured noise.
+- **Where** [Proof](../03-research/phase-2114-local-readout/LAW.md)
+
+### 2114-8 — Device
+- **Target** Device?
+- **Idea** Separate random and coherent errors. Identify shared drift.
+- **Outcome** OPEN. Practical local fault tolerance remains open.
+- **Why it stops** No channel-specific calculation.
+- **Reopens if** Direct risk bounds.
+- **Where** [Proof](../03-research/phase-2114-local-readout/LAW.md)
