@@ -62138,3 +62138,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Exact gates.
 - **Reopens if** Physical synthesis.
 - **Where** [Proof](../03-research/phase-2106-streaming-scores/LAW.md)
+
+### 2107-1 — Scope
+- **Target** Raw comparison?
+- **Idea** Fix the bath. Bound the risk from below.
+- **Outcome** PROVED. At 100000 shots the raw ordered-score certificate cannot beat any unweighted scalar prior bound at the three tested efficiencies.
+- **Why it stops** Complete batches and raw affine reports.
+- **Reopens if** Nonlinear estimation.
+- **Where** [Proof](../03-research/phase-2107-risk-obstruction/LAW.md)
+
+### 2107-2 — Alternatives
+- **Target** Finite alternatives?
+- **Idea** Average six axes. Condition on earlier angles.
+- **Outcome** PROVED. Intrinsic variances lose a quadratic slope term.
+- **Why it stops** Product sites.
+- **Reopens if** Entangled sources.
+- **Where** [Proof](../03-research/phase-2107-risk-obstruction/LAW.md)
+
+### 2107-3 — Variance
+- **Target** Variance floor?
+- **Idea** Use endpoint positivity. Bound the directional score.
+- **Outcome** PROVED. The retained fraction is at least 1−R²/3.
+- **Why it stops** Affine states.
+- **Reopens if** Larger domains.
+- **Where** [Proof](../03-research/phase-2107-risk-obstruction/LAW.md)
+
+### 2107-4 — Slope
+- **Target** Slope price?
+- **Idea** Pull back site measurements. Sum covariances.
+- **Outcome** PROVED. Central information controls the squared trace slope.
+- **Why it stops** Marginal scores.
+- **Reopens if** Joint nonlinear reports.
+- **Where** [Proof](../03-research/phase-2107-risk-obstruction/LAW.md)
+
+### 2107-5 — Bias
+- **Target** Shrinkage?
+- **Idea** Average bias. Minimize the quadratic.
+- **Outcome** PROVED. L bounds worst raw risk even with pilot-dependent weights.
+- **Why it stops** Raw loss.
+- **Reopens if** Projection.
+- **Where** [Proof](../03-research/phase-2107-risk-obstruction/LAW.md)
+
+### 2107-6 — Prior
+- **Target** Prior choice?
+- **Idea** Rotate the benchmark. Bound radial energy.
+- **Outcome** PROVED. C caps scalar prior certificates.
+- **Why it stops** Unweighted identities.
+- **Reopens if** Weighted tests.
+- **Where** [Proof](../03-research/phase-2107-risk-obstruction/LAW.md)
+
+### 2107-7 — Decision
+- **Target** Decision?
+- **Idea** Compare L and C. Remove pilot cost.
+- **Outcome** PROVED. All three fail the certificate and .4 fails even without pilot cost.
+- **Why it stops** No projected verdict.
+- **Reopens if** Stronger converse.
+- **Where** [Proof](../03-research/phase-2107-risk-obstruction/LAW.md)
+
+### 2107-8 — Counts
+- **Target** Counts?
+- **Idea** Round outward. Invert the inequality.
+- **Outcome** NUMERICAL. First counts escaping the rounded obstruction are 127181, 91362 and 87862.
+- **Why it stops** Necessary only.
+- **Reopens if** Different efficiencies.
+- **Where** [Proof](../03-research/phase-2107-risk-obstruction/LAW.md)

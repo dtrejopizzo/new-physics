@@ -9855,3 +9855,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | SS2106F | Projected RMS transfer is uniform. | PROVED | DERIVED | [Proof](../03-research/phase-2106-streaming-scores/LAW.md) |
 | SS2106G | Shared-angle moments reduce raw risk to finite sums. | PROVED | DERIVED | [Proof](../03-research/phase-2106-streaming-scores/LAW.md) |
 | SS2106H | 162 persistent qubits suffice with RMS change below .000009. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2106-streaming-scores/LAW.md) |
+| RO2107A | At 100000 shots the raw ordered-score certificate cannot beat any unweighted scalar prior bound at the three tested efficiencies. | PROVED | DERIVED | [Proof](../03-research/phase-2107-risk-obstruction/LAW.md) |
+| RO2107B | Intrinsic variances lose a quadratic slope term. | PROVED | DERIVED | [Proof](../03-research/phase-2107-risk-obstruction/LAW.md) |
+| RO2107C | The retained fraction is at least 1−R²/3. | PROVED | DERIVED | [Proof](../03-research/phase-2107-risk-obstruction/LAW.md) |
+| RO2107D | Central information controls the squared trace slope. | PROVED | DERIVED | [Proof](../03-research/phase-2107-risk-obstruction/LAW.md) |
+| RO2107E | L bounds worst raw risk even with pilot-dependent weights. | PROVED | DERIVED | [Proof](../03-research/phase-2107-risk-obstruction/LAW.md) |
+| RO2107F | C caps scalar prior certificates. | PROVED | DERIVED | [Proof](../03-research/phase-2107-risk-obstruction/LAW.md) |
+| RO2107G | All three fail the certificate and .4 fails even without pilot cost. | PROVED | DERIVED | [Proof](../03-research/phase-2107-risk-obstruction/LAW.md) |
+| RO2107H | First counts escaping the rounded obstruction are 127181, 91362 and 87862. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2107-risk-obstruction/LAW.md) |

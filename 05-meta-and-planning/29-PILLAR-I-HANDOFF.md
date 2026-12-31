@@ -198,3 +198,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2105](../03-research/phase-2105-collective-scores/LAW.md) Ideal collective readout improves local asymptotic squared-risk ratios to 1.35–1.42 relative to adaptive one-copy detection with paid pilots. Priority open.
 
 [2106](../03-research/phase-2106-streaming-scores/LAW.md) Ordered collective scores stream through one live triple and three finite registers with controlled digitization error. Priority open.
+
+[2107](../03-research/phase-2107-risk-obstruction/LAW.md) At 100000 shots the raw ordered-score certificate cannot beat any unweighted scalar prior bound at the three tested efficiencies. Priority open.

@@ -1,0 +1,2 @@
+# Screen
+2026-12-31. Project and context search for pointer noise, then [2105](../../phase-2105-collective-scores/LAW.md) and [2106](../../phase-2106-streaming-scores/LAW.md). GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md titles screened for van Trees, quantum minimax, finite-sample estimation and collective tomography. Lead “Generalized collective quantum tomography: algorithm design, optimization, and validation” only. No external result invoked. Full texts, other years, journals and citation searches pending for priority.
