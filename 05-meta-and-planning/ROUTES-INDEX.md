@@ -64290,3 +64290,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Local construction.
 - **Reopens if** Pilot design.
 - **Where** [Proof](../03-research/phase-2140-split-price/LAW.md)
+
+### 2141-1 — Model
+- **Target** Which regime?
+- **Idea** Fix shrinking annuli. Allow the full bath rectangle.
+- **Outcome** CONDITIONAL. Known annulus bounds only for signal.
+- **Why it stops** Intermediate scales.
+- **Reopens if** Central regime.
+- **Where** [Proof](../03-research/phase-2141-paid-pilot/LAW.md)
+
+### 2141-2 — Geometry
+- **Target** Uniform margins?
+- **Idea** Interpolate endpoints. Test independent tangent entries.
+- **Outcome** PROVED. Effective information stays positive.
+- **Why it stops** Fixed filters.
+- **Reopens if** Other captures.
+- **Where** [Proof](../03-research/phase-2141-paid-pilot/LAW.md)
+
+### 2141-3 — Pilot
+- **Target** Pilot?
+- **Idea** Measure three cycle groups. Fit constrained factors.
+- **Outcome** PROVED. Uniform second and fourth moment control.
+- **Why it stops** Positive radius.
+- **Reopens if** Near zero.
+- **Where** [Proof](../03-research/phase-2141-paid-pilot/LAW.md)
+
+### 2141-4 — Bias
+- **Target** Bias?
+- **Idea** Cancel the split derivative. Bound product mismatch.
+- **Outcome** PROVED. Normalized squared bias has two controlled terms.
+- **Why it stops** Local smoothness.
+- **Reopens if** Different drift.
+- **Where** [Proof](../03-research/phase-2141-paid-pilot/LAW.md)
+
+### 2141-5 — Price
+- **Target** Shot price?
+- **Idea** Charge pilot sites. Bound pointer perturbations.
+- **Outcome** PROVED. The uniform leading risk matches the local unknown-split cost.
+- **Why it stops** Asymptotic.
+- **Reopens if** Finite budget.
+- **Where** [Proof](../03-research/phase-2141-paid-pilot/LAW.md)
+
+### 2141-6 — Converse
+- **Target** Worst case?
+- **Idea** Embed local boxes. Approach endpoints by continuity.
+- **Outcome** PROVED. Minimax limit equals maximum K for thick annuli.
+- **Why it stops** R at least twice r.
+- **Reopens if** Thin shells.
+- **Where** [Proof](../03-research/phase-2141-paid-pilot/LAW.md)
+
+### 2141-7 — Numbers
+- **Target** Endpoint checks?
+- **Idea** Test pivots. Bound coherence slopes.
+- **Outcome** NUMERICAL. Both designs pass at both endpoints.
+- **Why it stops** Specified rectangle.
+- **Reopens if** Other filters.
+- **Where** [Proof](../03-research/phase-2141-paid-pilot/LAW.md)
+
+### 2141-8 — Transition
+- **Target** Transition?
+- **Idea** Contrast zero with shrinking shells. Test scale adaptation.
+- **Outcome** OPEN. Central reconstruction risk open.
+- **Why it stops** Split not identifiable at zero.
+- **Reopens if** Weak identification analysis.
+- **Where** [Proof](../03-research/phase-2141-paid-pilot/LAW.md)

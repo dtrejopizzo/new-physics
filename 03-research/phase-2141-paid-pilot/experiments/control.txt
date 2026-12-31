@@ -1,0 +1,4 @@
+capture 9/10 product 9/160 pivot test passed, occupancy 891/4000 product slope 8019/40000
+capture 9/10 product 9/40 pivot test passed, occupancy 891/4000 product slope 8019/40000
+capture 1 product 9/160 pivot test passed, occupancy 99/400 product slope 99/400
+capture 1 product 9/40 pivot test passed, occupancy 99/400 product slope 99/400

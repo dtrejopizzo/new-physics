@@ -10124,3 +10124,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | SP2140F | Oracle information gap is extensive. | PROVED | DERIVED | [Proof](../03-research/phase-2140-split-price/LAW.md) |
 | SP2140G | Risk rises by 3.6868–3.6869 percent and 2.5029–2.5030 percent. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2140-split-price/LAW.md) |
 | SP2140H | Unknown nominal sequence open. | OPEN | DERIVED | [Proof](../03-research/phase-2140-split-price/LAW.md) |
+| PP2141A | Known annulus bounds only for signal. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2141-paid-pilot/LAW.md) |
+| PP2141B | Effective information stays positive. | PROVED | DERIVED | [Proof](../03-research/phase-2141-paid-pilot/LAW.md) |
+| PP2141C | Uniform second and fourth moment control. | PROVED | DERIVED | [Proof](../03-research/phase-2141-paid-pilot/LAW.md) |
+| PP2141D | Normalized squared bias has two controlled terms. | PROVED | DERIVED | [Proof](../03-research/phase-2141-paid-pilot/LAW.md) |
+| PP2141E | The uniform leading risk matches the local unknown-split cost. | PROVED | DERIVED | [Proof](../03-research/phase-2141-paid-pilot/LAW.md) |
+| PP2141F | Minimax limit equals maximum K for thick annuli. | PROVED | DERIVED | [Proof](../03-research/phase-2141-paid-pilot/LAW.md) |
+| PP2141G | Both designs pass at both endpoints. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2141-paid-pilot/LAW.md) |
+| PP2141H | Central reconstruction risk open. | OPEN | DERIVED | [Proof](../03-research/phase-2141-paid-pilot/LAW.md) |

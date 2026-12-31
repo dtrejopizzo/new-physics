@@ -266,3 +266,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2139](../03-research/phase-2139-commuting-symbols/LAW.md) One collective record matches total three-score Fisher loss order 1+n t² and realizes local leading risk 3/(na) at shrinking radius with known bath. Priority open.
 
 [2140](../03-research/phase-2140-split-price/LAW.md) An unresolved bath split raises sharp local minimax risk through the radial direction on intermediate shrinking shells. Priority open.
+
+[2141](../03-research/phase-2141-paid-pilot/LAW.md) A paid pilot attains the split-adjusted leading risk uniformly on intermediate annuli without a nominal direction or bath. Priority open.
