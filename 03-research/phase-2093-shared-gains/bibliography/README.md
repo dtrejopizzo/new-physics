@@ -1,0 +1,2 @@
+# Preliminary screen
+2026-12-31. GS arxiv-kb-tex listados/physics/quant-ph/quant-ph-2025.md. Title queries self calibration, blind tomography, correlated calibration and detector tomography returned Markov chain Monte Carlo Detector Tomography applied to a NbTiN nanobridge and Gradient-descent methods for scalable quantum detector tomography. No imported results. Index only. Priority open including unbiased estimation and moment problems. Continue to design.

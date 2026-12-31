@@ -9727,3 +9727,27 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | DG2090F | Uniform residuals defeat insufficient local probes. | NO-GO | DERIVED | [Proof](../03-research/phase-2090-drift-geometry/LAW.md) |
 | DG2090G | Combined 100000 units give RMS at most .106401 under alternating noise. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2090-drift-geometry/LAW.md) |
 | DG2090H | Allocations and 24 checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2090-drift-geometry/LAW.md) |
+| CE2091A | Every exposed cut contributes the same unit character. | PROVED | DERIVED | [Proof](../03-research/phase-2091-charge-echo/LAW.md) |
+| CE2091B | Uniform potential forbids internal echo. | NO-GO | DERIVED | [Proof](../03-research/phase-2091-charge-echo/LAW.md) |
+| CE2091C | Affine drift cancels under multiplicative control. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2091-charge-echo/LAW.md) |
+| CE2091D | Sharp phase bound BT³/(60L²) for the polynomial pulse. | PROVED | DERIVED | [Proof](../03-research/phase-2091-charge-echo/LAW.md) |
+| CE2091E | Variance DT/5 is independent of repetition count. | PROVED | DERIVED | [Proof](../03-research/phase-2091-charge-echo/LAW.md) |
+| CE2091F | Added RMS is bounded by 2b/g for fixed phase schedules. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2091-charge-echo/LAW.md) |
+| CE2091G | RMS below .089 for one quadrature under stated caps. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2091-charge-echo/LAW.md) |
+| CE2091H | Combined ceiling .087314 verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2091-charge-echo/LAW.md) |
+| RR2092A | Fixed rails implement independent bank signs under matched controls. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2092-random-rails/LAW.md) |
+| RR2092B | Insertion costs one independently of width. | PROVED | DERIVED | [Proof](../03-research/phase-2092-random-rails/LAW.md) |
+| RR2092C | Loss bounded by half the sum of squared exposures. | PROVED | DERIVED | [Proof](../03-research/phase-2092-random-rails/LAW.md) |
+| RR2092D | Small-area order attained in kick limit. | PROVED | DERIVED | [Proof](../03-research/phase-2092-random-rails/LAW.md) |
+| RR2092E | Quarter-turn kicks erase mean hopping in the limit. | NO-GO | DERIVED | [Proof](../03-research/phase-2092-random-rails/LAW.md) |
+| RR2092F | Independent path calibration extends to continuous coherences but can fail under shared noise. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2092-random-rails/LAW.md) |
+| RR2092G | RMS at most .058962 with 3361410000 bank and output electrons. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2092-random-rails/LAW.md) |
+| RR2092H | Five kick cases and budget checked. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2092-random-rails/LAW.md) |
+| SG2093A | Conditional replica calibration achieves root-N error with a logarithmic hard pilot cap. A fixed cap leaves exact ambiguity in the score model. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2093-shared-gains/LAW.md) |
+| SG2093B | Isolated calibration fails for positive correlated gains. | NO-GO | DERIVED | [Proof](../03-research/phase-2093-shared-gains/LAW.md) |
+| SG2093C | Polynomial accuracy requires logarithmic pilot capacity. | PROVED | DERIVED | [Proof](../03-research/phase-2093-shared-gains/LAW.md) |
+| SG2093D | Conditional reciprocal estimates have bounded second moments. | PROVED | DERIVED | [Proof](../03-research/phase-2093-shared-gains/LAW.md) |
+| SG2093E | Root-N RMS with bounded mean cost and logarithmic maximum. | PROVED | DERIVED | [Proof](../03-research/phase-2093-shared-gains/LAW.md) |
+| SG2093F | Pointwise aperture consistency with uniform floors and diagonal access. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2093-shared-gains/LAW.md) |
+| SG2093G | Uncapped mean is 915 long path uses per signal. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2093-shared-gains/LAW.md) |
+| SG2093H | Five collisions and cost bounds checked. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2093-shared-gains/LAW.md) |

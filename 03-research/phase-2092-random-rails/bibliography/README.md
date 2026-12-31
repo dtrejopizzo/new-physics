@@ -1,0 +1,2 @@
+# Index screen
+2026-12-31. GS arxiv-kb-tex listados/physics/quant-ph/quant-ph-2025.md title search for randomized dynamical decoupling, randomized compiling, electron shuttling and charge noise. Four matches including Modelling the Impact of Device Imperfections on Electron Shuttling in SiMOS devices and Effect of Stochastic Charge Noise in Si/SiGe Quantum-Dot Spin Qubits. No result imported. Index only, independent full-text priority audit pending. Continue to design.

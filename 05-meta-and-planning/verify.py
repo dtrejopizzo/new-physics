@@ -17,6 +17,9 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2093-shared-gains/checks/control.py": ("2e07d6d6c4f5e8c7fccb8226c24f4e09895ebcda0c9f1a73678b2fc7d4ecde42", "03-research/phase-2093-shared-gains/experiments/control.txt"),
+    "03-research/phase-2092-random-rails/checks/control.py": ("13002151587881b0971bfa2655bbe9544652d2dcd7cabf94223c85149e5c5e64", "03-research/phase-2092-random-rails/experiments/control.txt"),
+    "03-research/phase-2091-charge-echo/checks/control.py": ("9083201d88d5e80a1cada8fed424821d312d8f5542a48ef2cb3bd8f5bdb99b95", "03-research/phase-2091-charge-echo/experiments/control.txt"),
     "03-research/phase-2090-drift-geometry/checks/control.py": ("3efd46be350a831239516b0ef5e5fc025028a46db5057fe9e7c1d3924303c3c4", "03-research/phase-2090-drift-geometry/experiments/control.txt"),
     "03-research/phase-2089-local-phase-pilots/checks/control.py": ("6da16649bd4f8f993b72a89a26263c57ccde96ca9b97d0a384e72459d49a6f23", "03-research/phase-2089-local-phase-pilots/experiments/control.txt"),
     "03-research/phase-2088-pilot-triangle/checks/control.py": ("cbce945266e5fccf412bd6a71e983835ea398e54a41665a2b7f42380aca3d50e", "03-research/phase-2088-pilot-triangle/experiments/control.txt"),

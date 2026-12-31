@@ -166,3 +166,9 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2089](../03-research/phase-2089-local-phase-pilots/LAW.md) Local simultaneous pilots remove shared charge drift with order H plus H squared over log N particles per long binary measurement under known pilot visibility. Priority open.
 
 [2090](../03-research/phase-2090-drift-geometry/LAW.md) Fixed pilot risk is governed by a constrained residual harmonic. Alternating drift can reduce reference cost while a common offset retains the full order. Priority open.
+
+[2091](../03-research/phase-2091-charge-echo/LAW.md) Uniform exposed charge forbids an internal echo. Signed susceptibility cancels affine drift under a finite slew cap. Priority open.
+
+[2092](../03-research/phase-2092-random-rails/LAW.md) Random spatial routing bounds mean contrast loss by half the sum of squared bank exposures. Shared random drift can invalidate pair calibration. Priority open.
+
+[2093](../03-research/phase-2093-shared-gains/LAW.md) Conditional replica calibration achieves root-N error with a logarithmic hard pilot cap. A fixed cap leaves exact ambiguity in the score model. Priority open.

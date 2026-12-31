@@ -1,0 +1,40 @@
+# How much simultaneous calibration does correlated gain require?
+## Record check
+[Design](DESIGN.md), [screen](bibliography/), [RR2092F](../phase-2092-random-rails/LAW.md), [PT2088B](../phase-2088-pilot-triangle/LAW.md). Reopen 2092-6 by granting conditionally matched replicas. The reflected interpolation converse and randomized stopping rule were developed during analysis. Priority open.
+
+## SG2093A · CONDITIONAL · Experiment and answer
+On each trial a fresh latent environment sets readout d, splitter survival v and three real transport amplitudes t_i in (0,1]. Allow arbitrary dependence among them. Assume a uniform positive floor on all pilot means. Given these parameters, independently prepared replicas have independent readouts with identical relevant gains. One bounded signal difference Y has conditional mean d t_1 x for a fixed unknown real quadrature |x|≤1. Each additional local pilot returns one bounded score in [−1,1] with one of five conditional means
+    d, r=dv, u=r t_1 t_2, v'=r t_1 t_3, w=r t_2 t_3.
+Use PT2088's direct count, bypass and split pairs, now simultaneously on separate hardware. The same floor must apply conditionally, for instance after independent rail signs have been averaged at a fixed shared field. Shared loss events beyond these parameters are excluded. No long protected pilot bypass is used.
+For the score experiment with one signal per epoch and no other side records, the necessary and sufficient order of the hard pilot cap for uniform root-N RMS over N independent epochs is log N, with sufficiently large constants for sufficiency. Necessity assumes the model includes a nondegenerate interval of common transport amplitudes. A bounded expected pilot count suffices if no hard cap is imposed. The result is about simultaneous replica access, not elapsed laboratory time.
+
+## SG2093B · NO-GO · Isolated calibration
+Set d=v=1 and all t_i=t. In a dephasing channel on a single occupied split pair the balanced counts give one binary sign with mean t². Realize the channel by independent random π flips conditional on t, each with mean phasor t. A single electron in two captured modes with density matrix (I+xσ_x)/2 gives a binary signal mean tx when the first mode alone traverses a channel. Any two orthonormal temporal packets supported in separate subintervals of a finite aperture realize these CAR modes by smearing, with vacuum on their complement. This example requires neither a positive-frequency restriction nor an identification with the thermal bank dynamics.
+A half mixture of t=.6 and 1 and a constant t=√.68 have the same isolated pilot laws. Choosing x=1 in the mixture and x=.8/√.68 in the constant model also matches all isolated signal settings including the zero imaginary quadrature. Direct populations agree. No number of such isolated trials distinguishes the two states.
+
+## SG2093C · PROVED · Finite simultaneous cap
+With K pilots per signal and n=2K+1, conditional leaf probabilities in B are linear combinations of t^(2j) and x t^(2j+1), 0≤j≤K. This holds for adaptive choices since a fixed leaf fixes every angle and pair. Use the uniform law μ on n+1 equally spaced nodes in [a,1], 0<a<1. Define signed weights b_i=∫L_i(−t)dμ(t), where L_i are the degree n Lagrange cardinal polynomials on those nodes. For any polynomial p of degree ≤n, Σ b_i p(t_i)=∫p(−t)dμ by interpolation. Put
+    ε=1/(4(n+1)max_i |b_i|),   μ'=(1−ε)μ+ε b.
+Since Σb_i=1, ε≤1/4. Each new weight is at least 1/(2(n+1)). The even moments coincide and the odd moments are multiplied by 1−2ε. Consequently (μ,1−2ε) and (μ',1) give identical full records including the signal-pilot correlations, even after repeated adaptive epochs. Worst RMS is at least ε by the triangle inequality.
+The product formula bounds |L_i(−t)| by (2n/(1−a))^n/(i!(n−i)!) ≤ (4e/(1−a))^n using n!≥(n/e)^n from integrating log. Hence ε≥(1−a)^n/[4(n+1)(4e)^n]. Polynomial error requires K=Ω(log N). This argument uses positive amplitudes throughout and only evaluates polynomials at negative arguments. The negative nodes are not physical gains.
+
+## SG2093D · PROVED · Conditional inverse
+The reciprocal of d t_1 is
+    r w × d^(−1) (r u v' w)^(−1/2).
+For each factor μ^(−α), α=1 or 1/2, independently produce blocks of B fresh scores of mean μ and let Z_j equal one minus block j's average. Write z=1−μ, and choose s<1 such that for the certified floor l of this mean
+    E Z_j² ≤ (1−l)²+(1−l²)/B ≤ s y²,   1−l≤y<1.
+Such constants exist for sufficiently large B. All expectations here condition on the gains. Draw an independent integer J with P(J≥j)=s^j, j≥0. For cap L or infinity use
+    T=Σ_{j=0}^{min(J,L)} c_j s^(−j) Z_1…Z_j,
+where c_0=1 and c_{j+1}=c_j(j+α)/(j+1). The mean is the degree L sum of (1−z)^(−α), by independence and the coefficient recursion obtained by differentiating the power series. For i≤j the mixed second moment of the bare terms without c is (E Z²/s)^i z^(j−i)≤y^(i+j). Thus E T²≤(1−y)^(−2α), also for infinite L by square summability of the term norms in the sense Σ||term||₂<∞. The relative mean deficit is at most z^(L+1), by shifting the tail and using nonincreasing c_j.
+
+## SG2093E · PROVED · Risk and resource orders
+Multiply Y by fresh single scores for r,w and the five independent T values. Conditional independence and D bound the absolute bias by 5(1−l_min)^(L+1), using the product of five relative mean factors between zero and one. The second moment is bounded by V=∏(1−y_i)^(−2α_i). Average and clip. RMS is at most √(V/N)+5(1−l_min)^(L+1). Taking L of order log N proves sufficiency with 2+5BL pilots at most. Without truncation the estimate before clipping is unbiased at mean pilot cost 2+5Bs/(1−s). All block counts can be drawn before the trial. Parallel hardware must still support the realized maximum. Even with known unit gains, comparing x=0 to x=1/(4√N) in B gives joint chi-square at most exp(1/16)−1 against the fair law by multiplication, also for adaptive quadratures by conditional iteration. Total variation is bounded by half its square root by Cauchy, so integrating absolute errors over the common part gives a constant times N^(−1/2) lower bound. More pilots alone cannot improve this order.
+
+## SG2093F · CONDITIONAL · Continuous capture
+Apply E separately to real and imaginary settings and to signal and blank, using the corresponding gain law in each group. RMS adds by the triangle inequality. For p orthonormal captured modes with entry errors at most e in RMS per component including diagonal estimates, the expected trace error is at most √2 p^(3/2)e by RR2092F. For a trace-class one-particle density and increasing projections onto a complete packet basis the compression bias tends to zero: truncate the spectral sum to finite rank with small trace tail and use norm convergence on each retained vector. Thus a diagonal schedule with N/p³ tending to infinity per setting and uniform floors yields consistency on the accessible aperture, assuming calibrated diagonals and all pair controls. This does not invert a noninjective aperture or yield a uniform infinite-state rate. Conditional matching across replicas is a substantial hardware requirement.
+
+## SG2093G · CONDITIONAL · Price
+For d t_i≥.59517 and v≥.96, d≥.595, r≥.57 and all pair means exceed .34. Use B=8, s=.95, y=.53,.55,.76 for direct, bypass and each pair respectively. V<729. At L=24 the bias bound is below .00016 with at most 962 pilots. The uncapped mean is 762 pilots including the two numerator scores. Only the three pair series and the extra w score require long paths, giving 915 expected long path uses including the signal. Thus 100000 signal epochs could consume 91500000 long path uses in expectation. The conservative one-component RMS bound before blank subtraction is below .086 at that epoch count. This is not a 100000-total-preparation protocol or a measured advantage.
+
+## SG2093H · NUMERICAL · Replay
+[Control](checks/control.py), [output](experiments/control.txt). Exact interpolation weights and collision moments for a=.6 and five caps, plus rational second moment and resource checks. No sampled data.

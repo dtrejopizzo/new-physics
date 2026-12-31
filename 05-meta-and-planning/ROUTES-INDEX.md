@@ -61114,3 +61114,195 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Finite tests.
 - **Reopens if** Other geometries.
 - **Where** [Proof](../03-research/phase-2090-drift-geometry/LAW.md)
+
+### 2091-1 — Cut
+- **Target** Hopping character?
+- **Idea** Intertwine charge rotations. Iterate by branch.
+- **Outcome** PROVED. Every exposed cut contributes the same unit character.
+- **Why it stops** Invariant supplies.
+- **Reopens if** Correlated supplies.
+- **Where** [Proof](../03-research/phase-2091-charge-echo/LAW.md)
+
+### 2091-2 — Uniform
+- **Target** Internal echo?
+- **Idea** Compare opposite characters. Average over phase.
+- **Outcome** NO-GO. Uniform potential forbids internal echo.
+- **Why it stops** No bypass.
+- **Reopens if** Spatially split field.
+- **Where** [Proof](../03-research/phase-2091-charge-echo/LAW.md)
+
+### 2091-3 — Signed
+- **Target** Signed echo?
+- **Idea** Modulate susceptibility. Preserve transfer dynamics.
+- **Outcome** CONDITIONAL. Affine drift cancels under multiplicative control.
+- **Why it stops** Ideal lever arm.
+- **Reopens if** Device model.
+- **Where** [Proof](../03-research/phase-2091-charge-echo/LAW.md)
+
+### 2091-4 — Residual
+- **Target** Residual?
+- **Idea** Integrate twice. Saturate by quadratic drift.
+- **Outcome** PROVED. Sharp phase bound BT³/(60L²) for the polynomial pulse.
+- **Why it stops** Curvature class.
+- **Reopens if** Other controls.
+- **Where** [Proof](../03-research/phase-2091-charge-echo/LAW.md)
+
+### 2091-5 — White
+- **Target** White phase increments?
+- **Idea** Integrate covariance. Match squared exposure.
+- **Outcome** PROVED. Variance DT/5 is independent of repetition count.
+- **Why it stops** Gaussian increments.
+- **Reopens if** Colored spectrum.
+- **Where** [Proof](../03-research/phase-2091-charge-echo/LAW.md)
+
+### 2091-6 — Bias
+- **Target** Bias?
+- **Idea** Split numerator. Apply the gain floor.
+- **Outcome** CONDITIONAL. Added RMS is bounded by 2b/g for fixed phase schedules.
+- **Why it stops** Stable gain.
+- **Reopens if** Correlated gain.
+- **Where** [Proof](../03-research/phase-2091-charge-echo/LAW.md)
+
+### 2091-7 — Budget
+- **Target** Budget?
+- **Idea** Allocate 105 periods. Include calibration.
+- **Outcome** CONDITIONAL. RMS below .089 for one quadrature under stated caps.
+- **Why it stops** Ideal signed susceptibility.
+- **Reopens if** Finite routing.
+- **Where** [Proof](../03-research/phase-2091-charge-echo/LAW.md)
+
+### 2091-8 — Replay
+- **Target** Replay?
+- **Idea** Integrate rational polynomials. Round roots outward.
+- **Outcome** NUMERICAL. Combined ceiling .087314 verified.
+- **Why it stops** Finite tests.
+- **Reopens if** Other budgets.
+- **Where** [Proof](../03-research/phase-2091-charge-echo/LAW.md)
+
+### 2092-1 — Rails
+- **Target** Spatial signs?
+- **Idea** Select fresh sites. Switch active links.
+- **Outcome** CONDITIONAL. Fixed rails implement independent bank signs under matched controls.
+- **Why it stops** Collective drives.
+- **Reopens if** Local synthesis.
+- **Where** [Proof](../03-research/phase-2092-random-rails/LAW.md)
+
+### 2092-2 — Insertion
+- **Target** Bank commutator?
+- **Idea** Identify the missing label. Contract the cross operator.
+- **Outcome** PROVED. Insertion costs one independently of width.
+- **Why it stops** Single vacancy.
+- **Reopens if** Multiple holes.
+- **Where** [Proof](../03-research/phase-2092-random-rails/LAW.md)
+
+### 2092-3 — Contrast
+- **Target** Contrast?
+- **Idea** Differentiate twice. Average each sign.
+- **Outcome** PROVED. Loss bounded by half the sum of squared exposures.
+- **Why it stops** Independent routing.
+- **Reopens if** Feedback.
+- **Where** [Proof](../03-research/phase-2092-random-rails/LAW.md)
+
+### 2092-4 — Kicks
+- **Target** Sharp scaling?
+- **Idea** Compress boundary fields. Multiply cosines.
+- **Outcome** PROVED. Small-area order attained in kick limit.
+- **Why it stops** Unbounded peak.
+- **Reopens if** Fixed peak.
+- **Where** [Proof](../03-research/phase-2092-random-rails/LAW.md)
+
+### 2092-5 — Blind
+- **Target** Arbitrary kicks?
+- **Idea** Randomize each kick. Condition on routes.
+- **Outcome** NO-GO. Quarter-turn kicks erase mean hopping in the limit.
+- **Why it stops** No side record.
+- **Reopens if** Field probes.
+- **Where** [Proof](../03-research/phase-2092-random-rails/LAW.md)
+
+### 2092-6 — Calibration
+- **Target** Calibration?
+- **Idea** Factor independent path means. Compare shared kicks.
+- **Outcome** CONDITIONAL. Independent path calibration extends to continuous coherences but can fail under shared noise.
+- **Why it stops** Independent profiles.
+- **Reopens if** Shared calibration.
+- **Where** [Proof](../03-research/phase-2092-random-rails/LAW.md)
+
+### 2092-7 — Budget
+- **Target** Budget?
+- **Idea** Deduct contrast penalty. Count all path uses.
+- **Outcome** CONDITIONAL. RMS at most .058962 with 3361410000 bank and output electrons.
+- **Why it stops** Matched rails.
+- **Reopens if** Resource constraints.
+- **Where** [Proof](../03-research/phase-2092-random-rails/LAW.md)
+
+### 2092-8 — Replay
+- **Target** Replay?
+- **Idea** Enclose powers of cosines. Round risk upward.
+- **Outcome** NUMERICAL. Five kick cases and budget checked.
+- **Why it stops** Finite tests.
+- **Reopens if** Other budgets.
+- **Where** [Proof](../03-research/phase-2092-random-rails/LAW.md)
+
+### 2093-1 — Order
+- **Target** Pilot order?
+- **Idea** Freeze shared gains. Compare worst and mean replica costs.
+- **Outcome** CONDITIONAL. Conditional replica calibration achieves root-N error with a logarithmic hard pilot cap. A fixed cap leaves exact ambiguity in the score model.
+- **Why it stops** One signal.
+- **Reopens if** Extra source copies.
+- **Where** [Proof](../03-research/phase-2093-shared-gains/LAW.md)
+
+### 2093-2 — Isolated
+- **Target** Isolated pilots?
+- **Idea** Match second moments. Rescale the state.
+- **Outcome** NO-GO. Isolated calibration fails for positive correlated gains.
+- **Why it stops** No joint record.
+- **Reopens if** Concurrent pilots.
+- **Where** [Proof](../03-research/phase-2093-shared-gains/LAW.md)
+
+### 2093-3 — Cap
+- **Target** Hard cap?
+- **Idea** Interpolate reflected moments. Match adaptive leaves.
+- **Outcome** PROVED. Polynomial accuracy requires logarithmic pilot capacity.
+- **Why it stops** Score experiment.
+- **Reopens if** Extra outputs.
+- **Where** [Proof](../03-research/phase-2093-shared-gains/LAW.md)
+
+### 2093-4 — Inverse
+- **Target** Inverse gain?
+- **Idea** Expand reciprocal powers. Randomize truncation.
+- **Outcome** PROVED. Conditional reciprocal estimates have bounded second moments.
+- **Why it stops** Positive floor.
+- **Reopens if** Vanishing floor.
+- **Where** [Proof](../03-research/phase-2093-shared-gains/LAW.md)
+
+### 2093-5 — Risk
+- **Target** Risk?
+- **Idea** Multiply independent factors. Bound relative tails.
+- **Outcome** PROVED. Root-N RMS with bounded mean cost and logarithmic maximum.
+- **Why it stops** Matched replicas.
+- **Reopens if** Mismatches.
+- **Where** [Proof](../03-research/phase-2093-shared-gains/LAW.md)
+
+### 2093-6 — Capture
+- **Target** Continuous state?
+- **Idea** Measure packet pairs. Control trace tails.
+- **Outcome** CONDITIONAL. Pointwise aperture consistency with uniform floors and diagonal access.
+- **Why it stops** No uniform tail.
+- **Reopens if** Energy constraint.
+- **Where** [Proof](../03-research/phase-2093-shared-gains/LAW.md)
+
+### 2093-7 — Price
+- **Target** Resources?
+- **Idea** Price the blocks. Separate signal and path counts.
+- **Outcome** CONDITIONAL. Uncapped mean is 915 long path uses per signal.
+- **Why it stops** Loose constants.
+- **Reopens if** Lower cost designs.
+- **Where** [Proof](../03-research/phase-2093-shared-gains/LAW.md)
+
+### 2093-8 — Replay
+- **Target** Replay?
+- **Idea** Match rational moments. Check variance factors.
+- **Outcome** NUMERICAL. Five collisions and cost bounds checked.
+- **Why it stops** Finite tests.
+- **Reopens if** Other floors.
+- **Where** [Proof](../03-research/phase-2093-shared-gains/LAW.md)

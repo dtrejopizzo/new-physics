@@ -1,0 +1,2 @@
+# Title screen before analysis
+2026-12-31. GS arxiv-kb-tex listados/physics/quant-ph/quant-ph-2025.md, dynamical decoupling, covariant channels or superselection. First five include Restoring Heisenberg-Limited Precision in Non-Markovian Open Quantum Systems via Dynamical Decoupling and Unified framework for bosonic quantum information encoding, resources and universality from superselection rules. Index only. No result imported. Full symmetry-mode and filter-function priority audit open. Continue to design.

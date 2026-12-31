@@ -4294,3 +4294,9 @@ cbce945266e5fccf412bd6a71e983835ea398e54a41665a2b7f42380aca3d50e  03-research/ph
 7f9a6c46b610087379aa0fd9ffdcf4a19d3feb3679dd58f58e90543d46fd720a  03-research/phase-2089-local-phase-pilots/experiments/control.txt
 3efd46be350a831239516b0ef5e5fc025028a46db5057fe9e7c1d3924303c3c4  03-research/phase-2090-drift-geometry/checks/control.py
 8ef029ca3d48170b272af0b8ddfd6215d5f5b4c7213205fcaac7f4bcbe7c7f13  03-research/phase-2090-drift-geometry/experiments/control.txt
+9083201d88d5e80a1cada8fed424821d312d8f5542a48ef2cb3bd8f5bdb99b95  03-research/phase-2091-charge-echo/checks/control.py
+792b3d774ae3ff8d0ec1ebf388b0bc1b4c7f1f80eda618a039674ace6a475504  03-research/phase-2091-charge-echo/experiments/control.txt
+13002151587881b0971bfa2655bbe9544652d2dcd7cabf94223c85149e5c5e64  03-research/phase-2092-random-rails/checks/control.py
+af5d28a206ec8a2ea53b04a6cb44fa977f768c4c5e96ae13a2da8d8a504cb0d6  03-research/phase-2092-random-rails/experiments/control.txt
+2e07d6d6c4f5e8c7fccb8226c24f4e09895ebcda0c9f1a73678b2fc7d4ecde42  03-research/phase-2093-shared-gains/checks/control.py
+d8c3151bb9daf2aa3b90ca4cc2b3c4ddb91fbf9cd0811209c1c833b05577cbd8  03-research/phase-2093-shared-gains/experiments/control.txt
