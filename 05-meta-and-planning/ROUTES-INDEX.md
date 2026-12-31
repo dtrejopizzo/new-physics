@@ -63098,3 +63098,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Independent split.
 - **Reopens if** Joint covariance bound.
 - **Where** [Proof](../03-research/phase-2121-blind-batches/LAW.md)
+
+### 2122-1 — Record
+- **Target** Shared record?
+- **Idea** Tag all sites. Rotate statistical splits.
+- **Outcome** CONDITIONAL. A commuting charge-two tag supplies simultaneous calibration on every arrival while preserving both conditional separations at 99600 preparations.
+- **Why it stops** Fixed score family.
+- **Reopens if** Different controls.
+- **Where** [Proof](../03-research/phase-2122-dark-record/LAW.md)
+
+### 2122-2 — Commutant
+- **Target** Commutant?
+- **Idea** Resolve both star blocks. Check longitudinal mixing.
+- **Outcome** PROVED. The charge-preserving common commutant has five scalar blocks.
+- **Why it stops** Generator commutation.
+- **Reopens if** General instruments.
+- **Where** [Proof](../03-research/phase-2122-dark-record/LAW.md)
+
+### 2122-3 — Readout
+- **Target** Readout?
+- **Idea** Measure the invariant line. Trace unused counts.
+- **Outcome** PROVED. One more orbital layer reads the tag without changing pointer marginals.
+- **Why it stops** Charge resolution.
+- **Reopens if** Restricted hardware.
+- **Where** [Proof](../03-research/phase-2122-dark-record/LAW.md)
+
+### 2122-4 — Calibration
+- **Target** Calibration?
+- **Idea** Balance longitudinal directions. Bound Bernoulli variance.
+- **Outcome** PROVED. Tag frequency identifies the bath product at every polarization.
+- **Why it stops** Stationary bath.
+- **Reopens if** Drifting factors.
+- **Where** [Proof](../03-research/phase-2122-dark-record/LAW.md)
+
+### 2122-5 — Reuse
+- **Target** Reuse?
+- **Idea** Cycle the held-out triples of batches. Use convexity.
+- **Outcome** PROVED. Overlapping split estimates need no independence for the upper bound.
+- **Why it stops** No dispersion credit.
+- **Reopens if** Joint moments.
+- **Where** [Proof](../03-research/phase-2122-dark-record/LAW.md)
+
+### 2122-6 — Numbers
+- **Target** Numbers?
+- **Idea** Bound gain variance. Enclose both endpoints.
+- **Outcome** NUMERICAL. RMS ceilings .01421508 and .01329675 beat adaptive limits.
+- **Why it stops** Conditional model.
+- **Reopens if** Independent review.
+- **Where** [Proof](../03-research/phase-2122-dark-record/LAW.md)
+
+### 2122-7 — Costs
+- **Target** Costs?
+- **Idea** Extend the gain range. Charge terminal counting.
+- **Outcome** CONDITIONAL. The 30-qubit line schedule fits the primitive count budget.
+- **Why it stops** Specified noise.
+- **Reopens if** Device latency.
+- **Where** [Proof](../03-research/phase-2122-dark-record/LAW.md)
+
+### 2122-8 — Covariance
+- **Target** Further gain?
+- **Idea** Separate marginal and joint guarantees. Identify covariance.
+- **Outcome** OPEN. Predictable pointer noise remains unpriced.
+- **Why it stops** Split bound.
+- **Reopens if** Direct covariance.
+- **Where** [Proof](../03-research/phase-2122-dark-record/LAW.md)

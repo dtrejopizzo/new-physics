@@ -9975,3 +9975,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | BB2121F | Both schedules include the specified noise allowances. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2121-blind-batches/LAW.md) |
 | BB2121G | Long schedule RMS ceilings .01420531 and .01328627 beat both adaptive bounds. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2121-blind-batches/LAW.md) |
 | BB2121H | Simultaneous training and estimation remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2121-blind-batches/LAW.md) |
+| DR2122A | A commuting charge-two tag supplies simultaneous calibration on every arrival while preserving both conditional separations at 99600 preparations. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2122-dark-record/LAW.md) |
+| DR2122B | The charge-preserving common commutant has five scalar blocks. | PROVED | DERIVED | [Proof](../03-research/phase-2122-dark-record/LAW.md) |
+| DR2122C | One more orbital layer reads the tag without changing pointer marginals. | PROVED | DERIVED | [Proof](../03-research/phase-2122-dark-record/LAW.md) |
+| DR2122D | Tag frequency identifies the bath product at every polarization. | PROVED | DERIVED | [Proof](../03-research/phase-2122-dark-record/LAW.md) |
+| DR2122E | Overlapping split estimates need no independence for the upper bound. | PROVED | DERIVED | [Proof](../03-research/phase-2122-dark-record/LAW.md) |
+| DR2122F | RMS ceilings .01421508 and .01329675 beat adaptive limits. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2122-dark-record/LAW.md) |
+| DR2122G | The 30-qubit line schedule fits the primitive count budget. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2122-dark-record/LAW.md) |
+| DR2122H | Predictable pointer noise remains unpriced. | OPEN | DERIVED | [Proof](../03-research/phase-2122-dark-record/LAW.md) |

@@ -228,3 +228,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2120](../03-research/phase-2120-blind-fusion/LAW.md) Nonlinear collective fusion strictly improves shrinking-ball asymptotic squared risk without known pilots, including zero polarization. Priority open.
 
 [2121](../03-research/phase-2121-blind-batches/LAW.md) Unknown-input training and 30 persistent qubits certify a finite collective advantage at 100000 preparations under the declared noise model. Priority open.
+
+[2122](../03-research/phase-2122-dark-record/LAW.md) A commuting charge-two tag supplies simultaneous calibration on every arrival while preserving both conditional separations at 99600 preparations. Priority open.

@@ -4356,3 +4356,5 @@ fa43049c30507e13e8f5951f106f5039de78744f16efe162c8938f3124cb67a0  03-research/ph
 03fefb5880415abeba0d1428da19ee7f14f1e183237c61fc6c694135635f8d12  03-research/phase-2120-blind-fusion/experiments/control.txt
 c43b806cd144f7af5c4633b40aa6196fa7ae667cef036eb4eb09be792dbfda5f  03-research/phase-2121-blind-batches/checks/control.py
 897cb654c578f97ca9aee6e4682a91fb1f5a224ac6f7f03057c1caf7c3e9d755  03-research/phase-2121-blind-batches/experiments/control.txt
+e35e53e4e55a4279c63c0f9651afe72572560f2f8012645286229ca22288870e  03-research/phase-2122-dark-record/checks/control.py
+e7be4f2b8f0a422cba8978e6810762a1ea7b119ad4dc1e3828d2ab5aa6104e52  03-research/phase-2122-dark-record/experiments/control.txt
