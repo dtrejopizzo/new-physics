@@ -258,3 +258,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2135](../03-research/phase-2135-curvature-floor/LAW.md) A simultaneous derivative hierarchy prices curvature strictly beyond the first-order relaxation for both captures. Priority open.
 
 [2136](../03-research/phase-2136-shared-saturation/LAW.md) Balanced mean commutators vanish but a shared classical record loses information in every independent pair. Central hierarchy equality permits at most rank one. Priority open.
+
+[2137](../03-research/phase-2137-responsive-curvature/LAW.md) Fixed nonzero displacement forces extensive transverse Fisher loss. Every pair retains an absolute obstruction throughout the local ball. Priority open.

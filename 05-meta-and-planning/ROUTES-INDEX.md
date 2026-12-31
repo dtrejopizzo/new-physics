@@ -64058,3 +64058,51 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Central witness only.
 - **Reopens if** Uniform commutator bound.
 - **Where** [Proof](../03-research/phase-2136-shared-saturation/LAW.md)
+
+### 2137-1 — Model
+- **Target** Which inputs?
+- **Idea** Fix balanced blocks. Vary displacement.
+- **Outcome** CONDITIONAL. Fixed nuisance and local radius .057.
+- **Why it stops** Specific design.
+- **Reopens if** Different bath.
+- **Where** [Proof](../03-research/phase-2137-responsive-curvature/LAW.md)
+
+### 2137-2 — Series
+- **Target** Control series?
+- **Idea** Order the Jordan forms. Sum score products.
+- **Outcome** PROVED. Uniform coefficient bounds hold.
+- **Why it stops** Local radius.
+- **Reopens if** Larger domain.
+- **Where** [Proof](../03-research/phase-2137-responsive-curvature/LAW.md)
+
+### 2137-3 — Scaling
+- **Target** Transverse scaling?
+- **Idea** Average proper rotations. Test the mean.
+- **Outcome** PROVED. Fixed positive radius gives linear growth in block size.
+- **Why it stops** Transverse pair.
+- **Reopens if** Sharp constant needed.
+- **Where** [Proof](../03-research/phase-2137-responsive-curvature/LAW.md)
+
+### 2137-4 — Flags
+- **Target** All pairs?
+- **Idea** Whiten central flags. Project onto rotated normals.
+- **Outcome** PROVED. Uniform absolute floor holds.
+- **Why it stops** Finite model.
+- **Reopens if** Tighter test.
+- **Where** [Proof](../03-research/phase-2137-responsive-curvature/LAW.md)
+
+### 2137-5 — Numbers
+- **Target** Constants?
+- **Idea** Differentiate cyclic commutators. Bound root errors.
+- **Outcome** NUMERICAL. Transverse coefficients at least .007674 and .009636.
+- **Why it stops** Fixed captures.
+- **Reopens if** Independent audit.
+- **Where** [Proof](../03-research/phase-2137-responsive-curvature/LAW.md)
+
+### 2137-6 — Crossover
+- **Target** Crossover?
+- **Idea** Compare radius scales. Seek matching measurements.
+- **Outcome** OPEN. Upper construction open.
+- **Why it stops** Lower bounds only.
+- **Reopens if** Collective construction.
+- **Where** [Proof](../03-research/phase-2137-responsive-curvature/LAW.md)

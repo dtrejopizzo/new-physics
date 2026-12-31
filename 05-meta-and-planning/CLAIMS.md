@@ -10095,3 +10095,9 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | SS2136F | Nonconstant central equality requires and permits efficient rank one. | PROVED | DERIVED | [Proof](../03-research/phase-2136-shared-saturation/LAW.md) |
 | SS2136G | Pair deficits exceed .002300 and .002641 at the two captures. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2136-shared-saturation/LAW.md) |
 | SS2136H | Sharp scaling and off-center persistence are open. | OPEN | DERIVED | [Proof](../03-research/phase-2136-shared-saturation/LAW.md) |
+| RC2137A | Fixed nuisance and local radius .057. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2137-responsive-curvature/LAW.md) |
+| RC2137B | Uniform coefficient bounds hold. | PROVED | DERIVED | [Proof](../03-research/phase-2137-responsive-curvature/LAW.md) |
+| RC2137C | Fixed positive radius gives linear growth in block size. | PROVED | DERIVED | [Proof](../03-research/phase-2137-responsive-curvature/LAW.md) |
+| RC2137D | Uniform absolute floor holds. | PROVED | DERIVED | [Proof](../03-research/phase-2137-responsive-curvature/LAW.md) |
+| RC2137E | Transverse coefficients at least .007674 and .009636. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2137-responsive-curvature/LAW.md) |
+| RC2137F | Upper construction open. | OPEN | DERIVED | [Proof](../03-research/phase-2137-responsive-curvature/LAW.md) |

@@ -1,0 +1,4 @@
+9/10 cyclic slopes and average in millionths -109818 -109818 -107410 -109015
+transverse slope, extensive coefficient, universal floor in millionths 101284 7674 242
+1 cyclic slopes and average in millionths -131825 -131825 -128772 -130807
+transverse slope, extensive coefficient, universal floor in millionths 121890 9636 302
