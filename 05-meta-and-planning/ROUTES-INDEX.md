@@ -59834,3 +59834,195 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Calibrated model.
 - **Reopens if** Other inputs.
 - **Where** [Proof](../03-research/phase-2070-adaptive-access/LAW.md)
+
+### 2071-1 — Preview
+- **Target** Finite noisy preview?
+- **Idea** Use parity only. Price the meter separately.
+- **Outcome** CONDITIONAL. Under the protected contact and bounded post-pulse errors, 22000 full requests suffice for risk below .024226 with a separate pointer per shot.
+- **Why it stops** Protected contact.
+- **Reopens if** In-pulse noise.
+- **Where** [Proof](../03-research/phase-2071-parity-preview/LAW.md)
+
+### 2071-2 — Pulse
+- **Target** Pulse cost?
+- **Idea** Integrate commuting contacts. Bound peak and slew.
+- **Outcome** PROVED. Finite sine-squared pulses implement the specified instrument.
+- **Why it stops** Signed shift.
+- **Reopens if** Different coupling.
+- **Where** [Proof](../03-research/phase-2071-parity-preview/LAW.md)
+
+### 2071-3 — Contrast
+- **Target** Surviving contrast?
+- **Idea** Sum odd amplitudes after flips. Thin both modes.
+- **Outcome** PROVED. Contrast at least .998.
+- **Why it stops** Specified box.
+- **Reopens if** Larger errors.
+- **Where** [Proof](../03-research/phase-2071-parity-preview/LAW.md)
+
+### 2071-4 — Statistic
+- **Target** Calibration-free statistic?
+- **Idea** Keep final totals. Bound singles variance.
+- **Outcome** PROVED. Uniform moment envelope derived.
+- **Why it stops** Fixed statistic.
+- **Reopens if** Other readout.
+- **Where** [Proof](../03-research/phase-2071-parity-preview/LAW.md)
+
+### 2071-5 — Risk
+- **Target** Risk?
+- **Idea** Reduce to corners. Interpolate per branch.
+- **Outcome** PROVED. Uncapped risk below .024225.
+- **Why it stops** Same inputs.
+- **Reopens if** Other nuisance.
+- **Where** [Proof](../03-research/phase-2071-parity-preview/LAW.md)
+
+### 2071-6 — Cost
+- **Target** Cost?
+- **Idea** Bound false requests. Compare excess cost.
+- **Outcome** PROVED. Extra cost below .01263 per trial suffices.
+- **Why it stops** Sufficient only.
+- **Reopens if** Measured prices.
+- **Where** [Proof](../03-research/phase-2071-parity-preview/LAW.md)
+
+### 2071-7 — Leakage
+- **Target** Which-mode record?
+- **Idea** Trace a perfect label. Pull back effects.
+- **Outcome** NO-GO. Perfect endpoint leakage precludes target.
+- **Why it stops** Full dephasing.
+- **Reopens if** Partial leakage.
+- **Where** [Proof](../03-research/phase-2071-parity-preview/LAW.md)
+
+### 2071-8 — Replay
+- **Target** Replay?
+- **Idea** Cover calibration slabs. Check grid and tails.
+- **Outcome** NUMERICAL. Risk and overflow assertions pass.
+- **Why it stops** No hardware data.
+- **Reopens if** Other tolerances.
+- **Where** [Proof](../03-research/phase-2071-parity-preview/LAW.md)
+
+### 2072-1 — Regions
+- **Target** Operating regions?
+- **Idea** Price exchange and delay. Compare target risk.
+- **Outcome** CONDITIONAL. Matched continuous exchange admits a .024126 risk certificate with 22000 requests. Survival at or below .24987 excludes .0244 even with full final access.
+- **Why it stops** Matched baths.
+- **Reopens if** Asymmetric baths.
+- **Where** [Proof](../03-research/phase-2072-thermal-contact/LAW.md)
+
+### 2072-2 — Bath
+- **Target** Population dynamics?
+- **Idea** Trace pointer blocks. Solve the bit generators.
+- **Outcome** PROVED. Each occupation has affine thermal evolution.
+- **Why it stops** Markov bath.
+- **Reopens if** Memory effects.
+- **Where** [Proof](../03-research/phase-2072-thermal-contact/LAW.md)
+
+### 2072-3 — Transfer
+- **Target** Phase transfer?
+- **Idea** Follow the off-diagonal block. Remove jump gains.
+- **Outcome** PROVED. No-event attenuation multiplies contrast exactly.
+- **Why it stops** Diagonal Hamiltonian.
+- **Reopens if** Mode mixing.
+- **Where** [Proof](../03-research/phase-2072-thermal-contact/LAW.md)
+
+### 2072-4 — Bias
+- **Target** Thermal bias?
+- **Idea** Compute factorial moments. Cancel common offsets.
+- **Outcome** PROVED. Refill cancels in signed mean.
+- **Why it stops** Matched signs.
+- **Reopens if** Sign-dependent drift.
+- **Where** [Proof](../03-research/phase-2072-thermal-contact/LAW.md)
+
+### 2072-5 — Cost
+- **Target** Global cost?
+- **Idea** Enclose risk on slabs. Bound any exchange.
+- **Outcome** PROVED. Risk below .024126 at 22000 requests.
+- **Why it stops** Sufficient box.
+- **Reopens if** Other rates.
+- **Where** [Proof](../03-research/phase-2072-thermal-contact/LAW.md)
+
+### 2072-6 — Pulse
+- **Target** Shortest pulse?
+- **Idea** Integrate the slope envelope. Invert its area.
+- **Outcome** PROVED. Triangular and trapezoidal minima attained.
+- **Why it stops** Peak and slew only.
+- **Reopens if** Additional control constraints.
+- **Where** [Proof](../03-research/phase-2072-thermal-contact/LAW.md)
+
+### 2072-7 — Obstruction
+- **Target** Noise obstruction?
+- **Idea** Split off coherent trajectories. Simulate remaining paths from populations.
+- **Outcome** NO-GO. Survival at most .24987 excludes target.
+- **Why it stops** No early readout.
+- **Reopens if** Earlier phase transfer.
+- **Where** [Proof](../03-research/phase-2072-thermal-contact/LAW.md)
+
+### 2072-8 — Replay
+- **Target** Replay?
+- **Idea** Check thermal moments. Enclose timing thresholds.
+- **Outcome** NUMERICAL. Grid and both timing examples pass.
+- **Why it stops** Illustrative rates.
+- **Reopens if** Measured inputs.
+- **Where** [Proof](../03-research/phase-2072-thermal-contact/LAW.md)
+
+### 2073-1 — Regions
+- **Target** Thermal robustness?
+- **Idea** Condition rates on pointer energy. Average loading permutations.
+- **Outcome** CONDITIONAL. Fair routing preserves the .024126 risk certificate at 22000 full requests under unequal lifetimes and bounded pointer-conditioned exchange.
+- **Why it stops** Faithful routing.
+- **Reopens if** Lossy switch.
+- **Where** [Proof](../03-research/phase-2073-balanced-contact/LAW.md)
+
+### 2073-2 — Balance
+- **Target** Frozen balance?
+- **Idea** Check each occupation edge. Compare pointer gaps.
+- **Outcome** PROVED. Shifted ratios give frozen stationarity.
+- **Why it stops** Prescribed generator.
+- **Reopens if** Microscopic bath.
+- **Where** [Proof](../03-research/phase-2073-balanced-contact/LAW.md)
+
+### 2073-3 — Routing
+- **Target** Coherence leakage?
+- **Idea** Exchange endpoints randomly. Reverse port sign.
+- **Outcome** PROVED. Real coherence cancels exactly.
+- **Why it stops** Ideal permutation.
+- **Reopens if** Imperfect routing.
+- **Where** [Proof](../03-research/phase-2073-balanced-contact/LAW.md)
+
+### 2073-4 — Contrast
+- **Target** Contrast?
+- **Idea** Evolve no-event amplitudes. Bound both branches.
+- **Outcome** PROVED. Real contrast exceeds .998.
+- **Why it stops** Exposure box.
+- **Reopens if** Stronger damping.
+- **Where** [Proof](../03-research/phase-2073-balanced-contact/LAW.md)
+
+### 2073-5 — Offsets
+- **Target** Offset?
+- **Idea** Average occupations. Bound factorial moments.
+- **Outcome** PROVED. Common thermal offset cancels.
+- **Why it stops** Same bath across signs.
+- **Reopens if** Drift.
+- **Where** [Proof](../03-research/phase-2073-balanced-contact/LAW.md)
+
+### 2073-6 — Example
+- **Target** Thermal example?
+- **Idea** Bound pointer norm error. Price jumps.
+- **Outcome** PROVED. Unequal rates .00038 and .00011 pass in chosen units.
+- **Why it stops** Illustrative.
+- **Reopens if** Measured rates.
+- **Where** [Proof](../03-research/phase-2073-balanced-contact/LAW.md)
+
+### 2073-7 — Noise
+- **Target** High noise?
+- **Idea** Dominate the no-event effect. Complete with diagonal outputs.
+- **Outcome** NO-GO. Probability bound .24987 excludes target.
+- **Why it stops** Fixed instrument.
+- **Reopens if** Earlier access.
+- **Where** [Proof](../03-research/phase-2073-balanced-contact/LAW.md)
+
+### 2073-8 — Replay
+- **Target** Replay?
+- **Idea** Check risk and tag ceilings. Test high rates.
+- **Outcome** NUMERICAL. Both examples pass.
+- **Why it stops** Model only.
+- **Reopens if** Other apparatus.
+- **Where** [Proof](../03-research/phase-2073-balanced-contact/LAW.md)

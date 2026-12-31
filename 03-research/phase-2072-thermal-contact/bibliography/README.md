@@ -1,0 +1,2 @@
+# Search scope
+2026-12-31 GS arxiv-kb-tex listados/physics/quant-ph/quant-ph-2025.md. Titles matching parity with loss, slew rate or dispersive readout. Four hits including High-frequency dispersive readout of a superconducting qubit and Full-counting statistics and quantum information of dispersive readout with a squeezed environment. Index screen only, no external theorem imported. Priority and device comparison pending. Continue to design.

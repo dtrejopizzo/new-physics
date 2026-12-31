@@ -4254,3 +4254,9 @@ d32abfd58d6b60f0b7d274ca84fe4889166c1741e4dfc36befe74a4ea8021d54  03-research/ph
 48797fc62b545a3b3d159ebe42b95b54ea545faddd50417eba00846bced87979  03-research/phase-2069-prior-path/experiments/control.txt
 a3c6eb764892d1214057453965ec4ff8d86496c9151d4893a64e682292bbc83f  03-research/phase-2070-adaptive-access/checks/control.py
 2ff21ae8710d1fe18675458769f0567d3eaa02308d7a7870fc3c61ed87eb3e6b  03-research/phase-2070-adaptive-access/experiments/control.txt
+c969db2312fb700bf2a50c3e899ee28ed39a25de2112b73e579d39c17fcbe721  03-research/phase-2071-parity-preview/checks/control.py
+14b8e026b875a3268dd1532cbd9758239ba90fc4245e6168fceeec50f0aa9dd7  03-research/phase-2071-parity-preview/experiments/control.txt
+95771a1cccb86e2fa941e42c8a88419a283e8c28bbcb46e28ca2068dfcde7e37  03-research/phase-2072-thermal-contact/checks/control.py
+27d09ee72e2c7f5f1fb552e3d1a315756325ecbd519110cee2e8d5059d3694b2  03-research/phase-2072-thermal-contact/experiments/control.txt
+d0d26dcfe90c2c996d31979f3d869d8feefcdd13a8f7b2a7c551365c7b08baea  03-research/phase-2073-balanced-contact/checks/control.py
+c0ee3ac74498f48e49580dc0cd6d046f62ec984c599eaf2dca95ddff59548b49  03-research/phase-2073-balanced-contact/experiments/control.txt

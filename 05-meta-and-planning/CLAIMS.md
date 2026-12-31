@@ -9567,3 +9567,27 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | AA2070F | 22000 suffice for .0244. | PROVED | DERIVED | [Proof](../03-research/phase-2070-adaptive-access/LAW.md) |
 | AA2070G | Number-aware optimum lies in 4463 to 22000. | PROVED | DERIVED | [Proof](../03-research/phase-2070-adaptive-access/LAW.md) |
 | AA2070H | Six exclusions and overflow passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2070-adaptive-access/LAW.md) |
+| PV2071A | Under the protected contact and bounded post-pulse errors, 22000 full requests suffice for risk below .024226 with a separate pointer per shot. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2071-parity-preview/LAW.md) |
+| PV2071B | Finite sine-squared pulses implement the specified instrument. | PROVED | DERIVED | [Proof](../03-research/phase-2071-parity-preview/LAW.md) |
+| PV2071C | Contrast at least .998. | PROVED | DERIVED | [Proof](../03-research/phase-2071-parity-preview/LAW.md) |
+| PV2071D | Uniform moment envelope derived. | PROVED | DERIVED | [Proof](../03-research/phase-2071-parity-preview/LAW.md) |
+| PV2071E | Uncapped risk below .024225. | PROVED | DERIVED | [Proof](../03-research/phase-2071-parity-preview/LAW.md) |
+| PV2071F | Extra cost below .01263 per trial suffices. | PROVED | DERIVED | [Proof](../03-research/phase-2071-parity-preview/LAW.md) |
+| PV2071G | Perfect endpoint leakage precludes target. | NO-GO | DERIVED | [Proof](../03-research/phase-2071-parity-preview/LAW.md) |
+| PV2071H | Risk and overflow assertions pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2071-parity-preview/LAW.md) |
+| TC2072A | Matched continuous exchange admits a .024126 risk certificate with 22000 requests. Survival at or below .24987 excludes .0244 even with full final access. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2072-thermal-contact/LAW.md) |
+| TC2072B | Each occupation has affine thermal evolution. | PROVED | DERIVED | [Proof](../03-research/phase-2072-thermal-contact/LAW.md) |
+| TC2072C | No-event attenuation multiplies contrast exactly. | PROVED | DERIVED | [Proof](../03-research/phase-2072-thermal-contact/LAW.md) |
+| TC2072D | Refill cancels in signed mean. | PROVED | DERIVED | [Proof](../03-research/phase-2072-thermal-contact/LAW.md) |
+| TC2072E | Risk below .024126 at 22000 requests. | PROVED | DERIVED | [Proof](../03-research/phase-2072-thermal-contact/LAW.md) |
+| TC2072F | Triangular and trapezoidal minima attained. | PROVED | DERIVED | [Proof](../03-research/phase-2072-thermal-contact/LAW.md) |
+| TC2072G | Survival at most .24987 excludes target. | NO-GO | DERIVED | [Proof](../03-research/phase-2072-thermal-contact/LAW.md) |
+| TC2072H | Grid and both timing examples pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2072-thermal-contact/LAW.md) |
+| BC2073A | Fair routing preserves the .024126 risk certificate at 22000 full requests under unequal lifetimes and bounded pointer-conditioned exchange. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2073-balanced-contact/LAW.md) |
+| BC2073B | Shifted ratios give frozen stationarity. | PROVED | DERIVED | [Proof](../03-research/phase-2073-balanced-contact/LAW.md) |
+| BC2073C | Real coherence cancels exactly. | PROVED | DERIVED | [Proof](../03-research/phase-2073-balanced-contact/LAW.md) |
+| BC2073D | Real contrast exceeds .998. | PROVED | DERIVED | [Proof](../03-research/phase-2073-balanced-contact/LAW.md) |
+| BC2073E | Common thermal offset cancels. | PROVED | DERIVED | [Proof](../03-research/phase-2073-balanced-contact/LAW.md) |
+| BC2073F | Unequal rates .00038 and .00011 pass in chosen units. | PROVED | DERIVED | [Proof](../03-research/phase-2073-balanced-contact/LAW.md) |
+| BC2073G | Probability bound .24987 excludes target. | NO-GO | DERIVED | [Proof](../03-research/phase-2073-balanced-contact/LAW.md) |
+| BC2073H | Both examples pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2073-balanced-contact/LAW.md) |

@@ -1,0 +1,2 @@
+# Index coverage
+2026-12-31 GS arxiv-kb-tex listados/physics/quant-ph/quant-ph-2025.md. Title queries for local detailed balance, quantum detailed balance, driven Lindblad and fermionic reservoirs. Hits included On entropy production of repeated quantum measurements III. Quantum detailed balance and Interplay between Standard Quantum Detailed Balance and Thermodynamically Consistent Entropy Production. Index only. No theorem imported. Independent full-text priority audit open. Read design next.

@@ -1,0 +1,3 @@
+grid upper in 1e-9 rad^2 24091059
+contrast lower millionths 998101 trigger upper millionths 200126
+risk < .024226, cap 22000, overflow surcharge < 1e-20

@@ -126,3 +126,9 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2069](../03-research/phase-2069-prior-path/LAW.md) Transpose-invariant records have risk above .031536. Reaching .0244 requires at least 23485 predetermined exempt slots. Priority open.
 
 [2070](../03-research/phase-2070-adaptive-access/LAW.md) At .0244 risk, 22000 full requests suffice with ideal number preview while remote-only adaptive triggering requires at least 23263. Priority open.
+
+[2071](../03-research/phase-2071-parity-preview/LAW.md) Under the protected contact and bounded post-pulse errors, 22000 full requests suffice for risk below .024226 with a separate pointer per shot. Priority open.
+
+[2072](../03-research/phase-2072-thermal-contact/LAW.md) Matched continuous exchange admits a .024126 risk certificate with 22000 requests. Survival at or below .24987 excludes .0244 even with full final access. Priority open.
+
+[2073](../03-research/phase-2073-balanced-contact/LAW.md) Fair routing preserves the .024126 risk certificate at 22000 full requests under unequal lifetimes and bounded pointer-conditioned exchange. Priority open.

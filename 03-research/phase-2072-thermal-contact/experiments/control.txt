@@ -1,0 +1,4 @@
+grid upper in 1e-9 rad^2 23985669
+contrast lower millionths 998101 trigger upper millionths 201126
+risk < .024126, cap 22000, overflow surcharge < 1e-18
+nominal minimum duration (1.0353,1.0354), combined rate 1.1 excluded

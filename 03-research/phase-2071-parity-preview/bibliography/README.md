@@ -1,0 +1,2 @@
+# Search scope
+2026-12-31, GS arxiv-kb-tex listados/physics/quant-ph/quant-ph-2025.md. Title search for parity measurement, readout, detection and nondemolition charge returned four matches including Two-Mode Bosonic State Tomography with Single-Shot Joint-Parity Measurement of a Trapped Ion and Efficient nonclassical state preparation via generalized parity measurement. Index only. No external result used, no inference of priority or device feasibility. Read design next.
