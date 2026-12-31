@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2151-memory-match/checks/control.py": ("3be665445538a2a26494feeb2dead7de789a4f3a95ef311df16e80a20cd8e03a", "03-research/phase-2151-memory-match/experiments/control.txt"),
     "03-research/phase-2150-adaptive-envelope/checks/control.py": ("3bfe82c35b4cb5670e2005c5ef15cbaa540193e0b5d4c57abd5cd6591ed3cada", "03-research/phase-2150-adaptive-envelope/experiments/control.txt"),
     "03-research/phase-2149-weak-ceiling/checks/control.py": ("d4fc76be29d3fb6dec8eb91393746a6179b9592e470c5c723cdf679154b33f74", "03-research/phase-2149-weak-ceiling/experiments/control.txt"),
     "03-research/phase-2148-priced-kick/checks/control.py": ("8a924f8b1cba563753ff661e98e26bd87df91ac4a5ecf083dc892bd097a55bcd", "03-research/phase-2148-priced-kick/experiments/control.txt"),

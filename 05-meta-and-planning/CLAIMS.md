@@ -10201,3 +10201,10 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | AE2150D | Total variation costs at most four radius squares per unit. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2150-adaptive-envelope/LAW.md) |
 | AE2150E | Stressed savings exceed 7.63 and 10.02 percent. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2150-adaptive-envelope/LAW.md) |
 | AE2150F | Memory-matched comparison open. | OPEN | DERIVED | [Proof](../03-research/phase-2150-adaptive-envelope/LAW.md) |
+| MM2151A | Same independent inputs. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2151-memory-match/LAW.md) |
+| MM2151B | Two-port central metrics bounded jointly. | PROVED | DERIVED | [Proof](../03-research/phase-2151-memory-match/LAW.md) |
+| MM2151C | The radial transverse signal cancels for all loaders. | PROVED | DERIVED | [Proof](../03-research/phase-2151-memory-match/LAW.md) |
+| MM2151D | Two-port lower constants with unrestricted memory. | PROVED | DERIVED | [Proof](../03-research/phase-2151-memory-match/LAW.md) |
+| MM2151E | Uniform calibrated upper certificate. | PROVED | DERIVED | [Proof](../03-research/phase-2151-memory-match/LAW.md) |
+| MM2151F | Both asymptotic savings exceed 14 percent. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2151-memory-match/LAW.md) |
+| MM2151G | Finite memory-matched separation open. | OPEN | DERIVED | [Proof](../03-research/phase-2151-memory-match/LAW.md) |

@@ -64906,3 +64906,59 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Individual converse.
 - **Reopens if** Collective benchmark.
 - **Where** [Proof](../03-research/phase-2150-adaptive-envelope/LAW.md)
+
+### 2151-1 — Model
+- **Target** Which reference?
+- **Idea** Trace the third port. Permit adaptive quantum storage.
+- **Outcome** CONDITIONAL. Same independent inputs.
+- **Why it stops** Fixed interface.
+- **Reopens if** New upstream controls.
+- **Where** [Proof](../03-research/phase-2151-memory-match/LAW.md)
+
+### 2151-2 — Filter
+- **Target** Filter optimum?
+- **Idea** Sum spectator sectors. Bound transverse overlap.
+- **Outcome** PROVED. Two-port central metrics bounded jointly.
+- **Why it stops** Single filter.
+- **Reopens if** Extra retained modes.
+- **Where** [Proof](../03-research/phase-2151-memory-match/LAW.md)
+
+### 2151-3 — Path
+- **Target** Radial loss?
+- **Idea** Vary the hidden factor. Project derivatives.
+- **Outcome** PROVED. The radial transverse signal cancels for all loaders.
+- **Why it stops** Stationary unknown bath.
+- **Reopens if** External calibration.
+- **Where** [Proof](../03-research/phase-2151-memory-match/LAW.md)
+
+### 2151-4 — Converse
+- **Target** Converse?
+- **Idea** Use local boxes. Optimize allocation.
+- **Outcome** PROVED. Two-port lower constants with unrestricted memory.
+- **Why it stops** Intermediate radii.
+- **Reopens if** Finite path.
+- **Where** [Proof](../03-research/phase-2151-memory-match/LAW.md)
+
+### 2151-5 — Triple
+- **Target** Triple risk?
+- **Idea** Test corner scores. Order the Schur complement.
+- **Outcome** PROVED. Uniform calibrated upper certificate.
+- **Why it stops** Fixed filters.
+- **Reopens if** New protocol.
+- **Where** [Proof](../03-research/phase-2151-memory-match/LAW.md)
+
+### 2151-6 — Numbers
+- **Target** Savings?
+- **Idea** Evaluate Bernstein coefficients. Round ratios.
+- **Outcome** NUMERICAL. Both asymptotic savings exceed 14 percent.
+- **Why it stops** Not finite.
+- **Reopens if** Finite bounds.
+- **Where** [Proof](../03-research/phase-2151-memory-match/LAW.md)
+
+### 2151-7 — Budget
+- **Target** Finite budget?
+- **Idea** Check trace barrier. Seek finite nuisance inequality.
+- **Outcome** OPEN. Finite memory-matched separation open.
+- **Why it stops** Local limits.
+- **Reopens if** Priced prior.
+- **Where** [Proof](../03-research/phase-2151-memory-match/LAW.md)

@@ -286,3 +286,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2149](../03-research/phase-2149-weak-ceiling/LAW.md) At every balanced size the weak-ball minimax gain over direct counting is below 0.834 percent. One sweep retains the asymptotic correction. Priority open.
 
 [2150](../03-research/phase-2150-adaptive-envelope/LAW.md) At 99600 shots the finite receiver certifies squared minimax savings above 10.02 percent at unit capture and 7.63 percent at .90 versus adaptive individual records. Priority open.
+
+[2151](../03-research/phase-2151-memory-match/LAW.md) With quantum memory on both sides, third-port access saves at least 14.45 and 15.93 percent in asymptotic annular minimax risk. Priority open.
