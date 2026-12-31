@@ -244,3 +244,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2128](../03-research/phase-2128-finite-risk/LAW.md) Thirty logical pointer qubits preserve the strict raw gap under paired phase noise and a tightened residual budget. Priority open.
 
 [2129](../03-research/phase-2129-record-replacement/LAW.md) At twenty ppm record variation, orientation saves at least 5.83% and 4.87% of worst raw squared error. Projection changes the benchmark. Priority open.
+
+[2130](../03-research/phase-2130-projected-replacement/LAW.md) After local projection, twenty ppm record contamination changes relative orientation advantage by less than 0.16 percentage points. Priority open.

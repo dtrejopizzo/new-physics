@@ -1,0 +1,8 @@
+capture 9/10 central trace upper millionths 472696
+clean lower and upper, robust lower and upper trillionths 150692966 194994325 150752311 195247315
+increment lower and upper trillionths 59345 252991
+absolute gap change trillionths, relative change ppm upper 193645 1375
+capture 1 central trace upper millionths 545215
+clean lower and upper, robust lower and upper trillionths 134388645 170477485 134448480 170730475
+increment lower and upper trillionths 59835 252991
+absolute gap change trillionths, relative change ppm upper 193155 1532

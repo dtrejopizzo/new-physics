@@ -1,0 +1,2 @@
+# Screen
+2026-12-31. GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md title search for projected or robust tomography, constrained estimation and boundary estimation found Robust Lindbladian Tomography for Cyclic Quantum Gates, Robustness of Magic in the quantum Ising chain via Quantum Monte Carlo tomography and Robustness analysis in static and dynamic quantum state tomography. No imported result. Full texts and priority pending.

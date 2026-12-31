@@ -10039,3 +10039,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | RR2129F | Old raw fits lose to the zero estimator under replacement. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2129-record-replacement/LAW.md) |
 | RR2129G | At twenty ppm relative raw savings exceed 5.83 and 4.87 percent respectively. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2129-record-replacement/LAW.md) |
 | RR2129H | A projected witness beats both raw families but projected ordering is open. | OPEN | DERIVED | [Proof](../03-research/phase-2129-record-replacement/LAW.md) |
+| PR2130A | The local ball controls loss. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2130-projected-replacement/LAW.md) |
+| PR2130B | Competitive fits must have a large enough pointer or tag coefficient. | PROVED | DERIVED | [Proof](../03-research/phase-2130-projected-replacement/LAW.md) |
+| PR2130C | The maximum loss deficit is bounded by four times ten to the minus eight times radius squared. | PROVED | DERIVED | [Proof](../03-research/phase-2130-projected-replacement/LAW.md) |
+| PR2130D | A radial penalty reduces the robust problem with error below 4.501 billionths. | PROVED | DERIVED | [Proof](../03-research/phase-2130-projected-replacement/LAW.md) |
+| PR2130E | The even-prior denominator uses one minus squared radius. | PROVED | DERIVED | [Proof](../03-research/phase-2130-projected-replacement/LAW.md) |
+| PR2130F | The increment bounds survive minimization. | PROVED | DERIVED | [Proof](../03-research/phase-2130-projected-replacement/LAW.md) |
+| PR2130G | Relative advantage changes by less than 0.16 percentage points. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2130-projected-replacement/LAW.md) |
+| PR2130H | Strict projected advantage unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2130-projected-replacement/LAW.md) |

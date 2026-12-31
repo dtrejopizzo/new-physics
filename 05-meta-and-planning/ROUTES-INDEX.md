@@ -63610,3 +63610,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Nonquadratic decision.
 - **Reopens if** Boundary analysis.
 - **Where** [Proof](../03-research/phase-2129-record-replacement/LAW.md)
+
+### 2130-1 — Record
+- **Target** Which projection?
+- **Idea** Use the local promise. Refit both families.
+- **Outcome** CONDITIONAL. The local ball controls loss.
+- **Why it stops** Known radius.
+- **Reopens if** Other promises.
+- **Where** [Proof](../03-research/phase-2130-projected-replacement/LAW.md)
+
+### 2130-2 — Gains
+- **Target** Small gains?
+- **Idea** Bound vector RMS. Test a boundary input.
+- **Outcome** PROVED. Competitive fits must have a large enough pointer or tag coefficient.
+- **Why it stops** Specified thresholds.
+- **Reopens if** Other schedules.
+- **Where** [Proof](../03-research/phase-2130-projected-replacement/LAW.md)
+
+### 2130-3 — Antipodes
+- **Target** Maximum loss?
+- **Idea** Construct antipodes. Round valid labels.
+- **Outcome** PROVED. The maximum loss deficit is bounded by four times ten to the minus eight times radius squared.
+- **Why it stops** Full record replacement.
+- **Reopens if** Trusted labels.
+- **Where** [Proof](../03-research/phase-2130-projected-replacement/LAW.md)
+
+### 2130-4 — Penalty
+- **Target** TV penalty?
+- **Idea** Remove cheap mass. Bound its quantile integral.
+- **Outcome** PROVED. A radial penalty reduces the robust problem with error below 4.501 billionths.
+- **Why it stops** Projected families.
+- **Reopens if** Different metric.
+- **Where** [Proof](../03-research/phase-2130-projected-replacement/LAW.md)
+
+### 2130-5 — Floor
+- **Target** Collective lower?
+- **Idea** Pair opposite inputs. Integrate a Dirichlet prior.
+- **Outcome** PROVED. The even-prior denominator uses one minus squared radius.
+- **Why it stops** Fixed loaders.
+- **Reopens if** Adaptive controls.
+- **Where** [Proof](../03-research/phase-2130-projected-replacement/LAW.md)
+
+### 2130-6 — Refit
+- **Target** Refitting?
+- **Idea** Bound both increments. Compare ratios.
+- **Outcome** PROVED. The increment bounds survive minimization.
+- **Why it stops** Common cutoff.
+- **Reopens if** Other losses.
+- **Where** [Proof](../03-research/phase-2130-projected-replacement/LAW.md)
+
+### 2130-7 — Scale
+- **Target** Effect size?
+- **Idea** Bound the clean risk. Round outward.
+- **Outcome** NUMERICAL. Relative advantage changes by less than 0.16 percentage points.
+- **Why it stops** Change only.
+- **Reopens if** Independent audit.
+- **Where** [Proof](../03-research/phase-2130-projected-replacement/LAW.md)
+
+### 2130-8 — Boundary
+- **Target** Clean ordering?
+- **Idea** Expand projection loss. Test equal moments.
+- **Outcome** OPEN. Strict projected advantage unresolved.
+- **Why it stops** Missing directional tails.
+- **Reopens if** Tail certificate.
+- **Where** [Proof](../03-research/phase-2130-projected-replacement/LAW.md)
