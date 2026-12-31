@@ -67002,3 +67002,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Minimum open.
 - **Reopens if** Other decision families.
 - **Where** [Proof](../03-research/phase-2183-click-extrapolation/LAW.md)
+
+### 2184-1 — Family
+- **Target** Family?
+- **Idea** Embed a continuous marginal. Separate two calibration regimes.
+- **Outcome** CONDITIONAL. Positive-band two-register experiment.
+- **Why it stops** Fixed plane.
+- **Reopens if** Larger manifold.
+- **Where** [Proof](../03-research/phase-2184-orbital-orbit/LAW.md)
+
+### 2184-2 — Fibre
+- **Target** Fibre?
+- **Idea** Rotate nuisance and signal oppositely. Compare identical laws.
+- **Outcome** PROVED. An entire arc is hidden at any sample size.
+- **Why it stops** Isotropic source.
+- **Reopens if** Anisotropy.
+- **Where** [Proof](../03-research/phase-2184-orbital-orbit/LAW.md)
+
+### 2184-3 — Reflection
+- **Target** Inverse?
+- **Idea** Read the single-click direction. Reflect the double-click mean.
+- **Outcome** PROVED. Stable vector recovery independent of singlet fitting.
+- **Why it stops** Matched rotations.
+- **Reopens if** Site mismatch.
+- **Where** [Proof](../03-research/phase-2184-orbital-orbit/LAW.md)
+
+### 2184-4 — Simulation
+- **Target** Simulation?
+- **Idea** Average soft losses over the arc. Bound angular coverage.
+- **Outcome** PROVED. Worst simulation error tends to one.
+- **Why it stops** Unknown phase.
+- **Reopens if** Independent phase samples.
+- **Where** [Proof](../03-research/phase-2184-orbital-orbit/LAW.md)
+
+### 2184-5 — Information
+- **Target** Information?
+- **Idea** Diagonalize the triplet. Solve the logarithmic derivative.
+- **Outcome** PROVED. Radial and transverse Fisher entries.
+- **Why it stops** Full rank.
+- **Reopens if** Boundary model.
+- **Where** [Proof](../03-research/phase-2184-orbital-orbit/LAW.md)
+
+### 2184-6 — Holevo
+- **Target** Holevo cost?
+- **Idea** Use transverse duality. Match the skew cost.
+- **Outcome** PROVED. Exact local identity-weight functional including independent erasures.
+- **Why it stops** No attainability assertion.
+- **Reopens if** Physical optimizer.
+- **Where** [Proof](../03-research/phase-2184-orbital-orbit/LAW.md)
+
+### 2184-7 — Collective
+- **Target** Biased procedures?
+- **Idea** Bound collective Fisher information. Integrate the entire prior.
+- **Outcome** PROVED. Finite minimax lower bound for retained registers.
+- **Why it stops** Restricted access.
+- **Reopens if** Other retention.
+- **Where** [Proof](../03-research/phase-2184-orbital-orbit/LAW.md)
+
+### 2184-8 — Gap
+- **Target** Continuous gap?
+- **Idea** Compare matched budgets. Invert the calibrated gain separately.
+- **Outcome** NUMERICAL. Collective floor 3.231145 exceeds full ceiling 3.222339.
+- **Why it stops** Isotropic calibration check.
+- **Reopens if** Unequal rotations.
+- **Where** [Proof](../03-research/phase-2184-orbital-orbit/LAW.md)

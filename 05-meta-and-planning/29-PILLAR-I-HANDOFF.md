@@ -352,3 +352,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2182](../03-research/phase-2182-joint-audit/LAW.md) A shared 94500-pair record certifies source quality at size .05 and power above .95 with scaled risk at most 3.223332 against adaptive floor 3.333497. Priority open.
 
 [2183](../03-research/phase-2183-click-extrapolation/LAW.md) A joint protocol at 88000 pairs clears the double-click barrier and excludes randomized simulation of its full record within .0015 total variation. Priority open.
+
+[2184](../03-research/phase-2184-orbital-orbit/LAW.md) Single clicks restore a continuous azimuth by reflection. Unknown-phase deletion has asymptotically maximal simulation loss and calibrated retention still has a collective risk gap. Priority open.

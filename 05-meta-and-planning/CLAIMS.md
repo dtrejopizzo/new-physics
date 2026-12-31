@@ -10463,3 +10463,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | CE2183F | Power above .950678 at size .05. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2183-click-extrapolation/LAW.md) |
 | CE2183G | No randomized double-click simulation within .0015 total variation. | PROVED | DERIVED | [Proof](../03-research/phase-2183-click-extrapolation/LAW.md) |
 | CE2183H | Joint ceiling 3.222339 against floor 3.326019 at 88000 pairs. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2183-click-extrapolation/LAW.md) |
+| OO2184A | Positive-band two-register experiment. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2184-orbital-orbit/LAW.md) |
+| OO2184B | An entire arc is hidden at any sample size. | PROVED | DERIVED | [Proof](../03-research/phase-2184-orbital-orbit/LAW.md) |
+| OO2184C | Stable vector recovery independent of singlet fitting. | PROVED | DERIVED | [Proof](../03-research/phase-2184-orbital-orbit/LAW.md) |
+| OO2184D | Worst simulation error tends to one. | PROVED | DERIVED | [Proof](../03-research/phase-2184-orbital-orbit/LAW.md) |
+| OO2184E | Radial and transverse Fisher entries. | PROVED | DERIVED | [Proof](../03-research/phase-2184-orbital-orbit/LAW.md) |
+| OO2184F | Exact local identity-weight functional including independent erasures. | PROVED | DERIVED | [Proof](../03-research/phase-2184-orbital-orbit/LAW.md) |
+| OO2184G | Finite minimax lower bound for retained registers. | PROVED | DERIVED | [Proof](../03-research/phase-2184-orbital-orbit/LAW.md) |
+| OO2184H | Collective floor 3.231145 exceeds full ceiling 3.222339. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2184-orbital-orbit/LAW.md) |

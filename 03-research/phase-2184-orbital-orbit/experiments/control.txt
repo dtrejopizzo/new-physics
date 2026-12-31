@@ -1,0 +1,9 @@
+orbit scaled floor 156295040
+simulation floors 603522 608251
+collective floors 686 3386630 4723549
+collective floors 700 3231145 4508775
+calibrated ceiling 2978013
+scaled floor minus ceiling 253133
+cell floors 187657 369766
+triplet checks 45
+reflection checks 189

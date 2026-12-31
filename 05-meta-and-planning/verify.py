@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2184-orbital-orbit/checks/control.py": ("b4822867fdb386740e15298301f315aed34b35174cef3a1b160174cff33681d7", "03-research/phase-2184-orbital-orbit/experiments/control.txt"),
     "03-research/phase-2183-click-extrapolation/checks/control.py": ("166c2e5059d4e50d7a2a126e69e6cc865b7bbf243bf608e7e9b12afca4e64ce2", "03-research/phase-2183-click-extrapolation/experiments/control.txt"),
     "03-research/phase-2182-joint-audit/checks/control.py": ("055c35adb49639080b6a7054fc931e35323c768dde516711c4f4555e47b5f49f", "03-research/phase-2182-joint-audit/experiments/control.txt"),
     "03-research/phase-2181-lossy-audit/checks/control.py": ("a692f9c35230b0d1ba46cf99af907053327daa0164b7b7ba848ae1bb608207d0", "03-research/phase-2181-lossy-audit/experiments/control.txt"),
