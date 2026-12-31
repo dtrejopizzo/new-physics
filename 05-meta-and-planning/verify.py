@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2165-additive-flags/checks/control.py": ("faab4794b001db710cf3ac4d626ae898dd0338b8ac635b29c33e923f7ccf055b", "03-research/phase-2165-additive-flags/experiments/control.txt"),
     "03-research/phase-2164-forced-bypass/checks/control.py": ("fa3afaa6a7dc8729a9def697f3a866100e6ed53da68ece8912c647e6ffe2536e", "03-research/phase-2164-forced-bypass/experiments/control.txt"),
     "03-research/phase-2163-silent-frames/checks/control.py": ("3edcfc0ab2d88abb864ad956d3736b51f5d1ec89abc994dde6a7f05fc0351056", "03-research/phase-2163-silent-frames/experiments/control.txt"),
     "03-research/phase-2162-hidden-motion/checks/control.py": ("971ac957303684f7d6a50d3d2b9aaf672e490c4a44a41c45b876ef6cd59708ad", "03-research/phase-2162-hidden-motion/experiments/control.txt"),

@@ -65786,3 +65786,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Cancellation cost.
 - **Reopens if** Structured likelihood.
 - **Where** [Proof](../03-research/phase-2164-forced-bypass/LAW.md)
+
+### 2165-1 — Interface
+- **Target** Interface?
+- **Idea** Keep ten gates. Conjugate terminal phases.
+- **Outcome** CONDITIONAL. Trusted sign settings and ideal storage.
+- **Why it stops** No calibration price.
+- **Reopens if** Imperfect terminal.
+- **Where** [Proof](../03-research/phase-2165-additive-flags/LAW.md)
+
+### 2165-2 — Linear
+- **Target** Linearization?
+- **Idea** Reflect tetrahedron. Average signs.
+- **Outcome** PROVED. Mean linear in both vectors.
+- **Why it stops** Ideal gates.
+- **Reopens if** Calibrated response.
+- **Where** [Proof](../03-research/phase-2165-additive-flags/LAW.md)
+
+### 2165-3 — Inverse
+- **Target** Inversion?
+- **Idea** Sum flag weights. Keep axial data.
+- **Outcome** PROVED. Unbiased oracle reconstruction.
+- **Why it stops** Unknown p.
+- **Reopens if** Different bath.
+- **Where** [Proof](../03-research/phase-2165-additive-flags/LAW.md)
+
+### 2165-4 — Plug-in
+- **Target** Occupancy?
+- **Idea** Clip sample average. Bound fourth moments.
+- **Outcome** PROVED. Uniform finite plug-in risk.
+- **Why it stops** Independent flags.
+- **Reopens if** Dependent bath.
+- **Where** [Proof](../03-research/phase-2165-additive-flags/LAW.md)
+
+### 2165-5 — Center
+- **Target** Center?
+- **Idea** Bound projection cost. Compare constants.
+- **Outcome** PROVED. Strict asymptotic reduction at zero.
+- **Why it stops** Ideal terminal.
+- **Reopens if** Other states.
+- **Where** [Proof](../03-research/phase-2165-additive-flags/LAW.md)
+
+### 2165-6 — Optimality
+- **Target** Optimality?
+- **Idea** Span occupied and vacant scores. Project influences.
+- **Outcome** PROVED. Minimum center trace among locally unbiased phase-robust influences.
+- **Why it stops** Fixed record.
+- **Reopens if** Independent phase information.
+- **Where** [Proof](../03-research/phase-2165-additive-flags/LAW.md)
+
+### 2165-7 — Numbers
+- **Target** Numbers?
+- **Idea** Enclose rational bounds. Compare center.
+- **Outcome** NUMERICAL. Over 42 percent center reduction at half occupation.
+- **Why it stops** Asymptotic.
+- **Reopens if** Finite ordering.
+- **Where** [Proof](../03-research/phase-2165-additive-flags/LAW.md)
+
+### 2165-8 — Reference
+- **Target** Next?
+- **Idea** Supply a phase reference. Price its cost.
+- **Outcome** OPEN. Phase calibration open.
+- **Why it stops** No reference yet.
+- **Reopens if** Paid design.
+- **Where** [Proof](../03-research/phase-2165-additive-flags/LAW.md)

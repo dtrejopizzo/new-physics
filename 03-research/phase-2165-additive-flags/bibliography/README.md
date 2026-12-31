@@ -1,0 +1,2 @@
+# Title screening
+2026-12-31 GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md. Collective measurement, conditional tomography, postselection in metrology and mitigation variance search surfaced “Experimental demonstration of a multi-particle collective measurement for optimal quantum state estimation”. Title only. No result imported. Full texts, nuisance projection literature and priority open.

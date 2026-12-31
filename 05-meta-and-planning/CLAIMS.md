@@ -10311,3 +10311,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | FB2164F | Ideal center scaled limit 6S/M². | PROVED | DERIVED | [Proof](../03-research/phase-2164-forced-bypass/LAW.md) |
 | FB2164G | Uniform ideal scaled upper bound 54.409 at 40000 signals. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2164-forced-bypass/LAW.md) |
 | FB2164H | Efficiency open. | OPEN | DERIVED | [Proof](../03-research/phase-2164-forced-bypass/LAW.md) |
+| AF2165A | Trusted sign settings and ideal storage. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2165-additive-flags/LAW.md) |
+| AF2165B | Mean linear in both vectors. | PROVED | DERIVED | [Proof](../03-research/phase-2165-additive-flags/LAW.md) |
+| AF2165C | Unbiased oracle reconstruction. | PROVED | DERIVED | [Proof](../03-research/phase-2165-additive-flags/LAW.md) |
+| AF2165D | Uniform finite plug-in risk. | PROVED | DERIVED | [Proof](../03-research/phase-2165-additive-flags/LAW.md) |
+| AF2165E | Strict asymptotic reduction at zero. | PROVED | DERIVED | [Proof](../03-research/phase-2165-additive-flags/LAW.md) |
+| AF2165F | Minimum center trace among locally unbiased phase-robust influences. | PROVED | DERIVED | [Proof](../03-research/phase-2165-additive-flags/LAW.md) |
+| AF2165G | Over 42 percent center reduction at half occupation. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2165-additive-flags/LAW.md) |
+| AF2165H | Phase calibration open. | OPEN | DERIVED | [Proof](../03-research/phase-2165-additive-flags/LAW.md) |
