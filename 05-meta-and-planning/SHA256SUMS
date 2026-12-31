@@ -4390,3 +4390,5 @@ d71f523c0fc63401e6cd13fd1824e0d95a84aeef8c68de6720a7747b581c6810  03-research/ph
 14168c60cfc3a9b17a0a004e1a16e75c2138e2cb1f8ef9db7a72e11b8c516a65  03-research/phase-2137-responsive-curvature/experiments/control.txt
 9fd4e367e9508e742ce4a7bd7cec8f14e1955a7ff738bd6639db29176c3b84c8  03-research/phase-2138-orbit-readout/checks/control.py
 2fe8540ea03d5ceca356d1f3e97cac0dd6b7ecd463527a10dc382d646a84e0b0  03-research/phase-2138-orbit-readout/experiments/control.txt
+cb4be86928b7ed107164b58a4adffd8dcca8ea1136b8e02e508e592e61be96e7  03-research/phase-2139-commuting-symbols/checks/control.py
+526ce94a20024716572479cbbc8b78a5a5cb27ecf5ab39f439789e3e3819f02f  03-research/phase-2139-commuting-symbols/experiments/control.txt

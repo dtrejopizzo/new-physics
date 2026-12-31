@@ -1,0 +1,2 @@
+# Title search
+2026-12-31 GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md. Egorov, mean field dynamics, asymptotic normality, collective observables, multiparameter estimation. Leads include An Egorov Theorem for Wasserstein Distances and Role of phase of optimal probe in noncommutativity vs coherence in quantum multiparameter estimation. No results imported. Priority pending including Poisson splitting, quantum mean field and local asymptotic normality.

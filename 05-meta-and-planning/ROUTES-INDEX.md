@@ -64162,3 +64162,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Noncommuting rotations.
 - **Reopens if** Second control law.
 - **Where** [Proof](../03-research/phase-2138-orbit-readout/LAW.md)
+
+### 2139-1 — Model
+- **Target** What comparison?
+- **Idea** Sum three deficits. Take transverse converse.
+- **Outcome** CONDITIONAL. Fixed bath, arbitrary collective control.
+- **Why it stops** Local model.
+- **Reopens if** Different nuisance.
+- **Where** [Proof](../03-research/phase-2139-commuting-symbols/LAW.md)
+
+### 2139-2 — Fields
+- **Target** Independent flows?
+- **Idea** Test dual tuples. Sum rotations.
+- **Outcome** PROVED. Three isotropic score covectors have independent fields.
+- **Why it stops** Balanced design.
+- **Reopens if** Stationary orbit.
+- **Where** [Proof](../03-research/phase-2139-commuting-symbols/LAW.md)
+
+### 2139-3 — Chart
+- **Target** Commuting extensions?
+- **Idea** Split conjugate coordinates. Invert signal map.
+- **Outcome** PROVED. Calibrated local symbols commute.
+- **Why it stops** Small chart.
+- **Reopens if** Larger radius.
+- **Where** [Proof](../03-research/phase-2139-commuting-symbols/LAW.md)
+
+### 2139-4 — Transport
+- **Target** Transport error?
+- **Idea** Quantize Fourier modes. Integrate commutators.
+- **Outcome** PROVED. Bounded times cost inverse cycle count in norm.
+- **Why it stops** Smooth controls.
+- **Reopens if** Long times.
+- **Where** [Proof](../03-research/phase-2139-commuting-symbols/LAW.md)
+
+### 2139-5 — Record
+- **Target** Single record?
+- **Idea** Couple three pointers. Linearize in input state.
+- **Outcome** PROVED. Each output tracks its fluctuation to bounded error.
+- **Why it stops** Unrestricted controls.
+- **Reopens if** Device constraints.
+- **Where** [Proof](../03-research/phase-2139-commuting-symbols/LAW.md)
+
+### 2139-6 — Risk
+- **Target** Scaling?
+- **Idea** Project scores. Sum centered variances.
+- **Outcome** PROVED. Total order matches and local risk has leading coefficient 3/a.
+- **Why it stops** Shrinking radius for leading term.
+- **Reopens if** Finite constants.
+- **Where** [Proof](../03-research/phase-2139-commuting-symbols/LAW.md)
+
+### 2139-7 — Numbers
+- **Target** Nondegeneracy?
+- **Idea** Solve central scores. Enumerate loaders.
+- **Outcome** NUMERICAL. Dual diagonal exceeds .16 in magnitude.
+- **Why it stops** Fixed captures.
+- **Reopens if** Changed bath.
+- **Where** [Proof](../03-research/phase-2139-commuting-symbols/LAW.md)
+
+### 2139-8 — Calibration
+- **Target** Calibration?
+- **Idea** Test nuisance directions. Check confounding.
+- **Outcome** OPEN. Unknown bath open.
+- **Why it stops** Known bath only.
+- **Reopens if** Nuisance chart.
+- **Where** [Proof](../03-research/phase-2139-commuting-symbols/LAW.md)

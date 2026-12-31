@@ -10108,3 +10108,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | OR2138E | Transverse order is sharp including the center. | PROVED | DERIVED | [Proof](../03-research/phase-2138-orbit-readout/LAW.md) |
 | OR2138F | Both local commutator means exceed .010 in magnitude. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2138-orbit-readout/LAW.md) |
 | OR2138G | Joint triple open. | OPEN | DERIVED | [Proof](../03-research/phase-2138-orbit-readout/LAW.md) |
+| CS2139A | Fixed bath, arbitrary collective control. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2139-commuting-symbols/LAW.md) |
+| CS2139B | Three isotropic score covectors have independent fields. | PROVED | DERIVED | [Proof](../03-research/phase-2139-commuting-symbols/LAW.md) |
+| CS2139C | Calibrated local symbols commute. | PROVED | DERIVED | [Proof](../03-research/phase-2139-commuting-symbols/LAW.md) |
+| CS2139D | Bounded times cost inverse cycle count in norm. | PROVED | DERIVED | [Proof](../03-research/phase-2139-commuting-symbols/LAW.md) |
+| CS2139E | Each output tracks its fluctuation to bounded error. | PROVED | DERIVED | [Proof](../03-research/phase-2139-commuting-symbols/LAW.md) |
+| CS2139F | Total order matches and local risk has leading coefficient 3/a. | PROVED | DERIVED | [Proof](../03-research/phase-2139-commuting-symbols/LAW.md) |
+| CS2139G | Dual diagonal exceeds .16 in magnitude. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2139-commuting-symbols/LAW.md) |
+| CS2139H | Unknown bath open. | OPEN | DERIVED | [Proof](../03-research/phase-2139-commuting-symbols/LAW.md) |
