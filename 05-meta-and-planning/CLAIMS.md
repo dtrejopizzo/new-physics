@@ -10279,3 +10279,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | DB2160F | 270 unitary slots per pair suffice conditionally. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2160-direct-banks/LAW.md) |
 | DB2160G | At least 2.8386 percent at 20 mrad. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2160-direct-banks/LAW.md) |
 | DB2160H | Data-time stability open. | OPEN | DERIVED | [Proof](../03-research/phase-2160-direct-banks/LAW.md) |
+| TB2161A | Four Lipschitz paths with paid control updates. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2161-tracked-banks/LAW.md) |
+| TB2161B | Required signed mean exceeds .78. | PROVED | DERIVED | [Proof](../03-research/phase-2161-tracked-banks/LAW.md) |
+| TB2161C | Residual baseline stays within .00356 on success. | PROVED | DERIVED | [Proof](../03-research/phase-2161-tracked-banks/LAW.md) |
+| TB2161D | Mean angle two pi per compiled turn. | PROVED | DERIVED | [Proof](../03-research/phase-2161-tracked-banks/LAW.md) |
+| TB2161E | Paid unconditional comparison. | PROVED | DERIVED | [Proof](../03-research/phase-2161-tracked-banks/LAW.md) |
+| TB2161F | 77688 electrons at most in selected schedule. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2161-tracked-banks/LAW.md) |
+| TB2161G | At least 4.0866 percent at 20 mrad and n=34. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2161-tracked-banks/LAW.md) |
+| TB2161H | Pilot-only midpoint error at least LT/2 in worst case. | NO-GO | DERIVED | [Proof](../03-research/phase-2161-tracked-banks/LAW.md) |

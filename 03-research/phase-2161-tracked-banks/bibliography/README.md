@@ -1,0 +1,2 @@
+# Prior screen
+2026-12-31 GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md. Gate drift, tracking phase, drift calibration and robust phase estimation title screen returned “Heisenberg-limited calibration of entangling gates with robust phase estimation” and “Tracking phase entanglement during propagation of downconverted photons”. No external result imported. Title coverage only. Full texts, adaptive control priority and other years remain open.

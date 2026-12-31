@@ -306,3 +306,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2159](../03-research/phase-2159-paid-gain/LAW.md) Charging 768 pilots against 40000 uses retains over seven percent savings under two-bank drift and bounded command mismatch. Priority open.
 
 [2160](../03-research/phase-2160-direct-banks/LAW.md) Direct multi-length calibration resolves the earlier alias and retains over two percent savings under stronger storage assumptions. Priority open.
+
+[2161](../03-research/phase-2161-tracked-banks/LAW.md) Six refreshed groups preserve over four percent paid savings for Lipschitz gain drift under the specified timing and storage assumptions. Priority open.

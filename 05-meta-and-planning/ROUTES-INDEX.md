@@ -65530,3 +65530,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Fixed pilot schedule.
 - **Reopens if** Interleaved controls.
 - **Where** [Proof](../03-research/phase-2160-direct-banks/LAW.md)
+
+### 2161-1 — Path
+- **Target** Path?
+- **Idea** Bound exogenous variation. Keep slot faults.
+- **Outcome** CONDITIONAL. Four Lipschitz paths with paid control updates.
+- **Why it stops** Linear trim.
+- **Reopens if** Nonlinear response.
+- **Where** [Proof](../03-research/phase-2161-tracked-banks/LAW.md)
+
+### 2161-2 — Sign
+- **Target** Moving sign?
+- **Idea** Use overlapping intervals. Bound phase excursions.
+- **Outcome** PROVED. Required signed mean exceeds .78.
+- **Why it stops** Contrast floor.
+- **Reopens if** Different contrast.
+- **Where** [Proof](../03-research/phase-2161-tracked-banks/LAW.md)
+
+### 2161-3 — Tracking
+- **Target** Tracking?
+- **Idea** Refresh six times. Induct radii.
+- **Outcome** PROVED. Residual baseline stays within .00356 on success.
+- **Why it stops** Rate envelope.
+- **Reopens if** Faster drift.
+- **Where** [Proof](../03-research/phase-2161-tracked-banks/LAW.md)
+
+### 2161-4 — Slot
+- **Target** Slot price?
+- **Idea** Freeze each word. Average active lengths.
+- **Outcome** PROVED. Mean angle two pi per compiled turn.
+- **Why it stops** Ideal idles.
+- **Reopens if** Idle bias.
+- **Where** [Proof](../03-research/phase-2161-tracked-banks/LAW.md)
+
+### 2161-5 — Risk
+- **Target** Risk?
+- **Idea** Condition on pilots. Charge failures.
+- **Outcome** PROVED. Paid unconditional comparison.
+- **Why it stops** Exogenous paths.
+- **Reopens if** Data feedback.
+- **Where** [Proof](../03-research/phase-2161-tracked-banks/LAW.md)
+
+### 2161-6 — Schedule
+- **Target** Schedule?
+- **Idea** Count all switches. Price electrons.
+- **Outcome** CONDITIONAL. 77688 electrons at most in selected schedule.
+- **Why it stops** No device test.
+- **Reopens if** Timing evidence.
+- **Where** [Proof](../03-research/phase-2161-tracked-banks/LAW.md)
+
+### 2161-7 — Margin
+- **Target** Margin?
+- **Idea** Use rational checks. Floor savings.
+- **Outcome** NUMERICAL. At least 4.0866 percent at 20 mrad and n=34.
+- **Why it stops** Specified comparator.
+- **Reopens if** New hardware.
+- **Where** [Proof](../03-research/phase-2161-tracked-banks/LAW.md)
+
+### 2161-8 — Blindness
+- **Target** Blind interval?
+- **Idea** Construct opposite tents. Compare transcripts.
+- **Outcome** NO-GO. Pilot-only midpoint error at least LT/2 in worst case.
+- **Why it stops** Pilot only.
+- **Reopens if** Use signal outcomes.
+- **Where** [Proof](../03-research/phase-2161-tracked-banks/LAW.md)

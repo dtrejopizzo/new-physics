@@ -4434,3 +4434,5 @@ c2baffbafe8fb73632ab652991819681965985cca8b6d272637f0399c6115dae  03-research/ph
 1b517c0049811f7526821ace76d464bc0d8ca1879716738449325c2d3620929e  03-research/phase-2159-paid-gain/experiments/control.txt
 d47400cda81a2e391947e80ce00ec2b453dc50c9836fdb032752049528906b14  03-research/phase-2160-direct-banks/checks/control.py
 e7d53dc5ac62c8c9d635196b530f7a35e8bd9d3b2148adc58ceea43e8c8babe3  03-research/phase-2160-direct-banks/experiments/control.txt
+6f492818620a709408fc6394424b1fecf79f30030af851802e1bdaf6f8f02cb8  03-research/phase-2161-tracked-banks/checks/control.py
+25d637447593a53646eadfa1e602d90915e6faff1e48de3ab3abfd383df3a072  03-research/phase-2161-tracked-banks/experiments/control.txt
