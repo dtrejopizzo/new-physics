@@ -9456,3 +9456,26 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | LB2056F | The matched converse extends to group costs summing to at most one. | PROVED | DERIVED | [Proof](../03-research/phase-2056-local-bases/LAW.md) |
 | LB2056G | Two shared arms can have group cost sum two. | NO-GO | DERIVED | [Proof](../03-research/phase-2056-local-bases/LAW.md) |
 | LB2056H | Coherent to local ratio lies between 1.346039 and 1.346639. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2056-local-bases/LAW.md) |
+| ST2057A | One complex cancellation and total mass suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2057-shared-triples/LAW.md) |
+| ST2057B | Three illuminated rows suffice at arbitrary clocks. | PROVED | DERIVED | [Proof](../03-research/phase-2057-shared-triples/LAW.md) |
+| ST2057C | Collinear networks obey the matched converse. | PROVED | DERIVED | [Proof](../03-research/phase-2057-shared-triples/LAW.md) |
+| ST2057D | Some delay gives a nonzero axial component. | PROVED | DERIVED | [Proof](../03-research/phase-2057-shared-triples/LAW.md) |
+| ST2057E | Two shared delays admit exact three-illuminated-port randomization. Two can fail even with variable splitting at fixed clock and delays. | NO-GO | DERIVED | [Proof](../03-research/phase-2057-shared-triples/LAW.md) |
+| ST2057F | At most 1+D(D−1) illuminated rows suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2057-shared-triples/LAW.md) |
+| ST2057G | All 64 cells agree. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2057-shared-triples/LAW.md) |
+| SD2058A | Eight real cell reports suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2058-score-disks/LAW.md) |
+| SD2058B | The planar minimax equals support. | PROVED | DERIVED | [Proof](../03-research/phase-2058-score-disks/LAW.md) |
+| SD2058C | Only a signal triple can obstruct the pair threshold. | PROVED | DERIVED | [Proof](../03-research/phase-2058-score-disks/LAW.md) |
+| SD2058D | Each deletion saves at least rho times the background residual. | PROVED | DERIVED | [Proof](../03-research/phase-2058-score-disks/LAW.md) |
+| SD2058E | A 120 degree pair bounds the gain after deletion cost. | PROVED | DERIVED | [Proof](../03-research/phase-2058-score-disks/LAW.md) |
+| SD2058F | Abstract pairwise feasibility fails to imply joint feasibility. | NO-GO | DERIVED | [Proof](../03-research/phase-2058-score-disks/LAW.md) |
+| SD2058G | Some distinct-clock triples lose strictly to a pair. | PROVED | DERIVED | [Proof](../03-research/phase-2058-score-disks/LAW.md) |
+| SD2058H | Three exact positive deletion costs. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2058-score-disks/LAW.md) |
+| TC2059A | At every clean path phase a retuned staggered pair beats every balanced equatorial trine by over five percent in Fisher information. | NO-GO | DERIVED | [Proof](../03-research/phase-2059-trine-cost/LAW.md) |
+| TC2059B | The pair attains the stated information floors. | PROVED | DERIVED | [Proof](../03-research/phase-2059-trine-cost/LAW.md) |
+| TC2059C | The derivative quadratic has nonnegative entries. | PROVED | DERIVED | [Proof](../03-research/phase-2059-trine-cost/LAW.md) |
+| TC2059D | The common denominator offset is at least .03672. | PROVED | DERIVED | [Proof](../03-research/phase-2059-trine-cost/LAW.md) |
+| TC2059E | Two branch types preserve value and tangent in expectation. | PROVED | DERIVED | [Proof](../03-research/phase-2059-trine-cost/LAW.md) |
+| TC2059F | Branch bounds remain safe without auxiliary positivity. | PROVED | DERIVED | [Proof](../03-research/phase-2059-trine-cost/LAW.md) |
+| TC2059G | 579 intervals cover the symmetry sector. | PROVED | DERIVED | [Proof](../03-research/phase-2059-trine-cost/LAW.md) |
+| TC2059H | Trine upper billionths 1161982 and 1338806. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2059-trine-cost/LAW.md) |

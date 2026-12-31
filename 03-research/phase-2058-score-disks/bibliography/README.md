@@ -1,0 +1,2 @@
+# GS screen
+Read before the law. On 2026-12-31 searched gs://arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md for geometric.*state discrimination, minimum enclosing (circle|ball), Fisher information.*POVM. First three snippet leads concerned uniform ensembles, distributed processing and restricted operations. No full source consulted or external theorem imported. This does not audit priority in convex geometry, qubit discrimination or Fisher design.

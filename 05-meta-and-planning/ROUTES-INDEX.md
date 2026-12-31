@@ -58946,3 +58946,187 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Fixed split only.
 - **Reopens if** Other packets.
 - **Where** [Proof](../03-research/phase-2056-local-bases/LAW.md)
+
+### 2057-1 — Rows
+- **Target** Feasible rows?
+- **Idea** Absorb splitter weights. Complete normalized columns.
+- **Outcome** PROVED. One complex cancellation and total mass suffice.
+- **Why it stops** Two delays.
+- **Reopens if** More delays.
+- **Where** [Proof](../03-research/phase-2057-shared-triples/LAW.md)
+
+### 2057-2 — Mixture
+- **Target** Sparse law?
+- **Idea** Eliminate dependent masses. Mix entire count laws.
+- **Outcome** PROVED. Three illuminated rows suffice at arbitrary clocks.
+- **Why it stops** Retuning allowed.
+- **Reopens if** Fixed splitter.
+- **Where** [Proof](../03-research/phase-2057-shared-triples/LAW.md)
+
+### 2057-3 — Risk
+- **Target** Risk?
+- **Idea** Reveal the leaf. Apply the two-port envelope.
+- **Outcome** PROVED. Collinear networks obey the matched converse.
+- **Why it stops** Clean path.
+- **Reopens if** Noncollinear triples.
+- **Where** [Proof](../03-research/phase-2057-shared-triples/LAW.md)
+
+### 2057-4 — Kernel
+- **Target** Physical test?
+- **Idea** Use analytic decay. Compute the intensity kernel.
+- **Outcome** PROVED. Some delay gives a nonzero axial component.
+- **Why it stops** Common clock.
+- **Reopens if** Other packet.
+- **Where** [Proof](../03-research/phase-2057-shared-triples/LAW.md)
+
+### 2057-5 — Trine
+- **Target** Can two always simulate?
+- **Idea** Project a trine witness. Bound the chord distance.
+- **Outcome** NO-GO. Two shared delays admit exact three-illuminated-port randomization. Two can fail even with variable splitting at fixed clock and delays.
+- **Why it stops** Common clock and delay set.
+- **Reopens if** Variable clocks.
+- **Where** [Proof](../03-research/phase-2057-shared-triples/LAW.md)
+
+### 2057-6 — Support
+- **Target** Higher support?
+- **Idea** Count complex constraints. Eliminate masses.
+- **Outcome** PROVED. At most 1+D(D−1) illuminated rows suffice.
+- **Why it stops** Finite support.
+- **Reopens if** Continuous delays.
+- **Where** [Proof](../03-research/phase-2057-shared-triples/LAW.md)
+
+### 2057-7 — Replay
+- **Target** Exact control?
+- **Idea** Mix reflected triples. Enumerate cells.
+- **Outcome** NUMERICAL. All 64 cells agree.
+- **Why it stops** Synthetic amplitudes.
+- **Reopens if** Different signal rank.
+- **Where** [Proof](../03-research/phase-2057-shared-triples/LAW.md)
+
+### 2058-1 — Report
+- **Target** Report scope?
+- **Idea** Complete the square. Bound the score.
+- **Outcome** PROVED. Eight real cell reports suffice.
+- **Why it stops** Fixed path.
+- **Reopens if** Unknown nuisance tangent.
+- **Where** [Proof](../03-research/phase-2058-score-disks/LAW.md)
+
+### 2058-2 — Support
+- **Target** Optical support?
+- **Idea** Shift transverse Pauli components. Recover rank-one rows.
+- **Outcome** PROVED. The planar minimax equals support.
+- **Why it stops** Two delays.
+- **Reopens if** Larger support.
+- **Where** [Proof](../03-research/phase-2058-score-disks/LAW.md)
+
+### 2058-3 — Test
+- **Target** Ordering test?
+- **Idea** Intersect four disks. Eliminate redundant constraints.
+- **Outcome** PROVED. Only a signal triple can obstruct the pair threshold.
+- **Why it stops** Report optimization remains.
+- **Reopens if** Uniform certificate.
+- **Where** [Proof](../03-research/phase-2058-score-disks/LAW.md)
+
+### 2058-4 — Deletion
+- **Target** Deletion penalty?
+- **Idea** Average an idle bit. Bound its lost variance.
+- **Outcome** PROVED. Each deletion saves at least rho times the background residual.
+- **Why it stops** Constant background.
+- **Reopens if** Varying background.
+- **Where** [Proof](../03-research/phase-2058-score-disks/LAW.md)
+
+### 2058-5 — Angle
+- **Target** Strict gain?
+- **Idea** Use active gradient angles. Compare shrinking radii.
+- **Outcome** PROVED. A 120 degree pair bounds the gain after deletion cost.
+- **Why it stops** Optimal report needed.
+- **Reopens if** Uniform bound.
+- **Where** [Proof](../03-research/phase-2058-score-disks/LAW.md)
+
+### 2058-6 — Obstruction
+- **Target** Pairwise sufficiency?
+- **Idea** Test three transverse forms. Compare squared heights.
+- **Outcome** NO-GO. Abstract pairwise feasibility fails to imply joint feasibility.
+- **Why it stops** Abstract forms.
+- **Reopens if** Physical reports.
+- **Where** [Proof](../03-research/phase-2058-score-disks/LAW.md)
+
+### 2058-7 — Physical
+- **Target** Do triples always improve?
+- **Idea** Align clocks near midpoint. Compare staggered ports.
+- **Outcome** PROVED. Some distinct-clock triples lose strictly to a pair.
+- **Why it stops** Fixed rows.
+- **Reopens if** Reoptimize.
+- **Where** [Proof](../03-research/phase-2058-score-disks/LAW.md)
+
+### 2058-8 — Replay
+- **Target** Control?
+- **Idea** Check disk geometry. Verify conditional variances.
+- **Outcome** NUMERICAL. Three exact positive deletion costs.
+- **Why it stops** Synthetic tangent.
+- **Reopens if** Physical enclosure.
+- **Where** [Proof](../03-research/phase-2058-score-disks/LAW.md)
+
+### 2059-1 — Trine
+- **Target** Can the trine win?
+- **Idea** Optimize over all its clocks. Compare a feasible pair.
+- **Outcome** NO-GO. At every clean path phase a retuned staggered pair beats every balanced equatorial trine by over five percent in Fisher information.
+- **Why it stops** Pointwise clean path.
+- **Reopens if** Unequal masses.
+- **Where** [Proof](../03-research/phase-2059-trine-cost/LAW.md)
+
+### 2059-2 — Pair
+- **Target** Comparator?
+- **Idea** Align the slope. Choose the lower excess.
+- **Outcome** PROVED. The pair attains the stated information floors.
+- **Why it stops** Oracle design.
+- **Reopens if** Learning cost.
+- **Where** [Proof](../03-research/phase-2059-trine-cost/LAW.md)
+
+### 2059-3 — Signs
+- **Target** Derivative signs?
+- **Idea** Condition on remaining bits. Apply reciprocal convexity.
+- **Outcome** PROVED. The derivative quadratic has nonnegative entries.
+- **Why it stops** Stationary b.
+- **Reopens if** Varying b.
+- **Where** [Proof](../03-research/phase-2059-trine-cost/LAW.md)
+
+### 2059-4 — Clock
+- **Target** Clock cost?
+- **Idea** Interpolate endpoints. Bound norm differences.
+- **Outcome** PROVED. The common denominator offset is at least .03672.
+- **Why it stops** Trine.
+- **Reopens if** Axial rows.
+- **Where** [Proof](../03-research/phase-2059-trine-cost/LAW.md)
+
+### 2059-5 — Variance
+- **Target** Endpoint replacement?
+- **Idea** Randomize each endpoint. Correct its diagonal variance.
+- **Outcome** PROVED. Two branch types preserve value and tangent in expectation.
+- **Why it stops** Auxiliary branches.
+- **Reopens if** Other gates.
+- **Where** [Proof](../03-research/phase-2059-trine-cost/LAW.md)
+
+### 2059-6 — Lower
+- **Target** Negative branches?
+- **Idea** Lower both values to zero when needed. Use convexity.
+- **Outcome** PROVED. Branch bounds remain safe without auxiliary positivity.
+- **Why it stops** Conservative.
+- **Reopens if** Tighter bounds.
+- **Where** [Proof](../03-research/phase-2059-trine-cost/LAW.md)
+
+### 2059-7 — Orientation
+- **Target** All orientations?
+- **Idea** Use tangent half-angle coordinates. Bound slopes.
+- **Outcome** PROVED. 579 intervals cover the symmetry sector.
+- **Why it stops** Equatorial.
+- **Reopens if** Nonplanar.
+- **Where** [Proof](../03-research/phase-2059-trine-cost/LAW.md)
+
+### 2059-8 — Replay
+- **Target** Arithmetic?
+- **Idea** Enclose path derivatives. Enumerate eight cells.
+- **Outcome** NUMERICAL. Trine upper billionths 1161982 and 1338806.
+- **Why it stops** Model only.
+- **Reopens if** Different parameters.
+- **Where** [Proof](../03-research/phase-2059-trine-cost/LAW.md)

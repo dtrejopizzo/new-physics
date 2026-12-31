@@ -98,3 +98,9 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2055](../03-research/phase-2055-clock-compression/LAW.md) Matched risk separation survives arbitrary synchronized direct outputs and asynchronous background-preserving transmissions summing to at most two. Priority open.
 
 [2056](../03-research/phase-2056-local-bases/LAW.md) Two local bases lose Fisher information on a symmetric continuum split. A synchronized redesign recovers the coherent value. Priority open.
+
+[2057](../03-research/phase-2057-shared-triples/LAW.md) Two shared delays admit exact three-illuminated-port randomization. Two can fail even with variable splitting at fixed clock and delays. Priority open.
+
+[2058](../03-research/phase-2058-score-disks/LAW.md) Disk intersection gives an exact Fisher test. A three-label gain must exceed an idle-bit penalty in the geometric comparison. Priority open.
+
+[2059](../03-research/phase-2059-trine-cost/LAW.md) At every clean path phase a retuned staggered pair beats every balanced equatorial trine by over five percent in Fisher information. Priority open.

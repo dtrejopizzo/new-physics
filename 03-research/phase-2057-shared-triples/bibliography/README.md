@@ -1,0 +1,2 @@
+# Source screen
+Read before the proof. On 2026-12-31 searched GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md for extremal.*POVM, projective simul and simulation of quantum measurements. First matches included rank-one qubit randomness certification and contextuality, with no delay-dependent count simulation apparent in those abstracts. No external theorem used or full source reviewed. Narrow coverage, priority open.

@@ -17,6 +17,9 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2059-trine-cost/checks/control.py": ("188bc0e2360a8202e1480044a18a523c1e343f4e85f87d08acf8028d16f1cbb2", "03-research/phase-2059-trine-cost/experiments/control.txt"),
+    "03-research/phase-2058-score-disks/checks/control.py": ("969e0b65e6814c9a596d73ab24d3e37907456550ff1351ea3c7b0907eaaf2cd7", "03-research/phase-2058-score-disks/experiments/control.txt"),
+    "03-research/phase-2057-shared-triples/checks/control.py": ("4b3e5f300a66c27b092a9efd1806eaf409ad9b174062aa7ebe3ab895b1509376", "03-research/phase-2057-shared-triples/experiments/control.txt"),
     "03-research/phase-2056-local-bases/checks/control.py": ("bb6fa4307e9b91b85546f4140c4ac4afbef00d3bf661a0742089f82789d4b8ad", "03-research/phase-2056-local-bases/experiments/control.txt"),
     "03-research/phase-2055-clock-compression/checks/control.py": ("2428d6d79d103b600355f4baa816049bc01b1ee7dcbb9e4e3eecb77177dc18e4", "03-research/phase-2055-clock-compression/experiments/control.txt"),
     "03-research/phase-2054-port-extension/checks/control.py": ("dd0971d8fe15683530be492c8ec57429c7a87a56d9f959e52cc66537fa7cbe9d", "03-research/phase-2054-port-extension/experiments/control.txt"),
