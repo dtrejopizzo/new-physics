@@ -10447,3 +10447,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | LA2181F | At least 1165 known-occupied trials needed if that is the only supplement at 20000 pairs. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2181-lossy-audit/LAW.md) |
 | LA2181G | Power above .95 with original signal survival. | PROVED | DERIVED | [Proof](../03-research/phase-2181-lossy-audit/LAW.md) |
 | LA2181H | 100000 pairs suffice for standalone certification. | PROVED | DERIVED | [Proof](../03-research/phase-2181-lossy-audit/LAW.md) |
+| JA2182A | Joint decision and unconditional risk target. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2182-joint-audit/LAW.md) |
+| JA2182B | One record supports both tasks. | PROVED | DERIVED | [Proof](../03-research/phase-2182-joint-audit/LAW.md) |
+| JA2182C | Calibrated angle bound. | PROVED | DERIVED | [Proof](../03-research/phase-2182-joint-audit/LAW.md) |
+| JA2182D | Joint risk envelope. | PROVED | DERIVED | [Proof](../03-research/phase-2182-joint-audit/LAW.md) |
+| JA2182E | Above 3.30 percent separation at 94500 pairs. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2182-joint-audit/LAW.md) |
+| JA2182F | Size .05 and power at least .950629. | PROVED | DERIVED | [Proof](../03-research/phase-2182-joint-audit/LAW.md) |
+| JA2182G | Selected endpoint ceiling 3.264115 and at least 89001 pairs for a double-click audit. | PROVED | DERIVED | [Proof](../03-research/phase-2182-joint-audit/LAW.md) |
+| JA2182H | Exact joint budget open between 25860 and 94500 pairs. | OPEN | DERIVED | [Proof](../03-research/phase-2182-joint-audit/LAW.md) |

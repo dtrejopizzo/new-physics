@@ -1,0 +1,8 @@
+scaled floor millionths 3333497
+686 3223332 75 0
+700 3102963 75 0
+audit 17000 13087 945993 1
+audit 17400 13394 950044 43367
+audit 17600 13548 951967 604494
+power floor 950629 conditional ceiling 3264115
+restricted power ceiling 949102

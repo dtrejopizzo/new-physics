@@ -348,3 +348,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2180](../03-research/phase-2180-source-audit/LAW.md) Double clicks calibrate a reconstruction gap at singlet mass .7645 but cannot alone certify that premise at size .05 and power .95. Priority open.
 
 [2181](../03-research/phase-2181-lossy-audit/LAW.md) Even collective post-collision readout cannot certify h above .686 uniformly at 20000 pairs. The model requires at least 25860 pairs and 100000 suffice for an audit alone. Priority open.
+
+[2182](../03-research/phase-2182-joint-audit/LAW.md) A shared 94500-pair record certifies source quality at size .05 and power above .95 with scaled risk at most 3.223332 against adaptive floor 3.333497. Priority open.

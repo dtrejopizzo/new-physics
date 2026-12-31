@@ -66874,3 +66874,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Audit only.
 - **Reopens if** Joint reconstruction.
 - **Where** [Proof](../03-research/phase-2181-lossy-audit/LAW.md)
+
+### 2182-1 — Scope
+- **Target** Scope?
+- **Idea** Match budgets. Separate declaration and estimation.
+- **Outcome** CONDITIONAL. Joint decision and unconditional risk target.
+- **Why it stops** Stable tensor.
+- **Reopens if** Source drift.
+- **Where** [Proof](../03-research/phase-2182-joint-audit/LAW.md)
+
+### 2182-2 — Acquisition
+- **Target** Acquisition?
+- **Idea** Reserve 1800 pairs for click calibration. Include their double clicks in the audit.
+- **Outcome** PROVED. One record supports both tasks.
+- **Why it stops** Trusted acquisition.
+- **Reopens if** Loss of assignment.
+- **Where** [Proof](../03-research/phase-2182-joint-audit/LAW.md)
+
+### 2182-3 — Angle
+- **Target** Angle?
+- **Idea** Scale exchange readings by independent click frequency. Price the product variance.
+- **Outcome** PROVED. Calibrated angle bound.
+- **Why it stops** Common rotation.
+- **Reopens if** Different collisions.
+- **Where** [Proof](../03-research/phase-2182-joint-audit/LAW.md)
+
+### 2182-4 — Dependence
+- **Target** Dependence?
+- **Idea** Cross fit the remaining halves. Keep the nested covariance.
+- **Outcome** PROVED. Joint risk envelope.
+- **Why it stops** Pair independence.
+- **Reopens if** Correlated sampling.
+- **Where** [Proof](../03-research/phase-2182-joint-audit/LAW.md)
+
+### 2182-5 — Budget
+- **Target** Resource match?
+- **Idea** Change the prior radius. Recompute both sides.
+- **Outcome** NUMERICAL. Above 3.30 percent separation at 94500 pairs.
+- **Why it stops** Specified menu.
+- **Reopens if** Different controls.
+- **Where** [Proof](../03-research/phase-2182-joint-audit/LAW.md)
+
+### 2182-6 — Audit
+- **Target** Audit?
+- **Idea** Select tiers by availability. Sum power increments.
+- **Outcome** PROVED. Size .05 and power at least .950629.
+- **Why it stops** Endpoint power.
+- **Reopens if** Other hypotheses.
+- **Where** [Proof](../03-research/phase-2182-joint-audit/LAW.md)
+
+### 2182-7 — Selection
+- **Target** Selection?
+- **Idea** Divide by guaranteed power. Truncate a competing audit.
+- **Outcome** PROVED. Selected endpoint ceiling 3.264115 and at least 89001 pairs for a double-click audit.
+- **Why it stops** Restricted audit.
+- **Reopens if** Use other readings.
+- **Where** [Proof](../03-research/phase-2182-joint-audit/LAW.md)
+
+### 2182-8 — Minimum
+- **Target** Minimum?
+- **Idea** Combine the collective converse and construction. Identify the untested range.
+- **Outcome** OPEN. Exact joint budget open between 25860 and 94500 pairs.
+- **Why it stops** Different experiments.
+- **Reopens if** Joint full-record test.
+- **Where** [Proof](../03-research/phase-2182-joint-audit/LAW.md)
