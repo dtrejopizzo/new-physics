@@ -1,0 +1,10 @@
+19/20 0 0 lower and stressed upper millionths 8413695 8338057 ideal and stressed savings ppm 74723 8989
+19/20 1/5 0 lower and stressed upper millionths 8259270 8485636 ideal and stressed savings ppm 40584 -27408
+19/20 1/5 3/100 lower and stressed upper millionths 8205056 8485636 ideal and stressed savings ppm 34245 -34196
+49/50 0 0 lower and stressed upper millionths 8413695 7234549 ideal and stressed savings ppm 195491 140146
+49/50 1/5 0 lower and stressed upper millionths 8259270 7371434 ideal and stressed savings ppm 164785 107495
+49/50 1/5 3/100 lower and stressed upper millionths 8205056 7371434 ideal and stressed savings ppm 159266 101598
+1 0 0 lower and stressed upper millionths 8413695 6583269 ideal and stressed savings ppm 266940 217553
+1 1/5 0 lower and stressed upper millionths 8259270 6713800 ideal and stressed savings ppm 238268 187119
+1 1/5 3/100 lower and stressed upper millionths 8205056 6713800 ideal and stressed savings ppm 233235 181748
+pair stages 22 unitaries 11482 total 229640000 uniform gate eps 1/114820000

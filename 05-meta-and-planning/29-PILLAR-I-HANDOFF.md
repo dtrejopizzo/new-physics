@@ -292,3 +292,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2152](../03-research/phase-2152-sphere-transfer/LAW.md) At 99600 shots the third port strictly improves weak-ball minimax risk even against quantum memory, by at least 24 and 97 ppm under record stress. Priority open.
 
 [2153](../03-research/phase-2153-phase-flag/LAW.md) A changed phase-flag channel certifies over 15 percent stressed risk savings at .98 capture with 40000 signals, conditional on ideal dephasing for the reference. Priority open.
+
+[2154](../03-research/phase-2154-shared-offset/LAW.md) Shared phase offsets up to .2 radians allow over ten percent finite savings at .98 capture under conditional variation and terminal charge checks. Priority open.

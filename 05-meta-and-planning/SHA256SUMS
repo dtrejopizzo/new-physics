@@ -4420,3 +4420,5 @@ c0f658ee262ca830c28c7868a970e15cd0467e6fb574ba884b4f72390b4a932c  03-research/ph
 2d481817d57573dc97e5e9dece50960700c17d3a8b02bfb8f88617b1ca68291b  03-research/phase-2152-sphere-transfer/experiments/control.txt
 46046c0f73fad8b90807b1b6adcf9a25daa9f16a4a57d718d90f2595ed5f03d4  03-research/phase-2153-phase-flag/checks/control.py
 041281858111a2382bd421b550482960f928d2655340436d053050103572a03f  03-research/phase-2153-phase-flag/experiments/control.txt
+ba93fa08f399297802586e6cfe4f6881767506f4f43b3924c903cbf2ee9eb0f2  03-research/phase-2154-shared-offset/checks/control.py
+7b90f9259e44f7e97ccfdcc67729e4bd182b218b22090b8d38cd696571b21439  03-research/phase-2154-shared-offset/experiments/control.txt

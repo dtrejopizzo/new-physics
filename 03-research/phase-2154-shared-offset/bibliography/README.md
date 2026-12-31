@@ -1,0 +1,2 @@
+# Search
+2026-12-31 GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md title scan for randomized compiling, coherent errors, dephasing estimation and two-copy tomography. Leads include Suppression of coherent errors during entangling operations in NV centers in diamond and Robust Control of High-dimensional Quantum Systems against Coherent and Incoherent Errors. No external result imported. Priority and patents open.

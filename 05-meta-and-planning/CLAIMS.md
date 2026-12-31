@@ -10223,3 +10223,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | PF2153F | At .98 stressed savings exceed 15 percent. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2153-phase-flag/LAW.md) |
 | PF2153G | Classical sign noise reproduces the input. | PROVED | DERIVED | [Proof](../03-research/phase-2153-phase-flag/LAW.md) |
 | PF2153H | Feasibility open. | OPEN | DERIVED | [Proof](../03-research/phase-2153-phase-flag/LAW.md) |
+| SO2154A | Fixed offset with ideal comparator access after the channel. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2154-shared-offset/LAW.md) |
+| SO2154B | Uniform lower risk at each tested offset. | PROVED | DERIVED | [Proof](../03-research/phase-2154-shared-offset/LAW.md) |
+| SO2154C | Phase bias is quadratic. | PROVED | DERIVED | [Proof](../03-research/phase-2154-shared-offset/LAW.md) |
+| SO2154D | No nondestructive herald required. | PROVED | DERIVED | [Proof](../03-research/phase-2154-shared-offset/LAW.md) |
+| SO2154E | Uniform bound with conditional variation. | PROVED | DERIVED | [Proof](../03-research/phase-2154-shared-offset/LAW.md) |
+| SO2154F | At most 11482 operations per pair. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2154-shared-offset/LAW.md) |
+| SO2154G | At .98 more than ten percent survives even for fixed nearby occupations. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2154-shared-offset/LAW.md) |
+| SO2154H | Hardware gate open. | OPEN | DERIVED | [Proof](../03-research/phase-2154-shared-offset/LAW.md) |

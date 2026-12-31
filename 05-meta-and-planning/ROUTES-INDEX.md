@@ -65082,3 +65082,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Conditional architecture.
 - **Reopens if** Shared noise model.
 - **Where** [Proof](../03-research/phase-2153-phase-flag/LAW.md)
+
+### 2154-1 — Model
+- **Target** Which fault?
+- **Idea** Apply the same phase offset. Permit reference memory.
+- **Outcome** CONDITIONAL. Fixed offset with ideal comparator access after the channel.
+- **Why it stops** No coherent bypass.
+- **Reopens if** Changed channel.
+- **Where** [Proof](../03-research/phase-2154-shared-offset/LAW.md)
+
+### 2154-2 — Leakage
+- **Target** Leakage?
+- **Idea** Bound residual coherence. Sum quantum information.
+- **Outcome** PROVED. Uniform lower risk at each tested offset.
+- **Why it stops** Stationary bath.
+- **Reopens if** Drifting flag.
+- **Where** [Proof](../03-research/phase-2154-shared-offset/LAW.md)
+
+### 2154-3 — Contrast
+- **Target** Linear sensitivity?
+- **Idea** Randomize signed axes. Center the contrast interval.
+- **Outcome** PROVED. Phase bias is quadratic.
+- **Why it stops** Known capture.
+- **Reopens if** Capture drift.
+- **Where** [Proof](../03-research/phase-2154-shared-offset/LAW.md)
+
+### 2154-4 — Terminal
+- **Target** Heralds?
+- **Idea** Read final occupations. Count missing pairs.
+- **Outcome** PROVED. No nondestructive herald required.
+- **Why it stops** Charge-preserving gates.
+- **Reopens if** Other readout.
+- **Where** [Proof](../03-research/phase-2154-shared-offset/LAW.md)
+
+### 2154-5 — Faults
+- **Target** Faults?
+- **Idea** Use martingale variance. Add conditional drift.
+- **Outcome** PROVED. Uniform bound with conditional variation.
+- **Why it stops** Specified tolerance.
+- **Reopens if** Correlated apparatus.
+- **Where** [Proof](../03-research/phase-2154-shared-offset/LAW.md)
+
+### 2154-6 — Cost
+- **Target** Cost?
+- **Idea** Eliminate isometry columns. Route density phases.
+- **Outcome** CONDITIONAL. At most 11482 operations per pair.
+- **Why it stops** Generic compilation.
+- **Reopens if** Specialized circuit.
+- **Where** [Proof](../03-research/phase-2154-shared-offset/LAW.md)
+
+### 2154-7 — Numbers
+- **Target** Margin?
+- **Idea** Check rational bounds. Round upward.
+- **Outcome** NUMERICAL. At .98 more than ten percent survives even for fixed nearby occupations.
+- **Why it stops** Design tolerance.
+- **Reopens if** Other efficiency.
+- **Where** [Proof](../03-research/phase-2154-shared-offset/LAW.md)
+
+### 2154-8 — Gate
+- **Target** Next?
+- **Idea** Simplify the pair measurement. Price timing.
+- **Outcome** OPEN. Hardware gate open.
+- **Why it stops** No device calibration.
+- **Reopens if** Specialized readout.
+- **Where** [Proof](../03-research/phase-2154-shared-offset/LAW.md)
