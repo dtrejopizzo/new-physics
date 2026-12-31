@@ -64858,3 +64858,51 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Weak bound only.
 - **Reopens if** Larger ball protocol.
 - **Where** [Proof](../03-research/phase-2149-weak-ceiling/LAW.md)
+
+### 2150-1 — Model
+- **Target** What comparison?
+- **Idea** Match copy counts. Keep the larger ball.
+- **Outcome** CONDITIONAL. Adaptive individual benchmark.
+- **Why it stops** Retained interface.
+- **Reopens if** New interface.
+- **Where** [Proof](../03-research/phase-2150-adaptive-envelope/LAW.md)
+
+### 2150-2 — Envelope
+- **Target** Trace envelope?
+- **Idea** Use mean-zero slopes. Match extremal contacts.
+- **Outcome** PROVED. Sharp moment denominator gains factor 1+rJ.
+- **Why it stops** Moment relaxation.
+- **Reopens if** Further constraints.
+- **Where** [Proof](../03-research/phase-2150-adaptive-envelope/LAW.md)
+
+### 2150-3 — Barrier
+- **Target** Biased estimates?
+- **Idea** Sum conditional information. Integrate radial bias.
+- **Outcome** PROVED. Certified shell crossings exclude uniform RMS thresholds.
+- **Why it stops** Fixed radius.
+- **Reopens if** New prior.
+- **Where** [Proof](../03-research/phase-2150-adaptive-envelope/LAW.md)
+
+### 2150-4 — Faults
+- **Target** Faults?
+- **Idea** Project finite witness. Add record stress.
+- **Outcome** CONDITIONAL. Total variation costs at most four radius squares per unit.
+- **Why it stops** Whole acquisition.
+- **Reopens if** Per-gate model.
+- **Where** [Proof](../03-research/phase-2150-adaptive-envelope/LAW.md)
+
+### 2150-5 — Numbers
+- **Target** Savings?
+- **Idea** Square individual floors. Divide robust risks.
+- **Outcome** NUMERICAL. Stressed savings exceed 7.63 and 10.02 percent.
+- **Why it stops** Specified efficiencies.
+- **Reopens if** Different controls.
+- **Where** [Proof](../03-research/phase-2150-adaptive-envelope/LAW.md)
+
+### 2150-6 — Memory
+- **Target** Memory?
+- **Idea** Allow collective reference. Price storage.
+- **Outcome** OPEN. Memory-matched comparison open.
+- **Why it stops** Individual converse.
+- **Reopens if** Collective benchmark.
+- **Where** [Proof](../03-research/phase-2150-adaptive-envelope/LAW.md)

@@ -284,3 +284,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2148](../03-research/phase-2148-priced-kick/LAW.md) A 48-harmonic rotation keeps over 97 percent of the weak coefficient with a serial linear-size circuit under ideal charge controls. Priority open.
 
 [2149](../03-research/phase-2149-weak-ceiling/LAW.md) At every balanced size the weak-ball minimax gain over direct counting is below 0.834 percent. One sweep retains the asymptotic correction. Priority open.
+
+[2150](../03-research/phase-2150-adaptive-envelope/LAW.md) At 99600 shots the finite receiver certifies squared minimax savings above 10.02 percent at unit capture and 7.63 percent at .90 versus adaptive individual records. Priority open.

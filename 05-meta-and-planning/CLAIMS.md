@@ -10195,3 +10195,9 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | WC2149F | Direct gain ceilings 0.7170 and 0.8337 percent. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2149-weak-ceiling/LAW.md) |
 | WC2149G | Ten percent impossible. | NO-GO | DERIVED | [Proof](../03-research/phase-2149-weak-ceiling/LAW.md) |
 | WC2149H | Larger signals open. | OPEN | DERIVED | [Proof](../03-research/phase-2149-weak-ceiling/LAW.md) |
+| AE2150A | Adaptive individual benchmark. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2150-adaptive-envelope/LAW.md) |
+| AE2150B | Sharp moment denominator gains factor 1+rJ. | PROVED | DERIVED | [Proof](../03-research/phase-2150-adaptive-envelope/LAW.md) |
+| AE2150C | Certified shell crossings exclude uniform RMS thresholds. | PROVED | DERIVED | [Proof](../03-research/phase-2150-adaptive-envelope/LAW.md) |
+| AE2150D | Total variation costs at most four radius squares per unit. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2150-adaptive-envelope/LAW.md) |
+| AE2150E | Stressed savings exceed 7.63 and 10.02 percent. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2150-adaptive-envelope/LAW.md) |
+| AE2150F | Memory-matched comparison open. | OPEN | DERIVED | [Proof](../03-research/phase-2150-adaptive-envelope/LAW.md) |

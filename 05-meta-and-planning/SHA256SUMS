@@ -4412,3 +4412,5 @@ f56143efc4aa15efb73fe9f55628a6912c6119e4750194e3b1ae013d6cb5e5da  03-research/ph
 4606b433cb95953fb883a7b080f12b8cc68490ff9cd58d9074b7327e48c68f27  03-research/phase-2148-priced-kick/experiments/control.txt
 d4fc76be29d3fb6dec8eb91393746a6179b9592e470c5c723cdf679154b33f74  03-research/phase-2149-weak-ceiling/checks/control.py
 c0f658ee262ca830c28c7868a970e15cd0467e6fb574ba884b4f72390b4a932c  03-research/phase-2149-weak-ceiling/experiments/control.txt
+3bfe82c35b4cb5670e2005c5ef15cbaa540193e0b5d4c57abd5cd6591ed3cada  03-research/phase-2150-adaptive-envelope/checks/control.py
+148c24a3d653c36195cf9ce888e29a5b95799c123c310e9d879f00f70ca10a9d  03-research/phase-2150-adaptive-envelope/experiments/control.txt

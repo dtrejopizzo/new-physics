@@ -1,0 +1,2 @@
+337543940 14508 [4999, 19982, 39959] savings lower ppm robust and stressed 77593 76391
+384759805 13741 [4998, 19979, 39954] savings lower ppm robust and stressed 101605 100265
