@@ -132,3 +132,9 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2072](../03-research/phase-2072-thermal-contact/LAW.md) Matched continuous exchange admits a .024126 risk certificate with 22000 requests. Survival at or below .24987 excludes .0244 even with full final access. Priority open.
 
 [2073](../03-research/phase-2073-balanced-contact/LAW.md) Fair routing preserves the .024126 risk certificate at 22000 full requests under unequal lifetimes and bounded pointer-conditioned exchange. Priority open.
+
+[2074](../03-research/phase-2074-real-routing/LAW.md) A fixed real loading contraction with bounded vacuum loss retains risk below .024236 at 22000 requests without random swapping. Priority open.
+
+[2075](../03-research/phase-2075-plane-defect/LAW.md) The exact unrestricted contrast radius is the sine of the sum of principal angles capped at a right angle. Zero cross coherence changes the small-angle order. Priority open.
+
+[2076](../03-research/phase-2076-one-excess/LAW.md) One positive-band electron has a largest-angle contrast radius in real geometry. Full aperture access identifies the state exactly but unrestricted finite-copy minimax trace loss is one. Priority open.

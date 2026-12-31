@@ -17,6 +17,9 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2076-one-excess/checks/control.py": ("623edcf04ac3db024216fc8e199c867d958f95d01880f92a307899e57da373b6", "03-research/phase-2076-one-excess/experiments/control.txt"),
+    "03-research/phase-2075-plane-defect/checks/control.py": ("4ad465ac7eda61592e0967dc88e7b69d5a4cd3899c3a04591ecd48ec9b910d27", "03-research/phase-2075-plane-defect/experiments/control.txt"),
+    "03-research/phase-2074-real-routing/checks/control.py": ("9da5181ebc081c916b4506d59826833e6dca0191a9abe7d8768214a7f4b9b7fc", "03-research/phase-2074-real-routing/experiments/control.txt"),
     "03-research/phase-2073-balanced-contact/checks/control.py": ("d0d26dcfe90c2c996d31979f3d869d8feefcdd13a8f7b2a7c551365c7b08baea", "03-research/phase-2073-balanced-contact/experiments/control.txt"),
     "03-research/phase-2072-thermal-contact/checks/control.py": ("95771a1cccb86e2fa941e42c8a88419a283e8c28bbcb46e28ca2068dfcde7e37", "03-research/phase-2072-thermal-contact/experiments/control.txt"),
     "03-research/phase-2071-parity-preview/checks/control.py": ("c969db2312fb700bf2a50c3e899ee28ed39a25de2112b73e579d39c17fcbe721", "03-research/phase-2071-parity-preview/experiments/control.txt"),

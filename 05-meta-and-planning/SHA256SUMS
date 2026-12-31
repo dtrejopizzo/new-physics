@@ -4260,3 +4260,9 @@ c969db2312fb700bf2a50c3e899ee28ed39a25de2112b73e579d39c17fcbe721  03-research/ph
 27d09ee72e2c7f5f1fb552e3d1a315756325ecbd519110cee2e8d5059d3694b2  03-research/phase-2072-thermal-contact/experiments/control.txt
 d0d26dcfe90c2c996d31979f3d869d8feefcdd13a8f7b2a7c551365c7b08baea  03-research/phase-2073-balanced-contact/checks/control.py
 c0ee3ac74498f48e49580dc0cd6d046f62ec984c599eaf2dca95ddff59548b49  03-research/phase-2073-balanced-contact/experiments/control.txt
+9da5181ebc081c916b4506d59826833e6dca0191a9abe7d8768214a7f4b9b7fc  03-research/phase-2074-real-routing/checks/control.py
+7ef482e818b37af0ab0627e05cc14756a9c95e701558f400e9d97645b1ee38ec  03-research/phase-2074-real-routing/experiments/control.txt
+4ad465ac7eda61592e0967dc88e7b69d5a4cd3899c3a04591ecd48ec9b910d27  03-research/phase-2075-plane-defect/checks/control.py
+f43919a2d509040c069bda8ebc3f4742a03fd2228094ae4e499012b09caa6728  03-research/phase-2075-plane-defect/experiments/control.txt
+623edcf04ac3db024216fc8e199c867d958f95d01880f92a307899e57da373b6  03-research/phase-2076-one-excess/checks/control.py
+6ecc2a6d5a467d8cfcf7c0a45da2f18f238da1992a3a8167ff9c126800f88ec3  03-research/phase-2076-one-excess/experiments/control.txt

@@ -9591,3 +9591,27 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | BC2073F | Unequal rates .00038 and .00011 pass in chosen units. | PROVED | DERIVED | [Proof](../03-research/phase-2073-balanced-contact/LAW.md) |
 | BC2073G | Probability bound .24987 excludes target. | NO-GO | DERIVED | [Proof](../03-research/phase-2073-balanced-contact/LAW.md) |
 | BC2073H | Both examples pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2073-balanced-contact/LAW.md) |
+| RR2074A | A fixed real loading contraction with bounded vacuum loss retains risk below .024236 at 22000 requests without random swapping. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2074-real-routing/LAW.md) |
+| RR2074B | Exact maps are real packet mixers up to common phase. | PROVED | DERIVED | [Proof](../03-research/phase-2074-real-routing/LAW.md) |
+| RR2074C | Contamination below two millionths. | PROVED | DERIVED | [Proof](../03-research/phase-2074-real-routing/LAW.md) |
+| RR2074D | Four vertices cover number drift. | PROVED | DERIVED | [Proof](../03-research/phase-2074-real-routing/LAW.md) |
+| RR2074E | Risk below .024236. | PROVED | DERIVED | [Proof](../03-research/phase-2074-real-routing/LAW.md) |
+| RR2074F | Duration .65 suffices in the example. | PROVED | DERIVED | [Proof](../03-research/phase-2074-real-routing/LAW.md) |
+| RR2074G | Perfect transmission can exchange quadratures. | NO-GO | DERIVED | [Proof](../03-research/phase-2074-real-routing/LAW.md) |
+| RR2074H | Grid and trigger pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2074-real-routing/LAW.md) |
+| PD2075A | The exact unrestricted contrast radius is the sine of the sum of principal angles capped at a right angle. Zero cross coherence changes the small-angle order. | PROVED | DERIVED | [Proof](../03-research/phase-2075-plane-defect/LAW.md) |
+| PD2075B | Half trace distance to accessible one-body operators is exact. | PROVED | DERIVED | [Proof](../03-research/phase-2075-plane-defect/LAW.md) |
+| PD2075C | Positive part of cosine sum-angle gives the scale. | PROVED | DERIVED | [Proof](../03-research/phase-2075-plane-defect/LAW.md) |
+| PD2075D | A full interval remains indistinguishable. | PROVED | DERIVED | [Proof](../03-research/phase-2075-plane-defect/LAW.md) |
+| PD2075E | Radius is clipped product of tangents for nonzero overlap. | PROVED | DERIVED | [Proof](../03-research/phase-2075-plane-defect/LAW.md) |
+| PD2075F | MSE gap at most squared scale over N. | PROVED | DERIVED | [Proof](../03-research/phase-2075-plane-defect/LAW.md) |
+| PD2075G | Exact transmission cannot recover the hidden contrast in general. | NO-GO | DERIVED | [Proof](../03-research/phase-2075-plane-defect/LAW.md) |
+| PD2075H | 1089 angle pairs passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2075-plane-defect/LAW.md) |
+| OE2076A | Compressed excess density exactly characterizes the record. | PROVED | DERIVED | [Proof](../03-research/phase-2076-one-excess/LAW.md) |
+| OE2076B | The shifted operator norm gives the sharp radius. | PROVED | DERIVED | [Proof](../03-research/phase-2076-one-excess/LAW.md) |
+| OE2076C | Accessible affine recovery attains the bound. | PROVED | DERIVED | [Proof](../03-research/phase-2076-one-excess/LAW.md) |
+| OE2076D | A continuous pure fibre realizes the diameter. | PROVED | DERIVED | [Proof](../03-research/phase-2076-one-excess/LAW.md) |
+| OE2076E | Largest sine suffices in real geometry only. | PROVED | DERIVED | [Proof](../03-research/phase-2076-one-excess/LAW.md) |
+| OE2076F | Excess squared risk bounded by inverse conditioning to fourth power over samples with a contrast factor. | PROVED | DERIVED | [Proof](../03-research/phase-2076-one-excess/LAW.md) |
+| OE2076G | Exact identification coexists with minimax trace loss one at finite N. | PROVED | DERIVED | [Proof](../03-research/phase-2076-one-excess/LAW.md) |
+| OE2076H | 2145 ordered pairs passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2076-one-excess/LAW.md) |

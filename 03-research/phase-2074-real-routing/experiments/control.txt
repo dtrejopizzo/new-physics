@@ -1,0 +1,4 @@
+grid upper in 1e-9 rad^2 24102309
+contrast lower millionths 998001 trigger upper millionths 201168
+risk < .024236, cap 22000, overflow surcharge < 1e-18
+routing duration .65, loss rate .00015, leakage < .000002

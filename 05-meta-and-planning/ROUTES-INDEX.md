@@ -60026,3 +60026,195 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Model only.
 - **Reopens if** Other apparatus.
 - **Where** [Proof](../03-research/phase-2073-balanced-contact/LAW.md)
+
+### 2074-1 — Bypass
+- **Target** Bypass?
+- **Idea** Drop permutation. Bound residual mixing.
+- **Outcome** CONDITIONAL. A fixed real loading contraction with bounded vacuum loss retains risk below .024236 at 22000 requests without random swapping.
+- **Why it stops** Vacuum loss.
+- **Reopens if** Occupied leakage.
+- **Where** [Proof](../03-research/phase-2074-real-routing/LAW.md)
+
+### 2074-2 — Criterion
+- **Target** Universal preservation?
+- **Idea** Polarize the contrast. Solve the rank and phase conditions.
+- **Outcome** PROVED. Exact maps are real packet mixers up to common phase.
+- **Why it stops** All inputs.
+- **Reopens if** Approximate law.
+- **Where** [Proof](../03-research/phase-2074-real-routing/LAW.md)
+
+### 2074-3 — Leakage
+- **Target** Leakage?
+- **Idea** Transfer one-body blocks. Bound thermal imaginary error.
+- **Outcome** PROVED. Contamination below two millionths.
+- **Why it stops** Real maps.
+- **Reopens if** Unknown phases.
+- **Where** [Proof](../03-research/phase-2074-real-routing/LAW.md)
+
+### 2074-4 — Drift
+- **Target** Offset?
+- **Idea** Diagonalize the loss matrix. Center common trace.
+- **Outcome** PROVED. Four vertices cover number drift.
+- **Why it stops** Fixed loading.
+- **Reopens if** Sign drift.
+- **Where** [Proof](../03-research/phase-2074-real-routing/LAW.md)
+
+### 2074-5 — Risk
+- **Target** Risk?
+- **Idea** Update moments and cap. Enclose each branch.
+- **Outcome** PROVED. Risk below .024236.
+- **Why it stops** Same packet.
+- **Reopens if** Other states.
+- **Where** [Proof](../03-research/phase-2074-real-routing/LAW.md)
+
+### 2074-6 — Time
+- **Target** Time?
+- **Idea** Use rotation generator. Price scalar loss.
+- **Outcome** PROVED. Duration .65 suffices in the example.
+- **Why it stops** Model rates.
+- **Reopens if** Measured rates.
+- **Where** [Proof](../03-research/phase-2074-real-routing/LAW.md)
+
+### 2074-7 — Phase
+- **Target** Transmission only?
+- **Idea** Rotate one rail by a quarter cycle. Test a real ray.
+- **Outcome** NO-GO. Perfect transmission can exchange quadratures.
+- **Why it stops** Unknown differential phase.
+- **Reopens if** Compensation.
+- **Where** [Proof](../03-research/phase-2074-real-routing/LAW.md)
+
+### 2074-8 — Replay
+- **Target** Replay?
+- **Idea** Enclose vertices. Check timings.
+- **Outcome** NUMERICAL. Grid and trigger pass.
+- **Why it stops** Model only.
+- **Reopens if** Other rates.
+- **Where** [Proof](../03-research/phase-2074-real-routing/LAW.md)
+
+### 2075-1 — Radius
+- **Target** Contrast minimax?
+- **Idea** Grant full subalgebra access. Optimize the worst error.
+- **Outcome** PROVED. The exact unrestricted contrast radius is the sine of the sum of principal angles capped at a right angle. Zero cross coherence changes the small-angle order.
+- **Why it stops** Unrestricted states.
+- **Reopens if** Physical source restrictions.
+- **Where** [Proof](../03-research/phase-2075-plane-defect/LAW.md)
+
+### 2075-2 — Distance
+- **Target** General law?
+- **Idea** Dualize trace distance. Realize witnesses by quasifree states.
+- **Outcome** PROVED. Half trace distance to accessible one-body operators is exact.
+- **Why it stops** Finite-rank target.
+- **Reopens if** Unbounded costs.
+- **Where** [Proof](../03-research/phase-2075-plane-defect/LAW.md)
+
+### 2075-3 — Scale
+- **Target** Optimal scale?
+- **Idea** Use imaginary symmetry. Expand the Pfaffian.
+- **Outcome** PROVED. Positive part of cosine sum-angle gives the scale.
+- **Why it stops** Real planes.
+- **Reopens if** Complex packet angles.
+- **Where** [Proof](../03-research/phase-2075-plane-defect/LAW.md)
+
+### 2075-4 — Family
+- **Target** Continuous ambiguity?
+- **Idea** Interpolate opposite skew witnesses. Fix all real densities.
+- **Outcome** PROVED. A full interval remains indistinguishable.
+- **Why it stops** Complex Fourier data excluded.
+- **Reopens if** Additional marginal data.
+- **Where** [Proof](../03-research/phase-2075-plane-defect/LAW.md)
+
+### 2075-5 — Control
+- **Target** Bath control?
+- **Idea** Remove cross coherence. Cancel signal with bath.
+- **Outcome** PROVED. Radius is clipped product of tangents for nonzero overlap.
+- **Why it stops** Unknown occupations.
+- **Reopens if** Known bath.
+- **Where** [Proof](../03-research/phase-2075-plane-defect/LAW.md)
+
+### 2075-6 — Copies
+- **Target** Finite N?
+- **Idea** Count eigenmodes. Compare endpoint losses.
+- **Outcome** PROVED. MSE gap at most squared scale over N.
+- **Why it stops** Ideal mode access.
+- **Reopens if** Physical controls.
+- **Where** [Proof](../03-research/phase-2075-plane-defect/LAW.md)
+
+### 2075-7 — Inversion
+- **Target** Transmission inversion?
+- **Idea** Tilt both directions. Compare two state classes.
+- **Outcome** NO-GO. Exact transmission cannot recover the hidden contrast in general.
+- **Why it stops** Arbitrary occupations.
+- **Reopens if** Fixed sea.
+- **Where** [Proof](../03-research/phase-2075-plane-defect/LAW.md)
+
+### 2075-8 — Replay
+- **Target** Replay?
+- **Idea** Check rational angles. Verify dual witnesses.
+- **Outcome** NUMERICAL. 1089 angle pairs passed.
+- **Why it stops** Finite tests.
+- **Reopens if** Other geometry.
+- **Where** [Proof](../03-research/phase-2075-plane-defect/LAW.md)
+
+### 2076-1 — Record
+- **Target** Restricted states?
+- **Idea** Expand Slater minors. Average pure excitations.
+- **Outcome** PROVED. Compressed excess density exactly characterizes the record.
+- **Why it stops** One electron.
+- **Reopens if** Multiple excitations.
+- **Where** [Proof](../03-research/phase-2076-one-excess/LAW.md)
+
+### 2076-2 — Radius
+- **Target** Complex radius?
+- **Idea** Optimize a scalar shift. Use the hidden column norm.
+- **Outcome** PROVED. The shifted operator norm gives the sharp radius.
+- **Why it stops** Finite-rank contrast.
+- **Reopens if** Other costs.
+- **Where** [Proof](../03-research/phase-2076-one-excess/LAW.md)
+
+### 2076-3 — Completion
+- **Target** Affine recovery?
+- **Idea** Factor a contraction. Complete the self-adjoint block.
+- **Outcome** PROVED. Accessible affine recovery attains the bound.
+- **Why it stops** Known restriction.
+- **Reopens if** Calibration uncertainty.
+- **Where** [Proof](../03-research/phase-2076-one-excess/LAW.md)
+
+### 2076-4 — Fibre
+- **Target** Pure witnesses?
+- **Idea** Balance active derivatives. Rotate a hidden vector.
+- **Outcome** PROVED. A continuous pure fibre realizes the diameter.
+- **Why it stops** Unrestricted packet times.
+- **Reopens if** Concentration prior.
+- **Where** [Proof](../03-research/phase-2076-one-excess/LAW.md)
+
+### 2076-5 — Angle
+- **Target** Real law?
+- **Idea** Use conjugation. Compare complex eigenmodes.
+- **Outcome** PROVED. Largest sine suffices in real geometry only.
+- **Why it stops** Fixed sea.
+- **Reopens if** Other backgrounds.
+- **Where** [Proof](../03-research/phase-2076-one-excess/LAW.md)
+
+### 2076-6 — Counting
+- **Target** Counting price?
+- **Idea** Invert finite aperture coordinates. Bound the range.
+- **Outcome** PROVED. Excess squared risk bounded by inverse conditioning to fourth power over samples with a contrast factor.
+- **Why it stops** Known sea.
+- **Reopens if** Unknown background.
+- **Where** [Proof](../03-research/phase-2076-one-excess/LAW.md)
+
+### 2076-7 — Window
+- **Target** Full window?
+- **Idea** Continue analytically. Pack orthogonal late modes.
+- **Outcome** PROVED. Exact identification coexists with minimax trace loss one at finite N.
+- **Why it stops** No arrival constraint.
+- **Reopens if** Timed sources.
+- **Where** [Proof](../03-research/phase-2076-one-excess/LAW.md)
+
+### 2076-8 — Replay
+- **Target** Replay?
+- **Idea** Check rational pairs. Compare both radii.
+- **Outcome** NUMERICAL. 2145 ordered pairs passed.
+- **Why it stops** Finite checks.
+- **Reopens if** Other geometry.
+- **Where** [Proof](../03-research/phase-2076-one-excess/LAW.md)

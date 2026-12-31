@@ -1,0 +1,7 @@
+2145 ordered rational pairs
+0 0 1 0 0
+1/10 1/10 1 20/101 3960/10201
+1/2 1/2 1 4/5 1
+1 0 0 1 1
+1 1 0 1 1
+hidden +1 and null direction, radius 1/2
