@@ -1,0 +1,2 @@
+# Schedule screen
+2026-12-31. Project and context search for shorter batches, then [2109](../../phase-2109-fixed-scores/LAW.md) through [2111](../../phase-2111-fourier-registers/LAW.md). GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md title search for block tomography, quantum memory estimation and collective tomography found “Generalized collective quantum tomography: algorithm design, optimization, and validation”. Title only. No external result used. Priority including full texts and citation chains pending.

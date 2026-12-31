@@ -208,3 +208,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2110](../03-research/phase-2110-endpoint-risk/LAW.md) Paid collective reconstruction at 100000 shots beats the adaptive one-copy RMS bounds at .9 and 1 under ideal coherent control. Priority open.
 
 [2111](../03-research/phase-2111-fourier-registers/LAW.md) Three 12-qubit Fourier registers preserve the finite separation under bounded Gaussian phase diffusion and residual record errors. Priority open.
+
+[2112](../03-research/phase-2112-short-batches/LAW.md) Resettable 30-qubit memory preserves the model separation with coherent batches of 600 or 384 arrivals at .9 or unit capture. Priority open.

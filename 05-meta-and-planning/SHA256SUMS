@@ -4336,3 +4336,5 @@ d30bb4e9c2fd81e120958bb09ee6a544190d3dbcdd0e9855188318914ff03078  03-research/ph
 b8901824cb296e0be0408619530f17b8067ff940b36f72ebb07c06b6752e66b2  03-research/phase-2110-endpoint-risk/experiments/control.txt
 fe2c91eb1c36755967c8379892f5652f7e08adac120530b1d2e952d0d3bdcc21  03-research/phase-2111-fourier-registers/checks/control.py
 5c1ce7b3c9f94c0cbe95ac938c6b588da26eed1a92799a781561811f1aac4ecb  03-research/phase-2111-fourier-registers/experiments/control.txt
+aaefd58403fa485f77a112a1eb578eb688d471cbaa9e873c5d6d9394f469b575  03-research/phase-2112-short-batches/checks/control.py
+17c91765ce3af954d2798126b833425a0859caf889c406ed6c129c2d3c1bf004  03-research/phase-2112-short-batches/experiments/control.txt

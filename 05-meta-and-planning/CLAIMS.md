@@ -9895,3 +9895,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | FR2111F | Noisy RMS ceilings .014401 and .013624 beat both comparators. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2111-fourier-registers/LAW.md) |
 | FR2111G | Record variation costs at most four radius squared times variation. | PROVED | DERIVED | [Proof](../03-research/phase-2111-fourier-registers/LAW.md) |
 | FR2111H | Shorter coherent blocks remain open. | OPEN | DERIVED | [Proof](../03-research/phase-2111-fourier-registers/LAW.md) |
+| SB2112A | Resettable 30-qubit memory preserves the model separation with coherent batches of 600 or 384 arrivals at .9 or unit capture. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2112-short-batches/LAW.md) |
+| SB2112B | Shared moments mix with independent products. | PROVED | DERIVED | [Proof](../03-research/phase-2112-short-batches/LAW.md) |
+| SB2112C | Squared loss error below 1e-8. | PROVED | DERIVED | [Proof](../03-research/phase-2112-short-batches/LAW.md) |
+| SB2112D | Ten bits per axis suffice with a terminal auxiliary. | PROVED | DERIVED | [Proof](../03-research/phase-2112-short-batches/LAW.md) |
+| SB2112E | RMS upper bounds .014402 and .013631 beat the adaptive limits. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2112-short-batches/LAW.md) |
+| SB2112F | Arrival window follows from duration and diffusion budgets. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2112-short-batches/LAW.md) |
+| SB2112G | Explicit control durations suffice for switchable score generators. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2112-short-batches/LAW.md) |
+| SB2112H | Electronic feasibility remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2112-short-batches/LAW.md) |

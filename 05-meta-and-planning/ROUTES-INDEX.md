@@ -62458,3 +62458,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** No pulse schedule.
 - **Reopens if** Shared-angle batch bounds.
 - **Where** [Proof](../03-research/phase-2111-fourier-registers/LAW.md)
+
+### 2112-1 — Runs
+- **Target** Short runs?
+- **Idea** Price pilots. Reset independent registers.
+- **Outcome** CONDITIONAL. Resettable 30-qubit memory preserves the model separation with coherent batches of 600 or 384 arrivals at .9 or unit capture.
+- **Why it stops** Ideal controlled primitives.
+- **Reopens if** Physical gates.
+- **Where** [Proof](../03-research/phase-2112-short-batches/LAW.md)
+
+### 2112-2 — Covariance
+- **Target** Angle covariance?
+- **Idea** Condition on frame. Separate distinct batches.
+- **Outcome** PROVED. Shared moments mix with independent products.
+- **Why it stops** Fresh resets.
+- **Reopens if** Correlated resets.
+- **Where** [Proof](../03-research/phase-2112-short-batches/LAW.md)
+
+### 2112-3 — Accuracy
+- **Target** Accuracy?
+- **Idea** Raise Taylor order. Propagate trace errors.
+- **Outcome** PROVED. Squared loss error below 1e-8.
+- **Why it stops** Variance 25/4.
+- **Reopens if** Other width.
+- **Where** [Proof](../03-research/phase-2112-short-batches/LAW.md)
+
+### 2112-4 — Memory
+- **Target** Memory?
+- **Idea** Bound aliases. Telescope batches.
+- **Outcome** PROVED. Ten bits per axis suffice with a terminal auxiliary.
+- **Why it stops** Exact readout.
+- **Reopens if** Restricted terminals.
+- **Where** [Proof](../03-research/phase-2112-short-batches/LAW.md)
+
+### 2112-5 — Separation
+- **Target** Separation?
+- **Idea** Bound both endpoints. Charge residual variation.
+- **Outcome** NUMERICAL. RMS upper bounds .014402 and .013631 beat the adaptive limits.
+- **Why it stops** Local model.
+- **Reopens if** Other states.
+- **Where** [Proof](../03-research/phase-2112-short-batches/LAW.md)
+
+### 2112-6 — Timing
+- **Target** Timing?
+- **Idea** Price serial updates. Add boundary time.
+- **Outcome** CONDITIONAL. Arrival window follows from duration and diffusion budgets.
+- **Why it stops** Clocked source.
+- **Reopens if** Asynchronous input.
+- **Where** [Proof](../03-research/phase-2112-short-batches/LAW.md)
+
+### 2112-7 — Pulses
+- **Target** Pulse cost?
+- **Idea** Integrate smooth pulses. Bound slew.
+- **Outcome** CONDITIONAL. Explicit control durations suffice for switchable score generators.
+- **Why it stops** Conditional controls.
+- **Reopens if** Elementary decomposition.
+- **Where** [Proof](../03-research/phase-2112-short-batches/LAW.md)
+
+### 2112-8 — Device
+- **Target** Device?
+- **Idea** Identify gate requirements. Separate simulation from implementation.
+- **Outcome** OPEN. Electronic feasibility remains open.
+- **Why it stops** No measured parameters.
+- **Reopens if** Synthesis theorem.
+- **Where** [Proof](../03-research/phase-2112-short-batches/LAW.md)
