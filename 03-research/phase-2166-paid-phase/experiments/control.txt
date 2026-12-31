@@ -1,0 +1,5 @@
+additive lower floor 13801
+800 upper thousandths center and ball 11469 22977
+1600 upper thousandths center and ball 11708 17507
+3200 upper thousandths center and ball 12217 15164
+4800 upper thousandths center and ball 12773 14772

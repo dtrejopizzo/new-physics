@@ -65850,3 +65850,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** No reference yet.
 - **Reopens if** Paid design.
 - **Where** [Proof](../03-research/phase-2165-additive-flags/LAW.md)
+
+### 2166-1 — Budget
+- **Target** Budget?
+- **Idea** Replace unknown inputs. Hold pair count fixed.
+- **Outcome** CONDITIONAL. Known transverse preparation required.
+- **Why it stops** No hardware validation.
+- **Reopens if** Different preparation.
+- **Where** [Proof](../03-research/phase-2166-paid-phase/LAW.md)
+
+### 2166-2 — Transfer
+- **Target** Transfer?
+- **Idea** Weight both clicks. Combine phase factors.
+- **Outcome** PROVED. Real transfer at least .494.
+- **Why it stops** Fixed phase.
+- **Reopens if** Time variation.
+- **Where** [Proof](../03-research/phase-2166-paid-phase/LAW.md)
+
+### 2166-3 — Risk
+- **Target** Risk?
+- **Idea** Project calibration. Divide independently.
+- **Outcome** PROVED. Finite center and ball upper bounds.
+- **Why it stops** Matched standards.
+- **Reopens if** Transfer error.
+- **Where** [Proof](../03-research/phase-2166-paid-phase/LAW.md)
+
+### 2166-4 — Plug-in
+- **Target** Plug-in?
+- **Idea** Condition on flags. Compare oracle norms.
+- **Outcome** PROVED. Finite preprojection lower bound.
+- **Why it stops** Center only.
+- **Reopens if** Off-center model.
+- **Where** [Proof](../03-research/phase-2166-paid-phase/LAW.md)
+
+### 2166-5 — Projection
+- **Target** Projection?
+- **Idea** Control weight concentration. Bound eighth moments.
+- **Outcome** PROVED. Projected baseline has finite lower bound.
+- **Why it stops** Specific estimator.
+- **Reopens if** Other procedure.
+- **Where** [Proof](../03-research/phase-2166-paid-phase/LAW.md)
+
+### 2166-6 — Scores
+- **Target** Scores?
+- **Idea** Sum common-law scores. Project the estimator.
+- **Outcome** PROVED. No-reference locally unbiased finite floor V.
+- **Why it stops** Local unbiasedness.
+- **Reopens if** Independent phase data.
+- **Where** [Proof](../03-research/phase-2166-paid-phase/LAW.md)
+
+### 2166-7 — Margin
+- **Target** Margin?
+- **Idea** Round rational bounds. Charge references.
+- **Outcome** NUMERICAL. Over fifteen percent finite center reduction with 1600 standards.
+- **Why it stops** No global ordering.
+- **Reopens if** Other allocations.
+- **Where** [Proof](../03-research/phase-2166-paid-phase/LAW.md)
+
+### 2166-8 — Next
+- **Target** Next?
+- **Idea** Distort standards. Seek internal correlations.
+- **Outcome** OPEN. Preparation sensitivity open.
+- **Why it stops** Exact transfer assumed.
+- **Reopens if** Mismatched transfer.
+- **Where** [Proof](../03-research/phase-2166-paid-phase/LAW.md)

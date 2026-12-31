@@ -10319,3 +10319,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | AF2165F | Minimum center trace among locally unbiased phase-robust influences. | PROVED | DERIVED | [Proof](../03-research/phase-2165-additive-flags/LAW.md) |
 | AF2165G | Over 42 percent center reduction at half occupation. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2165-additive-flags/LAW.md) |
 | AF2165H | Phase calibration open. | OPEN | DERIVED | [Proof](../03-research/phase-2165-additive-flags/LAW.md) |
+| PP2166A | Known transverse preparation required. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2166-paid-phase/LAW.md) |
+| PP2166B | Real transfer at least .494. | PROVED | DERIVED | [Proof](../03-research/phase-2166-paid-phase/LAW.md) |
+| PP2166C | Finite center and ball upper bounds. | PROVED | DERIVED | [Proof](../03-research/phase-2166-paid-phase/LAW.md) |
+| PP2166D | Finite preprojection lower bound. | PROVED | DERIVED | [Proof](../03-research/phase-2166-paid-phase/LAW.md) |
+| PP2166E | Projected baseline has finite lower bound. | PROVED | DERIVED | [Proof](../03-research/phase-2166-paid-phase/LAW.md) |
+| PP2166F | No-reference locally unbiased finite floor V. | PROVED | DERIVED | [Proof](../03-research/phase-2166-paid-phase/LAW.md) |
+| PP2166G | Over fifteen percent finite center reduction with 1600 standards. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2166-paid-phase/LAW.md) |
+| PP2166H | Preparation sensitivity open. | OPEN | DERIVED | [Proof](../03-research/phase-2166-paid-phase/LAW.md) |
