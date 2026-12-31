@@ -4456,3 +4456,5 @@ a3b2cde8c9ca6d812417b37afddd5cd0f28f43016b77dd0bf329fffb03aa5721  03-research/ph
 dc92084780ed6e25402f827d1717540ab5e9d2e74c157832898bb6757af6ca75  03-research/phase-2170-matrix-converse/experiments/control.txt
 0be8f849f910094099b29d86919893292a9e6e87fe3c08ed313c25b0c1848ba5  03-research/phase-2171-coupled-gap/checks/control.py
 4ad5cc2588a8d5b8b8bfbefd79b18c275220381ee8920994dd1fab6f560e9c2c  03-research/phase-2171-coupled-gap/experiments/control.txt
+3669f38abdde405ac9a0c6d3876b552448d7e3672550e7e4d36f226b7f8ba0ee  03-research/phase-2172-exchange-symmetry/checks/control.py
+2cd9a94af13fa6df46fb15ec6faee39bc8c97dd36daaef6267073c7e09f5da5f  03-research/phase-2172-exchange-symmetry/experiments/control.txt

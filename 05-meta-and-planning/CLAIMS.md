@@ -10367,3 +10367,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | CG2171F | Uniform paid risk formula. | PROVED | DERIVED | [Proof](../03-research/phase-2171-coupled-gap/LAW.md) |
 | CG2171G | Original source below 5.714439 against floor above 5.78. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2171-coupled-gap/LAW.md) |
 | CG2171H | Anisotropy open. | OPEN | DERIVED | [Proof](../03-research/phase-2171-coupled-gap/LAW.md) |
+| XS2172A | Input singlet fraction at least .7375. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2172-exchange-symmetry/LAW.md) |
+| XS2172B | Planar strength between .625 and .70. | PROVED | DERIVED | [Proof](../03-research/phase-2172-exchange-symmetry/LAW.md) |
+| XS2172C | Skew cancels from the signed phase statistic. | PROVED | DERIVED | [Proof](../03-research/phase-2172-exchange-symmetry/LAW.md) |
+| XS2172D | Refined finite transfer bound. | PROVED | DERIVED | [Proof](../03-research/phase-2172-exchange-symmetry/LAW.md) |
+| XS2172E | Moment bound independent of orientation. | PROVED | DERIVED | [Proof](../03-research/phase-2172-exchange-symmetry/LAW.md) |
+| XS2172F | Unbalanced clicks can create spurious phase signal. | NO-GO | DERIVED | [Proof](../03-research/phase-2172-exchange-symmetry/LAW.md) |
+| XS2172G | Upper below 5.764861 against floor above 5.78. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2172-exchange-symmetry/LAW.md) |
+| XS2172H | Unequal calibration open. | OPEN | DERIVED | [Proof](../03-research/phase-2172-exchange-symmetry/LAW.md) |

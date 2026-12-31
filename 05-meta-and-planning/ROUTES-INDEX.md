@@ -66234,3 +66234,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Isotropic source.
 - **Reopens if** Tensor perturbations.
 - **Where** [Proof](../03-research/phase-2171-coupled-gap/LAW.md)
+
+### 2172-1 — Scope
+- **Target** Scope?
+- **Idea** Keep fixed tensors. Require one trace bound.
+- **Outcome** CONDITIONAL. Input singlet fraction at least .7375.
+- **Why it stops** Trusted source.
+- **Reopens if** Learned fidelity.
+- **Where** [Proof](../03-research/phase-2172-exchange-symmetry/LAW.md)
+
+### 2172-2 — Physicality
+- **Target** Physicality?
+- **Idea** Test extreme marginals. Bound diagonal entries.
+- **Outcome** PROVED. Planar strength between .625 and .70.
+- **Why it stops** Full ball.
+- **Reopens if** Smaller domains.
+- **Where** [Proof](../03-research/phase-2172-exchange-symmetry/LAW.md)
+
+### 2172-3 — Skew
+- **Target** Skew?
+- **Idea** Keep flag order. Condition on sums.
+- **Outcome** PROVED. Skew cancels from the signed phase statistic.
+- **Why it stops** Exchange symmetry.
+- **Reopens if** Unequal rates.
+- **Where** [Proof](../03-research/phase-2172-exchange-symmetry/LAW.md)
+
+### 2172-4 — Calibration
+- **Target** Calibration?
+- **Idea** Control one-sided cross term. Clip occupancy.
+- **Outcome** PROVED. Refined finite transfer bound.
+- **Why it stops** Fixed skew and strength.
+- **Reopens if** Drift.
+- **Where** [Proof](../03-research/phase-2172-exchange-symmetry/LAW.md)
+
+### 2172-5 — Data
+- **Target** Data?
+- **Idea** Average symmetric weights. Share bias budget.
+- **Outcome** PROVED. Moment bound independent of orientation.
+- **Why it stops** Two instruments.
+- **Reopens if** Other axes.
+- **Where** [Proof](../03-research/phase-2172-exchange-symmetry/LAW.md)
+
+### 2172-6 — Failure
+- **Target** Failure?
+- **Idea** Change one efficiency. Evaluate at zero phase.
+- **Outcome** NO-GO. Unbalanced clicks can create spurious phase signal.
+- **Why it stops** Raw statistic.
+- **Reopens if** Corrected weights.
+- **Where** [Proof](../03-research/phase-2172-exchange-symmetry/LAW.md)
+
+### 2172-7 — Margin
+- **Target** Margin?
+- **Idea** Round rational bounds. Compare prior floor.
+- **Outcome** NUMERICAL. Upper below 5.764861 against floor above 5.78.
+- **Why it stops** Small margin.
+- **Reopens if** Hardware faults.
+- **Where** [Proof](../03-research/phase-2172-exchange-symmetry/LAW.md)
+
+### 2172-8 — Next
+- **Target** Next?
+- **Idea** Balance flags. Price nuisance.
+- **Outcome** OPEN. Unequal calibration open.
+- **Why it stops** No error budget.
+- **Reopens if** Measured rates.
+- **Where** [Proof](../03-research/phase-2172-exchange-symmetry/LAW.md)
