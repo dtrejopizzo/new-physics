@@ -9863,3 +9863,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | RO2107F | C caps scalar prior certificates. | PROVED | DERIVED | [Proof](../03-research/phase-2107-risk-obstruction/LAW.md) |
 | RO2107G | All three fail the certificate and .4 fails even without pilot cost. | PROVED | DERIVED | [Proof](../03-research/phase-2107-risk-obstruction/LAW.md) |
 | RO2107H | First counts escaping the rounded obstruction are 127181, 91362 and 87862. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2107-risk-obstruction/LAW.md) |
+| RB2108A | Transcript trace is bounded by NJ*/(1−r). | PROVED | DERIVED | [Proof](../03-research/phase-2108-radial-bias/LAW.md) |
+| RB2108B | Inward bias obeys the shell inequality. | PROVED | DERIVED | [Proof](../03-research/phase-2108-radial-bias/LAW.md) |
+| RB2108C | Shell integration gives a certified contradiction test. | PROVED | DERIVED | [Proof](../03-research/phase-2108-radial-bias/LAW.md) |
+| RB2108D | Integer recursion preserves the lower bound. | PROVED | DERIVED | [Proof](../03-research/phase-2108-radial-bias/LAW.md) |
+| RB2108E | RMS lower bounds .02076, .01441 and .01364 exceed scalar ceilings. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2108-radial-bias/LAW.md) |
+| RB2108F | Raw squared loss floor increases by 3V/(mn). | PROVED | DERIVED | [Proof](../03-research/phase-2108-radial-bias/LAW.md) |
+| RB2108G | Radial bias improves all three one-copy bounds but Gaussian noise still obstructs the raw certificate. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2108-radial-bias/LAW.md) |
+| RB2108H | Projected advantage remains undecided. | OPEN | DERIVED | [Proof](../03-research/phase-2108-radial-bias/LAW.md) |

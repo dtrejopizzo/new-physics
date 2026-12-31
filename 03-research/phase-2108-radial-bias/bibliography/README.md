@@ -1,0 +1,2 @@
+# Bias screen
+2026-12-31. Project and context search for radial bias and boundary bias included phases 400, 1178 and [2107](../../phase-2107-risk-obstruction/LAW.md). GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md title screen for biased estimation, optimal bias, Bayesian Cramér bounds, quantum minimax and van Trees returned “Criteria for unbiased estimation: applications to noise-agnostic sensing and quantum channel estimation”. Title only. No external theorem used. Full texts, journals, other years and citation chains pending for priority.

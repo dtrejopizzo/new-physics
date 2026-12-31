@@ -62202,3 +62202,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Necessary only.
 - **Reopens if** Different efficiencies.
 - **Where** [Proof](../03-research/phase-2107-risk-obstruction/LAW.md)
+
+### 2108-1 — Trace
+- **Target** Trace?
+- **Idea** Condition on history. Sum scores.
+- **Outcome** PROVED. Transcript trace is bounded by NJ*/(1−r).
+- **Why it stops** Classical history.
+- **Reopens if** Quantum memory.
+- **Where** [Proof](../03-research/phase-2108-radial-bias/LAW.md)
+
+### 2108-2 — Bias
+- **Target** Bias?
+- **Idea** Differentiate the mean. Integrate flux.
+- **Outcome** PROVED. Inward bias obeys the shell inequality.
+- **Why it stops** Ball loss.
+- **Reopens if** Other domains.
+- **Where** [Proof](../03-research/phase-2108-radial-bias/LAW.md)
+
+### 2108-3 — Propagation
+- **Target** Propagation?
+- **Idea** Drop positive forcing. Reinsert the bias floor.
+- **Outcome** PROVED. Shell integration gives a certified contradiction test.
+- **Why it stops** Positive forcing.
+- **Reopens if** Other signs.
+- **Where** [Proof](../03-research/phase-2108-radial-bias/LAW.md)
+
+### 2108-4 — Rounding
+- **Target** Rounding?
+- **Idea** Floor bias. Round roots up.
+- **Outcome** PROVED. Integer recursion preserves the lower bound.
+- **Why it stops** Fixed meshes.
+- **Reopens if** Other radii.
+- **Where** [Proof](../03-research/phase-2108-radial-bias/LAW.md)
+
+### 2108-5 — Comparison
+- **Target** Comparison?
+- **Idea** Check two meshes. Compare ceilings.
+- **Outcome** NUMERICAL. RMS lower bounds .02076, .01441 and .01364 exceed scalar ceilings.
+- **Why it stops** Three settings.
+- **Reopens if** Other captures.
+- **Where** [Proof](../03-research/phase-2108-radial-bias/LAW.md)
+
+### 2108-6 — Noise
+- **Target** Noise?
+- **Idea** Bound fitted information. Restore pointer variance.
+- **Outcome** PROVED. Raw squared loss floor increases by 3V/(mn).
+- **Why it stops** Original scaling.
+- **Reopens if** Shrinkage.
+- **Where** [Proof](../03-research/phase-2108-radial-bias/LAW.md)
+
+### 2108-7 — Separation
+- **Target** Separation?
+- **Idea** Compare restored floors. Round downward.
+- **Outcome** NUMERICAL. Radial bias improves all three one-copy bounds but Gaussian noise still obstructs the raw certificate.
+- **Why it stops** Current thresholds.
+- **Reopens if** Changed batch or estimator.
+- **Where** [Proof](../03-research/phase-2108-radial-bias/LAW.md)
+
+### 2108-8 — Gain
+- **Target** Finite gain?
+- **Idea** Separate raw and projected risks. Track pilot cost.
+- **Outcome** OPEN. Projected advantage remains undecided.
+- **Why it stops** No projected enclosure.
+- **Reopens if** Bounded reconstruction.
+- **Where** [Proof](../03-research/phase-2108-radial-bias/LAW.md)

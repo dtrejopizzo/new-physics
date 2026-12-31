@@ -1,0 +1,6 @@
+4 20760 [9964, 19923] 22451 22452
+raw with pointer floor 22543
+9 14410 [9952, 19900] 14515 14516
+raw with pointer floor 14656
+10 13640 [9954, 19903] 13575 13576
+raw with pointer floor 13726
