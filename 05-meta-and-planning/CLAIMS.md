@@ -9551,3 +9551,19 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | AR2068F | Totals-only risk exceeds .027136. | PROVED | DERIVED | [Proof](../03-research/phase-2068-angle-risk/LAW.md) |
 | AR2068G | Both full risks exceed .011376. | PROVED | DERIVED | [Proof](../03-research/phase-2068-angle-risk/LAW.md) |
 | AR2068H | Two signed reversals and both separated comparisons pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2068-angle-risk/LAW.md) |
+| PP2069A | Transpose-invariant records have risk above .031536. Reaching .0244 requires at least 23485 predetermined exempt slots. | PROVED | DERIVED | [Proof](../03-research/phase-2069-prior-path/LAW.md) |
+| PP2069B | Real parts simulate the constrained record. | PROVED | DERIVED | [Proof](../03-research/phase-2069-prior-path/LAW.md) |
+| PP2069C | Three calibration paths fit. | PROVED | DERIVED | [Proof](../03-research/phase-2069-prior-path/LAW.md) |
+| PP2069D | Two pointwise information envelopes follow. | PROVED | DERIVED | [Proof](../03-research/phase-2069-prior-path/LAW.md) |
+| PP2069E | Affine reciprocal bound in exempt count. | PROVED | DERIVED | [Proof](../03-research/phase-2069-prior-path/LAW.md) |
+| PP2069F | 23485 and 14545 exemptions necessary for the two targets. | PROVED | DERIVED | [Proof](../03-research/phase-2069-prior-path/LAW.md) |
+| PP2069G | Both control certificates are weaker. | PROVED | DERIVED | [Proof](../03-research/phase-2069-prior-path/LAW.md) |
+| PP2069H | All floor and budget tests pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2069-prior-path/LAW.md) |
+| AA2070A | At .0244 risk, 22000 full requests suffice with ideal number preview while remote-only adaptive triggering requires at least 23263. | PROVED | DERIVED | [Proof](../03-research/phase-2070-adaptive-access/LAW.md) |
+| AA2070B | Three conditional experiments are defined. | PROVED | DERIVED | [Proof](../03-research/phase-2070-adaptive-access/LAW.md) |
+| AA2070C | Finite quantum memory obeys the incremental bound. | PROVED | DERIVED | [Proof](../03-research/phase-2070-adaptive-access/LAW.md) |
+| AA2070D | Three pointwise prices control adaptive expected costs. | PROVED | DERIVED | [Proof](../03-research/phase-2070-adaptive-access/LAW.md) |
+| AA2070E | Six integer exclusions follow. | PROVED | DERIVED | [Proof](../03-research/phase-2070-adaptive-access/LAW.md) |
+| AA2070F | 22000 suffice for .0244. | PROVED | DERIVED | [Proof](../03-research/phase-2070-adaptive-access/LAW.md) |
+| AA2070G | Number-aware optimum lies in 4463 to 22000. | PROVED | DERIVED | [Proof](../03-research/phase-2070-adaptive-access/LAW.md) |
+| AA2070H | Six exclusions and overflow passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2070-adaptive-access/LAW.md) |

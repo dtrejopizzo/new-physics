@@ -1,0 +1,2 @@
+# Prior screen
+2026-12-31. GS arxiv-kb-tex listados/physics/quant-ph/quant-ph-2025.md. First three hits for adaptive quantum estimation, adaptive phase estimation, postselected metrology included resource constraints and Phase-Driven Precision Boost in Quantum Compression for Postselected Metrology. Index snippets only. No external lemma imported. Full-text and citing-paper priority audit pending. Continue to design.

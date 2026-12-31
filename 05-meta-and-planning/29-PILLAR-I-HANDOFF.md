@@ -122,3 +122,7 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2067](../03-research/phase-2067-sign-drift/LAW.md) Sign-specific nuisance reverses the old local comparison. Two corrected axes restore it and number moments identify phase on the full interval. Priority open.
 
 [2068](../03-research/phase-2068-angle-risk/LAW.md) Both full records beat totals-only minimax risk. The fixed feedback axes lose at a nonzero phase and the full minimax ordering remains open. Priority open.
+
+[2069](../03-research/phase-2069-prior-path/LAW.md) Transpose-invariant records have risk above .031536. Reaching .0244 requires at least 23485 predetermined exempt slots. Priority open.
+
+[2070](../03-research/phase-2070-adaptive-access/LAW.md) At .0244 risk, 22000 full requests suffice with ideal number preview while remote-only adaptive triggering requires at least 23263. Priority open.

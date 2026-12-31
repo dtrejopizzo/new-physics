@@ -59706,3 +59706,131 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Model only.
 - **Reopens if** Other nuisance ranges.
 - **Where** [Proof](../03-research/phase-2068-angle-risk/LAW.md)
+
+### 2069-1 — Separation
+- **Target** Blind separation?
+- **Idea** Define the constrained experiment. Compare full upper bounds.
+- **Outcome** PROVED. Transpose-invariant records have risk above .031536. Reaching .0244 requires at least 23485 predetermined exempt slots.
+- **Why it stops** Fixed basis.
+- **Reopens if** Different packet.
+- **Where** [Proof](../03-research/phase-2069-prior-path/LAW.md)
+
+### 2069-2 — Reduction
+- **Target** Collective reduction?
+- **Idea** Move transposes onto input. Use product positivity.
+- **Outcome** PROVED. Real parts simulate the constrained record.
+- **Why it stops** Independent shots.
+- **Reopens if** Correlated inputs.
+- **Where** [Proof](../03-research/phase-2069-prior-path/LAW.md)
+
+### 2069-3 — Paths
+- **Target** Valid paths?
+- **Idea** Tilt gain and background. Check box inclusion.
+- **Outcome** PROVED. Three calibration paths fit.
+- **Why it stops** Specified box.
+- **Reopens if** Changed ranges.
+- **Where** [Proof](../03-research/phase-2069-prior-path/LAW.md)
+
+### 2069-4 — Scores
+- **Target** Score ceiling?
+- **Idea** Solve the singles score. Sum product information.
+- **Outcome** PROVED. Two pointwise information envelopes follow.
+- **Why it stops** Local score.
+- **Reopens if** Different blocks.
+- **Where** [Proof](../03-research/phase-2069-prior-path/LAW.md)
+
+### 2069-5 — Prior
+- **Target** Global floor?
+- **Idea** Reflect sign settings. Integrate the joint score.
+- **Outcome** PROVED. Affine reciprocal bound in exempt count.
+- **Why it stops** Predetermined slots.
+- **Reopens if** Adaptive allocations.
+- **Where** [Proof](../03-research/phase-2069-prior-path/LAW.md)
+
+### 2069-6 — Budget
+- **Target** Necessary budget?
+- **Idea** Invert the prior inequality. Check excluded endpoints.
+- **Outcome** PROVED. 23485 and 14545 exemptions necessary for the two targets.
+- **Why it stops** Necessity only.
+- **Reopens if** Attaining rules.
+- **Where** [Proof](../03-research/phase-2069-prior-path/LAW.md)
+
+### 2069-7 — Controls
+- **Target** Control?
+- **Idea** Compare constant and stronger tilt. Hold prior fixed.
+- **Outcome** PROVED. Both control certificates are weaker.
+- **Why it stops** Three paths.
+- **Reopens if** Optimized prior.
+- **Where** [Proof](../03-research/phase-2069-prior-path/LAW.md)
+
+### 2069-8 — Replay
+- **Target** Replay?
+- **Idea** Enclose 400 slabs. Integrate polynomial masses.
+- **Outcome** NUMERICAL. All floor and budget tests pass.
+- **Why it stops** Model only.
+- **Reopens if** Other inputs.
+- **Where** [Proof](../03-research/phase-2069-prior-path/LAW.md)
+
+### 2070-1 — Timing
+- **Target** Timing separation?
+- **Idea** Compare three flag timings. Fix the target.
+- **Outcome** PROVED. At .0244 risk, 22000 full requests suffice with ideal number preview while remote-only adaptive triggering requires at least 23263.
+- **Why it stops** Ideal flags.
+- **Reopens if** Physical preview.
+- **Where** [Proof](../03-research/phase-2070-adaptive-access/LAW.md)
+
+### 2070-2 — Input
+- **Target** Access semantics?
+- **Idea** Specify fresh inputs. Separate paid and real branches.
+- **Outcome** PROVED. Three conditional experiments are defined.
+- **Why it stops** Classical choices.
+- **Reopens if** Coherent switch.
+- **Where** [Proof](../03-research/phase-2070-adaptive-access/LAW.md)
+
+### 2070-3 — Memory
+- **Target** Memory accounting?
+- **Idea** Contract instruments. Add fresh conditional scores.
+- **Outcome** PROVED. Finite quantum memory obeys the incremental bound.
+- **Why it stops** Finite records.
+- **Reopens if** Infinite memory.
+- **Where** [Proof](../03-research/phase-2070-adaptive-access/LAW.md)
+
+### 2070-4 — Prices
+- **Target** Increment prices?
+- **Idea** Cancel flag scores. Maximize across signed labels.
+- **Outcome** PROVED. Three pointwise prices control adaptive expected costs.
+- **Why it stops** Fixed quotas.
+- **Reopens if** Other quotas.
+- **Where** [Proof](../03-research/phase-2070-adaptive-access/LAW.md)
+
+### 2070-5 — Prior
+- **Target** Integrated bounds?
+- **Idea** Tilt calibration. Integrate the reflected maximum.
+- **Outcome** PROVED. Six integer exclusions follow.
+- **Why it stops** Uniform expected cap.
+- **Reopens if** Bayesian budget.
+- **Where** [Proof](../03-research/phase-2070-adaptive-access/LAW.md)
+
+### 2070-6 — Cap
+- **Target** Sufficiency?
+- **Idea** Request singles only. Bound overflow.
+- **Outcome** PROVED. 22000 suffice for .0244.
+- **Why it stops** Ideal nondestructive number.
+- **Reopens if** Noisy flag.
+- **Where** [Proof](../03-research/phase-2070-adaptive-access/LAW.md)
+
+### 2070-7 — Limits
+- **Target** Optimal cost?
+- **Idea** Intersect the bounds. Compare with remote access.
+- **Outcome** PROVED. Number-aware optimum lies in 4463 to 22000.
+- **Why it stops** Gap remains.
+- **Reopens if** Sharper converse.
+- **Where** [Proof](../03-research/phase-2070-adaptive-access/LAW.md)
+
+### 2070-8 — Replay
+- **Target** Replay?
+- **Idea** Integrate polynomial masses. Check all ceilings.
+- **Outcome** NUMERICAL. Six exclusions and overflow passed.
+- **Why it stops** Calibrated model.
+- **Reopens if** Other inputs.
+- **Where** [Proof](../03-research/phase-2070-adaptive-access/LAW.md)

@@ -4250,3 +4250,7 @@ d8206ed9092f6126b0c5dd4a05d285fb90ebdaf3c35b9a607d455614db4ab7cb  03-research/ph
 d32abfd58d6b60f0b7d274ca84fe4889166c1741e4dfc36befe74a4ea8021d54  03-research/phase-2067-sign-drift/experiments/control.txt
 47da457339e147b5be4908869fa13d5a4bf572f1b07ff7f26306de11ad2d3fa5  03-research/phase-2068-angle-risk/checks/control.py
 9d5fb0e5fd41ff072b08fb4d5c8c31e1f839fd05a635484091ff65b84b559db2  03-research/phase-2068-angle-risk/experiments/control.txt
+4897f9eb730cf5d4c33ceca1a02598179f1d3207cc2b8c59576ff466419be645  03-research/phase-2069-prior-path/checks/control.py
+48797fc62b545a3b3d159ebe42b95b54ea545faddd50417eba00846bced87979  03-research/phase-2069-prior-path/experiments/control.txt
+a3c6eb764892d1214057453965ec4ff8d86496c9151d4893a64e682292bbc83f  03-research/phase-2070-adaptive-access/checks/control.py
+2ff21ae8710d1fe18675458769f0567d3eaa02308d7a7870fc3c61ed87eb3e6b  03-research/phase-2070-adaptive-access/experiments/control.txt

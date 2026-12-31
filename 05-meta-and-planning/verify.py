@@ -17,6 +17,8 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2070-adaptive-access/checks/control.py": ("a3c6eb764892d1214057453965ec4ff8d86496c9151d4893a64e682292bbc83f", "03-research/phase-2070-adaptive-access/experiments/control.txt"),
+    "03-research/phase-2069-prior-path/checks/control.py": ("4897f9eb730cf5d4c33ceca1a02598179f1d3207cc2b8c59576ff466419be645", "03-research/phase-2069-prior-path/experiments/control.txt"),
     "03-research/phase-2068-angle-risk/checks/control.py": ("47da457339e147b5be4908869fa13d5a4bf572f1b07ff7f26306de11ad2d3fa5", "03-research/phase-2068-angle-risk/experiments/control.txt"),
     "03-research/phase-2067-sign-drift/checks/control.py": ("d8206ed9092f6126b0c5dd4a05d285fb90ebdaf3c35b9a607d455614db4ab7cb", "03-research/phase-2067-sign-drift/experiments/control.txt"),
     "03-research/phase-2066-sign-calibration/checks/control.py": ("26d692c00f1eea28f8fdd02b8867936369595adfb8dd0d520d50dfd278c62811", "03-research/phase-2066-sign-calibration/experiments/control.txt"),
