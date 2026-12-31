@@ -150,3 +150,9 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2081](../03-research/phase-2081-sequential-sea/LAW.md) Two sequential short reads on a sharp sea restore the ideal aperture exponent. A common terminal passive bank with fixed positive loss cannot achieve polynomial recovery. Priority open.
 
 [2082](../03-research/phase-2082-thermal-reads/LAW.md) A purely thermal reference requires both aperture and cooling thresholds for polynomial recovery. Up to logarithmically many adaptive local reads cannot remove either requirement. Priority open.
+
+[2083](../03-research/phase-2083-dense-reads/LAW.md) Thermal suppression is uniform over disjoint adaptive occupation trees of arbitrary depth. The two recovery thresholds survive. Priority open.
+
+[2084](../03-research/phase-2084-charge-memory/LAW.md) Polynomial recovery in the cell receiver is governed jointly by aperture and the smaller of thermal and charged-memory decay rates. Priority open.
+
+[2085](../03-research/phase-2085-vacancy-code/LAW.md) The charged memory width divides the effective loss rate in the polynomial recovery criterion. A neutral-labeled vacancy code attains the single-link affinity. Priority open.

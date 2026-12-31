@@ -1,0 +1,2 @@
+completion checks 406 loss contractions 189
+example decay exponent lower bound 1/2048

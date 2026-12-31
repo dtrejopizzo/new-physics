@@ -4278,3 +4278,9 @@ ab989a7055f4254b316eb1ccbac20563e879a296a2b6876ae8fe0777ce3a48f0  03-research/ph
 f754194bdd6dc32ad6140db880631a3de1c352607ae13115ccf6a5b6817ac85b  03-research/phase-2081-sequential-sea/experiments/control.txt
 3efad5147968141d357d92d4d358656dadf8ed6ba5cb215f3e777e6c0ccf4171  03-research/phase-2082-thermal-reads/checks/control.py
 38a2ff0d54a9a17ded14c7d2098d127b6ac3bac2e3b019b0bf2c8410be90ba16  03-research/phase-2082-thermal-reads/experiments/control.txt
+a5b82ebc88ce933eda09850720a1edda6ceed1a84facbc8ca1f7dbc2ecd3a997  03-research/phase-2083-dense-reads/checks/control.py
+3ca02693101f3cf02d3c2a923a1d696e466193b4bce3e07cfc89ad04c3eb5530  03-research/phase-2083-dense-reads/experiments/control.txt
+d66d8e3452f936d9d355d1acb901daca4053d72539d8deeb871e8506f392935c  03-research/phase-2084-charge-memory/checks/control.py
+7491efae814eeaa0b10464603f1375cfff6d62ec8895d9c6320e49572101d208  03-research/phase-2084-charge-memory/experiments/control.txt
+d54ced59b8e0f7d944f6058480443fba7f3b293f4d33febd8218829d3489a6fa  03-research/phase-2085-vacancy-code/checks/control.py
+0c81f3f217b1a390dfff6daee515dad23c7a8d447618ed8f80ef879f01bce081  03-research/phase-2085-vacancy-code/experiments/control.txt

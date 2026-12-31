@@ -60602,3 +60602,195 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Algebra only.
 - **Reopens if** Other kernels.
 - **Where** [Proof](../03-research/phase-2082-thermal-reads/LAW.md)
+
+### 2083-1 — Depth
+- **Target** Dense records?
+- **Idea** Tilt the event. Price only interval lengths.
+- **Outcome** PROVED. Thermal suppression is uniform over disjoint adaptive occupation trees of arbitrary depth. The two recovery thresholds survive.
+- **Why it stops** Disjoint rows.
+- **Reopens if** Overlapping instruments.
+- **Where** [Proof](../03-research/phase-2083-dense-reads/LAW.md)
+
+### 2083-2 — Thinning
+- **Target** Ideal counters?
+- **Idea** Preserve the background. Polarize the affine update.
+- **Outcome** PROVED. Virtual thinning costs factor two.
+- **Why it stops** One incident electron.
+- **Reopens if** Multiple excitations.
+- **Where** [Proof](../03-research/phase-2083-dense-reads/LAW.md)
+
+### 2083-3 — Branch
+- **Target** Tree norm?
+- **Idea** Dilate child contractions. Bound the idempotent.
+- **Outcome** PROVED. Branch costs are quadratic in local oscillation.
+- **Why it stops** Classical branches.
+- **Reopens if** Coherent feedback.
+- **Where** [Proof](../03-research/phase-2083-dense-reads/LAW.md)
+
+### 2083-4 — Kernel
+- **Target** Thermal purification?
+- **Idea** Double the line. Estimate the weighted commutator.
+- **Outcome** PROVED. Squared Hilbert-Schmidt cost bounded by nine times slope squared times gap over kappa.
+- **Why it stops** Equilibrium line.
+- **Reopens if** Different kernel.
+- **Where** [Proof](../03-research/phase-2083-dense-reads/LAW.md)
+
+### 2083-5 — Limit
+- **Target** Infinite sea?
+- **Idea** Slice the compressed multiplier. Differentiate finite Slater norms.
+- **Outcome** PROVED. Tilt norm product bound survives the limit.
+- **Why it stops** Fixed ramp per limit.
+- **Reopens if** Nonquasifree bath.
+- **Where** [Proof](../03-research/phase-2083-dense-reads/LAW.md)
+
+### 2083-6 — Transition
+- **Target** Transition?
+- **Idea** Insert inverse weights. Optimize slope.
+- **Outcome** PROVED. Uniform exponential gap decay.
+- **Why it stops** Fixed width.
+- **Reopens if** Growing widths.
+- **Where** [Proof](../03-research/phase-2083-dense-reads/LAW.md)
+
+### 2083-7 — Risk
+- **Target** Risk?
+- **Idea** Truncate separated packets. Couple histories.
+- **Outcome** PROVED. Thermal necessity holds without depth restriction.
+- **Why it stops** Independent trials.
+- **Reopens if** Coherent records.
+- **Where** [Proof](../03-research/phase-2083-dense-reads/LAW.md)
+
+### 2083-8 — Replay
+- **Target** Replay?
+- **Idea** Check triangular slack. Bound integral constants.
+- **Outcome** NUMERICAL. 3135 branch checks passed.
+- **Why it stops** Finite examples.
+- **Reopens if** Other parameters.
+- **Where** [Proof](../03-research/phase-2083-dense-reads/LAW.md)
+
+### 2084-1 — Criterion
+- **Target** Joint criterion?
+- **Idea** Tilt through memory links. Match two protocols.
+- **Outcome** PROVED. Polynomial recovery in the cell receiver is governed jointly by aperture and the smaller of thermal and charged-memory decay rates.
+- **Why it stops** Fixed charged width.
+- **Reopens if** Growing memory.
+- **Where** [Proof](../03-research/phase-2084-charge-memory/LAW.md)
+
+### 2084-2 — Model
+- **Target** Receiver model?
+- **Idea** Separate neutral and charged storage. Require local fresh inputs.
+- **Outcome** PROVED. Overlapping histories allowed with finite charged memory.
+- **Why it stops** Cell convention.
+- **Reopens if** More general processes.
+- **Where** [Proof](../03-research/phase-2084-charge-memory/LAW.md)
+
+### 2084-3 — Channel
+- **Target** Passive norm?
+- **Idea** Factor the transformed channel. Bound exterior lifts.
+- **Outcome** PROVED. Quadratic similarity cost with spectators.
+- **Why it stops** Strict contraction.
+- **Reopens if** Lossless directions.
+- **Where** [Proof](../03-research/phase-2084-charge-memory/LAW.md)
+
+### 2084-4 — Local
+- **Target** Local price?
+- **Idea** Use virtual thinning. Sum oscillations.
+- **Outcome** PROVED. Cell cost independent of depth.
+- **Why it stops** Fixed local rank.
+- **Reopens if** Growing rank.
+- **Where** [Proof](../03-research/phase-2084-charge-memory/LAW.md)
+
+### 2084-5 — Links
+- **Target** Storage?
+- **Idea** Bound each loss link. Cancel invariant gates.
+- **Outcome** PROVED. Log cost scales with charged width over loss rate.
+- **Why it stops** Vacuum damping.
+- **Reopens if** Thermal links.
+- **Where** [Proof](../03-research/phase-2084-charge-memory/LAW.md)
+
+### 2084-6 — Bound
+- **Target** Converse?
+- **Idea** Combine bath and storage. Truncate separated packets.
+- **Outcome** PROVED. Exponential suppression at the smaller rate.
+- **Why it stops** Fixed dimensions.
+- **Reopens if** Many modes.
+- **Where** [Proof](../03-research/phase-2084-charge-memory/LAW.md)
+
+### 2084-7 — Attainment
+- **Target** Upper bound?
+- **Idea** Select thermal exchange or direct memory. Match gates.
+- **Outcome** PROVED. Either mechanism suffices with adequate aperture.
+- **Why it stops** Known parameters.
+- **Reopens if** Calibration drift.
+- **Where** [Proof](../03-research/phase-2084-charge-memory/LAW.md)
+
+### 2084-8 — Replay
+- **Target** Replay?
+- **Idea** Check completion. Test link bounds.
+- **Outcome** NUMERICAL. 406 completion and 189 link tests passed.
+- **Why it stops** Scalar tests.
+- **Reopens if** Other channels.
+- **Where** [Proof](../03-research/phase-2084-charge-memory/LAW.md)
+
+### 2085-1 — Width
+- **Target** Width law?
+- **Idea** Price memory in the converse. Construct a code.
+- **Outcome** PROVED. The charged memory width divides the effective loss rate in the polynomial recovery criterion. A neutral-labeled vacancy code attains the single-link affinity.
+- **Why it stops** Ideal cell gates.
+- **Reopens if** Bounded controls.
+- **Where** [Proof](../03-research/phase-2085-vacancy-code/LAW.md)
+
+### 2085-2 — Optimum
+- **Target** One-link optimum?
+- **Idea** Resolve lost number. Compare adjacent binomials.
+- **Outcome** PROVED. Top adjacent charges maximize the affinity bound.
+- **Why it stops** Fixed supply offset.
+- **Reopens if** Other resources.
+- **Where** [Proof](../03-research/phase-2085-vacancy-code/LAW.md)
+
+### 2085-3 — Code
+- **Target** Attainment?
+- **Idea** Label a delocalized vacancy. Uncompute losses coherently.
+- **Outcome** PROVED. One neutral label per configuration suffices.
+- **Why it stops** Trusted neutral storage.
+- **Reopens if** Noisy labels.
+- **Where** [Proof](../03-research/phase-2085-vacancy-code/LAW.md)
+
+### 2085-4 — Rate
+- **Target** Rate?
+- **Idea** Bound likelihood variation. Center the lost count.
+- **Outcome** PROVED. Negative log contrast scales as integrated rate over width.
+- **Why it stops** Bounded link duration.
+- **Reopens if** Longer delays.
+- **Where** [Proof](../03-research/phase-2085-vacancy-code/LAW.md)
+
+### 2085-5 — Necessity
+- **Target** Converse?
+- **Idea** Track constants in the tilted proof. Separate packets.
+- **Outcome** PROVED. The smaller of thermal rate and width-adjusted loss gives the obstruction.
+- **Why it stops** Fixed row rank.
+- **Reopens if** Varying row rank.
+- **Where** [Proof](../03-research/phase-2085-vacancy-code/LAW.md)
+
+### 2085-6 — Recovery
+- **Target** State recovery?
+- **Idea** Transmit one piece at a time. Polarize with a later piece.
+- **Outcome** PROVED. Width and aperture conditions suffice.
+- **Why it stops** Unpriced local gate latency.
+- **Reopens if** Finite-time correction.
+- **Where** [Proof](../03-research/phase-2085-vacancy-code/LAW.md)
+
+### 2085-7 — Example
+- **Target** Example?
+- **Idea** Compare one hundred links. Count fresh particles.
+- **Outcome** PROVED. 64 modes retain above .978345798 at .9 survival per link.
+- **Why it stops** Contrast only.
+- **Reopens if** Device model.
+- **Where** [Proof](../03-research/phase-2085-vacancy-code/LAW.md)
+
+### 2085-8 — Replay
+- **Target** Replay?
+- **Idea** Bracket affinities. Verify both inequalities.
+- **Outcome** NUMERICAL. 192 width-survival cases checked.
+- **Why it stops** Finite examples.
+- **Reopens if** Other links.
+- **Where** [Proof](../03-research/phase-2085-vacancy-code/LAW.md)

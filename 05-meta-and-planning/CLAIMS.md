@@ -9663,3 +9663,27 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | TR2082F | Square-root tails require inverse-log cooling. | PROVED | DERIVED | [Proof](../03-research/phase-2082-thermal-reads/LAW.md) |
 | TR2082G | Residual sharp occupation restores ideal rate. | NO-GO | DERIVED | [Proof](../03-research/phase-2082-thermal-reads/LAW.md) |
 | TR2082H | Ninety identities verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2082-thermal-reads/LAW.md) |
+| DR2083A | Thermal suppression is uniform over disjoint adaptive occupation trees of arbitrary depth. The two recovery thresholds survive. | PROVED | DERIVED | [Proof](../03-research/phase-2083-dense-reads/LAW.md) |
+| DR2083B | Virtual thinning costs factor two. | PROVED | DERIVED | [Proof](../03-research/phase-2083-dense-reads/LAW.md) |
+| DR2083C | Branch costs are quadratic in local oscillation. | PROVED | DERIVED | [Proof](../03-research/phase-2083-dense-reads/LAW.md) |
+| DR2083D | Squared Hilbert-Schmidt cost bounded by nine times slope squared times gap over kappa. | PROVED | DERIVED | [Proof](../03-research/phase-2083-dense-reads/LAW.md) |
+| DR2083E | Tilt norm product bound survives the limit. | PROVED | DERIVED | [Proof](../03-research/phase-2083-dense-reads/LAW.md) |
+| DR2083F | Uniform exponential gap decay. | PROVED | DERIVED | [Proof](../03-research/phase-2083-dense-reads/LAW.md) |
+| DR2083G | Thermal necessity holds without depth restriction. | PROVED | DERIVED | [Proof](../03-research/phase-2083-dense-reads/LAW.md) |
+| DR2083H | 3135 branch checks passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2083-dense-reads/LAW.md) |
+| CM2084A | Polynomial recovery in the cell receiver is governed jointly by aperture and the smaller of thermal and charged-memory decay rates. | PROVED | DERIVED | [Proof](../03-research/phase-2084-charge-memory/LAW.md) |
+| CM2084B | Overlapping histories allowed with finite charged memory. | PROVED | DERIVED | [Proof](../03-research/phase-2084-charge-memory/LAW.md) |
+| CM2084C | Quadratic similarity cost with spectators. | PROVED | DERIVED | [Proof](../03-research/phase-2084-charge-memory/LAW.md) |
+| CM2084D | Cell cost independent of depth. | PROVED | DERIVED | [Proof](../03-research/phase-2084-charge-memory/LAW.md) |
+| CM2084E | Log cost scales with charged width over loss rate. | PROVED | DERIVED | [Proof](../03-research/phase-2084-charge-memory/LAW.md) |
+| CM2084F | Exponential suppression at the smaller rate. | PROVED | DERIVED | [Proof](../03-research/phase-2084-charge-memory/LAW.md) |
+| CM2084G | Either mechanism suffices with adequate aperture. | PROVED | DERIVED | [Proof](../03-research/phase-2084-charge-memory/LAW.md) |
+| CM2084H | 406 completion and 189 link tests passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2084-charge-memory/LAW.md) |
+| VC2085A | The charged memory width divides the effective loss rate in the polynomial recovery criterion. A neutral-labeled vacancy code attains the single-link affinity. | PROVED | DERIVED | [Proof](../03-research/phase-2085-vacancy-code/LAW.md) |
+| VC2085B | Top adjacent charges maximize the affinity bound. | PROVED | DERIVED | [Proof](../03-research/phase-2085-vacancy-code/LAW.md) |
+| VC2085C | One neutral label per configuration suffices. | PROVED | DERIVED | [Proof](../03-research/phase-2085-vacancy-code/LAW.md) |
+| VC2085D | Negative log contrast scales as integrated rate over width. | PROVED | DERIVED | [Proof](../03-research/phase-2085-vacancy-code/LAW.md) |
+| VC2085E | The smaller of thermal rate and width-adjusted loss gives the obstruction. | PROVED | DERIVED | [Proof](../03-research/phase-2085-vacancy-code/LAW.md) |
+| VC2085F | Width and aperture conditions suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2085-vacancy-code/LAW.md) |
+| VC2085G | 64 modes retain above .978345798 at .9 survival per link. | PROVED | DERIVED | [Proof](../03-research/phase-2085-vacancy-code/LAW.md) |
+| VC2085H | 192 width-survival cases checked. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2085-vacancy-code/LAW.md) |

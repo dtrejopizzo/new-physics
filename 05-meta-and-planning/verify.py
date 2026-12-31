@@ -17,6 +17,9 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2085-vacancy-code/checks/control.py": ("d54ced59b8e0f7d944f6058480443fba7f3b293f4d33febd8218829d3489a6fa", "03-research/phase-2085-vacancy-code/experiments/control.txt"),
+    "03-research/phase-2084-charge-memory/checks/control.py": ("d66d8e3452f936d9d355d1acb901daca4053d72539d8deeb871e8506f392935c", "03-research/phase-2084-charge-memory/experiments/control.txt"),
+    "03-research/phase-2083-dense-reads/checks/control.py": ("a5b82ebc88ce933eda09850720a1edda6ceed1a84facbc8ca1f7dbc2ecd3a997", "03-research/phase-2083-dense-reads/experiments/control.txt"),
     "03-research/phase-2082-thermal-reads/checks/control.py": ("3efad5147968141d357d92d4d358656dadf8ed6ba5cb215f3e777e6c0ccf4171", "03-research/phase-2082-thermal-reads/experiments/control.txt"),
     "03-research/phase-2081-sequential-sea/checks/control.py": ("4e21b4eaafc75661557d2de5c40ad25b49e4cbd6883d0f60b82ac1ccfbc06d37", "03-research/phase-2081-sequential-sea/experiments/control.txt"),
     "03-research/phase-2080-capture-lifetime/checks/control.py": ("e11ba0fda3c9ab446691516fb17a202af4586d4ab735cc47628f87c7f9a62108", "03-research/phase-2080-capture-lifetime/experiments/control.txt"),
