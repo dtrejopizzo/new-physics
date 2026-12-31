@@ -64674,3 +64674,59 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Two species evaluated.
 - **Reopens if** Full inverse certificate.
 - **Where** [Proof](../03-research/phase-2146-cubic-residual/LAW.md)
+
+### 2147-1 — Model
+- **Target** Which invariant?
+- **Idea** Separate finite metric from decision passage. Fix faithful designs.
+- **Outcome** CONDITIONAL. Interpretation uses CR2146.
+- **Why it stops** Iterated limits.
+- **Reopens if** Independent review.
+- **Where** [Proof](../03-research/phase-2147-spectral-width/LAW.md)
+
+### 2147-2 — Measure
+- **Target** Which spectrum?
+- **Idea** Diagonalize ordered covariance. Weight by score.
+- **Outcome** PROVED. Even modular frequencies determine the moments.
+- **Why it stops** Faithful states.
+- **Reopens if** Support change.
+- **Where** [Proof](../03-research/phase-2147-spectral-width/LAW.md)
+
+### 2147-3 — Inverse
+- **Target** Full inverse?
+- **Idea** Resolve the cubic tensor. Sum spatial contractions.
+- **Outcome** PROVED. Triple integral gives full coefficient.
+- **Why it stops** Finite model.
+- **Reopens if** Continuum extension.
+- **Where** [Proof](../03-research/phase-2147-spectral-width/LAW.md)
+
+### 2147-4 — Width
+- **Target** Sharp compression?
+- **Idea** Average signs. Compare convex functions.
+- **Outcome** PROVED. Constant magnitude is necessary and sufficient for equality.
+- **Why it stops** Fixed moments.
+- **Reopens if** Additional constraints.
+- **Where** [Proof](../03-research/phase-2147-spectral-width/LAW.md)
+
+### 2147-5 — Examples
+- **Target** Moment sufficiency?
+- **Idea** Build two-level blocks. Match moments.
+- **Outcome** PROVED. Identical moments allow distinct cubic gains.
+- **Why it stops** Local families.
+- **Reopens if** Hardware restrictions.
+- **Where** [Proof](../03-research/phase-2147-spectral-width/LAW.md)
+
+### 2147-6 — Numbers
+- **Target** Numerics?
+- **Idea** Enclose eigenprojectors. Sum ordered triples.
+- **Outcome** NUMERICAL. Two species retain over 98 percent of both coefficients.
+- **Why it stops** Specified designs.
+- **Reopens if** New filters.
+- **Where** [Proof](../03-research/phase-2147-spectral-width/LAW.md)
+
+### 2147-7 — Price
+- **Target** Control price?
+- **Idea** Compare compression with synthesis. Price resources.
+- **Outcome** OPEN. Finite control budget open.
+- **Why it stops** Coefficient only.
+- **Reopens if** Explicit synthesis.
+- **Where** [Proof](../03-research/phase-2147-spectral-width/LAW.md)

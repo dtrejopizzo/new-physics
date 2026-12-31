@@ -278,3 +278,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2145](../03-research/phase-2145-radial-control/LAW.md) The isotropic Fourier class has exact eighth-order supremum a w²/810 and a finite control above 99.6 percent of it. Priority open.
 
 [2146](../03-research/phase-2146-cubic-residual/LAW.md) A cubic metric solve characterizes the unrestricted eighth-order gain. Two species already exceed the single-triple supremum by a factor above 2.16. Priority open.
+
+[2147](../03-research/phase-2147-spectral-width/LAW.md) A score-weighted spectral integral evaluates the cubic inverse. Two species are sharp exactly at constant absolute frequency. Priority open.

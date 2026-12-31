@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2147-spectral-width/checks/control.py": ("e210db6fde71f05fd41debbb29ffaee4802f99c264e40dcd31d7cd4b4734ae28", "03-research/phase-2147-spectral-width/experiments/control.txt"),
     "03-research/phase-2146-cubic-residual/checks/control.py": ("6aa7a156acc08cd2cd7cbfc9d1ca791a5c8712f2fa626b6b0bdf2177108e3629", "03-research/phase-2146-cubic-residual/experiments/control.txt"),
     "03-research/phase-2145-radial-control/checks/control.py": ("5b1aa04aabda4acd06faf22a965c34b642bab1e40604c13dc0e700ca811a28e4", "03-research/phase-2145-radial-control/experiments/control.txt"),
     "03-research/phase-2144-coherent-kick/checks/control.py": ("bc1f0f6ecaaab021e50c6cc535c6ef615ff177e7bdf14d909cda553462f8eee7", "03-research/phase-2144-coherent-kick/experiments/control.txt"),

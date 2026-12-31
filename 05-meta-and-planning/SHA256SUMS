@@ -4406,3 +4406,5 @@ bc1f0f6ecaaab021e50c6cc535c6ef615ff177e7bdf14d909cda553462f8eee7  03-research/ph
 d41fa3fdff91ce4549a3bf72b10fc320424831f070a1ea534dfbcc84910a1409  03-research/phase-2145-radial-control/experiments/control.txt
 6aa7a156acc08cd2cd7cbfc9d1ca791a5c8712f2fa626b6b0bdf2177108e3629  03-research/phase-2146-cubic-residual/checks/control.py
 2e48017c972132a18ff2bec800f5fc356a66d32467922d233bc14922c63aea43  03-research/phase-2146-cubic-residual/experiments/control.txt
+e210db6fde71f05fd41debbb29ffaee4802f99c264e40dcd31d7cd4b4734ae28  03-research/phase-2147-spectral-width/checks/control.py
+f56143efc4aa15efb73fe9f55628a6912c6119e4750194e3b1ae013d6cb5e5da  03-research/phase-2147-spectral-width/experiments/control.txt

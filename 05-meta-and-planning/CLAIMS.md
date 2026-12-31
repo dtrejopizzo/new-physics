@@ -10172,3 +10172,10 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | CR2146F | The coefficient equals the cubic norm squared. | PROVED | DERIVED | [Proof](../03-research/phase-2146-cubic-residual/LAW.md) |
 | CR2146G | Gain coefficient exceeds 2.16 times the radial supremum. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2146-cubic-residual/LAW.md) |
 | CR2146H | Numerical enclosure and independent review open. | OPEN | DERIVED | [Proof](../03-research/phase-2146-cubic-residual/LAW.md) |
+| SW2147A | Interpretation uses CR2146. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2147-spectral-width/LAW.md) |
+| SW2147B | Even modular frequencies determine the moments. | PROVED | DERIVED | [Proof](../03-research/phase-2147-spectral-width/LAW.md) |
+| SW2147C | Triple integral gives full coefficient. | PROVED | DERIVED | [Proof](../03-research/phase-2147-spectral-width/LAW.md) |
+| SW2147D | Constant magnitude is necessary and sufficient for equality. | PROVED | DERIVED | [Proof](../03-research/phase-2147-spectral-width/LAW.md) |
+| SW2147E | Identical moments allow distinct cubic gains. | PROVED | DERIVED | [Proof](../03-research/phase-2147-spectral-width/LAW.md) |
+| SW2147F | Two species retain over 98 percent of both coefficients. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2147-spectral-width/LAW.md) |
+| SW2147G | Finite control budget open. | OPEN | DERIVED | [Proof](../03-research/phase-2147-spectral-width/LAW.md) |
