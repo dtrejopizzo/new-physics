@@ -65594,3 +65594,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Pilot only.
 - **Reopens if** Use signal outcomes.
 - **Where** [Proof](../03-research/phase-2161-tracked-banks/LAW.md)
+
+### 2162-1 — Experiment
+- **Target** Experiment?
+- **Idea** Pin endpoints. Vary one bank.
+- **Outcome** CONDITIONAL. Two admissible opposite paths.
+- **Why it stops** Fixed schedule.
+- **Reopens if** New probing.
+- **Where** [Proof](../03-research/phase-2162-hidden-motion/LAW.md)
+
+### 2162-2 — Uniform
+- **Target** Uniform gain recovery?
+- **Idea** Use maximal mixing. Compare all labels.
+- **Outcome** NO-GO. Exact pinned midpoint absolute minimax risk LT/2.
+- **Why it stops** Source ball includes zero.
+- **Reopens if** Polarization promise.
+- **Where** [Proof](../03-research/phase-2162-hidden-motion/LAW.md)
+
+### 2162-3 — Distance
+- **Target** Nonzero states?
+- **Idea** Purify square roots. Bound rotations.
+- **Outcome** PROVED. Qubit distance controlled by length and pulse count.
+- **Why it stops** Independent inputs.
+- **Reopens if** Entangled states.
+- **Where** [Proof](../03-research/phase-2162-hidden-motion/LAW.md)
+
+### 2162-4 — Records
+- **Target** Collective records?
+- **Idea** Tensor purifications. Average common labels.
+- **Outcome** PROVED. Variation bounded for every joint readout.
+- **Why it stops** No input purification.
+- **Reopens if** Side channel.
+- **Where** [Proof](../03-research/phase-2162-hidden-motion/LAW.md)
+
+### 2162-5 — Exposure
+- **Target** Exposure?
+- **Idea** Count active pulses. Bound second moments.
+- **Outcome** PROVED. Second moment at most 187 times 37/6.
+- **Why it stops** Conservative count.
+- **Reopens if** Different loop design.
+- **Where** [Proof](../03-research/phase-2162-hidden-motion/LAW.md)
+
+### 2162-6 — Sensitivity
+- **Target** Local sensitivity?
+- **Idea** Project nuisance score. Optimize exposure variance.
+- **Outcome** PROVED. Equal endpoint weights maximize local projected information.
+- **Why it stops** Unknown transverse amplitude.
+- **Reopens if** Joint calibration.
+- **Where** [Proof](../03-research/phase-2162-hidden-motion/LAW.md)
+
+### 2162-7 — Test
+- **Target** Test?
+- **Idea** Sum rational exposure. Round upward.
+- **Outcome** NUMERICAL. Success below 53.12 percent even at radius .15.
+- **Why it stops** Selected paths.
+- **Reopens if** Other schedules.
+- **Where** [Proof](../03-research/phase-2162-hidden-motion/LAW.md)
+
+### 2162-8 — Target
+- **Target** Implication?
+- **Idea** Separate target and nuisance. Compare incident states.
+- **Outcome** OPEN. Cross-state ambiguity open.
+- **Why it stops** Same-state tests.
+- **Reopens if** Different source alternatives.
+- **Where** [Proof](../03-research/phase-2162-hidden-motion/LAW.md)

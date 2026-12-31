@@ -10287,3 +10287,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | TB2161F | 77688 electrons at most in selected schedule. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2161-tracked-banks/LAW.md) |
 | TB2161G | At least 4.0866 percent at 20 mrad and n=34. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2161-tracked-banks/LAW.md) |
 | TB2161H | Pilot-only midpoint error at least LT/2 in worst case. | NO-GO | DERIVED | [Proof](../03-research/phase-2161-tracked-banks/LAW.md) |
+| HM2162A | Two admissible opposite paths. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2162-hidden-motion/LAW.md) |
+| HM2162B | Exact pinned midpoint absolute minimax risk LT/2. | NO-GO | DERIVED | [Proof](../03-research/phase-2162-hidden-motion/LAW.md) |
+| HM2162C | Qubit distance controlled by length and pulse count. | PROVED | DERIVED | [Proof](../03-research/phase-2162-hidden-motion/LAW.md) |
+| HM2162D | Variation bounded for every joint readout. | PROVED | DERIVED | [Proof](../03-research/phase-2162-hidden-motion/LAW.md) |
+| HM2162E | Second moment at most 187 times 37/6. | PROVED | DERIVED | [Proof](../03-research/phase-2162-hidden-motion/LAW.md) |
+| HM2162F | Equal endpoint weights maximize local projected information. | PROVED | DERIVED | [Proof](../03-research/phase-2162-hidden-motion/LAW.md) |
+| HM2162G | Success below 53.12 percent even at radius .15. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2162-hidden-motion/LAW.md) |
+| HM2162H | Cross-state ambiguity open. | OPEN | DERIVED | [Proof](../03-research/phase-2162-hidden-motion/LAW.md) |

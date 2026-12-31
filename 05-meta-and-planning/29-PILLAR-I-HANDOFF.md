@@ -308,3 +308,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2160](../03-research/phase-2160-direct-banks/LAW.md) Direct multi-length calibration resolves the earlier alias and retains over two percent savings under stronger storage assumptions. Priority open.
 
 [2161](../03-research/phase-2161-tracked-banks/LAW.md) Six refreshed groups preserve over four percent paid savings for Lipschitz gain drift under the specified timing and storage assumptions. Priority open.
+
+[2162](../03-research/phase-2162-hidden-motion/LAW.md) Even the corrected quantum outputs cannot uniformly resolve hidden gain excursions. Opposite tents have optimal success below 53.12 percent in the selected group. Priority open.
