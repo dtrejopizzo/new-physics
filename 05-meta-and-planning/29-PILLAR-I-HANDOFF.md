@@ -248,3 +248,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2130](../03-research/phase-2130-projected-replacement/LAW.md) After local projection, twenty ppm record contamination changes relative orientation advantage by less than 0.16 percentage points. Priority open.
 
 [2131](../03-research/phase-2131-projection-transform/LAW.md) Scalar slice laws recover projected risk with shared calibration. The retained angular and mask integrals remain unevaluated. Priority open.
+
+[2132](../03-research/phase-2132-boundary-exclusion/LAW.md) A directional fourth-moment bound excludes all four raw robust witnesses after projection at both captures. Priority open.

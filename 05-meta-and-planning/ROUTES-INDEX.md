@@ -63738,3 +63738,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Retained transforms pending.
 - **Reopens if** Independent review.
 - **Where** [Proof](../03-research/phase-2131-projection-transform/LAW.md)
+
+### 2132-1 — Record
+- **Target** Which point?
+- **Idea** Fix nuisance A. Randomize the boundary axis.
+- **Outcome** CONDITIONAL. One target gives a lower test for each fit.
+- **Why it stops** Specific witnesses.
+- **Reopens if** Other fits.
+- **Where** [Proof](../03-research/phase-2132-boundary-exclusion/LAW.md)
+
+### 2132-2 — Geometry
+- **Target** Projection correction?
+- **Idea** Weight transverse deviations. Split at twice the radius.
+- **Outcome** PROVED. A sharp directional fourth-moment majorant holds under three inequalities.
+- **Why it stops** Inward means.
+- **Reopens if** Small bias.
+- **Where** [Proof](../03-research/phase-2132-boundary-exclusion/LAW.md)
+
+### 2132-3 — Reference
+- **Target** Reference?
+- **Idea** Freeze the gain. Retain orientation.
+- **Outcome** PROVED. Axial variances include same-site covariance.
+- **Why it stops** Reference fit.
+- **Reopens if** Different tags.
+- **Where** [Proof](../03-research/phase-2132-boundary-exclusion/LAW.md)
+
+### 2132-4 — Moments
+- **Target** Fourth moments?
+- **Idea** Condition on earlier momenta. Combine scalar bounds.
+- **Outcome** PROVED. Joint fourth moments admit a trace envelope without independent axes.
+- **Why it stops** Gaussian line.
+- **Reopens if** Other channels.
+- **Where** [Proof](../03-research/phase-2132-boundary-exclusion/LAW.md)
+
+### 2132-5 — Transfer
+- **Target** Restore gain?
+- **Idea** Price leave-out distance. Apply nonexpansiveness.
+- **Outcome** PROVED. The ordered calibration perturbation transfers through projection.
+- **Why it stops** Lipschitz cost.
+- **Reopens if** Sharper coupling.
+- **Where** [Proof](../03-research/phase-2132-boundary-exclusion/LAW.md)
+
+### 2132-6 — Numbers
+- **Target** Numbers?
+- **Idea** Split moment contractions by axis. Round roots.
+- **Outcome** NUMERICAL. The smallest boundary RMS margin exceeds .000130.
+- **Why it stops** Fixed test point.
+- **Reopens if** Independent audit.
+- **Where** [Proof](../03-research/phase-2132-boundary-exclusion/LAW.md)
+
+### 2132-7 — Exclusion
+- **Target** Competitive?
+- **Idea** Compare to the feasible baseline. Extend by continuity.
+- **Outcome** NO-GO. Both raw witnesses at each capture fail after projection.
+- **Why it stops** Not optimized projected fits.
+- **Reopens if** Different coefficients.
+- **Where** [Proof](../03-research/phase-2132-boundary-exclusion/LAW.md)
+
+### 2132-8 — Weak bias
+- **Target** Weak bias?
+- **Idea** Inspect the denominator. Target the remaining region.
+- **Outcome** OPEN. Near-boundary weak-bias ordering remains open.
+- **Why it stops** Fourth-moment slack.
+- **Reopens if** Tail integration.
+- **Where** [Proof](../03-research/phase-2132-boundary-exclusion/LAW.md)

@@ -10055,3 +10055,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | PT2131F | A finite frequency formula retains angular information. | PROVED | DERIVED | [Proof](../03-research/phase-2131-projection-transform/LAW.md) |
 | PT2131G | Finite transfer avoids differentiating projection. | PROVED | DERIVED | [Proof](../03-research/phase-2131-projection-transform/LAW.md) |
 | PT2131H | Transfer and multi-batch remainder together cost less than five times ten to the minus eleven for the tested fits. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2131-projection-transform/LAW.md) |
+| BE2132A | One target gives a lower test for each fit. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2132-boundary-exclusion/LAW.md) |
+| BE2132B | A sharp directional fourth-moment majorant holds under three inequalities. | PROVED | DERIVED | [Proof](../03-research/phase-2132-boundary-exclusion/LAW.md) |
+| BE2132C | Axial variances include same-site covariance. | PROVED | DERIVED | [Proof](../03-research/phase-2132-boundary-exclusion/LAW.md) |
+| BE2132D | Joint fourth moments admit a trace envelope without independent axes. | PROVED | DERIVED | [Proof](../03-research/phase-2132-boundary-exclusion/LAW.md) |
+| BE2132E | The ordered calibration perturbation transfers through projection. | PROVED | DERIVED | [Proof](../03-research/phase-2132-boundary-exclusion/LAW.md) |
+| BE2132F | The smallest boundary RMS margin exceeds .000130. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2132-boundary-exclusion/LAW.md) |
+| BE2132G | Both raw witnesses at each capture fail after projection. | NO-GO | DERIVED | [Proof](../03-research/phase-2132-boundary-exclusion/LAW.md) |
+| BE2132H | Near-boundary weak-bias ordering remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2132-boundary-exclusion/LAW.md) |
