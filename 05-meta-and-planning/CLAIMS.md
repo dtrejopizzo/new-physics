@@ -10187,3 +10187,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | PK2148F | Parametric slew and error prescription. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2148-priced-kick/LAW.md) |
 | PK2148G | Over 97 percent retained for both designs. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2148-priced-kick/LAW.md) |
 | PK2148H | Realizable advantage open. | OPEN | DERIVED | [Proof](../03-research/phase-2148-priced-kick/LAW.md) |
+| WC2149A | Balanced independent sites. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2149-weak-ceiling/LAW.md) |
+| WC2149B | Uniform direct risk upper bound. | PROVED | DERIVED | [Proof](../03-research/phase-2149-weak-ceiling/LAW.md) |
+| WC2149C | Finite lower bound allows bias. | PROVED | DERIVED | [Proof](../03-research/phase-2149-weak-ceiling/LAW.md) |
+| WC2149D | Largest bound at scaled half radius. | PROVED | DERIVED | [Proof](../03-research/phase-2149-weak-ceiling/LAW.md) |
+| WC2149E | 96 rotations preserve eighth order. | PROVED | DERIVED | [Proof](../03-research/phase-2149-weak-ceiling/LAW.md) |
+| WC2149F | Direct gain ceilings 0.7170 and 0.8337 percent. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2149-weak-ceiling/LAW.md) |
+| WC2149G | Ten percent impossible. | NO-GO | DERIVED | [Proof](../03-research/phase-2149-weak-ceiling/LAW.md) |
+| WC2149H | Larger signals open. | OPEN | DERIVED | [Proof](../03-research/phase-2149-weak-ceiling/LAW.md) |

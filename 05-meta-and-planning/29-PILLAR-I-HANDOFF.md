@@ -282,3 +282,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2147](../03-research/phase-2147-spectral-width/LAW.md) A score-weighted spectral integral evaluates the cubic inverse. Two species are sharp exactly at constant absolute frequency. Priority open.
 
 [2148](../03-research/phase-2148-priced-kick/LAW.md) A 48-harmonic rotation keeps over 97 percent of the weak coefficient with a serial linear-size circuit under ideal charge controls. Priority open.
+
+[2149](../03-research/phase-2149-weak-ceiling/LAW.md) At every balanced size the weak-ball minimax gain over direct counting is below 0.834 percent. One sweep retains the asymptotic correction. Priority open.

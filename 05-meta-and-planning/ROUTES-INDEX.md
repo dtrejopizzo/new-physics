@@ -64794,3 +64794,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** No shot guarantee.
 - **Reopens if** Control bound.
 - **Where** [Proof](../03-research/phase-2148-priced-kick/LAW.md)
+
+### 2149-1 — Model
+- **Target** Which ceiling?
+- **Idea** Fix the incident ball. Compare retained outputs.
+- **Outcome** CONDITIONAL. Balanced independent sites.
+- **Why it stops** Fixed designs.
+- **Reopens if** New inputs.
+- **Where** [Proof](../03-research/phase-2149-weak-ceiling/LAW.md)
+
+### 2149-2 — Reference
+- **Target** Reference?
+- **Idea** Shrink first occupations. Sum variances.
+- **Outcome** PROVED. Uniform direct risk upper bound.
+- **Why it stops** Known radius.
+- **Reopens if** Different loss.
+- **Where** [Proof](../03-research/phase-2149-weak-ceiling/LAW.md)
+
+### 2149-3 — Lower
+- **Target** All-record bound?
+- **Idea** Separate odd subsets. Use Jordan ordering.
+- **Outcome** PROVED. Finite lower bound allows bias.
+- **Why it stops** Weak ball.
+- **Reopens if** New prior.
+- **Where** [Proof](../03-research/phase-2149-weak-ceiling/LAW.md)
+
+### 2149-4 — Relative
+- **Target** Uniform gain?
+- **Idea** Bound odd tails. Compare radii.
+- **Outcome** PROVED. Largest bound at scaled half radius.
+- **Why it stops** Two settings.
+- **Reopens if** Larger ball.
+- **Where** [Proof](../03-research/phase-2149-weak-ceiling/LAW.md)
+
+### 2149-5 — Sweep
+- **Target** Shorter control?
+- **Idea** Use one sweep. Compare residual risks.
+- **Outcome** PROVED. 96 rotations preserve eighth order.
+- **Why it stops** Asymptotic coefficient.
+- **Reopens if** Finite errors.
+- **Where** [Proof](../03-research/phase-2149-weak-ceiling/LAW.md)
+
+### 2149-6 — Numbers
+- **Target** Prices?
+- **Idea** Solve information traces. Count operations.
+- **Outcome** NUMERICAL. Direct gain ceilings 0.7170 and 0.8337 percent.
+- **Why it stops** Specified designs.
+- **Reopens if** New design.
+- **Where** [Proof](../03-research/phase-2149-weak-ceiling/LAW.md)
+
+### 2149-7 — Ceiling
+- **Target** Macroscopic risk?
+- **Idea** Compare ceiling with ten percent. Allow all joint records.
+- **Outcome** NO-GO. Ten percent impossible.
+- **Why it stops** Weak squared risk.
+- **Reopens if** Other signal regime or loss.
+- **Where** [Proof](../03-research/phase-2149-weak-ceiling/LAW.md)
+
+### 2149-8 — Next
+- **Target** Next regime?
+- **Idea** Increase radius. Compare optimized references.
+- **Outcome** OPEN. Larger signals open.
+- **Why it stops** Weak bound only.
+- **Reopens if** Larger ball protocol.
+- **Where** [Proof](../03-research/phase-2149-weak-ceiling/LAW.md)
