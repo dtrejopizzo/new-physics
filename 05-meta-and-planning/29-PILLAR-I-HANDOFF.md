@@ -256,3 +256,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2134](../03-research/phase-2134-radial-equalizer/LAW.md) The radial converse caps projected relative savings at 14.93% and 14.24%. The first-derivative relaxation is bracketed within 0.08%. Priority open.
 
 [2135](../03-research/phase-2135-curvature-floor/LAW.md) A simultaneous derivative hierarchy prices curvature strictly beyond the first-order relaxation for both captures. Priority open.
+
+[2136](../03-research/phase-2136-shared-saturation/LAW.md) Balanced mean commutators vanish but a shared classical record loses information in every independent pair. Central hierarchy equality permits at most rank one. Priority open.

@@ -1,0 +1,8 @@
+capture 9/10 a b p g millionths 157565 161132 222750 -67224
+pair trace loss lower millionths, per batch and unrestricted 2300 2300
+occupancy credit ppm lower 60261
+identity response excess lower in quadrillionths: first and simultaneous 1163077 70089
+capture 1 a b p g millionths 181738 185682 247500 -80231
+pair trace loss lower millionths, per batch and unrestricted 2641 2641
+occupancy credit ppm lower 51206
+identity response excess lower in quadrillionths: first and simultaneous 1003666 51394

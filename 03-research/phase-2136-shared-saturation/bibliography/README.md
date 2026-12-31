@@ -1,0 +1,2 @@
+# Screen
+2026-12-31. GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md title scan for SLD, incompatibility, multiparameter bounds and Fisher tradeoffs. Leads include Weight-dependent and weight-independent measures of quantum incompatibility in multiparameter estimation, Approaching the Multiparameter Quantum Cramér-Rao Bound via Classical Correlation and Entangling Measurements and Measurement incompatibility in Bayesian multiparameter quantum estimation. Title-only screen. No result imported. Priority pending.

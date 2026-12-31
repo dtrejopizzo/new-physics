@@ -10087,3 +10087,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | CF2135F | Directed elimination certifies the selected shell prior. | PROVED | DERIVED | [Proof](../03-research/phase-2135-curvature-floor/LAW.md) |
 | CF2135G | Both second-order floors exceed first-order upper witnesses. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2135-curvature-floor/LAW.md) |
 | CF2135H | Attainability under a shared measurement remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2135-curvature-floor/LAW.md) |
+| SS2136A | Mean commutators cancel. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2136-shared-saturation/LAW.md) |
+| SS2136B | A sandwiched commutator bounds paired Fisher loss. | PROVED | DERIVED | [Proof](../03-research/phase-2136-shared-saturation/LAW.md) |
+| SS2136C | Every orthonormal pair has a strictly positive finite-block deficit. | PROVED | DERIVED | [Proof](../03-research/phase-2136-shared-saturation/LAW.md) |
+| SS2136D | Rank at least two pays a first-order excess. | PROVED | DERIVED | [Proof](../03-research/phase-2136-shared-saturation/LAW.md) |
+| SS2136E | A positive fraction of the first-order excess survives in the central hierarchy. | PROVED | DERIVED | [Proof](../03-research/phase-2136-shared-saturation/LAW.md) |
+| SS2136F | Nonconstant central equality requires and permits efficient rank one. | PROVED | DERIVED | [Proof](../03-research/phase-2136-shared-saturation/LAW.md) |
+| SS2136G | Pair deficits exceed .002300 and .002641 at the two captures. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2136-shared-saturation/LAW.md) |
+| SS2136H | Sharp scaling and off-center persistence are open. | OPEN | DERIVED | [Proof](../03-research/phase-2136-shared-saturation/LAW.md) |

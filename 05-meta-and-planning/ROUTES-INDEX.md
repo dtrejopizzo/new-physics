@@ -63994,3 +63994,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Relaxed lower bound.
 - **Reopens if** Equality characterization.
 - **Where** [Proof](../03-research/phase-2135-curvature-floor/LAW.md)
+
+### 2136-1 — Record
+- **Target** Which normalization?
+- **Idea** Use exact central information. Balance proper rotations.
+- **Outcome** CONDITIONAL. Mean commutators cancel.
+- **Why it stops** Center.
+- **Reopens if** Off-center model.
+- **Where** [Proof](../03-research/phase-2136-shared-saturation/LAW.md)
+
+### 2136-2 — Deficit
+- **Target** Physical deficit?
+- **Idea** Dilate the measurement. Compare score residuals.
+- **Outcome** PROVED. A sandwiched commutator bounds paired Fisher loss.
+- **Why it stops** Faithful state.
+- **Reopens if** Support changes.
+- **Where** [Proof](../03-research/phase-2136-shared-saturation/LAW.md)
+
+### 2136-3 — Flags
+- **Target** Nonzero witness?
+- **Idea** Test occupation sectors. Interpolate absolute moments.
+- **Outcome** PROVED. Every orthonormal pair has a strictly positive finite-block deficit.
+- **Why it stops** Fixed bath.
+- **Reopens if** Other sectors.
+- **Where** [Proof](../03-research/phase-2136-shared-saturation/LAW.md)
+
+### 2136-4 — Rank
+- **Target** Response rank?
+- **Idea** Expand the classical residual. Weight pair inequalities.
+- **Outcome** PROVED. Rank at least two pays a first-order excess.
+- **Why it stops** Fixed Jacobian.
+- **Reopens if** Free bias converse.
+- **Where** [Proof](../03-research/phase-2136-shared-saturation/LAW.md)
+
+### 2136-5 — Hierarchy
+- **Target** Higher orders?
+- **Idea** Improve repeated-batch terms. Compare coefficient weights.
+- **Outcome** PROVED. A positive fraction of the first-order excess survives in the central hierarchy.
+- **Why it stops** Specified constants.
+- **Reopens if** Sharper hierarchy.
+- **Where** [Proof](../03-research/phase-2136-shared-saturation/LAW.md)
+
+### 2136-6 — Equality
+- **Target** Saturation?
+- **Idea** Separate constants and efficient directions. Construct a spectral readout.
+- **Outcome** PROVED. Nonconstant central equality requires and permits efficient rank one.
+- **Why it stops** Pointwise.
+- **Reopens if** Uniform tests.
+- **Where** [Proof](../03-research/phase-2136-shared-saturation/LAW.md)
+
+### 2136-7 — Numbers
+- **Target** Bounds?
+- **Idea** Solve the central scores. Price root errors.
+- **Outcome** NUMERICAL. Pair deficits exceed .002300 and .002641 at the two captures.
+- **Why it stops** Absolute units.
+- **Reopens if** Independent audit.
+- **Where** [Proof](../03-research/phase-2136-shared-saturation/LAW.md)
+
+### 2136-8 — Scaling
+- **Target** Scaling?
+- **Idea** Compare extensive information with the obstruction. Vary the block.
+- **Outcome** OPEN. Sharp scaling and off-center persistence are open.
+- **Why it stops** Central witness only.
+- **Reopens if** Uniform commutator bound.
+- **Where** [Proof](../03-research/phase-2136-shared-saturation/LAW.md)
