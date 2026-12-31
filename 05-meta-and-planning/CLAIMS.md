@@ -10375,3 +10375,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | XS2172F | Unbalanced clicks can create spurious phase signal. | NO-GO | DERIVED | [Proof](../03-research/phase-2172-exchange-symmetry/LAW.md) |
 | XS2172G | Upper below 5.764861 against floor above 5.78. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2172-exchange-symmetry/LAW.md) |
 | XS2172H | Unequal calibration open. | OPEN | DERIVED | [Proof](../03-research/phase-2172-exchange-symmetry/LAW.md) |
+| RR2173A | Lossless assignment model. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2173-random-routing/LAW.md) |
+| RR2173B | Skew cancels despite negative click covariance. | PROVED | DERIVED | [Proof](../03-research/phase-2173-random-routing/LAW.md) |
+| RR2173C | Explicit transfer at unequal rates. | PROVED | DERIVED | [Proof](../03-research/phase-2173-random-routing/LAW.md) |
+| RR2173D | Conditional transfer bound. | PROVED | DERIVED | [Proof](../03-research/phase-2173-random-routing/LAW.md) |
+| RR2173E | Joint finite risk certificate. | PROVED | DERIVED | [Proof](../03-research/phase-2173-random-routing/LAW.md) |
+| RR2173F | Below 5.771152 at 250 ppm mean tolerance. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2173-random-routing/LAW.md) |
+| RR2173G | 100000 counts insufficient for uniform 95 percent accuracy at 250 ppm. | NO-GO | DERIVED | [Proof](../03-research/phase-2173-random-routing/LAW.md) |
+| RR2173H | Joint inference open. | OPEN | DERIVED | [Proof](../03-research/phase-2173-random-routing/LAW.md) |

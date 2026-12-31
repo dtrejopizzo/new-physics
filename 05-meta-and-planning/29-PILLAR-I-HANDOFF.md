@@ -330,3 +330,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2171](../03-research/phase-2171-coupled-gap/LAW.md) The original correlation interval beats free allocation in the fixed-tensor two-instrument comparison by over 1.13 percent. Priority open.
 
 [2172](../03-research/phase-2172-exchange-symmetry/LAW.md) Exchange symmetry replaces isotropy by a singlet fraction bound for the fixed-tensor two-instrument comparison under equal flag efficiencies. Priority open.
+
+[2173](../03-research/phase-2173-random-routing/LAW.md) Random spectator routing balances unequal detectors, but the sufficient mean precision cannot be learned uniformly from 100000 ordinary count trials. Priority open.

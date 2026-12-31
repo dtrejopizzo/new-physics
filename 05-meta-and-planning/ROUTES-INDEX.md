@@ -66298,3 +66298,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** No error budget.
 - **Reopens if** Measured rates.
 - **Where** [Proof](../03-research/phase-2172-exchange-symmetry/LAW.md)
+
+### 2173-1 — Switch
+- **Target** Switch?
+- **Idea** Permute paths. Restore labels.
+- **Outcome** CONDITIONAL. Lossless assignment model.
+- **Why it stops** Switch assumed.
+- **Reopens if** Measured loss.
+- **Where** [Proof](../03-research/phase-2173-random-routing/LAW.md)
+
+### 2173-2 — Skew
+- **Target** Skew?
+- **Idea** Average assignments. Condition on totals.
+- **Outcome** PROVED. Skew cancels despite negative click covariance.
+- **Why it stops** Constant rates.
+- **Reopens if** Drift.
+- **Where** [Proof](../03-research/phase-2173-random-routing/LAW.md)
+
+### 2173-3 — Gain
+- **Target** Gain?
+- **Idea** Expand click means. Bound real bias.
+- **Outcome** PROVED. Explicit transfer at unequal rates.
+- **Why it stops** No dark counts.
+- **Reopens if** Background clicks.
+- **Where** [Proof](../03-research/phase-2173-random-routing/LAW.md)
+
+### 2173-4 — Occupancy
+- **Target** Occupancy?
+- **Idea** Clip about biased mean. Use one-sided moments.
+- **Outcome** PROVED. Conditional transfer bound.
+- **Why it stops** Known envelope.
+- **Reopens if** Joint inference.
+- **Where** [Proof](../03-research/phase-2173-random-routing/LAW.md)
+
+### 2173-5 — Data
+- **Target** Data?
+- **Idea** Price negative covariance. Correct axial bias.
+- **Outcome** PROVED. Joint finite risk certificate.
+- **Why it stops** Independent switches.
+- **Reopens if** Other policies.
+- **Where** [Proof](../03-research/phase-2173-random-routing/LAW.md)
+
+### 2173-6 — Margin
+- **Target** Margin?
+- **Idea** Cover occupancy intervals. Round outward.
+- **Outcome** NUMERICAL. Below 5.771152 at 250 ppm mean tolerance.
+- **Why it stops** Prior required.
+- **Reopens if** Relaxed tolerance.
+- **Where** [Proof](../03-research/phase-2173-random-routing/LAW.md)
+
+### 2173-7 — Calibration
+- **Target** Calibration?
+- **Idea** Test nearby means. Tensor conditional overlap.
+- **Outcome** NO-GO. 100000 counts insufficient for uniform 95 percent accuracy at 250 ppm.
+- **Why it stops** Ordinary count trials.
+- **Reopens if** Other observations.
+- **Where** [Proof](../03-research/phase-2173-random-routing/LAW.md)
+
+### 2173-8 — Next
+- **Target** Next?
+- **Idea** Avoid standalone calibration. Use full counts.
+- **Outcome** OPEN. Joint inference open.
+- **Why it stops** Unpriced precision.
+- **Reopens if** Joint estimator.
+- **Where** [Proof](../03-research/phase-2173-random-routing/LAW.md)

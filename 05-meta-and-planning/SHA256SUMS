@@ -4458,3 +4458,5 @@ dc92084780ed6e25402f827d1717540ab5e9d2e74c157832898bb6757af6ca75  03-research/ph
 4ad5cc2588a8d5b8b8bfbefd79b18c275220381ee8920994dd1fab6f560e9c2c  03-research/phase-2171-coupled-gap/experiments/control.txt
 3669f38abdde405ac9a0c6d3876b552448d7e3672550e7e4d36f226b7f8ba0ee  03-research/phase-2172-exchange-symmetry/checks/control.py
 2cd9a94af13fa6df46fb15ec6faee39bc8c97dd36daaef6267073c7e09f5da5f  03-research/phase-2172-exchange-symmetry/experiments/control.txt
+f99fb6de9fd155949783c8107380295f7f3bb426b5286db86aa7980f8c31e2f4  03-research/phase-2173-random-routing/checks/control.py
+58acf0c8677d0522b3518e4f61f7c9473680229c84639cbc9b8727795b1771b5  03-research/phase-2173-random-routing/experiments/control.txt
