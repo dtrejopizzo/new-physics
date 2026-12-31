@@ -1,0 +1,10 @@
+a b millionths, variance and range upper 48991 11175 292 86
+reuse cost trillionths upper 218874
+cap 1200 180241 1810842 1345676 14410
+reuse cost trillionths upper 218874
+cap 1200 194254 1950970 1396772 14410
+a b millionths, variance and range upper 60328 13797 234 69
+reuse cost trillionths upper 187261
+cap 1200 158161 1589729 1260845 13640
+reuse cost trillionths upper 187261
+cap 1200 169779 1705907 1306104 13640

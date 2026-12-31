@@ -63162,3 +63162,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Split bound.
 - **Reopens if** Direct covariance.
 - **Where** [Proof](../03-research/phase-2122-dark-record/LAW.md)
+
+### 2123-1 — Record
+- **Target** Reuse?
+- **Idea** Average ordered pairs. Project once.
+- **Outcome** CONDITIONAL. Every batch enters both sums.
+- **Why it stops** Common frame.
+- **Reopens if** Changed schedule.
+- **Where** [Proof](../03-research/phase-2123-tag-covariance/LAW.md)
+
+### 2123-2 — Risk
+- **Target** Risk?
+- **Idea** Center the variables. Pair indices.
+- **Outcome** PROVED. Reversed pairs contribute squared covariance.
+- **Why it stops** Independent batches.
+- **Reopens if** Dependent loads.
+- **Where** [Proof](../03-research/phase-2123-tag-covariance/LAW.md)
+
+### 2123-3 — Cross moment
+- **Target** Cross moment?
+- **Idea** Condition on momenta. Use tag eigenvalues.
+- **Outcome** PROVED. TC2123C evaluates the covariance exactly.
+- **Why it stops** Ideal line.
+- **Reopens if** Different scores.
+- **Where** [Proof](../03-research/phase-2123-tag-covariance/LAW.md)
+
+### 2123-4 — Count
+- **Target** Count subtraction?
+- **Idea** Condition on count. Average signs.
+- **Outcome** PROVED. Central regression vanishes.
+- **Why it stops** Total count only.
+- **Reopens if** Broken symmetry.
+- **Where** [Proof](../03-research/phase-2123-tag-covariance/LAW.md)
+
+### 2123-5 — Orientation
+- **Target** Orientation?
+- **Idea** Weight by loader direction. Bound the vacuum term.
+- **Outcome** PROVED. Subtracting .2T saves over .055h/m centrally but shifts response.
+- **Why it stops** Real line.
+- **Reopens if** Uniform refit.
+- **Where** [Proof](../03-research/phase-2123-tag-covariance/LAW.md)
+
+### 2123-6 — Numbers
+- **Target** Ceilings?
+- **Idea** Bound covariance. Replay endpoints.
+- **Outcome** NUMERICAL. RMS bounds .01396772 and .01306104 tighten both certificates.
+- **Why it stops** Upper bounds only.
+- **Reopens if** Independent review.
+- **Where** [Proof](../03-research/phase-2123-tag-covariance/LAW.md)
+
+### 2123-7 — Transfer
+- **Target** Drift?
+- **Idea** Couple unaffected coordinates. Bound flags.
+- **Outcome** CONDITIONAL. Paired drift transfers with unchanged hardware.
+- **Why it stops** Exogenous errors.
+- **Reopens if** Different noise.
+- **Where** [Proof](../03-research/phase-2123-tag-covariance/LAW.md)
+
+### 2123-8 — Refit
+- **Target** Refit?
+- **Idea** Price response loss. Retain tag variance.
+- **Outcome** OPEN. Uniform orientation advantage unresolved.
+- **Why it stops** Unknown bath.
+- **Reopens if** Refitted gain certificate.
+- **Where** [Proof](../03-research/phase-2123-tag-covariance/LAW.md)

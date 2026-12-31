@@ -9983,3 +9983,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | DR2122F | RMS ceilings .01421508 and .01329675 beat adaptive limits. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2122-dark-record/LAW.md) |
 | DR2122G | The 30-qubit line schedule fits the primitive count budget. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2122-dark-record/LAW.md) |
 | DR2122H | Predictable pointer noise remains unpriced. | OPEN | DERIVED | [Proof](../03-research/phase-2122-dark-record/LAW.md) |
+| TC2123A | Every batch enters both sums. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2123-tag-covariance/LAW.md) |
+| TC2123B | Reversed pairs contribute squared covariance. | PROVED | DERIVED | [Proof](../03-research/phase-2123-tag-covariance/LAW.md) |
+| TC2123C | TC2123C evaluates the covariance exactly. | PROVED | DERIVED | [Proof](../03-research/phase-2123-tag-covariance/LAW.md) |
+| TC2123D | Central regression vanishes. | PROVED | DERIVED | [Proof](../03-research/phase-2123-tag-covariance/LAW.md) |
+| TC2123E | Subtracting .2T saves over .055h/m centrally but shifts response. | PROVED | DERIVED | [Proof](../03-research/phase-2123-tag-covariance/LAW.md) |
+| TC2123F | RMS bounds .01396772 and .01306104 tighten both certificates. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2123-tag-covariance/LAW.md) |
+| TC2123G | Paired drift transfers with unchanged hardware. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2123-tag-covariance/LAW.md) |
+| TC2123H | Uniform orientation advantage unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2123-tag-covariance/LAW.md) |

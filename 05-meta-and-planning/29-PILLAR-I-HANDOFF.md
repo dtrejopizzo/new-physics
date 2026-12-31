@@ -230,3 +230,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2121](../03-research/phase-2121-blind-batches/LAW.md) Unknown-input training and 30 persistent qubits certify a finite collective advantage at 100000 preparations under the declared noise model. Priority open.
 
 [2122](../03-research/phase-2122-dark-record/LAW.md) A commuting charge-two tag supplies simultaneous calibration on every arrival while preserving both conditional separations at 99600 preparations. Priority open.
+
+[2123](../03-research/phase-2123-tag-covariance/LAW.md) Ordered reuse tightens RMS ceilings to .01396772 and .01306104. Orientation predicts central noise but shifts response. Priority open.

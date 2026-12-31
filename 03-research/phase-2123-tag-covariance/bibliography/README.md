@@ -1,0 +1,2 @@
+# Covariance screen
+2026-12-31. Project and context search for tag-pointer covariance, score subtraction, U-statistics and leave-one-out records. Read [1428](../../phase-1428-priced-reference/DESIGN.md) and [2122](../../phase-2122-dark-record/LAW.md). GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md title search for control variates, quantum U-statistics and quantum covariance estimation found “CV4Quantum: Reducing the Sampling Overhead in Probabilistic Error Cancellation Using Control Variates”. Title lead only. Full texts and priority pending.

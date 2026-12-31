@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2123-tag-covariance/checks/control.py": ("c53340305b34f27e1249add8a7e0d739ef7f1a2e2ea4057ebca6455ef4402b0e", "03-research/phase-2123-tag-covariance/experiments/control.txt"),
     "03-research/phase-2122-dark-record/checks/control.py": ("e35e53e4e55a4279c63c0f9651afe72572560f2f8012645286229ca22288870e", "03-research/phase-2122-dark-record/experiments/control.txt"),
     "03-research/phase-2121-blind-batches/checks/control.py": ("c43b806cd144f7af5c4633b40aa6196fa7ae667cef036eb4eb09be792dbfda5f", "03-research/phase-2121-blind-batches/experiments/control.txt"),
     "03-research/phase-2120-blind-fusion/checks/control.py": ("3ac7373ac10a2980149251d5cdef679fbb1ec10cf84f399ef601d187176c2a4e", "03-research/phase-2120-blind-fusion/experiments/control.txt"),
