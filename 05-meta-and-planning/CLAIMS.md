@@ -10063,3 +10063,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | BE2132F | The smallest boundary RMS margin exceeds .000130. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2132-boundary-exclusion/LAW.md) |
 | BE2132G | Both raw witnesses at each capture fail after projection. | NO-GO | DERIVED | [Proof](../03-research/phase-2132-boundary-exclusion/LAW.md) |
 | BE2132H | Near-boundary weak-bias ordering remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2132-boundary-exclusion/LAW.md) |
+| TT2133A | The auxiliary input requires no extra preparations. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2133-tail-tilt/LAW.md) |
+| TT2133B | The squared excess admits a likelihood-ratio lower bound. | PROVED | DERIVED | [Proof](../03-research/phase-2133-tail-tilt/LAW.md) |
+| TT2133C | Only higher orders pay the full input cost. | PROVED | DERIVED | [Proof](../03-research/phase-2133-tail-tilt/LAW.md) |
+| TT2133D | Cubic cancellation gives a squared-radius denominator. | PROVED | DERIVED | [Proof](../03-research/phase-2133-tail-tilt/LAW.md) |
+| TT2133E | An affine envelope prices the interior. | PROVED | DERIVED | [Proof](../03-research/phase-2133-tail-tilt/LAW.md) |
+| TT2133F | A scalar quadratic minimum certifies a uniform credit. | PROVED | DERIVED | [Proof](../03-research/phase-2133-tail-tilt/LAW.md) |
+| TT2133G | The projected baseline beats the full raw joint class in worst risk. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2133-tail-tilt/LAW.md) |
+| TT2133H | Strict ordering within projected families remains unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2133-tail-tilt/LAW.md) |

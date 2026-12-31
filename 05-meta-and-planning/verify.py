@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2133-tail-tilt/checks/control.py": ("58df42f61cc290b2d31c12baf4f7586360224b88939c8a6d7299b9fd713c01fb", "03-research/phase-2133-tail-tilt/experiments/control.txt"),
     "03-research/phase-2132-boundary-exclusion/checks/control.py": ("bbff0eb674f321263b544ce6e2d5f78bc1d72af85f6641390e38c5e627d52606", "03-research/phase-2132-boundary-exclusion/experiments/control.txt"),
     "03-research/phase-2131-projection-transform/checks/control.py": ("d2271924225fbc1cbf957d0bbe95f7e2fdd277a3240fedfc747a3ec4d8d3630b", "03-research/phase-2131-projection-transform/experiments/control.txt"),
     "03-research/phase-2130-projected-replacement/checks/control.py": ("2590f2f8d4a76f4f37973d815c60f7dd93110a605a984bdd031eba706b69a2a2", "03-research/phase-2130-projected-replacement/experiments/control.txt"),

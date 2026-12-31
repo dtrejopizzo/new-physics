@@ -250,3 +250,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2131](../03-research/phase-2131-projection-transform/LAW.md) Scalar slice laws recover projected risk with shared calibration. The retained angular and mask integrals remain unevaluated. Priority open.
 
 [2132](../03-research/phase-2132-boundary-exclusion/LAW.md) A directional fourth-moment bound excludes all four raw robust witnesses after projection at both captures. Priority open.
+
+[2133](../03-research/phase-2133-tail-tilt/LAW.md) A projected count-based fit beats every raw affine joint fit in worst risk at both captures, even under a larger fault budget. Priority open.

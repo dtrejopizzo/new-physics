@@ -63802,3 +63802,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Fourth-moment slack.
 - **Reopens if** Tail integration.
 - **Where** [Proof](../03-research/phase-2132-boundary-exclusion/LAW.md)
+
+### 2133-1 — Record
+- **Target** Which input?
+- **Idea** Shift radius for the proof. Keep the receiver fixed.
+- **Outcome** CONDITIONAL. The auxiliary input requires no extra preparations.
+- **Why it stops** Physical unit ball.
+- **Reopens if** Different channel.
+- **Where** [Proof](../03-research/phase-2133-tail-tilt/LAW.md)
+
+### 2133-2 — Excess
+- **Target** Projection credit?
+- **Idea** Support the ball by a plane. Change input law.
+- **Outcome** PROVED. The squared excess admits a likelihood-ratio lower bound.
+- **Why it stops** Needs positive excess mean.
+- **Reopens if** Different tilt.
+- **Where** [Proof](../03-research/phase-2133-tail-tilt/LAW.md)
+
+### 2133-3 — Collision
+- **Target** Batch price?
+- **Idea** Separate singleton scores. Contract the higher orders.
+- **Outcome** PROVED. Only higher orders pay the full input cost.
+- **Why it stops** Independent attachments.
+- **Reopens if** Entangled source.
+- **Where** [Proof](../03-research/phase-2133-tail-tilt/LAW.md)
+
+### 2133-4 — Symmetry
+- **Target** Directions?
+- **Idea** Average over proper loaders. Bound the spectrum.
+- **Outcome** PROVED. Cubic cancellation gives a squared-radius denominator.
+- **Why it stops** Balanced schedule.
+- **Reopens if** Other groups.
+- **Where** [Proof](../03-research/phase-2133-tail-tilt/LAW.md)
+
+### 2133-5 — Envelope
+- **Target** Interior?
+- **Idea** Enclose the slope. Compare radial controls.
+- **Outcome** PROVED. An affine envelope prices the interior.
+- **Why it stops** Fixed coefficients.
+- **Reopens if** Other fits.
+- **Where** [Proof](../03-research/phase-2133-tail-tilt/LAW.md)
+
+### 2133-6 — Transfer
+- **Target** Finite costs?
+- **Idea** Keep no-mask savings. Charge adverse errors.
+- **Outcome** PROVED. A scalar quadratic minimum certifies a uniform credit.
+- **Why it stops** Specified errors.
+- **Reopens if** Other hardware.
+- **Where** [Proof](../03-research/phase-2133-tail-tilt/LAW.md)
+
+### 2133-7 — Comparison
+- **Target** Strict comparison?
+- **Idea** Compare feasible projected bounds. Use the raw joint converse.
+- **Outcome** NUMERICAL. The projected baseline beats the full raw joint class in worst risk.
+- **Why it stops** Local promise.
+- **Reopens if** Independent review.
+- **Where** [Proof](../03-research/phase-2133-tail-tilt/LAW.md)
+
+### 2133-8 — Converse
+- **Target** Projected ordering?
+- **Idea** Test interior priors. Include projection savings.
+- **Outcome** OPEN. Strict ordering within projected families remains unresolved.
+- **Why it stops** Upper certificates only.
+- **Reopens if** Projected converse.
+- **Where** [Proof](../03-research/phase-2133-tail-tilt/LAW.md)

@@ -1,0 +1,11 @@
+transfer upper 1e-14, carry sum thousandths upper 2134
+a b millionths, variance and range upper 48991 11175 292 86
+dim 2 rho 935038
+price millionths upper 7910793 raw top, slope lower, boundary and uniform credits lower, projected upper in trillionths 194154905 12539596 1850571 1357350 193099598
+dim 3 rho 935067
+price millionths upper 7910793 raw top, slope lower, boundary and uniform credits lower, projected upper in trillionths 194092021 12523789 1852377 1356990 193037075
+a b millionths, variance and range upper 60328 13797 234 69
+dim 2 rho 942400
+price millionths upper 10211985 raw top, slope lower, boundary and uniform credits lower, projected upper in trillionths 169638067 10075294 1809828 1244873 168686741
+dim 3 rho 942431
+price millionths upper 10211985 raw top, slope lower, boundary and uniform credits lower, projected upper in trillionths 169580952 10056797 1811503 1243894 168630605
