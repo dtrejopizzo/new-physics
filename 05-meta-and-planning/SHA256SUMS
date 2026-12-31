@@ -4472,3 +4472,5 @@ cd8c05f0f5681dc50f8aa332822776945bdaff94e7675dee084e9c73d2f630b0  03-research/ph
 fbd66c560f9d60f364d6181ac9326096f4d661e9a83ed627878c5613280ac71b  03-research/phase-2178-adaptive-readout/experiments/control.txt
 22164f30ff03e1e900184986370c9a66a15e33cd7499018cf33a8ccb4e7dbd44  03-research/phase-2179-singlet-feedback/checks/control.py
 78b4ee5982f39561c12942e88c5ce83973376b6d7b6e4c598219edce66b91875  03-research/phase-2179-singlet-feedback/experiments/control.txt
+5885ce97072d13e01d14170b492a7ff2721a323463baca5d51498e0e0cc2c804  03-research/phase-2180-source-audit/checks/control.py
+337d7fea747de3b66911b1d659b8888f82580a3ff72754b1f913712ed45a4f8d  03-research/phase-2180-source-audit/experiments/control.txt

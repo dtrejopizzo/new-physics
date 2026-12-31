@@ -66746,3 +66746,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Unknown baseline.
 - **Reopens if** Estimate from double clicks.
 - **Where** [Proof](../03-research/phase-2179-singlet-feedback/LAW.md)
+
+### 2180-1 — Tasks
+- **Target** Tasks?
+- **Idea** Fix the pair budget. Separate risk from power.
+- **Outcome** CONDITIONAL. Matched estimation and audit.
+- **Why it stops** Independent pairs.
+- **Reopens if** Correlated loading.
+- **Where** [Proof](../03-research/phase-2180-source-audit/LAW.md)
+
+### 2180-2 — Reference
+- **Target** Reference?
+- **Idea** Use double clicks. Swap halves.
+- **Outcome** PROVED. Unknown additive baseline cancels.
+- **Why it stops** Common rotation.
+- **Reopens if** Unequal rotations.
+- **Where** [Proof](../03-research/phase-2180-source-audit/LAW.md)
+
+### 2180-3 — Dependence
+- **Target** Dependence?
+- **Idea** Condition on nested counts. Keep the zero-count slack.
+- **Outcome** PROVED. Covariance and variance of the shared calibration.
+- **Why it stops** Stable source.
+- **Reopens if** Drift model.
+- **Where** [Proof](../03-research/phase-2180-source-audit/LAW.md)
+
+### 2180-4 — Error
+- **Target** Error?
+- **Idea** Combine the two linear terms. Price product noise.
+- **Outcome** PROVED. Finite cross-fitted risk bound.
+- **Why it stops** Trusted gates.
+- **Reopens if** Gate errors.
+- **Where** [Proof](../03-research/phase-2180-source-audit/LAW.md)
+
+### 2180-5 — Sufficiency
+- **Target** Sufficiency?
+- **Idea** Cover efficiencies. Compare the adaptive converse.
+- **Outcome** NUMERICAL. Ceiling 3.091282 at h from .686 versus floor 3.095374.
+- **Why it stops** Sufficient threshold only.
+- **Reopens if** Sharper bounds.
+- **Where** [Proof](../03-research/phase-2180-source-audit/LAW.md)
+
+### 2180-6 — Ideal power
+- **Target** Ideal power?
+- **Idea** Diagonalize at the center. Order likelihood ratios.
+- **Outcome** PROVED. Ideal power below .948711 at .687 and above .970167 at .686.
+- **Why it stops** Ideal readout.
+- **Reopens if** Loss model.
+- **Where** [Proof](../03-research/phase-2180-source-audit/LAW.md)
+
+### 2180-7 — Double clicks
+- **Target** Double clicks?
+- **Idea** Truncate overflow. Simulate with ideal inputs.
+- **Outcome** NO-GO. Double-click power below .611584 at .686.
+- **Why it stops** Restricted statistic.
+- **Reopens if** Include all readings.
+- **Where** [Proof](../03-research/phase-2180-source-audit/LAW.md)
+
+### 2180-8 — Coarse audit
+- **Target** Coarser audit?
+- **Idea** Take the first 3400 heralds. Bound availability.
+- **Outcome** PROVED. Power above .999698 at .70 against h at most .65.
+- **Why it stops** Weaker than the risk premise.
+- **Reopens if** Joint full record.
+- **Where** [Proof](../03-research/phase-2180-source-audit/LAW.md)

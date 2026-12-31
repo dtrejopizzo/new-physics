@@ -344,3 +344,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2178](../03-research/phase-2178-adaptive-readout/LAW.md) Adaptive local rotations admit a separable floor 2.980743 against a paired ceiling 2.836814 at efficiency at least .99 and singlet mass at least .77125. Priority open.
 
 [2179](../03-research/phase-2179-singlet-feedback/LAW.md) Shared singlet calibration gives a ceiling 3.079348 against adaptive floor 3.095374 at efficiencies from .95 and input singlet mass from .77125. Priority open.
+
+[2180](../03-research/phase-2180-source-audit/LAW.md) Double clicks calibrate a reconstruction gap at singlet mass .7645 but cannot alone certify that premise at size .05 and power .95. Priority open.

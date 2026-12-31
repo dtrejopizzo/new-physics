@@ -10431,3 +10431,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | SC2179F | Continuous parameter enclosure. | PROVED | DERIVED | [Proof](../03-research/phase-2179-singlet-feedback/LAW.md) |
 | SC2179G | Separation above .51 percent with efficiencies from .95 at h from .695. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2179-singlet-feedback/LAW.md) |
 | SC2179H | Full input class open. | OPEN | DERIVED | [Proof](../03-research/phase-2179-singlet-feedback/LAW.md) |
+| SA2180A | Matched estimation and audit. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2180-source-audit/LAW.md) |
+| SA2180B | Unknown additive baseline cancels. | PROVED | DERIVED | [Proof](../03-research/phase-2180-source-audit/LAW.md) |
+| SA2180C | Covariance and variance of the shared calibration. | PROVED | DERIVED | [Proof](../03-research/phase-2180-source-audit/LAW.md) |
+| SA2180D | Finite cross-fitted risk bound. | PROVED | DERIVED | [Proof](../03-research/phase-2180-source-audit/LAW.md) |
+| SA2180E | Ceiling 3.091282 at h from .686 versus floor 3.095374. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2180-source-audit/LAW.md) |
+| SA2180F | Ideal power below .948711 at .687 and above .970167 at .686. | PROVED | DERIVED | [Proof](../03-research/phase-2180-source-audit/LAW.md) |
+| SA2180G | Double-click power below .611584 at .686. | NO-GO | DERIVED | [Proof](../03-research/phase-2180-source-audit/LAW.md) |
+| SA2180H | Power above .999698 at .70 against h at most .65. | PROVED | DERIVED | [Proof](../03-research/phase-2180-source-audit/LAW.md) |
