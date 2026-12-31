@@ -10335,3 +10335,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | ES2167F | Inverse sample size upper rate. | PROVED | DERIVED | [Proof](../03-research/phase-2167-exchange-standard/LAW.md) |
 | ES2167G | Scaled risk below 6.733 at 3000 reference pairs. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2167-exchange-standard/LAW.md) |
 | ES2167H | Entanglement advantage open. | OPEN | DERIVED | [Proof](../03-research/phase-2167-exchange-standard/LAW.md) |
+| SG2168A | Fixed tensor menu comparison. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2168-separable-gap/LAW.md) |
+| SG2168B | Two means sum to at least 23/15. | PROVED | DERIVED | [Proof](../03-research/phase-2168-separable-gap/LAW.md) |
+| SG2168C | Integrated diagonal information bound. | PROVED | DERIVED | [Proof](../03-research/phase-2168-separable-gap/LAW.md) |
+| SG2168D | Finite separable risk floor for all estimators in menu. | PROVED | DERIVED | [Proof](../03-research/phase-2168-separable-gap/LAW.md) |
+| SG2168E | Finite paired bound under .001 perturbations. | PROVED | DERIVED | [Proof](../03-research/phase-2168-separable-gap/LAW.md) |
+| SG2168F | Trusted separability test with exponential tails. | PROVED | DERIVED | [Proof](../03-research/phase-2168-separable-gap/LAW.md) |
+| SG2168G | Strict diagonal and bounded-spread separations for specified sources. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2168-separable-gap/LAW.md) |
+| SG2168H | General fixed tensors open. | OPEN | DERIVED | [Proof](../03-research/phase-2168-separable-gap/LAW.md) |

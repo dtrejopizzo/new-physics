@@ -1,0 +1,6 @@
+separable 0 floor 68194
+separable 1/20 floor 67307
+separable 1/10 floor 65376
+paired 13/20 17/25 0 ceil 67323
+paired 17/25 69/100 1/1000 ceil 64006
+witness count and frequency exponents exceed 60 and reach 50

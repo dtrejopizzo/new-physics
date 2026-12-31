@@ -1,0 +1,2 @@
+# Screening before proof
+2026-12-31 GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md title query on singlet fraction, separable metrology, entanglement tomography and witnesses. Leads include “Error-mitigated entanglement-assisted quantum process tomography” and “Entanglement witness for combined atom interferometer-mechanical oscillator setup”. No imported theorem. Singlet fidelity and integrated information inequalities are prior methods. Other years, full texts and priority open.

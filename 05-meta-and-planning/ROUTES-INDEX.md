@@ -65978,3 +65978,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** No matched lower bound.
 - **Reopens if** Separable converse.
 - **Where** [Proof](../03-research/phase-2167-exchange-standard/LAW.md)
+
+### 2168-1 — Resources
+- **Target** Resources?
+- **Idea** Match pairs. Grant true occupations.
+- **Outcome** CONDITIONAL. Fixed tensor menu comparison.
+- **Why it stops** Trusted readout.
+- **Reopens if** Other menus.
+- **Where** [Proof](../03-research/phase-2168-separable-gap/LAW.md)
+
+### 2168-2 — Geometry
+- **Target** Geometry?
+- **Idea** Use product bounds. Check axial probabilities.
+- **Outcome** PROVED. Two means sum to at least 23/15.
+- **Why it stops** Uniform source ball.
+- **Reopens if** Other radii.
+- **Where** [Proof](../03-research/phase-2168-separable-gap/LAW.md)
+
+### 2168-3 — Scores
+- **Target** Scores?
+- **Idea** Average opposite denominators. Bound reciprocal.
+- **Outcome** PROVED. Integrated diagonal information bound.
+- **Why it stops** Bounded spreads.
+- **Reopens if** Larger spreads.
+- **Where** [Proof](../03-research/phase-2168-separable-gap/LAW.md)
+
+### 2168-4 — Converse
+- **Target** Converse?
+- **Idea** Optimize means. Integrate scores.
+- **Outcome** PROVED. Finite separable risk floor for all estimators in menu.
+- **Why it stops** Fixed tensors.
+- **Reopens if** Tensor variation.
+- **Where** [Proof](../03-research/phase-2168-separable-gap/LAW.md)
+
+### 2168-5 — Perturbations
+- **Target** Perturbations?
+- **Idea** Propagate tensor error. Bound ratios.
+- **Outcome** PROVED. Finite paired bound under .001 perturbations.
+- **Why it stops** Possible bias.
+- **Reopens if** Larger uncertainty.
+- **Where** [Proof](../03-research/phase-2168-separable-gap/LAW.md)
+
+### 2168-6 — Witness
+- **Target** Witness?
+- **Idea** Select double clicks. Count singlets.
+- **Outcome** PROVED. Trusted separability test with exponential tails.
+- **Why it stops** No contextuality inference.
+- **Reopens if** Untrusted device.
+- **Where** [Proof](../03-research/phase-2168-separable-gap/LAW.md)
+
+### 2168-7 — Gap
+- **Target** Gap?
+- **Idea** Round both bounds. Compare risks.
+- **Outcome** NUMERICAL. Strict diagonal and bounded-spread separations for specified sources.
+- **Why it stops** Restricted menu.
+- **Reopens if** General tensors.
+- **Where** [Proof](../03-research/phase-2168-separable-gap/LAW.md)
+
+### 2168-8 — Boundary
+- **Target** Boundary?
+- **Idea** Remove spread constraint. Recheck rare vertices.
+- **Outcome** OPEN. General fixed tensors open.
+- **Why it stops** Possible anisotropy.
+- **Reopens if** Sharper geometry.
+- **Where** [Proof](../03-research/phase-2168-separable-gap/LAW.md)
