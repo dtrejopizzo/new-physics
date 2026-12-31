@@ -64354,3 +64354,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Split not identifiable at zero.
 - **Reopens if** Weak identification analysis.
 - **Where** [Proof](../03-research/phase-2141-paid-pilot/LAW.md)
+
+### 2142-1 — Model
+- **Target** What scales?
+- **Idea** Allow zero. Keep a shrinking upper bound.
+- **Outcome** CONDITIONAL. Stationary unknown bath.
+- **Why it stops** Ideal controls.
+- **Reopens if** Drift.
+- **Where** [Proof](../03-research/phase-2142-lifted-record/LAW.md)
+
+### 2142-2 — Geometry
+- **Target** Lift geometry?
+- **Idea** Separate three vectors. Average brackets.
+- **Outcome** PROVED. All nine averaged commutators vanish.
+- **Why it stops** Balanced design.
+- **Reopens if** New loader.
+- **Where** [Proof](../03-research/phase-2142-lifted-record/LAW.md)
+
+### 2142-3 — Pilot
+- **Target** Calibration?
+- **Idea** Train product alone. Couple nine pointers.
+- **Outcome** PROVED. Normalized training mismatch vanishes.
+- **Why it stops** Asymptotic.
+- **Reopens if** Finite budgets.
+- **Where** [Proof](../03-research/phase-2142-lifted-record/LAW.md)
+
+### 2142-4 — Limit
+- **Target** Joint limit?
+- **Idea** Rotate the initial product. Compare characteristic functions.
+- **Outcome** PROVED. Gaussian limit with second moments.
+- **Why it stops** This record.
+- **Reopens if** Stronger distance.
+- **Where** [Proof](../03-research/phase-2142-lifted-record/LAW.md)
+
+### 2142-5 — Weak
+- **Target** Weak signals?
+- **Idea** Fit the split. Project onto signal tangents.
+- **Outcome** PROVED. Bounded normalized risk including zero.
+- **Why it stops** Receiver only.
+- **Reopens if** Optimal rule.
+- **Where** [Proof](../03-research/phase-2142-lifted-record/LAW.md)
+
+### 2142-6 — Shell
+- **Target** Intermediate signals?
+- **Idea** Cancel fitted tangent. Apply moment convergence.
+- **Outcome** PROVED. Same rule reaches K.
+- **Why it stops** Diverging normalized radius.
+- **Reopens if** Other nuisance.
+- **Where** [Proof](../03-research/phase-2142-lifted-record/LAW.md)
+
+### 2142-7 — Numbers
+- **Target** Endpoint controls?
+- **Idea** Separate Gram columns. Check pivots.
+- **Outcome** NUMERICAL. Minimum above .00099 at endpoints.
+- **Why it stops** Endpoint bound.
+- **Reopens if** Uniform constant.
+- **Where** [Proof](../03-research/phase-2142-lifted-record/LAW.md)
+
+### 2142-8 — Comparison
+- **Target** Optimality?
+- **Idea** Separate Gaussian record from full experiment. Seek comparison.
+- **Outcome** OPEN. All-record weak minimax open.
+- **Why it stops** Upper construction.
+- **Reopens if** Converse.
+- **Where** [Proof](../03-research/phase-2142-lifted-record/LAW.md)

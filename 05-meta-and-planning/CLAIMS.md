@@ -10132,3 +10132,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | PP2141F | Minimax limit equals maximum K for thick annuli. | PROVED | DERIVED | [Proof](../03-research/phase-2141-paid-pilot/LAW.md) |
 | PP2141G | Both designs pass at both endpoints. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2141-paid-pilot/LAW.md) |
 | PP2141H | Central reconstruction risk open. | OPEN | DERIVED | [Proof](../03-research/phase-2141-paid-pilot/LAW.md) |
+| LR2142A | Stationary unknown bath. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2142-lifted-record/LAW.md) |
+| LR2142B | All nine averaged commutators vanish. | PROVED | DERIVED | [Proof](../03-research/phase-2142-lifted-record/LAW.md) |
+| LR2142C | Normalized training mismatch vanishes. | PROVED | DERIVED | [Proof](../03-research/phase-2142-lifted-record/LAW.md) |
+| LR2142D | Gaussian limit with second moments. | PROVED | DERIVED | [Proof](../03-research/phase-2142-lifted-record/LAW.md) |
+| LR2142E | Bounded normalized risk including zero. | PROVED | DERIVED | [Proof](../03-research/phase-2142-lifted-record/LAW.md) |
+| LR2142F | Same rule reaches K. | PROVED | DERIVED | [Proof](../03-research/phase-2142-lifted-record/LAW.md) |
+| LR2142G | Minimum above .00099 at endpoints. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2142-lifted-record/LAW.md) |
+| LR2142H | All-record weak minimax open. | OPEN | DERIVED | [Proof](../03-research/phase-2142-lifted-record/LAW.md) |

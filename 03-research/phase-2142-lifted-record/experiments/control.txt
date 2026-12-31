@@ -1,0 +1,4 @@
+capture 9/10 z 9/160 Gram diagonal millionths 110807 139627 1255965 cross -35958
+capture 9/10 z 9/40 Gram diagonal millionths 129909 159432 1539682 cross -178182
+capture 1 z 9/160 Gram diagonal millionths 126421 155295 1702042 cross -44877
+capture 1 z 9/40 Gram diagonal millionths 145447 178636 2049556 cross -220374

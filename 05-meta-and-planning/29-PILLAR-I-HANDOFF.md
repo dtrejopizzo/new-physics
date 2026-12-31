@@ -268,3 +268,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2140](../03-research/phase-2140-split-price/LAW.md) An unresolved bath split raises sharp local minimax risk through the radial direction on intermediate shrinking shells. Priority open.
 
 [2141](../03-research/phase-2141-paid-pilot/LAW.md) A paid pilot attains the split-adjusted leading risk uniformly on intermediate annuli without a nominal direction or bath. Priority open.
+
+[2142](../03-research/phase-2142-lifted-record/LAW.md) One nine-output record has a Gaussian weak-signal risk formula and retains sharp intermediate risk without a lower radius. Priority open.
