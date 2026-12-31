@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2169-free-tensors/checks/control.py": ("a26007e8f9761524ae94e87cc45c537b0b480ea1f86b83a2a2396d7bf0628f4a", "03-research/phase-2169-free-tensors/experiments/control.txt"),
     "03-research/phase-2168-separable-gap/checks/control.py": ("c0574980d3d15c2387cceddddad52920123439b547ccf0e67d1147ff4128b88a", "03-research/phase-2168-separable-gap/experiments/control.txt"),
     "03-research/phase-2167-exchange-standard/checks/control.py": ("5a447bfe6617038cda8c739beab4ed57db8288c2527131a74424730eafe03ca0", "03-research/phase-2167-exchange-standard/experiments/control.txt"),
     "03-research/phase-2166-paid-phase/checks/control.py": ("6d2f0c8f98ed7510eba946995f53ed456a491df03a29796eec4da585aa5d9405", "03-research/phase-2166-paid-phase/experiments/control.txt"),

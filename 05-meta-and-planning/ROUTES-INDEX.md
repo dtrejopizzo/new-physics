@@ -66042,3 +66042,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Possible anisotropy.
 - **Reopens if** Sharper geometry.
 - **Where** [Proof](../03-research/phase-2168-separable-gap/LAW.md)
+
+### 2169-1 — Scope
+- **Target** Scope?
+- **Idea** Match readout. Separate allocation rules.
+- **Outcome** CONDITIONAL. Fixed physical tensor with no spread cap.
+- **Why it stops** Fixed throughout ball.
+- **Reopens if** Variable source.
+- **Where** [Proof](../03-research/phase-2169-free-tensors/LAW.md)
+
+### 2169-2 — Geometry
+- **Target** Geometry?
+- **Idea** Sort vertices. Use projector contractions.
+- **Outcome** PROVED. Matched two-smallest sum at least 13/15.
+- **Why it stops** Relaxed prefixes.
+- **Reopens if** Coupled constraints.
+- **Where** [Proof](../03-research/phase-2169-free-tensors/LAW.md)
+
+### 2169-3 — Prior
+- **Target** Prior?
+- **Idea** Integrate reciprocal. Compare prefix sums.
+- **Outcome** PROVED. Orientation-free reciprocal bound.
+- **Why it stops** Scalar scores.
+- **Reopens if** Matrix optimization.
+- **Where** [Proof](../03-research/phase-2169-free-tensors/LAW.md)
+
+### 2169-4 — Risk
+- **Target** Risk?
+- **Idea** Sum pair information. Integrate prior scores.
+- **Outcome** PROVED. Finite floor for arbitrary fixed separable tensors.
+- **Why it stops** Specified menu.
+- **Reopens if** Other instruments.
+- **Where** [Proof](../03-research/phase-2169-free-tensors/LAW.md)
+
+### 2169-5 — Upper
+- **Target** Upper?
+- **Idea** Weight flags. Price axial bias.
+- **Outcome** PROVED. Reduced finite axial second moment bound.
+- **Why it stops** Fixed normalization.
+- **Reopens if** Asymptotic calibration.
+- **Where** [Proof](../03-research/phase-2169-free-tensors/LAW.md)
+
+### 2169-6 — Gap
+- **Target** Gap?
+- **Idea** Round both sides. Match 6000 pairs.
+- **Outcome** NUMERICAL. Original source below 6.9459 against floor above 7.1446.
+- **Why it stops** Common allocation.
+- **Reopens if** Free allocation.
+- **Where** [Proof](../03-research/phase-2169-free-tensors/LAW.md)
+
+### 2169-7 — Boundary
+- **Target** Boundary?
+- **Idea** Compare unrestricted floor. Inspect overlap.
+- **Outcome** ARGUED. Current inequalities do not settle free allocation.
+- **Why it stops** Relaxations remain.
+- **Reopens if** Sharper inequalities.
+- **Where** [Proof](../03-research/phase-2169-free-tensors/LAW.md)
+
+### 2169-8 — Next
+- **Target** Next?
+- **Idea** Couple occupation geometries. Test simultaneous saturation.
+- **Outcome** OPEN. Unrestricted separation open.
+- **Why it stops** Independent lists.
+- **Reopens if** Joint optimization.
+- **Where** [Proof](../03-research/phase-2169-free-tensors/LAW.md)

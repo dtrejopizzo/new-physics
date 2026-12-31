@@ -4450,3 +4450,5 @@ faab4794b001db710cf3ac4d626ae898dd0338b8ac635b29c33e923f7ccf055b  03-research/ph
 81628298c8690b014ba33bdd134ad84a4f76e0cdc4a7160752893da7c351c449  03-research/phase-2167-exchange-standard/experiments/control.txt
 c0574980d3d15c2387cceddddad52920123439b547ccf0e67d1147ff4128b88a  03-research/phase-2168-separable-gap/checks/control.py
 e8463d6f06eff001418f98e60290e839208c01131f3510d59ace92cc1f3fef84  03-research/phase-2168-separable-gap/experiments/control.txt
+a26007e8f9761524ae94e87cc45c537b0b480ea1f86b83a2a2396d7bf0628f4a  03-research/phase-2169-free-tensors/checks/control.py
+1e81973787afcf3da0ce0b1f3bdc386d79bc46a2cd7250fa95871f7aeb1f1dd0  03-research/phase-2169-free-tensors/experiments/control.txt

@@ -10343,3 +10343,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | SG2168F | Trusted separability test with exponential tails. | PROVED | DERIVED | [Proof](../03-research/phase-2168-separable-gap/LAW.md) |
 | SG2168G | Strict diagonal and bounded-spread separations for specified sources. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2168-separable-gap/LAW.md) |
 | SG2168H | General fixed tensors open. | OPEN | DERIVED | [Proof](../03-research/phase-2168-separable-gap/LAW.md) |
+| FT2169A | Fixed physical tensor with no spread cap. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2169-free-tensors/LAW.md) |
+| FT2169B | Matched two-smallest sum at least 13/15. | PROVED | DERIVED | [Proof](../03-research/phase-2169-free-tensors/LAW.md) |
+| FT2169C | Orientation-free reciprocal bound. | PROVED | DERIVED | [Proof](../03-research/phase-2169-free-tensors/LAW.md) |
+| FT2169D | Finite floor for arbitrary fixed separable tensors. | PROVED | DERIVED | [Proof](../03-research/phase-2169-free-tensors/LAW.md) |
+| FT2169E | Reduced finite axial second moment bound. | PROVED | DERIVED | [Proof](../03-research/phase-2169-free-tensors/LAW.md) |
+| FT2169F | Original source below 6.9459 against floor above 7.1446. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2169-free-tensors/LAW.md) |
+| FT2169G | Current inequalities do not settle free allocation. | ARGUED | DERIVED | [Proof](../03-research/phase-2169-free-tensors/LAW.md) |
+| FT2169H | Unrestricted separation open. | OPEN | DERIVED | [Proof](../03-research/phase-2169-free-tensors/LAW.md) |
