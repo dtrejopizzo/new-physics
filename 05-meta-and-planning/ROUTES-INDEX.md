@@ -65722,3 +65722,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Variance unknown.
 - **Reopens if** Explicit estimator.
 - **Where** [Proof](../03-research/phase-2163-silent-frames/LAW.md)
+
+### 2164-1 — Interface
+- **Target** Interface?
+- **Idea** Bypass frames. Keep flags.
+- **Outcome** CONDITIONAL. Known terminal with no frame controls.
+- **Why it stops** No terminal calibration.
+- **Reopens if** Unknown terminal.
+- **Where** [Proof](../03-research/phase-2164-forced-bypass/LAW.md)
+
+### 2164-2 — Cancellation
+- **Target** Cancellation?
+- **Idea** Invert conditional table. Compute moments.
+- **Outcome** PROVED. Unique normalized scalar weights for complete occupation cancellation.
+- **Why it stops** Scalar weights.
+- **Reopens if** Model-based estimation.
+- **Where** [Proof](../03-research/phase-2164-forced-bypass/LAW.md)
+
+### 2164-3 — Inverse
+- **Target** Inverse?
+- **Idea** Polarize tetrahedral term. Bound perturbations.
+- **Outcome** PROVED. Quadratic Lipschitz cost at most 2R/3.
+- **Why it stops** Small radius.
+- **Reopens if** Larger source.
+- **Where** [Proof](../03-research/phase-2164-forced-bypass/LAW.md)
+
+### 2164-4 — Estimator
+- **Target** Estimator?
+- **Idea** Project inverse iterations. Control denominator.
+- **Outcome** PROVED. Uniform finite risk upper bound.
+- **Why it stops** Known response.
+- **Reopens if** Calibration error.
+- **Where** [Proof](../03-research/phase-2164-forced-bypass/LAW.md)
+
+### 2164-5 — Rate
+- **Target** Rate?
+- **Idea** Choose commuting inputs. Bound overlap.
+- **Outcome** PROVED. Worst risk at least 1/(16N).
+- **Why it stops** Loose constant.
+- **Reopens if** Sharper converse.
+- **Where** [Proof](../03-research/phase-2164-forced-bypass/LAW.md)
+
+### 2164-6 — Variance
+- **Target** Variance?
+- **Idea** Expand inverse at zero. Bound fourth moments.
+- **Outcome** PROVED. Ideal center scaled limit 6S/M².
+- **Why it stops** Center only.
+- **Reopens if** Different estimator.
+- **Where** [Proof](../03-research/phase-2164-forced-bypass/LAW.md)
+
+### 2164-7 — Numbers
+- **Target** Numbers?
+- **Idea** Bound exponential. Round up.
+- **Outcome** NUMERICAL. Uniform ideal scaled upper bound 54.409 at 40000 signals.
+- **Why it stops** No superiority claim.
+- **Reopens if** Other hardware.
+- **Where** [Proof](../03-research/phase-2164-forced-bypass/LAW.md)
+
+### 2164-8 — Next
+- **Target** Next?
+- **Idea** Use occupied data. Fit nuisance.
+- **Outcome** OPEN. Efficiency open.
+- **Why it stops** Cancellation cost.
+- **Reopens if** Structured likelihood.
+- **Where** [Proof](../03-research/phase-2164-forced-bypass/LAW.md)

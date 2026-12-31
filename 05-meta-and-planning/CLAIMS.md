@@ -10303,3 +10303,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | SF2163F | Equal laws imply diameter bound twice H. | PROVED | DERIVED | [Proof](../03-research/phase-2163-silent-frames/LAW.md) |
 | SF2163G | Expected hits below .359 and separate-response diameter below .006368 at 20 mrad. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2163-silent-frames/LAW.md) |
 | SF2163H | Direct flag estimator open. | OPEN | DERIVED | [Proof](../03-research/phase-2163-silent-frames/LAW.md) |
+| FB2164A | Known terminal with no frame controls. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2164-forced-bypass/LAW.md) |
+| FB2164B | Unique normalized scalar weights for complete occupation cancellation. | PROVED | DERIVED | [Proof](../03-research/phase-2164-forced-bypass/LAW.md) |
+| FB2164C | Quadratic Lipschitz cost at most 2R/3. | PROVED | DERIVED | [Proof](../03-research/phase-2164-forced-bypass/LAW.md) |
+| FB2164D | Uniform finite risk upper bound. | PROVED | DERIVED | [Proof](../03-research/phase-2164-forced-bypass/LAW.md) |
+| FB2164E | Worst risk at least 1/(16N). | PROVED | DERIVED | [Proof](../03-research/phase-2164-forced-bypass/LAW.md) |
+| FB2164F | Ideal center scaled limit 6S/M². | PROVED | DERIVED | [Proof](../03-research/phase-2164-forced-bypass/LAW.md) |
+| FB2164G | Uniform ideal scaled upper bound 54.409 at 40000 signals. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2164-forced-bypass/LAW.md) |
+| FB2164H | Efficiency open. | OPEN | DERIVED | [Proof](../03-research/phase-2164-forced-bypass/LAW.md) |

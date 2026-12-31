@@ -1,0 +1,2 @@
+# Title screen
+2026-12-31 GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md searched for collective measurement, error mitigation variance and tomography with postselection. Lead “Experimental demonstration of a multi-particle collective measurement for optimal quantum state estimation”. No theorem imported. Signed inversion and collective estimation treated as prior techniques. Other years, equivalences, citations and priority open.

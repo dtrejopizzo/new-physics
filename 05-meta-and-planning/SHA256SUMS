@@ -4440,3 +4440,5 @@ e7d53dc5ac62c8c9d635196b530f7a35e8bd9d3b2148adc58ceea43e8c8babe3  03-research/ph
 7c897a221e6de85f76ceb46c6d2b88a7b252bc2046765e8accd29a5ddd3dd94a  03-research/phase-2162-hidden-motion/experiments/control.txt
 3edcfc0ab2d88abb864ad956d3736b51f5d1ec89abc994dde6a7f05fc0351056  03-research/phase-2163-silent-frames/checks/control.py
 b83cf51e866a42e2d4d48f1ec35938c9f96f0829d574540e47dd2401a07dc03c  03-research/phase-2163-silent-frames/experiments/control.txt
+fa3afaa6a7dc8729a9def697f3a866100e6ed53da68ece8912c647e6ffe2536e  03-research/phase-2164-forced-bypass/checks/control.py
+54a9d874138af398e5f2daf09044d1680afdbb9d74df4ba3a43d37d15ccd8bf0  03-research/phase-2164-forced-bypass/experiments/control.txt

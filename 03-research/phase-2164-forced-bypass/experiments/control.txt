@@ -1,0 +1,9 @@
+0 47/100 scaled risk upper thousandths 42377 tail ppt upper 1
+center scaled limit floor thousandths 23521
+0 1/2 scaled risk upper thousandths 47831 tail ppt upper 1
+center scaled limit floor thousandths 26548
+0 53/100 scaled risk upper thousandths 54409 tail ppt upper 6
+center scaled limit floor thousandths 30199
+1/25 47/100 scaled risk upper thousandths 114529 tail ppt upper 1
+1/25 1/2 scaled risk upper thousandths 129269 tail ppt upper 1
+1/25 53/100 scaled risk upper thousandths 147046 tail ppt upper 6
