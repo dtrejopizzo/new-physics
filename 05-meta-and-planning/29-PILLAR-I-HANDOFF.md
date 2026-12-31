@@ -184,3 +184,9 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2098](../03-research/phase-2098-coherent-collision/LAW.md) Occupation-resolved hopping separates a coherent collision phase. The weak-reference rate depends on the product of reference strength and collision visibility. Priority open.
 
 [2099](../03-research/phase-2099-chiral-return/LAW.md) Chiral deformation can erase return to the original filters. A second filter pair restores root-N precision under fixed gradient and reference bounds. Priority open.
+
+[2100](../03-research/phase-2100-priced-filters/LAW.md) Finite-slew capture preserves root-N reconstruction at fixed efficiency without matching phase visibility across filter pairs. Priority open.
+
+[2101](../03-research/phase-2101-state-budget/LAW.md) With fixed loading and blind gains, the alternate filter at 40 percent capture bounds whole-state RMS by .208392 versus an original-port floor of .25. Priority open.
+
+[2102](../03-research/phase-2102-rotated-loader/LAW.md) The .25 floor fails with programmable loading or paid pilots. At 40 percent capture one rotated counter achieves RMS at most .028620. Priority open.

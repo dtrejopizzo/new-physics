@@ -1,0 +1,2 @@
+# Index screen
+2026-12-31 GS arxiv-kb-tex listados/physics/quant-ph/quant-ph-2025.md title search adaptive tomography, optimal quantum state tomography, qubit tomography and quantum measurement simulation. One match, Pauli Measurements Are Near-Optimal for Single-Qubit Tomography. Index only. No theorem imported. Priority open for qubit tomography with erasures and information inequalities. Continue to design.

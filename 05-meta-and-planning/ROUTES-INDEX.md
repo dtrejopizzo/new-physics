@@ -61690,3 +61690,195 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Lobe examples.
 - **Reopens if** Other envelopes.
 - **Where** [Proof](../03-research/phase-2099-chiral-return/LAW.md)
+
+### 2100-1 — Row
+- **Target** Exact row?
+- **Idea** Invert the scalar propagator. Differentiate the drive.
+- **Outcome** PROVED. Exact peak and slew feasibility criterion obtained.
+- **Why it stops** One port.
+- **Reopens if** Multimode storage.
+- **Where** [Proof](../03-research/phase-2100-priced-filters/LAW.md)
+
+### 2100-2 — Width
+- **Target** Width scaling?
+- **Idea** Bound the inverse. Integrate the endpoint tent.
+- **Outcome** PROVED. Sharp width powers at fixed efficiency and bounded loss time.
+- **Why it stops** Scaled lobes.
+- **Reopens if** Pulse optimization.
+- **Where** [Proof](../03-research/phase-2100-priced-filters/LAW.md)
+
+### 2100-3 — Counts
+- **Target** Count loss?
+- **Idea** Move equal vacuum loss through mixing. Price double occupancy.
+- **Outcome** CONDITIONAL. Joint scores have second moment at most twice efficiency squared before scaling.
+- **Why it stops** Known uniform loss.
+- **Reopens if** Asymmetry.
+- **Where** [Proof](../03-research/phase-2100-priced-filters/LAW.md)
+
+### 2100-4 — Transfer
+- **Target** Gain matching?
+- **Idea** Measure one extra exchange. Eliminate collision term.
+- **Outcome** PROVED. Finite-slew capture preserves root-N reconstruction at fixed efficiency without matching phase visibility across filter pairs.
+- **Why it stops** Stable selected setting.
+- **Reopens if** Within-setting drift.
+- **Where** [Proof](../03-research/phase-2100-priced-filters/LAW.md)
+
+### 2100-5 — Risk
+- **Target** Estimation?
+- **Idea** Fit ten groups. Bound inverse sensitivity.
+- **Outcome** PROVED. Trace RMS upper order reciprocal efficiency times inverse square root of trials.
+- **Why it stops** Overlap floors.
+- **Reopens if** Sharp loss exponent.
+- **Where** [Proof](../03-research/phase-2100-priced-filters/LAW.md)
+
+### 2100-6 — Lobes
+- **Target** Feasible example?
+- **Idea** Choose smooth lobes. Price waiting.
+- **Outcome** PROVED. Explicit sufficient peak and slew for forty percent capture.
+- **Why it stops** Known rate.
+- **Reopens if** Hardware constraints.
+- **Where** [Proof](../03-research/phase-2100-priced-filters/LAW.md)
+
+### 2100-7 — Budget
+- **Target** Finite budget?
+- **Idea** Count all groups. Include double occupancy.
+- **Outcome** NUMERICAL. Complex tag RMS at most .05 at the stated budget.
+- **Why it stops** One observable.
+- **Reopens if** State risk.
+- **Where** [Proof](../03-research/phase-2100-priced-filters/LAW.md)
+
+### 2100-8 — Replay
+- **Target** Replay?
+- **Idea** Enclose control constants. Check gain transfer.
+- **Outcome** NUMERICAL. Nine calibration cases and four tag bounds checked.
+- **Why it stops** Finite fixtures.
+- **Reopens if** Other shapes.
+- **Where** [Proof](../03-research/phase-2100-priced-filters/LAW.md)
+
+### 2101-1 — Separation
+- **Target** Whole-state separation?
+- **Idea** Fix the propagation. Compare retained outputs.
+- **Outcome** CONDITIONAL. With fixed loading and blind gains, the alternate filter at 40 percent capture bounds whole-state RMS by .208392 versus an original-port floor of .25.
+- **Why it stops** Restricted access.
+- **Reopens if** Pre-rotation.
+- **Where** [Proof](../03-research/phase-2101-state-budget/LAW.md)
+
+### 2101-2 — Loader
+- **Target** Incident plane?
+- **Idea** Taper a dual frame. Price the loading action.
+- **Outcome** PROVED. Common finite-aperture transfer at power .99 exists.
+- **Why it stops** Ideal register.
+- **Reopens if** Loader loss.
+- **Where** [Proof](../03-research/phase-2101-state-budget/LAW.md)
+
+### 2101-3 — Apparatus
+- **Target** Apparatus?
+- **Idea** Reverse one lobe. Select the orthogonal output.
+- **Outcome** CONDITIONAL. A repulsive packet bath permits the stated visibility box.
+- **Why it stops** Engineered bath.
+- **Reopens if** Local bath constraints.
+- **Where** [Proof](../03-research/phase-2101-state-budget/LAW.md)
+
+### 2101-4 — Original
+- **Target** Comparator?
+- **Idea** Match attenuated coherences. Trace lost words.
+- **Outcome** NO-GO. Original triples and bare marginals admit identical records at separation .5.
+- **Why it stops** No coherent probes.
+- **Reopens if** Calibration access.
+- **Where** [Proof](../03-research/phase-2101-state-budget/LAW.md)
+
+### 2101-5 — Inverse
+- **Target** Stable inverse?
+- **Idea** Interpolate geometrically. Extend scalar estimates.
+- **Outcome** PROVED. Lipschitz inversion holds on the full mixed plane.
+- **Why it stops** Positive real gains.
+- **Reopens if** Unknown phases.
+- **Where** [Proof](../03-research/phase-2101-state-budget/LAW.md)
+
+### 2101-6 — Risk
+- **Target** Shot allocation?
+- **Idea** Count populations. Bound signed variances.
+- **Outcome** PROVED. Six groups suffice for a finite state bound.
+- **Why it stops** Known response.
+- **Reopens if** Efficiency drift.
+- **Where** [Proof](../03-research/phase-2101-state-budget/LAW.md)
+
+### 2101-7 — Response
+- **Target** Response?
+- **Idea** Apply the scalar budget. Compare capture powers.
+- **Outcome** CONDITIONAL. Explicit drive ceilings suffice at .4 and .9.
+- **Why it stops** Fixed storage horizon.
+- **Reopens if** Real switching.
+- **Where** [Proof](../03-research/phase-2101-state-budget/LAW.md)
+
+### 2101-8 — Replay
+- **Target** Replay?
+- **Idea** Compute all moments. Round errors upward.
+- **Outcome** NUMERICAL. Nineteen moments coincide and five budgets pass.
+- **Why it stops** Finite fixtures.
+- **Reopens if** Wider parameter sets.
+- **Where** [Proof](../03-research/phase-2101-state-budget/LAW.md)
+
+### 2102-1 — Scope
+- **Target** Does the separation persist?
+- **Idea** Expand comparator controls. Retain the preparation cap.
+- **Outcome** NO-GO. The .25 floor fails with programmable loading or paid pilots. At 40 percent capture one rotated counter achieves RMS at most .028620.
+- **Why it stops** Fixed ideal transfer.
+- **Reopens if** Imperfect access.
+- **Where** [Proof](../03-research/phase-2102-rotated-loader/LAW.md)
+
+### 2102-2 — Cost
+- **Target** Rotation cost?
+- **Idea** Rotate both drive components. Conjugate the propagator.
+- **Outcome** PROVED. Norm budgets are unchanged.
+- **Why it stops** Programmable columns.
+- **Reopens if** Per-wire limits.
+- **Where** [Proof](../03-research/phase-2102-rotated-loader/LAW.md)
+
+### 2102-3 — Counter
+- **Target** Original count?
+- **Idea** Select signed axes. Estimate their projections.
+- **Outcome** PROVED. Three axes yield a full-state risk bound.
+- **Why it stops** Known transmission.
+- **Reopens if** Calibration drift.
+- **Where** [Proof](../03-research/phase-2102-rotated-loader/LAW.md)
+
+### 2102-4 — Adaptive
+- **Target** Adaptive optimum?
+- **Idea** Integrate the joint score. Shrink the prior.
+- **Outcome** PROVED. Asymptotic squared risk constant is 9(2/t−1) for one counter.
+- **Why it stops** Binary record.
+- **Reopens if** All ports.
+- **Where** [Proof](../03-research/phase-2102-rotated-loader/LAW.md)
+
+### 2102-5 — Pilot
+- **Target** Pilot only?
+- **Idea** Spend known copies. Clip the gain.
+- **Outcome** PROVED. At .4 capture pilot RMS is at most .121633 for the state.
+- **Why it stops** Known input access.
+- **Reopens if** Imperfect pilots.
+- **Where** [Proof](../03-research/phase-2102-rotated-loader/LAW.md)
+
+### 2102-6 — Tolerance
+- **Target** Axis tolerance?
+- **Idea** Bound bias and variance. Perturb both signs.
+- **Outcome** CONDITIONAL. Axis error .01 still yields RMS below .050948 at .4 capture.
+- **Why it stops** Fixed response.
+- **Reopens if** Variable throughput.
+- **Where** [Proof](../03-research/phase-2102-rotated-loader/LAW.md)
+
+### 2102-7 — Emulation
+- **Target** Unrestricted access?
+- **Idea** Pull back the effects. Preserve all outcome laws.
+- **Outcome** PROVED. Known downstream channels admit register emulation.
+- **Why it stops** Unrestricted effects.
+- **Reopens if** Priced implementation.
+- **Where** [Proof](../03-research/phase-2102-rotated-loader/LAW.md)
+
+### 2102-8 — Replay
+- **Target** Replay?
+- **Idea** Compute squared risks. Round roots outward.
+- **Outcome** NUMERICAL. Two budgets and axis bounds checked.
+- **Why it stops** Finite tests.
+- **Reopens if** Other transmissions.
+- **Where** [Proof](../03-research/phase-2102-rotated-loader/LAW.md)

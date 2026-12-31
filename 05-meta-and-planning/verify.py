@@ -17,6 +17,9 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2102-rotated-loader/checks/control.py": ("990d5b0db136390fccab0572343ac6e60d5589127130d7b19862c02fa3a3580a", "03-research/phase-2102-rotated-loader/experiments/control.txt"),
+    "03-research/phase-2101-state-budget/checks/control.py": ("edabfa04519a960b99a34e27df868a0c75a1451d5d726acb54606c07952e3139", "03-research/phase-2101-state-budget/experiments/control.txt"),
+    "03-research/phase-2100-priced-filters/checks/control.py": ("a131797bb3711ac04a91a37ec3726c3edc62f70c17434b0b6f8470d1da7f0577", "03-research/phase-2100-priced-filters/experiments/control.txt"),
     "03-research/phase-2099-chiral-return/checks/control.py": ("c896d8460e80ee7636383863a43063586add1c53e17fc834864cb132d278984a", "03-research/phase-2099-chiral-return/experiments/control.txt"),
     "03-research/phase-2098-coherent-collision/checks/control.py": ("c43b75fcfed9f42f1c3a0380ddbb11435e76682bfbeaa5acb1b31152d10e1206", "03-research/phase-2098-coherent-collision/experiments/control.txt"),
     "03-research/phase-2097-connected-reference/checks/control.py": ("9fd25cc90789ffab49832a5cd82864da79a7081653155dbe1e0e9a42c144cf98", "03-research/phase-2097-connected-reference/experiments/control.txt"),

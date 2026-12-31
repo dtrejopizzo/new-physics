@@ -9799,3 +9799,27 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | DR2099F | One extra pair suffices for bounded gradients. | PROVED | DERIVED | [Proof](../03-research/phase-2099-chiral-return/LAW.md) |
 | DR2099G | Finite menus lack a uniform overlap floor. | NO-GO | DERIVED | [Proof](../03-research/phase-2099-chiral-return/LAW.md) |
 | DR2099H | Exact zero return and squared certificate 1/54 verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2099-chiral-return/LAW.md) |
+| PF2100A | Exact peak and slew feasibility criterion obtained. | PROVED | DERIVED | [Proof](../03-research/phase-2100-priced-filters/LAW.md) |
+| PF2100B | Sharp width powers at fixed efficiency and bounded loss time. | PROVED | DERIVED | [Proof](../03-research/phase-2100-priced-filters/LAW.md) |
+| PF2100C | Joint scores have second moment at most twice efficiency squared before scaling. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2100-priced-filters/LAW.md) |
+| PF2100D | Finite-slew capture preserves root-N reconstruction at fixed efficiency without matching phase visibility across filter pairs. | PROVED | DERIVED | [Proof](../03-research/phase-2100-priced-filters/LAW.md) |
+| PF2100E | Trace RMS upper order reciprocal efficiency times inverse square root of trials. | PROVED | DERIVED | [Proof](../03-research/phase-2100-priced-filters/LAW.md) |
+| PF2100F | Explicit sufficient peak and slew for forty percent capture. | PROVED | DERIVED | [Proof](../03-research/phase-2100-priced-filters/LAW.md) |
+| PF2100G | Complex tag RMS at most .05 at the stated budget. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2100-priced-filters/LAW.md) |
+| PF2100H | Nine calibration cases and four tag bounds checked. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2100-priced-filters/LAW.md) |
+| SB2101A | With fixed loading and blind gains, the alternate filter at 40 percent capture bounds whole-state RMS by .208392 versus an original-port floor of .25. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2101-state-budget/LAW.md) |
+| SB2101B | Common finite-aperture transfer at power .99 exists. | PROVED | DERIVED | [Proof](../03-research/phase-2101-state-budget/LAW.md) |
+| SB2101C | A repulsive packet bath permits the stated visibility box. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2101-state-budget/LAW.md) |
+| SB2101D | Original triples and bare marginals admit identical records at separation .5. | NO-GO | DERIVED | [Proof](../03-research/phase-2101-state-budget/LAW.md) |
+| SB2101E | Lipschitz inversion holds on the full mixed plane. | PROVED | DERIVED | [Proof](../03-research/phase-2101-state-budget/LAW.md) |
+| SB2101F | Six groups suffice for a finite state bound. | PROVED | DERIVED | [Proof](../03-research/phase-2101-state-budget/LAW.md) |
+| SB2101G | Explicit drive ceilings suffice at .4 and .9. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2101-state-budget/LAW.md) |
+| SB2101H | Nineteen moments coincide and five budgets pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2101-state-budget/LAW.md) |
+| RL2102A | The .25 floor fails with programmable loading or paid pilots. At 40 percent capture one rotated counter achieves RMS at most .028620. | NO-GO | DERIVED | [Proof](../03-research/phase-2102-rotated-loader/LAW.md) |
+| RL2102B | Norm budgets are unchanged. | PROVED | DERIVED | [Proof](../03-research/phase-2102-rotated-loader/LAW.md) |
+| RL2102C | Three axes yield a full-state risk bound. | PROVED | DERIVED | [Proof](../03-research/phase-2102-rotated-loader/LAW.md) |
+| RL2102D | Asymptotic squared risk constant is 9(2/t−1) for one counter. | PROVED | DERIVED | [Proof](../03-research/phase-2102-rotated-loader/LAW.md) |
+| RL2102E | At .4 capture pilot RMS is at most .121633 for the state. | PROVED | DERIVED | [Proof](../03-research/phase-2102-rotated-loader/LAW.md) |
+| RL2102F | Axis error .01 still yields RMS below .050948 at .4 capture. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2102-rotated-loader/LAW.md) |
+| RL2102G | Known downstream channels admit register emulation. | PROVED | DERIVED | [Proof](../03-research/phase-2102-rotated-loader/LAW.md) |
+| RL2102H | Two budgets and axis bounds checked. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2102-rotated-loader/LAW.md) |

@@ -1,0 +1,6 @@
+peak and slew ceilings in thousandths 1540 6702
+nine calibration cases
+capture 1 tag RMS millionths 20000
+capture 3/5 tag RMS millionths 33334
+capture 2/5 tag RMS millionths 50000
+capture 1/5 tag RMS millionths 100000

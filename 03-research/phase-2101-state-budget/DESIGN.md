@@ -1,0 +1,4 @@
+# Finite trace risk
+## Record check
+Read 2100-7, 2099-3 and [516](../phase-516-paid-pauli-separation/FINAL-MEMO.md). Project and context search for zero-return risk and signal-subspace benchmarks found the Pauli lower test.
+Use the full mixed state ball of a compact-band Pauli plane. Test two-lobe sign reversal on one occupied sector, fixed bath occupations and unknown correlated amplitude, real gain nuisance, source sign settings and blanks. Price the capture row at finite loss. Compare against arbitrary original-port measurements mixed with bare time and frequency shots. No known input probes, pre-rotation of the unknown state or bypass of the common interaction on coherent measurements. Seek a stable scalar inverse for both quadratures. Absolute risk uses RMS trace norm, without the half factor. No experimental claims.

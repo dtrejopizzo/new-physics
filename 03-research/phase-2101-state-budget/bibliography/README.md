@@ -1,0 +1,2 @@
+# Index screen
+2026-12-31 GS arxiv-kb-tex listados/physics/quant-ph/quant-ph-2025.md title search quantum state tomography, finite sample tomography and quantum minimax. First four included Enhanced Compressive Threshold Quantum State Tomography for Qudit Systems and Quantum State Tomography in a Third-Order Integrated Optical Parametric Oscillator. Index only. No imported results. Priority review of blind calibration and partial access open. Continue to design.
