@@ -1,0 +1,9 @@
+1 1/2 relative gain 1
+2 1/2 relative gain 1
+3 7/16 relative gain 8/7
+4 44/117 relative gain 117/88
+5 1/3 relative gain 3/2
+5 percent subset messages 1 tail upper ppm 870
+5 percent subset messages 2 tail upper ppm 870
+5 percent subset messages 3 tail upper ppm 266
+5 percent subset messages 4 tail upper ppm 83

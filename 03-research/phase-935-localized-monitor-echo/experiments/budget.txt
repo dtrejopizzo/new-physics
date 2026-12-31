@@ -1,0 +1,1 @@
+echo signs, spatial support, biases, trial allocation and risk margins passed

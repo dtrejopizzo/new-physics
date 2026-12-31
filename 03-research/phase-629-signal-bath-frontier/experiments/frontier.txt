@@ -1,0 +1,4 @@
+mean 1/4 adaptive phase 3/4 bath 3/4
+mean 1/2 adaptive phase 1/2 bath 1/2
+mean 3/4 adaptive phase 1/4 bath 1/4
+plane and population cases 375

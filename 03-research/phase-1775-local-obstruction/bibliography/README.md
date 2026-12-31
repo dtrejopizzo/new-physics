@@ -1,0 +1,2 @@
+# Bibliography
+2026-12-30. Project, routes and context searches for oscillator strength sum rule, triple or third commutator and variable effective mass. GS listados/physics/quant-ph annual 2024–26 title scan for sum rules, anharmonic oscillator and Kerr oscillator, first six hits only. Adjacent leads 2408.01146 (spectrum), 2406.11789 (metrology), title metadata only. No external theorem used. No full priority audit. OPEN.

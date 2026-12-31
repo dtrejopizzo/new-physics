@@ -1,0 +1,2 @@
+rational lower certificate 67541/680400
+3737 tangent identities OK

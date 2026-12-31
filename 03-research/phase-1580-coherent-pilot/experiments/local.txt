@@ -1,0 +1,2 @@
+5 disk probes x 3 settings x 6 diagonal pairs OK
+scale floor 29241/250000 risk upper 87500000/855036081

@@ -1,0 +1,2 @@
+lag coefficient tables 16
+elapsed periods, electrons, score floor 12500 100000 117/125

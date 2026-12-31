@@ -1,0 +1,4 @@
+0 110 upper millionths 858
+50 200 upper millionths 852
+100 500 upper millionths 861
+155 20000 upper millionths 874

@@ -1,0 +1,2 @@
+boxes 100
+active mean < 6912/10000 + (3/25) mean squared secondary leakage

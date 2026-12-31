@@ -1,0 +1,2 @@
+K 121/45 TV squared upper 3025/9216 success below 79/100
+split checked through 100000

@@ -1,0 +1,4 @@
+six pair channels: 96 multipliers
+threshold t outward millionths 648519 648520
+equal distance ratios 470038/627991 20895/17531
+finite lower and upper 13367237/6172344740 17531/10500000

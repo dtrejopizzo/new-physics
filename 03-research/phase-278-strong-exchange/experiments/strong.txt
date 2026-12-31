@@ -1,0 +1,2 @@
+contrast 9/10 trace ratio 14445/14432
+contrast 999/1000 trace ratio 647795500/612722313

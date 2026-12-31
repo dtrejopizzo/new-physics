@@ -1,0 +1,4 @@
+r 1 covered success 15/19 root interval width <= 0
+r 13/12 covered success 55555/69302 root interval width <= 1/2304
+r 9/8 covered success 631/782 root interval width <= 3/2048
+strict overestimate of squared frontier at bias 312/457 signed square 45505800/95443993

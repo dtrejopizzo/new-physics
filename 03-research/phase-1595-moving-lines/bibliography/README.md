@@ -1,0 +1,2 @@
+# Priority screen
+2026-12-30. Read after design. Project and context searches for moving pencils, noncoordinate controls and trine conics reached 1594. GS idx/2612 failed noninteractive reauthentication. Web query on quadratic Veronese dependence and conics surfaced [Analytic Projective Geometry](https://files.znu.edu.ua/files/Bibliobooks/Inshi83/0062408.pdf#page=442), snippet only. Elementary conic geometry is background. No independent priority clearance for the reduction.

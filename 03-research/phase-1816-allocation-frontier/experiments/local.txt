@@ -1,0 +1,11 @@
+1/2 half independent 1/2 pooled upper 1/2
+11/20 half independent 1/2 pooled upper 10/19
+3/5 half independent 25/49 pooled upper 5/9
+13/20 half independent 400/729 pooled upper 10/17
+7/10 half independent 100/169 pooled upper 5/8
+3/4 half independent 16/25 pooled upper 2/3
+4/5 half independent 25/36 pooled upper 5/7
+17/20 half independent 400/529 pooled upper 10/13
+9/10 half independent 100/121 pooled upper 5/6
+19/20 half independent 400/441 pooled upper 10/11
+budgets 8600

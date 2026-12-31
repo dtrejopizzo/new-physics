@@ -1,0 +1,1 @@
+30 exterior identities including 4 repeated-register cancellations passed

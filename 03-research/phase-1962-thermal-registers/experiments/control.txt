@@ -1,0 +1,2 @@
+b=3/5: epsilon=1/65536, valid entropy price >= 1/4 bit
+1000 tail and dimension cases passed

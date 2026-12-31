@@ -1,0 +1,4 @@
+transmission cap 1 trace factor 1 risk above 397/100
+transmission cap 99/100 trace factor 297/302 risk above 4
+transmission cap 9/10 trace factor 27/32 risk above 43/10
+source survival 1e-14, command < 140, slew < 130000

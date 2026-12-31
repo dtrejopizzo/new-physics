@@ -1,0 +1,1 @@
+440 signed Bell checks and three unconditional harmonic checks passed

@@ -1,0 +1,4 @@
+knots in millionths 589760 592331 597153 607289 631183
+prior trace envelope 12313642419409/20643840000000 A risk coefficient lower 82575360000000/12600362419409
+B risk coefficient below 6.541
+monotone certificate denominator floor 1958/3125

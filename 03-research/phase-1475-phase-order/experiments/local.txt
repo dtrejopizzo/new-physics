@@ -1,0 +1,4 @@
+[Fraction(12, 25), Fraction(66, 125), Fraction(896, 1875), Fraction(302, 625), Fraction(308, 625)]
+pair 47/50 full 22/25
+pair 47/50 full 1
+during-gate disk risk upper 5209/3097600

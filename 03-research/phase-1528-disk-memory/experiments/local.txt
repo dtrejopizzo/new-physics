@@ -1,0 +1,1 @@
+101 radius values; N=100000, 40500 bits, pair distance < 3/10^10

@@ -1,0 +1,3 @@
+128 cells: intercept < .694, angular costs negative, harmonic credit > .75
+Fourier ranks 36 16 1 1 active bound 3113/4500
+Fourier ranks 36 16 2 0 active bound 12827/18000

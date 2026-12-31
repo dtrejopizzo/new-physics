@@ -1,0 +1,7 @@
+corner 0 0 0
+corner 1 0 87/398
+corner 0 1 17/2388
+corner 1 1 145/1194
+ratio and risk 52882/50243 9998357/5288200000 0.0018906919178548467
+sufficient largest mass outward millionths 700092 700093
+complementary real forms and graph basis verified

@@ -1,0 +1,7 @@
+207/1000 0 boxes 532
+1/4 1/40 boxes 619
+7/50 -1/10 boxes 56
+D/N cap for gain 863/3726
+Fourier control D/N and mixing 29/125 2427/6250
+isotropic control upper 313/640
+zero-mixing stability and direct-sum controls OK

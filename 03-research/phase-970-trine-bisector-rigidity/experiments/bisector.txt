@@ -1,0 +1,3 @@
+uniform pair penalty 1/5
+recursive correction 1/38
+bias 99/100 h arguments, pair, improved, comparison 199/588 995/3087 199/784

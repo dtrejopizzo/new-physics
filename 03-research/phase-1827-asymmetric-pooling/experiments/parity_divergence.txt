@@ -1,0 +1,4 @@
+period 12 sufficient test False
+period 3000 sufficient test False
+period 3200 sufficient test True
+at 3200: independent scaled risk > 3.94

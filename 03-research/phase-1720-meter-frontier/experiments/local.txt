@@ -1,0 +1,4 @@
+128 1024 50000000 lower rounded down in millionths 1342339
+128 1024 25000000 lower rounded down in millionths 1329853
+64 800 50000000 lower rounded down in millionths 1338391
+8192 65536 50000000 lower rounded down in millionths -41592354

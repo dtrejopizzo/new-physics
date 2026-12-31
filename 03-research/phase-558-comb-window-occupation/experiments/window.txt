@@ -1,0 +1,3 @@
+one period fraction 1/2048
+pulse bound rounded up ppb 46
+late window norm factor 1/5000

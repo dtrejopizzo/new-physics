@@ -1,0 +1,3 @@
+6 modes 10 pairs
+8 modes 35 pairs
+cyclic eight fails, six-mode simultaneous tail < .003

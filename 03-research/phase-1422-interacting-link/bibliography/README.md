@@ -1,0 +1,2 @@
+# Coverage
+2026-12-29. Project and context search for controlled phase and cross-Kerr, related phases 756 and 934. GS idx/2612 reauthentication failed. Web lead [Controllable quantum point junction on the surface of an antiferromagnetic topological insulator](https://www.nature.com/articles/s41467-021-24276-5), discussion of Coulomb controlled phases, platform analogy only. No TeX audit or hardware inference. Priority OPEN.

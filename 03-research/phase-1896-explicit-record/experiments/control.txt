@@ -1,0 +1,3 @@
+F upper 3426592
+sufficient deficit <= 10^(-20)
+normalized support gap >= 324/21875

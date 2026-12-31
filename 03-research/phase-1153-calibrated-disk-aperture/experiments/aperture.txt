@@ -1,0 +1,1 @@
+slope 1/48 floor 1/192 dimensions 1..100, shot certificate vacuous

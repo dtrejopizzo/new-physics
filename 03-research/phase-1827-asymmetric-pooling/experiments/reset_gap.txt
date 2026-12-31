@@ -1,0 +1,3 @@
+lower ppm odd, even, combined: 13457 2186 15644
+period 2 upper ppm 8045
+period 12 upper ppm 59

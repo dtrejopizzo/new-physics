@@ -1,0 +1,2 @@
+success and conditional contrast floors 9999/10000 9997/9999
+upper ceil ppm 2265492 lower floor ppm 2280070

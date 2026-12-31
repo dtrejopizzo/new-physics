@@ -1,0 +1,3 @@
+active missed, retained, pure flags 202 602 200
+squared error costs 3417/5000000 64/84375 3227922624/625187518750625
+strict unnormalized deficit above 24431/2250000

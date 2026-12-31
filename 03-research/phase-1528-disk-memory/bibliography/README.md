@@ -1,0 +1,2 @@
+# Screening
+2026-12-29. Read 1527, 1526 and 1524 D first. Local disk-only, reflected walk and memory ladder search including context returned 1527. GS idx/2612 failed noninteractive reauthentication. No TeX inspected. Web search on quantum channel memory compression, sequential simulation and restricted inputs returned an unrelated floating point simulation result. No relevant comparison established. Priority review must cover repeatable channels, restricted-source simulation, memory compression and fermionic tomography.

@@ -1,0 +1,4 @@
+matched frame 3/5 3/10 1/10 variance 51/100
+success threshold 101/200
+root separation at least 689/129891859200
+squared separation exceeds 689/129891859200

@@ -1,0 +1,5 @@
+parking counts [3, 3, 3, 3, 4, 4, 4, 4]
+1/50 ratio ceiling in thousandths 804
+1/20 ratio ceiling in thousandths 862
+1/10 ratio ceiling in thousandths 972
+total pulses 230

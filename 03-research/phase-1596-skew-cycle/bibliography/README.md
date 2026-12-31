@@ -1,0 +1,2 @@
+# Priority screen
+2026-12-30. Read after design. Project and context searches for skew and oblique triangles reached 1595. GS idx/2612 failed noninteractive reauthentication. Web search on six points on triangle sides found [Carnot conic theorem](https://mathworld.wolfram.com/CarnotsConicTheorem.html), preliminary lead on classical geometry. No full-text priority clearance on the disk or endpoint argument.

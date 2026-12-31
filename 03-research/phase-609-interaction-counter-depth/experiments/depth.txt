@@ -1,0 +1,9 @@
+1 first signal 2 exact saturation 3
+2 first signal 3 exact saturation 4
+3 first signal 4 exact saturation 5
+4 first signal 5 exact saturation 6
+5 first signal 6 exact saturation 7
+6 first signal 7 exact saturation 8
+7 first signal 8 exact saturation 9
+r 0 pair 0 guarded four lower 15625/67584 full 1/4
+r 1/2 pair 3/128 guarded four lower 140625/401408 full 3/8

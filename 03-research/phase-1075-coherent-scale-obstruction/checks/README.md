@@ -1,0 +1,1 @@
+After the proof run python3 -I -S -B scale.py here. The [check](scale.py) tests rational bounds and sampled geometric sums. The first run rejected 27/25 as an upper bound for sqrt(7/6). Replaced the paired estimates by 141/100 and 109/100 before closure.

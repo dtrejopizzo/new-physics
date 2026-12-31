@@ -1,0 +1,5 @@
+offset 9 capped sufficient test True
+offset 10 capped sufficient test False
+offset <= 6: independent > 3.97
+offset <= 9: independent > 3.94
+excitation energy flux per line <= 12/pi

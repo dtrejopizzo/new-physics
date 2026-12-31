@@ -1,0 +1,2 @@
+(3, 4, 1, 2) Fisher bound 31/96
+(1, 2, 3, 4) Fisher bound 31/96

@@ -1,0 +1,2 @@
+# Priority screen
+2026-12-29. Read after design. Project and context search for alignment penalty, plane twirl and orientation twirl reached 860 and 1584. GS idx/2612 failed noninteractive reauthentication. Journal search for nonasymptotic spectral projector risk surfaced [Annals of Statistics 48(2)](https://www.imstat.org/publications/aos/aos_48_2/aos_48_2.pdf#page=56), snippet on PCA excess risk only. The proof uses random spectral directions. No full-text or adaptive design priority clearance.

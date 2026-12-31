@@ -1,0 +1,2 @@
+strict unused-label slack at 1 percent
+rotated square beats classical at visibility 0.6884

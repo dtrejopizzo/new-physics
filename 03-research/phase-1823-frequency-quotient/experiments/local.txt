@@ -1,0 +1,3 @@
+upper ceil / lower floor in 1e-9 70660 71124
+minimum improvement basis points 725
+pulses 29997825 alias upper ppb 7 TV upper ppb 11007

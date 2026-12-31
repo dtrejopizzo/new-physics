@@ -1,0 +1,1 @@
+48 rational filter, adjoint Jacobian and multiplier checks passed

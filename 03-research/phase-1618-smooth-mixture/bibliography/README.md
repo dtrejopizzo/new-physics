@@ -1,0 +1,2 @@
+# Screen · 2026-12-30
+Read after design. Project and context exact phrase search in design returned no direct hits. GS idx/2612 failed noninteractive reauthentication. External query minimax detection chirplets smooth frequency drift unknown phase chirp chains Candes surfaced [Multiscale Chirplets and Near-Optimal Recovery of Chirps](https://candes.su.domains/publications/downloads/Chirplets.pdf), abstract on waveform recovery. Lead only. No imported theorem. Full texts, versions, citation graph, least favorable priors and quantum testing priority remain OPEN.

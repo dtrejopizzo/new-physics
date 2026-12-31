@@ -1,0 +1,1 @@
+capture loss < .000341; six-line controls fit; transcript TV < 2e-9; risk < .004355

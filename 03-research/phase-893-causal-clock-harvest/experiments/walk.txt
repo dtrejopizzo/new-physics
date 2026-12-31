@@ -1,0 +1,2 @@
+mean score lower 2816567404209/5750000000000
+persistent quantum register levels 6652

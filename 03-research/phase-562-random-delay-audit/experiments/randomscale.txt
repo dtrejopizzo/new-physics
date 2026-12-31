@@ -1,0 +1,3 @@
+dimension 17179869184 duration upper 1735166787584
+continuous and grid collision ceilings ppm 12401 14384
+null ceiling ppm 66999 tail exponent floor milliunits 5639

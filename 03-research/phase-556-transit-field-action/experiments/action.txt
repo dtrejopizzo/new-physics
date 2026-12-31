@@ -1,0 +1,2 @@
+single signal action upper 12100000007/140000000000000000
+extra pair probability ppb cap 720

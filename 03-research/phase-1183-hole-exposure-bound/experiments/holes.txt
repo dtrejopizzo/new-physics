@@ -1,0 +1,5 @@
+signal budget 9/2 exposure per mixed block 1
+exposure 0 deficit floor 1/162 lower ppm floor 985604
+exposure 1/2 deficit floor 1/180 lower ppm floor 985201
+exposure 1 deficit floor 1/198 lower ppm floor 984872
+feedback upper ppm ceil 984856

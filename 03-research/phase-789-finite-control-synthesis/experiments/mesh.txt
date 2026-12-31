@@ -1,0 +1,4 @@
+54 grid and 1001 gradient identities OK
+survival floor 1 sufficient cells 3712 local frame changes at most 360064
+survival floor 1/2 sufficient cells 59392 local frame changes at most 5761024
+survival floor 1/10 sufficient cells 37120000 local frame changes at most 3600640000

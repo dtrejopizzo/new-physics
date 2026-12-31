@@ -1,0 +1,2 @@
+optimizer in millionths 551783 551784
+squared trial and calibrated 98801/4494400 9/400

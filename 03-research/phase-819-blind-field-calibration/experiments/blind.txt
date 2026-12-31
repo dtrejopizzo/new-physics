@@ -1,0 +1,4 @@
+exponent below -267 hundredths
+exponent below -425 hundredths
+conditional risk bound 12785059963628573/1289832366080000000
+false certificate below 0.037, example acceptance above 0.91

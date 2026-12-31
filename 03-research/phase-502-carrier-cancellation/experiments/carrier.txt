@@ -1,0 +1,3 @@
+ideal failure upper millionths 76904
+band failure upper millionths 78704
+marginal success upper millionths 32400

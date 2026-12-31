@@ -1,0 +1,2 @@
+width 1/ 2000 static lower (millionths) 51664 switched upper (millionths) 46265
+width 1/ 5000 static lower (millionths) 51664 switched upper (millionths) 34341

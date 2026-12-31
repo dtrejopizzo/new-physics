@@ -1,0 +1,2 @@
+constant tail 307/10 8653/12500
+positive pivot 66 width above 25921/100 margin 1/100

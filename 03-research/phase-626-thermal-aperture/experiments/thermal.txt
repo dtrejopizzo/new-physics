@@ -1,0 +1,1 @@
+loss upper 7/93312 ideal floor 987/1000, inefficient floor 767/1000, ceiling 777/1000

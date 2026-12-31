@@ -1,0 +1,2 @@
+# Coverage
+2026-12-29. Project, routes and context search for triangular amplitudes, semiclassical Fourier and phase meter found related phases 1388 and 1403. GS index 2612 blocked by reauthentication, no TeX inspected. Web abstract match for semiclassical Fourier readout, R. B. Griffiths and C. S. Niu, [Semiclassical Fourier Transform for Quantum Computation](https://doi.org/10.1103/PhysRevLett.76.3228), PRL 76 (1996), 3228. No priority clearance. Read prior phases before the proof.

@@ -1,0 +1,3 @@
+# Bibliography
+
+2026-12-27. GS quant-ph index searched for resonant level, fermionic reservoir and quantum dot. V. Reimer, M. R. Wegewijs, K. Nestmann and M. Pletyukhov, Five approaches to exact open-system dynamics, Complete positivity, divisibility and time-dependent observables (2019 preprint 1903.04195). GS idx/1903 shard 013, tex/1903/arXiv_src_1903_013.tex.tar.xz, TeX SHA256 37da881aa12b506865337cecba5490d6fb419506cc85434ed4fdad4dac904c6f, revision unspecified. CITED lines 449–470 and 2526 for a spinless continuum level, constant tunneling and the wide-band delta limit. The driven two-level device below is a model extension. Device bandwidth, switching and priority remain unverified.

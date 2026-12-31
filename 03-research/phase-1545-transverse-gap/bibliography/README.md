@@ -1,0 +1,2 @@
+# Screening
+2026-12-29. Start with 1544 and 1543. Local search including context for prolate optimization and sinc resolvents. GS idx/2612 failed noninteractive reauthentication. No TeX read. Web search on positive prolate resolvents surfaced general imaging filter results without a verified equivalent. Audit constrained concentration, band-limited quantum control and mean-constrained Fourier concentration. Priority open.

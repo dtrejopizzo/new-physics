@@ -1,0 +1,2 @@
+linewidth 4096, common hopping 6100, slew 57000000
+truncation contribution to risk below 10^-30

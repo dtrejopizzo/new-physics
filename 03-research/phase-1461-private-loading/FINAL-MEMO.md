@@ -1,0 +1,40 @@
+# CLOSED · Private loading and a randomized audit
+## Record check
+[Coverage](bibliography/). DERIVED. Reopen [1460-3](../phase-1460-occupied-exchange/FINAL-MEMO.md). Post-design extensions include arbitrary L, a conditional arbitrary bath on the passive side and fitting the two wiring signs by simultaneous tests. No observations used to choose thresholds.
+
+## PL1461A · PROVED · Exact attenuation for arbitrary loading
+Load 2L register modes before drawing any private label. Random independent orbital signs dephase the register in its occupation basis, even if initially entangled with an inaccessible system. Forget these signs. Conditional on the resulting classical word the register factors from the rest. Let a,b be the occupied counts in the first and second halves of L modes, n=a+b. Uniformly permute within each half in secret. Draw the private z and choose a Slater plane P by the 1460 A mixture for ρ(z). Map the first half to P and the other to its orthogonal complement by a trusted passive unitary. Reveal neither word permutation nor plane choice. These operations need no interaction gate.
+
+Conditional on the original word, averaging over permutations gives the projector onto exactly a particles in P in sector n, divided by d=binom(L,a)binom(L,b). To average this projector, let N_P be the occupation of P. Binom(N_P,r) is the sum of products of occupations over all r-subsets of an orthonormal basis of P. In a fixed orbital basis its coefficients are the entries of the rth exterior power of P multiplying normally ordered r-body monomials, by expansion of the minors. Their averages for r<L agree with the uniform mixture of coordinate L-planes by the lower-moment identity of 1460 A. The uniform reference average of the normalized projector is I_n/binom(2L,n) by permutation symmetry and diagonality.
+
+For n<L interpolate the indicator of a on 0,...,n in this binomial basis. For n>L use holes instead: L−N_P counts holes in the conjugate plane and 2L−n<L. Hole moments follow by CAR reordering from moments of at most the same order. Thus all n≠L sectors are label blind. At n=L the top binomial coefficient of the indicator is its Lth finite difference (−1)^(L−a) binom(L,a). The corresponding operator binom(N_P,L) is precisely the occupied Slater projector. Dividing by d yields the exact encoded state
+
+    ρ(κ z),    κ=(−1)^b / binom(L,b).
+
+In particular for L=2 the words (2,0) and (0,2) are both good, while (1,1) gives κ=−1/2. A loading fault can reverse the response but cannot increase its absolute slope. This statement requires fresh secret randomization and no side information about it. If the plane and its private generation data including z leak, even a classical receiver can report the clipped true coordinate and defeat the test. Occupation audits alone cannot detect this leak.
+
+## PL1461B · PROVED · Passive null with arbitrary conditional incident state
+Keep only the four occupied-line collected ports of 1460, action 10, ε=exp(−10), vacuum capture η=4/5. Do not grant access to other field modes or a quantum memory across attempts. After conditioning on the pre-encoding word and classical history, the four reverse modes can be in any state independent of the fresh randomization. For n≠2 there is no label information. For n=2 compare the port state before capture to perfect emission. For each pure Slater component choose coordinates making its occupation word fixed; use the same rotation on residual modes. The emission rows are identical beam splitters of exchange probability ε. Global charge dephasing of the bath is harmless for charge-preserving effects. For occupation probabilities only its diagonal contributes, by joint rail conservation.
+
+The chance of leaving the target word is at most 4ε. The chance of another two-particle word is at most 4ε² because there are four choices of a lost and a gained occupation and both exchanges must occur. By positivity the off-diagonal row between the target and its complement has norm at most 2ε, since only the same charge contributes. Pinching this row costs at most 2ε in trace distance. Thus even an arbitrary conditional bath costs at most 6ε in report variation after capture by convexity and contraction. This comparison uses no bound on unobserved field outputs.
+
+With perfect emission and actual capture the conditional passive Fisher ceiling is κ²η²/6 by [1459 B](../phase-1459-exchange-test/FINAL-MEMO.md). For the uniform disk, W=2ty−y², |y|≤1/4, u=0.12 and c=5u²/9, the conditional log moment of uW is bounded by
+
+    B = u²(η²/6)/[16(u−21c/16)] + 1.1u·6/22000
+
+by 1459 C. This holds even if every load is defective. The assumption of passive Slater ancillas concerns the receiver, not the inaccessible bath.
+
+## PL1461C · CONDITIONAL · One hundred thousand attempts
+After each private dephasing use a fresh independent audit coin with probability 0.1. On audit count the initial occupations directly using a trusted counter and do not emit a test. Otherwise draw the disk label, encode and test a fresh fair coordinate disclosed after storage. All 100000 load attempts count. Require at least 88000 tests and at most 50 audited defective words. For each of four possible fixed axis polarity lists compute the mean test W for its oriented report. Accept if any mean exceeds 0.010. The evaluator may flip any clipped passive reports by the same rule. The fitted maximum is a test statistic, not an unbiased performance estimate.
+
+For a fixed list the exponential of the cumulative test score times u minus B per test is a nonnegative supermartingale by B, unchanged on audits. Thus passive false acceptance is at most 4 exp[−88000(0.010u−B)] including search over lists, without assuming a good loader or conditioning on future audit choices.
+
+For audit coverage, even for drifting loads, the chance of more than 1000 defective test loads with at most 50 audited defects is at most exp(−12.5). Indeed the coins at successive defects are fresh, since each defect is fixed before the coin. Extend with independent coins if fewer than 1000 defects occur. The first 1000 would have at most 50 heads, so apply the binomial lower tail at half its mean (exponential Markov on the negative sum). This certifies an aggregate count with unconditional false certification control, not a per-history error of 0.001. Fewer than 88000 tests costs at most exp(−80) by the bounded coin tail.
+
+For power use the correctly wired one-pulse receiver of 1459 and the conditional moment bounds of 1460 C. Put R=η²/3, D=R(1−1/22000)² and V=R(1+4/22000+1/22000²). Good tests have log moment of −uW at most G=−u(2D−V)/16+c·17V/256. Defective tests have mean W at least −1/16: for n≠2 the label is invisible and for split loads the reversed slope costs at most (R+V)/16<1/16. For the latter the signed mean is affine with aligned slope at least −R/2 and the second moment at the center is bounded by V. With y=S/4 the quadratic second moment is bounded by 21/256 in both cases by disk symmetry and endpoint positivity. Thus the defective log moment is at most H=u/16+c·21/256. Subtracting the appropriate bound on each test gives the negative exponential supermartingale. Missing the score cutoff with adequate count and at most 1000 defective tests costs at most
+
+    exp[88000(0.010u+G)+1000(H−G)].
+
+For a prospective power guarantee only, assume conditional defect probability at most 0.0025 before each load. Audited defects then have total predictable mean at most 25. Markov on two raised to the audited count gives rejection probability at most exp(25−50 log 2). Combining with the three other bounds in the [receipt](experiments/local.txt) gives false rejection below 0.000079 and passive false acceptance below 10^−8. Without this loader assumption the audit can reject frequently but the passive guarantee stands.
+
+The test still trusts the private encoding, charge audit, collection model, isolation and receiver class. It neither certifies all gate errors nor tests the original 1455 source. Next quantify sensitivity to miscalibrated private rotations and label leakage. All gates OPEN.

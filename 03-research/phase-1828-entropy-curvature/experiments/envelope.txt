@@ -1,0 +1,2 @@
+dual intervals: 29
+0.3505 < optimum < 0.3507, single thermal cost > 0.4319

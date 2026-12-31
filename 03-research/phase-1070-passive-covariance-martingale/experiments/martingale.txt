@@ -1,0 +1,1 @@
+block coefficients 4, affine minors 70

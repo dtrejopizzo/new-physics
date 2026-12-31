@@ -1,0 +1,6 @@
+scaled disk risk below 3.83
+null visibility information at one 126664857/12814375000 TV < 7/100
+pair identity checked
+local trace known < 3.51 and unknown > 6.29
+arbitrary passive storage basis null chi coefficient 493317/6343750 TV < 21/100
+sharp center coefficient 26231832/478953125 TV < 17/100

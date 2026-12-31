@@ -1,0 +1,2 @@
+risk decrement coefficient at least 10^- 36
+singles floors 441/2500 1421/12500 connected slope floor 626661/31250000 absolute risk upper 861706342361/10616832000000

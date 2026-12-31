@@ -1,0 +1,4 @@
+16 ideal and noisy upper ppm 387983 398583
+32 ideal and noisy upper ppm 362550 373150
+64 ideal and noisy upper ppm 356173 366773
+128 ideal and noisy upper ppm 354577 365177

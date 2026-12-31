@@ -1,0 +1,2 @@
+# Bibliography
+2026-12-30. Project, routes and context searched for private challenge, private sign, conditional purification, which-path recovery and visibility recovery channel. GS quant-ph physics annual 2023–26 headings which-path, wave-particle duality, phase covariant channel and recoverability of asymmetry. First leads include 2303.09244, 2303.15185, 2306.13573, 2310.20273. Title screen only. Priority OPEN especially statistical comparison of phase orbits and quantum hedging.

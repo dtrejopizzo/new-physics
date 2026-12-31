@@ -1,0 +1,1 @@
+gap, product costs 1..256 and exact Gaussian unit polarization OK

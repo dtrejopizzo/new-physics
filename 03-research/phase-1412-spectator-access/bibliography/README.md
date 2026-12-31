@@ -1,0 +1,2 @@
+# Coverage
+2026-12-29. Routes, project and context search for spectator trace, discarding the spectator, pair pinching and spectator loss. Direct antecedents 1401 and 1411. GS idx/2612 reauthentication failed. Web search snippet, Szalay et al., Fermionic systems for quantum information people, quant-ph listing 2006.03087, abstract on mode embeddings and parity. No direct arXiv retrieval or full TeX audit. Independent proofs. Priority OPEN.

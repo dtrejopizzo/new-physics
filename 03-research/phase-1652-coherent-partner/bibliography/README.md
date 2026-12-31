@@ -1,0 +1,2 @@
+# Screen · 2026-12-30
+Read after design. Project and context search for complementary depolarizing channels, Gaussian pointers and weak commutativity located 385, 1367 and 1386. GS idx/2612 failed reauthentication. Web query complementary depolarizing channel multiparameter Fisher estimation returned an abstract for Suzuki, Explicit formula for the Holevo bound for two-parameter qubit estimation problem, preprint 1505.06437. No theorem imported. Complementary channels, collective metrology, programmable probes and priority pending.

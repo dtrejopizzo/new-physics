@@ -1,0 +1,6 @@
+S, single, pair, per shot greedy limit 1 4 8 4
+S, single, pair, per shot greedy limit 2 12 28 44/3
+S, single, pair, per shot greedy limit 4 28 68 36
+S, single, pair, per shot greedy limit 8 60 148 236/3
+S, single, pair, per shot greedy limit 16 124 308 164
+greedy recurrence through 13 flags OK

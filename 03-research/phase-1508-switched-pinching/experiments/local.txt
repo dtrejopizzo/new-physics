@@ -1,0 +1,1 @@
+log exposure MSE: static > 118/1000, switched < 86/10000

@@ -1,0 +1,2 @@
+swap PSD n=1..6
+600 curvature and slope inversions OK

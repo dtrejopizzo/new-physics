@@ -1,0 +1,3 @@
+12 Pauli moments exact
+625 rational product controls
+finite-shot margins exact

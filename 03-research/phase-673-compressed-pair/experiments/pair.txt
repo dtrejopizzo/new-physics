@@ -1,0 +1,4 @@
+visibility 1 risk ratio < 77/100
+visibility 19/20 risk ratio < 43/50
+visibility 9/10 risk ratio < 19/20
+4096 matrix entries OK, controlled pulse cap 13776

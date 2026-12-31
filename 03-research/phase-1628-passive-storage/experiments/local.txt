@@ -1,0 +1,9 @@
+directed neighbors 64 cycle inputs [(0, 0, 0, 0, 0, 0, 0, 0), (1, 1, 1, 1, 1, 1, 1, 1)]
+11/100 8 floor x1e15 -200
+11/100 108 floor x1e15 -200
+9/10 8 floor x1e15 15204448
+9/10 108 floor x1e15 83227
+19/20 8 floor x1e15 23432652
+19/20 108 floor x1e15 128375
+49/50 8 floor x1e15 30049831
+49/50 108 floor x1e15 164683

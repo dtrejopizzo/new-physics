@@ -1,0 +1,2 @@
+# Screen · 2026-12-30
+Read after design. Local queries in design found related 1108 common temporal collection and 1612 exact rows. GS idx/2612 failed noninteractive reauthentication. External search fermionic Gaussian state correlation matrix product modes Peschel returned [Calculation of reduced density matrices from correlation functions](https://iopscience.iop.org/article/10.1088/0305-4470/36/14/101), I. Peschel, J. Phys. A 36 L205, publisher abstract. Background only. Full texts, translated kernels, waveform literature and priority remain unaudited.

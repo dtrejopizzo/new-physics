@@ -1,0 +1,5 @@
+quarter bit upper 1 14/25
+quarter bit upper 2 83/100
+normalized lower floor ppm 1425638
+normalized lower floor ppm 990087
+normalized upper ceil ppm 985513

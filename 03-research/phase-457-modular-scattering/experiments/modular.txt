@@ -1,0 +1,2 @@
+scaled lower floor times 10^24 27
+nine odds identities passed

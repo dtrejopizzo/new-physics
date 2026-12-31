@@ -1,0 +1,5 @@
+block 256 levels 1400002 resets 390 scaled upper millionths 3936602
+block 64 levels 1000002 resets 1562 scaled upper millionths 3936621
+block 128 levels 1110002 resets 781 scaled upper millionths 3937555
+block 64 levels 746002 resets 1562 scaled upper millionths 3939571
+exact last cut 614294359

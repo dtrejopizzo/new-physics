@@ -1,0 +1,3 @@
+amplitude upper trillionths 4375
+event upper ppb 9
+clean ceiling ppb 499 alarm floor preserved

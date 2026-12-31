@@ -1,0 +1,5 @@
+threshold outward millionths 434258 434259
+interior mass 1/10 ratio 12/19
+interior mass 1/100 ratio 60/77
+interior mass 1/10000 ratio 3000/3751
+uniform guessing: pair 1/2, noisy 11/20

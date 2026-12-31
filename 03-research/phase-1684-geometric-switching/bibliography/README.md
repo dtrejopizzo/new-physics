@@ -1,0 +1,2 @@
+# Coverage
+Read after design. 2026-12-30. Project and context search random dwell and geometric refresh, and route scan, found 1683 as direct predecessor. Compare [1676](../../phase-1676-markov-memory/FINAL-MEMO.md) for one Markov chain. GS gs://arxiv-kb-tex/idx/2612/ failed token refresh. APS search random telegraph noise dynamical decoupling qubit pulse sequences found [PRB 90 054304](https://doi.org/10.1103/PhysRevB.90.054304), p. 4 snippet on periodic sequences. Background lead only. No full priority clearance. Priority OPEN.

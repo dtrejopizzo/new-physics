@@ -1,0 +1,2 @@
+# Bibliography
+2026-12-30. Searched routes, project and context for ohmic line, radiative leakage, infrared divergence and voltage pulse. GS physics quant-ph 2023–26 headings coherent state leakage, side channel with coherent, microwave wavepacket and transmission line with photon returned no matches. No external circuit specifications used. Priority OPEN including bosonic channel comparison and adiabatic pulse shaping.

@@ -1,0 +1,2 @@
+two sector bounds and slope passed
+trine squared bias 14841/15625 squared recovery floor 81/125

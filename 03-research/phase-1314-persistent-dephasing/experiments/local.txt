@@ -1,0 +1,3 @@
+retention 0 binary distance 0 risk floor millionths rounded down 4484
+retention 1/400 binary distance 819/6112000000 risk floor millionths rounded down 4418
+retention 1 binary distance 819/15280000 risk floor millionths rounded down 1124

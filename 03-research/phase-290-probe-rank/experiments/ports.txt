@@ -1,0 +1,1 @@
+ideal 1/8 Gaussian ceiling 1/16 midpoint 3/32 tail exponent 3125/64

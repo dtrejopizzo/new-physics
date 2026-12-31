@@ -1,0 +1,5 @@
+visibility lower ppb 993764987
+alias upper 1e-18 1
+information floor ppb 887999999
+calibrated gain upper ppb 1126126127
+mean squared chord upper ppb 976113

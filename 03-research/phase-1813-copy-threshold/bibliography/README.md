@@ -1,0 +1,2 @@
+# Screen
+2026-12-30. GS listados/physics/quant-ph/quant-ph-202[2-6].md sample matching fermion.*(shadow|tomograph) or reduced density matr.*fermion yielded Fermionic tomography and learning. Index lead only. No priority clearance. Local context, routes and research searched for copy mixing, body order, Slater projectors and determinant harmonics. Read 920 on single-copy moment order and 1212 on ancillary interference first.

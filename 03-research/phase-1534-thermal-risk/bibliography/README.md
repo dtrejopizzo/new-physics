@@ -1,0 +1,2 @@
+# Priority screen
+2026-12-29. Start with 1526 D, 1528 A and 1533 A. Local disk minimax, posterior mean and calibration searches including context. GS idx/2612 failed noninteractive reauthentication. No TeX accessed. Web metadata search for distributed estimation minimax mutual information surfaced Xu and Raginsky, Information-Theoretic Lower Bounds on Bayes Risk in Decentralized Estimation, preprint 1607.00550. Abstract only, background lead. Audit periodic van Trees bounds, directional estimation and thermal adversarial channels separately before any priority claim.

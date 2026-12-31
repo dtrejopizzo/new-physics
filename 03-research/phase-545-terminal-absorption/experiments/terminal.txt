@@ -1,0 +1,3 @@
+full reflectance upper 25/3481
+signal reflectance upper 160000/166726039041
+switch-on error per rail 1/12500000

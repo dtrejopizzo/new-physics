@@ -1,0 +1,2 @@
+# Screen · 2026-12-30
+Read after design. Project and context screen for singlet bath, entangled programs and passive banks includes 1247 and 1652. GS idx/2612 failed reauthentication. Web search quantum Fisher correlated environment entangled bath beam splitter metrology surfaced [Fisher information rates in sequentially measured quantum systems](https://doi.org/10.1088/1367-2630/ad345c), search excerpt on parameter dependence. No theorem imported. Priority and full sources pending.

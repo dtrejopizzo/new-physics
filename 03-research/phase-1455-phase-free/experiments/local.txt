@@ -1,0 +1,6 @@
+2 full and counts floor ppm 339235 339235
+4 full and counts floor ppm 296397 273545
+8 full and counts floor ppm 277906 223997
+16 full and counts floor ppm 271503 193671
+false positive ceiling ppm 143
+false negative ceiling ppm 116

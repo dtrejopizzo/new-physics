@@ -1,0 +1,2 @@
+endpoint variance 2; leakage coefficient 215; six flags allowed
+conditional null tail < 1e-7; nominal rejection < 1e-5

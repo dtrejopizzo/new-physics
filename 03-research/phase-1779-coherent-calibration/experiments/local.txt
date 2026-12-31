@@ -1,0 +1,3 @@
+p,N,R/c 1/100 600 100 ppm: floor down, coherent up, classical down 2405 12144 39615
+p,N,R/c 1/4 24 18 ppm: floor down, coherent up, classical down 1003 13116 30303
+p,N,R/c 1/1000 6000 320 ppm: floor down, coherent up, classical down 2471 11980 39961

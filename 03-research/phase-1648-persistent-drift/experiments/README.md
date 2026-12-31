@@ -1,0 +1,2 @@
+# Robust recovery
+Read [local.txt](local.txt) after checks. Following the prior defect, columns are train length, minimum power in hundredths, response ratio floor, passive weight and recovery floor, complementary weight and recovery floor. Last five columns are rounded down in millionths for display. Use the formula for actual weights. Final tests enumerate small loads and a scalar pooling identity.

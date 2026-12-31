@@ -1,0 +1,2 @@
+# Coverage
+2026-12-30. Searched routes, context and phases for paired subsets, Walsh minors, parity determinants and prior count degree bounds. [1735](../../phase-1735-count-degree/FINAL-MEMO.md) supplies fixed degree. GS idx/2612 failed token renewal. Web search excluding arxiv.org on determinantal processes and projection minors returned general determinantal-process material including Kulesza chapter 2. Proof uses direct determinant identities. Priority OPEN.

@@ -1,0 +1,1 @@
+3820 suffix coefficients, normalization, triangularity and lag controls

@@ -1,0 +1,11 @@
+pathwise passive survival upper ppm 45331 risk lower ppm 666594
+exposed rate 0 gain lower ppm 20046 risk upper ppm 397568
+exposed rate 1/10 gain lower ppm 19582 risk upper ppm 412242
+exposed rate 1/5 gain lower ppm 19129 risk upper ppm 427969
+exposed rate 3/10 gain lower ppm 18687 risk upper ppm 444925
+exposed rate 2/5 gain lower ppm 18255 risk upper ppm 463311
+exposed rate 1/2 gain lower ppm 17833 risk upper ppm 483357
+exposed rate 1 gain lower ppm 15864 risk upper ppm 619113
+exposed rate 11/10 gain lower ppm 15498 risk upper ppm 655596
+exposed rate 6/5 gain lower ppm 15139 risk upper ppm 695953
+exposed rate 13/10 gain lower ppm 14789 risk upper ppm 740431

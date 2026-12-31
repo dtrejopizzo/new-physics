@@ -1,0 +1,3 @@
+# Phase risk comparison
+## Record check
+See [coverage](bibliography/). Reopen 1508-4 with phase loss and variable static duration. Test switched calibration leverage against simulation by random static settings. Use 1471 disk after continuum collection, independent storage noise as in 1508 on stored modes, common unknown exposure [20,40], N up to 100000, common unrestricted terminal processing and passive basis budget. Compare worst squared disk error. Control for arbitrary correlated spectator states and distinguish storage-only nuisance from parameters entering the input. Test the no-event exception and finite switching cost.

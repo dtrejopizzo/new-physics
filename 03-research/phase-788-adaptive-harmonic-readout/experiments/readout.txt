@@ -1,0 +1,5 @@
+750 qubit metric and singlet comparisons OK
+epsilon 2^- 4 ratio upper millionths 535715
+epsilon 2^- 8 ratio upper millionths 62747
+epsilon 2^- 16 ratio upper millionths 489
+epsilon 2^- 32 ratio upper millionths 1

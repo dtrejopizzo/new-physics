@@ -1,0 +1,1 @@
+plateau bound in (0.2986239,0.298624); affine endpoint margins positive

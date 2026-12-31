@@ -1,0 +1,2 @@
+# Priority screen · 2026-12-30
+Read after design. Project and context searches identified [1070](../../phase-1070-passive-covariance-martingale/FINAL-MEMO.md) and 1318. External search on fermionic linear optics Gaussian measurements adaptive occupation rank one covariance updates returned Lagrangian representation for fermionic linear optics (quant-ph/0404180, abstract on Gaussian maps). GS idx/2612 failed noninteractive reauthentication. Full texts, versions, adaptive discrimination and priority remain unaudited.

@@ -1,0 +1,11 @@
+even marked subwords through length 12 OK
+counters 2 parity and deletions OK
+counters 3 parity and deletions OK
+counters 4 parity and deletions OK
+counters 5 parity and deletions OK
+counters 6 parity and deletions OK
+counters 7 parity and deletions OK
+counters 8 parity and deletions OK
+counters 9 parity and deletions OK
+detuned propagator square and ordered pair characters OK
+equal-order tail upper billionths 3062

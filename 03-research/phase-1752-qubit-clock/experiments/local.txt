@@ -1,0 +1,6 @@
+noncommuting sequences 256
+n, X cap, achieved trace per input 2 1 1
+n, X cap, achieved trace per input 3 4/3 10/9
+n, X cap, achieved trace per input 6 3125/1296 9605/7776
+n, X cap, achieved trace per input 12 285311670611/61917364224 966402677075/743008370688
+achievable risk constant between 2.9242 and 2.9243

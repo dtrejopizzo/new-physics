@@ -1,0 +1,2 @@
+# Search
+2026-12-30. Project, context and routes searched for quantum bypass, reset leakage, imperfect boundaries, lossy iSWAP and vacuum-constrained fidelity. [1392](../../phase-1392-imperfect-boundaries/) considers complete classical branches. [1748](../../phase-1748-exchange-memory/) supplies the test. GS idx/2612 refresh failed. Web excluding arxiv.org on qubit fidelity and information tradeoffs surfaced [PRA 64 052307](https://doi.org/10.1103/PhysRevA.64.052307), abstract screen only. No imported theorem. Priority OPEN.

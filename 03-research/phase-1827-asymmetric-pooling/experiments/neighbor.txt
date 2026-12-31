@@ -1,0 +1,3 @@
+boxes 100
+local < 2, correction < 6, projection coefficient < 19
+normalized HS radius 1/16000 certified

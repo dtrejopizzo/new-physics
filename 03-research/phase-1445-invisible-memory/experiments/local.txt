@@ -1,0 +1,9 @@
+1 1/5
+2 7/15
+3 11/15
+4 1
+tv 3/134217728 control 7/135 loaded 8589931467/104857600000 threshold 67/1000
+25000 0 error upper millionths 1575
+25000 0 error upper millionths 1910
+100000 1/200 error upper millionths 306
+100000 1/200 error upper millionths 470

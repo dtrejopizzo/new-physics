@@ -1,0 +1,2 @@
+# Coverage
+After design. 2026-12-29. Project, context and route search for Gray code and binomial pointers. FS1402 is the baseline. GS idx/2612 failed reauthentication. Web search on silicon spin coherence located [On-demand electrical control of spin qubits](https://doi.org/10.1038/s41565-022-01280-4), Nature Nanotechnology, abstract on silicon spin control. No hardware numbers imported. Full texts, encoded phase meters and device comparisons pending. Priority OPEN.

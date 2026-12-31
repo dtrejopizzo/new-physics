@@ -1,0 +1,1 @@
+CAT2 per pass > 1.8342; 98000 assisted > 91660; 100000 unassisted < 90110

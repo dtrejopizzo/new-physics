@@ -1,0 +1,1 @@
+132 wedge rows, only shared vacuum entries, normalized overlap 8

@@ -1,0 +1,4 @@
+5000 blocks: gain >= .986, B < 6.57 g^2/m, A >= 40000/6063 g^2/m
+B fixed shrinkage < 6.387/m. Matching A requires absolute nominal gain < .984.
+known loss, unrestricted: 9 billion blocks suffice
+EF envelope with any regular prior fails against EF estimator up to one billion blocks

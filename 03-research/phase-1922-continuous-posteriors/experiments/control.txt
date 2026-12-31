@@ -1,0 +1,2 @@
+uniform Fisher diagonal 1/24 Petz 5/12 optimal 3/8
+sharp Fisher diagonal 1/8 Petz 1/4 optimal 1/4

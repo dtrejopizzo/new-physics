@@ -1,0 +1,3 @@
+Guaranteed gain in units 1e-14 6254
+Risk upper in units 1e-14 1759995741
+54 signed interference checks and grid exclusions passed

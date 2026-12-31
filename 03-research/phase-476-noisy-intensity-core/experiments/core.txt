@@ -1,0 +1,4 @@
+squared edge mass upper millionths 1650
+failure upper millionths 69478
+relative sign, estimate in thousandths 1 134
+relative sign, estimate in thousandths -1 40

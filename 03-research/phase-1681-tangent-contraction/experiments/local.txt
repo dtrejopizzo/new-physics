@@ -1,0 +1,5 @@
+wedge bound below 120/643
+rare probability, first, second 1/4 1/2 1
+rare probability, first, second 1/100 1/10 1
+rare probability, first, second 1/1000000 1/1000 1
+normalized 256-step budget below 1280

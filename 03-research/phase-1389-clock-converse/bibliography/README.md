@@ -1,0 +1,2 @@
+# Coverage
+After design. 2026-12-29. Routes, project and context searched for phase slip, clock unwrapping and momentum diffusion. Read CU1388 and SP1387. GS idx/2612 failed reauthentication. PubMed search located [Waveform Estimation from Approximate Quantum Nondemolition Measurements](https://pubmed.ncbi.nlm.nih.gov/34270289/), 2021, abstract listing on finite clock waveform tracking. Adjacent only. Full texts, author and version checks and adaptive memory equivalents pending. Priority OPEN.

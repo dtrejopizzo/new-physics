@@ -1,0 +1,5 @@
+trials 25000 electrons 100000 bins 10 survival floor 7/200
+passive risk lower millionths 829149
+interacting risk upper millionths 327630
+local information ratio lower 44254
+perturbed risk upper millionths 436080

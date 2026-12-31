@@ -1,0 +1,1 @@
+550 overlap and amplitude checks; 100 continuum cutoff ratios

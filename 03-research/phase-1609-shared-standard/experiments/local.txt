@@ -1,0 +1,2 @@
+phase, risk up millionths 860 13081
+signal variance up, oracle down 963 1610

@@ -1,0 +1,2 @@
+# Search
+Read before proof. Project and context searches for pointer diffusion and phase diffusion found 1500, route 894-3. GS idx/2612 reauthentication failed. Web search quantum metrology phase diffusion Gaussian random phase returned Genoni, Olivares and Paris, Optical Phase Estimation in the Presence of Phase Diffusion (2011), DOI 10.1103/PhysRevLett.106.153603 abstract. Different observable. Full priority review OPEN.

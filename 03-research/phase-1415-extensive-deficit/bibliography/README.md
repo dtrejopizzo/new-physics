@@ -1,0 +1,2 @@
+# Coverage
+2026-12-29. Routes and project including context, queries discarded line, score projection and extensive loss. Direct precursor 1414, related projection themes 1375 and 1383. GS idx/2612 failed reauthentication. Web abstract of X.-M. Lu, S. Yu and C. H. Oh (2015), [Robust quantum metrological schemes based on protection of quantum Fisher information](https://www.nature.com/articles/ncomms8282), general precedent only. No full TeX or equivalent theorem audit. Priority OPEN. Read before proof.

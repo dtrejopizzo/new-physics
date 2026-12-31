@@ -1,0 +1,2 @@
+9 algebraic row fixtures passed
+scaled TBL first harmonics (0, 0) (2, 2)

@@ -1,0 +1,2 @@
+action < 93; peak < 622; slew < 2.8e11
+success block error < 2.7e-7; cold adaptive penalty < 6e-8

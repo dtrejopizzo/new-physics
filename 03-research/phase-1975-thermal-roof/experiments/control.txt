@@ -1,0 +1,1 @@
+1944 least squares tests, 225 clipping tests, two Bell rows and constants passed

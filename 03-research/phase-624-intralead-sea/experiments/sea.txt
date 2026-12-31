@@ -1,0 +1,2 @@
+tail coherence lower 4583/4704 per-setting deviation 13/1024
+raw CHSH lower 3009990819/1254400000 50000 pairs threshold 2.10

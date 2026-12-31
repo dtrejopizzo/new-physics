@@ -1,0 +1,2 @@
+# Bank and meter bounds
+[Local output](local.txt) begins with power in tenths, Gaussian upper, near-perfect Bell meter lower, unrestricted ceiling floor and relative excess floor in millionths. Flag rows give power in tenths, capture percent, zero-report failure meter and excess floors. Fallback rows use half transmission and empty-port reuse. Negative excess is inconclusive. Final line checks tangent operators on all bath matrix entries.

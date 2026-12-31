@@ -1,0 +1,1 @@
+dyadic schedule and variance bound OK for L=1..14, bits=0..L+2

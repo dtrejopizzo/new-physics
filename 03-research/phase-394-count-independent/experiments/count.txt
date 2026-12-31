@@ -1,0 +1,2 @@
+slots per copy 4224 total 5972736 risk ceiling trillionths 656773879
+unknown risk ceiling trillionths 656810040

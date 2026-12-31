@@ -1,0 +1,2 @@
+# Coverage
+2026-12-30. Research and context searches fluctuating slot, zero-charge modes and Slater multiplicity found 1712 and 1466. GS idx/2612 failed reauthentication. APS search two-copy qubit collective estimation returned adjacent double-trine discrimination rather than a verified equivalent. Collective tomography, exchange measurements and two-copy optimality require primary-text priority review. No novelty assigned.

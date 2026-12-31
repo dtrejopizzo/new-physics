@@ -1,0 +1,5 @@
+amplitude and protected margin 1/10 1/38
+amplitude and protected margin 1/2 1/6
+amplitude and protected margin 9/10 9/22
+amplitude and protected margin 9999999999999999/10000000000000000 9999999999999999/20000000000000002
+hot sideband difference upper -71/450

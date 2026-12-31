@@ -1,0 +1,2 @@
+# Priority screen
+2026-12-31. [1996](../../phase-1996-entropy-inversion/LAW.md) supplies the expansion. Routes and project search on transcendence, thermal attenuation and exceptional coefficients gave no matching inversion. GS arxiv-kb-tex/idx/1701 token renewal failed. Local /tmp/1829-earlier.md relative entropy title hits on estimation and entanglement gave no verified precedent. Full text and priority review pending. External mathematical input is the classical transcendence of e. No stronger transcendence conjecture is used.

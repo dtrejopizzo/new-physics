@@ -1,0 +1,3 @@
+liminf normalized loss > 77/500
+finite normalized loss > 65071/450000 if gap <= 1/100000000
+improvement of limiting lower bound > 10^96

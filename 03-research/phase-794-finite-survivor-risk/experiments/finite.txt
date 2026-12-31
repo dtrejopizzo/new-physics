@@ -1,0 +1,7 @@
+pilot gain lower ppm 23356 vote second moment upper ppm 82880
+passive lower ppm 774036
+per pilot, bins, per quadrature, total, good-arm upper ppm, selected upper ppm 10000 8 5000 100000 335420 397362
+per pilot, bins, per quadrature, total, good-arm upper ppm, selected upper ppm 15000 8 4375 100000 363818 417813
+per pilot, bins, per quadrature, total, good-arm upper ppm, selected upper ppm 10000 10 4000 100000 330264 403535
+per pilot, bins, per quadrature, total, good-arm upper ppm, selected upper ppm 12500 10 3750 100000 345315 412809
+per pilot, bins, per quadrature, total, good-arm upper ppm, selected upper ppm 8000 7 6000 100000 338227 402988

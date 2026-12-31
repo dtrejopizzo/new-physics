@@ -1,0 +1,1 @@
+1600 quality-angle pairs; unit pair leading lower bound 125829120/33554429

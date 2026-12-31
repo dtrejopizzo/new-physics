@@ -1,0 +1,3 @@
+2048 upper millionths 3941885
+2560 upper millionths 3940051
+3072 upper millionths 3939699

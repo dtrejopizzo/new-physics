@@ -1,0 +1,2 @@
+# Coverage
+2026-12-29. Routes, context and project search for spectator attenuation, spectator loss and common channel. Direct precursor 1412. GS idx/2612 reauthentication failed. Web abstract lead E. Greplová and G. Giedke (2018), [Degradability of Fermionic Gaussian Channels](https://doi.org/10.1103/PhysRevLett.121.200501), channel context only. No Gaussian assumption for the chain or the composite channel. No TeX inspected. Priority OPEN. Read before proof.

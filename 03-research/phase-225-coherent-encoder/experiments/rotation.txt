@@ -1,0 +1,1 @@
+strict switch bounds in trillionths 434529725013 434529725014 upper witness 100501/262144

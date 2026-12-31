@@ -1,0 +1,2 @@
+# Coverage
+2026-12-30. Research and context search for pilot mismatch, pilot polarization and imperfect pilot located 1700 plus 296 and 1232 on different occupation controls. GS idx/2612 failed reauthentication. Web search for SPAM gauge freedom and publisher search found Nielsen et al., [Gate Set Tomography](https://quantum-journal.org/papers/q-2021-10-05-557/), Quantum 5, 557 (2021), abstract on self-consistent calibration. Abstract screen only. No imported theorem. Full texts, partial identification, multiple calibrators and citation chains pending. Priority OPEN.

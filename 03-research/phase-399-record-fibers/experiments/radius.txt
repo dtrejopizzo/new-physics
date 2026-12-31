@@ -1,0 +1,5 @@
+rotation floor lower trillionths 782328358
+vertices 2 squared radius 1/2 two-point floor 1/2
+vertices 3 squared radius 2/3 two-point floor 1/2
+vertices 4 squared radius 3/4 two-point floor 1/2
+vertices 8 squared radius 7/8 two-point floor 1/2

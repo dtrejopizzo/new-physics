@@ -1,0 +1,3 @@
+# Bibliography
+
+2026-12-26. GS quant-ph index delayed choice quantum eraser search. Xiao-song Ma, Johannes Kofler and Anton Zeilinger, Delayed-choice gedanken experiments and their realizations (2014 preprint arXiv 1407.2930). GS idx/1407 shard 006, tex/1407/arXiv_src_1407_006.tex.tar.xz, TeX SHA256 8ec2a3da189ec7f41daf29dfa41951d40c7e81286305d6440e0e5c13aff34623, revision unspecified. CITED lines 958–975 discuss ancilla subensembles and unconditioned visibility. Compare [089](../../phase-089-phase-cycled-risk/FINAL-MEMO.md) on calibration. This is a scoped comparison, with priority on delayed tomography and nuisance estimation still open.

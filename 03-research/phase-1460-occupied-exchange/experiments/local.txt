@@ -1,0 +1,8 @@
+2 F lower ppb 213255773 ratio lower ppm 1999272
+3 F lower ppb 51165105 ratio lower ppm 3997273
+4 F lower ppb 11690099 ratio lower ppm 7991278
+6 F lower ppb 566175 ratio lower ppm 31930285
+8 F lower ppb 25977 ratio lower ppm 127535721
+12 F lower ppb 50 ratio lower ppm 2032445405
+false positive ceiling ppb 8
+false negative ceiling ppb 278

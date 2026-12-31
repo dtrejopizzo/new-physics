@@ -1,0 +1,2 @@
+# Priority screen
+2026-12-30. Read after design. Repository and context queries for orbital alphabet, drift convex hull and Burnside reached 039 and 1590. GS idx/2612 failed noninteractive reauthentication. Web query on orbit recovery and invariant moments surfaced [Estimation under group actions](https://www.sciencedirect.com/science/article/pii/S1063520323000465), abstract only. No independent full-text priority clearance.

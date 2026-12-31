@@ -1,0 +1,3 @@
+100 10 fraction in millionths 991761 991762
+1000 29 fraction in millionths 999021 999022
+10000 91 fraction in millionths 999900 999901

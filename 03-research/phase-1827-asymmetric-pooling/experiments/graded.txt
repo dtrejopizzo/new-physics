@@ -1,0 +1,6 @@
+flag range 47/50 24/25 partner range 0 1/2 leaves 1
+flag range 24/25 49/50 partner range 0 1/2 leaves 1
+flag range 49/50 1 partner range 0 1/2 leaves 4
+uncorrected edge Gram, reciprocal domination, off-grid checks OK
+strip 47/50 1 endpoint 0 leaves 7
+strip 47/50 1 endpoint 1 leaves 1

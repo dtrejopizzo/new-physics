@@ -1,0 +1,2 @@
+# Screen · 2026-12-30
+Read after design. Phrase searches found 407 and 1197 for covariance terminology, no direct Hankel memory hit in phase finals. GS idx/2612 failed noninteractive reauthentication. External search fermionic Gaussian channel dilation covariance matrix passive states returned [Entanglement negativity bounds for fermionic Gaussian states](https://tugraz.elsevierpure.com/ws/portalfiles/portal/17274053/PhysRevB.97.165123.pdf), search excerpt on Gaussian maps only. Full texts, Hankel rank, process memory and priority remain unaudited.

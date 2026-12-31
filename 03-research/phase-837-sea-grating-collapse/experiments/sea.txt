@@ -1,0 +1,2 @@
+triple amplitude lower bound 10085180064411664337/33138833784569856000
+relative leakage > 215, risk >= 1 - 10^(-40)

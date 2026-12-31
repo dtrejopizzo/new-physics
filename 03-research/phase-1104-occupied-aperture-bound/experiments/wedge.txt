@@ -1,0 +1,1 @@
+648 signed Walsh wedge contractions passed

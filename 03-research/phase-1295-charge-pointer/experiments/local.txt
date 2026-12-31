@@ -1,0 +1,1 @@
+7 storage labels, 13 outcomes, false rejection < .003, design miss < .01

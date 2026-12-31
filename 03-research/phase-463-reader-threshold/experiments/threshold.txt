@@ -1,0 +1,2 @@
+9999 diagonal threshold fixtures
+correlated compression 9/10

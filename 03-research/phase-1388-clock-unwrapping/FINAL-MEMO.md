@@ -1,0 +1,32 @@
+# CLOSED · Classical wrap counts reduce protected dimension
+## Record check
+[Coverage](bibliography/). DERIVED. Reopen [SP1387](../phase-1387-streaming-pointer/FINAL-MEMO.md) with an explicitly leaking history. Keep all physical idealizations and the [PT1386](../phase-1386-pointer-transfer/FINAL-MEMO.md) local probe strength (n−1)log n. Clock operations are additional internal controls, free in that budget. Count protected qubits between arrivals, allowing instantaneous processing before the hazard.
+
+## CU1388A · PROVED · Protocol and conjugate cost
+At every prefix t≤n use the transferred independent states (I+gxX+gzZ)/2 with g²=1−1/√n. Write
+
+B=ceil(n^(3/4)), l=log(2n), L=64√(Bl), M=ceil(L/n^(1/4)), k=ceil(4096l).
+
+First analyze the integer momentum clock with the triangular amplitudes of SP1387 on [−M,M]. Choose phase convention so a spin Z label s shifts the clock phase by 2πs/L, then measure that spin in X. At each completed block of B arrivals sample the phase coarsely. At stop read the phase exactly. A block coinciding with stop may still be sampled.
+
+Specifically in phase representation with basis exp(ijθ), each coarse sample uses k pairs of fresh qubits. For the first qubit of each pair prepare (|0⟩+exp(iθ)|1⟩)/√2 conditionally on phase, and measure X. For the second use exp(−iθ) and measure −Y. Thus the two means are cos θ and sin θ. These are controlled momentum shifts by +1 and −1 respectively on the |1⟩ branch. The coarse angle is the argument of the two empirical means as a complex number (take zero at the origin). Nonselectively each pair adds independent momentum increments Bernoulli(1/2) minus Bernoulli(1/2). Indeed tracing the qubits mixes identity and shift. No clock translation depends on the recorded values.
+
+At the tracial point the X signs are independent fair coins: for a diagonal input each conditional clock update after either sign is the same normalized mixture of translations. The derivative in x of the i-th sign mean equals g E cos(4πJ_i/L), J_i the momentum just before coupling, since at x=0 prior clock variations contribute zero. Momentum populations are unchanged by unconditioned spin coupling. Thus E J_i²≤M²+k floor(n/B)/2=O(√n log(2n)/n^(1/4))=O(L²/√n). By the variance bound on the sum of signs and 1−cos u≤u²/2, X deficit is O(√n) uniformly. In particular ignoring backaction would have omitted the term k floor(n/B)/2.
+
+## CU1388B · PROVED · Classical unwrapping
+For the Z direction forget X signs. In phase space all coarse Kraus operators multiply by scalar functions and spin labels translate. Hence the joint law samples an initial principal clock position U in sum units, then follows U+S_j modulo L for the partial transferred Z sums. Given this path the coarse samples are independent with the above means, and the final angle gives the exact final residue. This follows directly by squaring the translated wavefunction after the multipliers. SP1387A gives E U²=O(L²/M²)=O(√n).
+
+Start from zero. Lift each coarse residue to the nearest representative to the previous lifted value and repeat with the final exact residue. Clip the result to [−n,n]. With probability 1−O(n^(−4)) every block increment, including the last partial block, is at most L/8 in magnitude and every coarse error modulo L is at most L/16. Indeed the increment tail is ≤2 exp(−L²/(128B)). Either empirical mean misses by more than 1/8 with probability at most 2 exp(−k/128) per coordinate, since the centered sign log moment generating function has second derivative at most one and vanishes to first order at zero. Euclidean error ≤√2/8 implies angular error ≤π/8 by distance to a ray. Union bound over at most n+1 blocks suffices.
+
+On this event, at the first observation the lift can cost one extra period if |U|≥L/4. Every subsequent true noisy displacement has magnitude ≤L/8+2L/16<L/2, so the chosen period offset remains constant. Thus the final error before clipping is at most |U| + L·1_{|U|≥L/4}. Its second moment is O(E U²). On failure clipping costs at most 4n². Predicting the transferred score gS_t by g times this estimate yields Z deficit O(√n) including transfer loss. A running lift needs only an integer period count and the previous pair of counts. No path archive is needed. The sign sum and this classical state use O(log n) bits.
+
+## CU1388C · PROVED · Finite register and strict separation
+Set R=ceil(√(32 k ceil(n/B) l)). Retain momenta |j|≤M+R. Implement each coarse pair with transient extra levels and project onto the retained band afterwards, flagging overflow and aborting on failure. For the ideal nonselective null state after any pair the outside probability is ≤2 exp(−R²/(k ceil(n/B))) by the independent fair increments (each centered half-sign has log moment generating function ≤u²/8). The same holds conditional on any transferred Z string, averaging the coarse outcomes.
+
+To compare instruments introduce projections from last to first. At each insertion the prior state is ideal. A projection with discarded probability ε changes the joint state including records by trace norm ≤2√ε+ε with failure placed in an orthogonal flag: purify and subtract the projected rank-one operator by two outer products, then add the failure branch. Later channels contract trace norm by the positive and negative parts decomposition. Summing over O(n log(2n)) pairs gives O(n^(−12)) error uniformly on Z strings, negligible for clipped squared errors. For X, on abort output independent fair future signs. Null signs remain independent since every sign is fair conditional on the past. The derivative formula in A now uses the subnormalized surviving clock state, whose bounded cosine expectation differs by O(n^(−12)) by the same null comparison. This avoids differentiating a small probability bound. Conjugating all transferred spins by Z flips signs while preserving the clock record, so the Fisher cross term vanishes.
+
+Consequently both fractional deficits are O(n^(−1/2)) even at an unknown destructive stop averaged as in PT1386. Persistent protected cost is at most
+
+ceil(log₂(2(M+R)+1)) = (log₂ n)/8 + O(log log n).
+
+This strictly beats the blind lower coefficient 1/4. It is an upper bound for leaking histories. It does not establish a positive minimum coefficient, price latency or imply a finite laboratory advantage. Next determine whether repeated coarse observations can be stabilized with less momentum diffusion.

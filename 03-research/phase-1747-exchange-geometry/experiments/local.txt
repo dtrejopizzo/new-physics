@@ -1,0 +1,5 @@
+total quanta 15000000000000000000 extra TV trillionths 30663
+windows 484565 TV ceiling trillionths 4064538
+risk ceiling trillionths 25718737
+coefficient 1/4 scaled remainder 9/31225000000
+suffix identity 4373/18000

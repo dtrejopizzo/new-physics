@@ -1,0 +1,11 @@
+1 1 False 36/25 47/90
+1 1 True 667/375 4847/11250
+-2/3 -2/3 False 16/25 376/3645
+-2/3 -2/3 True 2668/3375 38776/455625
+1 -2/3 False 443/450 539/2430
+1 -2/3 True 6997/6750 2551/33750
+trace and radial correction 30002/28125 34388/253125
+all degree-two wedge likelihoods agree
+risk constant cap 553073836686456109111/147475661455360000000 radial coefficient negative True
+rank 2,3,4 caps 193/405 5/9 2/3 independent risk constant floor 79380/20887
+disk prior risk constant floor 10125/2546

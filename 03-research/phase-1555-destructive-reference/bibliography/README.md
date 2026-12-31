@@ -1,0 +1,2 @@
+# Screening
+2026-12-29. Compare 1554, 1553 and 1472. Local searches including context for false admissions and unheralded protocols. GS idx/2612 failed noninteractive reauthentication, no TeX read. Web search for electron optics feedforward and heralding returned electron-photon heralding leads without verified equivalence. Audit feedback, noisy tags and conditional environment monitoring. Priority open.

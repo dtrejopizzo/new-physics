@@ -1,0 +1,1 @@
+d=2, N=100000, pi/4, squared risk upper 889249/1600000

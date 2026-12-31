@@ -1,0 +1,2 @@
+# Bibliography
+2026-12-30. GS listados/physics/quant-ph/quant-ph-202[2-6].md title sample on quantum memory channels, repeated interactions, collision models and correlated-noise metrology returned 2201.08412, 2204.09522, 2410.01881 and 2509.19685. Index leads only. Full-text equivalence and priority pending. Local searches for sparse returns, bad slots and circular prior bounds located 500 and 1804. The local proof uses 1798–1804.

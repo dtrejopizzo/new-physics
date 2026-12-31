@@ -1,0 +1,3 @@
+relative trace above local
+width 192 delivery switch 1 lower ppm 15672
+width 512 delivery switch 1/4 lower ppm 990

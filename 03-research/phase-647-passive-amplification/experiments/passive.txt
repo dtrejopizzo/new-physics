@@ -1,0 +1,5 @@
+2 conditional ratio lower floor per million 1970186
+3 conditional ratio lower floor per million 2960226
+4 conditional ratio lower floor per million 3950270
+8 conditional ratio lower floor per million 7910460
+16 conditional ratio lower floor per million 15830853

@@ -1,0 +1,7 @@
+bands 2 max degree through 2 slots 2 blocks in 100000 50000
+bands 3 max degree through 4 slots 3 blocks in 100000 33333
+bands 4 max degree through 6 slots 5 blocks in 100000 20000
+bands 5 max degree through 8 slots 7 blocks in 100000 14285
+bands 6 max degree through 10 slots 9 blocks in 100000 11111
+bands 7 max degree through 12 slots 11 blocks in 100000 9090
+bands 8 max degree through 14 slots 13 blocks in 100000 7692

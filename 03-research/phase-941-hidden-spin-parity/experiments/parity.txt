@@ -1,0 +1,1 @@
+spin sectors, all masks, 101 unflagged parity priors and score bound passed

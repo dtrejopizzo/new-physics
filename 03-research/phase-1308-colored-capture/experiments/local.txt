@@ -1,0 +1,1 @@
+colored response upper 240333/50000000 overhead 2037/100000 gain > .99

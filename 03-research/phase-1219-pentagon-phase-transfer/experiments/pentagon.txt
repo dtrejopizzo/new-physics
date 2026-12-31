@@ -1,0 +1,2 @@
+25 Gram entries and 50 squared differences exact
+margin lower bound 5888711/1000000000 exponent lower bound 16245/5038

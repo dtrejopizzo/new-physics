@@ -1,0 +1,2 @@
+threshold grids 256
+loss amplitude factor below 17/20

@@ -1,0 +1,1 @@
+mean lower 127349997303/250000000000 variance floor 2878500/481 minimum necessary levels 156

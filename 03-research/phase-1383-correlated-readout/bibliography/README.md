@@ -1,0 +1,2 @@
+# Coverage
+After design. 2026-12-29 project, context and route search for Gaussian pointers, linear checkpoints and prefix cost. Read UC1381 and PC1382. GS idx/2612 failed reauthentication. Web metadata query on sequential Gaussian measurements surfaced L. Diósi, Structural Features of Sequential Weak Measurements (2015 preprint 1511.03923, abstract only, version unchecked), adjacent spin correlations. See [prior counting search](../../phase-1382-prefix-cost/bibliography/). No full-text comparison or priority conclusion.

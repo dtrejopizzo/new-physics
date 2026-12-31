@@ -1,0 +1,7 @@
+copies 100 qutrit universal lower bits 13 carry upper qubits 20 flag upper bits 39
+per map tolerance 1 / 71407 sufficient binary exponent 17
+copies 1000 qutrit universal lower bits 19 carry upper qubits 33 flag upper bits 65
+per map tolerance 1 / 10020010 sufficient binary exponent 24
+copies 100000 qutrit universal lower bits 33 carry upper qubits 59 flag upper bits 118
+per map tolerance 1 / 170003400017 sufficient binary exponent 38
+32 qubit dimension identities

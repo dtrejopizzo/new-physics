@@ -1,0 +1,1 @@
+square POVM complete; four nonzero minors, six nonorthogonal pairs; classical gap strict

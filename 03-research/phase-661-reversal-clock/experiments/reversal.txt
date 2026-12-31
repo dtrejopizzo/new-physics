@@ -1,0 +1,2 @@
+optimal pointer angle in (0.769,0.770)
+gain > 1/5, risk <= 321/2240 time <= 198605/2

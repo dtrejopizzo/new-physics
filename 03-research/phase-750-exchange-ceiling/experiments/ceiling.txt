@@ -1,0 +1,2 @@
+G power upper, central FI upper, risk lower 216865/628318 62951/56882250 455058/91108205
+relaxed full FI, coincidence FI 492499/444074833 529/499471

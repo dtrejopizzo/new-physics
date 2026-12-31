@@ -1,0 +1,1 @@
+30306 parity checks, 126 complementary overlaps, 510 rank bounds passed

@@ -1,0 +1,2 @@
+# Coverage
+2026-12-29. Read before proof. Searched routes, project and 01-context for approximate sufficiency and joint recovery. Phase 973 covers a different hidden-memory question. GS idx/2612 failed noninteractive reauthentication. Web search on Le Cam rare events, Poisson approximation and deficiency returned [probability notes](https://bpb-us-w2.wpmucdn.com/u.osu.edu/dist/d/119981/files/2023/04/Probability-Guided-Notes.pdf), elementary snippet only. Statistical experiment and boundary asymptotics priority remains open.

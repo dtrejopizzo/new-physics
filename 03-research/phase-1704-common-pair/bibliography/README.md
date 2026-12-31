@@ -1,0 +1,2 @@
+# Coverage
+2026-12-30. Research and context search common residual, common continuum background, shared residual returned 1559 (translated train), 1701 and 1703. GS idx/2612 failed reauthentication. APS search for Hubbard pair coherence found C. N. Yang, [η pairing and off-diagonal long-range order in a Hubbard model](https://doi.org/10.1103/PhysRevLett.63.2144), PRL 63 (1989), abstract on paired eigenstates only. No claim of long-range order here. Full text, fermionic interference and competing calibration results pending. Priority OPEN.

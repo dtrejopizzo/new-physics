@@ -1,0 +1,4 @@
+tail below 11998 thousandths
+blind energy 14, bounds in millionths squared 7230 170721 36030
+reads 100000 threshold 323 overflow exponent above 30
+with terminal error .001 tail below 12.5316

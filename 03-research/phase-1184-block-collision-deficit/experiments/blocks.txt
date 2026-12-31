@@ -1,0 +1,3 @@
+deficit floor 81/15625
+normalized fixed lower ppm floor 984959
+normalized feedback upper ppm ceil 984856

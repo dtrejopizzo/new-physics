@@ -1,0 +1,2 @@
+# Search
+2026-12-30. Local phases, context and routes searched for Haar arm mixing, minor averages, Pluecker moments and collision bounds. [1736](../../phase-1736-paired-tail/FINAL-MEMO.md) supplies parity. GS idx/2612 token refresh failed. Web search excluding arxiv.org on Haar random unitary minors fourth moment exterior power fermionic linear optics anticoncentration surfaced general many-body lecture material. Independent derivations below. No priority clearance.

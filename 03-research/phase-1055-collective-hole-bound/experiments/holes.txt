@@ -1,0 +1,5 @@
+M, last-rank deficit floor 2 1/100
+M, last-rank deficit floor 10 1/39062500
+M, last-rank deficit floor 32 1/93132257461547851562500
+M, missing, floor 100000 90000 1/36
+M, missing, floor 50000 45000 1/36

@@ -1,0 +1,8 @@
+15 17 29 15
+16 36 30 30
+Counter({(3, 30): 528, (3, 29): 36})
+96
+24
+24
+no survivor with two further splits
+sixteen, shadow thirty, omitted [(0, 3, 0, 0), (1, 2, 0, 0), (2, 1, 0, 0), (3, 0, 0, 0)]

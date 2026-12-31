@@ -1,0 +1,2 @@
+calibration contribution to expected trace distance < 0.18
+probe attempts 100000 retained 32000 bins 64

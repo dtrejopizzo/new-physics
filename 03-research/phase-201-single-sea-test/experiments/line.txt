@@ -1,0 +1,3 @@
+mean lower millionths 609779
+null upper billionths 3727
+miss upper billionths 3727

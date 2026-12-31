@@ -1,0 +1,2 @@
+thermal contrast lower bounds 3/32 53/20000 911/10000
+102 capture-to-emission identities

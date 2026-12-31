@@ -1,0 +1,2 @@
+# Screen
+2026-12-30. Routes, research and context searches for total-slot phase, cyclic qubit, tritter, planar, harmonic mean and adjacent weights. [1370](../../phase-1370-polarization-crossover/FINAL-MEMO.md) previously prices spin depth. GS idx/2612 token refresh failed. Web query excluding arxiv.org on collective three-copy linear optics Fisher tomography surfaced generic QFI review material. Detailed priority OPEN.

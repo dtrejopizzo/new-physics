@@ -1,0 +1,4 @@
+bins per fibre 1600000000
+state error upper 17306861/196000000
+success lower ppm 389492
+gap lower ppm 162384

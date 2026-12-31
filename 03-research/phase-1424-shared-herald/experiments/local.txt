@@ -1,0 +1,6 @@
+accepted 4123 CHSH 2573073 win 821634
+noisy CHSH 2471179 slope 20242051 risk null 3256414
+miss 0 2892863
+miss 1/100 46729189512
+risk upper 6513932
+shrink upper 3945016

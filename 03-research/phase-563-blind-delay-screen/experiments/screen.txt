@@ -1,0 +1,3 @@
+clean intrinsic upper ppb 18
+remote acceptance upper ppm 125
+reused coarse pass lower ppm 41011

@@ -1,0 +1,2 @@
+# Coverage
+After design. 2026-12-29. Project, context and routes searched for cyclic pointers, pointer dimension, sine pointers and finite pointers. PT1386 and ST1379 are the direct comparisons. GS idx/2612 failed reauthentication. APS search for phase estimation found Bužek, Derka and Massar, [Optimal Quantum Clocks](https://doi.org/10.1103/PhysRevLett.82.2207), PRL 82 (1999), abstract on resolution and clock dimension. No claim of priority for clock readout. Full-text searches on streaming metrology, compression and side information pending.

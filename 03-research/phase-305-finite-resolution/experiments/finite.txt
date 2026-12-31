@@ -1,0 +1,2 @@
+RMS upper millionths 452977
+Collective TV < 0.017. Expected L2 risk > 0.131.

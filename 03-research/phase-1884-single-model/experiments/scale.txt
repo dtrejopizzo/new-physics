@@ -1,0 +1,2 @@
+limiting lower bound between 10^(-98) and 10^(-97)
+u v C0 1/7 6/7 527/14

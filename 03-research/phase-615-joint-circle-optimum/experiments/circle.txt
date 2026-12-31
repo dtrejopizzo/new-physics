@@ -1,0 +1,2 @@
+directions 256 pure worst ratio 255/256
+noisy ideal FI > 33/100, finite-window witness margin 6837579697793/4185843677941800

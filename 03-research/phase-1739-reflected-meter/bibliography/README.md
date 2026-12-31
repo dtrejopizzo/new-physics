@@ -1,0 +1,2 @@
+# Search
+2026-12-30. Project, routes and context search for pointer reflection, momentum kicks, phase diffusion and random inversions. [849](../../phase-849-pointer-phase-noise/) uses path harmonics with calibration and [1659](../../phase-1659-noisy-carry/) Gaussian accumulation. GS idx/2612 refresh failed. Web excluding arxiv.org on Gaussian dephasing, filter functions and dynamical decoupling surfaced [echo background](https://qm.qft.org/measurement-open-systems/dynamical-decoupling/) only screened for terminology. No external theorem imported. Priority OPEN.

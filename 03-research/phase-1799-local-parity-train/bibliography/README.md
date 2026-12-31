@@ -1,0 +1,2 @@
+# Bibliography
+2026-12-30. GS generic cond-mat annual path absent. Corrected to listados/physics/cond-mat.mes-hall/cond-mat.mes-hall-202[2-6].md. Title sample for electron capture, flying dots and electron quantum optics returned 2204.08305, 2311.16748, 2401.04233, 2503.19436. No full-text or priority clearance. Local records and context screened for local capture and mixed resets. See 1284, 1287 and 1560 for causal loading and thermal lines.

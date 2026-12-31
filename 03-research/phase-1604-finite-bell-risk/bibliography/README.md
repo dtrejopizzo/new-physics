@@ -1,0 +1,2 @@
+# Screen
+2026-12-30. Read after design. Repository and context searches for weighted van Trees, prior vector field and Bell basis reached 019, 737, 242, 243, 954 and 963. GS idx/2612 failed noninteractive reauthentication. Web query Gill Levit multivariate van Trees found [Applications of the van Trees inequality](https://ieeexplore.ieee.org/document/5264902), abstract lead only. No priority conclusion. Argument self-contained given 1603.

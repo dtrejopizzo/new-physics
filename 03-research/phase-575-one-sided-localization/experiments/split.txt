@@ -1,0 +1,3 @@
+amplitude trillionths 1988
+event trillionths 3976
+radius factor 2500000

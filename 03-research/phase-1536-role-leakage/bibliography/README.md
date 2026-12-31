@@ -1,0 +1,2 @@
+# Screen
+2026-12-29. Start with 1524 A,D and 1535. Local searches including context and routes for setting leakage and leaked settings. GS idx/2612 failed noninteractive reauthentication, no TeX read. Web search on measurement dependence and correlated tomography errors surfaced [statistical versus systematic process errors](https://doi.org/10.1088/1367-2630/aaf5f2), abstract lead only. Audit self-consistent tomography, side information and partial identification independently. No priority claim.

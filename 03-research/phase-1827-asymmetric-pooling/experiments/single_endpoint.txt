@@ -1,0 +1,2 @@
+partner and flag Loewner tests passed
+primal and dual agree, active upper millionths 693653

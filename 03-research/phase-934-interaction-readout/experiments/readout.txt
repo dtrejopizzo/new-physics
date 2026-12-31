@@ -1,0 +1,1 @@
+1089 product bounds, 81 angle weights, two carrier margins and pulse window passed

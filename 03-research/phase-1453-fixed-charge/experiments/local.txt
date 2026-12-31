@@ -1,0 +1,7 @@
+control ceiling ppm 113487
+ratio floor ppm 1161534
+1 F floor ppm 178851 ratio floor ppm 1575974
+2 F floor ppm 178128 ratio floor ppm 1569608
+3 F floor ppm 157924 ratio floor ppm 1391576
+4 F floor ppm 129247 ratio floor ppm 1138879
+exponents floor 19 22

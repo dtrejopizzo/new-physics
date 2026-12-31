@@ -1,0 +1,2 @@
+guard 128 tail bound 1/256 stable lower > 1/32 at r=1/5
+r=1/2 adjacent FI lower 8649/26624 independent full upper 1/4

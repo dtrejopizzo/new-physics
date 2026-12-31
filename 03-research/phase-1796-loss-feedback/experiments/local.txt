@@ -1,0 +1,6 @@
+efficiency 1 gain 1/2 phase error, recovery, mean mistakes (billionths) 936593 7494187 176595507035
+honest rejection upper in billionths 2393
+efficiency 4/5 gain 5/8 phase error, recovery, mean mistakes (billionths) 1089965 7647559 184244192412
+honest rejection upper in billionths 35766
+efficiency 0 gain 0 phase error, recovery, mean mistakes (billionths) 3746370 10203964 311750598205
+no feedback mean and rejection lower in billionths 299134909690 876095586

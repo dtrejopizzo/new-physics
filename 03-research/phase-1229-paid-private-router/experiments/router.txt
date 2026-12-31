@@ -1,0 +1,2 @@
+1024 binary strings sorted in 10 layers with 45 cells
+10000 calibration plus 90000 witness launches. Drift budget 13/500

@@ -1,0 +1,5 @@
+column square ceiling 231 beta ppm 50467
+shots 100000 risk upper millionths 6420
+shots 99996 risk upper millionths 25675
+eight rounds [2, 8, 31, 127, 528, 2195, 9129, 37980] risk upper millionths 6420
+eight rounds [1, 2, 6, 22, 88, 366, 1521, 6327] risk upper millionths 25684

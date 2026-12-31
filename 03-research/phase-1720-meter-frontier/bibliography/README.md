@@ -1,0 +1,2 @@
+# Search
+2026-12-30. Searched project, routes and context for Gray code, pointer diffusion and phase damping. [1403](../../phase-1403-meter-dephasing/FINAL-MEMO.md) gives the two attenuation factors for a different meter. [1659](../../phase-1659-noisy-carry/FINAL-MEMO.md) prices kicks in a different basis. GS idx/2612 failed token refresh. Web query Gray code quantum phase estimation dephasing register qubits phase flip quantum metrology excluding arxiv.org surfaced generic phase estimation notes. No full text priority clearance.

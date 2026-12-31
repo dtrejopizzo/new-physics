@@ -1,0 +1,5 @@
+tail 67 ppm floored
+contrast 108631 ppm floored
+radius 60271 ppm floored
+failure 382 ppm floored
+attempts 28000 radians 3/320

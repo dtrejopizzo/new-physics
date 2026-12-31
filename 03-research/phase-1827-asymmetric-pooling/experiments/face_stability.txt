@@ -1,0 +1,3 @@
+8 1484 (Fraction(457614557, 864000), (0, 0, 1, 0))
+charged obstruction at 1/10 and positive mixing controls OK
+8 494 (Fraction(1702694177, 432000), (0, 0, 1, 0))

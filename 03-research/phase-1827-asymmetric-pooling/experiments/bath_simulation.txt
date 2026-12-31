@@ -1,0 +1,4 @@
+matched: all local even effects, independent > 3.97
+four polynomial modes per line: record TV < 0.0000077
+20 free slots, matched elsewhere: record TV < 0.0000055
+both capped tests: independent > 3.94 with exception probability <= 1e-6

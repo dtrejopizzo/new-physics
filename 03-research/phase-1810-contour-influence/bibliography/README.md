@@ -1,0 +1,2 @@
+# Bibliography
+2026-12-30. GS listados/physics/cond-mat.mes-hall/cond-mat.mes-hall-202[2-6].md collision and interacting chiral title screen returned 2201.13439, 2207.08371 and 2210.03473. Index leads only. No full-text or priority clearance. Local research, context and route searches included Keldysh cumulants, conditional scattering, detuned occupation transfer and parity. Compare phases 618, 624, 1522, 1809. Formal contour methods are not claimed original.

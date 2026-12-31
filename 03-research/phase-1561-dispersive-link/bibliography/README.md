@@ -1,0 +1,2 @@
+# Coverage
+2026-12-29. Read before the proof. Searched routes, project and 01-context for Butterworth, Bessel filter, group delay and dispersive filter. The thermal reference is 1560. GS idx/2612 listing failed noninteractive reauthentication. A SciPy Butterworth search located the [1.8.0 reference guide](https://static.scipy.org/doc/scipy-1.8.0/scipy-ref-1.8.0.pdf#page=1558), snippet on half-power convention only. No numerical library used. Full-text audit of passive synthesis and pulse equalization remains open.

@@ -1,0 +1,4 @@
+Gaussian radius crossing (2.2376,2.2377)
+information crossing (2.2454,2.2456)
+at lower endpoint upper trillionths 5621880340
+at upper endpoint lower trillionths 5622177481

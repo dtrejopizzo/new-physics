@@ -1,0 +1,2 @@
+# Priority screen
+2026-12-29. Read after design. Project and context searches for tilt drift, quadratic invariant and Gram drift reached 039, 707, 1187 and 1588. GS idx/2612 failed noninteractive reauthentication. Web search for randomized overlap measurements surfaced [Cross-Platform Verification of Intermediate Scale Quantum Devices](https://doi.org/10.1103/PhysRevLett.124.010504), abstract lead only. Randomized overlap methods have antecedents. No full-text or independent priority clearance.

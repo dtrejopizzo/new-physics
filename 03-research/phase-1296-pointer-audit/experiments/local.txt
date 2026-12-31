@@ -1,0 +1,1 @@
+50000 joint shots, false rejection < .005, design miss < .01

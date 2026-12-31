@@ -1,0 +1,2 @@
+# Coverage
+Read after design. 2026-12-30. Project, context and route search for early charge, charge feedforward, parity pulses and weak score. Compare 1662, 1694 and 1695. GS gs://arxiv-kb-tex/idx/2612/ failed token refresh. APS search mesoscopic parity meter charge qubit capacitive parity measurement electronic interferometer found [PRX Quantum 3 040335](https://doi.org/10.1103/PRXQuantum.3.040335), abstract snippet on spin blockade. A different sensor. No empirical fidelity or latency imported. Independent priority OPEN.

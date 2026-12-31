@@ -1,0 +1,2 @@
+# Search · 2026-12-29
+Read [401](../../phase-401-tagged-recovery/), [803](../../phase-803-quantum-record-recovery/) and [1435](../../phase-1435-reciprocal-scores/). Project and context searches for reciprocal score, inverse Jordan, entropy continuity and Donald identity. GS arXiv idx/2612 unavailable due to reauthentication. No TeX read. Web search on von Neumann relative entropy continuity and bounded domination identified Araki background but did not establish priority for this modulus. Use only the internal tagged-risk estimates. DERIVED pending independent review.

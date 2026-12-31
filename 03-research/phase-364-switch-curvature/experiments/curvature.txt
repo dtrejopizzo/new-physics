@@ -1,0 +1,2 @@
+density distance 3125/23328 interior multiplier 3125/279936
+rail coefficient 20

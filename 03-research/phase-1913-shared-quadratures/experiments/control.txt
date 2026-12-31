@@ -1,0 +1,8 @@
+axis 3/5 4/5 mixed trace 1
+axis 5/13 12/13 mixed trace 1
+axis 8/17 15/17 mixed trace 1
+axis 7/25 24/25 mixed trace 1
+sites 8 minimum-direction drop per eta 8192/8191
+sites 12 minimum-direction drop per eta 12288/12287
+sites 20 minimum-direction drop per eta 20480/20479
+sites 32 minimum-direction drop per eta 32768/32767

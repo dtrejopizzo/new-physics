@@ -1,0 +1,5 @@
+relative variance 100099/1028610019799901
+block mean photons 26000000 run 1950000000 drive TV trillionths 78151
+windows 484565 TV ceiling trillionths 4078151
+risk ceiling trillionths 25721209
+fresh one-radian loss above 1/20000000 at 50000

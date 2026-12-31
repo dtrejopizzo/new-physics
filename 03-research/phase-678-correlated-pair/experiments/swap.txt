@@ -1,0 +1,4 @@
+0 9914
+2 9952
+3 9971
+sixfold report grid, maximum absolute sum 134784

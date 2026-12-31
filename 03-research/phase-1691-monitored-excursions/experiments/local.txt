@@ -1,0 +1,2 @@
+24 surviving middle labels and memory permutations checked
+16 paired path identities passed

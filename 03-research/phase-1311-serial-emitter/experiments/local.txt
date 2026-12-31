@@ -1,0 +1,1 @@
+ordered source: noise < .00328; gain > .99; TV < 49e-9; risk < .004355

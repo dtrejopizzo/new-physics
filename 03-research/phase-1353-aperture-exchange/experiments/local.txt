@@ -1,0 +1,2 @@
+gain floor ppm 986084 TV ceiling ppb 12342 exponent floor millesimal 4666
+radius 6197/2560000

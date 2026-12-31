@@ -1,0 +1,1 @@
+483 frame checks, radial cancellation, normalization and outer controls OK

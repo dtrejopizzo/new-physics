@@ -1,0 +1,2 @@
+exact pair tests 729
+limiting success above 66841/112500

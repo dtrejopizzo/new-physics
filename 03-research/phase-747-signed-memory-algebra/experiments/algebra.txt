@@ -1,0 +1,3 @@
+all 8 parity-preserving matrix units passed 4
+all 8 parity-preserving matrix units passed 8
+information per gain floor with degradation 134456/85

@@ -1,0 +1,3 @@
+unfiltered local parity: period 500000 scaled minimax > 3.94
+seven moments: period 12 scaled minimax > 3.97
+command < 32, slew < 7000, controlled risk < 3.931

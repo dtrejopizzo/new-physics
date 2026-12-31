@@ -1,0 +1,1 @@
+lifts 200 loss checks 100

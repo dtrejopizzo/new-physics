@@ -1,0 +1,2 @@
+# Screen · 2026-12-30
+Read after design. Project and context search for survival normalization, curvature and quartet masks located 1622, 1623 and 1643. GS idx/2612 failed noninteractive reauthentication. Web search bispectrum phase recovery missing data multi-reference alignment surfaced [Wavelet invariants for statistically robust multi-reference alignment](https://pmc.ncbi.nlm.nih.gov/articles/PMC8782248/), search excerpt only. No external theorem imported. Full text, phase noise models and priority pending.

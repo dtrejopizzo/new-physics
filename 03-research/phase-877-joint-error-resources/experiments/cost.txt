@@ -1,0 +1,4 @@
+necessary 158268
+achievable 158795
+independent sufficient levels 50100001
+variance floor 634492766

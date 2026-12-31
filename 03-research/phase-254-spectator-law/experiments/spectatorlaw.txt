@@ -1,0 +1,1 @@
+101 noise levels; 404 polynomial checks; endpoints and strict interior gap

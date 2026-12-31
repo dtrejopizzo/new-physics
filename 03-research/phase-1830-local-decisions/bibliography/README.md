@@ -1,0 +1,5 @@
+# Bibliography
+
+2026-12-31. Read before proof. GS Physics quant-ph 2020–2026 lists archived in the [1828 screen](../../phase-1828-entropy-curvature/bibliography/) searched for triangular discrimination, Hellinger and Fisher metrics. Yupan Liu, Quantum state testing beyond the polarizing regime and quantum triangular discrimination, 2023 preprint arXiv:2303.01952. GS idx/2303/arXiv_src_2303_016.jsonl, tex/2303/arXiv_src_2303_016.tex.tar.xz, complete member 2303/2303.01952/arXiv-version.tex SHA256 a6a7967d61e0a38c473c7d59a3520b791cdd5d9c8e358a6bae3d6b57ac9c8ec3. Lines 706–720 compare the measured and quantum divergences. The measured objective is prior work. No independent priority clearance of the uniform limit.
+
+2026-12-31 D–I. Requeried GS idx/2303/arXiv_src_2303_016.jsonl and revisited archived 2303.01952 line 706 footnote on the optimized matrix formula. Physics lists searched for uniform integrability, quadratic mean and triangular discrimination. Project and context searched for uniform score integrability. The optimization identity is prior background. Comparison with statistical differentiability and forward citations remains open.

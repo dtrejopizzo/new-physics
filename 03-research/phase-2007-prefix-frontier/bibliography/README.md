@@ -1,0 +1,2 @@
+# Search record
+2026-12-31. Read [2006](../../phase-2006-coherent-output/LAW.md) and [2005](../../phase-2005-binary-side/LAW.md). Project, routes and context searched on scale-selective witnesses, nested label projections and Toeplitz partitions. GS arxiv-kb-tex/idx/1701 token renewal failed. Local /tmp/1829-earlier.md lists Jenčová arXiv:1512.07016 and 1601.06370. Metadata only. Independent review of multiscale comparison, randomized linear maps and communication bounds remains open.

@@ -1,0 +1,2 @@
+All five charge sectors and square completion verified
+Power floor 32503/125000 exponent 1521/500

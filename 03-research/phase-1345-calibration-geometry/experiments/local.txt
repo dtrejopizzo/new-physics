@@ -1,0 +1,12 @@
+16 1/2 relative magnitude risk scale 3
+16 1/4 relative magnitude risk scale 2
+16 1/8 relative magnitude risk scale 3/2
+256 1/4 relative magnitude risk scale 5
+256 1/16 relative magnitude risk scale 2
+256 1/64 relative magnitude risk scale 5/4
+65536 1/16 relative magnitude risk scale 17
+65536 1/256 relative magnitude risk scale 2
+65536 1/4096 relative magnitude risk scale 17/16
+1048576 1/32 relative magnitude risk scale 33
+1048576 1/1024 relative magnitude risk scale 2
+1048576 1/32768 relative magnitude risk scale 33/32

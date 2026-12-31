@@ -1,0 +1,5 @@
+nine signed rotation fixtures passed
+monitors, real constraints, dimensions per lobe 0 4 5
+monitors, real constraints, dimensions per lobe 1 10 11
+monitors, real constraints, dimensions per lobe 7 46 47
+monitors, real constraints, dimensions per lobe 98 592 593

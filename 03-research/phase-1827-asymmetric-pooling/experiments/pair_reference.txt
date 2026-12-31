@@ -1,0 +1,3 @@
+normal parity ceiling < 15.71 percent
+paired even trigger strictly adverse in interior
+paired odd relative lower bound in ppm: 14885

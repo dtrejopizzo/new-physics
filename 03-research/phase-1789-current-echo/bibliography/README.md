@@ -1,0 +1,2 @@
+# Bibliography
+2026-12-30. Routes, context and tree searched for chiral ring, chiral loop, density mode, current algebra and Fermi sea leakage. Phase 1448 studies energy on a line. GS cond-mat.mes-hall 2022–26 annual titles on Fermi sea, electron-hole pairs, orthogonality and chiral interference. First hits 2205.06623, 2210.08048 and 2212.10330 not direct matches by title. No claim of priority for bosonization or forced-mode closure. Dedicated electron quantum optics and gate-control audit OPEN.

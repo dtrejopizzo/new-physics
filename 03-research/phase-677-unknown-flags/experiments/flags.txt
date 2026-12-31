@@ -1,0 +1,5 @@
+0 ratio ceiling /10000 9687
+1/1000 ratio ceiling /10000 9786
+1/500 ratio ceiling /10000 9886
+1/100 ratio ceiling /10000 10704
+prefix mismatch checks OK

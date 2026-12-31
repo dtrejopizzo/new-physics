@@ -1,0 +1,2 @@
+# Bibliography
+2026-12-30. GS listados/physics/quant-ph/quant-ph-202[2-6].md sampled environment-assisted metrology, monitoring and quantum eraser titles, including 2201.10320, 2202.06168 and 2205.14353. No full-text or priority clearance. Local routes, research and context screened for partner modes, parity erasure and Carleman kernels. Compare 645 (conditional occupations), 1553 (external bath flag), 1797 (calibrated readout). No novelty claim.

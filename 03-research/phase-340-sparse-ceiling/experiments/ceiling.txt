@@ -1,0 +1,2 @@
+six balanced endpoint patterns: local 16/16
+twelve opposite endpoint pairs: local 8/16

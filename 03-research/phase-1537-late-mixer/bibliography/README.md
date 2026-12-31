@@ -1,0 +1,2 @@
+# Screen
+2026-12-29. Read 1536 and 1535. Local searches including context for late randomization and role leakage also surfaced 840. GS idx/2612 failed noninteractive reauthentication. No TeX accessed. Web metadata search on minimal qubit tomography and beam splitters surfaced [single plane double slit tomography](https://www.sciencedirect.com/science/article/abs/pii/S0030401817303012), abstract lead only. Audit optimal regression designs, self-calibrating polarimetry and two-particle tomography independently. No priority inference.

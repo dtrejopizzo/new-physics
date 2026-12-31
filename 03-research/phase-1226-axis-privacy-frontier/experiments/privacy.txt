@@ -1,0 +1,3 @@
+Axis endpoints and charge inequalities verified
+survival 4/5 exponent 49/20
+survival 81/100 exponent 289/80

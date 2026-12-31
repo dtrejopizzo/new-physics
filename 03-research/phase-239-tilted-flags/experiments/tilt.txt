@@ -1,0 +1,2 @@
+349/1000 d/e < 9998 ppm, mean squared tilt < 2118 ppm
+7/20 d/e < 31255 ppm, mean squared tilt < 21232 ppm

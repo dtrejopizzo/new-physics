@@ -1,0 +1,2 @@
+# Coverage
+After design. 2026-12-29. Routes, context and project search for RLD, right logarithmic scores and environment duals. Compared FC1393 and SC1395. GS idx/2612 failed reauthentication. Web search on metric sufficiency returned [Recoverability for optimized quantum f-divergences](https://repository.lsu.edu/physics_astronomy_pubs/5587/), repository abstract on recovery bounds, distinct target. Priority OPEN including monotone metrics, interpolation, correctable algebras and noisy sequential estimation. No external result used.

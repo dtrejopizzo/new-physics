@@ -1,0 +1,1 @@
+100000 runs, transfer factor 5/4, false rejection < .004, design miss < .01

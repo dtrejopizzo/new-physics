@@ -1,0 +1,3 @@
+risk penalty upper, risk upper, oracle floor, reduction floor (millionths)
+801 43856 97506 550227
+mean net emission lower per slot in millionths 4918375

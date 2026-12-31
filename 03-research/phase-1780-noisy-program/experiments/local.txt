@@ -1,0 +1,15 @@
+1 99/100 49/50 7 upper ppm 935627
+1 999/1000 999/1000 7 upper ppm 845896
+2 99/100 49/50 5 upper ppm 659075
+2 999/1000 999/1000 5 upper ppm 533868
+3 99/100 49/50 4 upper ppm 597463
+3 999/1000 999/1000 4 upper ppm 446301
+4 99/100 49/50 3 upper ppm 585035
+4 999/1000 999/1000 3 upper ppm 410981
+6 99/100 49/50 2 upper ppm 609182
+6 999/1000 999/1000 3 upper ppm 396892
+8 99/100 49/50 2 upper ppm 641248
+8 999/1000 999/1000 2 upper ppm 388484
+2 noisy upper ppm 669407 common classical lower ppm 748352
+3 noisy upper ppm 607795 common classical lower ppm 748352
+4 noisy upper ppm 595366 common classical lower ppm 748352

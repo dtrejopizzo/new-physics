@@ -1,0 +1,4 @@
+1/100 255
+1/5 255
+1/2 255
+40 capped geometric moments passed

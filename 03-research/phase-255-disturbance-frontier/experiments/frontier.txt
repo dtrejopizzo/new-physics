@@ -1,0 +1,1 @@
+1001 rational frontier controls; t=1/2 gives delta/q=13/40 and L^2=27/40

@@ -1,0 +1,1 @@
+character checks L=2..8, runs 99000, tail exponent 3267/488 coverage > .99

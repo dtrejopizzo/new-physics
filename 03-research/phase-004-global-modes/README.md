@@ -31,3 +31,5 @@ Start with the [decision and limitations](FINAL-MEMO.md). Then read the [design]
 ## Manuscript
 
 [Paper 02](../../04-papers/02-optimal-capture-modes/) presents the global comparison. Read the [PDF](../../04-papers/02-optimal-capture-modes/main.pdf) with its [priority assessment](bibliography/). It extends the receiver class of Paper 01. The earlier manuscript remains fixed.
+
+Discussed in [Paper 04](../../04-papers/04-shared-records/).

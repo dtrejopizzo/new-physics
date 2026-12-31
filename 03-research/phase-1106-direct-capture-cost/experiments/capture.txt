@@ -1,0 +1,7 @@
+16 modes, endpoint constraints 4 aperture 30
+256 modes, endpoint constraints 16 aperture 340
+4096 modes, endpoint constraints 64 aperture 4680
+65536 modes, endpoint constraints 256 aperture 69904
+1048576 modes, endpoint constraints 1024 aperture 1082400
+16777216 modes, endpoint constraints 4096 aperture 17043520
+268435456 modes, endpoint constraints 16384 aperture 270549120

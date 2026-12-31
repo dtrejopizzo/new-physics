@@ -1,0 +1,3 @@
+fourth 429/16 gate norm bound 61/218750
+tail exponent 225/8 false acceptance upper 81/10000
+uniform trace norm upper 121/12500

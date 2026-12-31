@@ -1,0 +1,2 @@
+# Coverage
+After design. 2026-12-29. Local search of project, routes and context for environment duals and estimation-only width. SC1391, IB1392 and SC1395 are direct baselines. GS idx/2612 failed reauthentication. APS web search on adaptive error correction and dephasing found [Improved Quantum Metrology Using Quantum Error Correction](https://doi.org/10.1103/PhysRevLett.112.080801), PRL 112 (2014), abstract on noisy Hamiltonian sensing. Distinct resource question. Full texts, adaptive spending and coding equivalents pending. Priority OPEN.

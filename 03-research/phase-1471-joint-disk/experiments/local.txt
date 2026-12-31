@@ -1,0 +1,10 @@
+ceilings [699, 834, 1084, 1557, 2443]
+second moment 7327/3
+0 1/25 1/50
+1 8/125 11/250
+2 163/1875 251/3750
+3 56/625 87/1250
+4 49/625 73/1250
+worst 3 upper 7/6250
+passive lower 87/53915 ratio lower 108750/75481
+asymptotic constants 112 199

@@ -1,0 +1,2 @@
+# Screen · 2026-12-30
+Read after design. Project and context search for full body, moment body and quartet van Trees located 1627 and 1637. GS idx/2612 failed noninteractive reauthentication. Web query Gill Levit multivariate van Trees asymptotic minimax located [Applications of the van Trees inequality](https://ieeexplore.ieee.org/document/5264902), chapter abstract only. Method background. Integration by parts derived here. Full versions, citing work and priority OPEN.

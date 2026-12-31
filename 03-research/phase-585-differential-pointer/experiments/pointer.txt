@@ -1,0 +1,2 @@
+fine pointer rms generator between 78500000 and 78600000
+threshold bits for spectral cohort 2320000

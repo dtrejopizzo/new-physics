@@ -1,0 +1,5 @@
+1/100 64
+1/10 128
+1 1024
+10 8192
+five even polynomial fixtures passed

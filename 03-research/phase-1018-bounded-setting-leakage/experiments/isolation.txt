@@ -1,0 +1,3 @@
+sharp leakage ceiling 24999/156250000 cell deviation 7/62500
+net exponent above 7393 /1000
+false alarm <= 1/40, miss < 0.03, mean chord error < 0.105

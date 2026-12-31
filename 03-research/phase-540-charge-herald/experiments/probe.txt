@@ -1,0 +1,4 @@
+amplitude error 1288 ppb floored
+admission lower 709995330 ppb floored
+false upper 408 ppb floored
+distance upper 2985 ppb floored

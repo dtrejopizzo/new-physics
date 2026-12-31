@@ -1,0 +1,4 @@
+pilot type I and miss upper ppm 5647 4190
+G miss upper ppm 3106
+L miss upper ppm 57461
+joint power lower ppm 935243

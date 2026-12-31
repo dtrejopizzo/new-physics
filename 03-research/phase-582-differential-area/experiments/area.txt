@@ -1,0 +1,2 @@
+peak ratio millionths floor 5371451
+uniform residual gain over SCB1 100

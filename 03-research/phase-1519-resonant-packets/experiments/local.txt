@@ -1,0 +1,1 @@
+millionths: timing lower 11381 resonant upper 8475

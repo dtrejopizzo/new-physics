@@ -1,0 +1,2 @@
+# Coverage
+Read [channel ratios](../../phase-1477-resource-frontier/FINAL-MEMO.md) and [disk model](../../phase-1471-joint-disk/FINAL-MEMO.md). On 2026-12-29 searched context, routes and research for magic basis and Klein quadric. GS idx/2612 token refresh failed. Web search for fermionic linear optics, SU(4), SO(6) and Slater concurrence returned general many-body entanglement work in the inspected results. No full literature or priority audit. Pauli propagation is elementary background. DERIVED.

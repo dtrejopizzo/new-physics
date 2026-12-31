@@ -1,0 +1,1 @@
+1920 dyadic permutations and inverse ranks; 300 line orders OK

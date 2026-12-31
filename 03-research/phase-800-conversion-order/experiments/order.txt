@@ -1,0 +1,3 @@
+contrast ratio lower ppm 1095915
+binary harmonic score ratio lower ppm 1201030
+100 transform checks and first-event moments OK

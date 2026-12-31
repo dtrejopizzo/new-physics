@@ -1,0 +1,18 @@
+1 1/2 -1/2
+1/2 0 1
+1/2 -1 0
+1/2 -1 0
+1/2 0 1
+1 1/2 -1/2
+central diagonal 3/16
+ordered 666636667000000
+105 110
+box only c/100 45 risk micro 462964
+100 110
+box only c/100 43 risk micro 912620
+95 110
+box only c/100 31 risk micro 1413796
+75 80
+box only c/100 37 risk micro 912834
+70 80
+box only c/100 24 risk micro 1512717

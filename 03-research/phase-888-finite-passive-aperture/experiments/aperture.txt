@@ -1,0 +1,2 @@
+tail bound 7/100000000000000 combined allowance below 3/12500
+resonant > 0.18725, detuned < 0.00051

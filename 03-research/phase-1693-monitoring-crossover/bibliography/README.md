@@ -1,0 +1,2 @@
+# Coverage
+Read after design. 2026-12-30. Local project, context and routes screened for monitoring strength, interrupted screening, rare residence and critical residence. Direct baselines 1688–92. GS gs://arxiv-kb-tex/idx/2612/ failed token refresh. APS search quantum channel dephasing telegraph switching metrology noise temporal correlations Fisher information returned [PRA 90 014101](https://doi.org/10.1103/PhysRevA.90.014101), p. 4 snippet on encoding channels. Generic background only. Full priority clearance OPEN.

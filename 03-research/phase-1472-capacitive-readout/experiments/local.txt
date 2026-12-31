@@ -1,0 +1,3 @@
+visibility floor 242649/250000 fixed gain 492649/500000 risk 334037201/242703037201
+pulse: peak times duration below 7, slew times duration squared below 22
+blind risk floor 1/400 passive upper 199/100000

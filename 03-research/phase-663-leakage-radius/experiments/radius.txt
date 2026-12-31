@@ -1,0 +1,2 @@
+101 cue distances, endpoint mixtures and risk identities OK
+saturated HS squared floor 1/4096

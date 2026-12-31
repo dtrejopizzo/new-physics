@@ -1,0 +1,2 @@
+slope lower 484707/1000000 half-radius log in millionths 287682 287683
+x 1/100000 alpha 1/50000 strict squared risk bracket 1/2 99/100

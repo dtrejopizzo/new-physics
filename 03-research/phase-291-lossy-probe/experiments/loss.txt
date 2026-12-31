@@ -1,0 +1,2 @@
+27 attenuation triples, 432 diagonal inequalities, exact faces OK
+9 splitter/detector pairs, both inversions OK

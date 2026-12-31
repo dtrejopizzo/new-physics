@@ -1,0 +1,2 @@
+# Search
+2026-12-30. Routes, context and research searched for drive attenuation, lossy displacement, squeezing and quadrature crossover. [1743](../../phase-1743-drive-energy/) supplies the lossless benchmark. GS idx/2612 token refresh failed. Web excluding arxiv.org on lossy squeezed gate control and displacement optimization surfaced [energy-efficient quantum computing](https://doi.org/10.1038/s41534-017-0015-5) and [beam displacement sensing](https://pubmed.ncbi.nlm.nih.gov/42071369/), search extracts only. No quantitative import. Priority OPEN.

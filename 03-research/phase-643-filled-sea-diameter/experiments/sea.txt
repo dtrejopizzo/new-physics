@@ -1,0 +1,1 @@
+compression <= 5b; shell constant <49; response norm <15; leading diameter coefficient >0.58

@@ -1,0 +1,3 @@
+# Bibliography
+
+2026-12-27 GS Physics quant-ph.jsonl, quantum rate distortion and phase estimation calibration. 1108.4940, 1210.6962 coding leads. Ranjith Nair, Fundamental limits on the accuracy of optical phase estimation from rate-distortion theory, preprint 1204.3761 (2012, metadata updated 2018, two versions), https://arxiv.org/abs/1204.3761 identifier. GS idx/1204 and tex/1204 arXiv_src_1204_005, full 1204/1204.3761/RDPhaseEstarXiv.tex SHA256 8b688f07be183876663225cbd33c5a51e3d90be8a10fd3a4a1a5586e991eebf9. CITED lines 112–124 treat optical signal and idler with joint POVM. Exact bridge and pilot priority including phase alignment literature OPEN.

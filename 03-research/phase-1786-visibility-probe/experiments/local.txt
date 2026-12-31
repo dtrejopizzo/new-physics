@@ -1,0 +1,4 @@
+accepted dark fraction upper 7/2000 squared risk upper 13951/1000000
+nodes 8 atom integration error upper x1e12 23231
+nodes 32 atom integration error upper x1e12 1
+nodes 128 atom integration error upper x1e12 1

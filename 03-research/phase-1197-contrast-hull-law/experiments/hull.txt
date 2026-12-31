@@ -1,0 +1,3 @@
+radial reference weight 0 normalized cost at survival one 49/9
+radial reference weight 2/9 normalized cost at survival one 9
+symmetric mixture normalization OK

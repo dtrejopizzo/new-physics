@@ -1,0 +1,5 @@
+one-port risk ratio upper 30119125/34845646
+one-port risk ratio upper 16828403/17422823
+physical A upper 6063/10000 B attained 237722428/389501475
+known loss B worst risk coefficient 389501475/59430607
+unknown p in [0.3999,0.4001]: asymptotic B upper 1317/200 < A lower 40000/6063

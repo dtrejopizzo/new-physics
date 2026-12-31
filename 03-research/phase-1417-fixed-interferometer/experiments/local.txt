@@ -1,0 +1,2 @@
+atom 6561/12800000000 support 1/10000000 mismatch 1/200000000 per slot 1/192000000000000000
+shift enumeration 2 through 8 OK

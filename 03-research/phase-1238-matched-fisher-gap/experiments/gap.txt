@@ -1,0 +1,2 @@
+Frame identity by polarization. Squared diagonal interval 469/1875 521/1250
+Ideal gap 1/10000 capture TV 1/3906250000000 gap after capture above 3/31250

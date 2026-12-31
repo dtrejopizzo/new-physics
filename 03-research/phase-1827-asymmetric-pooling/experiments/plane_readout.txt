@@ -1,0 +1,4 @@
+signed convolution 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+unsigned convolution 9 10 10 10 10 10 9 8 8 8 8 8 8 8 8 8
+restricted upper, fixed plane, switched planes 28/39 35/48 33733/45980
+charge and contrast checks passed

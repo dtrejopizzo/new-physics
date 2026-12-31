@@ -1,0 +1,4 @@
+ppm error, onset squared upper millionths 400 881004
+ppm error, onset squared upper millionths 10000 228279
+onset cancellation ppm bracket 19953 19954
+two-stage contrast lower millionths 3753182

@@ -1,0 +1,3 @@
+periodic qubits per shot 4255
+random arm qubits per shot 228037
+random total failure upper attounits 120056

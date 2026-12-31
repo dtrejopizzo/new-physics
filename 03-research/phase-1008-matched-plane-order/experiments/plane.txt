@@ -1,0 +1,3 @@
+H/S and k squared, bounds in thousandths 629 630 127 128
+H/S and k squared, bounds in thousandths 861 862 204 205
+balanced Fisher ratio at zero above 217/100

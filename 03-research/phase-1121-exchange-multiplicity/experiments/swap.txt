@@ -1,0 +1,5 @@
+3 swap, marginal and Schur checks passed
+4 swap, marginal and Schur checks passed
+8 swap, marginal and Schur checks passed
+16 swap, marginal and Schur checks passed
+32 swap, marginal and Schur checks passed

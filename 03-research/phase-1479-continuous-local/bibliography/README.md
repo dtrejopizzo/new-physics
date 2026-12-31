@@ -1,0 +1,2 @@
+# Scope
+Read [passive distance](../../phase-1477-resource-frontier/FINAL-MEMO.md) then [Pauli optimum](../../phase-1478-rotated-correlators/FINAL-MEMO.md). On 2026-12-29 searched context, routes and research for continuous axes, tilted axes and transverse-transverse. GS idx/2612 token refresh failed. Web search two-qubit correlation tensor product measurement Fisher information returned general tomography material only among snippets inspected. No priority conclusion. Orthogonal trace inequalities and separable measurement bounds require independent review. DERIVED.

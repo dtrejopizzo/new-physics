@@ -1,0 +1,2 @@
+unit aperture, rms 4, 100000 copies: minimax trace distance above 0.175
+simplex cardinal identities checked through degree 7

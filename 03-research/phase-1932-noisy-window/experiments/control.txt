@@ -1,0 +1,5 @@
+0 9/10 scaled lower in millionths 537090
+9/10 24/25 scaled lower in millionths 524608
+24/25 99/100 scaled lower in millionths 515561
+99/100 1 scaled lower in millionths 514065
+margin above 28079/65728512000

@@ -1,0 +1,5 @@
+weight -1/15 covariance -4/225
+weight 0 covariance 0
+weight 1/2 covariance 1/16
+weight 1 covariance 0
+charge determinant 1024/9765625

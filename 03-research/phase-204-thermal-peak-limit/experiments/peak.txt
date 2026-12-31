@@ -1,0 +1,3 @@
+score cap millionths 545941
+W upper femtoseconds 50948
+peak lower per ns 272

@@ -1,0 +1,2 @@
+# Bibliography
+2026-12-30. Project, context and routes searched for biased reference, visibility derivative, arcsine quadrature and visibility Fisher information. GS physics quant-ph 2022–26 headings on interferometric Fisher, monotone metrics and ancillary QFI. Title leads 2207.08118, 2302.07498, 2607.01685 and 2610.29146. No novelty claim. Audit of ancilla-based monotone metrics and interferometric QFI OPEN. See also [1785](../../phase-1785-harmonic-recovery/bibliography/).

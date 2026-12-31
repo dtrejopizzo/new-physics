@@ -1,0 +1,2 @@
+# Priority screen
+2026-12-29. Read after design. Project and context search for arbitrary capture planes, downstream orbital and two-mode compression reached bibliographies 003 and 004. GS idx/2612 failed noninteractive reauthentication. Journal search on passive dilation and fermionic Gaussian channels surfaced [Degradability of Fermionic Gaussian Channels](https://doi.org/10.1103/PhysRevLett.121.200501), abstract lead only. No full-text or independent priority clearance for the comparison.

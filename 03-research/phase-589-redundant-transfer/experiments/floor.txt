@@ -1,0 +1,3 @@
+necessary private copies above 516000000
+sufficient private copies 112000000000
+scalar records per spectral shot 6496000000000

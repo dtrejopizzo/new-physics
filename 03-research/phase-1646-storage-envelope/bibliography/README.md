@@ -1,0 +1,2 @@
+# Search · 2026-12-30
+Read after design. Project and context search for matched storage, storage dephasing and GHZ dephasing located 1645 and 1461 bibliography. GS idx/2612 failed reauthentication. Web query independent Markovian dephasing GHZ Fisher Huelga returned [Quantum metrology with nonclassical states of atomic ensembles](https://doi.org/10.1103/RevModPhys.90.035005), noise discussion in search excerpt. No external result imported. Priority and full versions remain pending.

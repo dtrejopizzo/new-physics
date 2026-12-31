@@ -1,0 +1,2 @@
+# Screen
+2026-12-29. Read 1548 and 1547. Local searches for contact defect, prolate sampling and slew sampling including context. GS idx/2612 failed noninteractive reauthentication. No TeX inspected. Web search on prolate sampling and Marcinkiewicz–Zygmund inequalities returned adjacent sampling leads without verified equivalence. Audit actuator duality and moving-test approximation independently. Priority open.

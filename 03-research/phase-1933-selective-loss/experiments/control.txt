@@ -1,0 +1,1 @@
+42 intervals; scaled lower in millionths 511666

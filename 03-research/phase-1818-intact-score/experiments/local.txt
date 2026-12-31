@@ -1,0 +1,16 @@
+3/4 V vs D 4096 OK
+3/4 C vs D 4096 OK
+3/4 D vs D 4096 OK
+norm 50/9 slack 109/648
+4/5 V vs D 4096 OK
+4/5 C vs D 4096 OK
+4/5 D vs D 4096 OK
+norm 72/11 slack 12/121
+5/6 V vs D 4096 OK
+5/6 C vs D 4096 OK
+5/6 D vs D 4096 OK
+norm 98/13 slack 101/2028
+6/7 V vs D 4096 OK
+6/7 C vs D 4096 OK
+6/7 D vs D 4096 OK
+norm 128/15 slack 4/315

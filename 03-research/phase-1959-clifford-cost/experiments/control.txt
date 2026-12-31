@@ -1,0 +1,2 @@
+1701 rational product bounds passed
+grid capacity checks passed

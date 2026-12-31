@@ -1,0 +1,2 @@
+# Search record
+2026-12-30. Read after design. Coherent loading and separable loading project search including context reached 1012, 1600 and 1602. GS idx/2612 failed noninteractive reauthentication. Web search electron Hong Ou Mandel noise swap test fermionic entanglement beam splitter reached a [Konstanz PDF](https://theorie.physik.uni-konstanz.de/burkard/sites/default/files/pdf/eent_web.pdf), page 10 snippet on spin-sensitive partition noise. Screen only, no reliance on the excerpt. No independent priority determination or full citation search.

@@ -1,0 +1,5 @@
+4 signed support dimension 63 filter coefficient 2/5
+16 signed support dimension 819 filter coefficient 2/17
+64 signed support dimension 12483 filter coefficient 2/65
+256 signed support dimension 197379 filter coefficient 2/257
+1024 signed support dimension 3148803 filter coefficient 2/1025

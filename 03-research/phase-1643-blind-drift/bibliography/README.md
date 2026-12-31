@@ -1,0 +1,2 @@
+# Screen · 2026-12-30
+Read after design. Project and context search for survival count, survival calibration, loss box and survival normalization located 1623. GS idx/2612 failed reauthentication. Web query quantum tomography unknown detector efficiencies self calibration postselection loss surfaced [Recursive quantum detector tomography](https://doi.org/10.1088/1367-2630/14/11/115005), excerpt on unknown detector parameters. Background only. Full versions, priority and fair-sampling literature remain pending.

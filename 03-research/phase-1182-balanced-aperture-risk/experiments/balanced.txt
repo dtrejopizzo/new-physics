@@ -1,0 +1,3 @@
+feedback upper ppm interval 984855 984856
+fixed lower ppm interval 985201 985202
+local lower ppm interval 1611349 1611350

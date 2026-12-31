@@ -1,0 +1,1 @@
+24208 wrap bounds, 2500 contraction products, 32 binomial moments

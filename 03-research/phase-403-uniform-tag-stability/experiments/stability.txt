@@ -1,0 +1,4 @@
+constant 259/16
+epsilon 1/10000000000 uniform upper millionths 69970
+epsilon 1/1000000000000000 uniform upper millionths 6997
+epsilon 1/100000000000000000000 uniform upper millionths 700

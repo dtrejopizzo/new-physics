@@ -1,0 +1,5 @@
+3 cell moments exact
+4 cell moments exact
+7 cell moments exact
+12 cell moments exact
+19 cell moments exact

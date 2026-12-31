@@ -1,0 +1,2 @@
+C 4570724/1274539 H -48409/1862000 individual lower 1147612500/290544371
+risk reduction > 0.089; pilot-only false pass >= 0.7125 at ideal power 0.95

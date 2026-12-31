@@ -1,0 +1,3 @@
+paired signs and complements: 64 cases
+passive exponent 18603/250 false positive < 1e-30
+conditional pointer miss probability < 5e-8

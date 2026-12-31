@@ -1,0 +1,6 @@
+nonnegative square 0 47/50 leaves 7
+nonnegative square 1/2 1 leaves 4
+strict negative gap box [0.98,0.99] x [0.25,0.35]
+seven-copy normalized upper 9484781822424311400549830405/17431967059859492949679861592
+failure of extension through 19/20 checked
+four rectangle corners and sixteen balanced controls OK

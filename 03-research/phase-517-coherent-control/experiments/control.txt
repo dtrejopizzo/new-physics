@@ -1,0 +1,9 @@
+ordered off-diagonals 472
+PPS4 lower millionths 156889
+efficiency 1 upper millionths 87288
+efficiency 1/2 upper millionths 113083
+efficiency 1/4 upper millionths 152068
+blind 64 272 143062
+blind 72 318 146605
+blind 80 360 150561
+blind 96 450 161002

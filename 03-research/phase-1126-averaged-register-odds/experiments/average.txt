@@ -1,0 +1,5 @@
+below eventual margin 4 1/16 766/477
+4 18 averaged coefficients and two Schur margins passed
+16 18 averaged coefficients and two Schur margins passed
+64 18 averaged coefficients and two Schur margins passed
+256 18 averaged coefficients and two Schur margins passed

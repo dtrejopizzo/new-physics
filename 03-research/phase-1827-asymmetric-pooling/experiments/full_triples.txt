@@ -1,0 +1,4 @@
+0 10 5 tenths, certified boxes 48
+10 13 5 tenths, certified boxes 4
+13 17 8 tenths, certified boxes 7
+17 20 10 tenths, certified boxes 7

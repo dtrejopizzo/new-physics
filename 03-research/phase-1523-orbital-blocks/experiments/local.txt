@@ -1,0 +1,1 @@
+Partitions r=1..7, all 15 coherences, 6 cyclic orbits, sign recovery and collected score identities OK

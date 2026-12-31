@@ -1,0 +1,2 @@
+safe energy 0.00016, mean count upper 2573/4500000 joint distance upper 110573/2250000
+energy 0.0015, unassisted upper 2177/480000 shared electron distance squared lower 91/19200

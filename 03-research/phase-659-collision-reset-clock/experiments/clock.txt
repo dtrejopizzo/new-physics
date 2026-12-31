@@ -1,0 +1,5 @@
+angle 147700577 147700578 units 1e-8
+rate 36037988 36037989 units 1e-8
+persistence 877090 877091 units 1e-8
+relative gain 1655823 1655826 units 1e-8
+counts 36670 35451 partial effective floor 36037 all schedule effective ceiling 36039

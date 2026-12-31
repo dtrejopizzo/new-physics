@@ -1,0 +1,4 @@
+degree upper 10666667
+filter error upper e-15 27
+four-rail loss upper ppm 11986
+event cost upper ppb 2779

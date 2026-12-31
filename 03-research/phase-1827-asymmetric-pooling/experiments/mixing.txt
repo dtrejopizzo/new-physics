@@ -1,0 +1,5 @@
+plane 5551/4500 7/25 1/5 boxes 1791
+plane 10/9 5/18 -1/10 boxes 88
+leading cap 47
+floor 2 112 /128 20
+floor 4 16 /128 87

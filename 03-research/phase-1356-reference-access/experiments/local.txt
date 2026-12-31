@@ -1,0 +1,4 @@
+risk ceiling ppm 147902
+cutoff 20 ratio floor ppm 1444935
+cutoff 30 ratio floor ppm 1496112
+cutoff 40 ratio floor ppm 1499772

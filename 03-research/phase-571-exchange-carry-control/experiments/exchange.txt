@@ -1,0 +1,2 @@
+equal nontrivial parents, doubled spin [(8, 2, 14, [5, 4])]
+memory and bit capacity 28 readout ranks 9 19

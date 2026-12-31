@@ -1,0 +1,7 @@
+# bibliography
+
+Phase 1954 local bibliography. Read after design. No laboratory inputs.
+
+2026-12-31. Screened cached GS Physics 2013–26 extracts for Frenkel, hockey-stick, Jensen–Shannon, measured entropy and Hirche–Tomamichel. Live GS index idx/2208/arXiv_src_2208_082.jsonl located tex/2208/arXiv_src_2208_082.tex.tar.xz member 2208/2208.12194/main.tex. Full source SHA256 9adb33919f480de614cf458189300e2603f94679b8516f1b51c1269a2f4391e3. P. E. Frenkel, [Integral formula for quantum relative entropy implies data processing inequality](https://doi.org/10.48550/arXiv.2208.12194), 2022 preprint, TeX labels relent and main (lines 254 and 297). CITED. Matrix integral and directional derivatives are prior art. The matrix comparison is a direct consequence. Cached abstract for Goni Yoeli and Gilad Gour, A half-page proof of Frenkel's integral formula, 2612.06196, points to common shifts and inertia. Live idx/2612 lookup returned no objects, no TeX verification for this lead.
+
+CITED. U. Haagerup, M. Junge and Q. Xu, [A reduction method for noncommutative Lp-spaces and applications](https://web.math.ku.dk/~haagerup/publications/0806.3635.pdf), 2008 preprint 0806.3635, Theorem 2.1 and preceding crossed product setup. Publisher-independent search excerpt only, full PDF retrieval failed. Recheck edition and audit later general-algebra versions and divergence comparison results before any novelty claim. Independent priority OPEN.

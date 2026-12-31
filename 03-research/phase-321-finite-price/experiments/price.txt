@@ -1,0 +1,4 @@
+closed 496 private states 15
+upper ppm slope intercept 40 1390
+retained ppm 998610
+terminal trace floor ppm 10

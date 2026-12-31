@@ -1,0 +1,4 @@
+integer budgets 8320
+conditional 2 1/50 sufficient inputs 48832
+conditional 5 1/1000 sufficient inputs 305175790
+balanced pointer errors OK

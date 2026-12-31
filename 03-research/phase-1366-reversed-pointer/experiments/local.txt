@@ -1,0 +1,2 @@
+moments 8390 4527805/2 half cost ceiling 6307132522651280406
+corner relative ppm 7117

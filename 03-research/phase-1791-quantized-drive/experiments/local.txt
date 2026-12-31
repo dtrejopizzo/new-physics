@@ -1,0 +1,2 @@
+photons upper 2470 visibility lower 9917/10000
+honest expected errors upper 11989003/80000 unshielded pass lower 499/500

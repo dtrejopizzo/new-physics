@@ -1,0 +1,7 @@
+phase upper ppm 213
+polarity upper ppm 1585
+false positive upper ppm 253
+false negative upper ppm 4309
+slope floor ppm 174694 second ceiling ppm 190019
+F floor ppm 160605
+blind slope upper ppm 99093

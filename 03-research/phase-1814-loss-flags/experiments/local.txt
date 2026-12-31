@@ -1,0 +1,7 @@
+2 minimal 4/9 full 16/25 one omitted gap >= 8/625
+3 minimal 8/27 full 64/125 one omitted gap >= 32/3125
+4 minimal 16/81 full 256/625 one omitted gap >= 128/15625
+5 minimal 32/243 full 1024/3125 one omitted gap >= 512/78125
+6 minimal 64/729 full 4096/15625 one omitted gap >= 2048/390625
+7 minimal 128/2187 full 16384/78125 one omitted gap >= 8192/1953125
+8 minimal 256/6561 full 65536/390625 one omitted gap >= 32768/9765625

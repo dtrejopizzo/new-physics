@@ -1,0 +1,5 @@
+conditional two-way comparisons 1681
+endpoint 0 discriminant margin 259/2880
+endpoint 3/5 discriminant margin 7339/72000
+endpoint 6/7 discriminant margin 181/20160
+endpoint 1 discriminant margin 7/576

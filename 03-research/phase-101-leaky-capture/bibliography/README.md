@@ -1,0 +1,3 @@
+# Bibliography
+
+2026-12-26. GS quant-ph index impedance matched memory and perfect absorption search. Hendra I. Nurdin, Matthew R. James and Naoki Yamamoto, Perfectly capturing traveling single photons of arbitrary temporal wavepackets with a single tunable device (2016 preprint arXiv 1609.05643). GS idx/1609 shard 014, tex/1609/arXiv_src_1609_014.tex.tar.xz, TeX SHA256 bee3632833918dc8134eb6b15a0f5d92f522ed97959ad774623a06a0d647377e, revision unspecified. CITED lines 231–235 and 358 give inverse coupling and singularity in the photon model. See [085](../../phase-085-capture-action/FINAL-MEMO.md) for the internal passive register construction. Priority on lossy inverse design, electronic controls and patents remains open.

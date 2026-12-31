@@ -1,0 +1,7 @@
+1/4 7/8
+1/2 3/4
+3/4 7/8
+1 1
+ideal and challenged mean lower ppb 610228222 785114111
+ceilings per billion 774 11
+private ceiling per billion 7

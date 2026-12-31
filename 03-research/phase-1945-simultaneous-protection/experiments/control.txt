@@ -1,0 +1,1 @@
+3 pairs; determinant -2; 432 Fourier shift bounds

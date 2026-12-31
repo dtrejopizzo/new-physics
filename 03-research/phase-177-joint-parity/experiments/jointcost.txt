@@ -1,0 +1,4 @@
+0 49/50 upper millionths 864
+10 99/100 upper millionths 863
+20 199/200 upper millionths 911
+20 999/1000 upper millionths 804

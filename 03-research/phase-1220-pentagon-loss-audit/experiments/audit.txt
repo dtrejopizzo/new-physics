@@ -1,0 +1,2 @@
+All 50 products and 5 multiplier entries verified
+Trusted margins 1/125, exponent 16/5, leaked-probe attack exceeds threshold

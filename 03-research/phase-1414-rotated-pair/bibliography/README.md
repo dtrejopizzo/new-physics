@@ -1,0 +1,2 @@
+# Coverage
+2026-12-29. Search of routes, project and context for discarded orbital, rotated pair and pair plane. Direct antecedents 1401 and 1413. GS idx/2612 failed reauthentication. Web search snippet, Gao, Li, Marvian and Rouzé, Sufficient statistic and recoverability via quantum Fisher information metrics, 2302.02341, abstract on recoverability. No arXiv page or TeX retrieved. No recoverability implication invoked. Priority OPEN. Read before proof.

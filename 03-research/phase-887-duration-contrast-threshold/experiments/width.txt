@@ -1,0 +1,2 @@
+N 100000 squared lobe width 1/3600000
+resonant > 18749/100000, detuned < 27/100000

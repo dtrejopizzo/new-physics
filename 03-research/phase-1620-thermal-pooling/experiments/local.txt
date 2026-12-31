@@ -1,0 +1,2 @@
+source amplitude 3/5 bath matrix columns 16 pilot and four signal orientations OK
+source amplitude 5/13 bath matrix columns 16 pilot and four signal orientations OK

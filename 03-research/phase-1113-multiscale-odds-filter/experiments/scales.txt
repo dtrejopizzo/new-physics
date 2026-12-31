@@ -1,0 +1,1 @@
+25 extreme-scale pairs, 75 masks and 25 adjugate checks passed

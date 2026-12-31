@@ -1,0 +1,5 @@
+0 1/25 1/25 risk upper in billionths 1785317
+1 8/125 2/25 risk upper in billionths 1747807
+2 163/1875 11/75 risk upper in billionths 1923513
+3 56/625 6/25 risk upper in billionths 1860946
+4 49/625 9/25 risk upper in billionths 1608812

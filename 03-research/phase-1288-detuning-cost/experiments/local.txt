@@ -1,0 +1,1 @@
+chirped threshold >843 and <=1300, TV allowance .01, calibration tails <1/400

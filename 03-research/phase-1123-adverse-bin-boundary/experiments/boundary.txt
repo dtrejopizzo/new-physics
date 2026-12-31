@@ -1,0 +1,4 @@
+16 gap and ideal swap weights passed, direct retained fraction 225/256
+32 gap and ideal swap weights passed, direct retained fraction 961/1024
+64 gap and ideal swap weights passed, direct retained fraction 3969/4096
+128 gap and ideal swap weights passed, direct retained fraction 16129/16384

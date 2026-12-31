@@ -1,0 +1,3 @@
+bias upper millionths 1871
+group count and total trials 113155 2263100000
+finite grid modes 8192

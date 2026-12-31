@@ -1,0 +1,2 @@
+# Coverage
+2026-12-30. Research and context search for compressed charge and skew information found 1711–14 and adjacent 1564. GS idx/2612 failed reauthentication. APS search found Tóth and Petz, [Extremal properties of the variance and the quantum Fisher information](https://doi.org/10.1103/PhysRevA.87.032324), PRA 87 (2013), abstract on variance roofs. No theorem imported. Prior Fisher contraction, asymmetry and Fourier encoders require full review. Priority OPEN.

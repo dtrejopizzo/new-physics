@@ -1,0 +1,2 @@
+# Search
+2026-12-30. Project, context and routes searched for bypass disk risk, vacuum van Trees, coherent bypass and excitation minimax. [1749](../../phase-1749-audited-reset/) supplies the frontier and [1738](../../phase-1738-flag-calibration/) the pointer. GS idx/2612 refresh failed. Web excluding arxiv.org on Gill Massar qubit disk minimax tomography and quantum memory surfaced [npj Quantum Information 2, 16001](https://doi.org/10.1038/npjqi.2016.1), search screen only. No imported theorem. Priority OPEN.

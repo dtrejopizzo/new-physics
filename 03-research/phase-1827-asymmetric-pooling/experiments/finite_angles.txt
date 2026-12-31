@@ -1,0 +1,2 @@
+ordered gauge checked 24 orders 16 entries
+singleton root coefficient 675 benchmark 5/9

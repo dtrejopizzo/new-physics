@@ -1,0 +1,2 @@
+TV upper 246607/819200000 contrast retention > 0.9998
+both calibration tails < 1/400, slots 30400

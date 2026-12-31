@@ -1,0 +1,1 @@
+744 exchange columns and 15 thermal variances passed

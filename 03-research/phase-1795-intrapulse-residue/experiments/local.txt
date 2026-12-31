@@ -1,0 +1,5 @@
+tap upper in billionths 65882
+noise upper in billionths 1302497
+error upper in billionths 7760091
+mean mistakes upper in billionths 189862191629
+reject upper in billionths 207902

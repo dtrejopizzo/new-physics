@@ -1,0 +1,2 @@
+trace enclosure 308350307/221625600 123341051/88650240
+rate majorant checked k=1..100

@@ -1,0 +1,2 @@
+# Enclosures
+Read [local.txt](local.txt) after checks. After the prior defect, columns give lifetime in windows, inverse layer duration in window units, matched and perfect-passive risk gap floors in quadrillionths, then maximum recoverable fraction in billionths rounded up. Final line removes idle noise. Negative floors are inconclusive. Preliminary comparison dropped the passive denominator correction. The final sweep retains it.

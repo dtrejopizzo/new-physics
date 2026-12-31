@@ -1,0 +1,7 @@
+1 slots: 16 cyclic laws and pair aliases matched
+2 slots: 16 cyclic laws and pair aliases matched
+3 slots: 16 cyclic laws and pair aliases matched
+4 slots: 16 cyclic laws and pair aliases matched
+5 slots: 16 cyclic laws and pair aliases matched
+6 slots: 16 cyclic laws and pair aliases matched
+7 slots: 16 cyclic laws and pair aliases matched

@@ -1,0 +1,2 @@
+area residual upper attounits 3325655201
+peak sensor coefficient before gain 832000000

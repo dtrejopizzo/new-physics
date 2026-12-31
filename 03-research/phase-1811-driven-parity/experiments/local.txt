@@ -1,0 +1,4 @@
+maximizing deterministic local patterns 8
+local, Gaussian upper ppb 364444532 125000000
+signal lower ppb 525155889
+two-block failure, chord risk upper ppb 104059 4641235

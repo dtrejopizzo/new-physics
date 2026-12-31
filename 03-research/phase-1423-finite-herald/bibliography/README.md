@@ -1,0 +1,2 @@
+# Coverage
+2026-12-29. Project, routes and context search for CHSH game, event-ready and heralded CHSH. Phases 683 and 687 already use multiplicative tests in other sources. GS idx/2612 reauthentication failed. Web abstract lead Elkouss and Wehner, (Nearly) optimal P-values for all Bell inequalities, 1510.07233. No direct arXiv retrieval or full TeX review. No novelty claim for Bell testing or betting. Read before proof.

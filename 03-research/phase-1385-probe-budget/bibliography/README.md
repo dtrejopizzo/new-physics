@@ -1,0 +1,2 @@
+# Coverage
+After design. 2026-12-29. Project and context search for rotation martingales, normalized rotations and flip Gram, route review FW1384, PC1382, UC1381. GS idx/2612 failed reauthentication. Proceedings search on approximate continual counting again returned Fichtenberger, Henzinger and Upadhyay, [Constant Matters](https://proceedings.mlr.press/v202/fichtenberger23a.html), ICML 2023 abstract on counting matrix factorization. Adjacent mathematical technique. No quantum priority inference. Full texts, martingale and strength-constrained metrology searches pending.

@@ -1,0 +1,2 @@
+lower-bound polynomials verified for ranks 1..16
+three-band alias autocorrelations equal, squared overlap 1/9

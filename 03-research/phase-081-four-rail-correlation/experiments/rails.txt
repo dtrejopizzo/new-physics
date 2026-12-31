@@ -1,0 +1,4 @@
+complement signs in lexicographic order -1 1 -1 -1 1 -1
+both passive extremizers verified
+conditional paired MSE at most 18587/1254528000
+passive minimax MSE strictly above 119/6476160

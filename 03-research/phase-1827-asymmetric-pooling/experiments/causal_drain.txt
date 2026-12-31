@@ -1,0 +1,4 @@
+distance 546875/494189485911995544
+source residual 1/10000000 command < 63, slew < 28000
+controlled < 3.94 vs independent > 3.97
+undrained controlled < 3.94 by pair covariance

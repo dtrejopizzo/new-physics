@@ -1,0 +1,4 @@
+information floor per gain, absolute 1830 1647
+radius, upper millionths 1101/1000 8902
+radius, upper millionths 21/200 740
+pilot threshold, information floor 51/2000 1644

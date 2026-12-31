@@ -1,0 +1,4 @@
+kernel upper ppb 9
+filter upper e-15 3879
+total ppb 2911
+signal and reference steps 3049996 533334

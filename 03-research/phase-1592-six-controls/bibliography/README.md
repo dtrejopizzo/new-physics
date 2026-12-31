@@ -1,0 +1,2 @@
+# Priority screen
+2026-12-30. Read after design. Repository and context queries for dependent alphabets, orbital alphabet and drift kernels reached 035 and 1591. GS idx/2612 failed noninteractive reauthentication. Web search on quadratic Veronese independence and four collinear points surfaced [Analytic Projective Geometry](https://files.znu.edu.ua/files/Bibliobooks/Inshi83/0062408.pdf#page=445), snippet only. No independent priority clearance for the pencil argument or six-setting theorem.

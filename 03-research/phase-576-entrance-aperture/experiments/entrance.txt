@@ -1,0 +1,2 @@
+radius factor 10000
+alarm slack rounded up trillionths 1

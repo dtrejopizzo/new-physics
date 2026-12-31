@@ -1,0 +1,2 @@
+# Coverage
+2026-12-29. Read before proof. Routes and project including 01-context searched for correlated misses, common outage and pointer lifetime. Phase 906 addresses a different burst link. GS idx/2612 failed noninteractive reauthentication. APS search on repeated nondemolition measurement and relaxation returned [PRA 98 022305](https://doi.org/10.1103/PhysRevA.98.022305) on ancilla readout, snippet only. Full-text, correlated-erasure and priority audits remain open.

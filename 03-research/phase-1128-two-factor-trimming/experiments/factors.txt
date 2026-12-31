@@ -1,0 +1,4 @@
+4 exact column and exchange control OK
+11 exact column and exchange control OK
+32 exact column and exchange control OK
+97 exact column and exchange control OK

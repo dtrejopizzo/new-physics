@@ -1,0 +1,2 @@
+# Coverage
+After design. 2026-12-29. Routes, project and context search for approximate resets, entanglement breaking components and Fisher continuity. Compared SC1391 and MA1312. GS idx/2612 failed reauthentication. Web search found Horodecki, Shor and Ruskai, [Entanglement Breaking Channels](https://ndlsearch.ndl.go.jp/en/books/R100000136-I1363388843457280256), Reviews in Mathematical Physics 15 (2003), catalog abstract on separability. No classification theorem required below. Priority OPEN including approximate channels, extreme channels and adaptive metrology.

@@ -1,0 +1,4 @@
+transfer coefficients 3426592 3808
+rounded sufficient deficits 10^(-20) and 10^(-14)
+rounded radius ratio 1000000
+normalized support margin 324/21875

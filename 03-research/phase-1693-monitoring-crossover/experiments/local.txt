@@ -1,0 +1,2 @@
+48 endpoint variance checks
+12 screening budgets passed

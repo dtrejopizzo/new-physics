@@ -1,0 +1,2 @@
+# Coverage
+After design. 2026-12-29. Routes, project and context searched for phase unwrapping, momentum diffusion and coarse clocks. Direct baselines PT1386 and SP1387. GS idx/2612 failed reauthentication. Web search for repeated quantum clock measurements found [Waveform Estimation from Approximate Quantum Nondemolition Measurements](https://doi.org/10.1103/PhysRevLett.127.010502), PRL 127 (2021), adjacent title and abstract snippet only. APS page failed to open. Author metadata, full texts and equivalence including streaming memory tradeoffs pending. Priority OPEN.

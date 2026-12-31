@@ -1,0 +1,2 @@
+normalized lower floor ppm 7328291
+relative savings ceiling ppm 48646

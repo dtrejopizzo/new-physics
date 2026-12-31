@@ -1,0 +1,2 @@
+# Bibliography
+2026-12-30. Project, context and routes searched for bit dephasing, Gray code and polarity. [1403](../../phase-1403-meter-dephasing/) uses Hamming attenuation for a binomial meter. Here the readout is Fourier and the objective is calibrated finite disk risk. GS idx/2612 token refresh failed. Web excluding arxiv.org for Bayesian phase estimation and dephasing surfaced [low-depth phase estimation](https://www.nature.com/articles/s41534-025-01177-9), excerpt only. Priority OPEN.

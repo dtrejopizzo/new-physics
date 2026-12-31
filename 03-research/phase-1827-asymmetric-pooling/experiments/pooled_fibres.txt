@@ -1,0 +1,4 @@
+same minimum null mass 8/625 all moments and rotated coincidences OK
+flip minimum null mass 8/625 all moments and rotated coincidences OK
+swap minimum null mass 8/625 all moments and rotated coincidences OK
+fourfold intercept 8/625

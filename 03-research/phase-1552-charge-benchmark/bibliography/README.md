@@ -1,0 +1,2 @@
+# Screen
+2026-12-29. Read 1471, 1524, 1537 and 1551. Local search including context for signal planes, subspace and marginal controls. GS idx/2612 failed noninteractive reauthentication. No TeX inspected. Journal search on fermionic tomography and orbital counting surfaced [Fermionic Partial Tomography via Classical Shadows](https://doi.org/10.1103/PhysRevLett.127.110504), abstract lead only. Audit restricted state tomography, passive readout and charge side information independently. Priority open.

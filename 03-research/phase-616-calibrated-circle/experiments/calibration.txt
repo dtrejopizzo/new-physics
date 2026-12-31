@@ -1,0 +1,4 @@
+failure < 1/1000, angle < 19/100
+positive,bypass,negative 25000 25000 0 information fraction 1/4
+positive,bypass,negative 24000 2000 24000 information fraction 24/25
+positive,bypass,negative 25000 0 25000 information fraction 1

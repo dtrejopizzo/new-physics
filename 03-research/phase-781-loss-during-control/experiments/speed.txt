@@ -1,0 +1,7 @@
+10 contrast floor ppm 640344 risk upper ppm 994048
+15 contrast floor ppm 750571 risk upper ppm 768229
+20 contrast floor ppm 809238 risk upper ppm 683834
+25 contrast floor ppm 845602 risk upper ppm 640109
+30 contrast floor ppm 870336 risk upper ppm 613449
+40 contrast floor ppm 901810 risk upper ppm 582644
+passive lower ppm 829149

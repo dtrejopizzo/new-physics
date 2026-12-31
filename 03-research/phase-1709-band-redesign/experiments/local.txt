@@ -1,0 +1,1 @@
+power lower, noise upper, witness lower in millionths 902634 46135 124607

@@ -1,0 +1,4 @@
+sequences, pulse windows 1479400 7397000
+block TV upper in trillionths 1517105
+risk upper in trillionths 25414557
+full block equal residual allowance per pulse 1/7397000000000

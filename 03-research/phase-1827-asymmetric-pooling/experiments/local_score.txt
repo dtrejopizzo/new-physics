@@ -1,0 +1,4 @@
+period 12 sufficient test False
+period 450 sufficient test False
+period 500 sufficient test True
+period 500: independent scaled risk > 3.94

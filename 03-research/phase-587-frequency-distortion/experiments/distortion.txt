@@ -1,0 +1,2 @@
+safe normalized displacement times 10^21 39
+attack displacement times 10^21 below 200

@@ -1,0 +1,2 @@
+scaled fixed, unknown, selective 27/40 5/7 20/27 tube gap 61/37800
+3250 risk comparisons passed

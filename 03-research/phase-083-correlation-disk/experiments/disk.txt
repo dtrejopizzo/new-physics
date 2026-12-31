@@ -1,0 +1,3 @@
+minimum model visibility 50176/50625
+paired joint MSE at most 18587/313632000
+passive joint minimax MSE above 4469/63930080

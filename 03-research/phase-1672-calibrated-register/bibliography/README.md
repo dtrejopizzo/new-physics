@@ -1,0 +1,2 @@
+# Search
+Read before proof. Project and context calibration quantization and semiclassical Fourier searches found 039, 405 and 566. Route scan found sine pilots. GS idx/2612 failed reauthentication. Web search iterative phase estimation sine state matrix product optimal returned Flexible resources for quantum metrology DOI 10.1088/1367-2630/aa7144 excerpt. Sine states and phase estimation are antecedents. Full priority comparison OPEN.

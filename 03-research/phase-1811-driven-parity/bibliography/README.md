@@ -1,0 +1,2 @@
+# Bibliography
+2026-12-30. GS listados/physics/quant-ph/quant-ph-202[2-6].md title sample on Mermin inequalities, frame independence and phase estimation returned 2203.07103, 2306.07739, 2405.05191 and 2406.11466. Leads only. Local search included 611 coherent masks, 1424 shared records, 1471, 1600 and 1810. Neither GHZ correlations nor Bell tests are claimed original. Full-text and independent priority audit pending.

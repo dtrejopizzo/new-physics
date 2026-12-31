@@ -1,0 +1,3 @@
+Gram entries 86
+predicate and phase checks passed
+two branches: orthogonality and total probability passed

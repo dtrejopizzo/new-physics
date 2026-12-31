@@ -1,0 +1,3 @@
+common crossing strictly between 4949/10000 99/200
+paired, passive, ratio 256/625 56/253 8096/4375
+passive trace bound on radius 3/25 384236/1594043

@@ -1,0 +1,2 @@
+# Search record
+2026-12-31. Read [1997](../../phase-1997-safe-bias/LAW.md) and [1996](../../phase-1996-entropy-inversion/LAW.md). Routes, context and research searches on local reflections, chirality and entropy orientation found no matching thermal inversion. GS arxiv-kb-tex/idx/1701 token renewal failed. Local /tmp/1829-earlier.md Holevo title search returned weak measurement and Hilbert Schmidt distance leads, no verified priority. Standard Holevo functional used by definition. Full texts and comparison to asymptotically classical and D-invariant models remain pending.

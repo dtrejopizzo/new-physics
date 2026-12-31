@@ -1,0 +1,7 @@
+defect upper ppb 4226
+radius x1e12 354138126514 354138126515
+radius x1e12 807924640095 807924640096
+radius x1e12 6967 6968
+noise probability x1e20 4855
+fraction upper ppb 183
+rectangular temperature bound below 183 ppb

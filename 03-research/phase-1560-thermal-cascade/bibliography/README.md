@@ -1,0 +1,2 @@
+# Coverage
+2026-12-29. Read before the proof. Routes, project and 01-context searched for thermal emission, time-reversed capture and causal emission. Phases 283 and 377 give the closest protocols. GS idx/2612 failed noninteractive reauthentication. APS search for time reversal quantum state transfer shaped emission absorption returned [PRB 73 121307](https://doi.org/10.1103/PhysRevB.73.121307), snippet about dot and photon states, no full-text comparison. Priority including finite-band input-output theory remains open.

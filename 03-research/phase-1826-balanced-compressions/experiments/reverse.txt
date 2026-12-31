@@ -1,0 +1,4 @@
+closed intervals 45
+five active in six upper 8752728266515/15852744962418
+ordered Gram comparisons 512
+split failures 10

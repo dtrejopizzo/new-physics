@@ -1,0 +1,13 @@
+s threshold in billionths
+937643515 937643516
+47/50 win ppm 752449 752450 power upper ppm
+2227
+943/1000 win ppm 755605 755606 power upper ppm
+66020
+118/125 win ppm 756666 756667 power upper ppm
+374585
+tail bound 47/50 752450 491
+tail bound 943/1000 755606 49303
+tail bound 118/125 756667 136496
+cut below mode, unused 19/20 763133
+cut below mode, unused 119/125 765326

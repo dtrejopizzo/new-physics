@@ -1,0 +1,2 @@
+# Screen
+2026-12-30. Read after design. Project including context searches bounded curvature, second differences and hidden resets found 349, 495 and 1615. Web search minimax variance estimation unknown smooth mean fixed design located [Brown and Levine, 2007](https://www.stat.purdue.edu/~mlevins/docs/publications/Brown_Levine_2007.pdf), first page only. Difference methods are background. GS idx/2612 failed noninteractive reauthentication. Priority OPEN.

@@ -1,0 +1,3 @@
+scaled finite upper 436211815946333907419/109742844800000000000
+critical covariance identities passed
+synchronized strict bound passed

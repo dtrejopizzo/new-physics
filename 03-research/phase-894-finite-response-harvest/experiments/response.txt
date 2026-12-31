@@ -1,0 +1,2 @@
+mean lower 10002029705193021123/20677000000000000000
+response duration coefficient of pi 319992

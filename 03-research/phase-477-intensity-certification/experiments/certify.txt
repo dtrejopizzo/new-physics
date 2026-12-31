@@ -1,0 +1,2 @@
+direct necessary above 100000000; sufficient 1000000000000
+augmented 100000-pair TV below .025

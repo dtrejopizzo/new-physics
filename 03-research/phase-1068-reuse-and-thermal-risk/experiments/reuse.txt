@@ -1,0 +1,2 @@
+tail remainder 1/20, summed Taylor constant 84
+scaled risk margin above delta/2

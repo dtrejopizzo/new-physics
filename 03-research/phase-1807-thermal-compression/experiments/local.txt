@@ -1,0 +1,8 @@
+inverse temperature 9/4
+all projected defect lower and upper trillionths 175128319504 197112358922
+all projected distance lower trillionths 149029103118
+single visits upper trillionths 3817295
+revisits upper trillionths 63096146
+thermal TV upper trillionths 66913441
+joint risk upper trillionths 9239564485
+separate lower trillionths 1234360593287

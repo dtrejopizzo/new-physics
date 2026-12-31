@@ -1,0 +1,2 @@
+# Search
+2026-12-30. Local context, phases and routes searched for controlled hopping, occupation control, one-hot, unary register and density rotations. [1644](../../phase-1644-quartet-readout/FINAL-MEMO.md) uses conditional charge gates on paired codes. GS idx/2612 failed token refresh. Web search fermionic quantum computation universality number conserving two mode gates density Bravyi Kitaev excluding arxiv.org surfaced Fermionic Quantum Computation in abstract snippets only. No priority clearance.

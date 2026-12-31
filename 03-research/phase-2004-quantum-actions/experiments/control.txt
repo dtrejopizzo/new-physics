@@ -1,0 +1,4 @@
+shift-phase residue tests 2..9
+1 8 40 compression lower 3/5 dense coding qubits per direction 1147
+2 12 52 compression lower 19/26 dense coding qubits per direction 2369
+4 32 88 compression lower 315/352 dense coding qubits per direction 10229

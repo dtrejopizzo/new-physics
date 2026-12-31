@@ -1,0 +1,2 @@
+vacuum compression 0 4/9 4/9 1/9
+small dimension coefficient checks passed

@@ -1,0 +1,4 @@
+2 nodes 8 L/eta 16384/8191
+3 nodes 12 L/eta 24576/12287
+5 nodes 20 L/eta 40960/20479
+8 nodes 32 L/eta 65536/32767

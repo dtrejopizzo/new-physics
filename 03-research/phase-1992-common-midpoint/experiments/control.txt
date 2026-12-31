@@ -1,0 +1,1 @@
+64 spectral and CHSH identities, 192 simulation thresholds passed

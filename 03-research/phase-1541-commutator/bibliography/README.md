@@ -1,0 +1,2 @@
+# Screening
+2026-12-29. Read 1540 and compare 1539. Local search for odd kernel, sinc parity and weighted prolate results including context. GS idx/2612 failed noninteractive reauthentication. No TeX read. Web search on simplicity and commutators for weighted sinc operators surfaced spectral approximation leads without a verified equivalent theorem. Audit weighted prolate simplicity, oscillation theory, integrable kernels and constrained spin control independently. Priority open.

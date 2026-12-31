@@ -1,0 +1,2 @@
+# Coverage
+2026-12-30. Research and context search for pair quadratures, two-electron coherence and tomography returned 1182 and 1706–09 as neighbouring controls. GS idx/2612 failed reauthentication. APS search found [Two-electron coherence and its measurement in electron quantum optics](https://doi.org/10.1103/PhysRevB.93.081302), PRB 93 (2016), abstract connecting two-electron coherence to current noise. Treat higher-order coherence readout as precedent. Full text, prior control comparisons and independent priority pending.

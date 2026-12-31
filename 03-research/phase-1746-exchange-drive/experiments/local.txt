@@ -1,0 +1,4 @@
+block mean photons 1100000000 run 82500000000 drive TV trillionths 39696
+windows 484565 TV ceiling trillionths 4068494
+risk ceiling trillionths 25719456
+thinning moments OK

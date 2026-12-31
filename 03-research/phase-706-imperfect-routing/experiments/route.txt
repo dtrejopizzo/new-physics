@@ -1,0 +1,2 @@
+curvature 33/100
+ppm ceilings distortion, effective error, risk 1092 2332 8969

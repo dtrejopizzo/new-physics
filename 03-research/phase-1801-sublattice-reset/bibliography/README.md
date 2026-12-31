@@ -1,0 +1,2 @@
+# Bibliography
+2026-12-30. GS listados/physics/cond-mat.mes-hall/cond-mat.mes-hall-202[2-6].md title screen on shuttling, sublattice entanglement, fermionic reservoirs and collisions returned 2203.05384, 2410.12354, 2601.03942 and 2608.18049. Leads only. Local routes, research and context searched for reset chains, sublattice thermal occupancy and composite swaps. See 194 for different four-site control. The fixed-point phase recursion is used as a tool without originality claim. Full-text and priority audit pending.

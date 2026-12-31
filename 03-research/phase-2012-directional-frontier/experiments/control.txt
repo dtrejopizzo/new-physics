@@ -1,0 +1,4 @@
+L in millionths 1380050 1380296
+D in millionths 362241 362306
+E/s in millionths 379231 379253
+V in millionths 16643850 16656157

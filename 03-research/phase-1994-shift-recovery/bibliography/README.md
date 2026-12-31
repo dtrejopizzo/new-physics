@@ -1,0 +1,2 @@
+# Priority screen
+2026-12-31. Read [1993](../../phase-1993-flagless-scores/LAW.md) then [1988](../../phase-1988-periodic-weights/LAW.md). Searched routes and context for recovery via swaps or permutations and project for shift channels. No matching thermal crossing identified. GS arxiv-kb-tex/idx/1701 failed token renewal. Local metadata /tmp/1829-earlier.md identified Kuramochi, Minimal sufficient statistical experiments on von Neumann algebras (2017), arXiv:1701.03394. Lead only. Full text, citation chains and independent priority review outstanding.

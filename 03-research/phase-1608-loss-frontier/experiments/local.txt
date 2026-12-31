@@ -1,0 +1,5 @@
+5 conditional chord upper billionths 456377
+mean ceil, failure and reciprocal bounds 3264 19101/250000000000 1292261/125000000000
+total disk upper billionths 11076286
+fixed Ramsey length and ratio bounds in thousandths 333 2714 2715
+early loss length and ratio bounds in thousandths 395 2277 2278

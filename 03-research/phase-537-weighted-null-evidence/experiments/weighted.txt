@@ -1,0 +1,3 @@
+4/5 270861 availability ppm floored
+7/8 292280 availability ppm floored
+9/10 267685 availability ppm floored

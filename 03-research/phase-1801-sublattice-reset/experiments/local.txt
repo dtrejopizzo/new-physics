@@ -1,0 +1,7 @@
+sites both chains, composite gates, primitives per gate 400000 40000000000 17
+peak and slew integer ceilings 109 11564
+pair upper ppb 4728188
+single upper ppb 499082
+control TV upper ppb 40960
+joint risk upper ppb 7785212
+separate lower ppb 1050541637

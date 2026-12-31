@@ -1,0 +1,11 @@
+false pass upper millionths 7901
+power lower millionths 997247
+risk 19/144669
+0 0
+1 0
+2 0
+3 0
+4 0
+5 0
+6 0
+7 -63/10240000000000000

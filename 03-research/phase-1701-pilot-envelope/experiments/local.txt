@@ -1,0 +1,2 @@
+matched pilot pairs 6270
+pilot floor, finite upper, blank floor 7921/4161600 3184240535460409681/497074978104212289600 1/64

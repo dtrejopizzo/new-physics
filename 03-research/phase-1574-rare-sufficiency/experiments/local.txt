@@ -1,0 +1,7 @@
+(Fraction(62779847, 12800000), 1) 90
+rare 4008519/4000000
+higher 1
+nonsingleton valid 0
+regular and rare constants, upper millionths 73705335 5705133
+endpoint and finite upper millionths 4904676 4905156
+simple visible rate 0

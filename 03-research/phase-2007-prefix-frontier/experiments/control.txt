@@ -1,0 +1,6 @@
+Toeplitz 3 2 OK
+Toeplitz 4 3 OK
+fiber correction OK
+L 8 half-loss witness qubits 51200
+L 32 half-loss witness qubits 858993459200
+L 128 half-loss witness qubits 95279062737862769769744890080895099207680

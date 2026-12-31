@@ -1,0 +1,2 @@
+# Bibliography
+2026-12-30. Searched project, context and routes for phase tokens, harmonic posteriors, joint reference and SLD. [869](../../phase-869-confidence-square-bound/) compares ladder risks, [1491](../../phase-1491-joint-reference/) compares channel calibration. Web excluding arxiv.org on relative phase and joint versus separable spin measurements found [Bartlett et al.](https://doi.org/10.1103/PhysRevA.70.032321), abstract only. Joint advantage as such has precedent. GS idx/2612 token refresh failed. Exact priority OPEN.

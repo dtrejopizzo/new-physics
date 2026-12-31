@@ -1,0 +1,2 @@
+mixed and single-label attacks 5738 5494
+1650 rounding tests; e=1/5, tolerance=1/100: 21 labels

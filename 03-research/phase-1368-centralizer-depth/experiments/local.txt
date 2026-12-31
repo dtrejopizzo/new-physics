@@ -1,0 +1,3 @@
+central max loss lower coefficient 1/64
+polarized max loss lower coefficient 1/8
+polarized even batch upper coefficient 230528

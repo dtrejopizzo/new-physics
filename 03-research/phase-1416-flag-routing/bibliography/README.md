@@ -1,0 +1,2 @@
+# Coverage
+2026-12-29. Routes, project and context search for passive compression, failure routing and charge routing. Direct precursors 1400 and 1415. GS idx/2612 reauthentication failed. Web search snippet on mixed source compression, Koashi and Imoto, Quantum information is incompressible without errors, quant-ph/0203045, abstract only. No direct arXiv or full TeX access. Related coding context, no priority clearance. Read before proof.

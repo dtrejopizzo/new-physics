@@ -1,0 +1,2 @@
+# Bibliography
+2026-12-30. GS listados/physics/quant-ph/quant-ph-202[2-6].md title sample for binomial code, rotation symmetric bosonic codes and photon loss codes returned 2211.06164, 2308.15815 and 2312.14390. Leads only. No full text, citation or patent audit. Priority OPEN. Local residue and number controller search found weight storage in 856 and clock records near 1092. Neither is used as a theorem here.

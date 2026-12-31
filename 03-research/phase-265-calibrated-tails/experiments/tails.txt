@@ -1,0 +1,3 @@
+signs 33000 minimum positive count 24003
+signs 49500 minimum positive count 28447
+per million upper bounds 30797 32719

@@ -1,0 +1,6 @@
+spectrum bins in sixteenths, information, directional normalization
+[(8, 9), (9, 2), (10, 5)] 3191/561 15955/35904
+[(8, 8), (Fraction(19, 2), 8)] 1144/201 715/1608
+[(8, 4), (9, 12)] 188/33 235/528
+enumeration [(Fraction(3191, 561), 16), (Fraction(1064, 187), 240), (Fraction(3193, 561), 960), (Fraction(3194, 561), 1280), (Fraction(1065, 187), 576), (Fraction(188, 33), 64)]
+collective two-axis cap 286/549 gap 19/549

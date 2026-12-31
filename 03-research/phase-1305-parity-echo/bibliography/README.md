@@ -1,0 +1,5 @@
+# Sources
+
+2026-12-29. Read [deadline](../../phase-1304-clocked-parity/FINAL-MEMO.md), [adaptive floor](../../phase-1302-adaptive-phase-risk/FINAL-MEMO.md). Searched local context and record for charge qubits, capacitive coupling, permutation echoes and quasistatic dephasing. GS arXiv listing failed credential refresh. Priority OPEN. Publisher search on Nature for capacitive conditional rotations and charge-qubit dephasing in Si/SiGe. Used the Discussion of the publication below via indexed publisher text. No full literature or citation-chain audit. Direct opening of the earlier 2016 npjqi201632 page failed, no parameters imported from it.
+
+E. R. MacQuarrie, S. F. Neyens, J. P. Dodson, J. Corrigan, B. Thorgrimsson, N. Holman, M. Palma, L. F. Edge, M. Friesen, S. N. Coppersmith and M. A. Eriksson, [Progress toward a capacitively mediated CNOT between two charge qubits in Si/SiGe](https://www.nature.com/articles/s41534-020-00314-w), npj Quantum Information 6, 81 (2020), published version, Discussion opening paragraph. CITED for conditional rotation and idle coherence scales only.

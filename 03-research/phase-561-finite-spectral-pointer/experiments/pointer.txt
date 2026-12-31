@@ -1,0 +1,5 @@
+tail rounded up ppb 2
+maximum accepted Fourier modes 783220736
+null ceiling ppm 66942
+direct tail exponent floor milliunits 5799
+first label only maximum accepted modes 3059456

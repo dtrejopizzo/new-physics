@@ -1,0 +1,3 @@
+clean upper ppt 497779
+readings per audit 148480000
+monitor error upper attounits 1469044

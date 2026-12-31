@@ -1,0 +1,1 @@
+coded lower > 99/1000000, direct upper < 40/1000000

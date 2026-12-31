@@ -1,0 +1,2 @@
+vacuum (0.16037,0.16038); robust (0.17407,0.17408)
+forgotten swap floor 0.15720625; all four witness tests passed

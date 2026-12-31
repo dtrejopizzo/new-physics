@@ -1,0 +1,2 @@
+1040 subset checks
+variance 181/81 minimum contrast squared 81/181

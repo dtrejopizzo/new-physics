@@ -1,0 +1,3 @@
+270 fixed-cut identities passed
+pi^4 times hot coefficient 2/105
+hot ratio to interval lower bound 10/7

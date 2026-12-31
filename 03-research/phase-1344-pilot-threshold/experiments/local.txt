@@ -1,0 +1,9 @@
+n 4294967296 w 1/64 scale term in pilots 67108864 effective pilots 1048576
+n 4294967296 w 1/256 scale term in pilots 16777216 effective pilots 65536
+n 4294967296 w 1/16777216 scale term in pilots 256 effective pilots 1/65536
+n 1099511627776 w 1/64 scale term in pilots 17179869184 effective pilots 268435456
+n 1099511627776 w 1/1024 scale term in pilots 1073741824 effective pilots 1048576
+n 1099511627776 w 1/1073741824 scale term in pilots 1024 effective pilots 1/1048576
+n 281474976710656 w 1/64 scale term in pilots 4398046511104 effective pilots 68719476736
+n 281474976710656 w 1/4096 scale term in pilots 68719476736 effective pilots 16777216
+n 281474976710656 w 1/68719476736 scale term in pilots 4096 effective pilots 1/16777216

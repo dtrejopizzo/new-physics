@@ -1,0 +1,2 @@
+10000 periodic score identities, 192 scale checks
+independent reference: risk 0.01 and N=100000 require J >= 0.0039601

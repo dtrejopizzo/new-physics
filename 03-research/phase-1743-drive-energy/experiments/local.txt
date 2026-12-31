@@ -1,0 +1,4 @@
+block mean photons 50000 run 3750000 drive TV trillionths 78151
+windows 484565 TV ceiling trillionths 4078151
+risk ceiling trillionths 25721209
+peak added quanta below 61, derivative norm upper 1397920303867/5444335937500

@@ -1,0 +1,26 @@
+ordered 666636667000000
+105 110 tau/20 40 sd micro 177405 risk micro 946124
+weight 0 c/100 46 risk micro 794752
+weight 1/2 c/100 47 risk micro 876076
+weight 1 c/100 48 risk micro 942378
+box only c/100 45 risk micro 424394
+100 110 tau/20 40 sd micro 262107 risk micro 1953493
+weight 0 c/100 37 risk micro 1568926
+weight 1/2 c/100 36 risk micro 1747653
+weight 1 c/100 46 risk micro 1952253
+box only c/100 46 risk micro 824498
+95 110 tau/20 40 sd micro 395084 risk micro 4492182
+weight 0 c/100 5 risk micro 1993349
+weight 1/2 c/100 1 risk micro 2014014
+weight 1 c/100 1 risk micro 2039495
+box only c/100 34 risk micro 1354495
+75 80 tau/20 40 sd micro 282405 risk micro 2388651
+weight 0 c/100 42 risk micro 1498849
+weight 1/2 c/100 36 risk micro 1854583
+weight 1 c/100 1 risk micro 2007414
+box only c/100 42 risk micro 743310
+70 80 tau/20 40 sd micro 490430 risk micro 7296528
+weight 0 c/100 1 risk micro 2008827
+weight 1/2 c/100 1 risk micro 2034098
+weight 1 c/100 1 risk micro 2072983
+box only c/100 29 risk micro 1404212

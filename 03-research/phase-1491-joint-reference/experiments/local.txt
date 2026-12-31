@@ -1,0 +1,4 @@
+[Fraction(93191, 300000), Fraction(16609, 75000), Fraction(6591, 50000), Fraction(17209, 75000), Fraction(31991, 300000)]
+P upper 56/625
+risk 38211/19961875
+false qualification < 1/100

@@ -1,0 +1,8 @@
+passive retention cap ppm 44436 active stored survival lower ppm 31380
+pilot gain lower ppm 25424 vote second moment upper ppm 100443
+passive lower ppm 680272
+per pilot, bins, per quadrature, total, good-arm upper ppm, selected upper ppm 10000 8 5000 100000 339991 403979
+per pilot, bins, per quadrature, total, good-arm upper ppm, selected upper ppm 15000 8 4375 100000 368910 424618
+per pilot, bins, per quadrature, total, good-arm upper ppm, selected upper ppm 10000 10 4000 100000 335342 411208
+per pilot, bins, per quadrature, total, good-arm upper ppm, selected upper ppm 12500 10 3750 100000 350677 420503
+per pilot, bins, per quadrature, total, good-arm upper ppm, selected upper ppm 8000 7 6000 100000 342410 409288

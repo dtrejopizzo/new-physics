@@ -1,0 +1,1 @@
+2000 prefix checks; intermediate bounds 1/15 to below 1/6 bit; tail exponent 20

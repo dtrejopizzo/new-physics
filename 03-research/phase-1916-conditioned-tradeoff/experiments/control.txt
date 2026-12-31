@@ -1,0 +1,6 @@
+condition 10001/10000 three tilts pass
+condition 3/2 three tilts pass
+condition 2 three tilts pass
+condition 4 three tilts pass
+condition 100 three tilts pass
+condition 1000000 three tilts pass

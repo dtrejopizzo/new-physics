@@ -1,0 +1,2 @@
+# Screen
+2026-12-30. GS listados/physics/quant-ph/quant-ph-202[2-6].md title search for compression with metrology or Fisher and fermionic metrology found 2307.08648, 2311.06679 and 2508.13934. Index leads only, no priority clearance. Local routes, context and research searched for score commutator, extensive deficit and proportional compression. Read 1415 and 1417 on correlated triples before 1814 on loss flags. Distinguish fixed passive restrictions from general postselected compression.

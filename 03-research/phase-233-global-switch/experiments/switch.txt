@@ -1,0 +1,2 @@
+global switch in trillionths 416762293353 416762293354
+all rational branch margins positive

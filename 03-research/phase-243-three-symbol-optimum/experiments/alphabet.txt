@@ -1,0 +1,2 @@
+uniform visibility 0.86: full > 1.009 and restricted < 0.989
+101 polynomial controls

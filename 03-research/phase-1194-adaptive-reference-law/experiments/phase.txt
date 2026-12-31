@@ -1,0 +1,4 @@
+bits 3 q upper 11/20 adaptive normalized asymptotic lower floor ppm 1951837
+signals 50000 lower floor ppm 3033559
+signals 60000 lower floor ppm 2547752
+bits 4 q upper 99/100 adaptive normalized asymptotic lower floor ppm 1465265

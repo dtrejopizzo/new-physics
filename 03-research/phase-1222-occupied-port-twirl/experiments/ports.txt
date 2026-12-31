@@ -1,0 +1,2 @@
+Signed subset average and all 25 charge pairs verified
+Target lower bound 63867/250000 exponent 1521/500

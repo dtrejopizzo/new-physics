@@ -1,0 +1,2 @@
+# Bibliography
+2026-12-30. Project, context and routes searched for clock baths, random chirality, echoes and filter functions. [1741](../../phase-1741-fourier-echo/) concerns Fourier storage. GS idx/2612 failed token refresh. Web excluding arxiv.org on spin echo filter functions surfaced [decoupling overview](https://qm.qft.org/measurement-open-systems/dynamical-decoupling/), excerpt only. No novelty assigned to refocusing. Priority OPEN.

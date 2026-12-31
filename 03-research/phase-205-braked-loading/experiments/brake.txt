@@ -1,0 +1,2 @@
+peak upper per ns 44 slew upper 29 action lower thousandths 7635
+defect upper ppm 12028

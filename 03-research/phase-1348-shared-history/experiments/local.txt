@@ -1,0 +1,6 @@
+width 1 expected pairs 0 per launch 0
+width 2 expected pairs 1/4 per launch 1/8
+width 4 expected pairs 3/4 per launch 3/16
+width 8 expected pairs 7/4 per launch 7/32
+width 16 expected pairs 15/4 per launch 15/64
+width 32 expected pairs 31/4 per launch 31/128

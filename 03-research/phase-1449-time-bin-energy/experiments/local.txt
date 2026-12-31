@@ -1,0 +1,3 @@
+overhead upper 169805/165888
+signed injection lower 19998/125
+ratio ppm <= 6399

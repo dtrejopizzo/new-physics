@@ -1,0 +1,8 @@
+upper bounds in billionths (outward)
+gain_error 5293132
+run_variance 2017273
+bias 813500
+correction_variance 1026881
+signal 143190
+mixing 13
+risk 155433

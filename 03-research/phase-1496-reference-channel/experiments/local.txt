@@ -1,0 +1,5 @@
+relative lower floor ppm 575798
+N, relative upper ceiling ppm 10000 949372
+disk ceiling billionths 1280033
+N, relative upper ceiling ppm 100000 652176
+N, relative upper ceiling ppm 200000 483873

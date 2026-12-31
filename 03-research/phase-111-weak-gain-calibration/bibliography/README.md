@@ -1,0 +1,3 @@
+# Bibliography
+
+2026-12-27. GS quant-ph self-calibrating tomography search. Agata M. Brańczyk et al., Self-calibrating Quantum State Tomography (2011 preprint 1112.4492), GS idx/1112 shard 006, tex/1112/arXiv_src_1112_006.tex.tar.xz, member 1112/1112.4492/submission 2/Self_calibrating_QST.tex, SHA256 74d4e15bed572fa58de3cbacd18bbef7217af70a20bd8fce691316caf4fdbd3d. CITED lines 68 and 92 concern unknown rotations with known axes. Here weak standards are trusted and input tags are physical. Compare [089](../../phase-089-phase-cycled-risk/FINAL-MEMO.md). Independent priority and hardware checks open.

@@ -1,0 +1,4 @@
+W upper attoseconds 8492
+pole lower THz 18735
+good strings mean lower millionths 618992
+miss upper billionths 40066

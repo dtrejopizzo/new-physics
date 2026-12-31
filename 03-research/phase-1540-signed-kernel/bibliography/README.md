@@ -1,0 +1,2 @@
+# Screening
+2026-12-29. Read 1539 and its concentration lead. Local signed Laplacian, sinc kernel and axis tail searches including context. GS idx/2612 failed noninteractive reauthentication, no TeX inspected. Web search on prolate second eigenvalue bounds returned numerical approximation leads without a verified equivalent result. Audit weighted concentration operators, ground state representations and optimal pulse shaping. Priority open.

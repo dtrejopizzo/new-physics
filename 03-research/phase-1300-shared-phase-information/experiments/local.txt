@@ -1,0 +1,3 @@
+[Fraction(5, 36), Fraction(1, 9), Fraction(1, 9), Fraction(5, 36), Fraction(1, 9), Fraction(1, 4), Fraction(1, 9), Fraction(1, 9), Fraction(1, 9), Fraction(5, 36)] 2/15
+ten complementary syndromes verified; pure-loss fraction > .99995
+thermal design ratio > 3.73 at r=1/2

@@ -1,0 +1,3 @@
+ideal unconditional Bell fidelity 72/125
+sea distance upper 16/312495
+each conditional error below 1/100000

@@ -1,0 +1,2 @@
+upper charge-block error in 1e-12 units 245028
+dimensionless temperature <= 100; occupation cap 1e-7

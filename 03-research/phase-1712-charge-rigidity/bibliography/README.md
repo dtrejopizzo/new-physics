@@ -1,0 +1,2 @@
+# Coverage
+2026-12-30. Research and context search for cross-use passive and collective Slater returned 1456 and 1499 on different control classes. GS idx/2612 failed reauthentication. APS search for Slater rank and dualization located a secondary abstract pointing to PRB 63 085311 (2001), [two-fermion correlations](https://doi.org/10.1103/PhysRevB.63.085311). Direct search did not retrieve the primary text. No theorem imported. Prior collective qubit bounds, exterior duality and encoding equivalence still require audit.

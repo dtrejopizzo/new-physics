@@ -1,0 +1,5 @@
+C 193/256 switch 9/386
+r 1/16 single triple risk 18015/65536 beta/v^2 847/32768
+r 1/64 single triple risk 266175/1048576 beta/v^2 -665/131072
+interior r 3/70 z 3/4 report squared 4489/5376
+risk 737/3584 det slope 432/1500625 intercept 2302857/1344560000

@@ -1,0 +1,4 @@
+monitor threshold 1043/2
+overflow exponent lower 399319/39596 overflow below 1/22000
+power above 626387 millionths
+blind coordinate coupling error below 1e-15

@@ -1,0 +1,4 @@
+command and slew ceilings 28 423218
+command and slew ceilings 38 578903
+squared ratio upper, local normalized floor 71380175440172401/4168588720703125000 1593
+global risk ceiling in millionths 86074

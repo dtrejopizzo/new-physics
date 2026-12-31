@@ -1,0 +1,2 @@
+first positive detuned N 200001
+independent resonant squared cosine mean 89999999997/2560000000000

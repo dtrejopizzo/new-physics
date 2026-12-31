@@ -1,0 +1,5 @@
+pilot type I and miss upper ppm 5647 4190
+required positives 392 of 500
+miss ppm gate reference alignment count local Gaussian [4190, 768, 16386, 73, 2443, 9672]
+joint lower ppm 966468
+excluded reference counts through 3400

@@ -1,0 +1,4 @@
+cells 400000 carrier 25600000 slew bounds 29954880000 134933008896 leakage ppm ceil 40
+9/10 risk billionths ceil 178410802
+19/20 risk billionths ceil 115763695
+proxy section and imaginary relative phase 23/98

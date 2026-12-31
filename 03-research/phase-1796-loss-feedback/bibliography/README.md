@@ -1,0 +1,2 @@
+# Bibliography
+2026-12-30. GS listados/physics/quant-ph/quant-ph-202[2-6].md title sample for fault tolerant bosonic gates, robust dispersive control, photon loss protection and error transparency returned 2310.20578, 2312.04707, 2401.00450 and 2409.05813. Index leads only. No priority conclusion or full-text audit. Local timing and count feedback searches in context and research. The loss law of 1795 is the direct predecessor.

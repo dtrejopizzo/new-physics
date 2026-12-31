@@ -1,0 +1,2 @@
+# Screen
+Read before proof. Search of project and context for two-copy qubit and triplet phase found 222 and 039, the latter a different averaging problem. Route search TRIPLET led to 039. GS idx/2612 failed reauthentication. Web search two copy collective measurements qubit Fisher information equatorial 4/3 trine triplet optimal tomography returned an APS abstract on double-trine discrimination, a different objective. No full priority review. Treat collective qubit measurements as prior art. Priority OPEN.

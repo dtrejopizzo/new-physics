@@ -1,0 +1,3 @@
+variance 101/10000 unsmoothed score squared 101/10404
+variance 11/100 unsmoothed score squared 11/144
+variance 6/25 unsmoothed score squared 6/49

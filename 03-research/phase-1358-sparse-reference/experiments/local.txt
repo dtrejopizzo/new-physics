@@ -1,0 +1,2 @@
+radius 3/500 relative gap ppm floor 897 gap 1e-12 floor 31939
+radius 7/1000 relative gap ppm floor 482 gap 1e-12 floor 23273

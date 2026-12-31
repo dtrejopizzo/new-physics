@@ -1,0 +1,3 @@
+rough Bernstein exponent > 22
+contraction >= 569/1000
+risk upper 15001295044971283/121410375000000000000 < 0.000124

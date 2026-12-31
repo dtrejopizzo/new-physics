@@ -1,0 +1,5 @@
+# bibliography
+
+Phase 1960 local bibliography. Read after design. No laboratory inputs.
+
+2026-12-31. GS Physics index and project search for conditional uncertainty, conjugate bases and quantum memory. Live GS idx/0909/arXiv_src_0909_001.jsonl identified tex/0909/arXiv_src_0909_001.tex.tar.xz. Full files retrieved under 0909/0909.0950/. SHA256 nphys_arxiv.tex 413ecf8da405d7795928e8fabf631e9f03a55619d262c9ef690f2bcaf1e61b63 and supplement-arxiv.tex f00328e48f07e688b7aeb7d871cbaf945ee35c0b50bfcf0f0f2dfd9afdd7da1d. CITED. Mario Berta, Matthias Christandl, Roger Colbeck, Joseph M. Renes and Renato Renner, [The Uncertainty Principle in the Presence of Quantum Memory](https://doi.org/10.48550/arXiv.0909.0950), preprint initiated 2009, main TeX lines 198–200 eq:main. Conditional entropy lower bound used on each finite reference prefix. [Effective anticommutators](../../phase-1959-clifford-cost/bibliography/) also prior art. Priority OPEN for the factor construction and rate, especially bounded quantum storage, compression of statistical models and noncommutative approximation.

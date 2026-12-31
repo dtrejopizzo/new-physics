@@ -1,0 +1,1 @@
+16 aperture budgets, 9 erasure interpolations and Taylor ratio passed

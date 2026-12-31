@@ -1,0 +1,23 @@
+# CLOSED · A six-bit clock
+## Record check
+[Coverage](bibliography/). DERIVED. Keep the source, null, alternating orientation, ideal slot operations and independent flags of [VP1405](../phase-1405-verified-parity/FINAL-MEMO.md), binary dephasing during storage, local visibility v=49/50 and s=199/200 survival floor. Replace the entire meter including its sign noise. Assume fresh independent devices per block, no back action from final readout on earlier records.
+
+## TP1406A · PROVED · Clock
+Let D=2^h, G_j=D−1−2j, c_j proportional to min(j+1,D−j) with unit Euclidean norm for 0≤j<D. Starting at zero prepare each next bit with a Y rotation controlled by the prefix, taking squared sine of half angle equal to conditional one mass under c². This costs D−1 rotations and D−2 CNOTs. For l positive controls traverse a cyclic reflected Gray code with one rotation before each single changed-bit CNOT onto the target. Net flip cancels. On prefix p the angle signs are the characters (−1)^(p·codeword), so the inverse Walsh transform gives the required rotation list.
+
+Use [FS1402](../phase-1402-finite-spectator-meter/FINAL-MEMO.md) coupling with generator G, h phases of total area ≤a(D−1)/2 per slot. Read effects with entries exp(i(j−k)θ)/(2D) for θ=πt/D, 0≤t<2D. Randomize t parity then measure in the corresponding Fourier basis. The product factor on bit l has relative phase 2^l θ. Starting at the high bit each next unknown digit of t switches that phase by π with lower digits known. Thus h adaptive basis rotations and h reads suffice.
+
+At spectral sum S the clock amplitudes acquire exp(ijaS) up to a common phase. Summing Fourier characters gives first sine moment A sin(aS) and second moment (1−B cos(2aS))/2. Here A,B are sums of c_j c_(j+l) times exp(−b/L) raised to the Hamming distance of the indices, l=1,2 respectively, L=T₂/τ. No alias enters since D+1<2D. Use lower bounds A,B replacing the exponential by 1−b/L below.
+
+## TP1406B · PROVED · Error allowance
+Post-design control before grid selection: independently randomize both input coordinate signs per block by a uniform Pauli conjugation before addition, common to both comparison arms. Undo each sign on its respective report. Require errors independent of these choices at the null. There the unsigned law is independent of the coins, so cross covariance, interblock covariances and off-diagonal mean derivatives vanish by sign averaging. Diagonal slopes survive. The [RS1401](../phase-1401-retained-spectator/FINAL-MEMO.md) directional ceiling nq survives conditioning on coins.
+
+Allow preparation trace distance e and final readout total variation error e uniformly on clock states. Conditional on any X-axis input eigenstring the sine mean changes by ≤4e by contraction and its second moment by ≤2e. The input string score at zero sums b independent fair signs, hence slope change ≤4e√b by Cauchy. Using FS1402B with K=1 put u=a²bJ<1/2 and x=1−a²(1/3+bJ+2H). The second moment is ≤(1−B)/2+Bu+2e by the cosine bound. Ignoring the clock report gives kicks with actual diagonal weights, hence second generator moment ≤M=Σ c_j²G_j²+e(D−1)². Symmetry of weights is unnecessary since alternating orientations cancel the marginal mean at each fixed kick and random signs remove cross terms. In the Y derivative only the cosine survives because the derivative is imaginary antisymmetric and the other rotated component real symmetric. Thus VP1405B and projection onto the two sums give simultaneous Fisher ratios at least
+
+    X=s(AabJx−4e√b)²/[bq((1−B)/2+Bu+2e)]
+    Y=s(J/q)v²(1−Ma²/2)²/(1+2k²HMa²).
+
+Require positive slope brackets. Constants J,q,k²,H as in VP1405 and FS1402.
+
+## TP1406C · CONDITIONAL · Time
+[Grid](checks/local.py) uses exact rationals, rounds √b upward in the penalty and selects after inspection. For L=500000, e=0.0001, 100000 slots, b=2000, D=64 and a=1/98, [output](experiments/local.txt) gives both ratios above 1.0335. With 20τ overhead per block versus uninterrupted reference rate q/τ the minimum exceeds 1.0233. This requires the same stationary train law across pauses or equivalent block marginals. At τ=10 ns the overhead is 200 ns for 125 preparation gates, six adaptive rotations and six reads plus reset and logic. One ns per listed operation leaves 63 ns. Aggregate errors include idle noise outside storage and reset in preparation. Per-operation half diamond errors summing to e per stage suffice by telescoping. Source Pauli choices require at most one extra local Pauli per slot within τ. These times, control accuracy and source access are assumptions. Smaller grid clocks failing to certify gain do not prove necessity. Next test unknown background calibration before refining timing. No general passive optimum or device claim.

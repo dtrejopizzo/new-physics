@@ -1,0 +1,2 @@
+# Coverage
+2026-12-29. Read before proof. Routes and project including 01-context searched for finite disk risk and binomial inverse moment. Phase 1411 uses a different two-coordinate estimator. GS idx/2612 failed noninteractive reauthentication. Project Euclid search for van Trees and Gill–Levit surfaced [Bernoulli 10.3150/07-BEJ5077](https://doi.org/10.3150/07-BEJ5077), incidental snippet. Full-text, inverse moment and priority review remain open.

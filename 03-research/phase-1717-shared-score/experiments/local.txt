@@ -1,0 +1,7 @@
+axes 2 joint limit 1; pairwise upper 1
+axes 3 joint limit 1; pairwise upper 3/2
+axes 4 joint limit 1; pairwise upper 2
+axes 5 joint limit 1; pairwise upper 5/2
+axes 6 joint limit 1; pairwise upper 3
+axes 7 joint limit 1; pairwise upper 7/2
+99 interior two-axis optima OK

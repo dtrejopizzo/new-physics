@@ -1,0 +1,8 @@
+G P 9 11
+off upper ppb 68244010
+pair shift upper ppb 4659963
+single shift upper ppb 445811
+tail upper ppb 1
+joint risk upper ppb 7621357
+separate TV upper ppb 140977797
+radial and separate risk lower ppb 189829002 1118088663

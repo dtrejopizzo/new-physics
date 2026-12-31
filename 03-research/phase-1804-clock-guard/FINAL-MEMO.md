@@ -1,0 +1,38 @@
+# CLOSED · Frequency guard for finite-duration passive contacts
+## Record check
+[Screen](bibliography/). Reopen [1803](../phase-1803-private-sign-reset/FINAL-MEMO.md) by redesigning the grid and allowing accumulated phase slip. The tensor comparison, support budget, rounding attack and tolerances were selected during analysis. Priority OPEN.
+
+## CG1804A · PROVED · A guard against repeated contact vectors
+Keep N=100000 calls and units U=11T/π. In [1802 A](../phase-1802-passive-reset/FINAL-MEMO.md) change the number of values of each uniform digit from N to M=110000. Let the whole auxiliary spectrum be multiplied by a constant s in [.995,1.005] with the endpoint weights unchanged. The two chains may differ. All slots including the signal and the readout use a common constant pitch 11λT with 1≤λ≤1.005. Only the pitch changes, not the duration of an aperture, reset or gate. The signal bounds of [1800 A](../phase-1800-short-train/FINAL-MEMO.md) are uniform here: P≥11 and G≥9 decrease both the cross-entry and the norm majorants. Leave at most 7T for readout. The actual reset centers in U units are t_j=πλj+τ_j up to a fixed offset, |τ_j|≤.005. This allows a linearly growing difference from the old clock, without varying the signal pitch between trials.
+
+Represent one band in the full product space of sixteen independent digits X=(2i+1−M)/M. Functions of the sum form the original cyclic space isometrically. The extra orthogonal degrees are mathematical spectators: extend the multiplication Hamiltonian and Fermi covariance by the same functions of the sum, which preserve the cyclic space and its complement. No extra physical modes are needed for the actual evolution. On the positive band the contact vector at t is a scalar phase times v(t) tensor-powered sixteen times, v(t)=exp(isXt). The other band is its conjugate.
+
+For distinct centers k slots apart, even if one vector is evaluated anywhere inside its pulse, write x=s times their positive time separation. Then
+    |〈v(t),v(t')〉|=|sin x|/[M |sin(x/M)|] ≤ 1/20 = ρ.
+Indeed |x−πk|≤π(1.005²−1)k+.0201 and .988k≤x/π≤1.005²k+.01. The denominator is at least twice the distance of x/π to {0,M} by concavity of sine on each half-period. For k≤10 the nearer endpoint is zero and the numerator is at most the displacement from πk. For k≥11 use x/π≥.995k−.0201/π≥.99k, so both endpoint distances exceed or equal .99·11 by the guard M−1.005²(N−1)−.01>11. Use numerator ≤1 there. Without a guard, λ=N/(N−1), s=1, zero jitter and the original grid bring the last center exactly back to the first.
+
+## CG1804B · PROVED · Orthogonalization over a full pulse
+For slot j decompose each digit space into the line through v(t_j) and its perpendicular space. Let V_j be the orthogonal sum of tensor sectors with at most four perpendicular factors, separately on each band. There are L=2517 sectors per band. These high-dimensional spaces exist only for comparison. For |u|≤.01 the squared perpendicular weight of v(t_j+u) is at most s²u² E X²≤1.005²/30000 by comparison with v(t_j). The full vector is within
+    d₀=√[binom(16,5)(1.005²/30000)^5]
+of V_j by the union bound over five perpendicular factors.
+
+Any two sectors from distinct slots have at least eight common line factors, so the norm of their projection product is at most ρ⁸ by the tensor product rule. Summing sector blocks gives ≤Lρ⁸ for the two full subspaces (the two bands form a direct sum). Thus the synthesis map from any collection of past V_i, sending a tuple to its sum, has squared lower bound g=1−(N−1)Lρ⁸>0 by bounding the off-diagonal quadratic terms. For a current pulse vector x, projection onto any earlier sector costs ≤ρ¹² since at least twelve factors are lines. The sum of squared past-space projections is at most NLρ²⁴ with band weights included. If S is the past synthesis map, the orthogonal projector onto its range is S(S* S)⁻¹S*. Hence the norm of the past projection Qx is at most √(NL/g)ρ¹².
+
+Use W_j=(I−Q)V_j in chronological order. These spaces are mutually orthogonal and span the same prefixes as the V_j. Distance from x to W_j is at most
+    δ=d₀+√(NL/g)ρ¹²
+by testing (I−Q) applied to its V_j projection. All projections act separately by band and respect reflection-conjugation. Consequently the projected-contact comparison of 1803 applies, including equal band weights and orthogonality within each band. Take auxiliary temperature ≤1/8 in U units so the covariance deviation is at most exp(−.995·8)<.001. The bound covers sharp filling as well.
+
+## CG1804C · CONDITIONAL · Pulse recalibration and risk
+Center a single pulse at zero by free conjugation. Couple each old and guarded digit by rounding the same uniform variable on [−1,1] to the midpoint of its respective bin. This embeds both models in a common multiplication space as in A. The absolute frequency difference is bounded by
+    Δ=33·.005+16(1/N+1/M).
+Thus at time u the two endpoint vectors differ by at most Δ|u|. For the width-1/50 parabolic pulse of 1802 B the normalized mean |u| is 3/800 by integrating 6x(1−x)|x−1/2|/50. Integrating the norm difference of the interaction generators bounds the change in the unprojected survival amplitude by 1.6Δ·3/800. This argument compares single-particle amplitudes, without comparing the two many-body initial states.
+
+Retain independent private signs and the same ±.02 area tolerance from 1803. The full contact projection costs at most 2N·1.6δ in half trace distance. Substitute the new retained probability bound
+    r₀=(10^−11+.02+1.6Δ·3/800+1.6δ)²
+in 1803 C. Its likelihood and coupling arguments require only the conditional auxiliary bias and uniform retention bound, not identical slot waveforms. The detector, sign isolation, dot and comparator assumptions of 1798–1803 still apply. No absolute bound on accumulated spectral phase was used.
+
+## CG1804D · NO-GO · Independent line errors can refocus the contact
+An operator-norm bound on diagonal spectral displacements at the old endpoint weights does not give the same overlap guarantee. At nominal pitch let k=N−1. Round every positive frequency to the nearest multiple of 2/k, reflect the negative band, and if necessary split ties and collisions by distinct offsets of magnitude less than .001/(πk). All levels remain distinct and hence realizable by the polynomial chain construction. Each error is less than 1.001/k in U frequency units. At time πk all component phases lie within .001 radians of unity. The real part of the endpoint overlap exceeds .999999. In fact the entire last contact waveform is within .001 in vector norm of the first at corresponding times. Two orthogonal comparison spaces approximating both center vectors to distance d would require overlap ≤2d by expanding against the two projections. Thus small absolute line errors alone cannot certify the orthogonal-slot method at this scale. This does not show that one recurrence defeats the estimator, nor is it a bound on local hopping perturbations.
+
+## CG1804E · NUMERICAL · Decision
+[Replay](checks/local.py) checks both separation regimes, the synthesis gap, square roots rounded upward and the two 1803 risk transfers. [Output](experiments/local.txt) gives δ≤4.39·10⁻¹⁰, joint risk ≤.008801176 and separate risk ≥1.053808311. The two chains now total 7039940 sites. The 100000 shots still include 50000 references. The maximum slot duration is 11.055T. Common scaling has a different effect from individual frequency errors. Next test whether a sparse set of returning modes can be tolerated by the estimator and the separate receiver bound without requiring uniform orthogonality. The hardware and four-pillar verdicts remain open.

@@ -1,0 +1,6 @@
+entry lower 8816e-33
+0 3352e-36 2241e-14 1435e-12
+1 2248e-68 2511e-25 1607e-23
+2 1507e-100 1876e-36 1201e-34
+3 1011e-132 1051e-47 6723e-46
+subset inversion through order six OK

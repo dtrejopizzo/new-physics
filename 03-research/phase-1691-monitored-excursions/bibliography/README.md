@@ -1,0 +1,2 @@
+# Coverage
+Read after design. 2026-12-30. Route and local project/context screens for monitored triple, quiet excursion and partial monitoring. Compare 1679 A, 1686 C and 1690 A. GS gs://arxiv-kb-tex/idx/2612/ failed token refresh. APS search quantum memory channels forgetfulness correlated noise dynamical decoupling partial measurement returned [PRL 123 110503](https://doi.org/10.1103/PhysRevLett.123.110503), accepted p. 2 snippet on correlated errors. Background lead only. No full priority clearance.

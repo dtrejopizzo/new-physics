@@ -1,0 +1,3 @@
+dimensionless slope lower 7560999225350301758067729/7629394531250000000000000
+capture peak rate / W <= 256
+command action < 40

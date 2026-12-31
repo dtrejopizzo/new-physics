@@ -1,0 +1,3 @@
+ceilings amplitude, radial forcing, rotation, angular acceleration, drive 6 800 29 71 32
+rms squared ceilings 55127 415
+holds 160 map error upper ppm 2231 branch lower ppm 942111

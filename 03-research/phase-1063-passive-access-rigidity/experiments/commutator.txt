@@ -1,0 +1,1 @@
+128 local commutator differences, scaled diagonal 2, physical coefficient 1/2

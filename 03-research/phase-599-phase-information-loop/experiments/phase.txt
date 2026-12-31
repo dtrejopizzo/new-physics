@@ -1,0 +1,2 @@
+three paths: worst contrast Fisher coefficient 3/16 vs 1/4
+complete graph identities checked for sizes 3 through 100

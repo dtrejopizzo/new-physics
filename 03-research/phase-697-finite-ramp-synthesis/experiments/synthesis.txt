@@ -1,0 +1,2 @@
+error 3/32768 weight 40/31 bias 28009/101580800 risk 51355770536986729/4859877578327654400
+speed times L 25/32 acceleration times L squared 25/32

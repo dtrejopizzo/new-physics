@@ -1,0 +1,2 @@
+ordered cross-copy entries 32 normalized cost 43/25
+threshold 125/164 maximal mixing ceiling 43/93

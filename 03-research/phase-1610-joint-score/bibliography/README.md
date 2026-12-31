@@ -1,0 +1,2 @@
+# Screen
+2026-12-30. Read after design. Local search including context on adaptive separable Fisher bounds reached 1426, 1603, 1604 and 1609. GS idx/2612 failed noninteractive reauthentication. Web query weighted van Trees multivariate optimal weighting matrix located [MathWorld](https://mathworld.wolfram.com/vanTreesInequality.html), a scalar overview only. Weighted integration by parts is background. Priority OPEN.

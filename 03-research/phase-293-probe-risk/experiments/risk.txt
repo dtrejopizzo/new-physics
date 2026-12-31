@@ -1,0 +1,1 @@
+243 rational Bernstein controls passed. Per-shot reciprocal < 0.99985. N = 40000.

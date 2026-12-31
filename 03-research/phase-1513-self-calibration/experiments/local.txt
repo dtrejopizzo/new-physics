@@ -1,0 +1,1 @@
+Millionths: static lower 51664 calibrated upper 40143 gap lower 11521

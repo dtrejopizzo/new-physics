@@ -1,0 +1,3 @@
+# Bibliography
+
+Read after design. 2026-12-26. GS quant-ph index searched for programmable measurements, Jordan’s lemma, two binary observables and angle quantization. Leads 1202.0141 and 2009.13201 concern Bell polyhedra and coherent programs. Rechecked the [GS sources and hashes](../../phase-072-hybrid-memory/bibliography/), especially Bluhm, Rauber and Wolf 1708.04898 v4 lines 155–169 and 213 on arbitrary classical storage and block counts. Ioannou et al. 2202.12980 lines 99–111 define the unrestricted instrument comparison. Scalar quantization, operator approximation and angular coding priority not cleared. No novelty assertion.

@@ -1,0 +1,2 @@
+# Search
+Read before proof. Gill Massar and separable Fisher search across project and context found 741, 1162, 1481, 1613. GS idx/2612 reauthentication failed. Web search Gill Massar state estimation separable measurements returned State estimation for large ensembles, quant-ph/9902063 abstract. Treat the source benchmark as standard. No full priority assessment of the channel refinement. Priority OPEN.

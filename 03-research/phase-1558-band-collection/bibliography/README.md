@@ -1,0 +1,2 @@
+# Coverage
+2026-12-29. Read before the proof. Routes and project including 01-context searched for unequal detection, label-dependent loss and positive-energy variants. Phase 774 uses physical swaps. GS idx/2612 failed noninteractive reauthentication. Bell Labs search missed. Wiley title search located [Slepian and Pollak, 1961, part I](https://doi.org/10.1002/j.1538-7305.1961.tb03976.x), metadata only. No optimal concentration result used. Full text, memory engineering, citations and priority remain open.

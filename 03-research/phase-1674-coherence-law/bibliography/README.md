@@ -1,0 +1,2 @@
+# Search
+Read before proof. Project and context coherence readings and memory erasure searches and route scan found 568, 1659, 1673. GS idx/2612 failed reauthentication. Web search finite coherence iterative phase estimation depolarizing returned Optimal low-depth quantum signal-processing phase estimation DOI 10.1038/s41467-025-56724-x excerpt. Different signal access requires comparison. Full priority review OPEN.

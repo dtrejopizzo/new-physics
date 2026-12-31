@@ -1,0 +1,1 @@
+5456 overlapping-filter paths, 20 suffix laws and 124 Walsh checks passed

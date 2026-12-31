@@ -1,0 +1,11 @@
+4 2787
+6 24474
+8 41857
+10 28616
+12 6879
+14 550
+16 8
+total floor trillionths 105174
+combined floor trillionths 147507
+pair count 222
+interaction windows 19 error multiplier 68

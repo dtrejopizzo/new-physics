@@ -1,0 +1,39 @@
+# CLOSED · One pointer, repulsive scalar scattering and a parity port
+## Record check
+[Coverage](bibliography/). DERIVED. Reopen 1517-4. Routing before accumulation, packet parameters and the capped field are post-design. [541](../phase-541-local-gauge-probe/FINAL-MEMO.md) uses a current interaction and [1387](../phase-1387-streaming-pointer/FINAL-MEMO.md) accumulates earlier spin scores. Here the moving carriers have quadratic dispersion and a nonnegative density interaction. This is an effective waveguide model with engineered coupling strengths, not a derivation from Coulomb electrostatics.
+
+## LA1518A · PROVED · Accumulate after routing
+Draw K=min(Poisson(3.2),15) per independent aperture. Given K use K occupied incoming leads with arbitrary hidden angle labels θ from a finite alphabet in [0,2π) containing 0 and π. Labels may be correlated but are independent of the source and the following routing. Each incoming electron goes independently to one of three paths: pointer A with probability a=.70, parity B with probability q=.15 or inaccessible C with probability q. A passive three-port with first column of amplitudes equal to the square roots suffices: paths never recombine and tracing path labels removes cross terms. Thus .85 is a designed routing probability, not a bound on detector losses. Only total B parity is reported. Crucially the apparatus does not resolve the angle leads.
+
+In the ideal crossing each carrier contributes w=exp(−iθ) to the disk harmonic z, and only A contributes exp(−iθ G) to a common D=16 pointer initialized once as in [1517](../phase-1517-quantum-pointer/FINAL-MEMO.md). All contributions commute. One final 32-outcome phase measurement and the B parity give a correction phase whose conditional mean is v times the inverse A product times the B sign, v=cos(π/17). The net mean multiplier given K is v a^K because the B and C contributions −q w and q w cancel independently. This includes K=0. Thus use c=v E a^K ≥ v exp(−.96); only one factor v is paid. Without the parity port the same exposure with A probability .85 would leave the variable factor .85+.15w per event. This is a failure of that simpler correction rule only.
+
+## LA1518B · PROVED · Finite-range realization
+Use ℏ=mass=1 and unit interaction length. Store the two signal electrons on four degenerate localized orbitals with the private [1471](../phase-1471-joint-disk/FINAL-MEMO.md) disk density. Let n be the occupation of a site in word A of that disk outside its complementary word (independent of the route names). The pointer is one electron on 16 degenerate localized sites with G=Σ j n_j, j=0,...,15. Freeze tunneling during the crossing. Put χ(x)=1−cos(2πx) on [0,1], zero elsewhere. On a lead of angle θ and route r use the operator
+
+    −∂²/2 + k θ [χ(x)n + 1_{r=A} χ(x−1)G].
+
+Each term is a bounded nonnegative profile coupling lead density to site occupation, supported in the corresponding finite segment. Sites are assumed adjacent to their segments with prescribed path-dependent weights. There is no prescribed time-dependent angle drive. Hidden labels select static incident channels with different lithographic couplings. This trades a phase sensor for an engineered finite array, and cannot represent an unknown continuum of independent coupling constants on finitely many leads.
+
+Use one carrier per distinct occupied lead group, vacuum elsewhere. The orthogonal group decomposition identifies this fermionic sector with a tensor product by ordered exterior multiplication. All terms are even and conserve charge. For each K≥1 the sum is self-adjoint on H²(R^K) tensored with the finite path and site spaces by bounded perturbation, and nonnegative by its quadratic form. The empty sector has zero Hamiltonian. The model neglects carrier-carrier forces and any filled sea in the auxiliary leads. The signal is subsequently released by an assumed ideal orbital isometry into the 1471 collection stage.
+
+## LA1518C · PROVED · Controlled packet error
+Take k=10^10, initial lead packet exp(ikx)u(x), u(x)=sqrt(2/3)χ(x+2), normalized in H² in the sense of unit L² norm and H² membership. At fixed occupations write the potential as k F(x). Compare exact evolution with
+
+    exp(ikx−ik²t/2) u(x−kt) exp(−i∫_{x−kt}^x F(y)dy).
+
+This solves the envelope transport equation exactly. At t=5/k every trajectory has crossed both segments completely and acquired phase −θ(n+1_{r=A}G). Substitution into the Schrödinger equation leaves only half the second spatial derivative of the modulated envelope in norm. Indeed the carrier derivative cancels the transport term. The phase derivative is a difference of two values of F and its second derivative a difference of F' values. Since the profiles do not overlap, 0≤F≤190 and |F'|≤600. With ||u'||₂≤7 and ||u''||₂≤40 the second derivative norm is at most 40+2·7·190+190²+1200 < 41000. The integrated unitary residual bound is therefore ε=102500/k per carrier. Orthogonality of control sectors and telescoping give trace distance ≤Kε for every joint input on the site registers including purifications. The comparison is uniform in time-independent labels and routes. The carrier energy expectation initially is k²/2+||u'||²/2, with no initial overlap with the potential. Restoring length ℓ and mass M, momentum is ℏk/ℓ and duration 5Mℓ²/(ℏk). The huge dimensionless k is a sufficient perturbative budget, not evidence of semiconductor feasibility or validity of nonrelativistic motion at any fixed nanoscale ℓ.
+
+## LA1518D · PROVED · Finite risk with matched scattering errors
+Use the randomly selected destructive disk quadrature of [1516 D](../phase-1516-pilot-free/FINAL-MEMO.md), multiplied by the correction in A. For exact and ideal records the modulus is bounded by 25. Mean trace distance is at most δ=3.2 ε. Hence the exact score differs in mean by at most 50δ and its second moment is ≤112+625δ using the ideal moment and the range of the squared score. Divide the N=100000 trial mean by c and project to the disk. Risk is at most
+
+    [(112+625δ)/N + (50δ)²]/c² < .0081.
+
+The timing comparator gets every incoming time and count and arbitrary final signal measurements but no angle lead labels, outgoing carrier waveforms or phase pointer. Set G=0 there. Allow mark-independent rail pinching pilots driven by these same known events. Use iid fair 0,π labels independent of all reported metadata. The source coherence is multiplied per carrier by the overlap of outgoing lead waves for n=0,1. Each overlap differs from its ideal sign by ≤2ε via the two norm errors. The mean overlap therefore has modulus ≤2ε. Since scattering is occupation diagonal and independent across leads conditional on count, the collected disk multiplier has modulus ≤2ε for every K≥1. For K=0 it is one. No other site populations change. Applying 1516 C with logarithmic derivative information scaled by at most the squared multiplier gives lower risk
+
+    4 / [24+N L (exp(−3.2)+4ε²)] > .0113,
+    L=(1+1/(1−(25/56)²))/28.
+
+This prices the same incoming count distribution, including the cap. Arrivals can be simultaneous; this is a parallel lead construction, not an asynchronous detector. A timing record is metadata only, not a measurement of scattered delays. Arbitrary access to the conditional outgoing states is a different resource. Both bounds are worst-case over the hidden labels, with no angular prior needed by the receiver.
+
+## Decision
+The input uses two signal electrons, one pointer electron, up to 15 bath carriers and one ideal parity count per aperture, plus 45 paths per label across lead groups. The asymmetry resides in the prepared coherent pointer and its Fourier analyzer. The construction removes a classical mark readout while retaining calibrated lead-dependent phases. Next test whether finite dispersion can be handled at moderate momentum without assuming those extreme energy and geometry scales. Priority, hardware and all gates remain open.

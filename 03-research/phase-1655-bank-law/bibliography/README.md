@@ -1,0 +1,2 @@
+# Search · 2026-12-30
+Read after design. Project and context search for purification gauge, Kraus gauge and channel extension found 253, 629 and 1608. Web query metrology channel extension Kraus gauge Escher Demkowicz returned a general tutorial excerpt only. GS idx/2612 failed reauthentication. The extension method, fixed-charge Bell resource and pointer are antecedents. Exact channel constants and optimal ancilla literature require full checks. Priority OPEN.

@@ -1,0 +1,3 @@
+factors 503/500 491/500 103/500
+inverse factor upper ppb 999147170
+upper per trillion: defects, excess, inverse, with coherence 1 1 303 306

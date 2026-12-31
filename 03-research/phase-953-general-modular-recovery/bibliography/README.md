@@ -1,0 +1,3 @@
+# Bibliography
+
+2026-12-28. GS idx/2611 live reauthentication failed. Cached Physics quant-ph index searched for Haagerup, sandwiched and noncommutative Renyi. Leads 1609.08462, 1707.00047, 2008.01668 and 2009.05024. No GS TeX retrieval. CITED for data processing only. Anna Jenčová, Rényi relative entropies and noncommutative Lp-spaces II, preprint 1707.00047 (2017), [author text](https://www.researchgate.net/publication/318120883_R%27enyi_relative_entropies_and_noncommutative_L_p-spaces_II), Theorem 5(i) and DPI immediately before (4), checked against displayed text. Compare universal recovery and modular interpolation independently before priority clearance.

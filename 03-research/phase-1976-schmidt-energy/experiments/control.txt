@@ -1,0 +1,1 @@
+8820 real-coordinate identities and 19 thermal pairs passed

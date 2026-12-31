@@ -1,0 +1,2 @@
+scale checks 5000
+drift ceiling attained at equal split 1/4

@@ -1,0 +1,3 @@
+science excess error upper 5071/12500000
+monitor scalar readings at most 151552 science trials 97152
+safe risk upper 811461389/11673600000 near-nominal risk with zero fallback below 7/100

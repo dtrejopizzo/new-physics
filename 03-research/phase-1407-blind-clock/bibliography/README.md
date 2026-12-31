@@ -1,0 +1,2 @@
+# Coverage
+2026-12-29. Project and context search for nuisance tangent and randomized signs, see phase 1375 for a different saturation problem. GS idx/2612 authentication failed, no TeX. Web journal abstract, D. R. Cox and N. Reid (1987), [Parameter Orthogonality and Approximate Conditional Inference](https://doi.org/10.1111/j.2517-6161.1987.tb01422.x), conceptual precedent for nuisance orthogonality. Priority OPEN. Read before proof.

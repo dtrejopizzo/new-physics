@@ -1,0 +1,10 @@
+sites both chains 7039940 blocks 2517
+gap lower ppm 990168 pulse drift upper trillionths 991832728
+local, past upper trillionths 435 4
+mode upper trillionths 439
+projection TV upper trillionths 140445596
+retention upper trillionths 440657072
+shift upper trillionths 11116628
+pattern TV upper trillionths 15929642402
+joint risk upper trillionths 8801175650
+separate risk lower trillionths 1053808311010

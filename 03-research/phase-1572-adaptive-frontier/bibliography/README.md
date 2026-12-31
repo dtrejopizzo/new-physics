@@ -1,0 +1,2 @@
+# Coverage
+2026-12-29. Read before proof. Searched routes, project and 01-context for adaptive inspection, inspection frontier and retained side records. Phase 1571 is the closest baseline. GS idx/2612 failed noninteractive reauthentication. Web search for adaptive Fisher design and dynamic programming surfaced [quantum Fisher information review](https://doi.org/10.1088/1751-8121/ab5d4d), snippet only. Decision tree optimization, sequential design and statistical sufficiency priority remain open.

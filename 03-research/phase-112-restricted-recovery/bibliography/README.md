@@ -1,0 +1,6 @@
+# Bibliography
+
+2026-12-27. GS quant-ph metadata search for quantum Blackwell, fidelity on von Neumann algebras and environment assisted phase correction. GS tex/YYMM/arXiv_src_YYMM_NNN.tex.tar.xz located via matching idx/YYMM shards. Revisions unspecified.
+* Benjamin Trendelkamp-Schroer, Julius Helm and Walter T. Strunz, Environment-Assisted Error Correction of Single-Qubit Phase Damping (2011 preprint 1110.4806), 1110_013, TeX SHA256 1b5cf6611585f12e1477f40762347a862531a09186f2162d362c8a997de4cfdd. CITED lines 51–59, 641–748 compare specific correction rules including mixed baths. These limitations require checking which observables are allowed.
+* Marius Junge and Nicholas LaRacuente, Multivariate Trace Inequalities, p-Fidelity, and Universal Recovery Beyond Tracial Settings (2020 preprint 2009.11866), 2009_065, archive-order TeX concatenation SHA256 d93117a411a6f876115c8c83a0f700ce6638b877aa27de9319b7e4d4953ce365. CITED lines 113–127 and 500 for fidelity and rotated recovery context. Our direct controlled-channel proof uses no relative entropy theorem.
+* 0907.0866 and 1004.3794 are metadata leads for statistical comparison. Priority on operator-algebraic error correction, dephasing and feedback remains open.

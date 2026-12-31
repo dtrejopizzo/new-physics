@@ -1,0 +1,2 @@
+uniform residual per state <= 212 sqrt(e)
+at 1/100000000 joint diameter < 1/20

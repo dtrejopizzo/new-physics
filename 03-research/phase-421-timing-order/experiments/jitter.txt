@@ -1,0 +1,13 @@
+0 ppm centered upper millionths 122661
+1000 ppm centered upper millionths 123313
+1500 ppm centered upper millionths 124151
+2000 ppm centered upper millionths 125371
+2500 ppm centered upper millionths 127019
+3000 ppm centered upper millionths 129156
+4000 ppm centered upper millionths 135216
+bias and rms ppm 0 1800 guard 1/25 risk upper millionths 125007
+bias and rms ppm 0 1750 guard 1/25 risk upper millionths 124873
+bias and rms ppm 0 1500 guard 1/25 risk upper millionths 124268
+bias and rms ppm 10 1000 guard 1/25 risk upper millionths 124219
+bias and rms ppm 0 250 guard 0 risk upper millionths 124737
+bias and rms ppm 0 300 guard 0 risk upper millionths 125183

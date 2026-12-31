@@ -1,0 +1,5 @@
+distance 1/20 symmetric constant 199 one-endpoint upper 1319825/6683
+s endpoint outward millionths 447213 447214
+balanced defect 2/5 -1/20
+balanced defect 1/2 1/16
+cleared tangent remainder [Fraction(87, 250000), Fraction(-87, 62500), Fraction(87, 62500)]

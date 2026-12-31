@@ -1,0 +1,3 @@
+gain interval 12873/25000 13167/12500 second moment cap 14591/40000 risk 1602524953640053809/161229045760000000000
+standard 49/400 acceptance floor per thousand 598
+standard 1/8 acceptance floor per thousand 718

@@ -1,0 +1,3 @@
+binary rows 4320
+weak recursion grids 64
+terminal block counts OK

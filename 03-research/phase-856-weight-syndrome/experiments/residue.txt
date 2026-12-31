@@ -1,0 +1,2 @@
+finite boundary checks J=0..24, r=6
+bad pause union bound 1/258048000 risk constant upper 7919957/2016000

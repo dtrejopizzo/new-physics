@@ -1,0 +1,2 @@
+variance 289/2500 norm cap 2312/625 exponent lower 305/14
+tail upper trillionths 1037

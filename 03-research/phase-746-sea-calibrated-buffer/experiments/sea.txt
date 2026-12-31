@@ -1,0 +1,7 @@
+sea floor, ratio upper, load floor 107/5000 1027554/8359375 78832147827/874750000000
+information per gain floor 1680
+command and slew ceilings 30 122614
+command and slew ceilings 40 170373
+radius, conservative upper millionths 0 735
+radius, conservative upper millionths 1/100 851
+radius, conservative upper millionths 1/20 2059

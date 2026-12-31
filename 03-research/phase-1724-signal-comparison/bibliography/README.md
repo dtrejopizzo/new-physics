@@ -1,0 +1,2 @@
+# Search
+2026-12-30. Local routes, context and phases searched for half erasure, passive 1.5, interleaving and noisy pair. [1713](../../phase-1713-passive-interleaving/FINAL-MEMO.md) already gives the ideal construction. GS idx/2612 failed token refresh. Web search excluding arxiv.org for fermionic linear optics two copy collective qubit tomography Fisher information beam splitter surfaced generic fermionic optics notes. Full priority audit OPEN.

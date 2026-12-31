@@ -1,0 +1,2 @@
+# Screening
+2026-12-29. Start with 1537. Local searches including context for spherical caps and slew-constrained mixers. GS idx/2612 failed noninteractive reauthentication. No TeX inspected. Web search for A-optimal first-order regression on spherical caps returned general experimental design material. No equivalent theorem verified. Audit constrained regression, polarimetry, pulse shaping and time-frequency concentration separately. No priority claim.

@@ -1,0 +1,4 @@
+capture error upper 1202537/7812500000
+science cell error upper 2046287/7812500000
+reference contrast lower 7152249/20480000
+baseband amplitude and slew upper 92/5 129

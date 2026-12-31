@@ -1,0 +1,2 @@
+# Screen
+2026-12-30. Read after design. Local and context search for fermionic attenuation and assisted phase reached 289, 625, 1026 and 1559. GS idx/2612 failed noninteractive reauthentication. Web query single electron interferometer visibility phase sensitivity returned [interferometers](https://qm.qft.org/amo/interferometers/), elementary overview only. Interference is background. No priority clearance.

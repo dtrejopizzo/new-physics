@@ -1,0 +1,48 @@
+# Reference-weighted recovery
+## Record check
+[Design](DESIGN.md), [priority](bibliography/), [CS1833C–F](../phase-1833-correctable-scores/CORRECTION.md). Change the norm in 1833-4. Its worst-case obstruction stands. No spectral floor is used here.
+
+## WS1834A · PROVED · One recovery for all words
+Let s be faithful normal on any von Neumann M, L from B to M a normal unital completely positive storage adjoint with faithful σ=sL after support restriction. Let H_j be finitely many centered self-adjoint unitaries centralizing s, with tangents s(H_j ·). Write Y_j for their stored symmetric score columns and d_j=1−||Y_j||². By CS1833C and centralization, Σ d_j ≤ δ=K_M−F for the sum of achieved disclosed Fisher scores. For T=L R₀ with the unrotated reference dual, CS1833F's generator calculation gives
+
+    1−Re s(H_j T(H_j)) ≤ d_j.
+
+Indeed its modular calculation uses only centralization, domination of the tangent by ±s and standard form. Neither the second Pauli generator nor finite dimension enters before the conversion to operator norm.
+
+Represent M on the standard space with state vector Ω. Dilate T(a)=W*π(a)W with W isometric (complete the algebraic tensor product with inner product ⟨a⊗u,b⊗v⟩=⟨u,T(a*b)v⟩ after quotienting null vectors, act by left multiplication bounded by the C*-order inequality, embed by 1⊗u). Put D(a)=π(a)W−Wa. Expanding gives
+
+    ||D(H_j)Ω||² = 2−2 Re s(H_j T(H_j)) ≤ 2d_j.
+
+For every centralizer unitary v, D(a)*D(a)=T(a*a)−T(a*)a−a*T(a)+a*a lies in M, hence ||D(a)vΩ||=||D(a)Ω||. Apply D(ab)=π(a)D(b)+D(a)b recursively to a word w. With ||x||_s²=s(x*x),
+
+    ||T(w)−w||_s ≤ ||D(w)Ω|| ≤ Σ over letters j in w √(2d_j).
+
+This also bounds every functional error |ρ(T(w)−w)| for states ρ≤Λs after multiplication by √Λ, by Cauchy–Schwarz. No trace, gap or type assumption appears. A trivial centralizer gives no such nontrivial generators.
+
+## WS1834B · PROVED · Full logical Pauli ball
+For anticommuting U,V the basis 1,U,V,UV is orthonormal for s by conjugation. For any matrix amplification and contraction A=Σ w⊗a_w in this algebra tensored with matrices, applying s to A*A gives Σ a_w* a_w ≤1. For any ancillary state τ the triangle inequality followed by Cauchy–Schwarz bounds the product-reference RMS of (T⊗id)(A)−A by
+
+    √(2d_U+2d_V+(√(2d_U)+√(2d_V))²) ≤ √(6δ).
+
+This controls the entire amplified ball uniformly for product references, including arbitrary ancillary dimension. It does not assert diamond accuracy.
+
+## WS1834C · PROVED · Optimal exponent
+In CS1833D the erased branch of weight p returns a scalar there for every recovered U. Its tracial squared distance from U is at least one. Thus RMS ≥√p for every recovery while δ=2p by measuring the requested Pauli on the retained branch after disclosure. This excludes any uniform o(√δ) even for a single generator. Tensoring the example with an untouched type III factor in a faithful normal product state keeps the lower bound by slicing out that factor (Schwarz). The stored score norms stay unchanged by tensoring with the identity.
+
+## WS1834D · NO-GO · Orthogonal scores need not control their algebra
+On two qubits with normalized trace choose 0<θ<π/2,
+
+    U=Z⊗1, V=cos θ (1⊗Z)+sin θ (X⊗X).
+
+These are centered symmetries by anticommutation of the two summands and have real Gram identity by Pauli orthogonality. Store only the joint Z diagonal. The two stored scores are U and cos θ (1⊗Z), so the full classical record achieves δ=sin²θ. Yet [U,V]/(2i sin θ)=Y⊗X is a unitary in their algebra orthogonal to every diagonal. Every recovered version is diagonal and has RMS error at least one. The coefficient cost diverges exactly where the word estimate would otherwise force convergence. This family varies the generators, unlike a fixed well-conditioned Pauli pair.
+
+## WS1834E · PROVED · Post-design sufficient condition
+Motivated by D, impose a gap on the generators, distinct from any density floor. Let A be their generated von Neumann algebra. Suppose in every normal Hilbert A-bimodule with commuting left and right actions,
+
+    γ dist(ξ,central vectors)² ≤ Σ_j ||H_j ξ−ξ H_j||²
+
+for some γ>0. Then the entire unit ball of A has recovery RMS at most 2√(2δ/γ).
+
+Indeed take the closed span of π(a)WbΩ for a,b in A. Left multiplication is normal by normality of T on the dense tensor vectors. Right multiplication by c replaces b by bc. For a finite sum with coefficients a_i,b_i its squared norm after this replacement is s(c*Gc), where G=Σ b_i* T(a_i* a_j)b_j ≥0 by complete positivity. Centralization gives s(c*Gc)=s(Gcc*)≤||c||²s(G). The polarized identity gives the adjoint action by c*, and normality follows on dense vectors from normality of s. Thus WΩ has commutator costs exactly those in A's dilation calculation. Subtract its projection onto central vectors and use the triangle inequality for left and right multiplication by any contraction to obtain the bound.
+
+For m independent qubit pairs generated by the individual X and Z symmetries, conjugations on any such bimodule commute since scalar signs cancel. Each negative eigenspace costs four per offending generator, and the simultaneous positive space is central, proving γ=4 is admissible for every m. In D use the tracial matrix bimodule and ξ=U. It is orthogonal to central vectors since Y⊗X in A conjugates U to −U. Its total cost is 4 sin²θ, forcing γ≤4 sin²θ. The gap thus detects this failure. No necessity claim is made.

@@ -1,0 +1,3 @@
+interval radius 1/32 residual fraction 5/279
+Fisher gain lower 88209/16777216000000000000
+finite risk gap factor exceeds 1e-15 times squared blind minimax risk

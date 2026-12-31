@@ -1,0 +1,4 @@
+centered index 1 certified
+centered index 2 certified
+Fisher loss at least 363/48828125
+two-point TV below 1/10

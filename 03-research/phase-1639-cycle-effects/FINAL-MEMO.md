@@ -1,0 +1,23 @@
+# CLOSED · A decomposable POVM outside the passive circuit class
+## Record check
+[Search](bibliography/). Reopen [1638](../phase-1638-global-risk/FINAL-MEMO.md) with the full-sector relaxation of [1624 A](../phase-1624-passive-coincidences/FINAL-MEMO.md). Cycle type selected after enumeration. Priority OPEN.
+
+## CE1639A · PROVED · Complete sector construction
+Use the eight two-orbital pairs of [1628 A](../phase-1628-passive-storage/FINAL-MEMO.md). Four are L and four R. The survival code has exactly one electron per pair. Label the L orbitals so the first orbital in each is selected by the outer-plus sign word. For each of sixteen strings y, the A word selects these four and an arbitrary one from each R pair, with all choices represented once. B selects their complements.
+
+Take cyclic type LLLRLRRR. Assign physical L pairs and R pairs independently in all 576 orders. Write a_i for the A orbital at cyclic position i and b_i for its opposite. For each edge independently take sign s_i=±1. Form the unnormalized simple wedge
+    v = wedge over i of (a_i + s_i u_i b_(i+1))
+with unit phases. Give each rank-one effect vv* weight 1/(576·256), summing over assignments, signs and strings (no division by sixteen). On the code, selecting a shifted orbital forces the next selection shifted, so only the all-straight and all-shifted terms survive. Choose the product of phases to cancel the relative wedge ordering sign and implement the desired quadrature phase. Thus the projected vector is A plus B times that phase and sign parity. Half the sign strings have each parity. Pooling by parity at fixed y gives the two normalized quadrature projectors. Random axes and orientation conventions of [1627 A](../phase-1627-stored-quartets/FINAL-MEMO.md) are allowed by averaging, independently per y.
+
+On the full sector independent signs kill every cross term since distinct subsets have different sign characters. For a fixed assignment and y the diagonal is one precisely when the occupation selects one orbital from each disjoint edge pair. To certify that the sum is at most identity, the following finite count uses only bits. For every assignment and y enumerate the 256 choices, incrementing the integer attached to their occupied set. The denominator is 576. [Exhaustive check](checks/local.py) over all 12870 basis words gives numerator and multiplicity
+    0:726  96:2496  128:1296  144:384  192:4128
+    240:1152  256:1296  288:704  384:528  576:160.
+Equivalently for each basis set sum over assignments and strings the product over edges of the indicator that its two occupation bits sum to one. This enumeration uses no floating point. Fill the nonnegative diagonal remainder with basis determinants labelled failure. Use basis failures outside charge eight. This constructs a complete POVM with a decomposable refinement. In contrast alternating LR repeated four times overloads the all-R occupied word by factor sixteen because every edge then has exactly one R orbital for every y.
+
+## CE1639B · NO-GO · Limits of a determinant converse
+The refined measurement reproduces the entire ideal record on the survival code, including failure. Loss into vacuum outside survival gives lower charge and hence identical failure. This works for every disk law, every decoder and any train count, not just local Fisher scores. Yet [1636 B](../phase-1636-raw-stream/FINAL-MEMO.md) forbids saturation for fixed passive networks even with randomized settings, since the simulated record attains the weighted optimum of [1629 A](../phase-1629-storage-information/FINAL-MEMO.md). Hence decomposability plus completeness alone cannot establish that circuit bound. The construction sums effects of different bases without giving a normalized distribution of basis choices.
+
+For the raw 1638 channel, condition on the vacuum block of the normalized noise register. Entire records agree there. Outside it the two laws differ in total variation by at most one. Thus the unconditional distance is at most 16nr. For estimates projected onto the radius-four ball, loss lies in [0,64], so any given ideal-record decoder transfers to this relaxation within 64·16nr uniformly. This limits separation from that particular record only. It does not constrain arbitrary joint measurements.
+
+## CE1639C · NUMERICAL · Budget
+[Replay](experiments/local.txt) checks cyclic orbits, direct occupations and sign characters. At n=25000 and t=.95 the transfer cost is at most 3.107 times 10⁻¹⁵. Actual finite-budget passive risk remains OPEN. Next exploit constraints coupling different count outcomes of one common interferometer, such as shared one-body rows and correlations of minors, instead of individual wedges. No device or priority claim.

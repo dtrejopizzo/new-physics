@@ -1,0 +1,1 @@
+60 pair norms, 12 minimizers and six-site bound passed

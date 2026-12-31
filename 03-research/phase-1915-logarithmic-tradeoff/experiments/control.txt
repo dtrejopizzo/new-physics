@@ -1,0 +1,4 @@
+4 cost below 10^- 32 gain at least 1/51200
+9 cost below 10^- 72 gain at least 1/115200
+16 cost below 10^- 128 gain at least 1/204800
+25 cost below 10^- 200 gain at least 1/320000

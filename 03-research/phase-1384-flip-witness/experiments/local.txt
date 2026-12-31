@@ -1,0 +1,1 @@
+1024 covers, digit counts through 1024, flip pairs through 10 spins

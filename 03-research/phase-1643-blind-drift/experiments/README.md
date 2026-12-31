@@ -1,0 +1,2 @@
+# Loss boxes
+[Output](local.txt) follows the checks. After the defect in billionths, columns are lower power in hundredths, slack floor in thousandths, prospective joint upper, passive lower and gap lower in trillionths. With negative slack the joint column is only a corner benchmark. Paired rows give lower power in hundredths and pointwise gap floor in trillionths. Preliminary paired calculation substituted the upper prior variance in both risks. Final replay retains the plug-in error explicitly.

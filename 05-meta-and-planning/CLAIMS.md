@@ -4,6 +4,3934 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 
 | ID | Statement and scope | Evidence | Priority | Basis |
 |---|---|---|---|---|
+| LF1239A | Orbit moment gap | PROVED | DERIVED | [Proof](../03-research/phase-1239-loss-fisher-crossover/FINAL-MEMO.md) |
+| LF1239B | Unique ideal crossover | PROVED | DERIVED | [Proof](../03-research/phase-1239-loss-fisher-crossover/FINAL-MEMO.md) |
+| LF1239C | Finite gate signs | PROVED | DERIVED | [Proof](../03-research/phase-1239-loss-fisher-crossover/FINAL-MEMO.md) |
+| MF1238A | Strict matched Fisher gap | PROVED | DERIVED | [Proof](../03-research/phase-1238-matched-fisher-gap/FINAL-MEMO.md) |
+| MF1238B | Positive-band finite aperture separation | PROVED | DERIVED | [Proof](../03-research/phase-1238-matched-fisher-gap/FINAL-MEMO.md) |
+| PF1237A | Pentagon mean Fisher ceiling | PROVED | DERIVED | [Proof](../03-research/phase-1237-pentagon-fisher-ceiling/FINAL-MEMO.md) |
+| PF1237B | Strict unrestricted Gaussian separation | NO-GO | KILLED | [Proof](../03-research/phase-1237-pentagon-fisher-ceiling/FINAL-MEMO.md) |
+| PF1237C | Continuum information floor | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1237-pentagon-fisher-ceiling/FINAL-MEMO.md) |
+| CP1236A | Optimal coverage at four electrons | PROVED | DERIVED | [Proof](../03-research/phase-1236-charge-priced-pilots/FINAL-MEMO.md) |
+| CP1236B | Paid conditional score | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1236-charge-priced-pilots/FINAL-MEMO.md) |
+| AT1235A | Uniform calibration under resource caps | PROVED | DERIVED | [Proof](../03-research/phase-1235-aggregate-action-transfer/FINAL-MEMO.md) |
+| AT1235B | Linear transfer under both caps | NO-GO | KILLED | [Proof](../03-research/phase-1235-aggregate-action-transfer/FINAL-MEMO.md) |
+| BC1234A | Band-limited synthesis | PROVED | DERIVED | [Proof](../03-research/phase-1234-bandlimited-rare-events/FINAL-MEMO.md) |
+| BC1234B | Resolution-only transfer | NO-GO | KILLED | [Proof](../03-research/phase-1234-bandlimited-rare-events/FINAL-MEMO.md) |
+| BC1234C | Necessary size | PROVED | DERIVED | [Proof](../03-research/phase-1234-bandlimited-rare-events/FINAL-MEMO.md) |
+| CF1233A | Strict cone | PROVED | DERIVED | [Proof](../03-research/phase-1233-causal-pilot-frontier/FINAL-MEMO.md) |
+| CF1233B | Propagation allowance | PROVED | DERIVED | [Proof](../03-research/phase-1233-causal-pilot-frontier/FINAL-MEMO.md) |
+| CF1233C | Time-only ratio | NO-GO | KILLED | [Proof](../03-research/phase-1233-causal-pilot-frontier/FINAL-MEMO.md) |
+| CF1233D | Residual budget | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1233-causal-pilot-frontier/FINAL-MEMO.md) |
+| MP1232A | Majorana parity | PROVED | DERIVED | [Proof](../03-research/phase-1232-majorana-pilot-bound/FINAL-MEMO.md) |
+| MP1232B | Open transfer | PROVED | DERIVED | [Proof](../03-research/phase-1232-majorana-pilot-bound/FINAL-MEMO.md) |
+| MP1232C | Finite validation | PROVED | DERIVED | [Proof](../03-research/phase-1232-majorana-pilot-bound/FINAL-MEMO.md) |
+| MP1232D | Two-body transfer | NO-GO | KILLED | [Proof](../03-research/phase-1232-majorana-pilot-bound/FINAL-MEMO.md) |
+| MP1232E | Weak interaction | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1232-majorana-pilot-bound/FINAL-MEMO.md) |
+| OC1231A | Open parity identity | PROVED | DERIVED | [Proof](../03-research/phase-1231-open-router-calibration/FINAL-MEMO.md) |
+| OC1231B | Uniform bath transfer | PROVED | DERIVED | [Proof](../03-research/phase-1231-open-router-calibration/FINAL-MEMO.md) |
+| OC1231C | Open calibration budget | PROVED | DERIVED | [Proof](../03-research/phase-1231-open-router-calibration/FINAL-MEMO.md) |
+| OC1231D | Copied pilot failure | NO-GO | KILLED | [Proof](../03-research/phase-1231-open-router-calibration/FINAL-MEMO.md) |
+| CR1230A | Random cut certificate | PROVED | DERIVED | [Proof](../03-research/phase-1230-coherent-router-drift/FINAL-MEMO.md) |
+| CR1230B | Interleaved audit | PROVED | DERIVED | [Proof](../03-research/phase-1230-coherent-router-drift/FINAL-MEMO.md) |
+| CR1230C | Control scale | PROVED | DERIVED | [Proof](../03-research/phase-1230-coherent-router-drift/FINAL-MEMO.md) |
+| PR1229A | Finite private schedule | PROVED | DERIVED | [Proof](../03-research/phase-1229-paid-private-router/FINAL-MEMO.md) |
+| PR1229B | Whole-path calibration | PROVED | DERIVED | [Proof](../03-research/phase-1229-paid-private-router/FINAL-MEMO.md) |
+| PR1229C | Paid routing test | PROVED | DERIVED | [Proof](../03-research/phase-1229-paid-private-router/FINAL-MEMO.md) |
+| UM1228A | Operator routing | PROVED | DERIVED | [Proof](../03-research/phase-1228-untrusted-memory-readout/FINAL-MEMO.md) |
+| UM1228B | Subset harmonics | PROVED | DERIVED | [Proof](../03-research/phase-1228-untrusted-memory-readout/FINAL-MEMO.md) |
+| UM1228C | Memory stability | PROVED | DERIVED | [Proof](../03-research/phase-1228-untrusted-memory-readout/FINAL-MEMO.md) |
+| QL1227A | Three effects | PROVED | DERIVED | [Proof](../03-research/phase-1227-quantum-axis-leakage/FINAL-MEMO.md) |
+| QL1227B | Program frontiers | PROVED | DERIVED | [Proof](../03-research/phase-1227-quantum-axis-leakage/FINAL-MEMO.md) |
+| QL1227C | Nonorthogonal replica | PROVED | DERIVED | [Proof](../03-research/phase-1227-quantum-axis-leakage/FINAL-MEMO.md) |
+| QL1227D | Accessible program law | PROVED | DERIVED | [Proof](../03-research/phase-1227-quantum-axis-leakage/FINAL-MEMO.md) |
+| AP1226A | Conditional frontier | PROVED | DERIVED | [Proof](../03-research/phase-1226-axis-privacy-frontier/FINAL-MEMO.md) |
+| AP1226B | Axis leakage law | PROVED | DERIVED | [Proof](../03-research/phase-1226-axis-privacy-frontier/FINAL-MEMO.md) |
+| AP1226C | Public-axis separation | NO-GO | KILLED | [Proof](../03-research/phase-1226-axis-privacy-frontier/FINAL-MEMO.md) |
+| MW1225A | Least favorable control | PROVED | DERIVED | [Proof](../03-research/phase-1225-optimal-pentagon-witness/FINAL-MEMO.md) |
+| MW1225B | Minimax margin | PROVED | DERIVED | [Proof](../03-research/phase-1225-optimal-pentagon-witness/FINAL-MEMO.md) |
+| MW1225C | Complementary reports | PROVED | DERIVED | [Proof](../03-research/phase-1225-optimal-pentagon-witness/FINAL-MEMO.md) |
+| MW1225D | Affine inverse | PROVED | DERIVED | [Proof](../03-research/phase-1225-optimal-pentagon-witness/FINAL-MEMO.md) |
+| SD1224A | Clipped support | PROVED | DERIVED | [Proof](../03-research/phase-1224-sharp-distance-frontier/FINAL-MEMO.md) |
+| SD1224B | Exact frontier | PROVED | DERIVED | [Proof](../03-research/phase-1224-sharp-distance-frontier/FINAL-MEMO.md) |
+| SD1224C | Inverse certificate | PROVED | DERIVED | [Proof](../03-research/phase-1224-sharp-distance-frontier/FINAL-MEMO.md) |
+| LP1223A | Signal randomization | PROVED | DERIVED | [Proof](../03-research/phase-1223-late-probe-encoding/FINAL-MEMO.md) |
+| LP1223B | Local majorant | PROVED | DERIVED | [Proof](../03-research/phase-1223-late-probe-encoding/FINAL-MEMO.md) |
+| LP1223C | Distance certificate | PROVED | DERIVED | [Proof](../03-research/phase-1223-late-probe-encoding/FINAL-MEMO.md) |
+| LP1223D | Advance disclosure | NO-GO | KILLED | [Proof](../03-research/phase-1223-late-probe-encoding/FINAL-MEMO.md) |
+| OP1222A | Auxiliary average | PROVED | DERIVED | [Proof](../03-research/phase-1222-occupied-port-twirl/FINAL-MEMO.md) |
+| OP1222B | Local null | PROVED | DERIVED | [Proof](../03-research/phase-1222-occupied-port-twirl/FINAL-MEMO.md) |
+| OP1222C | Contamination tolerance | PROVED | DERIVED | [Proof](../03-research/phase-1222-occupied-port-twirl/FINAL-MEMO.md) |
+| FP1221A | Charge lift | PROVED | DERIVED | [Proof](../03-research/phase-1221-fluctuating-pentagon/FINAL-MEMO.md) |
+| FP1221B | Unmatched ceiling | PROVED | DERIVED | [Proof](../03-research/phase-1221-fluctuating-pentagon/FINAL-MEMO.md) |
+| FP1221C | Raw test | PROVED | DERIVED | [Proof](../03-research/phase-1221-fluctuating-pentagon/FINAL-MEMO.md) |
+| FP1221D | Conditional witness | NO-GO | KILLED | [Proof](../03-research/phase-1221-fluctuating-pentagon/FINAL-MEMO.md) |
+| PL1220A | Cyclic spectrum | PROVED | DERIVED | [Proof](../03-research/phase-1220-pentagon-loss-audit/FINAL-MEMO.md) |
+| PL1220B | Private validation | PROVED | DERIVED | [Proof](../03-research/phase-1220-pentagon-loss-audit/FINAL-MEMO.md) |
+| PL1220C | Informed deletion | NO-GO | KILLED | [Proof](../03-research/phase-1220-pentagon-loss-audit/FINAL-MEMO.md) |
+| PT1219A | Cyclic state | PROVED | DERIVED | [Proof](../03-research/phase-1219-pentagon-phase-transfer/FINAL-MEMO.md) |
+| PT1219B | Same-frame score | PROVED | DERIVED | [Proof](../03-research/phase-1219-pentagon-phase-transfer/FINAL-MEMO.md) |
+| PT1219C | Finite validation | PROVED | DERIVED | [Proof](../03-research/phase-1219-pentagon-phase-transfer/FINAL-MEMO.md) |
+| UP1218A | Uniform wedge test | PROVED | DERIVED | [Proof](../03-research/phase-1218-uniform-pair-frame/FINAL-MEMO.md) |
+| UP1218B | Simplex and dark extensions | PROVED | DERIVED | [Proof](../03-research/phase-1218-uniform-pair-frame/FINAL-MEMO.md) |
+| UP1218C | Uniform split tolerance | PROVED | DERIVED | [Proof](../03-research/phase-1218-uniform-pair-frame/FINAL-MEMO.md) |
+| SP1217A | Homogeneous certificate | PROVED | DERIVED | [Proof](../03-research/phase-1217-singular-port-certificate/FINAL-MEMO.md) |
+| SP1217B | Noncommuting splits | PROVED | DERIVED | [Proof](../03-research/phase-1217-singular-port-certificate/FINAL-MEMO.md) |
+| SP1217C | Nonzero sensitivity | PROVED | DERIVED | [Proof](../03-research/phase-1217-singular-port-certificate/FINAL-MEMO.md) |
+| BR1216A | Gram fluctuation | PROVED | DERIVED | [Proof](../03-research/phase-1216-balanced-row-obstruction/FINAL-MEMO.md) |
+| BR1216B | Overlap coverage | PROVED | DERIVED | [Proof](../03-research/phase-1216-balanced-row-obstruction/FINAL-MEMO.md) |
+| WS1215A | Weighted contraction | PROVED | DERIVED | [Proof](../03-research/phase-1215-weighted-shared-orbital/FINAL-MEMO.md) |
+| WS1215B | Distinct first directions | PROVED | DERIVED | [Proof](../03-research/phase-1215-weighted-shared-orbital/FINAL-MEMO.md) |
+| SM1214A | Relaxed equality | PROVED | DERIVED | [Proof](../03-research/phase-1214-shared-minor-bound/FINAL-MEMO.md) |
+| SM1214B | Shared singleton bound | PROVED | DERIVED | [Proof](../03-research/phase-1214-shared-minor-bound/FINAL-MEMO.md) |
+| SM1214C | Stability margin | PROVED | DERIVED | [Proof](../03-research/phase-1214-shared-minor-bound/FINAL-MEMO.md) |
+| SR1213A | Sector compression | PROVED | DERIVED | [Proof](../03-research/phase-1213-sector-rank-budget/FINAL-MEMO.md) |
+| SR1213B | Seven-port bound | PROVED | DERIVED | [Proof](../03-research/phase-1213-sector-rank-budget/FINAL-MEMO.md) |
+| SR1213C | Weak extension test | PROVED | DERIVED | [Proof](../03-research/phase-1213-sector-rank-budget/FINAL-MEMO.md) |
+| SR1213D | Rank-only exclusion | NO-GO | KILLED | [Proof](../03-research/phase-1213-sector-rank-budget/FINAL-MEMO.md) |
+| MR1212A | Unmatched threshold | NO-GO | KILLED | [Proof](../03-research/phase-1212-matched-slater-reduction/FINAL-MEMO.md) |
+| MR1212B | Matched hulls | PROVED | DERIVED | [Proof](../03-research/phase-1212-matched-slater-reduction/FINAL-MEMO.md) |
+| MR1212C | Shared decoder spectrum | PROVED | DERIVED | [Proof](../03-research/phase-1212-matched-slater-reduction/FINAL-MEMO.md) |
+| MR1212D | Unmatched simulation | PROVED | DERIVED | [Proof](../03-research/phase-1212-matched-slater-reduction/FINAL-MEMO.md) |
+| MS1211A | Sector equality | PROVED | DERIVED | [Proof](../03-research/phase-1211-minor-saturation-obstruction/FINAL-MEMO.md) |
+| MS1211B | Frame contradiction | PROVED | DERIVED | [Proof](../03-research/phase-1211-minor-saturation-obstruction/FINAL-MEMO.md) |
+| MS1211C | Uniform strict gap | PROVED | DERIVED | [Proof](../03-research/phase-1211-minor-saturation-obstruction/FINAL-MEMO.md) |
+| VF1210A | Compact frames | PROVED | DERIVED | [Proof](../03-research/phase-1210-vacuum-frame-reduction/FINAL-MEMO.md) |
+| VF1210B | Port error | PROVED | DERIVED | [Proof](../03-research/phase-1210-vacuum-frame-reduction/FINAL-MEMO.md) |
+| VF1210C | Sector separation | NO-GO | KILLED | [Proof](../03-research/phase-1210-vacuum-frame-reduction/FINAL-MEMO.md) |
+| BN1209A | Gaussian network ceiling | PROVED | DERIVED | [Proof](../03-research/phase-1209-blind-network-gap/FINAL-MEMO.md) |
+| BN1209B | Fourier separation | PROVED | DERIVED | [Proof](../03-research/phase-1209-blind-network-gap/FINAL-MEMO.md) |
+| BN1209C | Channel scaling | PROVED | DERIVED | [Proof](../03-research/phase-1209-blind-network-gap/FINAL-MEMO.md) |
+| OD1208A | Full decoder | PROVED | DERIVED | [Proof](../03-research/phase-1208-optimal-exchange-decoder/FINAL-MEMO.md) |
+| OD1208B | Optimal matched transfer | PROVED | DERIVED | [Proof](../03-research/phase-1208-optimal-exchange-decoder/FINAL-MEMO.md) |
+| OD1208C | Mean charge sufficiency | NO-GO | KILLED | [Proof](../03-research/phase-1208-optimal-exchange-decoder/FINAL-MEMO.md) |
+| OD1208D | Charge leakage | PROVED | DERIVED | [Proof](../03-research/phase-1208-optimal-exchange-decoder/FINAL-MEMO.md) |
+| EP1207A | Exchange score | PROVED | DERIVED | [Proof](../03-research/phase-1207-exchange-phase-transfer/FINAL-MEMO.md) |
+| EP1207B | Window transfer | PROVED | DERIVED | [Proof](../03-research/phase-1207-exchange-phase-transfer/FINAL-MEMO.md) |
+| EP1207C | Trusted audit | PROVED | DERIVED | [Proof](../03-research/phase-1207-exchange-phase-transfer/FINAL-MEMO.md) |
+| CB1206A | Minimum counts | PROVED | DERIVED | [Proof](../03-research/phase-1206-correlated-blind-threshold/FINAL-MEMO.md) |
+| CB1206B | Matched spectators | PROVED | DERIVED | [Proof](../03-research/phase-1206-correlated-blind-threshold/FINAL-MEMO.md) |
+| CB1206C | Shifted inverse | PROVED | DERIVED | [Proof](../03-research/phase-1206-correlated-blind-threshold/FINAL-MEMO.md) |
+| CB1206D | Interaction attribution | NO-GO | KILLED | [Proof](../03-research/phase-1206-correlated-blind-threshold/FINAL-MEMO.md) |
+| BT1205A | Blind counts | PROVED | DERIVED | [Proof](../03-research/phase-1205-blind-triple-tomography/FINAL-MEMO.md) |
+| BT1205B | Band lifting | PROVED | DERIVED | [Proof](../03-research/phase-1205-blind-triple-tomography/FINAL-MEMO.md) |
+| BT1205C | Singleton inversion | NO-GO | KILLED | [Proof](../03-research/phase-1205-blind-triple-tomography/FINAL-MEMO.md) |
+| BT1205D | Triples and calibration | PROVED | DERIVED | [Proof](../03-research/phase-1205-blind-triple-tomography/FINAL-MEMO.md) |
+| YI1204A | Deterministic support | PROVED | DERIVED | [Proof](../03-research/phase-1204-yield-information-frontier/FINAL-MEMO.md) |
+| YI1204B | Prediction frontier | PROVED | DERIVED | [Proof](../03-research/phase-1204-yield-information-frontier/FINAL-MEMO.md) |
+| YI1204C | Phase imbalance | PROVED | DERIVED | [Proof](../03-research/phase-1204-yield-information-frontier/FINAL-MEMO.md) |
+| AR1203A | Aperture order | PROVED | DERIVED | [Proof](../03-research/phase-1203-aperture-reference/FINAL-MEMO.md) |
+| AR1203B | Contrast cost | PROVED | DERIVED | [Proof](../03-research/phase-1203-aperture-reference/FINAL-MEMO.md) |
+| AR1203C | Continuous prediction | PROVED | DERIVED | [Proof](../03-research/phase-1203-aperture-reference/FINAL-MEMO.md) |
+| CP1202A | Nested preparation | PROVED | DERIVED | [Proof](../03-research/phase-1202-commutant-preparation/FINAL-MEMO.md) |
+| CP1202B | Restriction control | PROVED | DERIVED | [Proof](../03-research/phase-1202-commutant-preparation/FINAL-MEMO.md) |
+| CP1202C | Cancellation | PROVED | DERIVED | [Proof](../03-research/phase-1202-commutant-preparation/FINAL-MEMO.md) |
+| AIC1201A | Divergence bound | PROVED | DERIVED | [Proof](../03-research/phase-1201-adaptive-information-ceiling/FINAL-MEMO.md) |
+| AIC1201B | Random information penalty | PROVED | DERIVED | [Proof](../03-research/phase-1201-adaptive-information-ceiling/FINAL-MEMO.md) |
+| AIC1201C | Strict relaxation gap | PROVED | DERIVED | [Proof](../03-research/phase-1201-adaptive-information-ceiling/FINAL-MEMO.md) |
+| AIC1201D | Savings ceiling | PROVED | DERIVED | [Proof](../03-research/phase-1201-adaptive-information-ceiling/FINAL-MEMO.md) |
+| ACS1200A | Fixed-information frontier | PROVED | DERIVED | [Proof](../03-research/phase-1200-adaptive-calibration-separation/FINAL-MEMO.md) |
+| ACS1200B | Strict adaptive separation | PROVED | DERIVED | [Proof](../03-research/phase-1200-adaptive-calibration-separation/FINAL-MEMO.md) |
+| ACS1200C | Stopping witness | PROVED | DERIVED | [Proof](../03-research/phase-1200-adaptive-calibration-separation/FINAL-MEMO.md) |
+| NRC1199A | Pooled transfer | PROVED | DERIVED | [Proof](../03-research/phase-1199-nonlinear-reference-correction/FINAL-MEMO.md) |
+| NRC1199B | Strict improvement | PROVED | DERIVED | [Proof](../03-research/phase-1199-nonlinear-reference-correction/FINAL-MEMO.md) |
+| NRC1199C | Fixed-information optimum | PROVED | DERIVED | [Proof](../03-research/phase-1199-nonlinear-reference-correction/FINAL-MEMO.md) |
+| CPT1198A | Threshold | PROVED | DERIVED | [Proof](../03-research/phase-1198-critical-pilot-threshold/FINAL-MEMO.md) |
+| CPT1198B | Binary residual | PROVED | DERIVED | [Proof](../03-research/phase-1198-critical-pilot-threshold/FINAL-MEMO.md) |
+| CPT1198C | Calibrated correction | PROVED | DERIVED | [Proof](../03-research/phase-1198-critical-pilot-threshold/FINAL-MEMO.md) |
+| CPT1198D | Strict onset | PROVED | DERIVED | [Proof](../03-research/phase-1198-critical-pilot-threshold/FINAL-MEMO.md) |
+| CHL1197A | Gain hull classification | PROVED | DERIVED | [Proof](../03-research/phase-1197-contrast-hull-law/FINAL-MEMO.md) |
+| CHL1197B | Known modulus | PROVED | DERIVED | [Proof](../03-research/phase-1197-contrast-hull-law/FINAL-MEMO.md) |
+| CHL1197C | Shrinking contrast range | PROVED | DERIVED | [Proof](../03-research/phase-1197-contrast-hull-law/FINAL-MEMO.md) |
+| CAO1196A | Sharp fixed arc law | PROVED | DERIVED | [Proof](../03-research/phase-1196-causal-arc-optimum/FINAL-MEMO.md) |
+| CAO1196B | Causal attainment | PROVED | DERIVED | [Proof](../03-research/phase-1196-causal-arc-optimum/FINAL-MEMO.md) |
+| CAO1196C | Prefix comparison | PROVED | DERIVED | [Proof](../03-research/phase-1196-causal-arc-optimum/FINAL-MEMO.md) |
+| PRN1195A | Reset law | PROVED | DERIVED | [Proof](../03-research/phase-1195-paired-reference-normalization/FINAL-MEMO.md) |
+| PRN1195B | Pair cancellation | PROVED | DERIVED | [Proof](../03-research/phase-1195-paired-reference-normalization/FINAL-MEMO.md) |
+| PRN1195C | Uniform variance | PROVED | DERIVED | [Proof](../03-research/phase-1195-paired-reference-normalization/FINAL-MEMO.md) |
+| PRN1195D | Fixed arc penalty | PROVED | DERIVED | [Proof](../03-research/phase-1195-paired-reference-normalization/FINAL-MEMO.md) |
+| ARL1194A | Finite equal pilots | PROVED | DERIVED | [Proof](../03-research/phase-1194-adaptive-reference-law/FINAL-MEMO.md) |
+| ARL1194B | Adaptive phase cost | PROVED | DERIVED | [Proof](../03-research/phase-1194-adaptive-reference-law/FINAL-MEMO.md) |
+| ARL1194C | Equal adaptive comparison | PROVED | DERIVED | [Proof](../03-research/phase-1194-adaptive-reference-law/FINAL-MEMO.md) |
+| EPR1193A | Prefix trace | PROVED | DERIVED | [Proof](../03-research/phase-1193-early-prefix-reversal/FINAL-MEMO.md) |
+| EPR1193B | Conditional hint risk | PROVED | DERIVED | [Proof](../03-research/phase-1193-early-prefix-reversal/FINAL-MEMO.md) |
+| EPR1193C | Oracle reversal | PROVED | DERIVED | [Proof](../03-research/phase-1193-early-prefix-reversal/FINAL-MEMO.md) |
+| LBB1192A | Deadline trace laws | PROVED | DERIVED | [Proof](../03-research/phase-1192-late-basis-bandwidth/FINAL-MEMO.md) |
+| LBB1192B | Noisy communication budget | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1192-late-basis-bandwidth/FINAL-MEMO.md) |
+| FSM1191A | Full source lower bound | PROVED | DERIVED | [Proof](../03-research/phase-1191-full-source-memory-gap/FINAL-MEMO.md) |
+| FSM1191B | Concentration and scaling | PROVED | DERIVED | [Proof](../03-research/phase-1191-full-source-memory-gap/FINAL-MEMO.md) |
+| FSM1191C | Calibrated comparison | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1191-full-source-memory-gap/FINAL-MEMO.md) |
+| FSM1191D | Limited memory stress test | PROVED | DERIVED | [Proof](../03-research/phase-1191-full-source-memory-gap/FINAL-MEMO.md) |
+| CCT1190A | Accepted channel | PROVED | DERIVED | [Proof](../03-research/phase-1190-capture-channel-twirl/FINAL-MEMO.md) |
+| CCT1190B | Pulse stability | PROVED | DERIVED | [Proof](../03-research/phase-1190-capture-channel-twirl/FINAL-MEMO.md) |
+| CCT1190C | Thermal risk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1190-capture-channel-twirl/FINAL-MEMO.md) |
+| CCT1190D | Shared register | PROVED | DERIVED | [Proof](../03-research/phase-1190-capture-channel-twirl/FINAL-MEMO.md) |
+| RBC1189A | Accepted channel | PROVED | DERIVED | [Proof](../03-research/phase-1189-randomized-bank-controls/FINAL-MEMO.md) |
+| RBC1189B | Quadratic tolerance | PROVED | DERIVED | [Proof](../03-research/phase-1189-randomized-bank-controls/FINAL-MEMO.md) |
+| RBC1189C | Timed mixing risk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1189-randomized-bank-controls/FINAL-MEMO.md) |
+| RBC1189D | Frame bias | NO-GO | DERIVED | [Proof](../03-research/phase-1189-randomized-bank-controls/FINAL-MEMO.md) |
+| SCB1188A | Six-row capture | PROVED | DERIVED | [Proof](../03-research/phase-1188-six-mode-control-budget/FINAL-MEMO.md) |
+| SCB1188B | Thermal cost | PROVED | DERIVED | [Proof](../03-research/phase-1188-six-mode-control-budget/FINAL-MEMO.md) |
+| SCB1188C | Timed risk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1188-six-mode-control-budget/FINAL-MEMO.md) |
+| IPR1187A | Finite calibrated separation | PROVED | DERIVED | [Proof](../03-research/phase-1187-interleaved-phase-reference/FINAL-MEMO.md) |
+| IPR1187B | Interleaved estimator | PROVED | DERIVED | [Proof](../03-research/phase-1187-interleaved-phase-reference/FINAL-MEMO.md) |
+| IPR1187C | Independent scrambling | NO-GO | DERIVED | [Proof](../03-research/phase-1187-interleaved-phase-reference/FINAL-MEMO.md) |
+| AIL1186A | Advance information frontier | PROVED | DERIVED | [Proof](../03-research/phase-1186-advance-information-law/FINAL-MEMO.md) |
+| AIL1186B | Posterior geometry | PROVED | DERIVED | [Proof](../03-research/phase-1186-advance-information-law/FINAL-MEMO.md) |
+| AIL1186C | Optimal disk limit | PROVED | DERIVED | [Proof](../03-research/phase-1186-advance-information-law/FINAL-MEMO.md) |
+| AIL1186D | Quarter bit risk | PROVED | DERIVED | [Proof](../03-research/phase-1186-advance-information-law/FINAL-MEMO.md) |
+| LWR1185A | Dyadic memory law | PROVED | DERIVED | [Proof](../03-research/phase-1185-late-weyl-record/FINAL-MEMO.md) |
+| LWR1185B | Late-label continuum risk | PROVED | DERIVED | [Proof](../03-research/phase-1185-late-weyl-record/FINAL-MEMO.md) |
+| BCD1184A | Active rank | PROVED | DERIVED | [Proof](../03-research/phase-1184-block-collision-deficit/FINAL-MEMO.md) |
+| BCD1184B | Collision bound | PROVED | DERIVED | [Proof](../03-research/phase-1184-block-collision-deficit/FINAL-MEMO.md) |
+| BCD1184C | Partition stability | PROVED | DERIVED | [Proof](../03-research/phase-1184-block-collision-deficit/FINAL-MEMO.md) |
+| HEB1183A | Particle and hole deficit | PROVED | DERIVED | [Proof](../03-research/phase-1183-hole-exposure-bound/FINAL-MEMO.md) |
+| HEB1183B | Risk under bounded mixing | PROVED | DERIVED | [Proof](../03-research/phase-1183-hole-exposure-bound/FINAL-MEMO.md) |
+| HEB1183C | Unbounded exposure | NO-GO | DERIVED | [Proof](../03-research/phase-1183-hole-exposure-bound/FINAL-MEMO.md) |
+| BAR1182A | Lossy disk separation | PROVED | DERIVED | [Proof](../03-research/phase-1182-balanced-aperture-risk/FINAL-MEMO.md) |
+| BAR1182B | Balanced converse | PROVED | DERIVED | [Proof](../03-research/phase-1182-balanced-aperture-risk/FINAL-MEMO.md) |
+| BAR1182C | Aperture transfer | PROVED | DERIVED | [Proof](../03-research/phase-1182-balanced-aperture-risk/FINAL-MEMO.md) |
+| FAR1181A | Exchange variance | PROVED | DERIVED | [Proof](../03-research/phase-1181-fixed-array-risk/FINAL-MEMO.md) |
+| FAR1181B | Central deficit retention | PROVED | DERIVED | [Proof](../03-research/phase-1181-fixed-array-risk/FINAL-MEMO.md) |
+| FAR1181C | Finite risk separation | PROVED | DERIVED | [Proof](../03-research/phase-1181-fixed-array-risk/FINAL-MEMO.md) |
+| RDB1180A | Radial barrier through 210 | NO-GO | DERIVED | [Proof](../03-research/phase-1180-radial-dual-barrier/FINAL-MEMO.md) |
+| RDB1180B | Positive cost above 259.21 | PROVED | DERIVED | [Proof](../03-research/phase-1180-radial-dual-barrier/FINAL-MEMO.md) |
+| CAN1179A | Finite scaled gap | PROVED | DERIVED | [Proof](../03-research/phase-1179-critical-annulus/FINAL-MEMO.md) |
+| CAN1179B | Radial dual | PROVED | DERIVED | [Proof](../03-research/phase-1179-critical-annulus/FINAL-MEMO.md) |
+| CAN1179C | Annular certificate | PROVED | DERIVED | [Proof](../03-research/phase-1179-critical-annulus/FINAL-MEMO.md) |
+| ROC1178A | Doubled width | PROVED | DERIVED | [Proof](../03-research/phase-1178-recycled-orientation/FINAL-MEMO.md) |
+| ROC1178B | Two batches | PROVED | DERIVED | [Proof](../03-research/phase-1178-recycled-orientation/FINAL-MEMO.md) |
+| ROC1178C | Signed reuse | PROVED | DERIVED | [Proof](../03-research/phase-1178-recycled-orientation/FINAL-MEMO.md) |
+| ROC1178D | Radial cancellation | PROVED | DERIVED | [Proof](../03-research/phase-1178-recycled-orientation/FINAL-MEMO.md) |
+| SWL1177A | Wide joint law | PROVED | DERIVED | [Proof](../03-research/phase-1177-simultaneous-wide-limit/FINAL-MEMO.md) |
+| SWL1177B | Moving prior | PROVED | DERIVED | [Proof](../03-research/phase-1177-simultaneous-wide-limit/FINAL-MEMO.md) |
+| SWL1177C | Direct instrument | PROVED | DERIVED | [Proof](../03-research/phase-1177-simultaneous-wide-limit/FINAL-MEMO.md) |
+| SWL1177D | Uniform risk | PROVED | DERIVED | [Proof](../03-research/phase-1177-simultaneous-wide-limit/FINAL-MEMO.md) |
+| JOR1176A | Joint limit | PROVED | DERIVED | [Proof](../03-research/phase-1176-joint-oracle-risk/FINAL-MEMO.md) |
+| JOR1176B | Attenuation cost | PROVED | DERIVED | [Proof](../03-research/phase-1176-joint-oracle-risk/FINAL-MEMO.md) |
+| JOR1176C | Oracle sandwich | PROVED | DERIVED | [Proof](../03-research/phase-1176-joint-oracle-risk/FINAL-MEMO.md) |
+| JOR1176D | Finite comparison | NUMERICAL | DERIVED | [Proof](../03-research/phase-1176-joint-oracle-risk/FINAL-MEMO.md) |
+| FSC1175A | Joint limit | PROVED | DERIVED | [Proof](../03-research/phase-1175-finite-shot-curvature/FINAL-MEMO.md) |
+| FSC1175B | Count shrinkage | PROVED | DERIVED | [Proof](../03-research/phase-1175-finite-shot-curvature/FINAL-MEMO.md) |
+| FSC1175C | Curvature | PROVED | DERIVED | [Proof](../03-research/phase-1175-finite-shot-curvature/FINAL-MEMO.md) |
+| FSC1175D | Integrated bound | PROVED | DERIVED | [Proof](../03-research/phase-1175-finite-shot-curvature/FINAL-MEMO.md) |
+| FSC1175E | Finite enclosure | NUMERICAL | DERIVED | [Proof](../03-research/phase-1175-finite-shot-curvature/FINAL-MEMO.md) |
+| SVC1174A | Sharp relative coefficient | PROVED | DERIVED | [Proof](../03-research/phase-1174-sharp-visibility-coefficient/FINAL-MEMO.md) |
+| SVC1174B | Tilted frame | PROVED | DERIVED | [Proof](../03-research/phase-1174-sharp-visibility-coefficient/FINAL-MEMO.md) |
+| SVC1174C | Radial cancellation | PROVED | DERIVED | [Proof](../03-research/phase-1174-sharp-visibility-coefficient/FINAL-MEMO.md) |
+| SVC1174D | Uniform match | PROVED | DERIVED | [Proof](../03-research/phase-1174-sharp-visibility-coefficient/FINAL-MEMO.md) |
+| UVR1173A | Linear order | PROVED | DERIVED | [Proof](../03-research/phase-1173-unit-visibility-rate/FINAL-MEMO.md) |
+| UVR1173B | Singular rows | PROVED | DERIVED | [Proof](../03-research/phase-1173-unit-visibility-rate/FINAL-MEMO.md) |
+| UVR1173C | Complex tangent | PROVED | DERIVED | [Proof](../03-research/phase-1173-unit-visibility-rate/FINAL-MEMO.md) |
+| UVR1173D | Lower coefficient | PROVED | DERIVED | [Proof](../03-research/phase-1173-unit-visibility-rate/FINAL-MEMO.md) |
+| BPC1172A | Balanced certificate | PROVED | DERIVED | [Proof](../03-research/phase-1172-balanced-pilot-certificate/FINAL-MEMO.md) |
+| BPC1172B | Strict comparison | PROVED | DERIVED | [Proof](../03-research/phase-1172-balanced-pilot-certificate/FINAL-MEMO.md) |
+| BPC1172C | Outward bounds | NUMERICAL | DERIVED | [Proof](../03-research/phase-1172-balanced-pilot-certificate/FINAL-MEMO.md) |
+| DDC1171A | Design constant | PROVED | DERIVED | [Proof](../03-research/phase-1171-disk-design-constant/FINAL-MEMO.md) |
+| DDC1171B | Orbit reduction | PROVED | DERIVED | [Proof](../03-research/phase-1171-disk-design-constant/FINAL-MEMO.md) |
+| DDC1171C | Adaptive converse | PROVED | DERIVED | [Proof](../03-research/phase-1171-disk-design-constant/FINAL-MEMO.md) |
+| DDC1171D | Boundary attainment | PROVED | DERIVED | [Proof](../03-research/phase-1171-disk-design-constant/FINAL-MEMO.md) |
+| MNG1170A | General threshold | PROVED | DERIVED | [Proof](../03-research/phase-1170-mixed-row-nuisance-gap/FINAL-MEMO.md) |
+| MNG1170B | Directional experiment | PROVED | DERIVED | [Proof](../03-research/phase-1170-mixed-row-nuisance-gap/FINAL-MEMO.md) |
+| MNG1170C | Nuisance stability | PROVED | DERIVED | [Proof](../03-research/phase-1170-mixed-row-nuisance-gap/FINAL-MEMO.md) |
+| MNG1170D | Strict gap | PROVED | DERIVED | [Proof](../03-research/phase-1170-mixed-row-nuisance-gap/FINAL-MEMO.md) |
+| RNL1169A | Radial law | PROVED | DERIVED | [Proof](../03-research/phase-1169-radial-nuisance-law/FINAL-MEMO.md) |
+| RNL1169B | Moving nuisance | PROVED | DERIVED | [Proof](../03-research/phase-1169-radial-nuisance-law/FINAL-MEMO.md) |
+| RNL1169C | Directional fit | PROVED | DERIVED | [Proof](../03-research/phase-1169-radial-nuisance-law/FINAL-MEMO.md) |
+| RNL1169D | Narrow interval | PROVED | DERIVED | [Proof](../03-research/phase-1169-radial-nuisance-law/FINAL-MEMO.md) |
+| IVP1168A | Internal pilot | PROVED | DERIVED | [Proof](../03-research/phase-1168-internal-visibility-pilot/FINAL-MEMO.md) |
+| IVP1168B | Visibility regret | PROVED | DERIVED | [Proof](../03-research/phase-1168-internal-visibility-pilot/FINAL-MEMO.md) |
+| IVP1168C | Local adaptation | PROVED | DERIVED | [Proof](../03-research/phase-1168-internal-visibility-pilot/FINAL-MEMO.md) |
+| FD1167A | Second eigenvalue penalty | PROVED | DERIVED | [Proof](../03-research/phase-1167-full-dephasing-law/FINAL-MEMO.md) |
+| FD1167B | Uniform tangent | PROVED | DERIVED | [Proof](../03-research/phase-1167-full-dephasing-law/FINAL-MEMO.md) |
+| FD1167C | Full visibility curve | PROVED | DERIVED | [Proof](../03-research/phase-1167-full-dephasing-law/FINAL-MEMO.md) |
+| DOA1166A | Three orbits | PROVED | DERIVED | [Proof](../03-research/phase-1166-dephased-optimal-allocation/FINAL-MEMO.md) |
+| DOA1166B | High visibility converse | PROVED | DERIVED | [Proof](../03-research/phase-1166-dephased-optimal-allocation/FINAL-MEMO.md) |
+| DOA1166C | Head allocation | PROVED | DERIVED | [Proof](../03-research/phase-1166-dephased-optimal-allocation/FINAL-MEMO.md) |
+| SVL1165A | Variance price | PROVED | DERIVED | [Proof](../03-research/phase-1165-slater-variance-latency/FINAL-MEMO.md) |
+| SVL1165B | Memory trace | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1165-slater-variance-latency/FINAL-MEMO.md) |
+| SVL1165C | Delay windows | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1165-slater-variance-latency/FINAL-MEMO.md) |
+| FAF1164A | Register mismatch | PROVED | DERIVED | [Proof](../03-research/phase-1164-fixed-array-fisher-gap/FINAL-MEMO.md) |
+| FAF1164B | Fixed trace deficit | PROVED | DERIVED | [Proof](../03-research/phase-1164-fixed-array-fisher-gap/FINAL-MEMO.md) |
+| FAF1164C | Six-mode separation | PROVED | DERIVED | [Proof](../03-research/phase-1164-fixed-array-fisher-gap/FINAL-MEMO.md) |
+| MBL1163A | Alphabet law | PROVED | DERIVED | [Proof](../03-research/phase-1163-message-basis-law/FINAL-MEMO.md) |
+| MBL1163B | Threshold geometry | PROVED | DERIVED | [Proof](../03-research/phase-1163-message-basis-law/FINAL-MEMO.md) |
+| MBL1163C | Sharp risk | PROVED | DERIVED | [Proof](../03-research/phase-1163-message-basis-law/FINAL-MEMO.md) |
+| MBL1163D | Six modes | PROVED | DERIVED | [Proof](../03-research/phase-1163-message-basis-law/FINAL-MEMO.md) |
+| ODO1162A | Logical trace | PROVED | DERIVED | [Proof](../03-research/phase-1162-one-way-disk-optimum/FINAL-MEMO.md) |
+| ODO1162B | Passive saturation | PROVED | DERIVED | [Proof](../03-research/phase-1162-one-way-disk-optimum/FINAL-MEMO.md) |
+| ODO1162C | Minimax constant | PROVED | DERIVED | [Proof](../03-research/phase-1162-one-way-disk-optimum/FINAL-MEMO.md) |
+| ODO1162D | Six-mode tolerance | PROVED | DERIVED | [Proof](../03-research/phase-1162-one-way-disk-optimum/FINAL-MEMO.md) |
+| CPD1161A | Crossed array | PROVED | DERIVED | [Proof](../03-research/phase-1161-crossed-passive-disk/FINAL-MEMO.md) |
+| CPD1161B | Disk risk | PROVED | DERIVED | [Proof](../03-research/phase-1161-crossed-passive-disk/FINAL-MEMO.md) |
+| CPD1161C | Local comparison | PROVED | DERIVED | [Proof](../03-research/phase-1161-crossed-passive-disk/FINAL-MEMO.md) |
+| TDS1160A | Hidden disk | PROVED | DERIVED | [Proof](../03-research/phase-1160-traceless-disk-source/FINAL-MEMO.md) |
+| TDS1160B | Plane converse | PROVED | DERIVED | [Proof](../03-research/phase-1160-traceless-disk-source/FINAL-MEMO.md) |
+| TDS1160C | Counted exchange | PROVED | DERIVED | [Proof](../03-research/phase-1160-traceless-disk-source/FINAL-MEMO.md) |
+| TDS1160D | Aperture transfer | PROVED | DERIVED | [Proof](../03-research/phase-1160-traceless-disk-source/FINAL-MEMO.md) |
+| DSC1159A | Circle risk | PROVED | DERIVED | [Proof](../03-research/phase-1159-disk-shot-ceiling/FINAL-MEMO.md) |
+| DSC1159B | Collected cost | PROVED | DERIVED | [Proof](../03-research/phase-1159-disk-shot-ceiling/FINAL-MEMO.md) |
+| DSC1159C | Shot verdict | PROVED | DERIVED | [Proof](../03-research/phase-1159-disk-shot-ceiling/FINAL-MEMO.md) |
+| BCC1158A | Randomized reduction | PROVED | DERIVED | [Proof](../03-research/phase-1158-blind-count-correction/FINAL-MEMO.md) |
+| BCC1158B | Blank weights | PROVED | DERIVED | [Proof](../03-research/phase-1158-blind-count-correction/FINAL-MEMO.md) |
+| BCC1158C | Joint correction | PROVED | DERIVED | [Proof](../03-research/phase-1158-blind-count-correction/FINAL-MEMO.md) |
+| BCC1158D | Uniform cost | PROVED | DERIVED | [Proof](../03-research/phase-1158-blind-count-correction/FINAL-MEMO.md) |
+| FAC1157A | Scalar aperture | PROVED | DERIVED | [Proof](../03-research/phase-1157-fixed-aperture-calibration/FINAL-MEMO.md) |
+| FAC1157B | Branch correction | PROVED | DERIVED | [Proof](../03-research/phase-1157-fixed-aperture-calibration/FINAL-MEMO.md) |
+| FAC1157C | Counted sea checks | PROVED | DERIVED | [Proof](../03-research/phase-1157-fixed-aperture-calibration/FINAL-MEMO.md) |
+| PBC1156A | Branch identity | PROVED | DERIVED | [Proof](../03-research/phase-1156-passive-branch-calibration/FINAL-MEMO.md) |
+| PBC1156B | Aperture risk | PROVED | DERIVED | [Proof](../03-research/phase-1156-passive-branch-calibration/FINAL-MEMO.md) |
+| PBC1156C | Upstream gauge | NO-GO | DERIVED | [Proof](../03-research/phase-1156-passive-branch-calibration/FINAL-MEMO.md) |
+| IRC1155A | Population pilots | PROVED | DERIVED | [Proof](../03-research/phase-1155-internal-reference-cost/FINAL-MEMO.md) |
+| IRC1155B | Product price | PROVED | DERIVED | [Proof](../03-research/phase-1155-internal-reference-cost/FINAL-MEMO.md) |
+| IRC1155C | Counted risk | PROVED | DERIVED | [Proof](../03-research/phase-1155-internal-reference-cost/FINAL-MEMO.md) |
+| RDR1154A | Relative coordinates | PROVED | DERIVED | [Proof](../03-research/phase-1154-relative-disk-reference/FINAL-MEMO.md) |
+| RDR1154B | Relative risk | PROVED | DERIVED | [Proof](../03-research/phase-1154-relative-disk-reference/FINAL-MEMO.md) |
+| RDR1154C | Absolute pilot floor | NO-GO | DERIVED | [Proof](../03-research/phase-1154-relative-disk-reference/FINAL-MEMO.md) |
+| CDA1153A | Blind rail | NO-GO | DERIVED | [Proof](../03-research/phase-1153-calibrated-disk-aperture/FINAL-MEMO.md) |
+| CDA1153B | Two-axis response | PROVED | DERIVED | [Proof](../03-research/phase-1153-calibrated-disk-aperture/FINAL-MEMO.md) |
+| CDA1153C | Counted pilots | PROVED | DERIVED | [Proof](../03-research/phase-1153-calibrated-disk-aperture/FINAL-MEMO.md) |
+| CCB1152A | Labelled overlap | PROVED | DERIVED | [Proof](../03-research/phase-1152-continuous-coherence-budget/FINAL-MEMO.md) |
+| CCB1152B | Fixed-budget obstruction | NO-GO | DERIVED | [Proof](../03-research/phase-1152-continuous-coherence-budget/FINAL-MEMO.md) |
+| CCB1152C | Disk risk | PROVED | DERIVED | [Proof](../03-research/phase-1152-continuous-coherence-budget/FINAL-MEMO.md) |
+| DPP1151A | Diffuse scope | PROVED | DERIVED | [Proof](../03-research/phase-1151-diffuse-pair-price/FINAL-MEMO.md) |
+| DPP1151B | Retained pair noise | PROVED | DERIVED | [Proof](../03-research/phase-1151-diffuse-pair-price/FINAL-MEMO.md) |
+| DPP1151C | Attainable price | PROVED | DERIVED | [Proof](../03-research/phase-1151-diffuse-pair-price/FINAL-MEMO.md) |
+| DPP1151D | Fully coupled stress | PROVED | DERIVED | [Proof](../03-research/phase-1151-diffuse-pair-price/FINAL-MEMO.md) |
+| DIR1150A | Quadratic scope | PROVED | DERIVED | [Proof](../03-research/phase-1150-dyadic-incident-regret/FINAL-MEMO.md) |
+| DIR1150B | Local replacement | PROVED | DERIVED | [Proof](../03-research/phase-1150-dyadic-incident-regret/FINAL-MEMO.md) |
+| DIR1150C | Dyadic summation | PROVED | DERIVED | [Proof](../03-research/phase-1150-dyadic-incident-regret/FINAL-MEMO.md) |
+| DIR1150D | Sharp attainment | PROVED | DERIVED | [Proof](../03-research/phase-1150-dyadic-incident-regret/FINAL-MEMO.md) |
+| DIR1150E | Strict regime | PROVED | DERIVED | [Proof](../03-research/phase-1150-dyadic-incident-regret/FINAL-MEMO.md) |
+| QCA1149A | Dimension-free budget | PROVED | DERIVED | [Proof](../03-research/phase-1149-quiet-column-absorption/FINAL-MEMO.md) |
+| QCA1149B | Noisy block links | PROVED | DERIVED | [Proof](../03-research/phase-1149-quiet-column-absorption/FINAL-MEMO.md) |
+| QCA1149C | Local regret absorption | PROVED | DERIVED | [Proof](../03-research/phase-1149-quiet-column-absorption/FINAL-MEMO.md) |
+| QCA1149D | Restricted completion | PROVED | DERIVED | [Proof](../03-research/phase-1149-quiet-column-absorption/FINAL-MEMO.md) |
+| QCA1149E | Strict regime | PROVED | DERIVED | [Proof](../03-research/phase-1149-quiet-column-absorption/FINAL-MEMO.md) |
+| ISC1148A | Coupled scope | PROVED | DERIVED | [Proof](../03-research/phase-1148-incident-score-cancellation/FINAL-MEMO.md) |
+| ISC1148B | First variations | PROVED | DERIVED | [Proof](../03-research/phase-1148-incident-score-cancellation/FINAL-MEMO.md) |
+| ISC1148C | Incident estimates | PROVED | DERIVED | [Proof](../03-research/phase-1148-incident-score-cancellation/FINAL-MEMO.md) |
+| ISC1148D | Coupled completion | PROVED | DERIVED | [Proof](../03-research/phase-1148-incident-score-cancellation/FINAL-MEMO.md) |
+| REU1147A | Exchange invariance scope | PROVED | DERIVED | [Proof](../03-research/phase-1147-register-exchange-universality/FINAL-MEMO.md) |
+| REU1147B | Exterior price | PROVED | DERIVED | [Proof](../03-research/phase-1147-register-exchange-universality/FINAL-MEMO.md) |
+| REU1147C | Uniform rank stability | PROVED | DERIVED | [Proof](../03-research/phase-1147-register-exchange-universality/FINAL-MEMO.md) |
+| REU1147D | Frontier sandwich | PROVED | DERIVED | [Proof](../03-research/phase-1147-register-exchange-universality/FINAL-MEMO.md) |
+| FDF1146A | Fourth character response | PROVED | DERIVED | [Proof](../03-research/phase-1146-fourth-direction-frontier/FINAL-MEMO.md) |
+| FDF1146B | Sharp matrix frontier | PROVED | DERIVED | [Proof](../03-research/phase-1146-fourth-direction-frontier/FINAL-MEMO.md) |
+| FDF1146C | Clean fraction and transition | PROVED | DERIVED | [Proof](../03-research/phase-1146-fourth-direction-frontier/FINAL-MEMO.md) |
+| USO1145A | Projection obstruction | PROVED | DERIVED | [Proof](../03-research/phase-1145-uniform-split-obstruction/FINAL-MEMO.md) |
+| USO1145B | Split equivalence | PROVED | DERIVED | [Proof](../03-research/phase-1145-uniform-split-obstruction/FINAL-MEMO.md) |
+| USO1145C | Uniform rescue for extensive splitting | NO-GO | KILLED | [Proof](../03-research/phase-1145-uniform-split-obstruction/FINAL-MEMO.md) |
+| USO1145D | One-counter diagnostic | PROVED | DERIVED | [Proof](../03-research/phase-1145-uniform-split-obstruction/FINAL-MEMO.md) |
+| QCT1144A | Quantile criterion | PROVED | DERIVED | [Proof](../03-research/phase-1144-quantile-contact-transport/FINAL-MEMO.md) |
+| QCT1144B | Register projection | PROVED | DERIVED | [Proof](../03-research/phase-1144-quantile-contact-transport/FINAL-MEMO.md) |
+| QCT1144C | Projected transport | PROVED | DERIVED | [Proof](../03-research/phase-1144-quantile-contact-transport/FINAL-MEMO.md) |
+| QCT1144D | Relative pair stress | PROVED | DERIVED | [Proof](../03-research/phase-1144-quantile-contact-transport/FINAL-MEMO.md) |
+| UCS1143A | Approximate separation | PROVED | DERIVED | [Proof](../03-research/phase-1143-unstable-cyclic-split/FINAL-MEMO.md) |
+| UCS1143B | Deficit transfer | PROVED | DERIVED | [Proof](../03-research/phase-1143-unstable-cyclic-split/FINAL-MEMO.md) |
+| UCS1143C | Register sector cost | PROVED | DERIVED | [Proof](../03-research/phase-1143-unstable-cyclic-split/FINAL-MEMO.md) |
+| UCS1143D | Higher-order transport | PROVED | DERIVED | [Proof](../03-research/phase-1143-unstable-cyclic-split/FINAL-MEMO.md) |
+| UCS1143E | Flat shared stress | PROVED | DERIVED | [Proof](../03-research/phase-1143-unstable-cyclic-split/FINAL-MEMO.md) |
+| ECE1142A | Conditional experiment | PROVED | DERIVED | [Proof](../03-research/phase-1142-extensive-conditional-exchange/FINAL-MEMO.md) |
+| ECE1142B | Uniform posterior contacts | PROVED | DERIVED | [Proof](../03-research/phase-1142-extensive-conditional-exchange/FINAL-MEMO.md) |
+| ECE1142C | Two-particle filter | PROVED | DERIVED | [Proof](../03-research/phase-1142-extensive-conditional-exchange/FINAL-MEMO.md) |
+| ECE1142D | Coherent assembly | PROVED | DERIVED | [Proof](../03-research/phase-1142-extensive-conditional-exchange/FINAL-MEMO.md) |
+| ECE1142E | Extensive stress | PROVED | DERIVED | [Proof](../03-research/phase-1142-extensive-conditional-exchange/FINAL-MEMO.md) |
+| OPD1141A | Pattern weights | PROVED | DERIVED | [Proof](../03-research/phase-1141-occupation-pattern-dual/FINAL-MEMO.md) |
+| OPD1141B | Weighted contact estimate | PROVED | DERIVED | [Proof](../03-research/phase-1141-occupation-pattern-dual/FINAL-MEMO.md) |
+| OPD1141C | Coherent pattern control | PROVED | DERIVED | [Proof](../03-research/phase-1141-occupation-pattern-dual/FINAL-MEMO.md) |
+| OPD1141D | Extensive noise stress | PROVED | DERIVED | [Proof](../03-research/phase-1141-occupation-pattern-dual/FINAL-MEMO.md) |
+| MBS1140A | Cyclic separation scope | PROVED | DERIVED | [Proof](../03-research/phase-1140-mixed-bank-separation/FINAL-MEMO.md) |
+| MBS1140B | Conditional side estimate | PROVED | DERIVED | [Proof](../03-research/phase-1140-mixed-bank-separation/FINAL-MEMO.md) |
+| MBS1140C | Spectator domination | PROVED | DERIVED | [Proof](../03-research/phase-1140-mixed-bank-separation/FINAL-MEMO.md) |
+| MBS1140D | Full exchange stress | PROVED | DERIVED | [Proof](../03-research/phase-1140-mixed-bank-separation/FINAL-MEMO.md) |
+| FDS1139A | Resolved conditional sectors | PROVED | DERIVED | [Proof](../03-research/phase-1139-flagged-dual-stability/FINAL-MEMO.md) |
+| FDS1139B | Relative errors | PROVED | DERIVED | [Proof](../03-research/phase-1139-flagged-dual-stability/FINAL-MEMO.md) |
+| FDS1139C | Exact contact stability | PROVED | DERIVED | [Proof](../03-research/phase-1139-flagged-dual-stability/FINAL-MEMO.md) |
+| FDS1139D | Sublinear register exchange | PROVED | DERIVED | [Proof](../03-research/phase-1139-flagged-dual-stability/FINAL-MEMO.md) |
+| TDR1138A | Centered coupled scores | PROVED | DERIVED | [Proof](../03-research/phase-1138-tetrahedral-dual-rigidity/FINAL-MEMO.md) |
+| TDR1138B | Matrix dual rigidity | PROVED | DERIVED | [Proof](../03-research/phase-1138-tetrahedral-dual-rigidity/FINAL-MEMO.md) |
+| TDR1138C | Four contact neighborhoods | PROVED | DERIVED | [Proof](../03-research/phase-1138-tetrahedral-dual-rigidity/FINAL-MEMO.md) |
+| TDR1138D | Coupled aperture necessity | PROVED | DERIVED | [Proof](../03-research/phase-1138-tetrahedral-dual-rigidity/FINAL-MEMO.md) |
+| DRL1137A | Exact independent dual | PROVED | DERIVED | [Proof](../03-research/phase-1137-dual-radius-localization/FINAL-MEMO.md) |
+| DRL1137B | Analytic localization | PROVED | DERIVED | [Proof](../03-research/phase-1137-dual-radius-localization/FINAL-MEMO.md) |
+| DRL1137C | Near-optimal report control | PROVED | DERIVED | [Proof](../03-research/phase-1137-dual-radius-localization/FINAL-MEMO.md) |
+| DRL1137D | Independent aperture law | PROVED | DERIVED | [Proof](../03-research/phase-1137-dual-radius-localization/FINAL-MEMO.md) |
+| RSC1136A | Spectral cone criterion | PROVED | DERIVED | [Proof](../03-research/phase-1136-radial-spectral-cone/FINAL-MEMO.md) |
+| RSC1136B | Independent rail equivalence | PROVED | DERIVED | [Proof](../03-research/phase-1136-radial-spectral-cone/FINAL-MEMO.md) |
+| RSC1136C | Matched moments failure | PROVED | DERIVED | [Proof](../03-research/phase-1136-radial-spectral-cone/FINAL-MEMO.md) |
+| RSC1136D | Coupled saturation | PROVED | DERIVED | [Proof](../03-research/phase-1136-radial-spectral-cone/FINAL-MEMO.md) |
+| RRF1135A | Exact radial deficit | PROVED | DERIVED | [Proof](../03-research/phase-1135-radial-record-factorization/FINAL-MEMO.md) |
+| RRF1135B | Replicated rail reduction | PROVED | DERIVED | [Proof](../03-research/phase-1135-radial-record-factorization/FINAL-MEMO.md) |
+| RRF1135C | Condition-free radial aperture | PROVED | DERIVED | [Proof](../03-research/phase-1135-radial-record-factorization/FINAL-MEMO.md) |
+| RRF1135D | Necessity of earlier budgets | NO-GO | KILLED | [Proof](../03-research/phase-1135-radial-record-factorization/FINAL-MEMO.md) |
+| CPC1134A | Mixed exterior columns | PROVED | DERIVED | [Proof](../03-research/phase-1134-centered-prefix-columns/FINAL-MEMO.md) |
+| CPC1134B | Register band concentration | PROVED | DERIVED | [Proof](../03-research/phase-1134-centered-prefix-columns/FINAL-MEMO.md) |
+| CPC1134C | Dense centered necessity | PROVED | DERIVED | [Proof](../03-research/phase-1134-centered-prefix-columns/FINAL-MEMO.md) |
+| CPC1134D | Superquadratic stress | PROVED | DERIVED | [Proof](../03-research/phase-1134-centered-prefix-columns/FINAL-MEMO.md) |
+| COF1133A | Arbitrary mixing scope | PROVED | DERIVED | [Proof](../03-research/phase-1133-centered-odds-filter/FINAL-MEMO.md) |
+| COF1133B | Centered determinant columns | PROVED | DERIVED | [Proof](../03-research/phase-1133-centered-odds-filter/FINAL-MEMO.md) |
+| COF1133C | Centered aperture necessity | PROVED | DERIVED | [Proof](../03-research/phase-1133-centered-odds-filter/FINAL-MEMO.md) |
+| STO1132A | Aggregate tilt obstruction | NO-GO | DERIVED | [Proof](../03-research/phase-1132-sparse-tilt-obstruction/FINAL-MEMO.md) |
+| STO1132B | Resolved register price | PROVED | DERIVED | [Proof](../03-research/phase-1132-sparse-tilt-obstruction/FINAL-MEMO.md) |
+| STO1132C | Fixed angle realization | PROVED | DERIVED | [Proof](../03-research/phase-1132-sparse-tilt-obstruction/FINAL-MEMO.md) |
+| TRP1131A | Shared-record penalty | PROVED | DERIVED | [Proof](../03-research/phase-1131-tilted-record-penalty/FINAL-MEMO.md) |
+| TRP1131B | Exterior occupation price | PROVED | DERIVED | [Proof](../03-research/phase-1131-tilted-record-penalty/FINAL-MEMO.md) |
+| TRP1131C | Tilted aperture | PROVED | DERIVED | [Proof](../03-research/phase-1131-tilted-record-penalty/FINAL-MEMO.md) |
+| TRP1131D | Abstract quadratic order | PROVED | DERIVED | [Proof](../03-research/phase-1131-tilted-record-penalty/FINAL-MEMO.md) |
+| TRP1131E | Directional refinement | PROVED | DERIVED | [Proof](../03-research/phase-1131-tilted-record-penalty/FINAL-MEMO.md) |
+| APS1130A | Shared affine record | PROVED | DERIVED | [Proof](../03-research/phase-1130-affine-posterior-sector/FINAL-MEMO.md) |
+| APS1130B | Split cluster sector | PROVED | DERIVED | [Proof](../03-research/phase-1130-affine-posterior-sector/FINAL-MEMO.md) |
+| APS1130C | Exterior exchange aperture | PROVED | DERIVED | [Proof](../03-research/phase-1130-affine-posterior-sector/FINAL-MEMO.md) |
+| APS1130D | Fourier inverse stress | PROVED | DERIVED | [Proof](../03-research/phase-1130-affine-posterior-sector/FINAL-MEMO.md) |
+| WFP1129A | Exact error separation | PROVED | DERIVED | [Proof](../03-research/phase-1129-weighted-factor-prefixes/FINAL-MEMO.md) |
+| WFP1129B | Two prefix budgets | PROVED | DERIVED | [Proof](../03-research/phase-1129-weighted-factor-prefixes/FINAL-MEMO.md) |
+| WFP1129C | Moving threshold bound | PROVED | DERIVED | [Proof](../03-research/phase-1129-weighted-factor-prefixes/FINAL-MEMO.md) |
+| WFP1129D | Dense stress | PROVED | DERIVED | [Proof](../03-research/phase-1129-weighted-factor-prefixes/FINAL-MEMO.md) |
+| TFT1128A | Exact product columns | PROVED | DERIVED | [Proof](../03-research/phase-1128-two-factor-trimming/FINAL-MEMO.md) |
+| TFT1128B | Two marginal retention | PROVED | DERIVED | [Proof](../03-research/phase-1128-two-factor-trimming/FINAL-MEMO.md) |
+| TFT1128C | Uniform phase obstruction | PROVED | DERIVED | [Proof](../03-research/phase-1128-two-factor-trimming/FINAL-MEMO.md) |
+| ESF1127A | Signed support | PROVED | DERIVED | [Proof](../03-research/phase-1127-exact-sector-filter/FINAL-MEMO.md) |
+| ESF1127B | Typical aperture necessity | PROVED | DERIVED | [Proof](../03-research/phase-1127-exact-sector-filter/FINAL-MEMO.md) |
+| ESF1127C | Strong exchange example | PROVED | DERIVED | [Proof](../03-research/phase-1127-exact-sector-filter/FINAL-MEMO.md) |
+| ARO1126A | Exchange budget | PROVED | DERIVED | [Proof](../03-research/phase-1126-averaged-register-odds/FINAL-MEMO.md) |
+| ARO1126B | Exact register average | PROVED | DERIVED | [Proof](../03-research/phase-1126-averaged-register-odds/FINAL-MEMO.md) |
+| ARO1126C | Modified generator | PROVED | DERIVED | [Proof](../03-research/phase-1126-averaged-register-odds/FINAL-MEMO.md) |
+| ARO1126D | Strict extension | PROVED | DERIVED | [Proof](../03-research/phase-1126-averaged-register-odds/FINAL-MEMO.md) |
+| ARO1126E | Small register margin exception | NUMERICAL | DERIVED | [Proof](../03-research/phase-1126-averaged-register-odds/FINAL-MEMO.md) |
+| RER1125A | Relative aperture theorem | PROVED | DERIVED | [Proof](../03-research/phase-1125-relative-exterior-remainder/FINAL-MEMO.md) |
+| RER1125B | Exact density remainder | PROVED | DERIVED | [Proof](../03-research/phase-1125-relative-exterior-remainder/FINAL-MEMO.md) |
+| RER1125C | Lifted relative estimate | PROVED | DERIVED | [Proof](../03-research/phase-1125-relative-exterior-remainder/FINAL-MEMO.md) |
+| RER1125D | Two tests | PROVED | DERIVED | [Proof](../03-research/phase-1125-relative-exterior-remainder/FINAL-MEMO.md) |
+| RER1125E | Subthreshold example | PROVED | DERIVED | [Proof](../03-research/phase-1125-relative-exterior-remainder/FINAL-MEMO.md) |
+| IEL1124A | Low-dominated orientation law | PROVED | DERIVED | [Proof](../03-research/phase-1124-inverse-exchange-lift/FINAL-MEMO.md) |
+| IEL1124B | Inverse lift | PROVED | DERIVED | [Proof](../03-research/phase-1124-inverse-exchange-lift/FINAL-MEMO.md) |
+| IEL1124C | Reversed exchange cancellation | PROVED | DERIVED | [Proof](../03-research/phase-1124-inverse-exchange-lift/FINAL-MEMO.md) |
+| IEL1124D | Physical variation | PROVED | DERIVED | [Proof](../03-research/phase-1124-inverse-exchange-lift/FINAL-MEMO.md) |
+| IEL1124E | All occupation counts | PROVED | DERIVED | [Proof](../03-research/phase-1124-inverse-exchange-lift/FINAL-MEMO.md) |
+| ABB1123A | Boundary family | PROVED | DERIVED | [Proof](../03-research/phase-1123-adverse-bin-boundary/FINAL-MEMO.md) |
+| ABB1123B | Uniform retention failure | NO-GO | DERIVED | [Proof](../03-research/phase-1123-adverse-bin-boundary/FINAL-MEMO.md) |
+| ABB1123C | Independent physical check | PROVED | DERIVED | [Proof](../03-research/phase-1123-adverse-bin-boundary/FINAL-MEMO.md) |
+| ABB1123D | Simple spectrum persistence | PROVED | DERIVED | [Proof](../03-research/phase-1123-adverse-bin-boundary/FINAL-MEMO.md) |
+| BLO1122A | Broken level criterion | PROVED | DERIVED | [Proof](../03-research/phase-1122-broken-level-orientations/FINAL-MEMO.md) |
+| BLO1122B | Physical spectral trimming | PROVED | DERIVED | [Proof](../03-research/phase-1122-broken-level-orientations/FINAL-MEMO.md) |
+| BLO1122C | Exceptional signs | PROVED | DERIVED | [Proof](../03-research/phase-1122-broken-level-orientations/FINAL-MEMO.md) |
+| BLO1122D | Aperture decision | PROVED | DERIVED | [Proof](../03-research/phase-1122-broken-level-orientations/FINAL-MEMO.md) |
+| BLO1122E | Split level example | PROVED | DERIVED | [Proof](../03-research/phase-1122-broken-level-orientations/FINAL-MEMO.md) |
+| EXM1121A | Strong exchange regime | PROVED | DERIVED | [Proof](../03-research/phase-1121-exchange-multiplicity/FINAL-MEMO.md) |
+| EXM1121B | Physical swap generator | PROVED | DERIVED | [Proof](../03-research/phase-1121-exchange-multiplicity/FINAL-MEMO.md) |
+| EXM1121C | Pair kernel loss | PROVED | DERIVED | [Proof](../03-research/phase-1121-exchange-multiplicity/FINAL-MEMO.md) |
+| EXM1121D | Aperture necessity | PROVED | DERIVED | [Proof](../03-research/phase-1121-exchange-multiplicity/FINAL-MEMO.md) |
+| EXM1121E | Equal strong example | PROVED | DERIVED | [Proof](../03-research/phase-1121-exchange-multiplicity/FINAL-MEMO.md) |
+| DRC1120A | Trace criterion | PROVED | DERIVED | [Proof](../03-research/phase-1120-distributed-register-coupling/FINAL-MEMO.md) |
+| DRC1120B | Projected exchange estimate | PROVED | DERIVED | [Proof](../03-research/phase-1120-distributed-register-coupling/FINAL-MEMO.md) |
+| DRC1120C | Aperture necessity | PROVED | DERIVED | [Proof](../03-research/phase-1120-distributed-register-coupling/FINAL-MEMO.md) |
+| DRC1120D | Equal strength construction | PROVED | DERIVED | [Proof](../03-research/phase-1120-distributed-register-coupling/FINAL-MEMO.md) |
+| FRW1119A | Full register family | PROVED | DERIVED | [Proof](../03-research/phase-1119-full-register-wedge/FINAL-MEMO.md) |
+| FRW1119B | Exterior quotient identity | PROVED | DERIVED | [Proof](../03-research/phase-1119-full-register-wedge/FINAL-MEMO.md) |
+| FRW1119C | Relative exchange bound | PROVED | DERIVED | [Proof](../03-research/phase-1119-full-register-wedge/FINAL-MEMO.md) |
+| FRW1119D | Normalized filter | PROVED | DERIVED | [Proof](../03-research/phase-1119-full-register-wedge/FINAL-MEMO.md) |
+| EEF1118A | Mixed geometric family | PROVED | DERIVED | [Proof](../03-research/phase-1118-enlarged-exchange-filter/FINAL-MEMO.md) |
+| EEF1118B | Two-register columns | PROVED | DERIVED | [Proof](../03-research/phase-1118-enlarged-exchange-filter/FINAL-MEMO.md) |
+| EEF1118C | Relative head estimate | PROVED | DERIVED | [Proof](../03-research/phase-1118-enlarged-exchange-filter/FINAL-MEMO.md) |
+| EEF1118D | Enlarged filter necessity | PROVED | DERIVED | [Proof](../03-research/phase-1118-enlarged-exchange-filter/FINAL-MEMO.md) |
+| MUO1117A | Matrix-unit stress family | PROVED | DERIVED | [Proof](../03-research/phase-1117-matrix-unit-obstruction/FINAL-MEMO.md) |
+| MUO1117B | Signed trace obstruction | NO-GO | DERIVED | [Proof](../03-research/phase-1117-matrix-unit-obstruction/FINAL-MEMO.md) |
+| MUO1117C | Trim stability | PROVED | DERIVED | [Proof](../03-research/phase-1117-matrix-unit-obstruction/FINAL-MEMO.md) |
+| MUO1117D | Independent aperture check | PROVED | DERIVED | [Proof](../03-research/phase-1117-matrix-unit-obstruction/FINAL-MEMO.md) |
+| WRF1116A | Row criterion | PROVED | DERIVED | [Proof](../03-research/phase-1116-weyl-row-filter/FINAL-MEMO.md) |
+| WRF1116B | Left cancellation | PROVED | DERIVED | [Proof](../03-research/phase-1116-weyl-row-filter/FINAL-MEMO.md) |
+| WRF1116C | Right replacement error | PROVED | DERIVED | [Proof](../03-research/phase-1116-weyl-row-filter/FINAL-MEMO.md) |
+| WRF1116D | Orientation extremes | PROVED | DERIVED | [Proof](../03-research/phase-1116-weyl-row-filter/FINAL-MEMO.md) |
+| OLC1115A | Rank and weight criterion | PROVED | DERIVED | [Proof](../03-research/phase-1115-ordered-leakage-cancellation/FINAL-MEMO.md) |
+| OLC1115B | Ordered kernel range | PROVED | DERIVED | [Proof](../03-research/phase-1115-ordered-leakage-cancellation/FINAL-MEMO.md) |
+| OLC1115C | Prefix mask bound | PROVED | DERIVED | [Proof](../03-research/phase-1115-ordered-leakage-cancellation/FINAL-MEMO.md) |
+| OLC1115D | Aperture necessity | PROVED | DERIVED | [Proof](../03-research/phase-1115-ordered-leakage-cancellation/FINAL-MEMO.md) |
+| RTB1114A | Relative transverse criterion | PROVED | DERIVED | [Proof](../03-research/phase-1114-relative-transverse-budget/FINAL-MEMO.md) |
+| RTB1114B | Exact transverse factor | PROVED | DERIVED | [Proof](../03-research/phase-1114-relative-transverse-budget/FINAL-MEMO.md) |
+| RTB1114C | Integrated trace budget | PROVED | DERIVED | [Proof](../03-research/phase-1114-relative-transverse-budget/FINAL-MEMO.md) |
+| RTB1114D | Dense scale stress family | PROVED | DERIVED | [Proof](../03-research/phase-1114-relative-transverse-budget/FINAL-MEMO.md) |
+| MOF1113A | Occupied scale criterion | PROVED | DERIVED | [Proof](../03-research/phase-1113-multiscale-odds-filter/FINAL-MEMO.md) |
+| MOF1113B | Spectral trimming | PROVED | DERIVED | [Proof](../03-research/phase-1113-multiscale-odds-filter/FINAL-MEMO.md) |
+| MOF1113C | Exact odds columns | PROVED | DERIVED | [Proof](../03-research/phase-1113-multiscale-odds-filter/FINAL-MEMO.md) |
+| MOF1113D | Threshold mask filter | PROVED | DERIVED | [Proof](../03-research/phase-1113-multiscale-odds-filter/FINAL-MEMO.md) |
+| ENF1112A | Dense noise law | PROVED | DERIVED | [Proof](../03-research/phase-1112-extensive-noise-filter/FINAL-MEMO.md) |
+| ENF1112B | Exterior column expansion | PROVED | DERIVED | [Proof](../03-research/phase-1112-extensive-noise-filter/FINAL-MEMO.md) |
+| ENF1112C | Positive filter deficit | PROVED | DERIVED | [Proof](../03-research/phase-1112-extensive-noise-filter/FINAL-MEMO.md) |
+| ENF1112D | Consequence and attainment | PROVED | DERIVED | [Proof](../03-research/phase-1112-extensive-noise-filter/FINAL-MEMO.md) |
+| CHC1111A | Cluster floor | PROVED | DERIVED | [Proof](../03-research/phase-1111-correlated-head-cluster/FINAL-MEMO.md) |
+| CHC1111B | Posterior centering | PROVED | DERIVED | [Proof](../03-research/phase-1111-correlated-head-cluster/FINAL-MEMO.md) |
+| CHC1111C | Rotated cluster bound | PROVED | DERIVED | [Proof](../03-research/phase-1111-correlated-head-cluster/FINAL-MEMO.md) |
+| CSP1110A | Correlated access floor | PROVED | DERIVED | [Proof](../03-research/phase-1110-correlated-side-ports/FINAL-MEMO.md) |
+| CSP1110B | Head vacuum penalty | PROVED | DERIVED | [Proof](../03-research/phase-1110-correlated-side-ports/FINAL-MEMO.md) |
+| CSP1110C | Conditional occupation estimate | PROVED | DERIVED | [Proof](../03-research/phase-1110-correlated-side-ports/FINAL-MEMO.md) |
+| CSP1110D | Projected commutator | PROVED | DERIVED | [Proof](../03-research/phase-1110-correlated-side-ports/FINAL-MEMO.md) |
+| FTF1109A | Fixed band contrast law | PROVED | DERIVED | [Proof](../03-research/phase-1109-false-tail-floor/FINAL-MEMO.md) |
+| FTF1109B | Interpolation floor | PROVED | DERIVED | [Proof](../03-research/phase-1109-false-tail-floor/FINAL-MEMO.md) |
+| FTF1109C | False tail penalty | PROVED | DERIVED | [Proof](../03-research/phase-1109-false-tail-floor/FINAL-MEMO.md) |
+| FTF1109D | Coherent increment | PROVED | DERIVED | [Proof](../03-research/phase-1109-false-tail-floor/FINAL-MEMO.md) |
+| FTF1109E | Fixed band attainment | PROVED | DERIVED | [Proof](../03-research/phase-1109-false-tail-floor/FINAL-MEMO.md) |
+| SCS1108A | Same collector separation | PROVED | DERIVED | [Proof](../03-research/phase-1108-shared-collector-separation/FINAL-MEMO.md) |
+| SCS1108B | Time and carrier construction | PROVED | DERIVED | [Proof](../03-research/phase-1108-shared-collector-separation/FINAL-MEMO.md) |
+| SCS1108C | Attenuated array comparison | PROVED | DERIVED | [Proof](../03-research/phase-1108-shared-collector-separation/FINAL-MEMO.md) |
+| MAC1 | Matched source contrast | PROVED | DERIVED | [Proof](../03-research/phase-1107-matched-aperture-contrast/FINAL-MEMO.md) |
+| MAC2 | Tail dimension bound | PROVED | DERIVED | [Proof](../03-research/phase-1107-matched-aperture-contrast/FINAL-MEMO.md) |
+| MAC3 | Vacuum erasure construction | PROVED | DERIVED | [Proof](../03-research/phase-1107-matched-aperture-contrast/FINAL-MEMO.md) |
+| MAC4 | Sea concentration bound | PROVED | DERIVED | [Proof](../03-research/phase-1107-matched-aperture-contrast/FINAL-MEMO.md) |
+| DCC1 | Direct aperture coefficient | PROVED | DERIVED | [Proof](../03-research/phase-1106-direct-capture-cost/FINAL-MEMO.md) |
+| DCC2 | Multiplicity rigidity | PROVED | DERIVED | [Proof](../03-research/phase-1106-direct-capture-cost/FINAL-MEMO.md) |
+| DCC3 | Invisible mode obstruction | PROVED | DERIVED | [Proof](../03-research/phase-1106-direct-capture-cost/FINAL-MEMO.md) |
+| DCC4 | Uniform positive-band construction | PROVED | DERIVED | [Proof](../03-research/phase-1106-direct-capture-cost/FINAL-MEMO.md) |
+| AEI1 | Adaptive occupied threshold | PROVED | DERIVED | [Proof](../03-research/phase-1105-adaptive-exchange-instrument/FINAL-MEMO.md) |
+| AEI2 | Paired port construction | PROVED | DERIVED | [Proof](../03-research/phase-1105-adaptive-exchange-instrument/FINAL-MEMO.md) |
+| AEI3 | Vacuum null path | NO-GO | DERIVED | [Proof](../03-research/phase-1105-adaptive-exchange-instrument/FINAL-MEMO.md) |
+| OAB1 | Local CAR overlap | PROVED | DERIVED | [Proof](../03-research/phase-1104-occupied-aperture-bound/FINAL-MEMO.md) |
+| OAB2 | Direct aperture obstruction | NO-GO | DERIVED | [Proof](../03-research/phase-1104-occupied-aperture-bound/FINAL-MEMO.md) |
+| OAB3 | Occupied exchange bound | PROVED | DERIVED | [Proof](../03-research/phase-1104-occupied-aperture-bound/FINAL-MEMO.md) |
+| PEX1 | Passive array separation | NO-GO | DERIVED | [Proof](../03-research/phase-1103-passive-exchange-bound/FINAL-MEMO.md) |
+| PEX2 | Report rigidity estimate | PROVED | DERIVED | [Proof](../03-research/phase-1103-passive-exchange-bound/FINAL-MEMO.md) |
+| PEX3 | Positive band embedding | PROVED | DERIVED | [Proof](../03-research/phase-1103-passive-exchange-bound/FINAL-MEMO.md) |
+| PPN1 | Log rate law | PROVED | DERIVED | [Proof](../03-research/phase-1102-preparation-pinching/FINAL-MEMO.md) |
+| PPN2 | Early exposure | PROVED | DERIVED | [Proof](../03-research/phase-1102-preparation-pinching/FINAL-MEMO.md) |
+| PPN3 | Fault budget | PROVED | DERIVED | [Proof](../03-research/phase-1102-preparation-pinching/FINAL-MEMO.md) |
+| SBF1 | Time frontier | PROVED | DERIVED | [Proof](../03-research/phase-1101-sideband-bandwidth-frontier/FINAL-MEMO.md) |
+| SBF2 | Indirect resonance | PROVED | DERIVED | [Proof](../03-research/phase-1101-sideband-bandwidth-frontier/FINAL-MEMO.md) |
+| SBF3 | Angle calibration | PROVED | DERIVED | [Proof](../03-research/phase-1101-sideband-bandwidth-frontier/FINAL-MEMO.md) |
+| SBF4 | Strict cutoff | PROVED | DERIVED | [Proof](../03-research/phase-1101-sideband-bandwidth-frontier/FINAL-MEMO.md) |
+| IBC1 | Product bound | PROVED | DERIVED | [Proof](../03-research/phase-1100-iterated-bandwidth-cuts/FINAL-MEMO.md) |
+| IBC2 | Local residual | PROVED | DERIVED | [Proof](../03-research/phase-1100-iterated-bandwidth-cuts/FINAL-MEMO.md) |
+| IBC3 | Iteration | PROVED | DERIVED | [Proof](../03-research/phase-1100-iterated-bandwidth-cuts/FINAL-MEMO.md) |
+| IBC4 | Matched bandwidth | PROVED | DERIVED | [Proof](../03-research/phase-1100-iterated-bandwidth-cuts/FINAL-MEMO.md) |
+| BLB1 | Bandwidth barrier | PROVED | DERIVED | [Proof](../03-research/phase-1099-bandlimited-ladder-barrier/FINAL-MEMO.md) |
+| BLB2 | Moving graph | PROVED | DERIVED | [Proof](../03-research/phase-1099-bandlimited-ladder-barrier/FINAL-MEMO.md) |
+| BLB3 | Propagation | PROVED | DERIVED | [Proof](../03-research/phase-1099-bandlimited-ladder-barrier/FINAL-MEMO.md) |
+| BLB4 | Filtered control | PROVED | DERIVED | [Proof](../03-research/phase-1099-bandlimited-ladder-barrier/FINAL-MEMO.md) |
+| UOC1 | Time envelope | PROVED | DERIVED | [Proof](../03-research/phase-1098-uniform-order-control/FINAL-MEMO.md) |
+| UOC2 | Uniform primitive | PROVED | DERIVED | [Proof](../03-research/phase-1098-uniform-order-control/FINAL-MEMO.md) |
+| UOC3 | Domain induction | PROVED | DERIVED | [Proof](../03-research/phase-1098-uniform-order-control/FINAL-MEMO.md) |
+| UOC4 | Growing order | PROVED | DERIVED | [Proof](../03-research/phase-1098-uniform-order-control/FINAL-MEMO.md) |
+| BSC1 | Direct link | NO-GO | KILLED | [Proof](../03-research/phase-1097-balanced-sign-compiler/FINAL-MEMO.md) |
+| BSC2 | Pulse expansion | PROVED | DERIVED | [Proof](../03-research/phase-1097-balanced-sign-compiler/FINAL-MEMO.md) |
+| BSC3 | Balanced signs | PROVED | DERIVED | [Proof](../03-research/phase-1097-balanced-sign-compiler/FINAL-MEMO.md) |
+| BSC4 | Time consequence | PROVED | DERIVED | [Proof](../03-research/phase-1097-balanced-sign-compiler/FINAL-MEMO.md) |
+| CRC1 | Unitary reduction | PROVED | DERIVED | [Proof](../03-research/phase-1096-cubic-resonance-cancellation/FINAL-MEMO.md) |
+| CRC2 | Cubic cancellation | PROVED | DERIVED | [Proof](../03-research/phase-1096-cubic-resonance-cancellation/FINAL-MEMO.md) |
+| CRC3 | Time bound | PROVED | DERIVED | [Proof](../03-research/phase-1096-cubic-resonance-cancellation/FINAL-MEMO.md) |
+| SCD1 | Synthesis bounds | PROVED | DERIVED | [Proof](../03-research/phase-1095-single-cosine-drive/FINAL-MEMO.md) |
+| SCD2 | Averaging | PROVED | DERIVED | [Proof](../03-research/phase-1095-single-cosine-drive/FINAL-MEMO.md) |
+| SCD3 | Compiled gain | PROVED | DERIVED | [Proof](../03-research/phase-1095-single-cosine-drive/FINAL-MEMO.md) |
+| SLC1 | Time law | PROVED | DERIVED | [Proof](../03-research/phase-1094-slew-limited-clock-code/FINAL-MEMO.md) |
+| SLC2 | Propagation | PROVED | DERIVED | [Proof](../03-research/phase-1094-slew-limited-clock-code/FINAL-MEMO.md) |
+| SLC3 | Time converse | PROVED | DERIVED | [Proof](../03-research/phase-1094-slew-limited-clock-code/FINAL-MEMO.md) |
+| SLC4 | Pulse construction | PROVED | DERIVED | [Proof](../03-research/phase-1094-slew-limited-clock-code/FINAL-MEMO.md) |
+| MCL1 | Joint law | PROVED | DERIVED | [Proof](../03-research/phase-1093-mixed-clock-law/FINAL-MEMO.md) |
+| MCL2 | Ceiling | PROVED | DERIVED | [Proof](../03-research/phase-1093-mixed-clock-law/FINAL-MEMO.md) |
+| MCL3 | Broadening | PROVED | DERIVED | [Proof](../03-research/phase-1093-mixed-clock-law/FINAL-MEMO.md) |
+| MCL4 | Decoder | PROVED | DERIVED | [Proof](../03-research/phase-1093-mixed-clock-law/FINAL-MEMO.md) |
+| CES1 | Two costs | PROVED | DERIVED | [Proof](../03-research/phase-1092-clock-energy-separation/FINAL-MEMO.md) |
+| CES2 | Finite converse | PROVED | DERIVED | [Proof](../03-research/phase-1092-clock-energy-separation/FINAL-MEMO.md) |
+| CES3 | Weighted code | PROVED | DERIVED | [Proof](../03-research/phase-1092-clock-energy-separation/FINAL-MEMO.md) |
+| CES4 | Recovery | PROVED | DERIVED | [Proof](../03-research/phase-1092-clock-energy-separation/FINAL-MEMO.md) |
+| CCT1 | Timing threshold | PROVED | DERIVED | [Proof](../03-research/phase-1091-common-clock-threshold/FINAL-MEMO.md) |
+| CCT2 | Gram comparison | PROVED | DERIVED | [Proof](../03-research/phase-1091-common-clock-threshold/FINAL-MEMO.md) |
+| CCT3 | Feedback converse | PROVED | DERIVED | [Proof](../03-research/phase-1091-common-clock-threshold/FINAL-MEMO.md) |
+| CCT4 | Residue code | PROVED | DERIVED | [Proof](../03-research/phase-1091-common-clock-threshold/FINAL-MEMO.md) |
+| SDL1 | Power threshold | PROVED | DERIVED | [Proof](../03-research/phase-1090-spectral-dephasing-law/FINAL-MEMO.md) |
+| SDL2 | Weighted converse | PROVED | DERIVED | [Proof](../03-research/phase-1090-spectral-dephasing-law/FINAL-MEMO.md) |
+| SDL3 | Matched decoder | PROVED | DERIVED | [Proof](../03-research/phase-1090-spectral-dephasing-law/FINAL-MEMO.md) |
+| SDL4 | Energy interpretation | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1090-spectral-dephasing-law/FINAL-MEMO.md) |
+| FEP1 | Resource threshold | PROVED | DERIVED | [Proof](../03-research/phase-1089-feedback-energy-price/FINAL-MEMO.md) |
+| FEP2 | Normalized filtration | PROVED | DERIVED | [Proof](../03-research/phase-1089-feedback-energy-price/FINAL-MEMO.md) |
+| FEP3 | Energy price | PROVED | DERIVED | [Proof](../03-research/phase-1089-feedback-energy-price/FINAL-MEMO.md) |
+| FEP4 | Clock condition | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1089-feedback-energy-price/FINAL-MEMO.md) |
+| FDT1 | Pointer converse | PROVED | DERIVED | [Proof](../03-research/phase-1088-feedback-dephasing-threshold/FINAL-MEMO.md) |
+| FDT2 | Return rotation | PROVED | DERIVED | [Proof](../03-research/phase-1088-feedback-dephasing-threshold/FINAL-MEMO.md) |
+| FDT3 | Sector threshold | PROVED | DERIVED | [Proof](../03-research/phase-1088-feedback-dephasing-threshold/FINAL-MEMO.md) |
+| FDT4 | Clock model | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1088-feedback-dephasing-threshold/FINAL-MEMO.md) |
+| CFC1 | Binary reply | PROVED | DERIVED | [Proof](../03-research/phase-1087-classical-feedback-cost/FINAL-MEMO.md) |
+| CFC2 | Interactive converse | PROVED | DERIVED | [Proof](../03-research/phase-1087-classical-feedback-cost/FINAL-MEMO.md) |
+| CFC3 | Tradeoff | PROVED | DERIVED | [Proof](../03-research/phase-1087-classical-feedback-cost/FINAL-MEMO.md) |
+| CFC4 | Waiting dimension | PROVED | DERIVED | [Proof](../03-research/phase-1087-classical-feedback-cost/FINAL-MEMO.md) |
+| RQM1 | Four levels | PROVED | DERIVED | [Proof](../03-research/phase-1086-reverse-quantum-message/FINAL-MEMO.md) |
+| RQM2 | Small message rigidity | PROVED | DERIVED | [Proof](../03-research/phase-1086-reverse-quantum-message/FINAL-MEMO.md) |
+| RQM3 | Reverse threshold | PROVED | DERIVED | [Proof](../03-research/phase-1086-reverse-quantum-message/FINAL-MEMO.md) |
+| SRL1 | Schmidt threshold | PROVED | DERIVED | [Proof](../03-research/phase-1085-schmidt-register-law/FINAL-MEMO.md) |
+| SRL2 | Same input bound | PROVED | DERIVED | [Proof](../03-research/phase-1085-schmidt-register-law/FINAL-MEMO.md) |
+| FTS1 | Fixed spectrum | PROVED | DERIVED | [Proof](../03-research/phase-1084-flat-tail-separation/FINAL-MEMO.md) |
+| FTS2 | Upper bounds | PROVED | DERIVED | [Proof](../03-research/phase-1084-flat-tail-separation/FINAL-MEMO.md) |
+| FTS3 | Three levels | PROVED | DERIVED | [Proof](../03-research/phase-1084-flat-tail-separation/FINAL-MEMO.md) |
+| FTS4 | Conditional concentration | PROVED | DERIVED | [Proof](../03-research/phase-1084-flat-tail-separation/FINAL-MEMO.md) |
+| FTS5 | Coherent dimension | PROVED | DERIVED | [Proof](../03-research/phase-1084-flat-tail-separation/FINAL-MEMO.md) |
+| EFL1 | Floor law | PROVED | DERIVED | [Proof](../03-research/phase-1083-environment-floor-law/FINAL-MEMO.md) |
+| EFL2 | Square-root comparison | PROVED | DERIVED | [Proof](../03-research/phase-1083-environment-floor-law/FINAL-MEMO.md) |
+| EFL3 | Upper bounds | PROVED | DERIVED | [Proof](../03-research/phase-1083-environment-floor-law/FINAL-MEMO.md) |
+| EFL4 | Uniform witnesses | PROVED | DERIVED | [Proof](../03-research/phase-1083-environment-floor-law/FINAL-MEMO.md) |
+| CPF1 | Floor law | PROVED | DERIVED | [Proof](../03-research/phase-1082-coherent-purity-frontier/FINAL-MEMO.md) |
+| CPF2 | Reference control | PROVED | DERIVED | [Proof](../03-research/phase-1082-coherent-purity-frontier/FINAL-MEMO.md) |
+| CPF3 | Coherent witness | PROVED | DERIVED | [Proof](../03-research/phase-1082-coherent-purity-frontier/FINAL-MEMO.md) |
+| CPF4 | Purity law | PROVED | DERIVED | [Proof](../03-research/phase-1082-coherent-purity-frontier/FINAL-MEMO.md) |
+| NRM1 | Tracial transfer | PROVED | DERIVED | [Proof](../03-research/phase-1081-noisy-record-margin/FINAL-MEMO.md) |
+| NRM2 | Noisy sharpness | PROVED | DERIVED | [Proof](../03-research/phase-1081-noisy-record-margin/FINAL-MEMO.md) |
+| SRM1 | Orbit control | PROVED | DERIVED | [Proof](../03-research/phase-1080-sharp-record-margin/FINAL-MEMO.md) |
+| SRM2 | Compression | PROVED | DERIVED | [Proof](../03-research/phase-1080-sharp-record-margin/FINAL-MEMO.md) |
+| SRM3 | Quadratic transfer | PROVED | DERIVED | [Proof](../03-research/phase-1080-sharp-record-margin/FINAL-MEMO.md) |
+| SRM4 | Sharp witnesses | PROVED | DERIVED | [Proof](../03-research/phase-1080-sharp-record-margin/FINAL-MEMO.md) |
+| LSL1 | Exact switch | PROVED | DERIVED | [Proof](../03-research/phase-1079-linear-sharing-loss/FINAL-MEMO.md) |
+| LSL2 | Sharp exponent | PROVED | DERIVED | [Proof](../03-research/phase-1079-linear-sharing-loss/FINAL-MEMO.md) |
+| LSL3 | Scope | PROVED | DERIVED | [Proof](../03-research/phase-1079-linear-sharing-loss/FINAL-MEMO.md) |
+| SMT1 | Conjugation estimate | PROVED | DERIVED | [Proof](../03-research/phase-1078-shared-modular-transfer/FINAL-MEMO.md) |
+| SMT2 | Shared record bound | PROVED | DERIVED | [Proof](../03-research/phase-1078-shared-modular-transfer/FINAL-MEMO.md) |
+| SMT3 | Strict sharing cost | PROVED | DERIVED | [Proof](../03-research/phase-1078-shared-modular-transfer/FINAL-MEMO.md) |
+| MOL1 | Finite orbit | PROVED | DERIVED | [Proof](../03-research/phase-1077-modular-orbit-loss/FINAL-MEMO.md) |
+| MOL2 | Spectral cost | PROVED | DERIVED | [Proof](../03-research/phase-1077-modular-orbit-loss/FINAL-MEMO.md) |
+| MOL3 | Sharp order | PROVED | DERIVED | [Proof](../03-research/phase-1077-modular-orbit-loss/FINAL-MEMO.md) |
+| MOL4 | Pointwise scores | PROVED | DERIVED | [Proof](../03-research/phase-1077-modular-orbit-loss/FINAL-MEMO.md) |
+| BMA1 | Bounded leakage | PROVED | DERIVED | [Proof](../03-research/phase-1076-bounded-modular-access/FINAL-MEMO.md) |
+| BMA2 | Matching norm cost | PROVED | DERIVED | [Proof](../03-research/phase-1076-bounded-modular-access/FINAL-MEMO.md) |
+| CSA1 | Scale estimate | PROVED | DERIVED | [Proof](../03-research/phase-1075-coherent-scale-obstruction/FINAL-MEMO.md) |
+| CSA2 | Uniform transfer | NO-GO | KILLED | [Proof](../03-research/phase-1075-coherent-scale-obstruction/FINAL-MEMO.md) |
+| CSA3 | Type III extension | PROVED | DERIVED | [Proof](../03-research/phase-1075-coherent-scale-obstruction/FINAL-MEMO.md) |
+| QMR1 | Qubit reduction | PROVED | DERIVED | [Proof](../03-research/phase-1074-qubit-resolvent/FINAL-MEMO.md) |
+| QMR2 | Time transfer | PROVED | DERIVED | [Proof](../03-research/phase-1074-qubit-resolvent/FINAL-MEMO.md) |
+| QMR3 | Integrated test | PROVED | DERIVED | [Proof](../03-research/phase-1074-qubit-resolvent/FINAL-MEMO.md) |
+| MST1 | Tail stability | PROVED | DERIVED | [Proof](../03-research/phase-1073-modular-stability/FINAL-MEMO.md) |
+| MST2 | Uniform stability | NO-GO | KILLED | [Proof](../03-research/phase-1073-modular-stability/FINAL-MEMO.md) |
+| MST3 | Reference detection | PROVED | DERIVED | [Proof](../03-research/phase-1073-modular-stability/FINAL-MEMO.md) |
+| CCT1072A | Charge converse | PROVED | DERIVED | [Proof](../03-research/phase-1072-charge-cut-teleportation/FINAL-MEMO.md) |
+| CCT1072B | Matching channel | PROVED | DERIVED | [Proof](../03-research/phase-1072-charge-cut-teleportation/FINAL-MEMO.md) |
+| CCT1072C | Shorter packets | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1072-charge-cut-teleportation/FINAL-MEMO.md) |
+| FGT1071A | Fermionic gate teleportation | PROVED | DERIVED | [Proof](../03-research/phase-1071-fermionic-gate-teleportation/FINAL-MEMO.md) |
+| FGT1071B | Growing charge bypass | PROVED | DERIVED | [Proof](../03-research/phase-1071-fermionic-gate-teleportation/FINAL-MEMO.md) |
+| FGT1071C | Thermal cost | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1071-fermionic-gate-teleportation/FINAL-MEMO.md) |
+| PCM1070A | Reference process | PROVED | DERIVED | [Proof](../03-research/phase-1070-passive-covariance-martingale/FINAL-MEMO.md) |
+| PCM1070B | Hidden rows | PROVED | DERIVED | [Proof](../03-research/phase-1070-passive-covariance-martingale/FINAL-MEMO.md) |
+| PCM1070C | Stopped accumulation | PROVED | DERIVED | [Proof](../03-research/phase-1070-passive-covariance-martingale/FINAL-MEMO.md) |
+| PCM1070D | Perfect reuse obstruction | PROVED | DERIVED | [Proof](../03-research/phase-1070-passive-covariance-martingale/FINAL-MEMO.md) |
+| PCM1070E | Thermal consequence | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1070-passive-covariance-martingale/FINAL-MEMO.md) |
+| RHT1069A | Loss model | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1069-return-hazard-threshold/FINAL-MEMO.md) |
+| RHT1069B | Divergent hazards | PROVED | DERIVED | [Proof](../03-research/phase-1069-return-hazard-threshold/FINAL-MEMO.md) |
+| RHT1069C | Thermal transfer | PROVED | DERIVED | [Proof](../03-research/phase-1069-return-hazard-threshold/FINAL-MEMO.md) |
+| RHT1069D | Summable schedule equivalence | PROVED | DERIVED | [Proof](../03-research/phase-1069-return-hazard-threshold/FINAL-MEMO.md) |
+| RTR1068A | Return stability | PROVED | DERIVED | [Proof](../03-research/phase-1068-reuse-and-thermal-risk/FINAL-MEMO.md) |
+| RTR1068B | Thermal comparison model | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1068-reuse-and-thermal-risk/FINAL-MEMO.md) |
+| RTR1068C | Prior deficit | PROVED | DERIVED | [Proof](../03-research/phase-1068-reuse-and-thermal-risk/FINAL-MEMO.md) |
+| RTR1068D | Thermal decision | PROVED | DERIVED | [Proof](../03-research/phase-1068-reuse-and-thermal-risk/FINAL-MEMO.md) |
+| ECS1067A | Charge modulus | PROVED | DERIVED | [Proof](../03-research/phase-1067-entangled-supply-stability/FINAL-MEMO.md) |
+| ECS1067B | Subset weights | PROVED | DERIVED | [Proof](../03-research/phase-1067-entangled-supply-stability/FINAL-MEMO.md) |
+| ECS1067C | Exterior interpolation | PROVED | DERIVED | [Proof](../03-research/phase-1067-entangled-supply-stability/FINAL-MEMO.md) |
+| ECS1067D | Mean charge closure | PROVED | DERIVED | [Proof](../03-research/phase-1067-entangled-supply-stability/FINAL-MEMO.md) |
+| FRS1066A | Uniform reservoir statement | PROVED | DERIVED | [Proof](../03-research/phase-1066-finite-reservoir-stability/FINAL-MEMO.md) |
+| FRS1066B | Weight pruning | PROVED | DERIVED | [Proof](../03-research/phase-1066-finite-reservoir-stability/FINAL-MEMO.md) |
+| FRS1066C | Exposure recurrence | PROVED | DERIVED | [Proof](../03-research/phase-1066-finite-reservoir-stability/FINAL-MEMO.md) |
+| FRS1066D | Uniform obstruction | PROVED | DERIVED | [Proof](../03-research/phase-1066-finite-reservoir-stability/FINAL-MEMO.md) |
+| FRS1066E | Thermal supply | PROVED | DERIVED | [Proof](../03-research/phase-1066-finite-reservoir-stability/FINAL-MEMO.md) |
+| VCL1065A | Vacuum model | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1065-vacuum-click-ladder/FINAL-MEMO.md) |
+| VCL1065B | Charge ladder | PROVED | DERIVED | [Proof](../03-research/phase-1065-vacuum-click-ladder/FINAL-MEMO.md) |
+| VCL1065C | Hidden contraction | PROVED | DERIVED | [Proof](../03-research/phase-1065-vacuum-click-ladder/FINAL-MEMO.md) |
+| VCL1065D | Vacuum modulus | PROVED | DERIVED | [Proof](../03-research/phase-1065-vacuum-click-ladder/FINAL-MEMO.md) |
+| SPA1064A | Depth modulus | PROVED | DERIVED | [Proof](../03-research/phase-1064-stable-passive-access/FINAL-MEMO.md) |
+| SPA1064B | Prefix perturbation | PROVED | DERIVED | [Proof](../03-research/phase-1064-stable-passive-access/FINAL-MEMO.md) |
+| SPA1064C | Depth averaging | PROVED | DERIVED | [Proof](../03-research/phase-1064-stable-passive-access/FINAL-MEMO.md) |
+| PAR1063A | Prefix isolation | PROVED | DERIVED | [Proof](../03-research/phase-1063-passive-access-rigidity/FINAL-MEMO.md) |
+| PAR1063B | Passive full rank | PROVED | DERIVED | [Proof](../03-research/phase-1063-passive-access-rigidity/FINAL-MEMO.md) |
+| PAR1063C | Resource separation | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1063-passive-access-rigidity/FINAL-MEMO.md) |
+| PRO1062A | Forbidden sign | NO-GO | DERIVED | [Proof](../03-research/phase-1062-passive-readout-obstruction/FINAL-MEMO.md) |
+| PRO1062B | Probe witness | PROVED | DERIVED | [Proof](../03-research/phase-1062-passive-readout-obstruction/FINAL-MEMO.md) |
+| PRO1062C | Density implementation | PROVED | DERIVED | [Proof](../03-research/phase-1062-passive-readout-obstruction/FINAL-MEMO.md) |
+| JCP1061A | Joint sign frame | PROVED | DERIVED | [Proof](../03-research/phase-1061-joint-classical-phase-record/FINAL-MEMO.md) |
+| JCP1061B | Two-coordinate thermal separation | PROVED | DERIVED | [Proof](../03-research/phase-1061-joint-classical-phase-record/FINAL-MEMO.md) |
+| SOG1060A | Shared upper bound | PROVED | DERIVED | [Proof](../03-research/phase-1060-shared-one-grant/FINAL-MEMO.md) |
+| SOG1060B | Shared attainment | PROVED | DERIVED | [Proof](../03-research/phase-1060-shared-one-grant/FINAL-MEMO.md) |
+| SOG1060C | Shared thermal access | PROVED | DERIVED | [Proof](../03-research/phase-1060-shared-one-grant/FINAL-MEMO.md) |
+| PSS1059A | Score completion | PROVED | DERIVED | [Proof](../03-research/phase-1059-plane-score-selection/FINAL-MEMO.md) |
+| PSS1059B | Weighted words | PROVED | DERIVED | [Proof](../03-research/phase-1059-plane-score-selection/FINAL-MEMO.md) |
+| PSS1059C | Nested optimization | PROVED | DERIVED | [Proof](../03-research/phase-1059-plane-score-selection/FINAL-MEMO.md) |
+| PSS1059D | Shared termination | NO-GO | DERIVED | [Proof](../03-research/phase-1059-plane-score-selection/FINAL-MEMO.md) |
+| CFD1058A | Nested stops | PROVED | DERIVED | [Proof](../03-research/phase-1058-conditional-first-direction/FINAL-MEMO.md) |
+| CFD1058B | Conditional orientation | PROVED | DERIVED | [Proof](../03-research/phase-1058-conditional-first-direction/FINAL-MEMO.md) |
+| CFD1058C | Hard cap | PROVED | DERIVED | [Proof](../03-research/phase-1058-conditional-first-direction/FINAL-MEMO.md) |
+| PSF1057A | Plane stop bound | PROVED | DERIVED | [Proof](../03-research/phase-1057-plane-skip-frontier/FINAL-MEMO.md) |
+| PSF1057B | Sharp optional cost | PROVED | DERIVED | [Proof](../03-research/phase-1057-plane-skip-frontier/FINAL-MEMO.md) |
+| PSF1057C | Finite rank comparison | PROVED | DERIVED | [Proof](../03-research/phase-1057-plane-skip-frontier/FINAL-MEMO.md) |
+| PFS1056A | Orthogonal skips | PROVED | DERIVED | [Proof](../03-research/phase-1056-plane-first-skips/FINAL-MEMO.md) |
+| PFS1056B | Plane-first compression | PROVED | DERIVED | [Proof](../03-research/phase-1056-plane-first-skips/FINAL-MEMO.md) |
+| PFS1056C | Thermal separation | PROVED | DERIVED | [Proof](../03-research/phase-1056-plane-first-skips/FINAL-MEMO.md) |
+| CHB1055A | Adaptive hole inequality | PROVED | DERIVED | [Proof](../03-research/phase-1055-collective-hole-bound/FINAL-MEMO.md) |
+| CHB1055B | Finite and asymptotic thresholds | PROVED | DERIVED | [Proof](../03-research/phase-1055-collective-hole-bound/FINAL-MEMO.md) |
+| OSS1054A | Silent obstruction | PROVED | DERIVED | [Proof](../03-research/phase-1054-optimal-silent-skip/FINAL-MEMO.md) |
+| OSS1054B | Sharp compression | PROVED | DERIVED | [Proof](../03-research/phase-1054-optimal-silent-skip/FINAL-MEMO.md) |
+| OSS1054C | Reduced rank risk | PROVED | DERIVED | [Proof](../03-research/phase-1054-optimal-silent-skip/FINAL-MEMO.md) |
+| OSS1054D | Informative skips | PROVED | DERIVED | [Proof](../03-research/phase-1054-optimal-silent-skip/FINAL-MEMO.md) |
+| APC1053A | Matched resources | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1053-adaptive-pair-compression/FINAL-MEMO.md) |
+| APC1053B | Pair compression | PROVED | DERIVED | [Proof](../03-research/phase-1053-adaptive-pair-compression/FINAL-MEMO.md) |
+| APC1053C | Finite thermal gap | PROVED | DERIVED | [Proof](../03-research/phase-1053-adaptive-pair-compression/FINAL-MEMO.md) |
+| APC1053D | Projected saturation | PROVED | DERIVED | [Proof](../03-research/phase-1053-adaptive-pair-compression/FINAL-MEMO.md) |
+| MBF1052A | Fresh mixed frontier | PROVED | DERIVED | [Proof](../03-research/phase-1052-mixed-bank-frontier/FINAL-MEMO.md) |
+| MBF1052B | Thermal risk ranking | PROVED | DERIVED | [Proof](../03-research/phase-1052-mixed-bank-frontier/FINAL-MEMO.md) |
+| RCF1051A | Matched local task | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1051-retrospective-charge-filter/FINAL-MEMO.md) |
+| RCF1051B | Charge selection | PROVED | DERIVED | [Proof](../03-research/phase-1051-retrospective-charge-filter/FINAL-MEMO.md) |
+| RCF1051C | Bounded local transfer | PROVED | DERIVED | [Proof](../03-research/phase-1051-retrospective-charge-filter/FINAL-MEMO.md) |
+| RCF1051D | Unrestricted local transfer | PROVED | DERIVED | [Proof](../03-research/phase-1051-retrospective-charge-filter/FINAL-MEMO.md) |
+| APA1050A | Timing and effects | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1050-adaptive-partner-access/FINAL-MEMO.md) |
+| APA1050B | Fresh feedback | PROVED | DERIVED | [Proof](../03-research/phase-1050-adaptive-partner-access/FINAL-MEMO.md) |
+| APA1050C | Stored access | PROVED | DERIVED | [Proof](../03-research/phase-1050-adaptive-partner-access/FINAL-MEMO.md) |
+| APA1050D | Finite transfer | PROVED | DERIVED | [Proof](../03-research/phase-1050-adaptive-partner-access/FINAL-MEMO.md) |
+| CPR1049A | Continuum access model | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1049-continuum-partner-rank/FINAL-MEMO.md) |
+| CPR1049B | Spectator and rank bound | PROVED | DERIVED | [Proof](../03-research/phase-1049-continuum-partner-rank/FINAL-MEMO.md) |
+| CPR1049C | Recovery and restoration | PROVED | DERIVED | [Proof](../03-research/phase-1049-continuum-partner-rank/FINAL-MEMO.md) |
+| AR1048A | Angular transfer | PROVED | DERIVED | [Proof](../03-research/phase-1048-angular-recovery/FINAL-MEMO.md) |
+| AR1048B | Classical saturation | PROVED | DERIVED | [Proof](../03-research/phase-1048-angular-recovery/FINAL-MEMO.md) |
+| AR1048C | Nested phase experiments | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1048-angular-recovery/FINAL-MEMO.md) |
+| DPF1047A | Block timing | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1047-delayed-phase-feedback/FINAL-MEMO.md) |
+| DPF1047B | Delayed risk | PROVED | DERIVED | [Proof](../03-research/phase-1047-delayed-phase-feedback/FINAL-MEMO.md) |
+| PPT1046A | Private timing model | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1046-private-phase-tracking/FINAL-MEMO.md) |
+| PPT1046B | Common center | PROVED | DERIVED | [Proof](../03-research/phase-1046-private-phase-tracking/FINAL-MEMO.md) |
+| PPT1046C | Projected tracking | PROVED | DERIVED | [Proof](../03-research/phase-1046-private-phase-tracking/FINAL-MEMO.md) |
+| PPT1046D | Matched gap and timing | PROVED | DERIVED | [Proof](../03-research/phase-1046-private-phase-tracking/FINAL-MEMO.md) |
+| PEE1045A | Common control envelope | PROVED | DERIVED | [Proof](../03-research/phase-1045-partner-error-envelope/FINAL-MEMO.md) |
+| PEE1045B | Lossy comparison | PROVED | DERIVED | [Proof](../03-research/phase-1045-partner-error-envelope/FINAL-MEMO.md) |
+| PEE1045C | Finite robust gap | PROVED | DERIVED | [Proof](../03-research/phase-1045-partner-error-envelope/FINAL-MEMO.md) |
+| PEE1045D | Offset ambiguity | NO-GO | DERIVED | [Proof](../03-research/phase-1045-partner-error-envelope/FINAL-MEMO.md) |
+| CFC1044A | Filtered source | PROVED | DERIVED | [Proof](../03-research/phase-1044-common-filter-certificate/FINAL-MEMO.md) |
+| CFC1044B | Finite taper | PROVED | DERIVED | [Proof](../03-research/phase-1044-common-filter-certificate/FINAL-MEMO.md) |
+| CFC1044C | Shared caps | PROVED | DERIVED | [Proof](../03-research/phase-1044-common-filter-certificate/FINAL-MEMO.md) |
+| CFC1044D | Risk under caps | PROVED | DERIVED | [Proof](../03-research/phase-1044-common-filter-certificate/FINAL-MEMO.md) |
+| TPS1043A | Thermal block approximation | PROVED | DERIVED | [Proof](../03-research/phase-1043-thermal-partner-separation/FINAL-MEMO.md) |
+| TPS1043B | Partner capture | PROVED | DERIVED | [Proof](../03-research/phase-1043-thermal-partner-separation/FINAL-MEMO.md) |
+| TPS1043C | Matched risk converse | PROVED | DERIVED | [Proof](../03-research/phase-1043-thermal-partner-separation/FINAL-MEMO.md) |
+| TPS1043D | Paid separation | PROVED | DERIVED | [Proof](../03-research/phase-1043-thermal-partner-separation/FINAL-MEMO.md) |
+| MRA1042A | Nominal matched simulation | NO-GO | DERIVED | [Proof](../03-research/phase-1042-matched-readout-audit/FINAL-MEMO.md) |
+| MRA1042B | Correlated concentration | PROVED | DERIVED | [Proof](../03-research/phase-1042-matched-readout-audit/FINAL-MEMO.md) |
+| MRA1042C | Finite error envelope | PROVED | DERIVED | [Proof](../03-research/phase-1042-matched-readout-audit/FINAL-MEMO.md) |
+| MRA1042D | Control tolerance | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1042-matched-readout-audit/FINAL-MEMO.md) |
+| FSR1041A | Finite causal controls | PROVED | DERIVED | [Proof](../03-research/phase-1041-finite-shared-readout/FINAL-MEMO.md) |
+| FSR1041B | Correlated row law | PROVED | DERIVED | [Proof](../03-research/phase-1041-finite-shared-readout/FINAL-MEMO.md) |
+| FSR1041C | Paid risk bound | PROVED | DERIVED | [Proof](../03-research/phase-1041-finite-shared-readout/FINAL-MEMO.md) |
+| FSR1041D | Resource scope | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1041-finite-shared-readout/FINAL-MEMO.md) |
+| SLW1040A | Scaled waveform | PROVED | DERIVED | [Proof](../03-research/phase-1040-scaled-linewidth/FINAL-MEMO.md) |
+| SLW1040B | Scaled block | PROVED | DERIVED | [Proof](../03-research/phase-1040-scaled-linewidth/FINAL-MEMO.md) |
+| SLW1040C | Switching threshold | PROVED | DERIVED | [Proof](../03-research/phase-1040-scaled-linewidth/FINAL-MEMO.md) |
+| SLW1040D | Finite-shot diagnostic | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1040-scaled-linewidth/FINAL-MEMO.md) |
+| SCB1039A | Shared protocol | PROVED | DERIVED | [Proof](../03-research/phase-1039-shared-contact-budget/FINAL-MEMO.md) |
+| SCB1039B | Transport expansion | PROVED | DERIVED | [Proof](../03-research/phase-1039-shared-contact-budget/FINAL-MEMO.md) |
+| SCB1039C | Joint records | PROVED | DERIVED | [Proof](../03-research/phase-1039-shared-contact-budget/FINAL-MEMO.md) |
+| SCB1039D | Amortized phase recovery | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1039-shared-contact-budget/FINAL-MEMO.md) |
+| FSC1038A | Finite guard | PROVED | DERIVED | [Proof](../03-research/phase-1038-finite-cycle-switching/FINAL-MEMO.md) |
+| FSC1038B | Idle switching | PROVED | DERIVED | [Proof](../03-research/phase-1038-finite-cycle-switching/FINAL-MEMO.md) |
+| FSC1038C | Driven switching | PROVED | DERIVED | [Proof](../03-research/phase-1038-finite-cycle-switching/FINAL-MEMO.md) |
+| FSC1038D | Cycle duration obstruction | NO-GO | DERIVED | [Proof](../03-research/phase-1038-finite-cycle-switching/FINAL-MEMO.md) |
+| FCT1037A | Filtered inverse drive | PROVED | DERIVED | [Proof](../03-research/phase-1037-filtered-causal-transport/FINAL-MEMO.md) |
+| FCT1037B | Hopping estimates | PROVED | DERIVED | [Proof](../03-research/phase-1037-filtered-causal-transport/FINAL-MEMO.md) |
+| FCT1037C | Relative moments | PROVED | DERIVED | [Proof](../03-research/phase-1037-filtered-causal-transport/FINAL-MEMO.md) |
+| FCT1037D | Return and transport | PROVED | DERIVED | [Proof](../03-research/phase-1037-filtered-causal-transport/FINAL-MEMO.md) |
+| CAT10361 | Causal column | PROVED | DERIVED | [Proof](../03-research/phase-1036-causal-transport/FINAL-MEMO.md) |
+| CAT10362 | Joint translation | PROVED | DERIVED | [Proof](../03-research/phase-1036-causal-transport/FINAL-MEMO.md) |
+| CAT10363 | Separate moment failure | NO-GO | DERIVED | [Proof](../03-research/phase-1036-causal-transport/FINAL-MEMO.md) |
+| CAT10364 | Transfer frontier | PROVED | DERIVED | [Proof](../03-research/phase-1036-causal-transport/FINAL-MEMO.md) |
+| CSL1 | Leakage exponent | PROVED | DERIVED | [Proof](../03-research/phase-1035-compact-source-leakage/FINAL-MEMO.md) |
+| CSL2 | Compact frontier | PROVED | DERIVED | [Proof](../03-research/phase-1035-compact-source-leakage/FINAL-MEMO.md) |
+| CSL3 | Supported construction | PROVED | DERIVED | [Proof](../03-research/phase-1035-compact-source-leakage/FINAL-MEMO.md) |
+| CSL4 | Leakage regimes | PROVED | DERIVED | [Proof](../03-research/phase-1035-compact-source-leakage/FINAL-MEMO.md) |
+| DTL1 | Preparation functional | PROVED | DERIVED | [Proof](../03-research/phase-1034-duration-transport-law/FINAL-MEMO.md) |
+| DTL2 | Duration converse | PROVED | DERIVED | [Proof](../03-research/phase-1034-duration-transport-law/FINAL-MEMO.md) |
+| DTL3 | Matched tail | PROVED | DERIVED | [Proof](../03-research/phase-1034-duration-transport-law/FINAL-MEMO.md) |
+| DTL4 | RMS rate ratio | PROVED | DERIVED | [Proof](../03-research/phase-1034-duration-transport-law/FINAL-MEMO.md) |
+| ATF1 | Transport controls | PROVED | DERIVED | [Proof](../03-research/phase-1033-absolute-transport-frontier/FINAL-MEMO.md) |
+| ATF2 | Near-zero column price | PROVED | DERIVED | [Proof](../03-research/phase-1033-absolute-transport-frontier/FINAL-MEMO.md) |
+| ATF3 | Uniform converse | PROVED | DERIVED | [Proof](../03-research/phase-1033-absolute-transport-frontier/FINAL-MEMO.md) |
+| ATF4 | Matched transport law | PROVED | DERIVED | [Proof](../03-research/phase-1033-absolute-transport-frontier/FINAL-MEMO.md) |
+| HDR1 | Compensating rotations | PROVED | DERIVED | [Proof](../03-research/phase-1032-hidden-redistribution/FINAL-MEMO.md) |
+| HDR2 | Phase retention | PROVED | DERIVED | [Proof](../03-research/phase-1032-hidden-redistribution/FINAL-MEMO.md) |
+| HDR3 | Thermal overwrite | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1032-hidden-redistribution/FINAL-MEMO.md) |
+| HDR4 | Final transfer insufficiency | NO-GO | DERIVED | [Proof](../03-research/phase-1032-hidden-redistribution/FINAL-MEMO.md) |
+| THB1 | Signed moment existence | PROVED | DERIVED | [Proof](../03-research/phase-1031-thermal-hole-budget/FINAL-MEMO.md) |
+| THB2 | Charge and net energy | PROVED | DERIVED | [Proof](../03-research/phase-1031-thermal-hole-budget/FINAL-MEMO.md) |
+| THB3 | Memory variance saturation | PROVED | DERIVED | [Proof](../03-research/phase-1031-thermal-hole-budget/FINAL-MEMO.md) |
+| THB4 | Net pricing failure | NO-GO | DERIVED | [Proof](../03-research/phase-1031-thermal-hole-budget/FINAL-MEMO.md) |
+| PRC1 | Net transport cost | PROVED | DERIVED | [Proof](../03-research/phase-1030-passive-redistribution-cost/FINAL-MEMO.md) |
+| PRC2 | Local distortion bound | PROVED | DERIVED | [Proof](../03-research/phase-1030-passive-redistribution-cost/FINAL-MEMO.md) |
+| PRC3 | Amplitude rigidity | PROVED | DERIVED | [Proof](../03-research/phase-1030-passive-redistribution-cost/FINAL-MEMO.md) |
+| PRC4 | Redistribution optimum | PROVED | DERIVED | [Proof](../03-research/phase-1030-passive-redistribution-cost/FINAL-MEMO.md) |
+| PSO1 | Exchange energy | PROVED | DERIVED | [Proof](../03-research/phase-1029-positive-source-optimum/FINAL-MEMO.md) |
+| PSO2 | Signal compression | PROVED | DERIVED | [Proof](../03-research/phase-1029-positive-source-optimum/FINAL-MEMO.md) |
+| PSO3 | Source optimum | PROVED | DERIVED | [Proof](../03-research/phase-1029-positive-source-optimum/FINAL-MEMO.md) |
+| PSO4 | Energy rigidity | PROVED | DERIVED | [Proof](../03-research/phase-1029-positive-source-optimum/FINAL-MEMO.md) |
+| TSR1 | Naive thermal addition | NO-GO | KILLED | [Proof](../03-research/phase-1028-thermal-source-rotation/FINAL-MEMO.md) |
+| TSR2 | Passive thermal exchange | PROVED | DERIVED | [Proof](../03-research/phase-1028-thermal-source-rotation/FINAL-MEMO.md) |
+| TSR3 | Thermal quotient | PROVED | DERIVED | [Proof](../03-research/phase-1028-thermal-source-rotation/FINAL-MEMO.md) |
+| TSR4 | Sharp thermal interpolation | PROVED | DERIVED | [Proof](../03-research/phase-1028-thermal-source-rotation/FINAL-MEMO.md) |
+| TSR5 | Distinct cooling scales | PROVED | DERIVED | [Proof](../03-research/phase-1028-thermal-source-rotation/FINAL-MEMO.md) |
+| TVC1 | Thermal comparison | PROVED | DERIVED | [Proof](../03-research/phase-1027-thermal-vacancy-crossover/FINAL-MEMO.md) |
+| TVC2 | Thermal spectral weight | PROVED | DERIVED | [Proof](../03-research/phase-1027-thermal-vacancy-crossover/FINAL-MEMO.md) |
+| TVC3 | Thermal RMS cost | PROVED | DERIVED | [Proof](../03-research/phase-1027-thermal-vacancy-crossover/FINAL-MEMO.md) |
+| TVC4 | Cooling regimes | PROVED | DERIVED | [Proof](../03-research/phase-1027-thermal-vacancy-crossover/FINAL-MEMO.md) |
+| LRF1 | Lossy capture | PROVED | DERIVED | [Proof](../03-research/phase-1026-loss-reservoir-frontier/FINAL-MEMO.md) |
+| LRF2 | Collective loss converse | PROVED | DERIVED | [Proof](../03-research/phase-1026-loss-reservoir-frontier/FINAL-MEMO.md) |
+| LRF3 | Vacancy frontier | PROVED | DERIVED | [Proof](../03-research/phase-1026-loss-reservoir-frontier/FINAL-MEMO.md) |
+| LRF4 | Equal transmission comparison | PROVED | DERIVED | [Proof](../03-research/phase-1026-loss-reservoir-frontier/FINAL-MEMO.md) |
+| RAF1 | RMS converse | PROVED | DERIVED | [Proof](../03-research/phase-1025-rms-aperture-frontier/FINAL-MEMO.md) |
+| RAF2 | Matching capture | PROVED | DERIVED | [Proof](../03-research/phase-1025-rms-aperture-frontier/FINAL-MEMO.md) |
+| RAF3 | Bandwidth threshold | PROVED | DERIVED | [Proof](../03-research/phase-1025-rms-aperture-frontier/FINAL-MEMO.md) |
+| CAI1 | Complex optimum | PROVED | DERIVED | [Proof](../03-research/phase-1024-complex-aperture-information/FINAL-MEMO.md) |
+| CAI2 | Full aperture converse | PROVED | DERIVED | [Proof](../03-research/phase-1024-complex-aperture-information/FINAL-MEMO.md) |
+| CAI3 | Paid circular risk | PROVED | DERIVED | [Proof](../03-research/phase-1024-complex-aperture-information/FINAL-MEMO.md) |
+| CSP1 | Retained phase experiment | PROVED | DERIVED | [Proof](../03-research/phase-1023-calibrated-soft-phase/FINAL-MEMO.md) |
+| CSP2 | Real waveform optimum | PROVED | DERIVED | [Proof](../03-research/phase-1023-calibrated-soft-phase/FINAL-MEMO.md) |
+| CSP3 | Calibrated circular risk | PROVED | DERIVED | [Proof](../03-research/phase-1023-calibrated-soft-phase/FINAL-MEMO.md) |
+| FMR1 | Response coefficient | PROVED | DERIVED | [Proof](../03-research/phase-1022-filled-memory-response/FINAL-MEMO.md) |
+| FMR2 | Uniform residual | PROVED | DERIVED | [Proof](../03-research/phase-1022-filled-memory-response/FINAL-MEMO.md) |
+| FMR3 | Diameter asymptotics | PROVED | DERIVED | [Proof](../03-research/phase-1022-filled-memory-response/FINAL-MEMO.md) |
+| FMR4 | Alarm cap | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1022-filled-memory-response/FINAL-MEMO.md) |
+| MAA1 | Arbitrary-memory energy bound | PROVED | DERIVED | [Proof](../03-research/phase-1021-memory-assisted-aperture/FINAL-MEMO.md) |
+| MAA2 | Shared-electron leading law | PROVED | DERIVED | [Proof](../03-research/phase-1021-memory-assisted-aperture/FINAL-MEMO.md) |
+| MAA3 | Conditional energy transfer | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1021-memory-assisted-aperture/FINAL-MEMO.md) |
+| IRT1 | Sharp audit factor | PROVED | DERIVED | [Proof](../03-research/phase-1020-interleaved-route-test/FINAL-MEMO.md) |
+| IRT2 | Restricted decision norm | PROVED | DERIVED | [Proof](../03-research/phase-1020-interleaved-route-test/FINAL-MEMO.md) |
+| IRT3 | Paid random audit | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1020-interleaved-route-test/FINAL-MEMO.md) |
+| IAC1 | Outcome-only isolation | NO-GO | KILLED | [Proof](../03-research/phase-1019-isolation-audit-cost/FINAL-MEMO.md) |
+| IAC2 | Direct channel audit | PROVED | DERIVED | [Proof](../03-research/phase-1019-isolation-audit-cost/FINAL-MEMO.md) |
+| IAC3 | Alarm adjusted test | PROVED | DERIVED | [Proof](../03-research/phase-1019-isolation-audit-cost/FINAL-MEMO.md) |
+| IAC4 | Conditional monitored power | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1019-isolation-audit-cost/FINAL-MEMO.md) |
+| BSL1 | Two-link communication ceiling | PROVED | DERIVED | [Proof](../03-research/phase-1018-bounded-setting-leakage/FINAL-MEMO.md) |
+| BSL2 | Switch dephasing bound | PROVED | DERIVED | [Proof](../03-research/phase-1018-bounded-setting-leakage/FINAL-MEMO.md) |
+| BSL3 | Robust alignment and parity | PROVED | DERIVED | [Proof](../03-research/phase-1018-bounded-setting-leakage/FINAL-MEMO.md) |
+| BSL4 | Adjusted local test | PROVED | DERIVED | [Proof](../03-research/phase-1018-bounded-setting-leakage/FINAL-MEMO.md) |
+| DPT1 | Physical detector swapping | PROVED | DERIVED | [Proof](../03-research/phase-1017-drifting-pair-test/FINAL-MEMO.md) |
+| DPT2 | Randomized drift tracking | PROVED | DERIVED | [Proof](../03-research/phase-1017-drifting-pair-test/FINAL-MEMO.md) |
+| DPT3 | Gaussian parity correction | PROVED | DERIVED | [Proof](../03-research/phase-1017-drifting-pair-test/FINAL-MEMO.md) |
+| DPT4 | Coupled loss contraction | PROVED | DERIVED | [Proof](../03-research/phase-1017-drifting-pair-test/FINAL-MEMO.md) |
+| DPT5 | Joint drift verdict | PROVED | DERIVED | [Proof](../03-research/phase-1017-drifting-pair-test/FINAL-MEMO.md) |
+| UPL1 | Continuous alignment | PROVED | DERIVED | [Proof](../03-research/phase-1016-unknown-phase-loss-test/FINAL-MEMO.md) |
+| UPL2 | Even occupation penalty | PROVED | DERIVED | [Proof](../03-research/phase-1016-unknown-phase-loss-test/FINAL-MEMO.md) |
+| UPL3 | Aligned local test | PROVED | DERIVED | [Proof](../03-research/phase-1016-unknown-phase-loss-test/FINAL-MEMO.md) |
+| UPL4 | Paid joint verdict | PROVED | DERIVED | [Proof](../03-research/phase-1016-unknown-phase-loss-test/FINAL-MEMO.md) |
+| LRF1 | Full record local criterion | PROVED | DERIVED | [Proof](../03-research/phase-1015-loss-record-frontier/FINAL-MEMO.md) |
+| LRF2 | Local separation at 80 percent | NO-GO | KILLED | [Proof](../03-research/phase-1015-loss-record-frontier/FINAL-MEMO.md) |
+| LRF3 | Two assignment test | PROVED | DERIVED | [Proof](../03-research/phase-1015-loss-record-frontier/FINAL-MEMO.md) |
+| CPW1 | Four-mode common capture | PROVED | DERIVED | [Proof](../03-research/phase-1014-continuous-pair-witness/FINAL-MEMO.md) |
+| CPW2 | Continuous pair witness nulls | PROVED | DERIVED | [Proof](../03-research/phase-1014-continuous-pair-witness/FINAL-MEMO.md) |
+| CPW3 | Paid orientation and testing | PROVED | DERIVED | [Proof](../03-research/phase-1014-continuous-pair-witness/FINAL-MEMO.md) |
+| CPW4 | Zero-assigned efficiency stress | NO-GO | KILLED | [Proof](../03-research/phase-1014-continuous-pair-witness/FINAL-MEMO.md) |
+| IRL1 | Independent cumulant slope | PROVED | DERIVED | [Proof](../03-research/phase-1013-interacting-remix-law/FINAL-MEMO.md) |
+| IRL2 | Global sector bound | PROVED | DERIVED | [Proof](../03-research/phase-1013-interacting-remix-law/FINAL-MEMO.md) |
+| IRL3 | Full interval minimax order | PROVED | DERIVED | [Proof](../03-research/phase-1013-interacting-remix-law/FINAL-MEMO.md) |
+| IRL4 | Correlated pair reversal | PROVED | DERIVED | [Proof](../03-research/phase-1013-interacting-remix-law/FINAL-MEMO.md) |
+| IRL5 | Pair risk and dephasing control | PROVED | DERIVED | [Proof](../03-research/phase-1013-interacting-remix-law/FINAL-MEMO.md) |
+| CRG1 | Sector remix gain | PROVED | DERIVED | [Proof](../03-research/phase-1012-coherent-remix-gap/FINAL-MEMO.md) |
+| CRG2 | Loss residual certificate | PROVED | DERIVED | [Proof](../03-research/phase-1012-coherent-remix-gap/FINAL-MEMO.md) |
+| CRG3 | Finite local minimax order | PROVED | DERIVED | [Proof](../03-research/phase-1012-coherent-remix-gap/FINAL-MEMO.md) |
+| BFC1 | Blind erasure order | PROVED | DERIVED | [Proof](../03-research/phase-1011-blind-family-ceiling/FINAL-MEMO.md) |
+| BFC2 | Odd reference ceiling | PROVED | DERIVED | [Proof](../03-research/phase-1011-blind-family-ceiling/FINAL-MEMO.md) |
+| BFC3 | Blind split advantage | NO-GO | KILLED | [Proof](../03-research/phase-1011-blind-family-ceiling/FINAL-MEMO.md) |
+| BPS1 | Blind exchange criterion | PROVED | DERIVED | [Proof](../03-research/phase-1010-blind-plane-separation/FINAL-MEMO.md) |
+| BPS2 | Blind even plane identification | NO-GO | KILLED | [Proof](../03-research/phase-1010-blind-plane-separation/FINAL-MEMO.md) |
+| BPS3 | Sideband construction | PROVED | DERIVED | [Proof](../03-research/phase-1010-blind-plane-separation/FINAL-MEMO.md) |
+| BPS4 | Continuous coincidence estimator | PROVED | DERIVED | [Proof](../03-research/phase-1010-blind-plane-separation/FINAL-MEMO.md) |
+| OPO1 | Occupied leakage bound | PROVED | DERIVED | [Proof](../03-research/phase-1009-occupied-plane-order/FINAL-MEMO.md) |
+| OPO2 | Disclosed experiment order | PROVED | DERIVED | [Proof](../03-research/phase-1009-occupied-plane-order/FINAL-MEMO.md) |
+| OPO3 | Occupied information ratio | PROVED | DERIVED | [Proof](../03-research/phase-1009-occupied-plane-order/FINAL-MEMO.md) |
+| OPO4 | Paid minimax separation | PROVED | DERIVED | [Proof](../03-research/phase-1009-occupied-plane-order/FINAL-MEMO.md) |
+| MPO1 | Tapered plane design | PROVED | DERIVED | [Proof](../03-research/phase-1008-matched-plane-order/FINAL-MEMO.md) |
+| MPO2 | Physical caps and overlaps | PROVED | DERIVED | [Proof](../03-research/phase-1008-matched-plane-order/FINAL-MEMO.md) |
+| MPO3 | Randomized experiment order | PROVED | DERIVED | [Proof](../03-research/phase-1008-matched-plane-order/FINAL-MEMO.md) |
+| MPO4 | Balanced Fisher separation | PROVED | DERIVED | [Proof](../03-research/phase-1008-matched-plane-order/FINAL-MEMO.md) |
+| FBM1 | Digital tables | PROVED | DERIVED | [Proof](../03-research/phase-1007-fixed-bin-monitor/FINAL-MEMO.md) |
+| FBM2 | Hidden energy control | PROVED | DERIVED | [Proof](../03-research/phase-1007-fixed-bin-monitor/FINAL-MEMO.md) |
+| FBM3 | Quantized acceptance test | PROVED | DERIVED | [Proof](../03-research/phase-1007-fixed-bin-monitor/FINAL-MEMO.md) |
+| FBM4 | Paid fixed-bin risk | PROVED | DERIVED | [Proof](../03-research/phase-1007-fixed-bin-monitor/FINAL-MEMO.md) |
+| OPM1 | Capture gradient projections | PROVED | DERIVED | [Proof](../03-research/phase-1006-operational-monitor/FINAL-MEMO.md) |
+| OPM2 | Projection remainder | PROVED | DERIVED | [Proof](../03-research/phase-1006-operational-monitor/FINAL-MEMO.md) |
+| OPM3 | Operational excess precision | PROVED | DERIVED | [Proof](../03-research/phase-1006-operational-monitor/FINAL-MEMO.md) |
+| OPM4 | Paid monitor budget | PROVED | DERIVED | [Proof](../03-research/phase-1006-operational-monitor/FINAL-MEMO.md) |
+| TMB1 | Temporal monitoring | PROVED | DERIVED | [Proof](../03-research/phase-1005-time-monitor-budget/FINAL-MEMO.md) |
+| TMB2 | Paid risk and abstention | PROVED | DERIVED | [Proof](../03-research/phase-1005-time-monitor-budget/FINAL-MEMO.md) |
+| TMB3 | Necessary fixed allocation | PROVED | DERIVED | [Proof](../03-research/phase-1005-time-monitor-budget/FINAL-MEMO.md) |
+| TMB4 | Unrestricted waveform certification | NO-GO | KILLED | [Proof](../03-research/phase-1005-time-monitor-budget/FINAL-MEMO.md) |
+| STC1 | Reset harmonic certificate | PROVED | DERIVED | [Proof](../03-research/phase-1004-sampled-transfer-certificate/FINAL-MEMO.md) |
+| STC2 | Third derivative energies | PROVED | DERIVED | [Proof](../03-research/phase-1004-sampled-transfer-certificate/FINAL-MEMO.md) |
+| STC3 | Finite grid without delay control | NO-GO | KILLED | [Proof](../03-research/phase-1004-sampled-transfer-certificate/FINAL-MEMO.md) |
+| PTE1 | Capture stability identity | PROVED | DERIVED | [Proof](../03-research/phase-1003-physical-transfer-envelope/FINAL-MEMO.md) |
+| PTE2 | Baseband transfer | PROVED | DERIVED | [Proof](../03-research/phase-1003-physical-transfer-envelope/FINAL-MEMO.md) |
+| PTE3 | Clock and thermal loss | PROVED | DERIVED | [Proof](../03-research/phase-1003-physical-transfer-envelope/FINAL-MEMO.md) |
+| PTE4 | Joint sufficient tolerances | PROVED | DERIVED | [Proof](../03-research/phase-1003-physical-transfer-envelope/FINAL-MEMO.md) |
+| PTE5 | Separate magnitude certification | NO-GO | KILLED | [Proof](../03-research/phase-1003-physical-transfer-envelope/FINAL-MEMO.md) |
+| SO1002A | Stationary orientation criterion | PROVED | DERIVED | [Proof](../03-research/phase-1002-stationary-orientation/FINAL-MEMO.md) |
+| SO1002B | Odd envelope reference | PROVED | DERIVED | [Proof](../03-research/phase-1002-stationary-orientation/FINAL-MEMO.md) |
+| SO1002C | Paid orientation risk | PROVED | DERIVED | [Proof](../03-research/phase-1002-stationary-orientation/FINAL-MEMO.md) |
+| SO1002D | Independent orientation transfer | NO-GO | KILLED | [Proof](../03-research/phase-1002-stationary-orientation/FINAL-MEMO.md) |
+| BCC1 | Oriented overlap ratio | PROVED | DERIVED | [Proof](../03-research/phase-1001-blank-calibrated-coherence/FINAL-MEMO.md) |
+| BCC2 | Blank calibrated risk | PROVED | DERIVED | [Proof](../03-research/phase-1001-blank-calibrated-coherence/FINAL-MEMO.md) |
+| BCC3 | Stationary efficient information | PROVED | DERIVED | [Proof](../03-research/phase-1001-blank-calibrated-coherence/FINAL-MEMO.md) |
+| BCC4 | Unlabelled handedness recovery | NO-GO | KILLED | [Proof](../03-research/phase-1001-blank-calibrated-coherence/FINAL-MEMO.md) |
+| CR1000A | Coverage obstruction | PROVED | DERIVED | [Proof](../03-research/phase-1000-coverage-recovery/FINAL-MEMO.md) |
+| CR1000B | Finite response slope | PROVED | DERIVED | [Proof](../03-research/phase-1000-coverage-recovery/FINAL-MEMO.md) |
+| CR1000C | Calibrated risk | PROVED | DERIVED | [Proof](../03-research/phase-1000-coverage-recovery/FINAL-MEMO.md) |
+| APC999A | Local rotation bound | PROVED | DERIVED | [Proof](../03-research/phase-999-aperture-phase-ceiling/FINAL-MEMO.md) |
+| APC999B | Continuous Pauli construction | PROVED | DERIVED | [Proof](../03-research/phase-999-aperture-phase-ceiling/FINAL-MEMO.md) |
+| APC999C | Uniform macroscopic guarantee | NO-GO | KILLED | [Proof](../03-research/phase-999-aperture-phase-ceiling/FINAL-MEMO.md) |
+| OLS1 | Real library stability | PROVED | DERIVED | [Proof](../03-research/phase-998-observable-stability/FINAL-MEMO.md) |
+| OLS2 | Pooled spectral inversion | PROVED | DERIVED | [Proof](../03-research/phase-998-observable-stability/FINAL-MEMO.md) |
+| OLS3 | Uniform calibration and converse | PROVED | DERIVED | [Proof](../03-research/phase-998-observable-stability/FINAL-MEMO.md) |
+| IJC1 | Individual criterion | PROVED | DERIVED | [Proof](../03-research/phase-997-individual-jet-criterion/FINAL-MEMO.md) |
+| IJC2 | Local ideal quotient | PROVED | DERIVED | [Proof](../03-research/phase-997-individual-jet-criterion/FINAL-MEMO.md) |
+| IJC3 | Separating jet | PROVED | DERIVED | [Proof](../03-research/phase-997-individual-jet-criterion/FINAL-MEMO.md) |
+| IJC4 | Aperture division | PROVED | DERIVED | [Proof](../03-research/phase-997-individual-jet-criterion/FINAL-MEMO.md) |
+| IJC5 | Blind moment fit | PROVED | DERIVED | [Proof](../03-research/phase-997-individual-jet-criterion/FINAL-MEMO.md) |
+| RIC1 | Universal criterion | PROVED | DERIVED | [Proof](../03-research/phase-996-report-ideal-criterion/FINAL-MEMO.md) |
+| RIC2 | Signed implementation | PROVED | DERIVED | [Proof](../03-research/phase-996-report-ideal-criterion/FINAL-MEMO.md) |
+| RIC3 | Blind certificate | PROVED | DERIVED | [Proof](../03-research/phase-996-report-ideal-criterion/FINAL-MEMO.md) |
+| RIC4 | Regular zeros | PROVED | DERIVED | [Proof](../03-research/phase-996-report-ideal-criterion/FINAL-MEMO.md) |
+| RIC5 | One pole | PROVED | DERIVED | [Proof](../03-research/phase-996-report-ideal-criterion/FINAL-MEMO.md) |
+| RIC6 | Two poles | PROVED | DERIVED | [Proof](../03-research/phase-996-report-ideal-criterion/FINAL-MEMO.md) |
+| RIC7 | Physical realization | PROVED | DERIVED | [Proof](../03-research/phase-996-report-ideal-criterion/FINAL-MEMO.md) |
+| RIC8 | Laurent controls | NUMERICAL | DERIVED | [Proof](../03-research/phase-996-report-ideal-criterion/FINAL-MEMO.md) |
+| AMC1 | Anchored criterion | PROVED | DERIVED | [Proof](../03-research/phase-995-anchored-menu-criterion/FINAL-MEMO.md) |
+| AMC2 | Common zero | PROVED | DERIVED | [Proof](../03-research/phase-995-anchored-menu-criterion/FINAL-MEMO.md) |
+| AMC3 | Polynomial reduction | PROVED | DERIVED | [Proof](../03-research/phase-995-anchored-menu-criterion/FINAL-MEMO.md) |
+| AMC4 | Measurement and pilots | PROVED | DERIVED | [Proof](../03-research/phase-995-anchored-menu-criterion/FINAL-MEMO.md) |
+| AMC5 | Equal spectra counterexample | PROVED | DERIVED | [Proof](../03-research/phase-995-anchored-menu-criterion/FINAL-MEMO.md) |
+| PSL1 | Posterior spectrum law | PROVED | DERIVED | [Proof](../03-research/phase-994-posterior-spectrum-law/FINAL-MEMO.md) |
+| PSL2 | Contrast interpolation | PROVED | DERIVED | [Proof](../03-research/phase-994-posterior-spectrum-law/FINAL-MEMO.md) |
+| PSL3 | Adaptive converse | PROVED | DERIVED | [Proof](../03-research/phase-994-posterior-spectrum-law/FINAL-MEMO.md) |
+| PSL4 | Posterior variance | PROVED | DERIVED | [Proof](../03-research/phase-994-posterior-spectrum-law/FINAL-MEMO.md) |
+| PSL5 | Rational controls | NUMERICAL | DERIVED | [Proof](../03-research/phase-994-posterior-spectrum-law/FINAL-MEMO.md) |
+| ARG1 | Contrast bounds | PROVED | DERIVED | [Proof](../03-research/phase-993-asymmetric-record-geometry/FINAL-MEMO.md) |
+| ARG2 | Calibration bank | PROVED | DERIVED | [Proof](../03-research/phase-993-asymmetric-record-geometry/FINAL-MEMO.md) |
+| ARG3 | Estimated inverse | PROVED | DERIVED | [Proof](../03-research/phase-993-asymmetric-record-geometry/FINAL-MEMO.md) |
+| ARG4 | Pair converse | PROVED | DERIVED | [Proof](../03-research/phase-993-asymmetric-record-geometry/FINAL-MEMO.md) |
+| ARG5 | Equal information example | PROVED | DERIVED | [Proof](../03-research/phase-993-asymmetric-record-geometry/FINAL-MEMO.md) |
+| ARG6 | Correlated report failure | NO-GO | DERIVED | [Proof](../03-research/phase-993-asymmetric-record-geometry/FINAL-MEMO.md) |
+| ARG7 | Posterior controls | NUMERICAL | DERIVED | [Proof](../03-research/phase-993-asymmetric-record-geometry/FINAL-MEMO.md) |
+| BRC1 | Adaptive report exponent | PROVED | DERIVED | [Proof](../03-research/phase-992-blind-report-calibration/FINAL-MEMO.md) |
+| BRC2 | Endpoint contrast | PROVED | DERIVED | [Proof](../03-research/phase-992-blind-report-calibration/FINAL-MEMO.md) |
+| BRC3 | Tag selection | PROVED | DERIVED | [Proof](../03-research/phase-992-blind-report-calibration/FINAL-MEMO.md) |
+| BRC4 | Spread cancellation | PROVED | DERIVED | [Proof](../03-research/phase-992-blind-report-calibration/FINAL-MEMO.md) |
+| BRC5 | Pilot lower bound | PROVED | DERIVED | [Proof](../03-research/phase-992-blind-report-calibration/FINAL-MEMO.md) |
+| BRC6 | Decoder identities | NUMERICAL | DERIVED | [Proof](../03-research/phase-992-blind-report-calibration/FINAL-MEMO.md) |
+| NPR1 | Report law | PROVED | DERIVED | [Proof](../03-research/phase-991-noisy-pole-record/FINAL-MEMO.md) |
+| NPR2 | Posterior decoder | PROVED | DERIVED | [Proof](../03-research/phase-991-noisy-pole-record/FINAL-MEMO.md) |
+| NPR3 | Hidden response | PROVED | DERIVED | [Proof](../03-research/phase-991-noisy-pole-record/FINAL-MEMO.md) |
+| NPR4 | Common residual | PROVED | DERIVED | [Proof](../03-research/phase-991-noisy-pole-record/FINAL-MEMO.md) |
+| NPR5 | Adaptive converse | PROVED | DERIVED | [Proof](../03-research/phase-991-noisy-pole-record/FINAL-MEMO.md) |
+| NPR6 | Report examples | PROVED | DERIVED | [Proof](../03-research/phase-991-noisy-pole-record/FINAL-MEMO.md) |
+| NPR7 | Finite report checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-991-noisy-pole-record/FINAL-MEMO.md) |
+| CGL1 | Static gap law | PROVED | DERIVED | [Proof](../03-research/phase-990-calibrated-gap-law/FINAL-MEMO.md) |
+| CGL2 | Memory robust pilot | PROVED | DERIVED | [Proof](../03-research/phase-990-calibrated-gap-law/FINAL-MEMO.md) |
+| CGL3 | Unequal gaps | PROVED | DERIVED | [Proof](../03-research/phase-990-calibrated-gap-law/FINAL-MEMO.md) |
+| CGL4 | Endpoint alternatives | PROVED | DERIVED | [Proof](../03-research/phase-990-calibrated-gap-law/FINAL-MEMO.md) |
+| CGL5 | Spectral gap converse | PROVED | DERIVED | [Proof](../03-research/phase-990-calibrated-gap-law/FINAL-MEMO.md) |
+| TNR1 | Transient experiment | PROVED | DERIVED | [Proof](../03-research/phase-989-transient-null-rows/FINAL-MEMO.md) |
+| TNR2 | Local cancellation | PROVED | DERIVED | [Proof](../03-research/phase-989-transient-null-rows/FINAL-MEMO.md) |
+| TNR3 | Common probes | PROVED | DERIVED | [Proof](../03-research/phase-989-transient-null-rows/FINAL-MEMO.md) |
+| TNR4 | Quadratic extraction | PROVED | DERIVED | [Proof](../03-research/phase-989-transient-null-rows/FINAL-MEMO.md) |
+| TNR5 | Coarse resolution | NO-GO | DERIVED | [Proof](../03-research/phase-989-transient-null-rows/FINAL-MEMO.md) |
+| PSR1 | Travel law | PROVED | DERIVED | [Proof](../03-research/phase-988-pole-span-rate/FINAL-MEMO.md) |
+| PSR2 | Bias cancellation | PROVED | DERIVED | [Proof](../03-research/phase-988-pole-span-rate/FINAL-MEMO.md) |
+| PSR3 | Simultaneous zero | PROVED | DERIVED | [Proof](../03-research/phase-988-pole-span-rate/FINAL-MEMO.md) |
+| PSR4 | Rare cells | PROVED | DERIVED | [Proof](../03-research/phase-988-pole-span-rate/FINAL-MEMO.md) |
+| PSR5 | Spectral travel bound | PROVED | DERIVED | [Proof](../03-research/phase-988-pole-span-rate/FINAL-MEMO.md) |
+| PSR6 | Switching model | CONDITIONAL | DERIVED | [Proof](../03-research/phase-988-pole-span-rate/FINAL-MEMO.md) |
+| DPF1 | Detuning law | PROVED | DERIVED | [Proof](../03-research/phase-987-detuning-pilot-frontier/FINAL-MEMO.md) |
+| DPF2 | Pilot inversion | PROVED | DERIVED | [Proof](../03-research/phase-987-detuning-pilot-frontier/FINAL-MEMO.md) |
+| DPF3 | Combined lower bounds | PROVED | DERIVED | [Proof](../03-research/phase-987-detuning-pilot-frontier/FINAL-MEMO.md) |
+| DPF4 | Three settings | PROVED | DERIVED | [Proof](../03-research/phase-987-detuning-pilot-frontier/FINAL-MEMO.md) |
+| DPF5 | Two-setting obstruction | PROVED | DERIVED | [Proof](../03-research/phase-987-detuning-pilot-frontier/FINAL-MEMO.md) |
+| DPF6 | Simultaneous rational alternatives | PROVED | DERIVED | [Proof](../03-research/phase-987-detuning-pilot-frontier/FINAL-MEMO.md) |
+| OTC1 | Transfer classification | PROVED | DERIVED | [Proof](../03-research/phase-986-observable-transfer-criterion/FINAL-MEMO.md) |
+| OTC2 | Inverse locality | PROVED | DERIVED | [Proof](../03-research/phase-986-observable-transfer-criterion/FINAL-MEMO.md) |
+| OTC3 | Pole separation | PROVED | DERIVED | [Proof](../03-research/phase-986-observable-transfer-criterion/FINAL-MEMO.md) |
+| OTC4 | Local upper bounds | PROVED | DERIVED | [Proof](../03-research/phase-986-observable-transfer-criterion/FINAL-MEMO.md) |
+| OTC5 | Higher wedge lower bound | PROVED | DERIVED | [Proof](../03-research/phase-986-observable-transfer-criterion/FINAL-MEMO.md) |
+| OTC6 | Three design examples | PROVED | DERIVED | [Proof](../03-research/phase-986-observable-transfer-criterion/FINAL-MEMO.md) |
+| EGD1 | Equal-gain separation | PROVED | DERIVED | [Proof](../03-research/phase-985-equal-gain-dispersion/FINAL-MEMO.md) |
+| EGD2 | Local inverse | PROVED | DERIVED | [Proof](../03-research/phase-985-equal-gain-dispersion/FINAL-MEMO.md) |
+| EGD3 | Nonlocal continuation | PROVED | DERIVED | [Proof](../03-research/phase-985-equal-gain-dispersion/FINAL-MEMO.md) |
+| EGD4 | Inverse pole obstruction | PROVED | DERIVED | [Proof](../03-research/phase-985-equal-gain-dispersion/FINAL-MEMO.md) |
+| EGD5 | Discrete pilot test | PROVED | DERIVED | [Proof](../03-research/phase-985-equal-gain-dispersion/FINAL-MEMO.md) |
+| CGP1 | Clock pilot exponent | PROVED | DERIVED | [Proof](../03-research/phase-984-clock-gain-pilot-law/FINAL-MEMO.md) |
+| CGP2 | Real pilot ratio | PROVED | DERIVED | [Proof](../03-research/phase-984-clock-gain-pilot-law/FINAL-MEMO.md) |
+| CGP3 | Common loss | PROVED | DERIVED | [Proof](../03-research/phase-984-clock-gain-pilot-law/FINAL-MEMO.md) |
+| CGP4 | Pilot converse | PROVED | DERIVED | [Proof](../03-research/phase-984-clock-gain-pilot-law/FINAL-MEMO.md) |
+| CGP5 | Aperture converse | PROVED | DERIVED | [Proof](../03-research/phase-984-clock-gain-pilot-law/FINAL-MEMO.md) |
+| RCEG1 | Spectral exponent | PROVED | DERIVED | [Proof](../03-research/phase-983-rare-coincidence-exponent/FINAL-MEMO.md) |
+| RCEG2 | Wedge derivative | PROVED | DERIVED | [Proof](../03-research/phase-983-rare-coincidence-exponent/FINAL-MEMO.md) |
+| RCEG3 | Two synthesis orders | PROVED | DERIVED | [Proof](../03-research/phase-983-rare-coincidence-exponent/FINAL-MEMO.md) |
+| RCEG4 | Rare cells | PROVED | DERIVED | [Proof](../03-research/phase-983-rare-coincidence-exponent/FINAL-MEMO.md) |
+| RCEG5 | Adaptive matching | PROVED | DERIVED | [Proof](../03-research/phase-983-rare-coincidence-exponent/FINAL-MEMO.md) |
+| RCEG6 | Blank orientation | PROVED | DERIVED | [Proof](../03-research/phase-983-rare-coincidence-exponent/FINAL-MEMO.md) |
+| STT1 | Depth threshold | PROVED | DERIVED | [Proof](../03-research/phase-982-spectral-tail-transition/FINAL-MEMO.md) |
+| STT2 | Single probe polarization | PROVED | DERIVED | [Proof](../03-research/phase-982-spectral-tail-transition/FINAL-MEMO.md) |
+| STT3 | Sign-definite response | PROVED | DERIVED | [Proof](../03-research/phase-982-spectral-tail-transition/FINAL-MEMO.md) |
+| STT4 | Total degree converse | PROVED | DERIVED | [Proof](../03-research/phase-982-spectral-tail-transition/FINAL-MEMO.md) |
+| FSR1 | Finite sea rate | PROVED | DERIVED | [Proof](../03-research/phase-981-finite-sea-rate/FINAL-MEMO.md) |
+| FSR2 | Local sign continuation | PROVED | DERIVED | [Proof](../03-research/phase-981-finite-sea-rate/FINAL-MEMO.md) |
+| FSR3 | Sea synthesis | PROVED | DERIVED | [Proof](../03-research/phase-981-finite-sea-rate/FINAL-MEMO.md) |
+| FSR4 | Adaptive physical bound | PROVED | DERIVED | [Proof](../03-research/phase-981-finite-sea-rate/FINAL-MEMO.md) |
+| FSR5 | Depth effect | PROVED | DERIVED | [Proof](../03-research/phase-981-finite-sea-rate/FINAL-MEMO.md) |
+| OSR1 | Finite menu ambiguity | PROVED | DERIVED | [Proof](../03-research/phase-980-one-line-sea-reference/FINAL-MEMO.md) |
+| OSR2 | Mirror probes | PROVED | DERIVED | [Proof](../03-research/phase-980-one-line-sea-reference/FINAL-MEMO.md) |
+| OSR3 | Uniform reconstruction | PROVED | DERIVED | [Proof](../03-research/phase-980-one-line-sea-reference/FINAL-MEMO.md) |
+| OSR4 | Optimal exponent | PROVED | DERIVED | [Proof](../03-research/phase-980-one-line-sea-reference/FINAL-MEMO.md) |
+| OSR5 | Blank calibration | PROVED | DERIVED | [Proof](../03-research/phase-980-one-line-sea-reference/FINAL-MEMO.md) |
+| OSR6 | Reference checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-980-one-line-sea-reference/FINAL-MEMO.md) |
+| RCE1 | Single particle score | PROVED | DERIVED | [Proof](../03-research/phase-979-real-counter-exchange/FINAL-MEMO.md) |
+| RCE2 | Fixed plane ambiguity | PROVED | DERIVED | [Proof](../03-research/phase-979-real-counter-exchange/FINAL-MEMO.md) |
+| RCE3 | Signed reference | PROVED | DERIVED | [Proof](../03-research/phase-979-real-counter-exchange/FINAL-MEMO.md) |
+| RCE4 | Calibration | PROVED | DERIVED | [Proof](../03-research/phase-979-real-counter-exchange/FINAL-MEMO.md) |
+| RCE5 | Loader caps | NUMERICAL | DERIVED | [Proof](../03-research/phase-979-real-counter-exchange/FINAL-MEMO.md) |
+| CIF1 | Information floor | PROVED | DERIVED | [Proof](../03-research/phase-978-coherence-information-floor/FINAL-MEMO.md) |
+| CIF2 | One hard source | PROVED | DERIVED | [Proof](../03-research/phase-978-coherence-information-floor/FINAL-MEMO.md) |
+| CIF3 | Adaptive bound | PROVED | DERIVED | [Proof](../03-research/phase-978-coherence-information-floor/FINAL-MEMO.md) |
+| CIF4 | Calibrated phase floor | PROVED | DERIVED | [Proof](../03-research/phase-978-coherence-information-floor/FINAL-MEMO.md) |
+| CIF5 | Free drift | NO-GO | DERIVED | [Proof](../03-research/phase-978-coherence-information-floor/FINAL-MEMO.md) |
+| SPB1 | Shrinking rate | PROVED | DERIVED | [Proof](../03-research/phase-977-shrinking-phase-budget/FINAL-MEMO.md) |
+| SPB2 | Moment synthesis | PROVED | DERIVED | [Proof](../03-research/phase-977-shrinking-phase-budget/FINAL-MEMO.md) |
+| SPB3 | Finite design | PROVED | DERIVED | [Proof](../03-research/phase-977-shrinking-phase-budget/FINAL-MEMO.md) |
+| SPB4 | Target scale | PROVED | DERIVED | [Proof](../03-research/phase-977-shrinking-phase-budget/FINAL-MEMO.md) |
+| LCR1 | Local coherence risk | PROVED | DERIVED | [Proof](../03-research/phase-976-local-coherence-rank/FINAL-MEMO.md) |
+| LCR2 | Orientation certificate | PROVED | DERIVED | [Proof](../03-research/phase-976-local-coherence-rank/FINAL-MEMO.md) |
+| LCR3 | Common lower scale | PROVED | DERIVED | [Proof](../03-research/phase-976-local-coherence-rank/FINAL-MEMO.md) |
+| LCR4 | Rank two obstruction | PROVED | DERIVED | [Proof](../03-research/phase-976-local-coherence-rank/FINAL-MEMO.md) |
+| LCR5 | Phase budget criterion | PROVED | DERIVED | [Proof](../03-research/phase-976-local-coherence-rank/FINAL-MEMO.md) |
+| CST1 | Joint rate | PROVED | DERIVED | [Proof](../03-research/phase-975-concentrated-slew-tomography/FINAL-MEMO.md) |
+| CST2 | Capture obstruction | PROVED | DERIVED | [Proof](../03-research/phase-975-concentrated-slew-tomography/FINAL-MEMO.md) |
+| CST3 | Real dot reconstruction | PROVED | DERIVED | [Proof](../03-research/phase-975-concentrated-slew-tomography/FINAL-MEMO.md) |
+| APM1 | Orbital minimax rate | PROVED | DERIVED | [Proof](../03-research/phase-974-aperture-minimax/FINAL-MEMO.md) |
+| APM2 | Phase obstruction | PROVED | DERIVED | [Proof](../03-research/phase-974-aperture-minimax/FINAL-MEMO.md) |
+| APM3 | Calibrated continuation | PROVED | DERIVED | [Proof](../03-research/phase-974-aperture-minimax/FINAL-MEMO.md) |
+| HMD1 | Hidden drift penalty | PROVED | DERIVED | [Proof](../03-research/phase-973-hidden-memory-drift/FINAL-MEMO.md) |
+| HMD2 | Visible calibration alone suffices | NO-GO | KILLED | [Proof](../03-research/phase-973-hidden-memory-drift/FINAL-MEMO.md) |
+| LAR1 | Full centered narrow cone law | PROVED | DERIVED | [Proof](../03-research/phase-972-longitudinal-anchor/FINAL-MEMO.md) |
+| LAR2 | Shared longitudinal penalty | PROVED | DERIVED | [Proof](../03-research/phase-972-longitudinal-anchor/FINAL-MEMO.md) |
+| LAR3 | Conditional moment payment | PROVED | DERIVED | [Proof](../03-research/phase-972-longitudinal-anchor/FINAL-MEMO.md) |
+| LAR4 | Axial rigidity | PROVED | DERIVED | [Proof](../03-research/phase-972-longitudinal-anchor/FINAL-MEMO.md) |
+| NCL1 | Scaled upper recovery law | PROVED | DERIVED | [Proof](../03-research/phase-971-narrow-cone-limit/FINAL-MEMO.md) |
+| NCL2 | Adaptive bisector witness | PROVED | DERIVED | [Proof](../03-research/phase-971-narrow-cone-limit/FINAL-MEMO.md) |
+| NCL3 | Independent midpoint iteration | PROVED | DERIVED | [Proof](../03-research/phase-971-narrow-cone-limit/FINAL-MEMO.md) |
+| NCL4 | Uniform error control | PROVED | DERIVED | [Proof](../03-research/phase-971-narrow-cone-limit/FINAL-MEMO.md) |
+| NCL5 | Unit bisector penalty | NO-GO | KILLED | [Proof](../03-research/phase-971-narrow-cone-limit/FINAL-MEMO.md) |
+| TBR1 | Bisector rigidity | PROVED | DERIVED | [Proof](../03-research/phase-970-trine-bisector-rigidity/FINAL-MEMO.md) |
+| TBR2 | Recursive trine certificate | PROVED | DERIVED | [Proof](../03-research/phase-970-trine-bisector-rigidity/FINAL-MEMO.md) |
+| TBR3 | Strict original-pair improvement | PROVED | DERIVED | [Proof](../03-research/phase-970-trine-bisector-rigidity/FINAL-MEMO.md) |
+| PTR1 | Dimension-independent transport certificate | PROVED | DERIVED | [Proof](../03-research/phase-969-pair-transport-recovery/FINAL-MEMO.md) |
+| PTR2 | Pair relaxation duality | PROVED | DERIVED | [Proof](../03-research/phase-969-pair-transport-recovery/FINAL-MEMO.md) |
+| PTR3 | Sharp centered transport coefficient | PROVED | DERIVED | [Proof](../03-research/phase-969-pair-transport-recovery/FINAL-MEMO.md) |
+| PTR4 | Pairwise sufficiency | NO-GO | KILLED | [Proof](../03-research/phase-969-pair-transport-recovery/FINAL-MEMO.md) |
+| CAM1 | Cyclic score asymmetry | PROVED | DERIVED | [Proof](../03-research/phase-968-cyclic-asymmetric-memory/FINAL-MEMO.md) |
+| CAM2 | Irreducible asymmetric signs | PROVED | DERIVED | [Proof](../03-research/phase-968-cyclic-asymmetric-memory/FINAL-MEMO.md) |
+| CAM3 | Two-outcome recovery certificate | PROVED | DERIVED | [Proof](../03-research/phase-968-cyclic-asymmetric-memory/FINAL-MEMO.md) |
+| CAM4 | Sharp asymmetric limiting family | PROVED | DERIVED | [Proof](../03-research/phase-968-cyclic-asymmetric-memory/FINAL-MEMO.md) |
+| RRC1 | Reflection certificate | PROVED | DERIVED | [Proof](../03-research/phase-967-reflection-recovery/FINAL-MEMO.md) |
+| RRC2 | Irreducible reflection test | PROVED | DERIVED | [Proof](../03-research/phase-967-reflection-recovery/FINAL-MEMO.md) |
+| RRC3 | Centered triangle reduction | PROVED | DERIVED | [Proof](../03-research/phase-967-reflection-recovery/FINAL-MEMO.md) |
+| RRC4 | Automatic reflection ceiling | NO-GO | KILLED | [Proof](../03-research/phase-967-reflection-recovery/FINAL-MEMO.md) |
+| ISM1 | Irreducible spin triple | PROVED | DERIVED | [Proof](../03-research/phase-966-irreducible-spin-memory/FINAL-MEMO.md) |
+| ISM2 | Flagged compression deficit | PROVED | DERIVED | [Proof](../03-research/phase-966-irreducible-spin-memory/FINAL-MEMO.md) |
+| ISM3 | Independent recovery test | PROVED | DERIVED | [Proof](../03-research/phase-966-irreducible-spin-memory/FINAL-MEMO.md) |
+| OSC1 | Optimal constant obstruction | PROVED | DERIVED | [Proof](../03-research/phase-965-optimal-scalar-cones/FINAL-MEMO.md) |
+| OSC2 | Individual prediction advantage | PROVED | DERIVED | [Proof](../03-research/phase-965-optimal-scalar-cones/FINAL-MEMO.md) |
+| OSC3 | Weight-free narrow flags | PROVED | DERIVED | [Proof](../03-research/phase-965-optimal-scalar-cones/FINAL-MEMO.md) |
+| PFR1 | Polarized flag frontier | PROVED | DERIVED | [Proof](../03-research/phase-964-polarized-flag-recovery/FINAL-MEMO.md) |
+| PFR2 | Deterministic weight norm | PROVED | DERIVED | [Proof](../03-research/phase-964-polarized-flag-recovery/FINAL-MEMO.md) |
+| PFR3 | Common branch certificate | PROVED | DERIVED | [Proof](../03-research/phase-964-polarized-flag-recovery/FINAL-MEMO.md) |
+| PFR4 | Weight-free norm bound | NO-GO | KILLED | [Proof](../03-research/phase-964-polarized-flag-recovery/FINAL-MEMO.md) |
+| VSS1 | Visible spectrum program | PROVED | DERIVED | [Proof](../03-research/phase-963-visible-spin-spectrum/FINAL-MEMO.md) |
+| VSS2 | Flagged convex frontier | PROVED | DERIVED | [Proof](../03-research/phase-963-visible-spin-spectrum/FINAL-MEMO.md) |
+| VSS3 | Unpaired visible cone law | PROVED | DERIVED | [Proof](../03-research/phase-963-visible-spin-spectrum/FINAL-MEMO.md) |
+| ZTC1 | Unpaired junction theorem | PROVED | DERIVED | [Proof](../03-research/phase-962-centered-cone-recovery/FINAL-MEMO.md) |
+| ZTC2 | Transverse absorption | PROVED | DERIVED | [Proof](../03-research/phase-962-centered-cone-recovery/FINAL-MEMO.md) |
+| ZTC3 | Operational junction | PROVED | DERIVED | [Proof](../03-research/phase-962-centered-cone-recovery/FINAL-MEMO.md) |
+| ZTC4 | Uncentered invariance | NO-GO | KILLED | [Proof](../03-research/phase-962-centered-cone-recovery/FINAL-MEMO.md) |
+| PCF1 | Full paired cone frontier | PROVED | DERIVED | [Proof](../03-research/phase-961-paired-cone-frontier/FINAL-MEMO.md) |
+| PCF2 | Clipped cubic comparison | PROVED | DERIVED | [Proof](../03-research/phase-961-paired-cone-frontier/FINAL-MEMO.md) |
+| PCF3 | Positive slot convex bound | PROVED | DERIVED | [Proof](../03-research/phase-961-paired-cone-frontier/FINAL-MEMO.md) |
+| PCF4 | Classical junction and attainment | PROVED | DERIVED | [Proof](../03-research/phase-961-paired-cone-frontier/FINAL-MEMO.md) |
+| CLP1 | Uniform exact coverage | PROVED | DERIVED | [Proof](../03-research/phase-960-clipping-certificate/FINAL-MEMO.md) |
+| CLP2 | Clipping error bounds | PROVED | DERIVED | [Proof](../03-research/phase-960-clipping-certificate/FINAL-MEMO.md) |
+| CLP3 | Unchanged signed continuation | NO-GO | KILLED | [Proof](../03-research/phase-960-clipping-certificate/FINAL-MEMO.md) |
+| FVL1 | Finite bias volume law | PROVED | DERIVED | [Proof](../03-research/phase-959-finite-bias-volume-law/FINAL-MEMO.md) |
+| FVL2 | Exact cubic support reduction | PROVED | DERIVED | [Proof](../03-research/phase-959-finite-bias-volume-law/FINAL-MEMO.md) |
+| FVL3 | Compatibility of optimizing moments | PROVED | DERIVED | [Proof](../03-research/phase-959-finite-bias-volume-law/FINAL-MEMO.md) |
+| FVL4 | Operational equality interval | PROVED | DERIVED | [Proof](../03-research/phase-959-finite-bias-volume-law/FINAL-MEMO.md) |
+| CCF1 | Cubic volume law | PROVED | DERIVED | [Proof](../03-research/phase-958-cyclic-cubic-frontier/FINAL-MEMO.md) |
+| CCF2 | Cyclic tangent | PROVED | DERIVED | [Proof](../03-research/phase-958-cyclic-cubic-frontier/FINAL-MEMO.md) |
+| CCF3 | Limiting dimension bound | PROVED | DERIVED | [Proof](../03-research/phase-958-cyclic-cubic-frontier/FINAL-MEMO.md) |
+| CCF4 | Sharp volume converse | PROVED | DERIVED | [Proof](../03-research/phase-958-cyclic-cubic-frontier/FINAL-MEMO.md) |
+| MSS1 | Matched variance designs | PROVED | DERIVED | [Proof](../03-research/phase-957-matched-frame-skewness/FINAL-MEMO.md) |
+| MSS2 | Collapsed skew bound | PROVED | DERIVED | [Proof](../03-research/phase-957-matched-frame-skewness/FINAL-MEMO.md) |
+| MSS3 | Controlled cubic converse | PROVED | DERIVED | [Proof](../03-research/phase-957-matched-frame-skewness/FINAL-MEMO.md) |
+| MSS4 | Joint frame and variance sufficiency | NO-GO | KILLED | [Proof](../03-research/phase-957-matched-frame-skewness/FINAL-MEMO.md) |
+| ARC1 | Sharp score variance | PROVED | DERIVED | [Proof](../03-research/phase-956-anisotropic-recovery-curvature/FINAL-MEMO.md) |
+| ARC2 | Sharp anisotropic curvature | PROVED | DERIVED | [Proof](../03-research/phase-956-anisotropic-recovery-curvature/FINAL-MEMO.md) |
+| ARC3 | Frame sufficiency | NO-GO | KILLED | [Proof](../03-research/phase-956-anisotropic-recovery-curvature/FINAL-MEMO.md) |
+| IQR1 | Isotropic recovery law | PROVED | DERIVED | [Proof](../03-research/phase-955-isotropic-query-recovery/FINAL-MEMO.md) |
+| IQR2 | Frame second moment | PROVED | DERIVED | [Proof](../03-research/phase-955-isotropic-query-recovery/FINAL-MEMO.md) |
+| IQR3 | Cubic majorant | PROVED | DERIVED | [Proof](../03-research/phase-955-isotropic-query-recovery/FINAL-MEMO.md) |
+| IQR4 | Maximally entangled converse | PROVED | DERIVED | [Proof](../03-research/phase-955-isotropic-query-recovery/FINAL-MEMO.md) |
+| IQR5 | Frame geometry and limits | PROVED | DERIVED | [Proof](../03-research/phase-955-isotropic-query-recovery/FINAL-MEMO.md) |
+| WRF1 | Sharp weighted hull law | PROVED | DERIVED | [Proof](../03-research/phase-954-weighted-recovery-frontier/FINAL-MEMO.md) |
+| WRF2 | Conditional spectral bound | PROVED | DERIVED | [Proof](../03-research/phase-954-weighted-recovery-frontier/FINAL-MEMO.md) |
+| WRF3 | Interbranch transfer converse | PROVED | DERIVED | [Proof](../03-research/phase-954-weighted-recovery-frontier/FINAL-MEMO.md) |
+| WRF4 | Weighted endpoint controls | PROVED | DERIVED | [Proof](../03-research/phase-954-weighted-recovery-frontier/FINAL-MEMO.md) |
+| GMR1 | General strip recovery | PROVED | DERIVED | [Proof](../03-research/phase-953-general-modular-recovery/FINAL-MEMO.md) |
+| GMR2 | Sharp balanced common frontier | PROVED | DERIVED | [Proof](../03-research/phase-953-general-modular-recovery/FINAL-MEMO.md) |
+| BMR1 | Coupled modular recovery | PROVED | DERIVED | [Proof](../03-research/phase-952-biased-modular-recovery/FINAL-MEMO.md) |
+| BMR2 | Measured moment comparison | PROVED | DERIVED | [Proof](../03-research/phase-952-biased-modular-recovery/FINAL-MEMO.md) |
+| BMR3 | Sharp finite visible frontier | PROVED | DERIVED | [Proof](../03-research/phase-952-biased-modular-recovery/FINAL-MEMO.md) |
+| MSR1 | Symmetric modular recovery certificate | PROVED | DERIVED | [Proof](../03-research/phase-951-modular-secant-recovery/FINAL-MEMO.md) |
+| MSR2 | Sharp coherent extension frontier | PROVED | DERIVED | [Proof](../03-research/phase-951-modular-secant-recovery/FINAL-MEMO.md) |
+| ECS1 | Unitalized adjoint recovery | PROVED | DERIVED | [Proof](../03-research/phase-950-encoded-slot-recovery/FINAL-MEMO.md) |
+| ECS2 | Sharp entangled adversaries | PROVED | DERIVED | [Proof](../03-research/phase-950-encoded-slot-recovery/FINAL-MEMO.md) |
+| ECS3 | Positive coherent lift defect | PROVED | DERIVED | [Proof](../03-research/phase-950-encoded-slot-recovery/FINAL-MEMO.md) |
+| SEF1 | Reduction recovery guarantee | PROVED | DERIVED | [Proof](../03-research/phase-949-separable-extension-floor/FINAL-MEMO.md) |
+| SEF2 | Positive-defect sharp infimum | PROVED | DERIVED | [Proof](../03-research/phase-949-separable-extension-floor/FINAL-MEMO.md) |
+| SEF3 | Reduction violation control | PROVED | DERIVED | [Proof](../03-research/phase-949-separable-extension-floor/FINAL-MEMO.md) |
+| CFR1 | Filtered orbit and lift angle | PROVED | DERIVED | [Proof](../03-research/phase-948-coherent-filter-recovery/FINAL-MEMO.md) |
+| CFR2 | Exact common channel | PROVED | DERIVED | [Proof](../03-research/phase-948-coherent-filter-recovery/FINAL-MEMO.md) |
+| CFR3 | Score and angle sufficiency | NO-GO | KILLED | [Proof](../03-research/phase-948-coherent-filter-recovery/FINAL-MEMO.md) |
+| CFR4 | Filter family floor comparison | PROVED | DERIVED | [Proof](../03-research/phase-948-coherent-filter-recovery/FINAL-MEMO.md) |
+| MLA1 | Modular lift angle bound | PROVED | DERIVED | [Proof](../03-research/phase-947-modular-lift-angle/FINAL-MEMO.md) |
+| MLA2 | Conditional register formula | PROVED | DERIVED | [Proof](../03-research/phase-947-modular-lift-angle/FINAL-MEMO.md) |
+| MLA3 | Sharpness without expected inclusion | PROVED | DERIVED | [Proof](../03-research/phase-947-modular-lift-angle/FINAL-MEMO.md) |
+| MFC1 | Modular recovery certificate | PROVED | DERIVED | [Proof](../03-research/phase-946-modular-fidelity/FINAL-MEMO.md) |
+| MFC2 | Extended common frontier | PROVED | DERIVED | [Proof](../03-research/phase-946-modular-fidelity/FINAL-MEMO.md) |
+| MFC3 | Strict scope controls | PROVED | DERIVED | [Proof](../03-research/phase-946-modular-fidelity/FINAL-MEMO.md) |
+| CRF1 | Intermediate minimax fidelity | PROVED | DERIVED | [Proof](../03-research/phase-945-centralizer-fidelity/FINAL-MEMO.md) |
+| CRF2 | Cubic lower certificate | PROVED | DERIVED | [Proof](../03-research/phase-945-centralizer-fidelity/FINAL-MEMO.md) |
+| CRF3 | Hidden permutation converse | PROVED | DERIVED | [Proof](../03-research/phase-945-centralizer-fidelity/FINAL-MEMO.md) |
+| FME1 | Sharp two-axis entropy loss | PROVED | DERIVED | [Proof](../03-research/phase-944-fixed-memory-entropy/FINAL-MEMO.md) |
+| FME2 | Common recovery from two scores | PROVED | DERIVED | [Proof](../03-research/phase-944-fixed-memory-entropy/FINAL-MEMO.md) |
+| FME3 | Orthogonal reduction and endpoint controls | PROVED | DERIVED | [Proof](../03-research/phase-944-fixed-memory-entropy/FINAL-MEMO.md) |
+| EXR1 | Full extension guarantee | PROVED | DERIVED | [Proof](../03-research/phase-943-extension-recovery/FINAL-MEMO.md) |
+| EXR2 | Purified sharpness | PROVED | DERIVED | [Proof](../03-research/phase-943-extension-recovery/FINAL-MEMO.md) |
+| EXR3 | Uniform unknown extension guarantee | NO-GO | KILLED | [Proof](../03-research/phase-943-extension-recovery/FINAL-MEMO.md) |
+| TQRF1 | Sharp Bell recovery envelope | PROVED | DERIVED | [Proof](../03-research/phase-942-two-axis-recovery-frontier/FINAL-MEMO.md) |
+| TQRF2 | Positive-part certificate | PROVED | DERIVED | [Proof](../03-research/phase-942-two-axis-recovery-frontier/FINAL-MEMO.md) |
+| TQRF3 | Simultaneous classical deficits | PROVED | DERIVED | [Proof](../03-research/phase-942-two-axis-recovery-frontier/FINAL-MEMO.md) |
+| TQRF4 | Spin parity realization | PROVED | DERIVED | [Proof](../03-research/phase-942-two-axis-recovery-frontier/FINAL-MEMO.md) |
+| HSPX1 | Private spin masks | PROVED | DERIVED | [Proof](../03-research/phase-941-hidden-spin-parity/FINAL-MEMO.md) |
+| HSPX2 | Arbitrary initial correlations | PROVED | DERIVED | [Proof](../03-research/phase-941-hidden-spin-parity/FINAL-MEMO.md) |
+| HSPX3 | Calibration functional norm | PROVED | DERIVED | [Proof](../03-research/phase-941-hidden-spin-parity/FINAL-MEMO.md) |
+| HSPX4 | Conditional physical schedule | PROVED | DERIVED | [Proof](../03-research/phase-941-hidden-spin-parity/FINAL-MEMO.md) |
+| SARX1 | Spin-sensitive calibration | PROVED | DERIVED | [Proof](../03-research/phase-940-spin-assisted-rail-reset/FINAL-MEMO.md) |
+| SARX2 | Spatial reset transfer | PROVED | DERIVED | [Proof](../03-research/phase-940-spin-assisted-rail-reset/FINAL-MEMO.md) |
+| SARX3 | Conditional audit regimes | PROVED | DERIVED | [Proof](../03-research/phase-940-spin-assisted-rail-reset/FINAL-MEMO.md) |
+| SOAX1 | Sharp projection transfer constant | PROVED | DERIVED | [Proof](../03-research/phase-939-same-orbital-calibration/FINAL-MEMO.md) |
+| SOAX2 | Replacement and flag control | PROVED | DERIVED | [Proof](../03-research/phase-939-same-orbital-calibration/FINAL-MEMO.md) |
+| SOAX3 | Product probe audit | PROVED | DERIVED | [Proof](../03-research/phase-939-same-orbital-calibration/FINAL-MEMO.md) |
+| SOAX4 | Finite paid schedule | PROVED | DERIVED | [Proof](../03-research/phase-939-same-orbital-calibration/FINAL-MEMO.md) |
+| SRAU1 | Spatial failure amplitude bound | PROVED | DERIVED | [Proof](../03-research/phase-938-spatial-rotation-audit/FINAL-MEMO.md) |
+| SRAU2 | Conditional finite audit | PROVED | DERIVED | [Proof](../03-research/phase-938-spatial-rotation-audit/FINAL-MEMO.md) |
+| SRAU3 | Coverage alone certifies axes | NO-GO | KILLED | [Proof](../03-research/phase-938-spatial-rotation-audit/FINAL-MEMO.md) |
+| BAXR1 | Phase-only physical identification | NO-GO | KILLED | [Proof](../03-research/phase-937-blind-axis-audit/FINAL-MEMO.md) |
+| BAXR2 | Unknown detector audit | PROVED | DERIVED | [Proof](../03-research/phase-937-blind-axis-audit/FINAL-MEMO.md) |
+| BAXR3 | Sharp hidden flag controls | PROVED | DERIVED | [Proof](../03-research/phase-937-blind-axis-audit/FINAL-MEMO.md) |
+| BAXR4 | Paid one-sided test | PROVED | DERIVED | [Proof](../03-research/phase-937-blind-axis-audit/FINAL-MEMO.md) |
+| OSAU1 | Harmonic restriction criterion | PROVED | DERIVED | [Proof](../03-research/phase-936-orbital-side-information/FINAL-MEMO.md) |
+| OSAU2 | Separable orbital key | PROVED | DERIVED | [Proof](../03-research/phase-936-orbital-side-information/FINAL-MEMO.md) |
+| OSAU3 | Sharp orbital gain bound | PROVED | DERIVED | [Proof](../03-research/phase-936-orbital-side-information/FINAL-MEMO.md) |
+| OSAU4 | Paid rail audit | PROVED | DERIVED | [Proof](../03-research/phase-936-orbital-side-information/FINAL-MEMO.md) |
+| LMRX1 | Localized two pulse region | PROVED | DERIVED | [Proof](../03-research/phase-935-localized-monitor-echo/FINAL-MEMO.md) |
+| LMRX2 | Product echo control | PROVED | DERIVED | [Proof](../03-research/phase-935-localized-monitor-echo/FINAL-MEMO.md) |
+| LMRX3 | Midpoint checks within budget | PROVED | DERIVED | [Proof](../03-research/phase-935-localized-monitor-echo/FINAL-MEMO.md) |
+| IRRX1 | Separable measurement limit | PROVED | DERIVED | [Proof](../03-research/phase-934-interaction-readout/FINAL-MEMO.md) |
+| IRRX2 | Optimal decoded angle | PROVED | DERIVED | [Proof](../03-research/phase-934-interaction-readout/FINAL-MEMO.md) |
+| IRRX3 | Two-shell continuum receiver | PROVED | DERIVED | [Proof](../03-research/phase-934-interaction-readout/FINAL-MEMO.md) |
+| IRRX4 | Bounded midpoint pulses | PROVED | DERIVED | [Proof](../03-research/phase-934-interaction-readout/FINAL-MEMO.md) |
+| QRCX1 | Product optimum and robust bound | PROVED | DERIVED | [Proof](../03-research/phase-933-quadratic-rail-collision/FINAL-MEMO.md) |
+| QRCX2 | Finite positive local collision | PROVED | DERIVED | [Proof](../03-research/phase-933-quadratic-rail-collision/FINAL-MEMO.md) |
+| QRCX3 | Paid marginal checks | PROVED | DERIVED | [Proof](../03-research/phase-933-quadratic-rail-collision/FINAL-MEMO.md) |
+| CMGX1 | Sharp continuous phase contrast | PROVED | DERIVED | [Proof](../03-research/phase-932-correlated-monitor-contrast/FINAL-MEMO.md) |
+| CMGX2 | Separable and local controls | PROVED | DERIVED | [Proof](../03-research/phase-932-correlated-monitor-contrast/FINAL-MEMO.md) |
+| CMGX3 | Correlated lag correction | PROVED | DERIVED | [Proof](../03-research/phase-932-correlated-monitor-contrast/FINAL-MEMO.md) |
+| CMGX4 | Continuum preparation | PROVED | DERIVED | [Proof](../03-research/phase-932-correlated-monitor-contrast/FINAL-MEMO.md) |
+| CMGX5 | Trusted score test | PROVED | DERIVED | [Proof](../03-research/phase-932-correlated-monitor-contrast/FINAL-MEMO.md) |
+| CLMX1 | Causal lag requirements | PROVED | DERIVED | [Proof](../03-research/phase-931-causal-monitor-lags/FINAL-MEMO.md) |
+| CLMX2 | Randomized angle extrapolation | PROVED | DERIVED | [Proof](../03-research/phase-931-causal-monitor-lags/FINAL-MEMO.md) |
+| CLMX3 | Cubic ambiguity converse | PROVED | DERIVED | [Proof](../03-research/phase-931-causal-monitor-lags/FINAL-MEMO.md) |
+| CLMX4 | Two monitor cancellation | PROVED | DERIVED | [Proof](../03-research/phase-931-causal-monitor-lags/FINAL-MEMO.md) |
+| ENMX1 | Synchronized tag budget | PROVED | DERIVED | [Proof](../03-research/phase-930-noisy-environment-monitor/FINAL-MEMO.md) |
+| ENMX2 | Two quadrature construction | PROVED | DERIVED | [Proof](../03-research/phase-930-noisy-environment-monitor/FINAL-MEMO.md) |
+| ENMX3 | Adaptive tagged channel bound | PROVED | DERIVED | [Proof](../03-research/phase-930-noisy-environment-monitor/FINAL-MEMO.md) |
+| ENMX4 | Fixed binary monitor sufficiency | NO-GO | KILLED | [Proof](../03-research/phase-930-noisy-environment-monitor/FINAL-MEMO.md) |
+| BBOR1 | Uniform calibration criterion | PROVED | DERIVED | [Proof](../03-research/phase-929-blind-bypass-orbits/FINAL-MEMO.md) |
+| BBOR2 | Blind moment fit | PROVED | DERIVED | [Proof](../03-research/phase-929-blind-bypass-orbits/FINAL-MEMO.md) |
+| BBOR3 | Adaptive block converse | PROVED | DERIVED | [Proof](../03-research/phase-929-blind-bypass-orbits/FINAL-MEMO.md) |
+| BBOR4 | Mixture and stability obstructions | PROVED | DERIVED | [Proof](../03-research/phase-929-blind-bypass-orbits/FINAL-MEMO.md) |
+| BBOR5 | One-slot geometry | PROVED | DERIVED | [Proof](../03-research/phase-929-blind-bypass-orbits/FINAL-MEMO.md) |
+| BHTX1 | Block harmonic criterion | PROVED | DERIVED | [Proof](../03-research/phase-928-bypass-harmonic-identifiability/FINAL-MEMO.md) |
+| BHTX2 | Projective transfer fit | PROVED | DERIVED | [Proof](../03-research/phase-928-bypass-harmonic-identifiability/FINAL-MEMO.md) |
+| BHTX3 | Scalar harmonic orientation | PROVED | DERIVED | [Proof](../03-research/phase-928-bypass-harmonic-identifiability/FINAL-MEMO.md) |
+| BHTX4 | Systematic offset threshold | PROVED | DERIVED | [Proof](../03-research/phase-928-bypass-harmonic-identifiability/FINAL-MEMO.md) |
+| PTTX1 | Paid transfer calibration order | PROVED | DERIVED | [Proof](../03-research/phase-927-paid-transfer-tomography/FINAL-MEMO.md) |
+| PTTX2 | Weighted pilot inversion | PROVED | DERIVED | [Proof](../03-research/phase-927-paid-transfer-tomography/FINAL-MEMO.md) |
+| PTTX3 | Upstream reflection converse | PROVED | DERIVED | [Proof](../03-research/phase-927-paid-transfer-tomography/FINAL-MEMO.md) |
+| PTTX4 | Number-diagonal pilot sufficiency | NO-GO | KILLED | [Proof](../03-research/phase-927-paid-transfer-tomography/FINAL-MEMO.md) |
+| SALX1 | Sharp aperture efficiency orders | PROVED | DERIVED | [Proof](../03-research/phase-926-slew-aperture-loader/FINAL-MEMO.md) |
+| SALX2 | Band singular asymptotics | PROVED | DERIVED | [Proof](../03-research/phase-926-slew-aperture-loader/FINAL-MEMO.md) |
+| SALX3 | Uncapped capture synthesis | PROVED | DERIVED | [Proof](../03-research/phase-926-slew-aperture-loader/FINAL-MEMO.md) |
+| SALX4 | Transfer error tolerance | PROVED | DERIVED | [Proof](../03-research/phase-926-slew-aperture-loader/FINAL-MEMO.md) |
+| LCCX1 | Post-capture local control model | PROVED | DERIVED | [Proof](../03-research/phase-925-local-charge-compiler/FINAL-MEMO.md) |
+| LCCX2 | Selected charge transition circuit | PROVED | DERIVED | [Proof](../03-research/phase-925-local-charge-compiler/FINAL-MEMO.md) |
+| LCCX3 | Randomized local synthesis | PROVED | DERIVED | [Proof](../03-research/phase-925-local-charge-compiler/FINAL-MEMO.md) |
+| LCCX4 | Serial slew and tolerance bounds | PROVED | DERIVED | [Proof](../03-research/phase-925-local-charge-compiler/FINAL-MEMO.md) |
+| HCPX1 | Sharp charge span at prescribed rate | PROVED | DERIVED | [Proof](../03-research/phase-924-harmonic-charge-paths/FINAL-MEMO.md) |
+| HCPX2 | Calibrated coherent swaps | PROVED | DERIVED | [Proof](../03-research/phase-924-harmonic-charge-paths/FINAL-MEMO.md) |
+| HCPX3 | Bounded harmonic paths | PROVED | DERIVED | [Proof](../03-research/phase-924-harmonic-charge-paths/FINAL-MEMO.md) |
+| HCPX4 | Neutral orientation and alias cancellation | PROVED | DERIVED | [Proof](../03-research/phase-924-harmonic-charge-paths/FINAL-MEMO.md) |
+| HCPX5 | Resource audit | PROVED | DERIVED | [Proof](../03-research/phase-924-harmonic-charge-paths/FINAL-MEMO.md) |
+| CBPX1 | Subpolynomial pair span | PROVED | DERIVED | [Proof](../03-research/phase-923-charge-block-calibration/FINAL-MEMO.md) |
+| CBPX2 | Equal-charge Gram fit | PROVED | DERIVED | [Proof](../03-research/phase-923-charge-block-calibration/FINAL-MEMO.md) |
+| CBPX3 | Weak scalar pointer readout | PROVED | DERIVED | [Proof](../03-research/phase-923-charge-block-calibration/FINAL-MEMO.md) |
+| CBPX4 | Uncapped risk accounting | PROVED | DERIVED | [Proof](../03-research/phase-923-charge-block-calibration/FINAL-MEMO.md) |
+| BPRX1 | Persistent span sufficiency | PROVED | DERIVED | [Proof](../03-research/phase-922-bounded-pair-recycling/FINAL-MEMO.md) |
+| BPRX2 | Paid centering and boundary control | PROVED | DERIVED | [Proof](../03-research/phase-922-bounded-pair-recycling/FINAL-MEMO.md) |
+| BPRX3 | Common rotated average reconstruction | PROVED | DERIVED | [Proof](../03-research/phase-922-bounded-pair-recycling/FINAL-MEMO.md) |
+| SPRX1 | Orbit risk comparison | PROVED | DERIVED | [Proof](../03-research/phase-921-shared-pair-reference/FINAL-MEMO.md) |
+| SPRX2 | Initial pair budget order | PROVED | DERIVED | [Proof](../03-research/phase-921-shared-pair-reference/FINAL-MEMO.md) |
+| SPRX3 | Sequential charge accumulation | PROVED | DERIVED | [Proof](../03-research/phase-921-shared-pair-reference/FINAL-MEMO.md) |
+| UPTM1 | Uncapped consistency thresholds | PROVED | DERIVED | [Proof](../03-research/phase-920-uncapped-parity-tomography/FINAL-MEMO.md) |
+| UPTM2 | Full marginal reconstruction | PROVED | DERIVED | [Proof](../03-research/phase-920-uncapped-parity-tomography/FINAL-MEMO.md) |
+| UPTM3 | Charge coherence counter obstruction | PROVED | DERIVED | [Proof](../03-research/phase-920-uncapped-parity-tomography/FINAL-MEMO.md) |
+| UPTM4 | Collective parity sample lower bound | PROVED | DERIVED | [Proof](../03-research/phase-920-uncapped-parity-tomography/FINAL-MEMO.md) |
+| MEAR1 | Particle cap threshold | PROVED | DERIVED | [Proof](../03-research/phase-919-many-electron-aperture-rate/FINAL-MEMO.md) |
+| MEAR2 | Aperture synthesis bound | PROVED | DERIVED | [Proof](../03-research/phase-919-many-electron-aperture-rate/FINAL-MEMO.md) |
+| MEAR3 | Full sector inversion | PROVED | DERIVED | [Proof](../03-research/phase-919-many-electron-aperture-rate/FINAL-MEMO.md) |
+| MEAR4 | Counter and sample converses | PROVED | DERIVED | [Proof](../03-research/phase-919-many-electron-aperture-rate/FINAL-MEMO.md) |
+| ATRX1 | Local fixed-bank rate | PROVED | DERIVED | [Proof](../03-research/phase-918-aperture-state-resolution/FINAL-MEMO.md) |
+| ATRX2 | Unit source risk | PROVED | DERIVED | [Proof](../03-research/phase-918-aperture-state-resolution/FINAL-MEMO.md) |
+| ATRX3 | Arrival constrained limit | PROVED | DERIVED | [Proof](../03-research/phase-918-aperture-state-resolution/FINAL-MEMO.md) |
+| ECXR1 | Uniform spectral resolution criterion | PROVED | DERIVED | [Proof](../03-research/phase-917-energy-counter-resolution/FINAL-MEMO.md) |
+| ECXR2 | Constant hidden band contrast | PROVED | DERIVED | [Proof](../03-research/phase-917-energy-counter-resolution/FINAL-MEMO.md) |
+| ECXR3 | Mean versus hard energy cap | PROVED | DERIVED | [Proof](../03-research/phase-917-energy-counter-resolution/FINAL-MEMO.md) |
+| PCGX1 | All-order passive criterion | PROVED | DERIVED | [Proof](../03-research/phase-916-passive-count-criterion/FINAL-MEMO.md) |
+| PCGX2 | Cross contrast test | PROVED | DERIVED | [Proof](../03-research/phase-916-passive-count-criterion/FINAL-MEMO.md) |
+| PCGX3 | Fixed counter completeness | NO-GO | KILLED | [Proof](../03-research/phase-916-passive-count-criterion/FINAL-MEMO.md) |
+| PCGX4 | Finite energy parity extension | PROVED | DERIVED | [Proof](../03-research/phase-916-passive-count-criterion/FINAL-MEMO.md) |
+| BGRX1 | Universal Bayes determinant criterion | PROVED | DERIVED | [Proof](../03-research/phase-915-bayes-gram-restriction/FINAL-MEMO.md) |
+| BGRX2 | Unconditional determinant transfer | NO-GO | KILLED | [Proof](../03-research/phase-915-bayes-gram-restriction/FINAL-MEMO.md) |
+| RMTK1 | Span brackets | PROVED | DERIVED | [Proof](../03-research/phase-914-recycled-tracking-memory/FINAL-MEMO.md) |
+| RMTK2 | Weighted recycling | PROVED | DERIVED | [Proof](../03-research/phase-914-recycled-tracking-memory/FINAL-MEMO.md) |
+| RMTK3 | Direction risk | PROVED | DERIVED | [Proof](../03-research/phase-914-recycled-tracking-memory/FINAL-MEMO.md) |
+| RMTK4 | Finite memory | PROVED | DERIVED | [Proof](../03-research/phase-914-recycled-tracking-memory/FINAL-MEMO.md) |
+| MDCV1 | Minimax tracking exponent | PROVED | DERIVED | [Proof](../03-research/phase-913-minimax-drift-tracking/FINAL-MEMO.md) |
+| MDCV2 | Adaptive slope converse | PROVED | DERIVED | [Proof](../03-research/phase-913-minimax-drift-tracking/FINAL-MEMO.md) |
+| MDCV3 | Matching refresh | PROVED | DERIVED | [Proof](../03-research/phase-913-minimax-drift-tracking/FINAL-MEMO.md) |
+| MDCV4 | Robust finite budget | PROVED | DERIVED | [Proof](../03-research/phase-913-minimax-drift-tracking/FINAL-MEMO.md) |
+| PPEX1 | Adaptive stack | PROVED | DERIVED | [Proof](../03-research/phase-912-pilot-pair-extrapolation/FINAL-MEMO.md) |
+| PPEX2 | Pilot pairing | PROVED | DERIVED | [Proof](../03-research/phase-912-pilot-pair-extrapolation/FINAL-MEMO.md) |
+| PPEX3 | Persistent record | PROVED | DERIVED | [Proof](../03-research/phase-912-pilot-pair-extrapolation/FINAL-MEMO.md) |
+| PBCV1 | Directional pilot bound | PROVED | DERIVED | [Proof](../03-research/phase-911-pilot-budget-converse/FINAL-MEMO.md) |
+| PBCV2 | Fixed pilot obstruction | PROVED | DERIVED | [Proof](../03-research/phase-911-pilot-budget-converse/FINAL-MEMO.md) |
+| PBCV3 | Reduced refresh | PROVED | DERIVED | [Proof](../03-research/phase-911-pilot-budget-converse/FINAL-MEMO.md) |
+| PPTC1 | Labelled likelihood | PROVED | DERIVED | [Proof](../03-research/phase-910-paid-phase-tracking/FINAL-MEMO.md) |
+| PPTC2 | Persistent prediction | PROVED | DERIVED | [Proof](../03-research/phase-910-paid-phase-tracking/FINAL-MEMO.md) |
+| PPTC3 | Finite tracking | PROVED | DERIVED | [Proof](../03-research/phase-910-paid-phase-tracking/FINAL-MEMO.md) |
+| SDRC1 | Shared drift law | PROVED | DERIVED | [Proof](../03-research/phase-909-shared-drifting-burst-clock/FINAL-MEMO.md) |
+| SDRC2 | Centered storage | PROVED | DERIVED | [Proof](../03-research/phase-909-shared-drifting-burst-clock/FINAL-MEMO.md) |
+| SDRC3 | Temporal separation | PROVED | DERIVED | [Proof](../03-research/phase-909-shared-drifting-burst-clock/FINAL-MEMO.md) |
+| VPR1 | Visible routing gap | PROVED | DERIVED | [Proof](../03-research/phase-908-public-phase-routing/FINAL-MEMO.md) |
+| VPR2 | Deterministic threshold | PROVED | DERIVED | [Proof](../03-research/phase-908-public-phase-routing/FINAL-MEMO.md) |
+| BPBR1 | Complementary phase bound | PROVED | DERIVED | [Proof](../03-research/phase-907-burst-phase-broadcast/FINAL-MEMO.md) |
+| BPBR2 | Private routing | PROVED | DERIVED | [Proof](../03-research/phase-907-burst-phase-broadcast/FINAL-MEMO.md) |
+| BPBR3 | Phase latency | PROVED | DERIVED | [Proof](../03-research/phase-907-burst-phase-broadcast/FINAL-MEMO.md) |
+| BCLK1 | Burst obstruction | PROVED | DERIVED | [Proof](../03-research/phase-906-burst-clock-links/FINAL-MEMO.md) |
+| BCLK2 | Matching delay | PROVED | DERIVED | [Proof](../03-research/phase-906-burst-clock-links/FINAL-MEMO.md) |
+| BCLK3 | Correlated path | CONDITIONAL | DERIVED | [Proof](../03-research/phase-906-burst-clock-links/FINAL-MEMO.md) |
+| CLRE1 | Erasure obstruction | PROVED | DERIVED | [Proof](../03-research/phase-905-covariant-link-repair/FINAL-MEMO.md) |
+| CLRE2 | Local repair | PROVED | DERIVED | [Proof](../03-research/phase-905-covariant-link-repair/FINAL-MEMO.md) |
+| CLRE3 | Coded path score | CONDITIONAL | DERIVED | [Proof](../03-research/phase-905-covariant-link-repair/FINAL-MEMO.md) |
+| RCPA1 | Forward collection | PROVED | DERIVED | [Proof](../03-research/phase-904-retimed-clock-path/FINAL-MEMO.md) |
+| RCPA2 | Parallel schedule | PROVED | DERIVED | [Proof](../03-research/phase-904-retimed-clock-path/FINAL-MEMO.md) |
+| RCPA3 | Fault exposure | CONDITIONAL | DERIVED | [Proof](../03-research/phase-904-retimed-clock-path/FINAL-MEMO.md) |
+| SWCI1 | Coherent delivery | PROVED | DERIVED | [Proof](../03-research/phase-903-swept-clock-interface/FINAL-MEMO.md) |
+| SWCI2 | Sink collection | PROVED | DERIVED | [Proof](../03-research/phase-903-swept-clock-interface/FINAL-MEMO.md) |
+| SWCI3 | Serial latency | PROVED | DERIVED | [Proof](../03-research/phase-903-swept-clock-interface/FINAL-MEMO.md) |
+| SWCI4 | Sweep diffusion | CONDITIONAL | DERIVED | [Proof](../03-research/phase-903-swept-clock-interface/FINAL-MEMO.md) |
+| LPER1 | Neutral meter | PROVED | DERIVED | [Proof](../03-research/phase-902-local-pointer-erasure/FINAL-MEMO.md) |
+| LPER2 | Communication cost | PROVED | DERIVED | [Proof](../03-research/phase-902-local-pointer-erasure/FINAL-MEMO.md) |
+| LPER3 | Position leakage law | PROVED | DERIVED | [Proof](../03-research/phase-902-local-pointer-erasure/FINAL-MEMO.md) |
+| HCLK1 | Homogeneous loading | PROVED | DERIVED | [Proof](../03-research/phase-901-homogeneous-clock-learning/FINAL-MEMO.md) |
+| HCLK2 | Learned correction | PROVED | DERIVED | [Proof](../03-research/phase-901-homogeneous-clock-learning/FINAL-MEMO.md) |
+| HCLK3 | Finite guard | PROVED | DERIVED | [Proof](../03-research/phase-901-homogeneous-clock-learning/FINAL-MEMO.md) |
+| HCLK4 | Noisy score | CONDITIONAL | DERIVED | [Proof](../03-research/phase-901-homogeneous-clock-learning/FINAL-MEMO.md) |
+| SCCL1 | Conditional encoding | PROVED | DERIVED | [Proof](../03-research/phase-900-single-chain-clock/FINAL-MEMO.md) |
+| SCCL2 | In-place reading | PROVED | DERIVED | [Proof](../03-research/phase-900-single-chain-clock/FINAL-MEMO.md) |
+| SCCL3 | Latency guarantee | CONDITIONAL | DERIVED | [Proof](../03-research/phase-900-single-chain-clock/FINAL-MEMO.md) |
+| SCCL4 | Rapid homogeneous replacement | NO-GO | KILLED | [Proof](../03-research/phase-900-single-chain-clock/FINAL-MEMO.md) |
+| SFCL1 | Adaptive pulse | PROVED | DERIVED | [Proof](../03-research/phase-899-feedback-clock-loading/FINAL-MEMO.md) |
+| SFCL2 | Duration moment | PROVED | DERIVED | [Proof](../03-research/phase-899-feedback-clock-loading/FINAL-MEMO.md) |
+| SFCL3 | Fine readout | PROVED | DERIVED | [Proof](../03-research/phase-899-feedback-clock-loading/FINAL-MEMO.md) |
+| SFCL4 | Adaptive diffusion | CONDITIONAL | DERIVED | [Proof](../03-research/phase-899-feedback-clock-loading/FINAL-MEMO.md) |
+| CCLC1 | Collective pulse | PROVED | DERIVED | [Proof](../03-research/phase-898-collective-clock-coupling/FINAL-MEMO.md) |
+| CCLC2 | Flag conversion | PROVED | DERIVED | [Proof](../03-research/phase-898-collective-clock-coupling/FINAL-MEMO.md) |
+| CCLC3 | Common lifetime | CONDITIONAL | DERIVED | [Proof](../03-research/phase-898-collective-clock-coupling/FINAL-MEMO.md) |
+| SLCG1 | Flag transfer | PROVED | DERIVED | [Proof](../03-research/phase-897-slew-limited-clock-gates/FINAL-MEMO.md) |
+| SLCG2 | Loading diffusion | PROVED | DERIVED | [Proof](../03-research/phase-897-slew-limited-clock-gates/FINAL-MEMO.md) |
+| SLCG3 | Reading diffusion | PROVED | DERIVED | [Proof](../03-research/phase-897-slew-limited-clock-gates/FINAL-MEMO.md) |
+| SLCG4 | Lifetime condition | CONDITIONAL | DERIVED | [Proof](../03-research/phase-897-slew-limited-clock-gates/FINAL-MEMO.md) |
+| MTCL1 | Mixed token | PROVED | DERIVED | [Proof](../03-research/phase-896-mixed-token-clock/FINAL-MEMO.md) |
+| MTCL2 | Online spin register | PROVED | DERIVED | [Proof](../03-research/phase-896-mixed-token-clock/FINAL-MEMO.md) |
+| MTCL3 | Fourth harmonic | PROVED | DERIVED | [Proof](../03-research/phase-896-mixed-token-clock/FINAL-MEMO.md) |
+| MTCL4 | Noisy stream | PROVED | DERIVED | [Proof](../03-research/phase-896-mixed-token-clock/FINAL-MEMO.md) |
+| CFCN1 | Balanced polynomial | PROVED | DERIVED | [Proof](../03-research/phase-895-causal-filter-completion/FINAL-MEMO.md) |
+| CFCN2 | Periodic transfer | PROVED | DERIVED | [Proof](../03-research/phase-895-causal-filter-completion/FINAL-MEMO.md) |
+| CFCN3 | Causal completion | PROVED | DERIVED | [Proof](../03-research/phase-895-causal-filter-completion/FINAL-MEMO.md) |
+| CFCN4 | Lifetime budget | CONDITIONAL | DERIVED | [Proof](../03-research/phase-895-causal-filter-completion/FINAL-MEMO.md) |
+| FRCH1 | Smooth token transfer | PROVED | DERIVED | [Proof](../03-research/phase-894-finite-response-harvest/FINAL-MEMO.md) |
+| FRCH2 | Edge and loading costs | PROVED | DERIVED | [Proof](../03-research/phase-894-finite-response-harvest/FINAL-MEMO.md) |
+| FRCH3 | Diffusion budget | PROVED | DERIVED | [Proof](../03-research/phase-894-finite-response-harvest/FINAL-MEMO.md) |
+| CCH1 | Token filter | PROVED | DERIVED | [Proof](../03-research/phase-893-causal-clock-harvest/FINAL-MEMO.md) |
+| CCH2 | Clock compression | PROVED | DERIVED | [Proof](../03-research/phase-893-causal-clock-harvest/FINAL-MEMO.md) |
+| CCH3 | Stopped readout | PROVED | DERIVED | [Proof](../03-research/phase-893-causal-clock-harvest/FINAL-MEMO.md) |
+| SCKC1 | Block activation | PROVED | DERIVED | [Proof](../03-research/phase-892-shared-clock-correlation/FINAL-MEMO.md) |
+| SCKC2 | Shared covariance floor | PROVED | DERIVED | [Proof](../03-research/phase-892-shared-clock-correlation/FINAL-MEMO.md) |
+| FCBC1 | Joint clock affinity | PROVED | DERIVED | [Proof](../03-research/phase-891-finite-clock-band-cost/FINAL-MEMO.md) |
+| FCBC2 | Six levels | PROVED | DERIVED | [Proof](../03-research/phase-891-finite-clock-band-cost/FINAL-MEMO.md) |
+| PFBE1 | Positive reservoir inversion | PROVED | DERIVED | [Proof](../03-research/phase-890-positive-band-emission/FINAL-MEMO.md) |
+| PFBE2 | Band record stability | PROVED | DERIVED | [Proof](../03-research/phase-890-positive-band-emission/FINAL-MEMO.md) |
+| PFBE3 | Unrestricted superiority | NO-GO | KILLED | [Proof](../03-research/phase-890-positive-band-emission/FINAL-MEMO.md) |
+| CMPC1 | Markov pulse | CONDITIONAL | DERIVED | [Proof](../03-research/phase-889-causal-port-calibration/FINAL-MEMO.md) |
+| CMPC2 | Joint timestamp separation | PROVED | DERIVED | [Proof](../03-research/phase-889-causal-port-calibration/FINAL-MEMO.md) |
+| CMPC3 | Pilot guarantee | PROVED | DERIVED | [Proof](../03-research/phase-889-causal-port-calibration/FINAL-MEMO.md) |
+| CMPC4 | Independent scrambling recovery | NO-GO | KILLED | [Proof](../03-research/phase-889-causal-port-calibration/FINAL-MEMO.md) |
+| FPA1 | Integrated port score | PROVED | DERIVED | [Proof](../03-research/phase-888-finite-passive-aperture/FINAL-MEMO.md) |
+| FPA2 | Finite aperture separation | PROVED | DERIVED | [Proof](../03-research/phase-888-finite-passive-aperture/FINAL-MEMO.md) |
+| FPA3 | Record-independent separation | NO-GO | KILLED | [Proof](../03-research/phase-888-finite-passive-aperture/FINAL-MEMO.md) |
+| DCT1 | Exact extinction width | PROVED | DERIVED | [Proof](../03-research/phase-887-duration-contrast-threshold/FINAL-MEMO.md) |
+| DCT2 | Translation protection | PROVED | DERIVED | [Proof](../03-research/phase-887-duration-contrast-threshold/FINAL-MEMO.md) |
+| DCT3 | Matched width suppression | PROVED | DERIVED | [Proof](../03-research/phase-887-duration-contrast-threshold/FINAL-MEMO.md) |
+| DCT4 | Budget separation | PROVED | DERIVED | [Proof](../03-research/phase-887-duration-contrast-threshold/FINAL-MEMO.md) |
+| FCS1 | Finite affinity envelope | PROVED | DERIVED | [Proof](../03-research/phase-886-finite-clock-support/FINAL-MEMO.md) |
+| FCS2 | Uniform variance guarantee | NO-GO | KILLED | [Proof](../03-research/phase-886-finite-clock-support/FINAL-MEMO.md) |
+| FCS3 | Finite TV penalty | PROVED | DERIVED | [Proof](../03-research/phase-886-finite-clock-support/FINAL-MEMO.md) |
+| OCLK1 | Chain coefficient | PROVED | DERIVED | [Proof](../03-research/phase-885-overlapping-clock-limit/FINAL-MEMO.md) |
+| OCLK2 | Gaussian timing tolerance | CONDITIONAL | DERIVED | [Proof](../03-research/phase-885-overlapping-clock-limit/FINAL-MEMO.md) |
+| AHMC1 | Visible gap test | PROVED | DERIVED | [Proof](../03-research/phase-884-aliased-phase-matching/FINAL-MEMO.md) |
+| AHMC2 | Matching contrast | PROVED | DERIVED | [Proof](../03-research/phase-884-aliased-phase-matching/FINAL-MEMO.md) |
+| MPVF1 | Moment frontier | PROVED | DERIVED | [Proof](../03-research/phase-883-multiphase-energy-frontier/FINAL-MEMO.md) |
+| MPVF2 | Diagonal regression | PROVED | DERIVED | [Proof](../03-research/phase-883-multiphase-energy-frontier/FINAL-MEMO.md) |
+| MPVF3 | Gram synthesis | PROVED | DERIVED | [Proof](../03-research/phase-883-multiphase-energy-frontier/FINAL-MEMO.md) |
+| MPVF4 | Equal pairs | PROVED | DERIVED | [Proof](../03-research/phase-883-multiphase-energy-frontier/FINAL-MEMO.md) |
+| MPVF5 | Scalar lifting | NO-GO | KILLED | [Proof](../03-research/phase-883-multiphase-energy-frontier/FINAL-MEMO.md) |
+| MRTC1 | Three-rail optimum | PROVED | DERIVED | [Proof](../03-research/phase-882-three-rail-variational/FINAL-MEMO.md) |
+| MRTC2 | Fluctuation converse | PROVED | DERIVED | [Proof](../03-research/phase-882-three-rail-variational/FINAL-MEMO.md) |
+| MRTC3 | Energy completion | PROVED | DERIVED | [Proof](../03-research/phase-882-three-rail-variational/FINAL-MEMO.md) |
+| MRTC4 | Measurement synthesis | PROVED | DERIVED | [Proof](../03-research/phase-882-three-rail-variational/FINAL-MEMO.md) |
+| TRKT1 | Two-rail transition | PROVED | DERIVED | [Proof](../03-research/phase-881-two-rail-transition/FINAL-MEMO.md) |
+| TRKT2 | Error representation | PROVED | DERIVED | [Proof](../03-research/phase-881-two-rail-transition/FINAL-MEMO.md) |
+| TRKT3 | Fluctuation converse | PROVED | DERIVED | [Proof](../03-research/phase-881-two-rail-transition/FINAL-MEMO.md) |
+| TRKT4 | Direct attainment | PROVED | DERIVED | [Proof](../03-research/phase-881-two-rail-transition/FINAL-MEMO.md) |
+| TRKT5 | Token comparison | PROVED | DERIVED | [Proof](../03-research/phase-881-two-rail-transition/FINAL-MEMO.md) |
+| KCCV1 | Token conversion | PROVED | DERIVED | [Proof](../03-research/phase-880-kinetic-clock-conversion/FINAL-MEMO.md) |
+| KCCV2 | Continuous comparison | PROVED | DERIVED | [Proof](../03-research/phase-880-kinetic-clock-conversion/FINAL-MEMO.md) |
+| KCCV3 | Actual product stability | PROVED | DERIVED | [Proof](../03-research/phase-880-kinetic-clock-conversion/FINAL-MEMO.md) |
+| KCCV4 | Rotation obstruction | PROVED | DERIVED | [Proof](../03-research/phase-880-kinetic-clock-conversion/FINAL-MEMO.md) |
+| KIRA1 | Kinetic support | PROVED | DERIVED | [Proof](../03-research/phase-879-kinetic-reference-activation/FINAL-MEMO.md) |
+| KIRA2 | Activation | PROVED | DERIVED | [Proof](../03-research/phase-879-kinetic-reference-activation/FINAL-MEMO.md) |
+| KIRA3 | Rotation test | PROVED | DERIVED | [Proof](../03-research/phase-879-kinetic-reference-activation/FINAL-MEMO.md) |
+| AIEV1 | Stable span converse | PROVED | DERIVED | [Proof](../03-research/phase-878-approximate-independent-errors/FINAL-MEMO.md) |
+| AIEV2 | Boundary estimate | PROVED | DERIVED | [Proof](../03-research/phase-878-approximate-independent-errors/FINAL-MEMO.md) |
+| AIEV3 | Product stability | PROVED | DERIVED | [Proof](../03-research/phase-878-approximate-independent-errors/FINAL-MEMO.md) |
+| AIEV4 | Causal implementation | PROVED | DERIVED | [Proof](../03-research/phase-878-approximate-independent-errors/FINAL-MEMO.md) |
+| JERC1 | Joint error matrix | PROVED | DERIVED | [Proof](../03-research/phase-877-joint-error-resources/FINAL-MEMO.md) |
+| JERC2 | Diagonal error price | PROVED | DERIVED | [Proof](../03-research/phase-877-joint-error-resources/FINAL-MEMO.md) |
+| JERC3 | Independent error price | PROVED | DERIVED | [Proof](../03-research/phase-877-joint-error-resources/FINAL-MEMO.md) |
+| JERC4 | Finite comparison | CONDITIONAL | DERIVED | [Proof](../03-research/phase-877-joint-error-resources/FINAL-MEMO.md) |
+| BPMR1 | Covariant split | PROVED | DERIVED | [Proof](../03-research/phase-876-branching-phase-memory/FINAL-MEMO.md) |
+| BPMR2 | Leaf risk | PROVED | DERIVED | [Proof](../03-research/phase-876-branching-phase-memory/FINAL-MEMO.md) |
+| BPMR3 | Universal span converse | NO-GO | KILLED | [Proof](../03-research/phase-876-branching-phase-memory/FINAL-MEMO.md) |
+| BPMR4 | Correlated errors | PROVED | DERIVED | [Proof](../03-research/phase-876-branching-phase-memory/FINAL-MEMO.md) |
+| BPMR5 | Finite budget | CONDITIONAL | DERIVED | [Proof](../03-research/phase-876-branching-phase-memory/FINAL-MEMO.md) |
+| DQBC1 | Delayed instrument | PROVED | DERIVED | [Proof](../03-research/phase-875-delayed-quantum-blocks/FINAL-MEMO.md) |
+| DQBC2 | Interval overlap | PROVED | DERIVED | [Proof](../03-research/phase-875-delayed-quantum-blocks/FINAL-MEMO.md) |
+| DQBC3 | Mean latency | PROVED | DERIVED | [Proof](../03-research/phase-875-delayed-quantum-blocks/FINAL-MEMO.md) |
+| DQBC4 | Free label measurement | NO-GO | KILLED | [Proof](../03-research/phase-875-delayed-quantum-blocks/FINAL-MEMO.md) |
+| ACIL1 | Adaptive information cost | PROVED | DERIVED | [Proof](../03-research/phase-874-adaptive-charge-instruments/FINAL-MEMO.md) |
+| ACIL2 | Lifetime exponent | PROVED | DERIVED | [Proof](../03-research/phase-874-adaptive-charge-instruments/FINAL-MEMO.md) |
+| ACIL3 | Null control | PROVED | DERIVED | [Proof](../03-research/phase-874-adaptive-charge-instruments/FINAL-MEMO.md) |
+| ACCX1 | Recovery monotone | PROVED | DERIVED | [Proof](../03-research/phase-873-coherence-contraction/FINAL-MEMO.md) |
+| ACCX2 | Uniform contraction | PROVED | DERIVED | [Proof](../03-research/phase-873-coherence-contraction/FINAL-MEMO.md) |
+| ACCX3 | Matching exponent | PROVED | DERIVED | [Proof](../03-research/phase-873-coherence-contraction/FINAL-MEMO.md) |
+| ACCX4 | Finite exclusion | CONDITIONAL | DERIVED | [Proof](../03-research/phase-873-coherence-contraction/FINAL-MEMO.md) |
+| SCRL1 | Restoration | PROVED | DERIVED | [Proof](../03-research/phase-872-stationary-ladder/FINAL-MEMO.md) |
+| SCRL2 | Smoothing | PROVED | DERIVED | [Proof](../03-research/phase-872-stationary-ladder/FINAL-MEMO.md) |
+| SCRL3 | Fourth-root capacity | PROVED | DERIVED | [Proof](../03-research/phase-872-stationary-ladder/FINAL-MEMO.md) |
+| SCRL4 | Debit converse | PROVED | DERIVED | [Proof](../03-research/phase-872-stationary-ladder/FINAL-MEMO.md) |
+| SCRL5 | Stationary example | CONDITIONAL | DERIVED | [Proof](../03-research/phase-872-stationary-ladder/FINAL-MEMO.md) |
+| SLRC1 | Compression law | PROVED | DERIVED | [Proof](../03-research/phase-871-soft-ladder-reset/FINAL-MEMO.md) |
+| SLRC2 | Clipping control | PROVED | DERIVED | [Proof](../03-research/phase-871-soft-ladder-reset/FINAL-MEMO.md) |
+| SLRC3 | Sublinear memory | PROVED | DERIVED | [Proof](../03-research/phase-871-soft-ladder-reset/FINAL-MEMO.md) |
+| SLRC4 | Stream certificate | CONDITIONAL | DERIVED | [Proof](../03-research/phase-871-soft-ladder-reset/FINAL-MEMO.md) |
+| SRMC1 | Transfer equality | PROVED | DERIVED | [Proof](../03-research/phase-870-sequential-reference-cost/FINAL-MEMO.md) |
+| SRMC2 | Causal memory | PROVED | DERIVED | [Proof](../03-research/phase-870-sequential-reference-cost/FINAL-MEMO.md) |
+| SRMC3 | Error covariance | PROVED | DERIVED | [Proof](../03-research/phase-870-sequential-reference-cost/FINAL-MEMO.md) |
+| SRMC4 | Finite deficit | PROVED | DERIVED | [Proof](../03-research/phase-870-sequential-reference-cost/FINAL-MEMO.md) |
+| CSQB1 | Product bracket | PROVED | DERIVED | [Proof](../03-research/phase-869-confidence-square-bound/FINAL-MEMO.md) |
+| CSQB2 | Reference harmonic loss | PROVED | DERIVED | [Proof](../03-research/phase-869-confidence-square-bound/FINAL-MEMO.md) |
+| CSQB3 | Ladder threshold | CONDITIONAL | DERIVED | [Proof](../03-research/phase-869-confidence-square-bound/FINAL-MEMO.md) |
+| SRDO1 | Invariant phase score | PROVED | DERIVED | [Proof](../03-research/phase-868-static-reference-readout/FINAL-MEMO.md) |
+| SRDO2 | Confidence bounds | PROVED | DERIVED | [Proof](../03-research/phase-868-static-reference-readout/FINAL-MEMO.md) |
+| SRDO3 | Static local rotation | PROVED | DERIVED | [Proof](../03-research/phase-868-static-reference-readout/FINAL-MEMO.md) |
+| SRDO4 | Reference price | CONDITIONAL | DERIVED | [Proof](../03-research/phase-868-static-reference-readout/FINAL-MEMO.md) |
+| SPCV1 | Local positive drive | PROVED | DERIVED | [Proof](../03-research/phase-867-local-sideband-converter/FINAL-MEMO.md) |
+| SPCV2 | Finite switching | PROVED | DERIVED | [Proof](../03-research/phase-867-local-sideband-converter/FINAL-MEMO.md) |
+| SPCV3 | Threshold transfer | CONDITIONAL | DERIVED | [Proof](../03-research/phase-867-local-sideband-converter/FINAL-MEMO.md) |
+| SPCV4 | Energy convention | PROVED | DERIVED | [Proof](../03-research/phase-867-local-sideband-converter/FINAL-MEMO.md) |
+| FTNJ1 | Noisy aperture | PROVED | DERIVED | [Proof](../03-research/phase-866-gated-timing-noise/FINAL-MEMO.md) |
+| FTNJ2 | Finite gate threshold | PROVED | DERIVED | [Proof](../03-research/phase-866-gated-timing-noise/FINAL-MEMO.md) |
+| FTNJ3 | Erasure price | PROVED | DERIVED | [Proof](../03-research/phase-866-gated-timing-noise/FINAL-MEMO.md) |
+| FTNJ4 | Exact positive taper | NO-GO | KILLED | [Proof](../03-research/phase-866-gated-timing-noise/FINAL-MEMO.md) |
+| ARPR1 | Continuum translations | PROVED | DERIVED | [Proof](../03-research/phase-865-arrival-phase-record/FINAL-MEMO.md) |
+| ARPR2 | Timing record | PROVED | DERIVED | [Proof](../03-research/phase-865-arrival-phase-record/FINAL-MEMO.md) |
+| ARPR3 | Optimal timing alphabet | PROVED | DERIVED | [Proof](../03-research/phase-865-arrival-phase-record/FINAL-MEMO.md) |
+| ARPR4 | Coherent tags | PROVED | DERIVED | [Proof](../03-research/phase-865-arrival-phase-record/FINAL-MEMO.md) |
+| FETR1 | Integrated adversarial radius | PROVED | DERIVED | [Proof](../03-research/phase-864-finite-exposure-transport/FINAL-MEMO.md) |
+| FETR2 | Causal slew frontier | PROVED | DERIVED | [Proof](../03-research/phase-864-finite-exposure-transport/FINAL-MEMO.md) |
+| FETR3 | Charged comparison | CONDITIONAL | DERIVED | [Proof](../03-research/phase-864-finite-exposure-transport/FINAL-MEMO.md) |
+| FETR4 | Histogram sufficiency | NO-GO | KILLED | [Proof](../03-research/phase-864-finite-exposure-transport/FINAL-MEMO.md) |
+| DCLK1 | Oracle age law | PROVED | DERIVED | [Proof](../03-research/phase-863-differential-clock-link/FINAL-MEMO.md) |
+| DCLK2 | Complementary readout | PROVED | DERIVED | [Proof](../03-research/phase-863-differential-clock-link/FINAL-MEMO.md) |
+| DCLK3 | Charged link | CONDITIONAL | DERIVED | [Proof](../03-research/phase-863-differential-clock-link/FINAL-MEMO.md) |
+| QFBC1 | Coarse settings | PROVED | DERIVED | [Proof](../03-research/phase-862-finite-phase-controls/FINAL-MEMO.md) |
+| QFBC2 | Binary menu | PROVED | DERIVED | [Proof](../03-research/phase-862-finite-phase-controls/FINAL-MEMO.md) |
+| QFBC3 | Differential drift | CONDITIONAL | DERIVED | [Proof](../03-research/phase-862-finite-phase-controls/FINAL-MEMO.md) |
+| QFBC4 | Internal drift calibration | NO-GO | KILLED | [Proof](../03-research/phase-862-finite-phase-controls/FINAL-MEMO.md) |
+| PFBX1 | Midpoint law | PROVED | DERIVED | [Proof](../03-research/phase-861-local-phase-feedback/FINAL-MEMO.md) |
+| PFBX2 | Local refinement | PROVED | DERIVED | [Proof](../03-research/phase-861-local-phase-feedback/FINAL-MEMO.md) |
+| PFBX3 | Enclosure | PROVED | DERIVED | [Proof](../03-research/phase-861-local-phase-feedback/FINAL-MEMO.md) |
+| PFBX4 | Charged schedule | CONDITIONAL | DERIVED | [Proof](../03-research/phase-861-local-phase-feedback/FINAL-MEMO.md) |
+| PPP1 | Separable alignment floor | PROVED | DERIVED | [Proof](../03-research/phase-860-product-phase-pilots/FINAL-MEMO.md) |
+| PPP2 | Product convolution | PROVED | DERIVED | [Proof](../03-research/phase-860-product-phase-pilots/FINAL-MEMO.md) |
+| PPP3 | Disk comparison | CONDITIONAL | DERIVED | [Proof](../03-research/phase-860-product-phase-pilots/FINAL-MEMO.md) |
+| SPB1 | Common drift self-calibration | NO-GO | KILLED | [Proof](../03-research/phase-859-shared-phase-budget/FINAL-MEMO.md) |
+| SPB2 | Reference risk split | PROVED | DERIVED | [Proof](../03-research/phase-859-shared-phase-budget/FINAL-MEMO.md) |
+| SPB3 | Charged disk reference | CONDITIONAL | DERIVED | [Proof](../03-research/phase-859-shared-phase-budget/FINAL-MEMO.md) |
+| PRG1 | Conditional survival | PROVED | DERIVED | [Proof](../03-research/phase-858-primary-record-guard/FINAL-MEMO.md) |
+| PRG2 | Primary concentration | PROVED | DERIVED | [Proof](../03-research/phase-858-primary-record-guard/FINAL-MEMO.md) |
+| PRG3 | Guarded disk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-858-primary-record-guard/FINAL-MEMO.md) |
+| SRL1 | Accessible variance contraction | PROVED | DERIVED | [Proof](../03-research/phase-857-silent-record-loss/FINAL-MEMO.md) |
+| SRL2 | Uniform black-box certification | NO-GO | KILLED | [Proof](../03-research/phase-857-silent-record-loss/FINAL-MEMO.md) |
+| SRL3 | Local reserve | CONDITIONAL | DERIVED | [Proof](../03-research/phase-857-silent-record-loss/FINAL-MEMO.md) |
+| WSC1 | Minimal protected residue | PROVED | DERIVED | [Proof](../03-research/phase-856-weight-syndrome/FINAL-MEMO.md) |
+| WSC2 | Corrected jump envelope | PROVED | DERIVED | [Proof](../03-research/phase-856-weight-syndrome/FINAL-MEMO.md) |
+| WSC3 | Invariant label sufficiency | NO-GO | KILLED | [Proof](../03-research/phase-856-weight-syndrome/FINAL-MEMO.md) |
+| DSP1 | Diagonal spin accumulation | PROVED | DERIVED | [Proof](../03-research/phase-855-diagonal-spin-pooling/FINAL-MEMO.md) |
+| DSP2 | Unbiased diffusion variance price | PROVED | DERIVED | [Proof](../03-research/phase-855-diagonal-spin-pooling/FINAL-MEMO.md) |
+| DSP3 | Certified storage tolerance | PROVED | DERIVED | [Proof](../03-research/phase-855-diagonal-spin-pooling/FINAL-MEMO.md) |
+| DSP4 | Second moment alone suffices | NO-GO | KILLED | [Proof](../03-research/phase-855-diagonal-spin-pooling/FINAL-MEMO.md) |
+| BRP1 | Balanced reference variance | PROVED | DERIVED | [Proof](../03-research/phase-854-balanced-reference-pooling/FINAL-MEMO.md) |
+| BRP2 | Unbalanced pooling consistency | NO-GO | KILLED | [Proof](../03-research/phase-854-balanced-reference-pooling/FINAL-MEMO.md) |
+| BRP3 | Two-reference finite gap | PROVED | DERIVED | [Proof](../03-research/phase-854-balanced-reference-pooling/FINAL-MEMO.md) |
+| BRP4 | Pooling resources | CONDITIONAL | DERIVED | [Proof](../03-research/phase-854-balanced-reference-pooling/FINAL-MEMO.md) |
+| RST1 | Invariant carry readout | PROVED | DERIVED | [Proof](../03-research/phase-853-relational-terminal/FINAL-MEMO.md) |
+| RST2 | Invariant unbiased sector optimality | PROVED | DERIVED | [Proof](../03-research/phase-853-relational-terminal/FINAL-MEMO.md) |
+| RST3 | Finite reference gap | PROVED | DERIVED | [Proof](../03-research/phase-853-relational-terminal/FINAL-MEMO.md) |
+| RST4 | Relative reversal protection | NO-GO | KILLED | [Proof](../03-research/phase-853-relational-terminal/FINAL-MEMO.md) |
+| SSA1 | Streaming sum preservation | PROVED | DERIVED | [Proof](../03-research/phase-852-spin-sum-audit/FINAL-MEMO.md) |
+| SSA2 | Universal sum memory lower bound | PROVED | DERIVED | [Proof](../03-research/phase-852-spin-sum-audit/FINAL-MEMO.md) |
+| SSA3 | Paired terminal labels | CONDITIONAL | DERIVED | [Proof](../03-research/phase-852-spin-sum-audit/FINAL-MEMO.md) |
+| SSA4 | Protection from basis inversion | NO-GO | KILLED | [Proof](../03-research/phase-852-spin-sum-audit/FINAL-MEMO.md) |
+| DSA1 | Signal erasure at delayed cuts | PROVED | DERIVED | [Proof](../03-research/phase-851-delayed-signal-audit/FINAL-MEMO.md) |
+| DSA2 | Binomial fringe effect | PROVED | DERIVED | [Proof](../03-research/phase-851-delayed-signal-audit/FINAL-MEMO.md) |
+| DSA3 | Signal-only test of collective risk regime | PROVED | DERIVED | [Proof](../03-research/phase-851-delayed-signal-audit/FINAL-MEMO.md) |
+| DSA4 | Terminal sign protection | NO-GO | KILLED | [Proof](../03-research/phase-851-delayed-signal-audit/FINAL-MEMO.md) |
+| ACG1 | Finite noise envelope test | PROVED | DERIVED | [Proof](../03-research/phase-850-audited-collective-gap/FINAL-MEMO.md) |
+| ACG2 | Balanced collective gap | PROVED | DERIVED | [Proof](../03-research/phase-850-audited-collective-gap/FINAL-MEMO.md) |
+| ACG3 | Idle test verifies common noise | NO-GO | KILLED | [Proof](../03-research/phase-850-audited-collective-gap/FINAL-MEMO.md) |
+| PPN1 | Correlated pointer moments | PROVED | DERIVED | [Proof](../03-research/phase-849-pointer-phase-noise/FINAL-MEMO.md) |
+| PPN2 | Paid pilot gap under harmonic envelope | PROVED | DERIVED | [Proof](../03-research/phase-849-pointer-phase-noise/FINAL-MEMO.md) |
+| PPN3 | Pilot-only envelope certification | NO-GO | KILLED | [Proof](../03-research/phase-849-pointer-phase-noise/FINAL-MEMO.md) |
+| CDL1 | Global collective converse | PROVED | DERIVED | [Proof](../03-research/phase-848-collective-disk-limit/FINAL-MEMO.md) |
+| CDL2 | Finite controlled spin meter | PROVED | DERIVED | [Proof](../03-research/phase-848-collective-disk-limit/FINAL-MEMO.md) |
+| CDL3 | Global collective minimax constant | PROVED | DERIVED | [Proof](../03-research/phase-848-collective-disk-limit/FINAL-MEMO.md) |
+| CDL4 | Imperfect batch tolerance | CONDITIONAL | DERIVED | [Proof](../03-research/phase-848-collective-disk-limit/FINAL-MEMO.md) |
+| DIC1 | Weighted Fisher ceiling | PROVED | DERIVED | [Proof](../03-research/phase-847-disk-information-ceiling/FINAL-MEMO.md) |
+| DIC2 | Adaptive minimax constant | PROVED | DERIVED | [Proof](../03-research/phase-847-disk-information-ceiling/FINAL-MEMO.md) |
+| DIC3 | Balanced pilot cost | PROVED | DERIVED | [Proof](../03-research/phase-847-disk-information-ceiling/FINAL-MEMO.md) |
+| DIC4 | Collective local lower bound | PROVED | DERIVED | [Proof](../03-research/phase-847-disk-information-ceiling/FINAL-MEMO.md) |
+| FDC1 | Population inversion | PROVED | DERIVED | [Proof](../03-research/phase-846-flag-decoupling/FINAL-MEMO.md) |
+| FDC2 | Uniform two harmonic recovery | NO-GO | KILLED | [Proof](../03-research/phase-846-flag-decoupling/FINAL-MEMO.md) |
+| FDC3 | Restricted source forces full flag depolarization | PROVED | DERIVED | [Proof](../03-research/phase-846-flag-decoupling/FINAL-MEMO.md) |
+| FDC4 | Exposed flag certificate | CONDITIONAL | DERIVED | [Proof](../03-research/phase-846-flag-decoupling/FINAL-MEMO.md) |
+| QDP1 | Minimal qubit interpolation | PROVED | DERIVED | [Proof](../03-research/phase-845-qubit-disk-pilot/FINAL-MEMO.md) |
+| QDP2 | Disk statistical inheritance | PROVED | DERIVED | [Proof](../03-research/phase-845-qubit-disk-pilot/FINAL-MEMO.md) |
+| QDP3 | Conditional flip rigidity | PROVED | DERIVED | [Proof](../03-research/phase-845-qubit-disk-pilot/FINAL-MEMO.md) |
+| QDP4 | Single harmonic flag safety | NO-GO | KILLED | [Proof](../03-research/phase-845-qubit-disk-pilot/FINAL-MEMO.md) |
+| QDP5 | Stationary two harmonic repair | PROVED | DERIVED | [Proof](../03-research/phase-845-qubit-disk-pilot/FINAL-MEMO.md) |
+| BDC1 | Unital self-calibration | NO-GO | KILLED | [Proof](../03-research/phase-844-blind-disk-calibration/FINAL-MEMO.md) |
+| BDC2 | Seven-level affine pilot | PROVED | DERIVED | [Proof](../03-research/phase-844-blind-disk-calibration/FINAL-MEMO.md) |
+| BDC3 | All-copy certificate | PROVED | DERIVED | [Proof](../03-research/phase-844-blind-disk-calibration/FINAL-MEMO.md) |
+| BDC4 | Marginal comparison and flag attack | PROVED | DERIVED | [Proof](../03-research/phase-844-blind-disk-calibration/FINAL-MEMO.md) |
+| IDP1 | Intrinsic pilot scores | PROVED | DERIVED | [Proof](../03-research/phase-843-intrinsic-disk-pilot/FINAL-MEMO.md) |
+| IDP2 | Intrinsic issue rule | PROVED | DERIVED | [Proof](../03-research/phase-843-intrinsic-disk-pilot/FINAL-MEMO.md) |
+| IDP3 | Nominal power | PROVED | DERIVED | [Proof](../03-research/phase-843-intrinsic-disk-pilot/FINAL-MEMO.md) |
+| IDP4 | Intrinsic rotation preserves blindness | NO-GO | KILLED | [Proof](../03-research/phase-843-intrinsic-disk-pilot/FINAL-MEMO.md) |
+| PSR1 | Private oscillator transfer | PROVED | DERIVED | [Proof](../03-research/phase-842-private-source-release/FINAL-MEMO.md) |
+| PSR2 | Common source release | PROVED | DERIVED | [Proof](../03-research/phase-842-private-source-release/FINAL-MEMO.md) |
+| PSR3 | End-to-end gain | PROVED | DERIVED | [Proof](../03-research/phase-842-private-source-release/FINAL-MEMO.md) |
+| PDC1 | Disk demodulation | PROVED | DERIVED | [Proof](../03-research/phase-841-private-disk-certificate/FINAL-MEMO.md) |
+| PDC2 | False issue and marginal test | PROVED | DERIVED | [Proof](../03-research/phase-841-private-disk-certificate/FINAL-MEMO.md) |
+| PDC3 | Acceptance under contact assumptions | PROVED | DERIVED | [Proof](../03-research/phase-841-private-disk-certificate/FINAL-MEMO.md) |
+| PDC4 | Internal certification against role leakage | NO-GO | KILLED | [Proof](../03-research/phase-841-private-disk-certificate/FINAL-MEMO.md) |
+| DCT1 | Finite-band memory perturbation | PROVED | DERIVED | [Proof](../03-research/phase-840-drifting-contact/FINAL-MEMO.md) |
+| DCT2 | Average conditioning | PROVED | DERIVED | [Proof](../03-research/phase-840-drifting-contact/FINAL-MEMO.md) |
+| DCT3 | Predictable drift risk | PROVED | DERIVED | [Proof](../03-research/phase-840-drifting-contact/FINAL-MEMO.md) |
+| DCT4 | Reference-only validation under role leakage | NO-GO | KILLED | [Proof](../03-research/phase-840-drifting-contact/FINAL-MEMO.md) |
+| FBT1 | Finite-band nonsingular terminal inverse | PROVED | DERIVED | [Proof](../03-research/phase-839-finite-band-terminal/FINAL-MEMO.md) |
+| FBT2 | Single-contact control bounds | PROVED | DERIVED | [Proof](../03-research/phase-839-finite-band-terminal/FINAL-MEMO.md) |
+| FBT3 | Filled contact disk risk | PROVED | DERIVED | [Proof](../03-research/phase-839-finite-band-terminal/FINAL-MEMO.md) |
+| STS1 | Finite trine modes | PROVED | DERIVED | [Proof](../03-research/phase-838-sea-trine-swap/FINAL-MEMO.md) |
+| STS2 | Filled sea swap | PROVED | DERIVED | [Proof](../03-research/phase-838-sea-trine-swap/FINAL-MEMO.md) |
+| STS3 | Single-setting calibrated risk | PROVED | DERIVED | [Proof](../03-research/phase-838-sea-trine-swap/FINAL-MEMO.md) |
+| SGC1 | Filled branch limit | PROVED | DERIVED | [Proof](../03-research/phase-837-sea-grating-collapse/FINAL-MEMO.md) |
+| SGC2 | Forced relative transfer | PROVED | DERIVED | [Proof](../03-research/phase-837-sea-grating-collapse/FINAL-MEMO.md) |
+| SGC3 | Long grating retains disk advantage on common sea | NO-GO | KILLED | [Proof](../03-research/phase-837-sea-grating-collapse/FINAL-MEMO.md) |
+| EDG1 | Exact timing simulation | NO-GO | KILLED | [Proof](../03-research/phase-836-edge-grating/FINAL-MEMO.md) |
+| EDG2 | Positive threshold disk response | PROVED | DERIVED | [Proof](../03-research/phase-836-edge-grating/FINAL-MEMO.md) |
+| EDG3 | Finite calibrated grating | PROVED | DERIVED | [Proof](../03-research/phase-836-edge-grating/FINAL-MEMO.md) |
+| TRA1 | Travelling control budget | PROVED | DERIVED | [Proof](../03-research/phase-835-travelling-aperture/FINAL-MEMO.md) |
+| TRA2 | Positive continuum response | PROVED | DERIVED | [Proof](../03-research/phase-835-travelling-aperture/FINAL-MEMO.md) |
+| TRA3 | Calibrated sideband protocol | PROVED | DERIVED | [Proof](../03-research/phase-835-travelling-aperture/FINAL-MEMO.md) |
+| CPP1 | Two-row identifiability | PROVED | DERIVED | [Proof](../03-research/phase-834-calibrated-pulse-pair/FINAL-MEMO.md) |
+| CPP2 | Calibrated risk order | PROVED | DERIVED | [Proof](../03-research/phase-834-calibrated-pulse-pair/FINAL-MEMO.md) |
+| CPP3 | Ideal shot budget | PROVED | DERIVED | [Proof](../03-research/phase-834-calibrated-pulse-pair/FINAL-MEMO.md) |
+| APR1 | Local phase information ceiling | PROVED | DERIVED | [Proof](../03-research/phase-833-aperture-phase-risk/FINAL-MEMO.md) |
+| APR2 | Adaptive prior risk | PROVED | DERIVED | [Proof](../03-research/phase-833-aperture-phase-risk/FINAL-MEMO.md) |
+| APR3 | Weak pulse order | PROVED | DERIVED | [Proof](../03-research/phase-833-aperture-phase-risk/FINAL-MEMO.md) |
+| LAP1 | Summed pointer contrast | PROVED | DERIVED | [Proof](../03-research/phase-832-local-aperture/FINAL-MEMO.md) |
+| LAP2 | Uniform local prefix readout | NO-GO | KILLED | [Proof](../03-research/phase-832-local-aperture/FINAL-MEMO.md) |
+| LAP3 | Finite replication constraint | PROVED | DERIVED | [Proof](../03-research/phase-832-local-aperture/FINAL-MEMO.md) |
+| TBW1 | Transition width alone restores powers | NO-GO | KILLED | [Proof](../03-research/phase-831-transition-band/FINAL-MEMO.md) |
+| TBW2 | Bounded slew pointer transfer | PROVED | DERIVED | [Proof](../03-research/phase-831-transition-band/FINAL-MEMO.md) |
+| TBW3 | Isolated tail comparison | PROVED | DERIVED | [Proof](../03-research/phase-831-transition-band/FINAL-MEMO.md) |
+| EFA1 | Increasing factor access | PROVED | DERIVED | [Proof](../03-research/phase-830-energy-factor-access/FINAL-MEMO.md) |
+| EFA2 | All exponential energy moments | PROVED | DERIVED | [Proof](../03-research/phase-830-energy-factor-access/FINAL-MEMO.md) |
+| EFA3 | Energy-only power transfer | NO-GO | KILLED | [Proof](../03-research/phase-830-energy-factor-access/FINAL-MEMO.md) |
+| DEP1 | Arbitrary finite moment matching | PROVED | DERIVED | [Proof](../03-research/phase-829-arbitrary-depth/FINAL-MEMO.md) |
+| DEP2 | Uniform power transfer | NO-GO | KILLED | [Proof](../03-research/phase-829-arbitrary-depth/FINAL-MEMO.md) |
+| DEP3 | Fixed experiment obstruction | PROVED | DERIVED | [Proof](../03-research/phase-829-arbitrary-depth/FINAL-MEMO.md) |
+| MOT1 | Robust moment obstruction | PROVED | DERIVED | [Proof](../03-research/phase-828-motzkin-obstruction/FINAL-MEMO.md) |
+| MOT2 | Two-layer grid dilation | PROVED | DERIVED | [Proof](../03-research/phase-828-motzkin-obstruction/FINAL-MEMO.md) |
+| MOT3 | Universal square-root upper bound | NO-GO | KILLED | [Proof](../03-research/phase-828-motzkin-obstruction/FINAL-MEMO.md) |
+| ENR1 | Entangled circular estimates | PROVED | DERIVED | [Proof](../03-research/phase-827-entangled-restriction/FINAL-MEMO.md) |
+| ENR2 | Unconditional linear transfer | NO-GO | KILLED | [Proof](../03-research/phase-827-entangled-restriction/FINAL-MEMO.md) |
+| ENR3 | Relative recovery obstruction | PROVED | DERIVED | [Proof](../03-research/phase-827-entangled-restriction/FINAL-MEMO.md) |
+| EXT1 | Expectation transfer | PROVED | DERIVED | [Proof](../03-research/phase-826-expectation-transfer/FINAL-MEMO.md) |
+| EXT2 | Circle benchmark | PROVED | DERIVED | [Proof](../03-research/phase-826-expectation-transfer/FINAL-MEMO.md) |
+| EXT3 | Sign dilation limit | PROVED | DERIVED | [Proof](../03-research/phase-826-expectation-transfer/FINAL-MEMO.md) |
+| EXT4 | Three-target sharpness | PROVED | DERIVED | [Proof](../03-research/phase-826-expectation-transfer/FINAL-MEMO.md) |
+| UBS1 | Right transport through Bayes estimates | PROVED | DERIVED | [Proof](../03-research/phase-825-uniform-bayes-stability/FINAL-MEMO.md) |
+| UBS2 | Uniform shared penalty stability | PROVED | DERIVED | [Proof](../03-research/phase-825-uniform-bayes-stability/FINAL-MEMO.md) |
+| UBS3 | Linear lower example | PROVED | DERIVED | [Proof](../03-research/phase-825-uniform-bayes-stability/FINAL-MEMO.md) |
+| BRS1 | Two quadratic costs | PROVED | DERIVED | [Proof](../03-research/phase-824-bayes-restriction/FINAL-MEMO.md) |
+| BRS2 | Common record equality | PROVED | DERIVED | [Proof](../03-research/phase-824-bayes-restriction/FINAL-MEMO.md) |
+| BRS3 | Penalty monotonicity | NO-GO | KILLED | [Proof](../03-research/phase-824-bayes-restriction/FINAL-MEMO.md) |
+| SHB1 | Joint passive leakage simulation | PROVED | DERIVED | [Proof](../03-research/phase-823-shared-bath/FINAL-MEMO.md) |
+| SHB2 | Shared bath implementation and echo | CONDITIONAL | DERIVED | [Proof](../03-research/phase-823-shared-bath/FINAL-MEMO.md) |
+| SHB3 | Same marginal states with opposite contrasts | PROVED | DERIVED | [Proof](../03-research/phase-823-shared-bath/FINAL-MEMO.md) |
+| SHB4 | Signed displacement test | PROVED | DERIVED | [Proof](../03-research/phase-823-shared-bath/FINAL-MEMO.md) |
+| SHB5 | Combined selective risk budget | NUMERICAL | DERIVED | [Proof](../03-research/phase-823-shared-bath/FINAL-MEMO.md) |
+| DAC1 | Distributed control channel bound | PROVED | DERIVED | [Proof](../03-research/phase-822-distributed-actuation/FINAL-MEMO.md) |
+| DAC2 | Transfer of selective certificate | PROVED | DERIVED | [Proof](../03-research/phase-822-distributed-actuation/FINAL-MEMO.md) |
+| DAC3 | Tapped oscillator coupling | CONDITIONAL | DERIVED | [Proof](../03-research/phase-822-distributed-actuation/FINAL-MEMO.md) |
+| DAC4 | Finite slew and visibility box | NUMERICAL | DERIVED | [Proof](../03-research/phase-822-distributed-actuation/FINAL-MEMO.md) |
+| DAC5 | Marginal leakage sufficiency | NO-GO | KILLED | [Proof](../03-research/phase-822-distributed-actuation/FINAL-MEMO.md) |
+| SSC1 | Same-source transfer | PROVED | DERIVED | [Proof](../03-research/phase-821-same-source/FINAL-MEMO.md) |
+| SSC2 | Two-sided selective certificate | PROVED | DERIVED | [Proof](../03-research/phase-821-same-source/FINAL-MEMO.md) |
+| SSC3 | Example power across fields | NUMERICAL | DERIVED | [Proof](../03-research/phase-821-same-source/FINAL-MEMO.md) |
+| SSC4 | Untrusted orientation | NO-GO | KILLED | [Proof](../03-research/phase-821-same-source/FINAL-MEMO.md) |
+| CTF1 | Calibration transfer inequalities | PROVED | DERIVED | [Proof](../03-research/phase-820-calibration-transfer/FINAL-MEMO.md) |
+| CTF2 | Selective risk under mismatch | PROVED | DERIVED | [Proof](../03-research/phase-820-calibration-transfer/FINAL-MEMO.md) |
+| CTF3 | Simultaneous tolerance box | NUMERICAL | DERIVED | [Proof](../03-research/phase-820-calibration-transfer/FINAL-MEMO.md) |
+| CTF4 | Standard-only inference with partial label leakage | NO-GO | KILLED | [Proof](../03-research/phase-820-calibration-transfer/FINAL-MEMO.md) |
+| BFC1 | Phase-cycled response | PROVED | DERIVED | [Proof](../03-research/phase-819-blind-field-calibration/FINAL-MEMO.md) |
+| BFC2 | Blind held-out tests | PROVED | DERIVED | [Proof](../03-research/phase-819-blind-field-calibration/FINAL-MEMO.md) |
+| BFC3 | Conditional field loss | PROVED | DERIVED | [Proof](../03-research/phase-819-blind-field-calibration/FINAL-MEMO.md) |
+| BFC4 | Illustrative issuance bound | NUMERICAL | DERIVED | [Proof](../03-research/phase-819-blind-field-calibration/FINAL-MEMO.md) |
+| BFC5 | Public label certification | NO-GO | KILLED | [Proof](../03-research/phase-819-blind-field-calibration/FINAL-MEMO.md) |
+| SFR1 | Synchronized null minimax | PROVED | DERIVED | [Proof](../03-research/phase-818-staggered-field/FINAL-MEMO.md) |
+| SFR2 | Finite staggered field guarantee | PROVED | DERIVED | [Proof](../03-research/phase-818-staggered-field/FINAL-MEMO.md) |
+| SFR3 | Sufficient dimensionless control box | CONDITIONAL | DERIVED | [Proof](../03-research/phase-818-staggered-field/FINAL-MEMO.md) |
+| FCD1 | Finite spectral lag menu | PROVED | DERIVED | [Proof](../03-research/phase-817-finite-clock-design/FINAL-MEMO.md) |
+| FCD2 | Stationary binary approximation | PROVED | DERIVED | [Proof](../03-research/phase-817-finite-clock-design/FINAL-MEMO.md) |
+| FCD3 | Quantitative switch obstruction | PROVED | DERIVED | [Proof](../03-research/phase-817-finite-clock-design/FINAL-MEMO.md) |
+| FCD4 | Conservative shot certificate | NUMERICAL | DERIVED | [Proof](../03-research/phase-817-finite-clock-design/FINAL-MEMO.md) |
+| CRG1 | Private field and scalar separation | PROVED | DERIVED | [Proof](../03-research/phase-816-clock-rigidity/FINAL-MEMO.md) |
+| CRG2 | First correlation rigidity | PROVED | DERIVED | [Proof](../03-research/phase-816-clock-rigidity/FINAL-MEMO.md) |
+| CRG3 | Switching geometry and second harmonic | PROVED | DERIVED | [Proof](../03-research/phase-816-clock-rigidity/FINAL-MEMO.md) |
+| CRG4 | Finite design existence | PROVED | DERIVED | [Proof](../03-research/phase-816-clock-rigidity/FINAL-MEMO.md) |
+| PVT1 | Private point threshold | PROVED | DERIVED | [Proof](../03-research/phase-815-private-timing/FINAL-MEMO.md) |
+| PVT2 | Adaptive cell obstruction | PROVED | DERIVED | [Proof](../03-research/phase-815-private-timing/FINAL-MEMO.md) |
+| PVT3 | Signed admissible lags | PROVED | DERIVED | [Proof](../03-research/phase-815-private-timing/FINAL-MEMO.md) |
+| PVT4 | No-guard timing comparison | NUMERICAL | DERIVED | [Proof](../03-research/phase-815-private-timing/FINAL-MEMO.md) |
+| CST1 | Inner-gap threshold and rates | PROVED | DERIVED | [Proof](../03-research/phase-814-clock-stagger/FINAL-MEMO.md) |
+| CST2 | Bounded phase Hamiltonian under response assumptions | CONDITIONAL | DERIVED | [Proof](../03-research/phase-814-clock-stagger/FINAL-MEMO.md) |
+| CST3 | Timed scalar reward comparison | NUMERICAL | DERIVED | [Proof](../03-research/phase-814-clock-stagger/FINAL-MEMO.md) |
+| TRO1 | Triple threshold characterization | PROVED | DERIVED | [Proof](../03-research/phase-813-triple-obstruction/FINAL-MEMO.md) |
+| TRO2 | Strict pair to triple extension | PROVED | DERIVED | [Proof](../03-research/phase-813-triple-obstruction/FINAL-MEMO.md) |
+| TRO3 | Independent barrier sharpness | NO-GO | KILLED | [Proof](../03-research/phase-813-triple-obstruction/FINAL-MEMO.md) |
+| TRO4 | Interior bracket procedure | PROVED | DERIVED | [Proof](../03-research/phase-813-triple-obstruction/FINAL-MEMO.md) |
+| DSK1 | Finite block character criterion | PROVED | DERIVED | [Proof](../03-research/phase-812-differential-skew/FINAL-MEMO.md) |
+| DSK2 | Exact paired skew threshold including endpoint | PROVED | DERIVED | [Proof](../03-research/phase-812-differential-skew/FINAL-MEMO.md) |
+| DSK3 | Strict triple extension | PROVED | DERIVED | [Proof](../03-research/phase-812-differential-skew/FINAL-MEMO.md) |
+| HDR1 | Synchronized thresholds | PROVED | DERIVED | [Proof](../03-research/phase-811-harmonic-drift/FINAL-MEMO.md) |
+| HDR2 | Root cancellation and scalar alias | PROVED | DERIVED | [Proof](../03-research/phase-811-harmonic-drift/FINAL-MEMO.md) |
+| HDR3 | Arc separation with paid copies | PROVED | DERIVED | [Proof](../03-research/phase-811-harmonic-drift/FINAL-MEMO.md) |
+| HDR4 | Short-edge reconstruction | PROVED | DERIVED | [Proof](../03-research/phase-811-harmonic-drift/FINAL-MEMO.md) |
+| HDR5 | Fixed-block critical rate | PROVED | DERIVED | [Proof](../03-research/phase-811-harmonic-drift/FINAL-MEMO.md) |
+| QTH1 | Quantum threshold exponent | PROVED | DERIVED | [Proof](../03-research/phase-810-quantum-threshold/FINAL-MEMO.md) |
+| QTH2 | Instrument derivative accounting | PROVED | DERIVED | [Proof](../03-research/phase-810-quantum-threshold/FINAL-MEMO.md) |
+| QTH3 | Operator moment recursion | PROVED | DERIVED | [Proof](../03-research/phase-810-quantum-threshold/FINAL-MEMO.md) |
+| QTH4 | Visible trace information bound | PROVED | DERIVED | [Proof](../03-research/phase-810-quantum-threshold/FINAL-MEMO.md) |
+| THF1 | Uniform passive drift law | PROVED | DERIVED | [Proof](../03-research/phase-809-threshold-filter/FINAL-MEMO.md) |
+| THF2 | Exact two-moment filter | PROVED | DERIVED | [Proof](../03-research/phase-809-threshold-filter/FINAL-MEMO.md) |
+| THF3 | Adaptive information cap | PROVED | DERIVED | [Proof](../03-research/phase-809-threshold-filter/FINAL-MEMO.md) |
+| THF4 | Joint consistency condition | PROVED | DERIVED | [Proof](../03-research/phase-809-threshold-filter/FINAL-MEMO.md) |
+| LRF1 | Long moving reference law | PROVED | DERIVED | [Proof](../03-research/phase-808-long-reference/FINAL-MEMO.md) |
+| LRF2 | Hidden derivative contraction | PROVED | DERIVED | [Proof](../03-research/phase-808-long-reference/FINAL-MEMO.md) |
+| LRF3 | Visible segment information | PROVED | DERIVED | [Proof](../03-research/phase-808-long-reference/FINAL-MEMO.md) |
+| LRF4 | Continuous adaptive lower bound | PROVED | DERIVED | [Proof](../03-research/phase-808-long-reference/FINAL-MEMO.md) |
+| MVR1 | Quarter-turn consistency threshold | PROVED | DERIVED | [Proof](../03-research/phase-807-moving-reference/FINAL-MEMO.md) |
+| MVR2 | Balanced drift estimator | PROVED | DERIVED | [Proof](../03-research/phase-807-moving-reference/FINAL-MEMO.md) |
+| MVR3 | Adaptive increment converse | PROVED | DERIVED | [Proof](../03-research/phase-807-moving-reference/FINAL-MEMO.md) |
+| MVR4 | Public schedule protection | NO-GO | KILLED | [Proof](../03-research/phase-807-moving-reference/FINAL-MEMO.md) |
+| BPD1 | Block information rate | PROVED | DERIVED | [Proof](../03-research/phase-806-block-phase-drift/FINAL-MEMO.md) |
+| BPD2 | Paid pilot construction | PROVED | DERIVED | [Proof](../03-research/phase-806-block-phase-drift/FINAL-MEMO.md) |
+| BPD3 | Adaptive offset mixture converse | PROVED | DERIVED | [Proof](../03-research/phase-806-block-phase-drift/FINAL-MEMO.md) |
+| BPD4 | Finite pilot risk bounds | NUMERICAL | DERIVED | [Proof](../03-research/phase-806-block-phase-drift/FINAL-MEMO.md) |
+| CPF1 | Passive count overlap bound | PROVED | DERIVED | [Proof](../03-research/phase-805-collective-phase-frontier/FINAL-MEMO.md) |
+| CPF2 | Exact disk and circle frontiers | PROVED | DERIVED | [Proof](../03-research/phase-805-collective-phase-frontier/FINAL-MEMO.md) |
+| CPF3 | Separation and calibrated phase rate | PROVED | DERIVED | [Proof](../03-research/phase-805-collective-phase-frontier/FINAL-MEMO.md) |
+| PHT1 | Monitored transfer law | PROVED | DERIVED | [Proof](../03-research/phase-804-paid-phase-transfer/FINAL-MEMO.md) |
+| PHT2 | Exact uniform recovery errors | PROVED | DERIVED | [Proof](../03-research/phase-804-paid-phase-transfer/FINAL-MEMO.md) |
+| PHT3 | Envelope optimum and speed orders | PROVED | DERIVED | [Proof](../03-research/phase-804-paid-phase-transfer/FINAL-MEMO.md) |
+| PHT5 | Passive late-choice optimum with loss | PROVED | DERIVED | [Proof](../03-research/phase-804-paid-phase-transfer/FINAL-MEMO.md) |
+| PHT4 | Late axis disclosure comparison | PROVED | DERIVED | [Proof](../03-research/phase-804-paid-phase-transfer/FINAL-MEMO.md) |
+| QRR1 | Folded quantum recovery bound | PROVED | DERIVED | [Proof](../03-research/phase-803-quantum-record-recovery/FINAL-MEMO.md) |
+| QRR2 | Finite certificate and converse | PROVED | DERIVED | [Proof](../03-research/phase-803-quantum-record-recovery/FINAL-MEMO.md) |
+| QRR3 | Square root sharpness and boundary obstruction | PROVED | DERIVED | [Proof](../03-research/phase-803-quantum-record-recovery/FINAL-MEMO.md) |
+| TPR1 | Four-deficit recovery test | PROVED | DERIVED | [Proof](../03-research/phase-802-two-point-recovery/FINAL-MEMO.md) |
+| TPR2 | Midpoint preservation insufficient | NO-GO | KILLED | [Proof](../03-research/phase-802-two-point-recovery/FINAL-MEMO.md) |
+| TPR3 | Priced menu equivalence and residual block obstruction | PROVED | DERIVED | [Proof](../03-research/phase-802-two-point-recovery/FINAL-MEMO.md) |
+| RCH1 | Hidden versus flagged contrast | PROVED | DERIVED | [Proof](../03-research/phase-801-residual-coherence/FINAL-MEMO.md) |
+| RCH2 | Uniform crossover order | PROVED | DERIVED | [Proof](../03-research/phase-801-residual-coherence/FINAL-MEMO.md) |
+| RCH3 | Continuous risk with residual coherence | PROVED | DERIVED | [Proof](../03-research/phase-801-residual-coherence/FINAL-MEMO.md) |
+| CVO1 | First distinguishing event bounds phase information | PROVED | DERIVED | [Proof](../03-research/phase-800-conversion-order/FINAL-MEMO.md) |
+| CVO2 | Matched cut law for disjoint exchanges | PROVED | DERIVED | [Proof](../03-research/phase-800-conversion-order/FINAL-MEMO.md) |
+| CVO3 | Strict matched harmonic energy ratio | PROVED | DERIVED | [Proof](../03-research/phase-800-conversion-order/FINAL-MEMO.md) |
+| CVO4 | Both schedules attain optimal strong-noise continuum order | PROVED | DERIVED | [Proof](../03-research/phase-800-conversion-order/FINAL-MEMO.md) |
+| CDP1 | Pre-access harmonic score scales as squared visibility | PROVED | DERIVED | [Proof](../03-research/phase-799-conversion-dephasing/FINAL-MEMO.md) |
+| CDP2 | Poisson cut formula for stopped conversion | PROVED | DERIVED | [Proof](../03-research/phase-799-conversion-dephasing/FINAL-MEMO.md) |
+| CDP3 | Strong-noise sequential contrast order | PROVED | DERIVED | [Proof](../03-research/phase-799-conversion-dephasing/FINAL-MEMO.md) |
+| CDP4 | Finite gap with exposed phase noise | CONDITIONAL | DERIVED | [Proof](../03-research/phase-799-conversion-dephasing/FINAL-MEMO.md) |
+| PRM1 | Matched continuum rates for memory kicks | PROVED | DERIVED | [Proof](../03-research/phase-798-phase-randomized-memory/FINAL-MEMO.md) |
+| PRM2 | Tensor and population bounds for phase-randomized storage | PROVED | DERIVED | [Proof](../03-research/phase-798-phase-randomized-memory/FINAL-MEMO.md) |
+| PRM3 | Passive and interacting phase sorting before storage | PROVED | DERIVED | [Proof](../03-research/phase-798-phase-randomized-memory/FINAL-MEMO.md) |
+| PRM4 | Finite risk separation with terminal dephasing | CONDITIONAL | DERIVED | [Proof](../03-research/phase-798-phase-randomized-memory/FINAL-MEMO.md) |
+| FSL1 | Matched risk orders through equal and reversed lifetimes | PROVED | DERIVED | [Proof](../03-research/phase-797-finite-storage-life/FINAL-MEMO.md) |
+| FSL2 | Finite matched risk separation with stored population decay | CONDITIONAL | DERIVED | [Proof](../03-research/phase-797-finite-storage-life/FINAL-MEMO.md) |
+| MME1 | Many-body survival envelope under cross-block hopping | PROVED | DERIVED | [Proof](../03-research/phase-796-matched-memory/FINAL-MEMO.md) |
+| MME2 | Matched continuum orders with protected memory | PROVED | DERIVED | [Proof](../03-research/phase-796-matched-memory/FINAL-MEMO.md) |
+| MME3 | Finite matched survival simulator and transfer bounds | CONDITIONAL | DERIVED | [Proof](../03-research/phase-796-matched-memory/FINAL-MEMO.md) |
+| MME4 | Finite risk separation with equal storage limits | CONDITIONAL | DERIVED | [Proof](../03-research/phase-796-matched-memory/FINAL-MEMO.md) |
+| PCM1 | Weak coherent access preserves finite separation | PROVED | DERIVED | [Proof](../03-research/phase-795-protected-capture/FINAL-MEMO.md) |
+| PCM2 | Sharp amplitude-only passive survival envelope | PROVED | DERIVED | [Proof](../03-research/phase-795-protected-capture/FINAL-MEMO.md) |
+| PCM3 | Passive slew-limited capture risk under specified reset and storage bounds | CONDITIONAL | DERIVED | [Proof](../03-research/phase-795-protected-capture/FINAL-MEMO.md) |
+| PCM4 | Eight-bin advantage persists under unrestricted protected capture | NO-GO | KILLED | [Proof](../03-research/phase-795-protected-capture/FINAL-MEMO.md) |
+| FSR1 | Specified stationary four-electron envelope | CONDITIONAL | DERIVED | [Proof](../03-research/phase-794-finite-survivor-risk/FINAL-MEMO.md) |
+| FSR2 | Marginal gain and variance with correlated electronics | PROVED | DERIVED | [Proof](../03-research/phase-794-finite-survivor-risk/FINAL-MEMO.md) |
+| FSR3 | Finite selected risk below .397362 in envelope | PROVED | DERIVED | [Proof](../03-research/phase-794-finite-survivor-risk/FINAL-MEMO.md) |
+| FSR4 | Passive minimax risk above .774036 in envelope | PROVED | DERIVED | [Proof](../03-research/phase-794-finite-survivor-risk/FINAL-MEMO.md) |
+| SQS1 | Sequential basis and fit without coordinate guessing | PROVED | DERIVED | [Proof](../03-research/phase-793-sequential-scales/FINAL-MEMO.md) |
+| SQS2 | Uniform mean-square root prediction under stated tail condition | PROVED | DERIVED | [Proof](../03-research/phase-793-sequential-scales/FINAL-MEMO.md) |
+| SQS3 | Rail oracle order with 64 mixture batches at the target budget | PROVED | DERIVED | [Proof](../03-research/phase-793-sequential-scales/FINAL-MEMO.md) |
+| SQS4 | Measured root radii and conditional interval propagation | CONDITIONAL | DERIVED | [Proof](../03-research/phase-793-sequential-scales/FINAL-MEMO.md) |
+| MIX1 | Positive mixture calibration by scale trees and volume bases | PROVED | DERIVED | [Proof](../03-research/phase-792-mixture-calibration/FINAL-MEMO.md) |
+| MIX2 | Adaptive batch root error moments | PROVED | DERIVED | [Proof](../03-research/phase-792-mixture-calibration/FINAL-MEMO.md) |
+| MIX3 | Unknown correlated reset subsets retain continuum oracle order | PROVED | DERIVED | [Proof](../03-research/phase-792-mixture-calibration/FINAL-MEMO.md) |
+| ORS1 | Ordered common rail reset adaptation | PROVED | DERIVED | [Proof](../03-research/phase-791-ordered-reset/FINAL-MEMO.md) |
+| ORS2 | Dyadic nominee from uniform clock and mask fits | PROVED | DERIVED | [Proof](../03-research/phase-791-ordered-reset/FINAL-MEMO.md) |
+| ORS3 | Paid test for one harmonic response | PROVED | DERIVED | [Proof](../03-research/phase-791-ordered-reset/FINAL-MEMO.md) |
+| ORS4 | Geometric validation retains oracle continuum order | PROVED | DERIVED | [Proof](../03-research/phase-791-ordered-reset/FINAL-MEMO.md) |
+| ORS5 | Flags alone uniformly rank general harmonic programs | NO-GO | KILLED | [Proof](../03-research/phase-791-ordered-reset/FINAL-MEMO.md) |
+| CKT1 | Uniform flag to output distance comparison | PROVED | DERIVED | [Proof](../03-research/phase-790-clock-transfer/FINAL-MEMO.md) |
+| CKT2 | History distance bounds by survivor count | PROVED | DERIVED | [Proof](../03-research/phase-790-clock-transfer/FINAL-MEMO.md) |
+| CKT3 | Singleton and vacuum coupling controlled by reported patterns | PROVED | DERIVED | [Proof](../03-research/phase-790-clock-transfer/FINAL-MEMO.md) |
+| CKT4 | Paid clock and mask learning retains continuum order | PROVED | DERIVED | [Proof](../03-research/phase-790-clock-transfer/FINAL-MEMO.md) |
+| CKT5 | Unrestricted flag-only transfer | NO-GO | KILLED | [Proof](../03-research/phase-790-clock-transfer/FINAL-MEMO.md) |
+| FCS1 | Root harmonic information continuity via purifications | PROVED | DERIVED | [Proof](../03-research/phase-789-finite-control-synthesis/FINAL-MEMO.md) |
+| FCS2 | Finite control synthesis under amplitude and slew constraints | PROVED | DERIVED | [Proof](../03-research/phase-789-finite-control-synthesis/FINAL-MEMO.md) |
+| FCS3 | Relative approximation and mask-only pilot transfer | CONDITIONAL | DERIVED | [Proof](../03-research/phase-789-finite-control-synthesis/FINAL-MEMO.md) |
+| AHR1 | Uniform blind single-copy harmonic retention | NO-GO | KILLED | [Proof](../03-research/phase-788-adaptive-harmonic-readout/FINAL-MEMO.md) |
+| AHR2 | Paid sequential diagonal domination | PROVED | DERIVED | [Proof](../03-research/phase-788-adaptive-harmonic-readout/FINAL-MEMO.md) |
+| AHR3 | Unknown downstream bases attain rank-uniform continuum order | PROVED | DERIVED | [Proof](../03-research/phase-788-adaptive-harmonic-readout/FINAL-MEMO.md) |
+| AHR4 | Fixed joint qubit readout retains constant harmonic energy | PROVED | DERIVED | [Proof](../03-research/phase-788-adaptive-harmonic-readout/FINAL-MEMO.md) |
+| HIN1 | Exact subalgebra projection and classical noise identity | PROVED | DERIVED | [Proof](../03-research/phase-787-harmonic-information/FINAL-MEMO.md) |
+| HIN2 | Harmonic minimax characterization uniform in output rank | PROVED | DERIVED | [Proof](../03-research/phase-787-harmonic-information/FINAL-MEMO.md) |
+| HIN3 | Paid finite menu calibration including path bias | PROVED | DERIVED | [Proof](../03-research/phase-787-harmonic-information/FINAL-MEMO.md) |
+| HIN4 | Dark binary transition via the same score | PROVED | DERIVED | [Proof](../03-research/phase-787-harmonic-information/FINAL-MEMO.md) |
+| MSI1 | Arbitrary mask minimax order under fixed floors | PROVED | DERIVED | [Proof](../03-research/phase-786-mask-information/FINAL-MEMO.md) |
+| MSI2 | Conditional subset mixture converse | PROVED | DERIVED | [Proof](../03-research/phase-786-mask-information/FINAL-MEMO.md) |
+| MSI3 | Positive gain subset measurements | PROVED | DERIVED | [Proof](../03-research/phase-786-mask-information/FINAL-MEMO.md) |
+| MSI4 | Histogram distance pilots attain oracle order | PROVED | DERIVED | [Proof](../03-research/phase-786-mask-information/FINAL-MEMO.md) |
+| MSI5 | Uniform extrapolation to zero reset | NO-GO | KILLED | [Proof](../03-research/phase-786-mask-information/FINAL-MEMO.md) |
+| CBF1 | Four-term minimax order under hidden common bursts | PROVED | DERIVED | [Proof](../03-research/phase-785-common-burst/FINAL-MEMO.md) |
+| CBF2 | Mixture converse with full-report spectral floor | PROVED | DERIVED | [Proof](../03-research/phase-785-common-burst/FINAL-MEMO.md) |
+| CBF3 | Three-slot record and four achievable scales | PROVED | DERIVED | [Proof](../03-research/phase-785-common-burst/FINAL-MEMO.md) |
+| CBF4 | Paid guard calibration preserves oracle order | PROVED | DERIVED | [Proof](../03-research/phase-785-common-burst/FINAL-MEMO.md) |
+| CBF5 | Individual noise rates suffice to rank recovery | NO-GO | KILLED | [Proof](../03-research/phase-785-common-burst/FINAL-MEMO.md) |
+| FOC1 | Continuum risk under independent false fills | PROVED | DERIVED | [Proof](../03-research/phase-784-false-occupancy/FINAL-MEMO.md) |
+| FOC2 | Adaptive converse under posterior pattern mixing | PROVED | DERIVED | [Proof](../03-research/phase-784-false-occupancy/FINAL-MEMO.md) |
+| FOC3 | Unknown-origin quadrature estimates | PROVED | DERIVED | [Proof](../03-research/phase-784-false-occupancy/FINAL-MEMO.md) |
+| FOC4 | Paid vacuum and idle pilots retain oracle order | PROVED | DERIVED | [Proof](../03-research/phase-784-false-occupancy/FINAL-MEMO.md) |
+| NSF1 | Unknown reset and loss minimax order | PROVED | DERIVED | [Proof](../03-research/phase-783-noisy-survivor-frontier/FINAL-MEMO.md) |
+| NSF2 | Two-survivor spectral floor | PROVED | DERIVED | [Proof](../03-research/phase-783-noisy-survivor-frontier/FINAL-MEMO.md) |
+| NSF3 | Quadratures without gain normalization | PROVED | DERIVED | [Proof](../03-research/phase-783-noisy-survivor-frontier/FINAL-MEMO.md) |
+| NSF4 | Paid selection of pulse and branch scales | PROVED | DERIVED | [Proof](../03-research/phase-783-noisy-survivor-frontier/FINAL-MEMO.md) |
+| SVF1 | Continuum minimax order at joint speed, slew and loss constraints | PROVED | DERIVED | [Proof](../03-research/phase-782-survivor-frontier/FINAL-MEMO.md) |
+| SVF2 | Adaptive purification converse across all counts | PROVED | DERIVED | [Proof](../03-research/phase-782-survivor-frontier/FINAL-MEMO.md) |
+| SVF3 | Rare two-hit parity achieves the intermediate order | PROVED | DERIVED | [Proof](../03-research/phase-782-survivor-frontier/FINAL-MEMO.md) |
+| SVF4 | Matching continuum transfer and other count orders | PROVED | DERIVED | [Proof](../03-research/phase-782-survivor-frontier/FINAL-MEMO.md) |
+| LDC1 | Stopped-angle response under independent slot loss | PROVED | DERIVED | [Proof](../03-research/phase-781-loss-during-control/FINAL-MEMO.md) |
+| LDC2 | Sufficient speed ratio 15 at the specified finite design | CONDITIONAL | DERIVED | [Proof](../03-research/phase-781-loss-during-control/FINAL-MEMO.md) |
+| LDC3 | Single-survivor cubic slow-control law for bounded pair terms | PROVED | DERIVED | [Proof](../03-research/phase-781-loss-during-control/FINAL-MEMO.md) |
+| BAT1 | Passive covariance and flagged survival converse | PROVED | DERIVED | [Proof](../03-research/phase-780-before-attenuation/FINAL-MEMO.md) |
+| BAT2 | Three interaction stages attain linear survival order | PROVED | DERIVED | [Proof](../03-research/phase-780-before-attenuation/FINAL-MEMO.md) |
+| BAT3 | Finite phase risk separation under specified control error | CONDITIONAL | DERIVED | [Proof](../03-research/phase-780-before-attenuation/FINAL-MEMO.md) |
+| LPM1 | Matching continuum quotient risk rate under finite range and loss | PROVED | DERIVED | [Proof](../03-research/phase-779-local-pair-minimax/FINAL-MEMO.md) |
+| LPM2 | Passive chain and fourth-power coherence survival | PROVED | DERIVED | [Proof](../03-research/phase-779-local-pair-minimax/FINAL-MEMO.md) |
+| LPM3 | Adaptive query overlap comparison | PROVED | DERIVED | [Proof](../03-research/phase-779-local-pair-minimax/FINAL-MEMO.md) |
+| LPM4 | Range and smoothness minimax obstructions | PROVED | DERIVED | [Proof](../03-research/phase-779-local-pair-minimax/FINAL-MEMO.md) |
+| DQ1 | Sharp local conditional covariance and phase fibres | PROVED | DERIVED | [Proof](../03-research/phase-778-drift-quotient/FINAL-MEMO.md) |
+| DQ2 | Exact nonlinear projection deficit and product equality test | PROVED | DERIVED | [Proof](../03-research/phase-778-drift-quotient/FINAL-MEMO.md) |
+| DQ3 | Balanced passive pair saturation at quadrature | PROVED | DERIVED | [Proof](../03-research/phase-778-drift-quotient/FINAL-MEMO.md) |
+| DQ4 | Irrational lag identifies continuous fields but lacks uniform consistency | PROVED | DERIVED | [Proof](../03-research/phase-778-drift-quotient/FINAL-MEMO.md) |
+| APR1 | Adaptive intersection test controls both conditional nulls | PROVED | DERIVED | [Proof](../03-research/phase-777-adaptive-phase-reference/FINAL-MEMO.md) |
+| APR2 | Uniform joint phase and witness power above .966468 with stable reference | CONDITIONAL | DERIVED | [Proof](../03-research/phase-777-adaptive-phase-reference/FINAL-MEMO.md) |
+| APR3 | Co-rotating unknown references identify absolute phase | NO-GO | KILLED | [Proof](../03-research/phase-777-adaptive-phase-reference/FINAL-MEMO.md) |
+| SFR1 | Labelled tensor inversion and erased phase fibres for nonzero gains | PROVED | DERIVED | [Proof](../03-research/phase-776-shared-phase-record/FINAL-MEMO.md) |
+| SFR2 | Uniform angular guarantee and restricted simultaneous power | CONDITIONAL | DERIVED | [Proof](../03-research/phase-776-shared-phase-record/FINAL-MEMO.md) |
+| SFR3 | Pilot counts fix absolute phase with uncertain rotations | NO-GO | KILLED | [Proof](../03-research/phase-776-shared-phase-record/FINAL-MEMO.md) |
+| PSW1 | Activity gate controls union size at .05 under isolated stationary maps | PROVED | DERIVED | [Proof](../03-research/phase-775-paid-switch-audit/FINAL-MEMO.md) |
+| PSW2 | Bell endpoint power above .935243 under stated tolerances | CONDITIONAL | DERIVED | [Proof](../03-research/phase-775-paid-switch-audit/FINAL-MEMO.md) |
+| PSW3 | Singles alone certify command isolation | NO-GO | KILLED | [Proof](../03-research/phase-775-paid-switch-audit/FINAL-MEMO.md) |
+| SYA1 | Gaussian and local null bounds after random routing | PROVED | DERIVED | [Proof](../03-research/phase-774-symmetrized-analyzers/FINAL-MEMO.md) |
+| SYA2 | Four-counter power under two specified error budgets | CONDITIONAL | DERIVED | [Proof](../03-research/phase-774-symmetrized-analyzers/FINAL-MEMO.md) |
+| SYA3 | Unswitched Gaussian score counterexamples | NO-GO | DERIVED | [Proof](../03-research/phase-774-symmetrized-analyzers/FINAL-MEMO.md) |
+| LAW1 | Two all-trial witness products under specified nulls | PROVED | DERIVED | [Proof](../03-research/phase-773-loss-witness/FINAL-MEMO.md) |
+| LAW2 | Low-efficiency endpoint power under trusted analyzers | CONDITIONAL | DERIVED | [Proof](../03-research/phase-773-loss-witness/FINAL-MEMO.md) |
+| LAW3 | Local simulator under unrestricted setting-dependent detection | NO-GO | DERIVED | [Proof](../03-research/phase-773-loss-witness/FINAL-MEMO.md) |
+| NEX1 | Conditional noisy continuum reduction | CONDITIONAL | DERIVED | [Proof](../03-research/phase-772-noisy-exchange/FINAL-MEMO.md) |
+| NEX2 | Calibrated risk with 40000 pilots in the stated model | PROVED | DERIVED | [Proof](../03-research/phase-772-noisy-exchange/FINAL-MEMO.md) |
+| NEX3 | Fast dephasing defeats the population calibration criterion | PROVED | DERIVED | [Proof](../03-research/phase-772-noisy-exchange/FINAL-MEMO.md) |
+| EXS1 | Exact flagged passive experiment on the two-body disk | PROVED | DERIVED | [Proof](../03-research/phase-771-exchange-storage/FINAL-MEMO.md) |
+| EXS2 | Uniform long-time exchange rotation in the continuum | PROVED | DERIVED | [Proof](../03-research/phase-771-exchange-storage/FINAL-MEMO.md) |
+| EXS3 | Conditional disk risk separation after coherent storage | CONDITIONAL | DERIVED | [Proof](../03-research/phase-771-exchange-storage/FINAL-MEMO.md) |
+| EXS4 | Inverse-square time cost for fixed sign contrast | PROVED | DERIVED | [Proof](../03-research/phase-771-exchange-storage/FINAL-MEMO.md) |
+| ROE1 | Degenerate pair with identical one-body data | PROVED | DERIVED | [Proof](../03-research/phase-770-resonant-orbital-exchange/FINAL-MEMO.md) |
+| ROE2 | Second-order terminal contrast under microscopic cross-port interaction | PROVED | DERIVED | [Proof](../03-research/phase-770-resonant-orbital-exchange/FINAL-MEMO.md) |
+| ROE3 | Finite-budget sign ceiling for reflection protocol | NO-GO | DERIVED | [Proof](../03-research/phase-770-resonant-orbital-exchange/FINAL-MEMO.md) |
+| AXC1 | Centered mixed charge term has fourth-order leading scale | PROVED | DERIVED | [Proof](../03-research/phase-769-axial-capacitance/FINAL-MEMO.md) |
+| AXC2 | Conditional risk separation through a prescribed continuous handoff | CONDITIONAL | DERIVED | [Proof](../03-research/phase-769-axial-capacitance/FINAL-MEMO.md) |
+| AXC3 | Displaced and excited profiles invalidate universal rigid charging | NO-GO | DERIVED | [Proof](../03-research/phase-769-axial-capacitance/FINAL-MEMO.md) |
+| ESF1 | Cubic kinetic bound on global record variation | PROVED | DERIVED | [Proof](../03-research/phase-768-energy-shift-frontier/FINAL-MEMO.md) |
+| ESF2 | Conditional finite-resource control interval | CONDITIONAL | DERIVED | [Proof](../03-research/phase-768-energy-shift-frontier/FINAL-MEMO.md) |
+| ESF3 | Average energy permits cap violations | NO-GO | DERIVED | [Proof](../03-research/phase-768-energy-shift-frontier/FINAL-MEMO.md) |
+| SMC1 | Four-lobe isolated transfer amplitude bound | PROVED | DERIVED | [Proof](../03-research/phase-767-smooth-contact/FINAL-MEMO.md) |
+| SMC2 | Uniform spectral correction and transverse estimate | PROVED | DERIVED | [Proof](../03-research/phase-767-smooth-contact/FINAL-MEMO.md) |
+| SMC3 | Shorter sufficient schedule under MLS3 controls | CONDITIONAL | DERIVED | [Proof](../03-research/phase-767-smooth-contact/FINAL-MEMO.md) |
+| MLS1 | Excited capture row bound for a sign-reversed pulse | PROVED | DERIVED | [Proof](../03-research/phase-766-multimode-loss-stability/FINAL-MEMO.md) |
+| MLS2 | Binary measurement comparison for entangled multimode inputs | PROVED | DERIVED | [Proof](../03-research/phase-766-multimode-loss-stability/FINAL-MEMO.md) |
+| MLS3 | Multimode disk risk separation under static sector tolerances | CONDITIONAL | DERIVED | [Proof](../03-research/phase-766-multimode-loss-stability/FINAL-MEMO.md) |
+| REV1 | Uniform sign-reversed local transfer under bounded static shifts | PROVED | DERIVED | [Proof](../03-research/phase-765-detuning-reversal/FINAL-MEMO.md) |
+| REV2 | Ground-input residual-slot comparison under stated controls | CONDITIONAL | DERIVED | [Proof](../03-research/phase-765-detuning-reversal/FINAL-MEMO.md) |
+| REV3 | Charge-dependent means need not be passive | NO-GO | DERIVED | [Proof](../03-research/phase-765-detuning-reversal/FINAL-MEMO.md) |
+| RLC1 | Uniform local contact transfer bound | PROVED | DERIVED | [Proof](../03-research/phase-764-resonant-local-contact/FINAL-MEMO.md) |
+| RLC2 | Matched count risk under total-charge phases | CONDITIONAL | DERIVED | [Proof](../03-research/phase-764-resonant-local-contact/FINAL-MEMO.md) |
+| RLC3 | Fixed pulse obstruction for unrestricted spectator shift | NO-GO | DERIVED | [Proof](../03-research/phase-764-resonant-local-contact/FINAL-MEMO.md) |
+| MOP1 | Matched rail-to-dot interface under isolated extraction | CONDITIONAL | DERIVED | [Proof](../03-research/phase-763-matched-orbital-ports/FINAL-MEMO.md) |
+| MOP2 | First surviving port selection and orbital leakage bound | PROVED | DERIVED | [Proof](../03-research/phase-763-matched-orbital-ports/FINAL-MEMO.md) |
+| MOP3 | Conditional-model risk separation at matched terminal rank | PROVED | DERIVED | [Proof](../03-research/phase-763-matched-orbital-ports/FINAL-MEMO.md) |
+| MOP4 | Port count alone and early-access controls | NO-GO | DERIVED | [Proof](../03-research/phase-763-matched-orbital-ports/FINAL-MEMO.md) |
+| ERM1 | Exceptional signal subspace reduction | PROVED | DERIVED | [Proof](../03-research/phase-762-exceptional-modes/FINAL-MEMO.md) |
+| ERM2 | Collective directional Fisher bound by exceptional rank | PROVED | DERIVED | [Proof](../03-research/phase-762-exceptional-modes/FINAL-MEMO.md) |
+| ERM3 | Rare-slot separation under stated aperture assumptions | CONDITIONAL | DERIVED | [Proof](../03-research/phase-762-exceptional-modes/FINAL-MEMO.md) |
+| MEN1 | Six-moment collective passive information envelope | PROVED | DERIVED | [Proof](../03-research/phase-761-moment-envelope/FINAL-MEMO.md) |
+| MEN2 | Conditional unmasked risk gap over a common observable class | CONDITIONAL | DERIVED | [Proof](../03-research/phase-761-moment-envelope/FINAL-MEMO.md) |
+| MEN3 | Low finite power for uniform moment certification | NO-GO | DERIVED | [Proof](../03-research/phase-761-moment-envelope/FINAL-MEMO.md) |
+| APA1 | Accepted-rank randomized audit with trusted input operations | CONDITIONAL | DERIVED | [Proof](../03-research/phase-760-accepted-pilot-audit/FINAL-MEMO.md) |
+| APA2 | Hypergeometric selective risk bound | PROVED | DERIVED | [Proof](../03-research/phase-760-accepted-pilot-audit/FINAL-MEMO.md) |
+| APA3 | Six-particle loss support nonidentifiability | NO-GO | DERIVED | [Proof](../03-research/phase-760-accepted-pilot-audit/FINAL-MEMO.md) |
+| FAB1 | Risk under stated bias and correlated fading budgets | CONDITIONAL | DERIVED | [Proof](../03-research/phase-759-fading-access/FINAL-MEMO.md) |
+| FAB2 | Flagged early-access passive risk floor | PROVED | DERIVED | [Proof](../03-research/phase-759-fading-access/FINAL-MEMO.md) |
+| FAB3 | Direct simulation threshold and common erasure obstruction | NO-GO | DERIVED | [Proof](../03-research/phase-759-fading-access/FINAL-MEMO.md) |
+| UDR1 | Adjacent two-rail replication under prescribed confined controls | CONDITIONAL | DERIVED | [Proof](../03-research/phase-758-unmasked-disk-risk/FINAL-MEMO.md) |
+| UDR2 | Uniform conditional-model disk risk below .000102 | PROVED | DERIVED | [Proof](../03-research/phase-758-unmasked-disk-risk/FINAL-MEMO.md) |
+| UDR3 | Collective and separate passive minimax floors | PROVED | DERIVED | [Proof](../03-research/phase-758-unmasked-disk-risk/FINAL-MEMO.md) |
+| SPA1 | Selective replication in the stipulated all-pair geometry | CONDITIONAL | DERIVED | [Proof](../03-research/phase-757-spectator-array/FINAL-MEMO.md) |
+| SPA2 | Finite slew and spatial perturbation bound | PROVED | DERIVED | [Proof](../03-research/phase-757-spectator-array/FINAL-MEMO.md) |
+| SPA3 | Unknown uniform transmission risk and reported-label information | PROVED | DERIVED | [Proof](../03-research/phase-757-spectator-array/FINAL-MEMO.md) |
+| CCG1 | Confined repulsive gate certificate under programmable controls | CONDITIONAL | DERIVED | [Proof](../03-research/phase-756-confined-collisions/FINAL-MEMO.md) |
+| CCG2 | Disk risk below .0049 with paid pilots in the stipulated model | PROVED | DERIVED | [Proof](../03-research/phase-756-confined-collisions/FINAL-MEMO.md) |
+| CCG3 | Passive ceiling and classical simulation under specified access | PROVED | DERIVED | [Proof](../03-research/phase-756-confined-collisions/FINAL-MEMO.md) |
+| CLF1 | Exact blind-count ceiling and rail lower bound | PROVED | DERIVED | [Proof](../03-research/phase-755-collision-frontier/FINAL-MEMO.md) |
+| CLF2 | Controlled cyclic saturation | PROVED | DERIVED | [Proof](../03-research/phase-755-collision-frontier/FINAL-MEMO.md) |
+| CLF3 | Finite aperture implementation under ideal linear chiral dispersion | CONDITIONAL | DERIVED | [Proof](../03-research/phase-755-collision-frontier/FINAL-MEMO.md) |
+| CLF4 | Particle scaling and calibrated-by-assumption disk risk | PROVED | DERIVED | [Proof](../03-research/phase-755-collision-frontier/FINAL-MEMO.md) |
+| CARL1 | Uniform CAR deletion bound for arbitrary independent backgrounds | PROVED | DERIVED | [Proof](../03-research/phase-754-interacting-loss-budget/FINAL-MEMO.md) |
+| CARL2 | No linear scaling from independent background interactions | NO-GO | DERIVED | [Proof](../03-research/phase-754-interacting-loss-budget/FINAL-MEMO.md) |
+| QSL1 | Corrected comparison mass and weighted remainder bounds | PROVED | DERIVED | [Proof](../03-research/phase-753-quadratic-sea-law/FINAL-MEMO.md) |
+| QSL2 | Uniform quadratic central Fisher order for free seas | PROVED | DERIVED | [Proof](../03-research/phase-753-quadratic-sea-law/FINAL-MEMO.md) |
+| SLO1 | Uniform endpoint overlap via projection minors | PROVED | DERIVED | [Proof](../03-research/phase-752-sea-loss-order/FINAL-MEMO.md) |
+| SLO2 | No linear blind information for independent free seas | NO-GO | DERIVED | [Proof](../03-research/phase-752-sea-loss-order/FINAL-MEMO.md) |
+| BGB1 | Sector information ceiling for passive blind banks | PROVED | DERIVED | [Proof](../03-research/phase-751-background-budget/FINAL-MEMO.md) |
+| BGB2 | Finite aperture four-port information above three times the pair ceiling at .092 | PROVED | DERIVED | [Proof](../03-research/phase-751-background-budget/FINAL-MEMO.md) |
+| EXC1 | Sharp relaxed exchange slope and strict aperture obstruction | PROVED | DERIVED | [Proof](../03-research/phase-750-exchange-ceiling/FINAL-MEMO.md) |
+| EXC2 | Adaptive blind-pair information and risk ceiling under independent loss | PROVED | DERIVED | [Proof](../03-research/phase-750-exchange-ceiling/FINAL-MEMO.md) |
+| DPC1 | Exchange rank criterion under memory dephasing | PROVED | DERIVED | [Proof](../03-research/phase-749-dephased-counts/FINAL-MEMO.md) |
+| DPC2 | Continuum fixed-plane risk above .16 at 100000 trials | PROVED | DERIVED | [Proof](../03-research/phase-749-dephased-counts/FINAL-MEMO.md) |
+| CSR1 | Complex sea normalization on the disk | PROVED | DERIVED | [Proof](../03-research/phase-748-complex-sea-reference/FINAL-MEMO.md) |
+| CSR2 | Bounded-phase efficient information gap | PROVED | DERIVED | [Proof](../03-research/phase-748-complex-sea-reference/FINAL-MEMO.md) |
+| CSR3 | Uniform disk risk and minimax rate | PROVED | DERIVED | [Proof](../03-research/phase-748-complex-sea-reference/FINAL-MEMO.md) |
+| CSR4 | Universal recovery under independent phase drift | NO-GO | KILLED | [Proof](../03-research/phase-748-complex-sea-reference/FINAL-MEMO.md) |
+| SMA1 | Signed sea response for arbitrary fixed effects | PROVED | DERIVED | [Proof](../03-research/phase-747-signed-memory-algebra/FINAL-MEMO.md) |
+| SMA2 | Universal real separation from pair coherence | NO-GO | KILLED | [Proof](../03-research/phase-747-signed-memory-algebra/FINAL-MEMO.md) |
+| SMA3 | Global quarter-turn parity repair | PROVED | DERIVED | [Proof](../03-research/phase-747-signed-memory-algebra/FINAL-MEMO.md) |
+| SMA4 | Conditional post-write information separation | PROVED | DERIVED | [Proof](../03-research/phase-747-signed-memory-algebra/FINAL-MEMO.md) |
+| SMA5 | Universal pre-control phase immunity | NO-GO | KILLED | [Proof](../03-research/phase-747-signed-memory-algebra/FINAL-MEMO.md) |
+| SCB1 | Finite commanded poles for smoothed buffer | PROVED | DERIVED | [Proof](../03-research/phase-746-sea-calibrated-buffer/FINAL-MEMO.md) |
+| SCB2 | Sea-only calibration contrast | PROVED | DERIVED | [Proof](../03-research/phase-746-sea-calibrated-buffer/FINAL-MEMO.md) |
+| SCB3 | Paid local information with injection disabled for pilots | PROVED | DERIVED | [Proof](../03-research/phase-746-sea-calibrated-buffer/FINAL-MEMO.md) |
+| SCB4 | Clipped sea calibration risk | PROVED | DERIVED | [Proof](../03-research/phase-746-sea-calibrated-buffer/FINAL-MEMO.md) |
+| BCA1 | Four-setting scalarization of unknown storage | PROVED | DERIVED | [Proof](../03-research/phase-745-buffer-calibration/FINAL-MEMO.md) |
+| BCA2 | Paid reference information with unknown mixing | PROVED | DERIVED | [Proof](../03-research/phase-745-buffer-calibration/FINAL-MEMO.md) |
+| BCA3 | Pilot false-certification bound | PROVED | DERIVED | [Proof](../03-research/phase-745-buffer-calibration/FINAL-MEMO.md) |
+| BCA4 | One-coordinate finite-sample recovery | PROVED | DERIVED | [Proof](../03-research/phase-745-buffer-calibration/FINAL-MEMO.md) |
+| CMB1 | Passive causal two-mode buffer with rate bounds | PROVED | DERIVED | [Proof](../03-research/phase-744-coherent-mode-buffer/FINAL-MEMO.md) |
+| CMB2 | Tapered sea and nuisance enclosures | PROVED | DERIVED | [Proof](../03-research/phase-744-coherent-mode-buffer/FINAL-MEMO.md) |
+| CMB3 | Paid local information exceeds instantaneous ceiling | PROVED | DERIVED | [Proof](../03-research/phase-744-coherent-mode-buffer/FINAL-MEMO.md) |
+| TVR1 | Weighted budget for two time-varying paths | PROVED | DERIVED | [Proof](../03-research/phase-743-temporal-routing/FINAL-MEMO.md) |
+| TVR2 | Endpoint control of coincidence scores | PROVED | DERIVED | [Proof](../03-research/phase-743-temporal-routing/FINAL-MEMO.md) |
+| TVR3 | Closing the gap via instantaneous routing | NO-GO | KILLED | [Proof](../03-research/phase-743-temporal-routing/FINAL-MEMO.md) |
+| VSI1 | One-electron joint coefficient and sea bound | PROVED | DERIVED | [Proof](../03-research/phase-742-vacuum-split-information/FINAL-MEMO.md) |
+| VSI2 | Joint score ceiling with coincidence correction | PROVED | DERIVED | [Proof](../03-research/phase-742-vacuum-split-information/FINAL-MEMO.md) |
+| VSI3 | Closing the local gap by constant vacuum splitting | NO-GO | KILLED | [Proof](../03-research/phase-742-vacuum-split-information/FINAL-MEMO.md) |
+| AIF1 | Adaptive physical efficient information ceiling | PROVED | DERIVED | [Proof](../03-research/phase-741-adaptive-information/FINAL-MEMO.md) |
+| AIF2 | Paid balanced quadrature information separation | PROVED | DERIVED | [Proof](../03-research/phase-741-adaptive-information/FINAL-MEMO.md) |
+| AIF3 | Finite record simulation deficiency | PROVED | DERIVED | [Proof](../03-research/phase-741-adaptive-information/FINAL-MEMO.md) |
+| TRC1 | Monotonicity criterion for attenuated integral | PROVED | DERIVED | [Proof](../03-research/phase-740-trine-response/FINAL-MEMO.md) |
+| TRC2 | Certified arbitrary-phase contrast bracket | PROVED | DERIVED | [Proof](../03-research/phase-740-trine-response/FINAL-MEMO.md) |
+| TRC3 | Exact single-bit trine simulation | NO-GO | KILLED | [Proof](../03-research/phase-740-trine-response/FINAL-MEMO.md) |
+| TSY1 | Exact trine synthesis at pulse-2 load | NO-GO | KILLED | [Proof](../03-research/phase-739-trine-synthesis/FINAL-MEMO.md) |
+| TSY2 | Tight-frame early concentration and pole requirement | PROVED | DERIVED | [Proof](../03-research/phase-739-trine-synthesis/FINAL-MEMO.md) |
+| MPR1 | All-decoder lower on FBR45 | PROVED | DERIVED | [Proof](../03-research/phase-738-matched-plane-risk/FINAL-MEMO.md) |
+| MPR2 | Trine risk with unknown gain and intercept | PROVED | DERIVED | [Proof](../03-research/phase-738-matched-plane-risk/FINAL-MEMO.md) |
+| MPR3 | Schedule dominance over ideal signal access | NO-GO | KILLED | [Proof](../03-research/phase-738-matched-plane-risk/FINAL-MEMO.md) |
+| FBR44 | Full-band uncapped minimax floor | PROVED | DERIVED | [Proof](../03-research/phase-737-finite-band-risk/FINAL-MEMO.md) |
+| FBR45 | Paid switching separation at 100000 slots | PROVED | DERIVED | [Proof](../03-research/phase-737-finite-band-risk/FINAL-MEMO.md) |
+| FBR43 | Uncapped four-pulse common strip exclusion outside one interval | PROVED | DERIVED | [Proof](../03-research/phase-737-finite-band-risk/CROSS.md) |
+| FBR42 | Capped feedback risk via positive count masses | PROVED | DERIVED | [Proof](../03-research/phase-737-finite-band-risk/STREAMS.md) |
+| FBR40 | Correlated strip affine screens | PROVED | DERIVED | [Proof](../03-research/phase-737-finite-band-risk/STRIP.md) |
+| FBR41 | Uniform feedback prior compression | PROVED | DERIVED | [Proof](../03-research/phase-737-finite-band-risk/STRIP.md) |
+| FBR37 | Independent streams with one exceptional count | PROVED | DERIVED | [Proof](../03-research/phase-737-finite-band-risk/HORIZON.md) |
+| FBR38 | Optimal physical pulse policy at 100000 trials | PROVED | DERIVED | [Proof](../03-research/phase-737-finite-band-risk/HORIZON.md) |
+| FBR39 | Strict optimized derivative gap at the long horizon | PROVED | DERIVED | [Proof](../03-research/phase-737-finite-band-risk/HORIZON.md) |
+| FBR34 | Count policy reduction | PROVED | DERIVED | [Proof](../03-research/phase-737-finite-band-risk/POLICY.md) |
+| FBR35 | Complete reduced records characterize all-prior equality | PROVED | DERIVED | [Proof](../03-research/phase-737-finite-band-risk/POLICY.md) |
+| FBR36 | Strict gap at a Bayes-optimal count policy | PROVED | DERIVED | [Proof](../03-research/phase-737-finite-band-risk/POLICY.md) |
+| FBR30 | Exact record risk with common coefficient correction | PROVED | DERIVED | [Proof](../03-research/phase-737-finite-band-risk/RECORD.md) |
+| FBR31 | Fixed count equality | PROVED | DERIVED | [Proof](../03-research/phase-737-finite-band-risk/RECORD.md) |
+| FBR32 | Strict feedback obstruction in the electronic aperture | PROVED | DERIVED | [Proof](../03-research/phase-737-finite-band-risk/RECORD.md) |
+| FBR33 | Strong anticorrelation obstruction | NO-GO | DERIVED | [Proof](../03-research/phase-737-finite-band-risk/RECORD.md) |
+| FBR27 | Variable score field duality | PROVED | DERIVED | [Proof](../03-research/phase-737-finite-band-risk/FIELD.md) |
+| FBR28 | Strict field improvement at 8.5 | PROVED | DERIVED | [Proof](../03-research/phase-737-finite-band-risk/FIELD.md) |
+| FBR29 | Physical moment obstruction | NO-GO | DERIVED | [Proof](../03-research/phase-737-finite-band-risk/FIELD.md) |
+| FBR25 | Unrestricted estimator score floor | PROVED | DERIVED | [Proof](../03-research/phase-737-finite-band-risk/SMOOTH.md) |
+| FBR26 | Product-prior constant score ceiling | NO-GO | DERIVED | [Proof](../03-research/phase-737-finite-band-risk/SMOOTH.md) |
+| FBR22 | Adaptive response inequality | PROVED | DERIVED | [Proof](../03-research/phase-737-finite-band-risk/DUAL.md) |
+| FBR23 | Full-band coordinatewise quadratic separation | PROVED | DERIVED | [Proof](../03-research/phase-737-finite-band-risk/DUAL.md) |
+| FBR24 | Automatic small mismatch fails | NO-GO | DERIVED | [Proof](../03-research/phase-737-finite-band-risk/DUAL.md) |
+| FBR19 | Common law with adaptive band pairing | PROVED | DERIVED | [Proof](../03-research/phase-737-finite-band-risk/CHAIN.md) |
+| FBR20 | Precommitted matrix allocation ceiling | NO-GO | DERIVED | [Proof](../03-research/phase-737-finite-band-risk/CHAIN.md) |
+| FBR21 | Two-pulse estimator on the four boxes | NO-GO | DERIVED | [Proof](../03-research/phase-737-finite-band-risk/CHAIN.md) |
+| FBR16 | Sharp disk inverse modulus | PROVED | DERIVED | [Proof](../03-research/phase-737-finite-band-risk/CHORD.md) |
+| FBR17 | Segment and tube prior obstruction | NO-GO | DERIVED | [Proof](../03-research/phase-737-finite-band-risk/CHORD.md) |
+| FBR18 | Translated hull fixed-row estimator | NO-GO | DERIVED | [Proof](../03-research/phase-737-finite-band-risk/CHORD.md) |
+| FBR13 | Joint minorant cut obstruction | NO-GO | DERIVED | [Proof](../03-research/phase-737-finite-band-risk/POSTERIOR.md) |
+| FBR14 | Virtual posterior across an interval | PROVED | DERIVED | [Proof](../03-research/phase-737-finite-band-risk/POSTERIOR.md) |
+| FBR15 | Continuous prior with paid changes | PROVED | DERIVED | [Proof](../03-research/phase-737-finite-band-risk/POSTERIOR.md) |
+| FBR10 | Cross-pair at frequency two | PROVED | DERIVED | [Proof](../03-research/phase-737-finite-band-risk/EDGES.md) |
+| FBR11 | Matrix allocation dual obstruction | NO-GO | DERIVED | [Proof](../03-research/phase-737-finite-band-risk/EDGES.md) |
+| FBR12 | Full posterior recursion and copositive lower rule | PROVED | DERIVED | [Proof](../03-research/phase-737-finite-band-risk/EDGES.md) |
+| FBR7 | Two-window and high-band priors | PROVED | DERIVED | [Proof](../03-research/phase-737-finite-band-risk/MIXTURE.md) |
+| FBR8 | Paid switching schedules | PROVED | DERIVED | [Proof](../03-research/phase-737-finite-band-risk/MIXTURE.md) |
+| FBR9 | Scalar certificate bank obstruction | NO-GO | DERIVED | [Proof](../03-research/phase-737-finite-band-risk/MIXTURE.md) |
+| FBR4 | Four-setting affine disk risk | PROVED | DERIVED | [Proof](../03-research/phase-737-finite-band-risk/FOUR.md) |
+| FBR5 | Four-state and narrow-band exclusion | PROVED | DERIVED | [Proof](../03-research/phase-737-finite-band-risk/FOUR.md) |
+| FBR1 | Three-setting finite upper | PROVED | DERIVED | [Partial proof](../03-research/phase-737-finite-band-risk/BAND.md) |
+| FBR2 | Deterministic exclusion through seven | PROVED | DERIVED | [Partial proof](../03-research/phase-737-finite-band-risk/BAND.md) |
+| FDB1 | Uniform weak direction | PROVED | DERIVED | [Proof](../03-research/phase-736-fixed-detuning-band/FINAL-MEMO.md) |
+| FDB2 | Deterministic frequency separation | PROVED | DERIVED | [Proof](../03-research/phase-736-fixed-detuning-band/FINAL-MEMO.md) |
+| FDB3 | Random fixed frequency separation | PROVED | DERIVED | [Proof](../03-research/phase-736-fixed-detuning-band/FINAL-MEMO.md) |
+| MFD1 | Signal-only mixed design | PROVED | DERIVED | [Proof](../03-research/phase-735-mixed-frequency-design/FINAL-MEMO.md) |
+| MFD2 | Finite adaptive endpoint separation | PROVED | DERIVED | [Proof](../03-research/phase-735-mixed-frequency-design/FINAL-MEMO.md) |
+| SOR1 | Reversal without standards | PROVED | DERIVED | [Proof](../03-research/phase-734-signal-only-risk/FINAL-MEMO.md) |
+| SOR2 | Signal-only finite risk | PROVED | DERIVED | [Proof](../03-research/phase-734-signal-only-risk/FINAL-MEMO.md) |
+| SEQ1 | Reference pair word realization | PROVED | DERIVED | [Proof](../03-research/phase-733-sequential-gauge/FINAL-MEMO.md) |
+| SEQ2 | Signal rank and ambiguity | PROVED | DERIVED | [Proof](../03-research/phase-733-sequential-gauge/FINAL-MEMO.md) |
+| SEQ3 | Physical calibration menus | PROVED | DERIVED | [Proof](../03-research/phase-733-sequential-gauge/FINAL-MEMO.md) |
+| DRO1 | Ordered reference identification | PROVED | DERIVED | [Proof](../03-research/phase-732-disturbed-reference-order/FINAL-MEMO.md) |
+| DRO2 | Adaptive disturbed calibration cost | PROVED | DERIVED | [Proof](../03-research/phase-732-disturbed-reference-order/FINAL-MEMO.md) |
+| DRO3 | Low-load mirror gap | PROVED | DERIVED | [Proof](../03-research/phase-732-disturbed-reference-order/FINAL-MEMO.md) |
+| DRO4 | Outcome-dependent ambiguity | NO-GO | DERIVED | [Proof](../03-research/phase-732-disturbed-reference-order/FINAL-MEMO.md) |
+| PRS1 | Reference identification and ambiguity | PROVED | DERIVED | [Proof](../03-research/phase-731-paired-standard-order/FINAL-MEMO.md) |
+| PRS2 | Adaptive pair design law | PROVED | DERIVED | [Proof](../03-research/phase-731-paired-standard-order/FINAL-MEMO.md) |
+| PRS3 | Paid imperfect-standard gap | PROVED | DERIVED | [Proof](../03-research/phase-731-paired-standard-order/FINAL-MEMO.md) |
+| CAD1 | Adaptive calibrated design law | PROVED | DERIVED | [Proof](../03-research/phase-730-calibrated-design-order/FINAL-MEMO.md) |
+| CAD2 | Charged mirror improvement | PROVED | DERIVED | [Proof](../03-research/phase-730-calibrated-design-order/FINAL-MEMO.md) |
+| ADO1 | Adaptive affine design law | PROVED | DERIVED | [Proof](../03-research/phase-729-adaptive-design-order/FINAL-MEMO.md) |
+| ADO2 | Leading adaptive mirror gap | PROVED | DERIVED | [Proof](../03-research/phase-729-adaptive-design-order/FINAL-MEMO.md) |
+| MBO1 | Quadratic estimator transfer | PROVED | DERIVED | [Proof](../03-research/phase-728-mirror-bayes-order/FINAL-MEMO.md) |
+| MBO2 | Strict optimized schedule ordering | PROVED | DERIVED | [Proof](../03-research/phase-728-mirror-bayes-order/FINAL-MEMO.md) |
+| MBO3 | Charged unknown gain transfer | PROVED | DERIVED | [Proof](../03-research/phase-728-mirror-bayes-order/FINAL-MEMO.md) |
+| MBO4 | Stochastic postprocessing obstruction | NO-GO | DERIVED | [Proof](../03-research/phase-728-mirror-bayes-order/FINAL-MEMO.md) |
+| CCM1 | Adaptive continuum risk comparison | PROVED | DERIVED | [Proof](../03-research/phase-727-continuous-command-comparison/FINAL-MEMO.md) |
+| CCM2 | General directional information gain | PROVED | DERIVED | [Proof](../03-research/phase-727-continuous-command-comparison/FINAL-MEMO.md) |
+| INT1 | Private drift protocol | PROVED | DERIVED | [Proof](../03-research/phase-726-interleaved-drift/FINAL-MEMO.md) |
+| INT2 | Charged martingale risk | PROVED | DERIVED | [Proof](../03-research/phase-726-interleaved-drift/FINAL-MEMO.md) |
+| INT3 | Setting leak ambiguity | NO-GO | DERIVED | [Proof](../03-research/phase-726-interleaved-drift/FINAL-MEMO.md) |
+| CRD1 | Sharper adaptive lower bound | PROVED | DERIVED | [Proof](../03-research/phase-725-charged-readout/FINAL-MEMO.md) |
+| CRD2 | Stationary in-budget calibration | PROVED | DERIVED | [Proof](../03-research/phase-725-charged-readout/FINAL-MEMO.md) |
+| ARB1 | Adaptive resonant lower bound | PROVED | DERIVED | [Proof](../03-research/phase-724-adaptive-resonance-bound/FINAL-MEMO.md) |
+| ARB2 | Calibrated shifted risk | PROVED | DERIVED | [Proof](../03-research/phase-724-adaptive-resonance-bound/FINAL-MEMO.md) |
+| MIR1 | Mirror background ordering | PROVED | DERIVED | [Proof](../03-research/phase-723-mirror-detuning/FINAL-MEMO.md) |
+| MIR2 | Spectral mass bound | PROVED | DERIVED | [Proof](../03-research/phase-723-mirror-detuning/FINAL-MEMO.md) |
+| MIR3 | Matched finite risk separation | PROVED | DERIVED | [Proof](../03-research/phase-723-mirror-detuning/FINAL-MEMO.md) |
+| PCO1 | Global phase contrast and threshold | PROVED | DERIVED | [Proof](../03-research/phase-722-phase-contrast-optimum/FINAL-MEMO.md) |
+| PCO2 | Tracking blindness and strict improvement | PROVED | DERIVED | [Proof](../03-research/phase-722-phase-contrast-optimum/FINAL-MEMO.md) |
+| PCO3 | Two settings identify the disk | PROVED | DERIVED | [Proof](../03-research/phase-722-phase-contrast-optimum/FINAL-MEMO.md) |
+| LSC1 | Local projection and sea bounds | PROVED | DERIVED | [Proof](../03-research/phase-721-local-signal-comparison/FINAL-MEMO.md) |
+| LSC2 | Equal weight local simulation | PROVED | DERIVED | [Proof](../03-research/phase-721-local-signal-comparison/FINAL-MEMO.md) |
+| LSC3 | No real signal row | NO-GO | DERIVED | [Proof](../03-research/phase-721-local-signal-comparison/FINAL-MEMO.md) |
+| LCD1 | Marginal obstruction for a positive-energy disk | PROVED | DERIVED | [Proof](../03-research/phase-720-low-carrier-disk/FINAL-MEMO.md) |
+| LCD2 | Finite calibrated disk bound | PROVED | DERIVED | [Proof](../03-research/phase-720-low-carrier-disk/FINAL-MEMO.md) |
+| FSO1 | Common transcript risk | PROVED | DERIVED | [Proof](../03-research/phase-719-finite-shot-obstruction/FINAL-MEMO.md) |
+| FSO2 | Finite shot exclusion | NO-GO | DERIVED | [Proof](../03-research/phase-719-finite-shot-obstruction/FINAL-MEMO.md) |
+| RDC1 | Ringdown calibration | PROVED | DERIVED | [Proof](../03-research/phase-718-ringdown-clock/FINAL-MEMO.md) |
+| RDC2 | Phase estimation with idle cost | PROVED | DERIVED | [Proof](../03-research/phase-718-ringdown-clock/FINAL-MEMO.md) |
+| BCC1 | Blank scale calibration | PROVED | DERIVED | [Proof](../03-research/phase-717-blank-clock-calibration/FINAL-MEMO.md) |
+| BCC2 | Calibrated phase risk | PROVED | DERIVED | [Proof](../03-research/phase-717-blank-clock-calibration/FINAL-MEMO.md) |
+| BCC3 | Gain ambiguity and exact reset | NO-GO | DERIVED | [Proof](../03-research/phase-717-blank-clock-calibration/FINAL-MEMO.md) |
+| MTC1 | Finite clock recurrence | PROVED | DERIVED | [Proof](../03-research/phase-716-clock-menu-cost/FINAL-MEMO.md) |
+| MTC2 | Sharp grid count | PROVED | DERIVED | [Proof](../03-research/phase-716-clock-menu-cost/FINAL-MEMO.md) |
+| MTC3 | Master timing resolution | PROVED | DERIVED | [Proof](../03-research/phase-716-clock-menu-cost/FINAL-MEMO.md) |
+| CLK1 | Clock locking lower bound | PROVED | DERIVED | [Proof](../03-research/phase-715-clock-alias-risk/FINAL-MEMO.md) |
+| CLK2 | Matching continuum phase disk | PROVED | DERIVED | [Proof](../03-research/phase-715-clock-alias-risk/FINAL-MEMO.md) |
+| FDR1 | Filtered phase risk under predictable drift | PROVED | DERIVED | [Proof](../03-research/phase-714-filtered-dot-risk/FINAL-MEMO.md) |
+| FDR2 | Unipolar reset obstruction | NO-GO | DERIVED | [Proof](../03-research/phase-714-filtered-dot-risk/FINAL-MEMO.md) |
+| SNT1 | Dot observation law | PROVED | DERIVED | [Proof](../03-research/phase-713-slew-noise-transition/FINAL-MEMO.md) |
+| SNT2 | Adaptive dark rate crossover | PROVED | DERIVED | [Proof](../03-research/phase-713-slew-noise-transition/FINAL-MEMO.md) |
+| SNT3 | Minimum loading restores quartic scaling | PROVED | DERIVED | [Proof](../03-research/phase-713-slew-noise-transition/FINAL-MEMO.md) |
+| PLM1 | Bank moment threshold | PROVED | DERIVED | [Proof](../03-research/phase-712-priced-local-moments/FINAL-MEMO.md) |
+| PLM2 | Filled lead phase risk | PROVED | DERIVED | [Proof](../03-research/phase-712-priced-local-moments/FINAL-MEMO.md) |
+| PLM3 | Vacuum quartic obstruction fails | NO-GO | DERIVED | [Proof](../03-research/phase-712-priced-local-moments/FINAL-MEMO.md) |
+| MOM1 | Paired moment fibres | PROVED | DERIVED | [Proof](../03-research/phase-711-moment-order/FINAL-MEMO.md) |
+| MOM2 | Passive moment fibres | PROVED | DERIVED | [Proof](../03-research/phase-711-moment-order/FINAL-MEMO.md) |
+| MOM3 | Order alone fails to price precision | NO-GO | DERIVED | [Proof](../03-research/phase-711-moment-order/FINAL-MEMO.md) |
+| COR1 | Degree obstruction | PROVED | DERIVED | [Proof](../03-research/phase-710-coherence-order/FINAL-MEMO.md) |
+| COR2 | Gate boundary | PROVED | DERIVED | [Proof](../03-research/phase-710-coherence-order/FINAL-MEMO.md) |
+| COR3 | Band embedding | CONDITIONAL | DERIVED | [Proof](../03-research/phase-710-coherence-order/FINAL-MEMO.md) |
+| COR4 | Gaussian test | PROVED | DERIVED | [Proof](../03-research/phase-710-coherence-order/FINAL-MEMO.md) |
+| PRL1 | Memory equivalence | PROVED | DERIVED | [Proof](../03-research/phase-709-phase-relocation/FINAL-MEMO.md) |
+| PRL2 | Program cost | PROVED | DERIVED | [Proof](../03-research/phase-709-phase-relocation/FINAL-MEMO.md) |
+| PRL3 | Risk comparison | CONDITIONAL | DERIVED | [Proof](../03-research/phase-709-phase-relocation/FINAL-MEMO.md) |
+| PRL4 | Prefix criterion | PROVED | DERIVED | [Proof](../03-research/phase-709-phase-relocation/FINAL-MEMO.md) |
+| MAC1 | Marginal bound | PROVED | DERIVED | [Proof](../03-research/phase-708-matched-access-test/FINAL-MEMO.md) |
+| MAC2 | Plane obstruction | PROVED | DERIVED | [Proof](../03-research/phase-708-matched-access-test/FINAL-MEMO.md) |
+| MAC3 | Risk comparison | CONDITIONAL | DERIVED | [Proof](../03-research/phase-708-matched-access-test/FINAL-MEMO.md) |
+| MAC4 | Input simulation | NO-GO | DERIVED | [Proof](../03-research/phase-708-matched-access-test/FINAL-MEMO.md) |
+| RDT1 | Allocation | CONDITIONAL | DERIVED | [Proof](../03-research/phase-707-randomized-drift/FINAL-MEMO.md) |
+| RDT2 | Curvature | PROVED | DERIVED | [Proof](../03-research/phase-707-randomized-drift/FINAL-MEMO.md) |
+| RDT3 | Tracking | PROVED | DERIVED | [Proof](../03-research/phase-707-randomized-drift/FINAL-MEMO.md) |
+| RDT4 | Confounding | NO-GO | DERIVED | [Proof](../03-research/phase-707-randomized-drift/FINAL-MEMO.md) |
+| IPR1 | Input cycle | CONDITIONAL | DERIVED | [Proof](../03-research/phase-706-imperfect-routing/FINAL-MEMO.md) |
+| IPR2 | Unitary averaging | PROVED | DERIVED | [Proof](../03-research/phase-706-imperfect-routing/FINAL-MEMO.md) |
+| IPR3 | Score transfer | PROVED | DERIVED | [Proof](../03-research/phase-706-imperfect-routing/FINAL-MEMO.md) |
+| IPR4 | Phase ambiguity | NO-GO | DERIVED | [Proof](../03-research/phase-706-imperfect-routing/FINAL-MEMO.md) |
+| BPL1 | Random routing | CONDITIONAL | DERIVED | [Proof](../03-research/phase-705-blind-port-lock/FINAL-MEMO.md) |
+| BPL2 | Unknown gain envelope | PROVED | DERIVED | [Proof](../03-research/phase-705-blind-port-lock/FINAL-MEMO.md) |
+| BPL3 | Risk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-705-blind-port-lock/FINAL-MEMO.md) |
+| BPL4 | Command bias | NO-GO | DERIVED | [Proof](../03-research/phase-705-blind-port-lock/FINAL-MEMO.md) |
+| TMR1 | Timed reset | CONDITIONAL | DERIVED | [Proof](../03-research/phase-704-thermal-threshold/FINAL-MEMO.md) |
+| TMR2 | Threshold cancellation | PROVED | DERIVED | [Proof](../03-research/phase-704-thermal-threshold/FINAL-MEMO.md) |
+| TMR3 | Scalar normalization | PROVED | DERIVED | [Proof](../03-research/phase-704-thermal-threshold/FINAL-MEMO.md) |
+| TMR4 | Timed risk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-704-thermal-threshold/FINAL-MEMO.md) |
+| FSL1 | Passive inverse | CONDITIONAL | DERIVED | [Proof](../03-research/phase-703-finite-strength-loader/FINAL-MEMO.md) |
+| FSL2 | Control caps | PROVED | DERIVED | [Proof](../03-research/phase-703-finite-strength-loader/FINAL-MEMO.md) |
+| FSL3 | Perturbations | PROVED | DERIVED | [Proof](../03-research/phase-703-finite-strength-loader/FINAL-MEMO.md) |
+| FSL4 | Filled risk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-703-finite-strength-loader/FINAL-MEMO.md) |
+| FMB1 | Band class | PROVED | DERIVED | [Proof](../03-research/phase-702-finite-mode-buffer/FINAL-MEMO.md) |
+| FMB2 | Port rank | PROVED | DERIVED | [Proof](../03-research/phase-702-finite-mode-buffer/FINAL-MEMO.md) |
+| FMB3 | Threshold risk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-702-finite-mode-buffer/FINAL-MEMO.md) |
+| FMB4 | Dilation count | PROVED | DERIVED | [Proof](../03-research/phase-702-finite-mode-buffer/FINAL-MEMO.md) |
+| FSF1 | Filter | PROVED | DERIVED | [Proof](../03-research/phase-701-finite-sea-filter/FINAL-MEMO.md) |
+| FSF2 | Sea leakage | PROVED | DERIVED | [Proof](../03-research/phase-701-finite-sea-filter/FINAL-MEMO.md) |
+| FSF3 | Threshold risk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-701-finite-sea-filter/FINAL-MEMO.md) |
+| FRSQ1 | Continuum counts | CONDITIONAL | DERIVED | [Proof](../03-research/phase-700-filled-rail-score/FINAL-MEMO.md) |
+| FRSQ2 | Exchange cost | PROVED | DERIVED | [Proof](../03-research/phase-700-filled-rail-score/FINAL-MEMO.md) |
+| FRSQ3 | Noise budget | PROVED | DERIVED | [Proof](../03-research/phase-700-filled-rail-score/FINAL-MEMO.md) |
+| FRSQ4 | Filled risk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-700-filled-rail-score/FINAL-MEMO.md) |
+| MSP1 | Weighted spill | PROVED | DERIVED | [Proof](../03-research/phase-699-moving-spill/FINAL-MEMO.md) |
+| MSP2 | Score pricing | CONDITIONAL | DERIVED | [Proof](../03-research/phase-699-moving-spill/FINAL-MEMO.md) |
+| MSP3 | Sea crossing | PROVED | DERIVED | [Proof](../03-research/phase-699-moving-spill/FINAL-MEMO.md) |
+| CPL1 | Causal response | CONDITIONAL | DERIVED | [Proof](../03-research/phase-698-causal-phase-line/FINAL-MEMO.md) |
+| CPL2 | Spill | PROVED | DERIVED | [Proof](../03-research/phase-698-causal-phase-line/FINAL-MEMO.md) |
+| CPL3 | Unitary dynamics | CONDITIONAL | DERIVED | [Proof](../03-research/phase-698-causal-phase-line/FINAL-MEMO.md) |
+| CPL4 | Score transfer | CONDITIONAL | DERIVED | [Proof](../03-research/phase-698-causal-phase-line/FINAL-MEMO.md) |
+| FRS1 | Signed synthesis | PROVED | DERIVED | [Proof](../03-research/phase-697-finite-ramp-synthesis/FINAL-MEMO.md) |
+| FRS2 | Control risk | PROVED | DERIVED | [Proof](../03-research/phase-697-finite-ramp-synthesis/FINAL-MEMO.md) |
+| FRS3 | Menu growth | PROVED | DERIVED | [Proof](../03-research/phase-697-finite-ramp-synthesis/FINAL-MEMO.md) |
+| FRS4 | Reset | CONDITIONAL | DERIVED | [Proof](../03-research/phase-697-finite-ramp-synthesis/FINAL-MEMO.md) |
+| FCL1 | Fixed ramps | NO-GO | DERIVED | [Proof](../03-research/phase-696-finite-clock-lock/FINAL-MEMO.md) |
+| FCL2 | Adaptive bins | PROVED | DERIVED | [Proof](../03-research/phase-696-finite-clock-lock/FINAL-MEMO.md) |
+| FCL3 | Reference cost | PROVED | DERIVED | [Proof](../03-research/phase-696-finite-clock-lock/FINAL-MEMO.md) |
+| BPS1 | Aperture fibres | CONDITIONAL | DERIVED | [Proof](../03-research/phase-695-band-phase-slope/FINAL-MEMO.md) |
+| BPS2 | Efficient information | PROVED | DERIVED | [Proof](../03-research/phase-695-band-phase-slope/FINAL-MEMO.md) |
+| BPS3 | Mask separation | PROVED | DERIVED | [Proof](../03-research/phase-695-band-phase-slope/FINAL-MEMO.md) |
+| BPS4 | Capture dual | PROVED | DERIVED | [Proof](../03-research/phase-695-band-phase-slope/FINAL-MEMO.md) |
+| RPA1 | Restricted norm | PROVED | DERIVED | [Proof](../03-research/phase-694-restricted-phase-access/FINAL-MEMO.md) |
+| RPA2 | Fisher envelopes | PROVED | DERIVED | [Proof](../03-research/phase-694-restricted-phase-access/FINAL-MEMO.md) |
+| RPA3 | Continuous sharpness | PROVED | DERIVED | [Proof](../03-research/phase-694-restricted-phase-access/FINAL-MEMO.md) |
+| RPA4 | Record cost | PROVED | DERIVED | [Proof](../03-research/phase-694-restricted-phase-access/FINAL-MEMO.md) |
+| LPF1 | Minimax feedback | PROVED | DERIVED | [Proof](../03-research/phase-693-local-phase-feedback/FINAL-MEMO.md) |
+| LPF2 | Finite controller | PROVED | DERIVED | [Proof](../03-research/phase-693-local-phase-feedback/FINAL-MEMO.md) |
+| LPF3 | Delayed transfer | CONDITIONAL | DERIVED | [Proof](../03-research/phase-693-local-phase-feedback/FINAL-MEMO.md) |
+| SDL1 | Quantum programs | CONDITIONAL | DERIVED | [Proof](../03-research/phase-692-schedule-distance/FINAL-MEMO.md) |
+| SDL2 | Perfect probe threshold | PROVED | DERIVED | [Proof](../03-research/phase-692-schedule-distance/FINAL-MEMO.md) |
+| SDL3 | Cumulative leakage | CONDITIONAL | DERIVED | [Proof](../03-research/phase-692-schedule-distance/FINAL-MEMO.md) |
+| HIP1 | Schedule | CONDITIONAL | DERIVED | [Proof](../03-research/phase-691-hidden-probes/FINAL-MEMO.md) |
+| HIP2 | Average drift | PROVED | DERIVED | [Proof](../03-research/phase-691-hidden-probes/FINAL-MEMO.md) |
+| HIP3 | Joint risk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-691-hidden-probes/FINAL-MEMO.md) |
+| HIP4 | Schedule leak | NO-GO | KILLED | [Proof](../03-research/phase-691-hidden-probes/FINAL-MEMO.md) |
+| CBP1 | Complex coherence | PROVED | DERIVED | [Proof](../03-research/phase-690-coherence-budget/FINAL-MEMO.md) |
+| CBP2 | Budget | CONDITIONAL | DERIVED | [Proof](../03-research/phase-690-coherence-budget/FINAL-MEMO.md) |
+| CBP3 | Unrestricted drift | NO-GO | KILLED | [Proof](../03-research/phase-690-coherence-budget/FINAL-MEMO.md) |
+| PLK1 | Pointer envelope | PROVED | DERIVED | [Proof](../03-research/phase-689-pointer-leakage/FINAL-MEMO.md) |
+| PLK2 | Partial calibration | NO-GO | KILLED | [Proof](../03-research/phase-689-pointer-leakage/FINAL-MEMO.md) |
+| PLK3 | Power transfer | CONDITIONAL | DERIVED | [Proof](../03-research/phase-689-pointer-leakage/FINAL-MEMO.md) |
+| DTC1 | Tag commitment | PROVED | DERIVED | [Proof](../03-research/phase-688-delayed-tags/FINAL-MEMO.md) |
+| DTC2 | Signed pointers | CONDITIONAL | DERIVED | [Proof](../03-research/phase-688-delayed-tags/FINAL-MEMO.md) |
+| DTC3 | Match certificate | PROVED | DERIVED | [Proof](../03-research/phase-688-delayed-tags/FINAL-MEMO.md) |
+| DTC4 | Timing envelope | CONDITIONAL | DERIVED | [Proof](../03-research/phase-688-delayed-tags/FINAL-MEMO.md) |
+| SPR1 | Spectator apparatus | CONDITIONAL | DERIVED | [Proof](../03-research/phase-687-spectator-ready/FINAL-MEMO.md) |
+| SPR2 | Hit kernel | PROVED | DERIVED | [Proof](../03-research/phase-687-spectator-ready/FINAL-MEMO.md) |
+| SPR3 | Readiness power | PROVED | DERIVED | [Proof](../03-research/phase-687-spectator-ready/FINAL-MEMO.md) |
+| CTR1 | Vector filter | PROVED | DERIVED | [Proof](../03-research/phase-686-continuous-record/FINAL-MEMO.md) |
+| CTR2 | Continuous bracket | PROVED | DERIVED | [Proof](../03-research/phase-686-continuous-record/FINAL-MEMO.md) |
+| CTR3 | Full local model | PROVED | DERIVED | [Proof](../03-research/phase-686-continuous-record/FINAL-MEMO.md) |
+| CTR4 | Continuous power | PROVED | DERIVED | [Proof](../03-research/phase-686-continuous-record/FINAL-MEMO.md) |
+| RPL1 | Pending moment | PROVED | DERIVED | [Proof](../03-research/phase-685-raw-pilot-limit/FINAL-MEMO.md) |
+| RPL2 | All-word bracket | PROVED | DERIVED | [Proof](../03-research/phase-685-raw-pilot-limit/FINAL-MEMO.md) |
+| RPL3 | Retention separation | PROVED | DERIVED | [Proof](../03-research/phase-685-raw-pilot-limit/FINAL-MEMO.md) |
+| PCL1 | Reachable posterior | PROVED | DERIVED | [Proof](../03-research/phase-684-parity-ceiling/FINAL-MEMO.md) |
+| PCL2 | Parity crossing | PROVED | DERIVED | [Proof](../03-research/phase-684-parity-ceiling/FINAL-MEMO.md) |
+| PCL3 | Coin comparison | PROVED | DERIVED | [Proof](../03-research/phase-684-parity-ceiling/FINAL-MEMO.md) |
+| PTR1 | Parity rule | CONDITIONAL | DERIVED | [Proof](../03-research/phase-683-parity-tracker/FINAL-MEMO.md) |
+| PTR2 | Local capital | PROVED | DERIVED | [Proof](../03-research/phase-683-parity-tracker/FINAL-MEMO.md) |
+| PTR3 | Uniform power | PROVED | DERIVED | [Proof](../03-research/phase-683-parity-tracker/FINAL-MEMO.md) |
+| BBC1 | Blind obstruction | NO-GO | DERIVED | [Proof](../03-research/phase-682-blind-bell-clock/FINAL-MEMO.md) |
+| BBC2 | Blind schedule | CONDITIONAL | DERIVED | [Proof](../03-research/phase-682-blind-bell-clock/FINAL-MEMO.md) |
+| BBC3 | Finite power | PROVED | DERIVED | [Proof](../03-research/phase-682-blind-bell-clock/FINAL-MEMO.md) |
+| RWT1 | Aligned separability | PROVED | DERIVED | [Proof](../03-research/phase-681-renewal-witness/FINAL-MEMO.md) |
+| RWT2 | Renewal concentration | PROVED | DERIVED | [Proof](../03-research/phase-681-renewal-witness/FINAL-MEMO.md) |
+| RWT3 | Heralded Bell control | CONDITIONAL | DERIVED | [Proof](../03-research/phase-681-renewal-witness/FINAL-MEMO.md) |
+| RWT4 | Two-stage budget | CONDITIONAL | DERIVED | [Proof](../03-research/phase-681-renewal-witness/FINAL-MEMO.md) |
+| WBG1 | Waiting variance | PROVED | DERIVED | [Proof](../03-research/phase-680-waiting-basis/FINAL-MEMO.md) |
+| WBG2 | Orientation threshold | PROVED | DERIVED | [Proof](../03-research/phase-680-waiting-basis/FINAL-MEMO.md) |
+| WBG3 | Classical control | NO-GO | DERIVED | [Proof](../03-research/phase-680-waiting-basis/FINAL-MEMO.md) |
+| WBG4 | Unknown waiting visibility | CONDITIONAL | DERIVED | [Proof](../03-research/phase-680-waiting-basis/FINAL-MEMO.md) |
+| RNS1 | Causal link law | PROVED | DERIVED | [Proof](../03-research/phase-679-renewal-source/FINAL-MEMO.md) |
+| RNS2 | Uniform budget | PROVED | DERIVED | [Proof](../03-research/phase-679-renewal-source/FINAL-MEMO.md) |
+| RNS3 | Sign reversal | PROVED | DERIVED | [Proof](../03-research/phase-679-renewal-source/FINAL-MEMO.md) |
+| RNS4 | Closing pilot | CONDITIONAL | DERIVED | [Proof](../03-research/phase-679-renewal-source/FINAL-MEMO.md) |
+| CSP1 | Pair moment identity | PROVED | DERIVED | [Proof](../03-research/phase-678-correlated-pair/FINAL-MEMO.md) |
+| CSP2 | Correlated minimax bound | PROVED | DERIVED | [Proof](../03-research/phase-678-correlated-pair/FINAL-MEMO.md) |
+| CSP3 | Entangled and latent sources | PROVED | DERIVED | [Proof](../03-research/phase-678-correlated-pair/FINAL-MEMO.md) |
+| UFL1 | Full target | PROVED | DERIVED | [Proof](../03-research/phase-677-unknown-flags/FINAL-MEMO.md) |
+| UFL2 | Flag schedule | PROVED | DERIVED | [Proof](../03-research/phase-677-unknown-flags/FINAL-MEMO.md) |
+| UFL3 | Predictable faults | CONDITIONAL | DERIVED | [Proof](../03-research/phase-677-unknown-flags/FINAL-MEMO.md) |
+| FBR1 | Sphere converse | PROVED | DERIVED | [Proof](../03-research/phase-676-finite-ball/FINAL-MEMO.md) |
+| FBR2 | Rotated score | PROVED | DERIVED | [Proof](../03-research/phase-676-finite-ball/FINAL-MEMO.md) |
+| FBR3 | Finite risk separation | CONDITIONAL | DERIVED | [Proof](../03-research/phase-676-finite-ball/FINAL-MEMO.md) |
+| ANC1 | Anisotropic paths | CONDITIONAL | DERIVED | [Proof](../03-research/phase-675-anisotropic-clock/FINAL-MEMO.md) |
+| ANC2 | Group centering | PROVED | DERIVED | [Proof](../03-research/phase-675-anisotropic-clock/FINAL-MEMO.md) |
+| ANC3 | Response envelope | PROVED | DERIVED | [Proof](../03-research/phase-675-anisotropic-clock/FINAL-MEMO.md) |
+| ANC4 | Matched sensitivity | PROVED | DERIVED | [Proof](../03-research/phase-675-anisotropic-clock/FINAL-MEMO.md) |
+| XPC1 | Structured dilation | PROVED | DERIVED | [Proof](../03-research/phase-674-xor-pair-clock/FINAL-MEMO.md) |
+| XPC2 | Dynamic replacement model | CONDITIONAL | DERIVED | [Proof](../03-research/phase-674-xor-pair-clock/FINAL-MEMO.md) |
+| XPC3 | Exposure margin | PROVED | DERIVED | [Proof](../03-research/phase-674-xor-pair-clock/FINAL-MEMO.md) |
+| CPI1 | Pair resolution | PROVED | DERIVED | [Proof](../03-research/phase-673-compressed-pair/FINAL-MEMO.md) |
+| CPI2 | Controlled rail clock | CONDITIONAL | DERIVED | [Proof](../03-research/phase-673-compressed-pair/FINAL-MEMO.md) |
+| CPI3 | Visibility margin | PROVED | DERIVED | [Proof](../03-research/phase-673-compressed-pair/FINAL-MEMO.md) |
+| BEX1 | Integer scores | PROVED | DERIVED | [Proof](../03-research/phase-672-binary-extraction/FINAL-MEMO.md) |
+| BEX2 | Isotropic internal information | PROVED | DERIVED | [Proof](../03-research/phase-672-binary-extraction/FINAL-MEMO.md) |
+| BEX3 | Binary local risk separation | PROVED | DERIVED | [Proof](../03-research/phase-672-binary-extraction/FINAL-MEMO.md) |
+| CEX1 | Optimal block trace | PROVED | DERIVED | [Proof](../03-research/phase-671-collective-extraction/FINAL-MEMO.md) |
+| CEX2 | Collective limit | PROVED | DERIVED | [Proof](../03-research/phase-671-collective-extraction/FINAL-MEMO.md) |
+| CEX3 | Waiting register | PROVED | DERIVED | [Proof](../03-research/phase-671-collective-extraction/FINAL-MEMO.md) |
+| ITR1 | Variational chain bound | PROVED | DERIVED | [Proof](../03-research/phase-670-interface-tangents/FINAL-MEMO.md) |
+| ITR2 | Quadratic interface charge | PROVED | DERIVED | [Proof](../03-research/phase-670-interface-tangents/FINAL-MEMO.md) |
+| ITR3 | Local saturation and readout gap | PROVED | DERIVED | [Proof](../03-research/phase-670-interface-tangents/FINAL-MEMO.md) |
+| PMI1 | Memory law | PROVED | DERIVED | [Proof](../03-research/phase-669-persistent-memory/FINAL-MEMO.md) |
+| PMI2 | Serialized estimator | PROVED | DERIVED | [Proof](../03-research/phase-669-persistent-memory/FINAL-MEMO.md) |
+| PMI3 | Long copy reduction | PROVED | DERIVED | [Proof](../03-research/phase-669-persistent-memory/FINAL-MEMO.md) |
+| PMI4 | Quantum interface Fisher budget | PROVED | DERIVED | [Proof](../03-research/phase-669-persistent-memory/FINAL-MEMO.md) |
+| PMI5 | Memory risk converse | PROVED | DERIVED | [Proof](../03-research/phase-669-persistent-memory/FINAL-MEMO.md) |
+| CLC1 | Collective converse | PROVED | DERIVED | [Proof](../03-research/phase-668-collective-clock/FINAL-MEMO.md) |
+| CLC2 | Resolved upper bound | PROVED | DERIVED | [Proof](../03-research/phase-668-collective-clock/FINAL-MEMO.md) |
+| CLC3 | Deferred output | CONDITIONAL | DERIVED | [Proof](../03-research/phase-668-collective-clock/FINAL-MEMO.md) |
+| STM1 | Streaming effect | PROVED | DERIVED | [Proof](../03-research/phase-667-streaming-matchings/FINAL-MEMO.md) |
+| STM2 | Bank readout | CONDITIONAL | DERIVED | [Proof](../03-research/phase-667-streaming-matchings/FINAL-MEMO.md) |
+| STM3 | Memory allocation | PROVED | DERIVED | [Proof](../03-research/phase-667-streaming-matchings/FINAL-MEMO.md) |
+| STM4 | Common clock | PROVED | DERIVED | [Proof](../03-research/phase-667-streaming-matchings/FINAL-MEMO.md) |
+| STM5 | Adaptive clock | PROVED | DERIVED | [Proof](../03-research/phase-667-streaming-matchings/FINAL-MEMO.md) |
+| GAP1 | Aperture rate | PROVED | DERIVED | [Proof](../03-research/phase-666-growing-aperture/FINAL-MEMO.md) |
+| GAP2 | Dyadic measurements | PROVED | DERIVED | [Proof](../03-research/phase-666-growing-aperture/FINAL-MEMO.md) |
+| GAP3 | Calibrated dilation | CONDITIONAL | DERIVED | [Proof](../03-research/phase-666-growing-aperture/FINAL-MEMO.md) |
+| GAP4 | Outcome converse | PROVED | DERIVED | [Proof](../03-research/phase-666-growing-aperture/FINAL-MEMO.md) |
+| GAP5 | Delayed packet converse | PROVED | DERIVED | [Proof](../03-research/phase-666-growing-aperture/FINAL-MEMO.md) |
+| PEX1 | Parallel identity | PROVED | DERIVED | [Proof](../03-research/phase-665-parallel-exchange/FINAL-MEMO.md) |
+| PEX2 | Joint drift risk | PROVED | DERIVED | [Proof](../03-research/phase-665-parallel-exchange/FINAL-MEMO.md) |
+| PEX3 | Interval identification | PROVED | DERIVED | [Proof](../03-research/phase-665-parallel-exchange/FINAL-MEMO.md) |
+| RPC1 | Raw cue separation | PROVED | DERIVED | [Proof](../03-research/phase-664-raw-pointer-calibration/FINAL-MEMO.md) |
+| RPC2 | Blanking identities | PROVED | DERIVED | [Proof](../03-research/phase-664-raw-pointer-calibration/FINAL-MEMO.md) |
+| RPC3 | Live record risk | PROVED | DERIVED | [Proof](../03-research/phase-664-raw-pointer-calibration/FINAL-MEMO.md) |
+| LRD1 | Sharp cue radius | PROVED | DERIVED | [Proof](../03-research/phase-663-leakage-radius/FINAL-MEMO.md) |
+| LRD2 | Leakage minimax order | PROVED | DERIVED | [Proof](../03-research/phase-663-leakage-radius/FINAL-MEMO.md) |
+| LRD3 | Electronic cue | CONDITIONAL | DERIVED | [Proof](../03-research/phase-663-leakage-radius/FINAL-MEMO.md) |
+| BDR1 | Projected calibration | PROVED | DERIVED | [Proof](../03-research/phase-662-blind-drift/FINAL-MEMO.md) |
+| BDR2 | Sign minimax rate | PROVED | DERIVED | [Proof](../03-research/phase-662-blind-drift/FINAL-MEMO.md) |
+| BDR3 | Label leakage | NO-GO | DERIVED | [Proof](../03-research/phase-662-blind-drift/FINAL-MEMO.md) |
+| RCL1 | Reversal bias | PROVED | DERIVED | [Proof](../03-research/phase-661-reversal-clock/FINAL-MEMO.md) |
+| RCL2 | Rail clock | CONDITIONAL | DERIVED | [Proof](../03-research/phase-661-reversal-clock/FINAL-MEMO.md) |
+| RCL3 | Rate optimum | PROVED | DERIVED | [Proof](../03-research/phase-661-reversal-clock/FINAL-MEMO.md) |
+| CMR1 | Exchange reversal moment | PROVED | DERIVED | [Proof](../03-research/phase-660-coherent-memory-response/FINAL-MEMO.md) |
+| CMR2 | Unassisted odd slope | PROVED | DERIVED | [Proof](../03-research/phase-660-coherent-memory-response/FINAL-MEMO.md) |
+| CMR3 | Weak pointer reconstruction | PROVED | DERIVED | [Proof](../03-research/phase-660-coherent-memory-response/FINAL-MEMO.md) |
+| CRC1 | Exchange realization | PROVED | DERIVED | [Proof](../03-research/phase-659-collision-reset-clock/FINAL-MEMO.md) |
+| CRC2 | Transition information | PROVED | DERIVED | [Proof](../03-research/phase-659-collision-reset-clock/FINAL-MEMO.md) |
+| CRC3 | Reset clock optimum | PROVED | DERIVED | [Proof](../03-research/phase-659-collision-reset-clock/FINAL-MEMO.md) |
+| MRL1 | Effective density-path size | PROVED | DERIVED | [Proof](../03-research/phase-658-memory-reset-law/FINAL-MEMO.md) |
+| MRL2 | Sharp unmarked memory risk | PROVED | DERIVED | [Proof](../03-research/phase-658-memory-reset-law/FINAL-MEMO.md) |
+| MRL3 | Slow-memory physical transfer | PROVED | DERIVED | [Proof](../03-research/phase-658-memory-reset-law/FINAL-MEMO.md) |
+| SMF1 | Conditional run average | PROVED | DERIVED | [Proof](../03-research/phase-657-source-memory-frontier/FINAL-MEMO.md) |
+| SMF2 | Private reversal schedule | PROVED | DERIVED | [Proof](../03-research/phase-657-source-memory-frontier/FINAL-MEMO.md) |
+| SMF3 | Sharp ensemble floor | PROVED | DERIVED | [Proof](../03-research/phase-657-source-memory-frontier/FINAL-MEMO.md) |
+| SMF4 | Late choice obstruction | NO-GO | KILLED | [Proof](../03-research/phase-657-source-memory-frontier/FINAL-MEMO.md) |
+| CIA1 | Shared-label erasure | NO-GO | KILLED | [Proof](../03-research/phase-656-correlated-input-audit/FINAL-MEMO.md) |
+| CIA2 | Independent substitution identity | PROVED | DERIVED | [Proof](../03-research/phase-656-correlated-input-audit/FINAL-MEMO.md) |
+| CIA3 | Correlated-input reconstruction | PROVED | DERIVED | [Proof](../03-research/phase-656-correlated-input-audit/FINAL-MEMO.md) |
+| PBR1 | Conditional bath moments | PROVED | DERIVED | [Proof](../03-research/phase-655-persistent-bath-record/FINAL-MEMO.md) |
+| PBR2 | State-independent row perturbation | PROVED | DERIVED | [Proof](../03-research/phase-655-persistent-bath-record/FINAL-MEMO.md) |
+| PBR3 | Persistent bath risk | PROVED | DERIVED | [Proof](../03-research/phase-655-persistent-bath-record/FINAL-MEMO.md) |
+| MLT1 | Matrix loss envelope | PROVED | DERIVED | [Proof](../03-research/phase-654-matrix-loss-tomography/FINAL-MEMO.md) |
+| MLT2 | Thermal row disruption | PROVED | DERIVED | [Proof](../03-research/phase-654-matrix-loss-tomography/FINAL-MEMO.md) |
+| MLT3 | Perturbed standard risk | PROVED | DERIVED | [Proof](../03-research/phase-654-matrix-loss-tomography/FINAL-MEMO.md) |
+| LCC1 | Loss-weighted feasibility | PROVED | DERIVED | [Proof](../03-research/phase-653-lossy-causal-companions/FINAL-MEMO.md) |
+| LCC2 | Simultaneous physical controls | PROVED | DERIVED | [Proof](../03-research/phase-653-lossy-causal-companions/FINAL-MEMO.md) |
+| LCC3 | Detuning budget | PROVED | DERIVED | [Proof](../03-research/phase-653-lossy-causal-companions/FINAL-MEMO.md) |
+| FCC1 | Finite extension criterion | PROVED | DERIVED | [Proof](../03-research/phase-652-finite-companion-controls/FINAL-MEMO.md) |
+| FCC2 | Harmonic controls | PROVED | DERIVED | [Proof](../03-research/phase-652-finite-companion-controls/FINAL-MEMO.md) |
+| FCC3 | Phase ambiguity and tolerance | PROVED | DERIVED | [Proof](../03-research/phase-652-finite-companion-controls/FINAL-MEMO.md) |
+| FCC4 | Referenced tomography | PROVED | DERIVED | [Proof](../03-research/phase-652-finite-companion-controls/FINAL-MEMO.md) |
+| CRR1 | Odd companion synthesis | PROVED | DERIVED | [Proof](../03-research/phase-651-complex-record-recovery/FINAL-MEMO.md) |
+| CRR2 | Complex code depth | PROVED | DERIVED | [Proof](../03-research/phase-651-complex-record-recovery/FINAL-MEMO.md) |
+| CRR3 | Gate conditioning | PROVED | DERIVED | [Proof](../03-research/phase-651-complex-record-recovery/FINAL-MEMO.md) |
+| CRR4 | Calibrated tomography | PROVED | DERIVED | [Proof](../03-research/phase-651-complex-record-recovery/FINAL-MEMO.md) |
+| CCR1 | Balanced continuum encoding | PROVED | DERIVED | [Proof](../03-research/phase-650-complete-compatible-record/FINAL-MEMO.md) |
+| CCR2 | Simultaneous Holevo saturation | PROVED | DERIVED | [Proof](../03-research/phase-650-complete-compatible-record/FINAL-MEMO.md) |
+| CCR3 | Hidden promotion sign | PROVED | DERIVED | [Proof](../03-research/phase-650-complete-compatible-record/FINAL-MEMO.md) |
+| CCR4 | Noisy contrast risk | PROVED | DERIVED | [Proof](../03-research/phase-650-complete-compatible-record/FINAL-MEMO.md) |
+| CPR1 | Schmidt Fisher law | PROVED | DERIVED | [Proof](../03-research/phase-649-continuous-pair-risk/FINAL-MEMO.md) |
+| CPR2 | Full two-port Fisher information | PROVED | DERIVED | [Proof](../03-research/phase-649-continuous-pair-risk/FINAL-MEMO.md) |
+| CPR3 | Continuous calibrated separation | PROVED | DERIVED | [Proof](../03-research/phase-649-continuous-pair-risk/FINAL-MEMO.md) |
+| APG1 | Absolute slope ceiling | PROVED | DERIVED | [Proof](../03-research/phase-648-absolute-passive-gain/FINAL-MEMO.md) |
+| APG2 | Spectral saturation and energy divergence | PROVED | DERIVED | [Proof](../03-research/phase-648-absolute-passive-gain/FINAL-MEMO.md) |
+| APG3 | Finite-energy receiver | PROVED | DERIVED | [Proof](../03-research/phase-648-absolute-passive-gain/FINAL-MEMO.md) |
+| PAM1 | Passive relative supremum | PROVED | DERIVED | [Proof](../03-research/phase-647-passive-amplification/FINAL-MEMO.md) |
+| PAM2 | Two-mode rigidity | PROVED | DERIVED | [Proof](../03-research/phase-647-passive-amplification/FINAL-MEMO.md) |
+| PAM3 | Local continuous inversion | PROVED | DERIVED | [Proof](../03-research/phase-647-passive-amplification/FINAL-MEMO.md) |
+| PRC1 | Invariant plane obstruction | PROVED | DERIVED | [Proof](../03-research/phase-646-passive-record-criterion/FINAL-MEMO.md) |
+| PRC2 | Signed minor criterion | PROVED | DERIVED | [Proof](../03-research/phase-646-passive-record-criterion/FINAL-MEMO.md) |
+| PRC3 | Three real port rules | PROVED | DERIVED | [Proof](../03-research/phase-646-passive-record-criterion/FINAL-MEMO.md) |
+| CCG1 | Spectator response | PROVED | DERIVED | [Proof](../03-research/phase-645-conditional-counter-gain/FINAL-MEMO.md) |
+| CCG2 | Strict switching gain | PROVED | DERIVED | [Proof](../03-research/phase-645-conditional-counter-gain/FINAL-MEMO.md) |
+| CCG3 | Common source separation | PROVED | DERIVED | [Proof](../03-research/phase-645-conditional-counter-gain/FINAL-MEMO.md) |
+| CRO1 | Local response sum rule | PROVED | DERIVED | [Proof](../03-research/phase-644-causal-response-optimum/FINAL-MEMO.md) |
+| CRO2 | Projection attainment | PROVED | DERIVED | [Proof](../03-research/phase-644-causal-response-optimum/FINAL-MEMO.md) |
+| CRO3 | Single-mode functional | PROVED | DERIVED | [Proof](../03-research/phase-644-causal-response-optimum/FINAL-MEMO.md) |
+| CRO4 | Shaped gate comparison | PROVED | DERIVED | [Proof](../03-research/phase-644-causal-response-optimum/FINAL-MEMO.md) |
+| FSD1 | Neutral witness | PROVED | DERIVED | [Proof](../03-research/phase-643-filled-sea-diameter/FINAL-MEMO.md) |
+| FSD2 | Soft compression | PROVED | DERIVED | [Proof](../03-research/phase-643-filled-sea-diameter/FINAL-MEMO.md) |
+| FSD3 | Sharp response coefficient | PROVED | DERIVED | [Proof](../03-research/phase-643-filled-sea-diameter/FINAL-MEMO.md) |
+| FSD4 | One-electron control | PROVED | DERIVED | [Proof](../03-research/phase-643-filled-sea-diameter/FINAL-MEMO.md) |
+| GWL1 | Two-term window diameter | PROVED | DERIVED | [Proof](../03-research/phase-642-gapless-window-leakage/FINAL-MEMO.md) |
+| GWL2 | Gapless audit transfer | PROVED | DERIVED | [Proof](../03-research/phase-642-gapless-window-leakage/FINAL-MEMO.md) |
+| GWL3 | Bosonic obstruction | NO-GO | KILLED | [Proof](../03-research/phase-642-gapless-window-leakage/FINAL-MEMO.md) |
+| APL1 | Additive coupling | PROVED | DERIVED | [Proof](../03-research/phase-641-additive-port-leakage/FINAL-MEMO.md) |
+| APL2 | False-click separation | PROVED | DERIVED | [Proof](../03-research/phase-641-additive-port-leakage/FINAL-MEMO.md) |
+| APL3 | Energy control boundary | PROVED | DERIVED | [Proof](../03-research/phase-641-additive-port-leakage/FINAL-MEMO.md) |
+| LMA1 | Order-dominated audit | PROVED | DERIVED | [Proof](../03-research/phase-640-leaky-memory-audit/FINAL-MEMO.md) |
+| LMA2 | Leaky selective separation | PROVED | DERIVED | [Proof](../03-research/phase-640-leaky-memory-audit/FINAL-MEMO.md) |
+| LMA3 | Marginal leakage attack | NO-GO | KILLED | [Proof](../03-research/phase-640-leaky-memory-audit/FINAL-MEMO.md) |
+| MSA1 | Predictable defect moments | PROVED | DERIVED | [Proof](../03-research/phase-639-memory-safe-audit/FINAL-MEMO.md) |
+| MSA2 | Causal memory separation | PROVED | DERIVED | [Proof](../03-research/phase-639-memory-safe-audit/FINAL-MEMO.md) |
+| CPA1 | Causal port reduction | PROVED | DERIVED | [Proof](../03-research/phase-638-causal-port-audit/FINAL-MEMO.md) |
+| CPA2 | Two-test selective separation | PROVED | DERIVED | [Proof](../03-research/phase-638-causal-port-audit/FINAL-MEMO.md) |
+| AIS1 | Audit tails | PROVED | DERIVED | [Proof](../03-research/phase-637-audited-issuance/FINAL-MEMO.md) |
+| AIS2 | Selective risk separation | PROVED | DERIVED | [Proof](../03-research/phase-637-audited-issuance/FINAL-MEMO.md) |
+| AIS3 | Standard recognition | NO-GO | KILLED | [Proof](../03-research/phase-637-audited-issuance/FINAL-MEMO.md) |
+| BRC1 | Pathwise burst separation | PROVED | DERIVED | [Proof](../03-research/phase-636-burst-resistant-calibration/FINAL-MEMO.md) |
+| CTM1 | Joint calibration separation | PROVED | DERIVED | [Proof](../03-research/phase-635-correlated-transmission/FINAL-MEMO.md) |
+| CTM2 | Product bias and session outage | NO-GO | KILLED | [Proof](../03-research/phase-635-correlated-transmission/FINAL-MEMO.md) |
+| FRG1 | Finite lower bound | PROVED | DERIVED | [Proof](../03-research/phase-634-finite-risk-gap/FINAL-MEMO.md) |
+| FRG2 | Finite bath risk | PROVED | DERIVED | [Proof](../03-research/phase-634-finite-risk-gap/FINAL-MEMO.md) |
+| FRG3 | Global phase cost | PROVED | DERIVED | [Proof](../03-research/phase-634-finite-risk-gap/FINAL-MEMO.md) |
+| UER1 | Prechosen risk | PROVED | DERIVED | [Proof](../03-research/phase-633-uniform-estimation-risk/FINAL-MEMO.md) |
+| UER2 | Adaptive risk | PROVED | DERIVED | [Proof](../03-research/phase-633-uniform-estimation-risk/FINAL-MEMO.md) |
+| UER3 | Expected throughput | NO-GO | KILLED | [Proof](../03-research/phase-633-uniform-estimation-risk/FINAL-MEMO.md) |
+| RMS1 | Mark cancellation | PROVED | DERIVED | [Proof](../03-research/phase-632-randomized-loss-standards/FINAL-MEMO.md) |
+| RMS2 | Drift test | PROVED | DERIVED | [Proof](../03-research/phase-632-randomized-loss-standards/FINAL-MEMO.md) |
+| RMS3 | Full score comparison | PROVED | DERIVED | [Proof](../03-research/phase-632-randomized-loss-standards/FINAL-MEMO.md) |
+| RMS4 | Standard mismatch | NO-GO | KILLED | [Proof](../03-research/phase-632-randomized-loss-standards/FINAL-MEMO.md) |
+| SLF1 | Scale obstruction | PROVED | DERIVED | [Proof](../03-research/phase-631-split-loss-frontier/FINAL-MEMO.md) |
+| SLF2 | Split loss frontier | PROVED | DERIVED | [Proof](../03-research/phase-631-split-loss-frontier/FINAL-MEMO.md) |
+| SLF3 | Drift test | CONDITIONAL | DERIVED | [Proof](../03-research/phase-631-split-loss-frontier/FINAL-MEMO.md) |
+| SCF1 | Self calibrated gain | PROVED | DERIVED | [Proof](../03-research/phase-630-self-calibrated-frontier/FINAL-MEMO.md) |
+| SCF2 | Storage thresholds | PROVED | DERIVED | [Proof](../03-research/phase-630-self-calibrated-frontier/FINAL-MEMO.md) |
+| SCF3 | Transfer failure | NO-GO | KILLED | [Proof](../03-research/phase-630-self-calibrated-frontier/FINAL-MEMO.md) |
+| SBF1 | Positive plane decomposition | PROVED | DERIVED | [Proof](../03-research/phase-629-signal-bath-frontier/FINAL-MEMO.md) |
+| SBF2 | Fixed frontier | PROVED | DERIVED | [Proof](../03-research/phase-629-signal-bath-frontier/FINAL-MEMO.md) |
+| SBF3 | Adaptive frontier | PROVED | DERIVED | [Proof](../03-research/phase-629-signal-bath-frontier/FINAL-MEMO.md) |
+| SBF4 | Continuum scope | CONDITIONAL | DERIVED | [Proof](../03-research/phase-629-signal-bath-frontier/FINAL-MEMO.md) |
+| CPL1 | Connected gap | PROVED | DERIVED | [Proof](../03-research/phase-628-connected-port-law/FINAL-MEMO.md) |
+| CPL2 | Loss mimic | NO-GO | KILLED | [Proof](../03-research/phase-628-connected-port-law/FINAL-MEMO.md) |
+| CPL3 | Near-perfect masking | PROVED | DERIVED | [Proof](../03-research/phase-628-connected-port-law/FINAL-MEMO.md) |
+| CPL4 | Low overlap test | CONDITIONAL | DERIVED | [Proof](../03-research/phase-628-connected-port-law/FINAL-MEMO.md) |
+| APE1 | Port identity | PROVED | DERIVED | [Proof](../03-research/phase-627-adaptive-port-equivalence/FINAL-MEMO.md) |
+| APE2 | Feedback optimum | PROVED | DERIVED | [Proof](../03-research/phase-627-adaptive-port-equivalence/FINAL-MEMO.md) |
+| APE3 | Charged comparison | PROVED | DERIVED | [Proof](../03-research/phase-627-adaptive-port-equivalence/FINAL-MEMO.md) |
+| THA1 | Thermal gate optimum | PROVED | DERIVED | [Proof](../03-research/phase-626-thermal-aperture/FINAL-MEMO.md) |
+| THA2 | Temperature minimax | PROVED | DERIVED | [Proof](../03-research/phase-626-thermal-aperture/FINAL-MEMO.md) |
+| THA3 | Short guard transfer | CONDITIONAL | DERIVED | [Proof](../03-research/phase-626-thermal-aperture/FINAL-MEMO.md) |
+| HAC1 | Hole restriction | PROVED | DERIVED | [Proof](../03-research/phase-625-hole-access/FINAL-MEMO.md) |
+| HAC2 | Differential loss | PROVED | DERIVED | [Proof](../03-research/phase-625-hole-access/FINAL-MEMO.md) |
+| HAC3 | Coherent restoration | PROVED | DERIVED | [Proof](../03-research/phase-625-hole-access/FINAL-MEMO.md) |
+| HAC4 | Record budget | CONDITIONAL | DERIVED | [Proof](../03-research/phase-625-hole-access/FINAL-MEMO.md) |
+| ILS1 | Conditional scattering | PROVED | DERIVED | [Proof](../03-research/phase-624-intralead-sea/FINAL-MEMO.md) |
+| ILS2 | Dephasing immunity | PROVED | DERIVED | [Proof](../03-research/phase-624-intralead-sea/FINAL-MEMO.md) |
+| ILS3 | One bit recovery | PROVED | DERIVED | [Proof](../03-research/phase-624-intralead-sea/FINAL-MEMO.md) |
+| ILS4 | Finite gate score | CONDITIONAL | DERIVED | [Proof](../03-research/phase-624-intralead-sea/FINAL-MEMO.md) |
+| OBC1 | Occupied readout law | PROVED | DERIVED | [Proof](../03-research/phase-623-occupied-bell-capture/FINAL-MEMO.md) |
+| OBC2 | Bath symmetry | PROVED | DERIVED | [Proof](../03-research/phase-623-occupied-bell-capture/FINAL-MEMO.md) |
+| OBC3 | Occupied pilot transfer | CONDITIONAL | DERIVED | [Proof](../03-research/phase-623-occupied-bell-capture/FINAL-MEMO.md) |
+| ABA1 | Adaptive efficiency | PROVED | DERIVED | [Proof](../03-research/phase-622-adaptive-bell-acquisition/FINAL-MEMO.md) |
+| ABA2 | Finite acquisition | CONDITIONAL | DERIVED | [Proof](../03-research/phase-622-adaptive-bell-acquisition/FINAL-MEMO.md) |
+| ABA3 | Weak state power | NO-GO | KILLED | [Proof](../03-research/phase-622-adaptive-bell-acquisition/FINAL-MEMO.md) |
+| SSS1 | Simultaneous saturation | PROVED | DERIVED | [Proof](../03-research/phase-621-same-state-saturation/FINAL-MEMO.md) |
+| SSS2 | Pointwise tradeoff | NO-GO | KILLED | [Proof](../03-research/phase-621-same-state-saturation/FINAL-MEMO.md) |
+| SSS3 | Finite strip evidence | CONDITIONAL | DERIVED | [Proof](../03-research/phase-621-same-state-saturation/FINAL-MEMO.md) |
+| BIC1 | Product slice cost | PROVED | DERIVED | [Proof](../03-research/phase-620-bell-information-cost/FINAL-MEMO.md) |
+| BIC2 | Sharp CHSH envelope | PROVED | DERIVED | [Proof](../03-research/phase-620-bell-information-cost/FINAL-MEMO.md) |
+| BIC3 | Sampling limits | PROVED | DERIVED | [Proof](../03-research/phase-620-bell-information-cost/FINAL-MEMO.md) |
+| RCF1 | Reciprocal optimum | PROVED | DERIVED | [Proof](../03-research/phase-619-reciprocal-fringes/FINAL-MEMO.md) |
+| RCF2 | Unconditional fringe bound | PROVED | DERIVED | [Proof](../03-research/phase-619-reciprocal-fringes/FINAL-MEMO.md) |
+| RCF3 | Joint finite power | CONDITIONAL | DERIVED | [Proof](../03-research/phase-619-reciprocal-fringes/FINAL-MEMO.md) |
+| RCF4 | Product saturation locality | NO-GO | KILLED | [Proof](../03-research/phase-619-reciprocal-fringes/FINAL-MEMO.md) |
+| CCT1 | Collision phase | PROVED | DERIVED | [Proof](../03-research/phase-618-collision-contrast/FINAL-MEMO.md) |
+| CCT2 | Star covariance | PROVED | DERIVED | [Proof](../03-research/phase-618-collision-contrast/FINAL-MEMO.md) |
+| CCT3 | Bounded strip | CONDITIONAL | DERIVED | [Proof](../03-research/phase-618-collision-contrast/FINAL-MEMO.md) |
+| CCT4 | Classical tag | NO-GO | KILLED | [Proof](../03-research/phase-618-collision-contrast/FINAL-MEMO.md) |
+| CRV1 | Spatial transfer | PROVED | DERIVED | [Proof](../03-research/phase-617-chiral-reversal/FINAL-MEMO.md) |
+| CRV2 | Phase location cost | PROVED | DERIVED | [Proof](../03-research/phase-617-chiral-reversal/FINAL-MEMO.md) |
+| CRV3 | Finite window schedule | CONDITIONAL | DERIVED | [Proof](../03-research/phase-617-chiral-reversal/FINAL-MEMO.md) |
+| CAC1 | Uniform score projection | PROVED | DERIVED | [Proof](../03-research/phase-616-calibrated-circle/FINAL-MEMO.md) |
+| CAC2 | Offset aliases | PROVED | DERIVED | [Proof](../03-research/phase-616-calibrated-circle/FINAL-MEMO.md) |
+| CAC3 | Bypass quota | CONDITIONAL | DERIVED | [Proof](../03-research/phase-616-calibrated-circle/FINAL-MEMO.md) |
+| JCO1 | Circle optimum | PROVED | DERIVED | [Proof](../03-research/phase-615-joint-circle-optimum/FINAL-MEMO.md) |
+| JCO2 | Joint axis design | PROVED | DERIVED | [Proof](../03-research/phase-615-joint-circle-optimum/FINAL-MEMO.md) |
+| JCO3 | Robust transfer | CONDITIONAL | DERIVED | [Proof](../03-research/phase-615-joint-circle-optimum/FINAL-MEMO.md) |
+| STP1 | Phase benchmark | PROVED | DERIVED | [Proof](../03-research/phase-614-storage-price/FINAL-MEMO.md) |
+| STP2 | Encoded dominance | NO-GO | KILLED | [Proof](../03-research/phase-614-storage-price/FINAL-MEMO.md) |
+| STP3 | Lifetime margin | CONDITIONAL | DERIVED | [Proof](../03-research/phase-614-storage-price/FINAL-MEMO.md) |
+| HPF1 | Passive phase fusion | PROVED | DERIVED | [Proof](../03-research/phase-613-heralded-phase-fusion/FINAL-MEMO.md) |
+| HPF2 | Memory safe nulls | PROVED | DERIVED | [Proof](../03-research/phase-613-heralded-phase-fusion/FINAL-MEMO.md) |
+| HPF3 | Quota and phase | CONDITIONAL | DERIVED | [Proof](../03-research/phase-613-heralded-phase-fusion/FINAL-MEMO.md) |
+| PPW1 | Paired nulls | PROVED | DERIVED | [Proof](../03-research/phase-612-paired-phase-witness/FINAL-MEMO.md) |
+| PPW2 | History robust concentration | PROVED | DERIVED | [Proof](../03-research/phase-612-paired-phase-witness/FINAL-MEMO.md) |
+| PPW3 | Transfer power | CONDITIONAL | DERIVED | [Proof](../03-research/phase-612-paired-phase-witness/FINAL-MEMO.md) |
+| PPW4 | Memory and offset | NO-GO | KILLED | [Proof](../03-research/phase-612-paired-phase-witness/FINAL-MEMO.md) |
+| CMW1 | Coherent depth gap | PROVED | DERIVED | [Proof](../03-research/phase-611-coherent-mask-witness/FINAL-MEMO.md) |
+| CMW2 | Joint null bounds | PROVED | DERIVED | [Proof](../03-research/phase-611-coherent-mask-witness/FINAL-MEMO.md) |
+| CMW3 | Finite shot certificate | PROVED | DERIVED | [Proof](../03-research/phase-611-coherent-mask-witness/FINAL-MEMO.md) |
+| DIL1 | Projected Fisher ceiling | PROVED | DERIVED | [Proof](../03-research/phase-610-detuned-information/FINAL-MEMO.md) |
+| DIL2 | Detuning orders | PROVED | DERIVED | [Proof](../03-research/phase-610-detuned-information/FINAL-MEMO.md) |
+| DIL3 | Smooth gate separation | PROVED | DERIVED | [Proof](../03-research/phase-610-detuned-information/FINAL-MEMO.md) |
+| DIL4 | Convex Gaussian exclusion | NO-GO | KILLED | [Proof](../03-research/phase-610-detuned-information/FINAL-MEMO.md) |
+| ICD1 | Signed phase | PROVED | DERIVED | [Proof](../03-research/phase-609-interaction-counter-depth/FINAL-MEMO.md) |
+| ICD2 | First visibility | PROVED | DERIVED | [Proof](../03-research/phase-609-interaction-counter-depth/FINAL-MEMO.md) |
+| ICD3 | Saturation depth | PROVED | DERIVED | [Proof](../03-research/phase-609-interaction-counter-depth/FINAL-MEMO.md) |
+| ICD4 | Tapered readout | PROVED | DERIVED | [Proof](../03-research/phase-609-interaction-counter-depth/FINAL-MEMO.md) |
+| DTR1 | Guard control | PROVED | DERIVED | [Proof](../03-research/phase-608-dispersive-train/FINAL-MEMO.md) |
+| DTR2 | Growing windows | PROVED | DERIVED | [Proof](../03-research/phase-608-dispersive-train/FINAL-MEMO.md) |
+| DTR3 | Phase sandwich | PROVED | DERIVED | [Proof](../03-research/phase-608-dispersive-train/FINAL-MEMO.md) |
+| LGC1 | Local density preparation | PROVED | DERIVED | [Proof](../03-research/phase-607-local-gibbs-chain/FINAL-MEMO.md) |
+| LGC2 | Phase Fisher law | PROVED | DERIVED | [Proof](../03-research/phase-607-local-gibbs-chain/FINAL-MEMO.md) |
+| LGC3 | Uniform inversion threshold | PROVED | DERIVED | [Proof](../03-research/phase-607-local-gibbs-chain/FINAL-MEMO.md) |
+| LGC4 | Neighbor cancellation | PROVED | DERIVED | [Proof](../03-research/phase-607-local-gibbs-chain/FINAL-MEMO.md) |
+| JHL1 | Hole hierarchy | PROVED | DERIVED | [Proof](../03-research/phase-606-joint-hole-law/FINAL-MEMO.md) |
+| JHL2 | Joint vacancies | PROVED | DERIVED | [Proof](../03-research/phase-606-joint-hole-law/FINAL-MEMO.md) |
+| JHL3 | Paid inversion | PROVED | DERIVED | [Proof](../03-research/phase-606-joint-hole-law/FINAL-MEMO.md) |
+| JHL4 | Uniform recovery | NO-GO | KILLED | [Proof](../03-research/phase-606-joint-hole-law/FINAL-MEMO.md) |
+| LSM1 | Local addition functional | PROVED | DERIVED | [Proof](../03-research/phase-605-live-sea-minimax/FINAL-MEMO.md) |
+| LSM2 | Paid local occupation reconstruction | PROVED | DERIVED | [Proof](../03-research/phase-605-live-sea-minimax/FINAL-MEMO.md) |
+| LSM3 | Collective live sea lower bound | PROVED | DERIVED | [Proof](../03-research/phase-605-live-sea-minimax/FINAL-MEMO.md) |
+| LSM4 | Complete blocking | NO-GO | DERIVED | [Proof](../03-research/phase-605-live-sea-minimax/FINAL-MEMO.md) |
+| VWR1 | Uniform central block | PROVED | DERIVED | [Proof](../03-research/phase-604-vanishing-weights/FINAL-MEMO.md) |
+| VWR2 | Variable rank rate | PROVED | DERIVED | [Proof](../03-research/phase-604-vanishing-weights/FINAL-MEMO.md) |
+| VWR3 | Unrestricted ranks | NO-GO | DERIVED | [Proof](../03-research/phase-604-vanishing-weights/FINAL-MEMO.md) |
+| VWR4 | Localized rank threshold | PROVED | DERIVED | [Proof](../03-research/phase-604-vanishing-weights/FINAL-MEMO.md) |
+| TMB1 | Local timing inversion | PROVED | DERIVED | [Proof](../03-research/phase-603-timing-budget/FINAL-MEMO.md) |
+| TMB2 | Two resource minimax order | PROVED | DERIVED | [Proof](../03-research/phase-603-timing-budget/FINAL-MEMO.md) |
+| TMB3 | Mixed rank lower extension | PROVED | DERIVED | [Proof](../03-research/phase-603-timing-budget/FINAL-MEMO.md) |
+| FDR1 | Uniform good heights | PROVED | DERIVED | [Proof](../03-research/phase-602-fixed-delay-rate/FINAL-MEMO.md) |
+| FDR2 | Stable frame propagation | PROVED | DERIVED | [Proof](../03-research/phase-602-fixed-delay-rate/FINAL-MEMO.md) |
+| FDR3 | Fixed lag minimax rate | PROVED | DERIVED | [Proof](../03-research/phase-602-fixed-delay-rate/FINAL-MEMO.md) |
+| MMR1 | Moment aperture lower bound | PROVED | DERIVED | [Proof](../03-research/phase-601-moment-minimax/FINAL-MEMO.md) |
+| MMR2 | Fixed width calibrated observations | PROVED | DERIVED | [Proof](../03-research/phase-601-moment-minimax/FINAL-MEMO.md) |
+| MMR3 | Trace distance minimax order | PROVED | DERIVED | [Proof](../03-research/phase-601-moment-minimax/FINAL-MEMO.md) |
+| FRP1 | Exact finite rank delay count | PROVED | DERIVED | [Proof](../03-research/phase-600-finite-rank-packet/FINAL-MEMO.md) |
+| FRP2 | Parallel passive bank | CONDITIONAL | DERIVED | [Proof](../03-research/phase-600-finite-rank-packet/FINAL-MEMO.md) |
+| FRP3 | Coarse Pauli aliases | NO-GO | DERIVED | [Proof](../03-research/phase-600-finite-rank-packet/FINAL-MEMO.md) |
+| FRP4 | Nonuniform reconstruction | NO-GO | DERIVED | [Proof](../03-research/phase-600-finite-rank-packet/FINAL-MEMO.md) |
+| PIL1 | Phase metric | PROVED | DERIVED | [Proof](../03-research/phase-599-phase-information-loop/FINAL-MEMO.md) |
+| PIL2 | Sharp common repair fraction | PROVED | DERIVED | [Proof](../03-research/phase-599-phase-information-loop/FINAL-MEMO.md) |
+| PIL3 | Sector bit recovery | PROVED | DERIVED | [Proof](../03-research/phase-599-phase-information-loop/FINAL-MEMO.md) |
+| BPT1 | Effective detector | PROVED | DERIVED | [Proof](../03-research/phase-598-blind-port-twirl/FINAL-MEMO.md) |
+| BPT2 | Blind soundness | PROVED | DERIVED | [Proof](../03-research/phase-598-blind-port-twirl/FINAL-MEMO.md) |
+| BPT3 | Memory tolerant power | CONDITIONAL | DERIVED | [Proof](../03-research/phase-598-blind-port-twirl/FINAL-MEMO.md) |
+| BPT4 | Mode selection | NO-GO | DERIVED | [Proof](../03-research/phase-598-blind-port-twirl/FINAL-MEMO.md) |
+| LRA1 | Angular deficit | PROVED | DERIVED | [Proof](../03-research/phase-597-lossy-rank-audit/FINAL-MEMO.md) |
+| LRA2 | Finite band deviation | PROVED | DERIVED | [Proof](../03-research/phase-597-lossy-rank-audit/FINAL-MEMO.md) |
+| LRA3 | Lossy schedules | CONDITIONAL | DERIVED | [Proof](../03-research/phase-597-lossy-rank-audit/FINAL-MEMO.md) |
+| LRA4 | Efficiency selection | NO-GO | DERIVED | [Proof](../03-research/phase-597-lossy-rank-audit/FINAL-MEMO.md) |
+| CRT1 | Coherent ray diagnostic | PROVED | DERIVED | [Proof](../03-research/phase-596-coherent-rank-test/FINAL-MEMO.md) |
+| CRT2 | Hidden amplitude stability | PROVED | DERIVED | [Proof](../03-research/phase-596-coherent-rank-test/FINAL-MEMO.md) |
+| CRT3 | Single triangle certificate | CONDITIONAL | DERIVED | [Proof](../03-research/phase-596-coherent-rank-test/FINAL-MEMO.md) |
+| SLW1 | Sector chord deficit | PROVED | DERIVED | [Proof](../03-research/phase-595-sector-loop-witness/FINAL-MEMO.md) |
+| SLW2 | Random triangle test | CONDITIONAL | DERIVED | [Proof](../03-research/phase-595-sector-loop-witness/FINAL-MEMO.md) |
+| SLW3 | Hidden swap ambiguity | NO-GO | DERIVED | [Proof](../03-research/phase-595-sector-loop-witness/FINAL-MEMO.md) |
+| CFN1 | Continuum scattering | PROVED | DERIVED | [Proof](../03-research/phase-594-chiral-fringe-network/FINAL-MEMO.md) |
+| CFN2 | Varying label settings | PROVED | DERIVED | [Proof](../03-research/phase-594-chiral-fringe-network/FINAL-MEMO.md) |
+| CFN3 | Approximate preservation | CONDITIONAL | DERIVED | [Proof](../03-research/phase-594-chiral-fringe-network/FINAL-MEMO.md) |
+| CFN4 | Algebra extremes | PROVED | DERIVED | [Proof](../03-research/phase-594-chiral-fringe-network/FINAL-MEMO.md) |
+| FFW1 | Sector ceiling | PROVED | DERIVED | [Proof](../03-research/phase-593-finite-fringe-witness/FINAL-MEMO.md) |
+| FFW2 | Integrated witness | PROVED | DERIVED | [Proof](../03-research/phase-593-finite-fringe-witness/FINAL-MEMO.md) |
+| FFW3 | Finite sample protocol | CONDITIONAL | DERIVED | [Proof](../03-research/phase-593-finite-fringe-witness/FINAL-MEMO.md) |
+| WLD1 | Normal edge loss | PROVED | DERIVED | [Proof](../03-research/phase-592-weighted-loop-deficit/FINAL-MEMO.md) |
+| WLD2 | Weighted triangle bound | PROVED | DERIVED | [Proof](../03-research/phase-592-weighted-loop-deficit/FINAL-MEMO.md) |
+| WLD3 | Continuous ensemble | PROVED | DERIVED | [Proof](../03-research/phase-592-weighted-loop-deficit/FINAL-MEMO.md) |
+| WLD4 | Fixed transport vanishing scale | PROVED | DERIVED | [Proof](../03-research/phase-592-weighted-loop-deficit/FINAL-MEMO.md) |
+| SVI1 | Pair measurement formula | PROVED | DERIVED | [Proof](../03-research/phase-591-simultaneous-visibility/FINAL-MEMO.md) |
+| SVI2 | Joint loop criterion | PROVED | DERIVED | [Proof](../03-research/phase-591-simultaneous-visibility/FINAL-MEMO.md) |
+| SVI3 | Three branch deficit | PROVED | DERIVED | [Proof](../03-research/phase-591-simultaneous-visibility/FINAL-MEMO.md) |
+| CER1 | Passive charge criterion | PROVED | DERIVED | [Proof](../03-research/phase-590-coexposed-reference/FINAL-MEMO.md) |
+| CER2 | Protected monitor | CONDITIONAL | DERIVED | [Proof](../03-research/phase-590-coexposed-reference/FINAL-MEMO.md) |
+| CER3 | Record visibility | PROVED | DERIVED | [Proof](../03-research/phase-590-coexposed-reference/FINAL-MEMO.md) |
+| CER4 | Shared exposure obstruction | NO-GO | DERIVED | [Proof](../03-research/phase-590-coexposed-reference/FINAL-MEMO.md) |
+| RTF1 | Gaussian transfer experiment | PROVED | DERIVED | [Proof](../03-research/phase-589-redundant-transfer/FINAL-MEMO.md) |
+| RTF2 | Necessary monitor precision | PROVED | DERIVED | [Proof](../03-research/phase-589-redundant-transfer/FINAL-MEMO.md) |
+| RTF3 | Sufficient full records | CONDITIONAL | DERIVED | [Proof](../03-research/phase-589-redundant-transfer/FINAL-MEMO.md) |
+| ATB1 | Optimal normalized load | PROVED | DERIVED | [Proof](../03-research/phase-588-affine-tap-balance/FINAL-MEMO.md) |
+| ATB2 | Padded shapes | PROVED | DERIVED | [Proof](../03-research/phase-588-affine-tap-balance/FINAL-MEMO.md) |
+| ATB3 | Curvature budget | CONDITIONAL | DERIVED | [Proof](../03-research/phase-588-affine-tap-balance/FINAL-MEMO.md) |
+| ATB4 | Limits of balancing | NO-GO | DERIVED | [Proof](../03-research/phase-588-affine-tap-balance/FINAL-MEMO.md) |
+| FDM1 | Extremal cosine response | PROVED | DERIVED | [Proof](../03-research/phase-587-frequency-distortion/FINAL-MEMO.md) |
+| FDM2 | Distortion tolerances | CONDITIONAL | DERIVED | [Proof](../03-research/phase-587-frequency-distortion/FINAL-MEMO.md) |
+| FDM3 | Monotone alias | NO-GO | DERIVED | [Proof](../03-research/phase-587-frequency-distortion/FINAL-MEMO.md) |
+| FDM4 | Independent leg jitter | NO-GO | DERIVED | [Proof](../03-research/phase-587-frequency-distortion/FINAL-MEMO.md) |
+| BPM1 | Finite periodic register | PROVED | DERIVED | [Proof](../03-research/phase-586-bounded-phase-monitor/FINAL-MEMO.md) |
+| BPM2 | Random frequency monitor | PROVED | DERIVED | [Proof](../03-research/phase-586-bounded-phase-monitor/FINAL-MEMO.md) |
+| BPM3 | Bounded sensor accounting | CONDITIONAL | DERIVED | [Proof](../03-research/phase-586-bounded-phase-monitor/FINAL-MEMO.md) |
+| BPM4 | Finite spectrum recurrence | NO-GO | DERIVED | [Proof](../03-research/phase-586-bounded-phase-monitor/FINAL-MEMO.md) |
+| DPT1 | Adjacent path criterion | PROVED | DERIVED | [Proof](../03-research/phase-585-differential-pointer/FINAL-MEMO.md) |
+| DPT2 | Differential pointer | CONDITIONAL | DERIVED | [Proof](../03-research/phase-585-differential-pointer/FINAL-MEMO.md) |
+| DPT3 | Discrimination cost | PROVED | DERIVED | [Proof](../03-research/phase-585-differential-pointer/FINAL-MEMO.md) |
+| DPT4 | Unrestricted transfer drift | NO-GO | DERIVED | [Proof](../03-research/phase-585-differential-pointer/FINAL-MEMO.md) |
+| OAM1 | Viable prefix completion | PROVED | DERIVED | [Proof](../03-research/phase-584-observed-area-monitor/FINAL-MEMO.md) |
+| OAM2 | Classical readout contract | CONDITIONAL | DERIVED | [Proof](../03-research/phase-584-observed-area-monitor/FINAL-MEMO.md) |
+| OAM3 | Fixed sample accounting | CONDITIONAL | DERIVED | [Proof](../03-research/phase-584-observed-area-monitor/FINAL-MEMO.md) |
+| ATA1 | Tree variation inequality | PROVED | DERIVED | [Proof](../03-research/phase-583-adaptive-area/FINAL-MEMO.md) |
+| ATA2 | Branchwise clock reduction | PROVED | DERIVED | [Proof](../03-research/phase-583-adaptive-area/FINAL-MEMO.md) |
+| ATA3 | Adaptive decision budgets | CONDITIONAL | DERIVED | [Proof](../03-research/phase-583-adaptive-area/FINAL-MEMO.md) |
+| DAR1 | Fit and taper | PROVED | DERIVED | [Proof](../03-research/phase-582-differential-area/FINAL-MEMO.md) |
+| DAR2 | Uniform absolute budget | CONDITIONAL | DERIVED | [Proof](../03-research/phase-582-differential-area/FINAL-MEMO.md) |
+| DAR3 | Parity alias | NO-GO | DERIVED | [Proof](../03-research/phase-582-differential-area/FINAL-MEMO.md) |
+| DSR1 | Exact slot frontier | PROVED | DERIVED | [Proof](../03-research/phase-581-dispersion-slew/FINAL-MEMO.md) |
+| DSR2 | Confined propagation | PROVED | DERIVED | [Proof](../03-research/phase-581-dispersion-slew/FINAL-MEMO.md) |
+| DSR3 | Clock and resource ledger | CONDITIONAL | DERIVED | [Proof](../03-research/phase-581-dispersion-slew/FINAL-MEMO.md) |
+| TPC1 | Backward pulse source | PROVED | DERIVED | [Proof](../03-research/phase-580-two-pulse-confinement/FINAL-MEMO.md) |
+| TPC2 | Confined comparison | PROVED | DERIVED | [Proof](../03-research/phase-580-two-pulse-confinement/FINAL-MEMO.md) |
+| TPC3 | Statistical consequence | CONDITIONAL | DERIVED | [Proof](../03-research/phase-580-two-pulse-confinement/FINAL-MEMO.md) |
+| LDW1 | Two directions of comparison | PROVED | DERIVED | [Proof](../03-research/phase-579-local-dispersion-window/FINAL-MEMO.md) |
+| LDW2 | Decision bounds | CONDITIONAL | DERIVED | [Proof](../03-research/phase-579-local-dispersion-window/FINAL-MEMO.md) |
+| SES1 | Spectral transfer | PROVED | DERIVED | [Proof](../03-research/phase-578-scalar-entrance-screen/FINAL-MEMO.md) |
+| SES2 | Localized source | PROVED | DERIVED | [Proof](../03-research/phase-578-scalar-entrance-screen/FINAL-MEMO.md) |
+| SES3 | Decision transfer | CONDITIONAL | DERIVED | [Proof](../03-research/phase-578-scalar-entrance-screen/FINAL-MEMO.md) |
+| FAD1 | Finite propagator | PROVED | DERIVED | [Proof](../03-research/phase-577-finite-aperture-drive/FINAL-MEMO.md) |
+| FAD2 | Drive budget | CONDITIONAL | DERIVED | [Proof](../03-research/phase-577-finite-aperture-drive/FINAL-MEMO.md) |
+| FAD3 | Scalar obstruction | NO-GO | KILLED | [Proof](../03-research/phase-577-finite-aperture-drive/FINAL-MEMO.md) |
+| EAP1 | Diffraction guard | PROVED | DERIVED | [Proof](../03-research/phase-576-entrance-aperture/FINAL-MEMO.md) |
+| EAP2 | Forward localization | PROVED | DERIVED | [Proof](../03-research/phase-576-entrance-aperture/FINAL-MEMO.md) |
+| EAP3 | Audit transfer | CONDITIONAL | DERIVED | [Proof](../03-research/phase-576-entrance-aperture/FINAL-MEMO.md) |
+| OSL1 | Commutator estimates | PROVED | DERIVED | [Proof](../03-research/phase-575-one-sided-localization/FINAL-MEMO.md) |
+| OSL2 | Population soundness | PROVED | DERIVED | [Proof](../03-research/phase-575-one-sided-localization/FINAL-MEMO.md) |
+| OSL3 | Clean transfer | CONDITIONAL | DERIVED | [Proof](../03-research/phase-575-one-sided-localization/FINAL-MEMO.md) |
+| FST1 | Terminal cross bound | PROVED | DERIVED | [Proof](../03-research/phase-574-frequency-separated-terminal/FINAL-MEMO.md) |
+| FST2 | High spatial moment | PROVED | DERIVED | [Proof](../03-research/phase-574-frequency-separated-terminal/FINAL-MEMO.md) |
+| FST3 | Spectral decision | CONDITIONAL | DERIVED | [Proof](../03-research/phase-574-frequency-separated-terminal/FINAL-MEMO.md) |
+| BTL1 | Backward tightness | PROVED | DERIVED | [Proof](../03-research/phase-573-backward-terminal-localization/FINAL-MEMO.md) |
+| BTL2 | Compact interaction | PROVED | DERIVED | [Proof](../03-research/phase-573-backward-terminal-localization/FINAL-MEMO.md) |
+| BTL3 | Decision budget | CONDITIONAL | DERIVED | [Proof](../03-research/phase-573-backward-terminal-localization/FINAL-MEMO.md) |
+| CPQ1 | Parity transfer | PROVED | DERIVED | [Proof](../03-research/phase-572-charge-parity-query/FINAL-MEMO.md) |
+| CPQ2 | Continuum query | CONDITIONAL | DERIVED | [Proof](../03-research/phase-572-charge-parity-query/FINAL-MEMO.md) |
+| CPQ3 | Precision and locality | CONDITIONAL | DERIVED | [Proof](../03-research/phase-572-charge-parity-query/FINAL-MEMO.md) |
+| ECC1 | Bare bit obstruction | NO-GO | KILLED | [Proof](../03-research/phase-571-exchange-carry-control/FINAL-MEMO.md) |
+| ECC2 | Exchange reachability | PROVED | DERIVED | [Proof](../03-research/phase-571-exchange-carry-control/FINAL-MEMO.md) |
+| ECC3 | Stream interface | CONDITIONAL | DERIVED | [Proof](../03-research/phase-571-exchange-carry-control/FINAL-MEMO.md) |
+| PSC1 | Spin multiplicity minimum | PROVED | DERIVED | [Proof](../03-research/phase-570-passive-spin-carry/FINAL-MEMO.md) |
+| PSC2 | Collective dynamics | CONDITIONAL | DERIVED | [Proof](../03-research/phase-570-passive-spin-carry/FINAL-MEMO.md) |
+| PSC3 | Perturbation budget | CONDITIONAL | DERIVED | [Proof](../03-research/phase-570-passive-spin-carry/FINAL-MEMO.md) |
+| PSC4 | Independent rotations | NO-GO | KILLED | [Proof](../03-research/phase-570-passive-spin-carry/FINAL-MEMO.md) |
+| LSY1 | Survival obstruction | NO-GO | KILLED | [Proof](../03-research/phase-569-leakage-symmetrization/FINAL-MEMO.md) |
+| LSY2 | Finite cycle estimate | PROVED | DERIVED | [Proof](../03-research/phase-569-leakage-symmetrization/FINAL-MEMO.md) |
+| LSY3 | Sink readout transfer | CONDITIONAL | DERIVED | [Proof](../03-research/phase-569-leakage-symmetrization/FINAL-MEMO.md) |
+| HMA1 | Monitored memory | CONDITIONAL | DERIVED | [Proof](../03-research/phase-568-heralded-memory-audit/FINAL-MEMO.md) |
+| HMA2 | Fixed trial test | CONDITIONAL | DERIVED | [Proof](../03-research/phase-568-heralded-memory-audit/FINAL-MEMO.md) |
+| HMA3 | Average survival | NO-GO | KILLED | [Proof](../03-research/phase-568-heralded-memory-audit/FINAL-MEMO.md) |
+| SCB1 | Clock separation | PROVED | DERIVED | [Proof](../03-research/phase-567-streaming-clock-budget/FINAL-MEMO.md) |
+| SCB2 | Memory budget | CONDITIONAL | DERIVED | [Proof](../03-research/phase-567-streaming-clock-budget/FINAL-MEMO.md) |
+| SCB3 | Timing obstruction | NO-GO | KILLED | [Proof](../03-research/phase-567-streaming-clock-budget/FINAL-MEMO.md) |
+| SSA1 | Exact taper rank | PROVED | DERIVED | [Proof](../03-research/phase-566-streaming-spectral-audit/FINAL-MEMO.md) |
+| SSA2 | Instrument equality | PROVED | DERIVED | [Proof](../03-research/phase-566-streaming-spectral-audit/FINAL-MEMO.md) |
+| SSA3 | Robust audit | CONDITIONAL | DERIVED | [Proof](../03-research/phase-566-streaming-spectral-audit/FINAL-MEMO.md) |
+| AAR1 | Uniform rejection | PROVED | DERIVED | [Proof](../03-research/phase-565-absorptive-alias-rejection/FINAL-MEMO.md) |
+| AAR2 | Witness cost | CONDITIONAL | DERIVED | [Proof](../03-research/phase-565-absorptive-alias-rejection/FINAL-MEMO.md) |
+| AAR3 | Postselection alias | NO-GO | KILLED | [Proof](../03-research/phase-565-absorptive-alias-rejection/FINAL-MEMO.md) |
+| TDC1 | Conditional refresh | CONDITIONAL | DERIVED | [Proof](../03-research/phase-564-thermal-delay-calibration/FINAL-MEMO.md) |
+| TDC2 | Innovation monitor | PROVED | DERIVED | [Proof](../03-research/phase-564-thermal-delay-calibration/FINAL-MEMO.md) |
+| TDC3 | Combined test | CONDITIONAL | DERIVED | [Proof](../03-research/phase-564-thermal-delay-calibration/FINAL-MEMO.md) |
+| TDC4 | Hidden quantizer | NO-GO | KILLED | [Proof](../03-research/phase-564-thermal-delay-calibration/FINAL-MEMO.md) |
+| BDS1 | Blind screen | PROVED | DERIVED | [Proof](../03-research/phase-563-blind-delay-screen/FINAL-MEMO.md) |
+| BDS2 | Fine tolerance | PROVED | DERIVED | [Proof](../03-research/phase-563-blind-delay-screen/FINAL-MEMO.md) |
+| BDS3 | Witness transfer | CONDITIONAL | DERIVED | [Proof](../03-research/phase-563-blind-delay-screen/FINAL-MEMO.md) |
+| BDS4 | Scale reuse | NO-GO | KILLED | [Proof](../03-research/phase-563-blind-delay-screen/FINAL-MEMO.md) |
+| RDA1 | Finite pointer | PROVED | DERIVED | [Proof](../03-research/phase-562-random-delay-audit/FINAL-MEMO.md) |
+| RDA2 | Uniform rejection | PROVED | DERIVED | [Proof](../03-research/phase-562-random-delay-audit/FINAL-MEMO.md) |
+| RDA3 | Audit transfer | CONDITIONAL | DERIVED | [Proof](../03-research/phase-562-random-delay-audit/FINAL-MEMO.md) |
+| RDA4 | Digital recurrence | NO-GO | KILLED | [Proof](../03-research/phase-562-random-delay-audit/FINAL-MEMO.md) |
+| FSP1 | Uniform tails | PROVED | DERIVED | [Proof](../03-research/phase-561-finite-spectral-pointer/FINAL-MEMO.md) |
+| FSP2 | Audit transfer | CONDITIONAL | DERIVED | [Proof](../03-research/phase-561-finite-spectral-pointer/FINAL-MEMO.md) |
+| FSP3 | Finite delay obstruction | NO-GO | KILLED | [Proof](../03-research/phase-561-finite-spectral-pointer/FINAL-MEMO.md) |
+| CSW1 | Coherent leakage | PROVED | DERIVED | [Proof](../03-research/phase-560-calibrated-sector-witness/FINAL-MEMO.md) |
+| CSW2 | Witness soundness | CONDITIONAL | DERIVED | [Proof](../03-research/phase-560-calibrated-sector-witness/FINAL-MEMO.md) |
+| CSW3 | Witness power | CONDITIONAL | DERIVED | [Proof](../03-research/phase-560-calibrated-sector-witness/FINAL-MEMO.md) |
+| CSW4 | Pilot transfer | NO-GO | KILLED | [Proof](../03-research/phase-560-calibrated-sector-witness/FINAL-MEMO.md) |
+| SCW1 | Coherence hierarchy | PROVED | DERIVED | [Proof](../03-research/phase-559-sector-coherence-window/FINAL-MEMO.md) |
+| SCW2 | Concentration separation | PROVED | DERIVED | [Proof](../03-research/phase-559-sector-coherence-window/FINAL-MEMO.md) |
+| SCW3 | Resolved blindness | NO-GO | KILLED | [Proof](../03-research/phase-559-sector-coherence-window/FINAL-MEMO.md) |
+| SCW4 | Finite test | CONDITIONAL | DERIVED | [Proof](../03-research/phase-559-sector-coherence-window/FINAL-MEMO.md) |
+| CWO1 | Window operator | PROVED | DERIVED | [Proof](../03-research/phase-558-comb-window-occupation/FINAL-MEMO.md) |
+| CWO2 | Comb concentration | PROVED | DERIVED | [Proof](../03-research/phase-558-comb-window-occupation/FINAL-MEMO.md) |
+| CWO3 | Localized pulse and timing | CONDITIONAL | DERIVED | [Proof](../03-research/phase-558-comb-window-occupation/FINAL-MEMO.md) |
+| SDA1 | Sharp occupation operator | PROVED | DERIVED | [Proof](../03-research/phase-557-spectral-dwell-action/FINAL-MEMO.md) |
+| SDA2 | Path bound | PROVED | DERIVED | [Proof](../03-research/phase-557-spectral-dwell-action/FINAL-MEMO.md) |
+| SDA3 | Localized budget | CONDITIONAL | DERIVED | [Proof](../03-research/phase-557-spectral-dwell-action/FINAL-MEMO.md) |
+| TFA1 | Time-dependent click map | PROVED | DERIVED | [Proof](../03-research/phase-556-transit-field-action/FINAL-MEMO.md) |
+| TFA2 | Band stability | PROVED | DERIVED | [Proof](../03-research/phase-556-transit-field-action/FINAL-MEMO.md) |
+| TFA3 | Electromotive pulse | CONDITIONAL | DERIVED | [Proof](../03-research/phase-556-transit-field-action/FINAL-MEMO.md) |
+| AFG1 | Moving nuisance safety | CONDITIONAL | DERIVED | [Proof](../03-research/phase-555-adaptive-flux-guard/FINAL-MEMO.md) |
+| AFG2 | Moving nuisance availability | CONDITIONAL | DERIVED | [Proof](../03-research/phase-555-adaptive-flux-guard/FINAL-MEMO.md) |
+| SFC1 | Exact spatial radius | PROVED | DERIVED | [Proof](../03-research/phase-554-spatial-flux-contrast/FINAL-MEMO.md) |
+| SFC2 | Repeated-record obstruction | PROVED | DERIVED | [Proof](../03-research/phase-554-spatial-flux-contrast/FINAL-MEMO.md) |
+| SFC3 | Spatial click transfer | CONDITIONAL | DERIVED | [Proof](../03-research/phase-554-spatial-flux-contrast/FINAL-MEMO.md) |
+| WCT1 | Integer criterion | PROVED | DERIVED | [Proof](../03-research/phase-553-winding-contrast/FINAL-MEMO.md) |
+| WCT2 | Signed winding | NO-GO | KILLED | [Proof](../03-research/phase-553-winding-contrast/FINAL-MEMO.md) |
+| WCT3 | Neutral graph | CONDITIONAL | DERIVED | [Proof](../03-research/phase-553-winding-contrast/FINAL-MEMO.md) |
+| WCT4 | Neutral decisions | CONDITIONAL | DERIVED | [Proof](../03-research/phase-553-winding-contrast/FINAL-MEMO.md) |
+| RDP1 | Reflectionless compensation | PROVED | DERIVED | [Proof](../03-research/phase-552-reciprocal-delay-pairs/FINAL-MEMO.md) |
+| RDP2 | Decision costs | CONDITIONAL | DERIVED | [Proof](../03-research/phase-552-reciprocal-delay-pairs/FINAL-MEMO.md) |
+| RDP3 | Phase slope alias | NO-GO | KILLED | [Proof](../03-research/phase-552-reciprocal-delay-pairs/FINAL-MEMO.md) |
+| DCL1 | Folded covariance | PROVED | DERIVED | [Proof](../03-research/phase-551-drifted-click-law/FINAL-MEMO.md) |
+| DCL2 | Drifted safety | CONDITIONAL | DERIVED | [Proof](../03-research/phase-551-drifted-click-law/FINAL-MEMO.md) |
+| DCL3 | Common drift availability | CONDITIONAL | DERIVED | [Proof](../03-research/phase-551-drifted-click-law/FINAL-MEMO.md) |
+| BRD1 | Common transfer versus labels | PROVED | DERIVED | [Proof](../03-research/phase-550-balanced-router-drift/FINAL-MEMO.md) |
+| BRD2 | Imbalance tolerance | CONDITIONAL | DERIVED | [Proof](../03-research/phase-550-balanced-router-drift/FINAL-MEMO.md) |
+| BRD3 | Label fidelity alone | NO-GO | KILLED | [Proof](../03-research/phase-550-balanced-router-drift/FINAL-MEMO.md) |
+| SCE1 | Event stability | PROVED | DERIVED | [Proof](../03-research/phase-549-serial-control-errors/FINAL-MEMO.md) |
+| SCE2 | Matched receiver | CONDITIONAL | DERIVED | [Proof](../03-research/phase-549-serial-control-errors/FINAL-MEMO.md) |
+| SCE3 | Marginal centering | NO-GO | KILLED | [Proof](../03-research/phase-549-serial-control-errors/FINAL-MEMO.md) |
+| SLR1 | Positive momentum partition | PROVED | DERIVED | [Proof](../03-research/phase-548-serial-label-routing/FINAL-MEMO.md) |
+| SLR2 | Two narrow routing modules | PROVED | DERIVED | [Proof](../03-research/phase-548-serial-label-routing/FINAL-MEMO.md) |
+| SLR3 | Matched filter and click budget | PROVED | DERIVED | [Proof](../03-research/phase-548-serial-label-routing/FINAL-MEMO.md) |
+| SLR4 | Resource accounting | PROVED | DERIVED | [Proof](../03-research/phase-548-serial-label-routing/FINAL-MEMO.md) |
+| MCR1 | Momentum partition | PROVED | DERIVED | [Proof](../03-research/phase-547-momentum-cell-router/FINAL-MEMO.md) |
+| MCR2 | Coherent label erasure | PROVED | DERIVED | [Proof](../03-research/phase-547-momentum-cell-router/FINAL-MEMO.md) |
+| MCR3 | Single phase correction | PROVED | DERIVED | [Proof](../03-research/phase-547-momentum-cell-router/FINAL-MEMO.md) |
+| MCR4 | Depth and width accounting | PROVED | DERIVED | [Proof](../03-research/phase-547-momentum-cell-router/FINAL-MEMO.md) |
+| MCW1 | Delayed passive inverse | PROVED | DERIVED | [Proof](../03-research/phase-546-matched-click-window/FINAL-MEMO.md) |
+| MCW2 | Early boundary activation | PROVED | DERIVED | [Proof](../03-research/phase-546-matched-click-window/FINAL-MEMO.md) |
+| MCW3 | Four-rail click budget | PROVED | DERIVED | [Proof](../03-research/phase-546-matched-click-window/FINAL-MEMO.md) |
+| TAB1 | Terminal flux POVM | PROVED | DERIVED | [Proof](../03-research/phase-545-terminal-absorption/FINAL-MEMO.md) |
+| TAB2 | Finite-start return bound | PROVED | DERIVED | [Proof](../03-research/phase-545-terminal-absorption/FINAL-MEMO.md) |
+| TAB3 | Scalar-loss timer obstruction | NO-GO | KILLED | [Proof](../03-research/phase-545-terminal-absorption/FINAL-MEMO.md) |
+| FGF1 | Full-line graph representation | PROVED | DERIVED | [Proof](../03-research/phase-544-finite-graph-flight/FINAL-MEMO.md) |
+| FGF2 | Empty graph launch | PROVED | DERIVED | [Proof](../03-research/phase-544-finite-graph-flight/FINAL-MEMO.md) |
+| FGF3 | Finite exit comparison | PROVED | DERIVED | [Proof](../03-research/phase-544-finite-graph-flight/FINAL-MEMO.md) |
+| GDL1 | One-sided momentum approximation | PROVED | DERIVED | [Proof](../03-research/phase-543-graph-delay/FINAL-MEMO.md) |
+| GDL2 | Stationary graph realization | PROVED | DERIVED | [Proof](../03-research/phase-543-graph-delay/FINAL-MEMO.md) |
+| GDL3 | Aggregate stationary error | PROVED | DERIVED | [Proof](../03-research/phase-543-graph-delay/FINAL-MEMO.md) |
+| FCB1 | Finite command schedule | PROVED | DERIVED | [Proof](../03-research/phase-542-flight-command/FINAL-MEMO.md) |
+| FCB2 | Displaced probe tails | PROVED | DERIVED | [Proof](../03-research/phase-542-flight-command/FINAL-MEMO.md) |
+| FCB3 | Ramped path control | PROVED | DERIVED | [Proof](../03-research/phase-542-flight-command/FINAL-MEMO.md) |
+| FCB4 | Wire delay obstruction | NO-GO | KILLED | [Proof](../03-research/phase-542-flight-command/FINAL-MEMO.md) |
+| LGP1 | Localized gauge coupling | PROVED | DERIVED | [Proof](../03-research/phase-541-local-gauge-probe/FINAL-MEMO.md) |
+| LGP2 | Finite dispersive flight | PROVED | DERIVED | [Proof](../03-research/phase-541-local-gauge-probe/FINAL-MEMO.md) |
+| LGP3 | Local probe budget | PROVED | DERIVED | [Proof](../03-research/phase-541-local-gauge-probe/FINAL-MEMO.md) |
+| LGP4 | Probe stress tests | NO-GO | KILLED | [Proof](../03-research/phase-541-local-gauge-probe/FINAL-MEMO.md) |
+| CHG1 | Finite charge profile leakage | PROVED | DERIVED | [Proof](../03-research/phase-540-charge-herald/FINAL-MEMO.md) |
+| CHG2 | Admission and conditional distance | PROVED | DERIVED | [Proof](../03-research/phase-540-charge-herald/FINAL-MEMO.md) |
+| CHG3 | Hidden mode dephasing | NO-GO | KILLED | [Proof](../03-research/phase-540-charge-herald/FINAL-MEMO.md) |
+| DAQ1 | Delayed-assignment safety | PROVED | DERIVED | [Proof](../03-research/phase-539-delayed-assignment/FINAL-MEMO.md) |
+| DAQ2 | Heralded availability | PROVED | DERIVED | [Proof](../03-research/phase-539-delayed-assignment/FINAL-MEMO.md) |
+| DAQ3 | Deletion dominance | PROVED | DERIVED | [Proof](../03-research/phase-539-delayed-assignment/FINAL-MEMO.md) |
+| DAQ4 | Dark-port counterexample | NO-GO | KILLED | [Proof](../03-research/phase-539-delayed-assignment/FINAL-MEMO.md) |
+| UME1 | Erasure comparison | PROVED | DERIVED | [Proof](../03-research/phase-538-unmarked-erasure/FINAL-MEMO.md) |
+| UME2 | Click-only guarantee | PROVED | DERIVED | [Proof](../03-research/phase-538-unmarked-erasure/FINAL-MEMO.md) |
+| UME3 | Selective loss obstruction | NO-GO | KILLED | [Proof](../03-research/phase-538-unmarked-erasure/FINAL-MEMO.md) |
+| WNE1 | Weighted far and randomized side controls | PROVED | DERIVED | [Proof](../03-research/phase-537-weighted-null-evidence/FINAL-MEMO.md) |
+| WNE2 | Four-outcome availability | PROVED | DERIVED | [Proof](../03-research/phase-537-weighted-null-evidence/FINAL-MEMO.md) |
+| RNG1 | Unequal slot antipodal alias | NO-GO | KILLED | [Proof](../03-research/phase-536-randomized-null-guard/FINAL-MEMO.md) |
+| RNG2 | Random null safety | PROVED | DERIVED | [Proof](../03-research/phase-536-randomized-null-guard/FINAL-MEMO.md) |
+| RNG3 | Unequal benchmark availability | PROVED | DERIVED | [Proof](../03-research/phase-536-randomized-null-guard/FINAL-MEMO.md) |
+| CFC1 | Contrast-free false-report bound | PROVED | DERIVED | [Proof](../03-research/phase-535-contrast-free-certificate/FINAL-MEMO.md) |
+| CFC2 | Availability and obstruction | PROVED | DERIVED | [Proof](../03-research/phase-535-contrast-free-certificate/FINAL-MEMO.md) |
+| CFC3 | Aggregate median criterion | PROVED | DERIVED | [Proof](../03-research/phase-535-contrast-free-certificate/FINAL-MEMO.md) |
+| PCM1 | Repriced paired resources | PROVED | DERIVED | [Proof](../03-research/phase-534-paired-circle-median/FINAL-MEMO.md) |
+| PCM2 | Whole paired distribution bounds | PROVED | DERIVED | [Proof](../03-research/phase-534-paired-circle-median/FINAL-MEMO.md) |
+| PCM3 | Circular median finite-shot guarantee | PROVED | DERIVED | [Proof](../03-research/phase-534-paired-circle-median/FINAL-MEMO.md) |
+| CPB1 | Exact finite spectral obstruction | NO-GO | KILLED | [Proof](../03-research/phase-533-causal-phase-bank/FINAL-MEMO.md) |
+| CPB2 | Tapered partition | PROVED | DERIVED | [Proof](../03-research/phase-533-causal-phase-bank/FINAL-MEMO.md) |
+| CPB3 | Compressed causal bank | PROVED | DERIVED | [Proof](../03-research/phase-533-causal-phase-bank/FINAL-MEMO.md) |
+| CPB4 | Coverage with dump errors | PROVED | DERIVED | [Proof](../03-research/phase-533-causal-phase-bank/FINAL-MEMO.md) |
+| CPB5 | Elementary phase depth | PROVED | DERIVED | [Proof](../03-research/phase-533-causal-phase-bank/FINAL-MEMO.md) |
+| MPR1 | Unknown common matrix cancellation | PROVED | DERIVED | [Proof](../03-research/phase-532-multipass-reference/FINAL-MEMO.md) |
+| MPR2 | Priced pilot-free coverage | PROVED | DERIVED | [Proof](../03-research/phase-532-multipass-reference/FINAL-MEMO.md) |
+| MPR3 | Conditional sign safeguard | PROVED | DERIVED | [Proof](../03-research/phase-532-multipass-reference/FINAL-MEMO.md) |
+| MPR4 | Multipass obstructions | NO-GO | KILLED | [Proof](../03-research/phase-532-multipass-reference/FINAL-MEMO.md) |
+| PCC1 | Paired harmonic contrast | PROVED | DERIVED | [Proof](../03-research/phase-531-paired-clock-calibration/FINAL-MEMO.md) |
+| PCC2 | Finite calibrated phase coverage | PROVED | DERIVED | [Proof](../03-research/phase-531-paired-clock-calibration/FINAL-MEMO.md) |
+| PCC3 | Unrestricted differential source shift | NO-GO | KILLED | [Proof](../03-research/phase-531-paired-clock-calibration/FINAL-MEMO.md) |
+| MAR1 | Exact marginal blindness and offset count | PROVED | DERIVED | [Proof](../03-research/phase-530-masked-arrival/FINAL-MEMO.md) |
+| MAR2 | Passive modular sorter | PROVED | DERIVED | [Proof](../03-research/phase-530-masked-arrival/FINAL-MEMO.md) |
+| MAR3 | Finite hidden phase separation | PROVED | DERIVED | [Proof](../03-research/phase-530-masked-arrival/FINAL-MEMO.md) |
+| MAR4 | Stable identification for fixed clock | PROVED | DERIVED | [Proof](../03-research/phase-530-masked-arrival/FINAL-MEMO.md) |
+| ACC1 | Affine port ceiling | PROVED | DERIVED | [Proof](../03-research/phase-529-affine-clock-code/FINAL-MEMO.md) |
+| ACC2 | Folded arrival phase law | PROVED | DERIVED | [Proof](../03-research/phase-529-affine-clock-code/FINAL-MEMO.md) |
+| ACC3 | Finite clock and bit threshold | PROVED | DERIVED | [Proof](../03-research/phase-529-affine-clock-code/FINAL-MEMO.md) |
+| OBB1 | Port-only spectral gap estimate | PROVED | DERIVED | [Proof](../03-research/phase-528-one-bit-beat/FINAL-MEMO.md) |
+| OBB2 | One-bit pair decoder | PROVED | DERIVED | [Proof](../03-research/phase-528-one-bit-beat/FINAL-MEMO.md) |
+| OBB3 | Slow-control separation | PROVED | DERIVED | [Proof](../03-research/phase-528-one-bit-beat/FINAL-MEMO.md) |
+| OBB4 | Finite-counter separation | PROVED | DERIVED | [Proof](../03-research/phase-528-one-bit-beat/FINAL-MEMO.md) |
+| TSC1 | Weighted translation inequality for moving mixers | PROVED | DERIVED | [Proof](../03-research/phase-527-timestamp-slew/FINAL-MEMO.md) |
+| TSC2 | Time-tagged speed floor | PROVED | DERIVED | [Proof](../03-research/phase-527-timestamp-slew/FINAL-MEMO.md) |
+| TSF1 | Port-only slow mixer ceiling | PROVED | DERIVED | [Proof](../03-research/phase-526-trigger-slew-frontier/FINAL-MEMO.md) |
+| TSF2 | Finite latency and line tolerance | PROVED | DERIVED | [Proof](../03-research/phase-526-trigger-slew-frontier/FINAL-MEMO.md) |
+| TPRD1 | Triggered causal POVM | PROVED | DERIVED | [Proof](../03-research/phase-525-triggered-port-readout/FINAL-MEMO.md) |
+| TPRD2 | Shifted routing overlap | PROVED | DERIVED | [Proof](../03-research/phase-525-triggered-port-readout/FINAL-MEMO.md) |
+| TPRD3 | Digital triggered gap | PROVED | DERIVED | [Proof](../03-research/phase-525-triggered-port-readout/FINAL-MEMO.md) |
+| WEX1 | Finite-rank exchange form per fibre | PROVED | DERIVED | [Proof](../03-research/phase-524-windowed-exchange/FINAL-MEMO.md) |
+| WEX2 | Trajectory bound and finite slew | PROVED | DERIVED | [Proof](../03-research/phase-524-windowed-exchange/FINAL-MEMO.md) |
+| WEX3 | Windowed exchange gap | PROVED | DERIVED | [Proof](../03-research/phase-524-windowed-exchange/FINAL-MEMO.md) |
+| CEC1 | Passive coded timing ceiling | PROVED | DERIVED | [Proof](../03-research/phase-523-coded-energy-comb/FINAL-MEMO.md) |
+| CEC2 | Coherent transfer gap on the comb | PROVED | DERIVED | [Proof](../03-research/phase-523-coded-energy-comb/FINAL-MEMO.md) |
+| TMT1 | The arc deficit is a phase alignment cost. | PROVED | DERIVED | [Proof](../03-research/phase-522-timing-moment-test/FINAL-MEMO.md) |
+| TMT2 | Translation correlations are independent of the passive filter. | PROVED | DERIVED | [Proof](../03-research/phase-522-timing-moment-test/FINAL-MEMO.md) |
+| TMT3 | Three cells violate a necessary moment condition for saturation. | PROVED | DERIVED | [Proof](../03-research/phase-522-timing-moment-test/FINAL-MEMO.md) |
+| TMT4 | Passive timing has a uniform positive deficit. | PROVED | DERIVED | [Proof](../03-research/phase-522-timing-moment-test/FINAL-MEMO.md) |
+| PTF1 | Port-resolved timing admits an affinity test. | PROVED | DERIVED | [Proof](../03-research/phase-521-passive-timing-bound/FINAL-MEMO.md) |
+| PTF2 | Finite dispersion gives a uniform quantitative deficit. | PROVED | DERIVED | [Proof](../03-research/phase-521-passive-timing-bound/FINAL-MEMO.md) |
+| PTF3 | Delay cascades obey a necessary spread bound. | PROVED | DERIVED | [Proof](../03-research/phase-521-passive-timing-bound/FINAL-MEMO.md) |
+| PTF4 | Every fixed measurable finite-port filter falls strictly short. | PROVED | DERIVED | [Proof](../03-research/phase-521-passive-timing-bound/FINAL-MEMO.md) |
+| RTD1 | Timing profile affinity bounds the invariant deficit. | PROVED | DERIVED | [Proof](../03-research/phase-520-relative-time-deficit/FINAL-MEMO.md) |
+| RTD2 | Original partial cells force a strict gap. | PROVED | DERIVED | [Proof](../03-research/phase-520-relative-time-deficit/FINAL-MEMO.md) |
+| RTD3 | A chirp degrades bare relative timing without changing the invariant optimum. | PROVED | DERIVED | [Proof](../03-research/phase-520-relative-time-deficit/FINAL-MEMO.md) |
+| RATX1 | Relative timing reproduces the EFC3 law. | PROVED | DERIVED | [Proof](../03-research/phase-519-relative-arrival/FINAL-MEMO.md) |
+| RATX2 | A finite timer retains a certified advantage over energy counting. | PROVED | DERIVED | [Proof](../03-research/phase-519-relative-arrival/FINAL-MEMO.md) |
+| RATX3 | Finite conditional shifts admit a positive energy extension. | PROVED | DERIVED | [Proof](../03-research/phase-519-relative-arrival/FINAL-MEMO.md) |
+| RATX4 | A finite-range linear chiral model yields a label readout. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-519-relative-arrival/FINAL-MEMO.md) |
+| EFC1 | Elastic energy-resolved pair records have a two-harmonic ceiling. | PROVED | DERIVED | [Proof](../03-research/phase-518-energy-fibre-control/FINAL-MEMO.md) |
+| EFC2 | An exact invariant phase-arc optimum follows by fibre covariance. | PROVED | DERIVED | [Proof](../03-research/phase-518-energy-fibre-control/FINAL-MEMO.md) |
+| EFC3 | Adjacent energy transfer yields a certified single-pair separation. | PROVED | DERIVED | [Proof](../03-research/phase-518-energy-fibre-control/FINAL-MEMO.md) |
+| EFC4 | The separation survives specified erasure and launch bounds. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-518-energy-fibre-control/FINAL-MEMO.md) |
+| SCC1 | The PPS4 output restriction creates a risk floor. | PROVED | DERIVED | [Proof](../03-research/phase-517-coherent-control/FINAL-MEMO.md) |
+| SCC2 | Randomized signal modes give a uniform continuum risk bound. | PROVED | DERIVED | [Proof](../03-research/phase-517-coherent-control/FINAL-MEMO.md) |
+| SCC3 | A paid 64-mode comparator beats the fixed PPS4 estimator. | PROVED | DERIVED | [Proof](../03-research/phase-517-coherent-control/FINAL-MEMO.md) |
+| SCC4 | An independent fixed reference induces a signal POVM. | PROVED | DERIVED | [Proof](../03-research/phase-517-coherent-control/FINAL-MEMO.md) |
+| PPS1 | Orthogonal Pauli partners set the marginal floor. | PROVED | DERIVED | [Proof](../03-research/phase-516-paid-pauli-separation/FINAL-MEMO.md) |
+| PPS2 | The structured loss box is passive and all electrons are counted. | PROVED | DERIVED | [Proof](../03-research/phase-516-paid-pauli-separation/FINAL-MEMO.md) |
+| PPS3 | Pilot cross counts calibrate gain and delay jointly. | PROVED | DERIVED | [Proof](../03-research/phase-516-paid-pauli-separation/FINAL-MEMO.md) |
+| PPS4 | Paid RMS is below 65 percent of the marginal floor. | PROVED | DERIVED | [Proof](../03-research/phase-516-paid-pauli-separation/FINAL-MEMO.md) |
+| ILX1 | Direct terms can be estimated separately under passive loss. | PROVED | DERIVED | [Proof](../03-research/phase-515-internal-loss/FINAL-MEMO.md) |
+| ILX2 | Anchor averaging transfers the second quadrature. | PROVED | DERIVED | [Proof](../03-research/phase-515-internal-loss/FINAL-MEMO.md) |
+| ILX3 | Balanced calibration retains the optimal exponent. | PROVED | DERIVED | [Proof](../03-research/phase-515-internal-loss/FINAL-MEMO.md) |
+| ILX4 | Passive local sensitivity has an exact maximum. | PROVED | DERIVED | [Proof](../03-research/phase-515-internal-loss/FINAL-MEMO.md) |
+| ILX5 | A calibrated lossy example has RMS below .305542. | PROVED | DERIVED | [Proof](../03-research/phase-515-internal-loss/FINAL-MEMO.md) |
+| UTR1 | Single inputs recover detector losses and a triangle. | PROVED | DERIVED | [Proof](../03-research/phase-514-dispersive-three-port/FINAL-MEMO.md) |
+| UTR2 | Dual weights and a trusted ramp recover the complex kernel. | PROVED | DERIVED | [Proof](../03-research/phase-514-dispersive-three-port/FINAL-MEMO.md) |
+| UTR3 | Real pilots permit exact conjugation ambiguity. | NO-GO | DERIVED | [Proof](../03-research/phase-514-dispersive-three-port/FINAL-MEMO.md) |
+| UTR4 | Paid calibration preserves cube-root total order. | PROVED | DERIVED | [Proof](../03-research/phase-514-dispersive-three-port/FINAL-MEMO.md) |
+| RCR1 | Two positive kernels suffice for stable calibration. | PROVED | DERIVED | [Proof](../03-research/phase-513-reference-calibration-rate/FINAL-MEMO.md) |
+| RCR2 | Unknown phase calibration has sharp cube-root pilot cost. | PROVED | DERIVED | [Proof](../03-research/phase-513-reference-calibration-rate/FINAL-MEMO.md) |
+| RCR3 | A dark rectangle defeats unlimited pilots. | NO-GO | DERIVED | [Proof](../03-research/phase-513-reference-calibration-rate/FINAL-MEMO.md) |
+| RCR4 | Scalar delay calibration fits 100000 electrons under ideal actuation. | PROVED | DERIVED | [Proof](../03-research/phase-513-reference-calibration-rate/FINAL-MEMO.md) |
+| TPRX1 | A three-port Fourier weight reads the complex input kernel. | PROVED | DERIVED | [Proof](../03-research/phase-512-three-port-reference/FINAL-MEMO.md) |
+| TPRX2 | Finite linear estimator gives RMS below .198 in the M=1 example. | PROVED | DERIVED | [Proof](../03-research/phase-512-three-port-reference/FINAL-MEMO.md) |
+| TPRX3 | Robust block estimation attains the cube-root rate. | PROVED | DERIVED | [Proof](../03-research/phase-512-three-port-reference/FINAL-MEMO.md) |
+| TPRX4 | A pure packet cube forces the matching quantum lower order. | PROVED | DERIVED | [Proof](../03-research/phase-512-three-port-reference/FINAL-MEMO.md) |
+| EGRS1 | Finite delay rows estimate the effective kernel. | PROVED | DERIVED | [Proof](../03-research/phase-511-exchange-gap-regression/FINAL-MEMO.md) |
+| EGRS2 | Signed gaps permit uniform inverse regression. | PROVED | DERIVED | [Proof](../03-research/phase-511-exchange-gap-regression/FINAL-MEMO.md) |
+| EGRS3 | Paid fourth-root Hilbert-Schmidt upper rate. | PROVED | DERIVED | [Proof](../03-research/phase-511-exchange-gap-regression/FINAL-MEMO.md) |
+| EGRS4 | Weak coherence forces matching lower rate. | PROVED | DERIVED | [Proof](../03-research/phase-511-exchange-gap-regression/FINAL-MEMO.md) |
+| XCD1 | Exchange provides an exact purity gap diagnostic. | PROVED | DERIVED | [Proof](../03-research/phase-510-exchange-clock-diagnostic/FINAL-MEMO.md) |
+| XCD2 | Positive characteristic response permits stable phase recovery. | PROVED | DERIVED | [Proof](../03-research/phase-510-exchange-clock-diagnostic/FINAL-MEMO.md) |
+| XCD3 | Broad timing noise defeats joint inversion on separated bands. | NO-GO | DERIVED | [Proof](../03-research/phase-510-exchange-clock-diagnostic/FINAL-MEMO.md) |
+| XCD4 | Purity alone admits a paid uniform estimate. | PROVED | DERIVED | [Proof](../03-research/phase-510-exchange-clock-diagnostic/FINAL-MEMO.md) |
+| TSM1 | Translation trace modulus is sharp. | PROVED | DERIVED | [Proof](../03-research/phase-509-clock-smearing/FINAL-MEMO.md) |
+| TSM2 | Symmetric RMS jitter has sharp squared sine modulus. | PROVED | DERIVED | [Proof](../03-research/phase-509-clock-smearing/FINAL-MEMO.md) |
+| TSM3 | Instrumental timing noise can exactly mimic source mixing. | NO-GO | DERIVED | [Proof](../03-research/phase-509-clock-smearing/FINAL-MEMO.md) |
+| TSM4 | Trace completion separates clock cost from leakage. | PROVED | DERIVED | [Proof](../03-research/phase-509-clock-smearing/FINAL-MEMO.md) |
+| TSM5 | Paid clock example fits the attempt cap. | PROVED | DERIVED | [Proof](../03-research/phase-509-clock-smearing/FINAL-MEMO.md) |
+| TSM6 | Lipschitz derivative gives quadratic phase residual. | PROVED | DERIVED | [Proof](../03-research/phase-509-clock-smearing/FINAL-MEMO.md) |
+| GTP1 | In-gate reference fractions estimate fixed lag efficiencies. | PROVED | DERIVED | [Proof](../03-research/phase-508-digital-gated-ports/FINAL-MEMO.md) |
+| GTP2 | Cell-averaged reconstruction has quadratic clock error. | PROVED | DERIVED | [Proof](../03-research/phase-508-digital-gated-ports/FINAL-MEMO.md) |
+| GTP3 | Digital gated ports retain cubic sufficient attempts. | PROVED | DERIVED | [Proof](../03-research/phase-508-digital-gated-ports/FINAL-MEMO.md) |
+| GTP4 | Combined gated mean risk below .388466 in the specified example. | PROVED | DERIVED | [Proof](../03-research/phase-508-digital-gated-ports/FINAL-MEMO.md) |
+| DPC1 | Port scores estimate lag response bin means. | PROVED | DERIVED | [Proof](../03-research/phase-507-dual-port-calibration/FINAL-MEMO.md) |
+| DPC2 | Integrated paired estimator has explicit trace risk. | PROVED | DERIVED | [Proof](../03-research/phase-507-dual-port-calibration/FINAL-MEMO.md) |
+| DPC3 | Lipschitz lag and bounded variation endpoint models retain cubic sufficiency. | PROVED | DERIVED | [Proof](../03-research/phase-507-dual-port-calibration/FINAL-MEMO.md) |
+| DPC4 | The four-cell example fits 100000 total attempts. | PROVED | DERIVED | [Proof](../03-research/phase-507-dual-port-calibration/FINAL-MEMO.md) |
+| COV1 | Sharp coverage modulus bounds calibration ambiguity. | PROVED | DERIVED | [Proof](../03-research/phase-506-calibration-coverage/FINAL-MEMO.md) |
+| COV2 | A fixed band probe admits uniform collective correction. | PROVED | DERIVED | [Proof](../03-research/phase-506-calibration-coverage/FINAL-MEMO.md) |
+| COV3 | Linear aperture cost for blind independent probes. | PROVED | DERIVED | [Proof](../03-research/phase-506-calibration-coverage/FINAL-MEMO.md) |
+| EPG1 | Energy calibrates scalar response near zero delay. | PROVED | DERIVED | [Proof](../03-research/phase-505-endpoint-gauge/FINAL-MEMO.md) |
+| EPG2 | Endpoint ambiguity obeys a sharp purification bound. | PROVED | DERIVED | [Proof](../03-research/phase-505-endpoint-gauge/FINAL-MEMO.md) |
+| EPG3 | Positive-band partners realize the diameter supremum. | PROVED | DERIVED | [Proof](../03-research/phase-505-endpoint-gauge/FINAL-MEMO.md) |
+| EPG4 | Uniform recovery below half the diameter fails. | NO-GO | DERIVED | [Proof](../03-research/phase-505-endpoint-gauge/FINAL-MEMO.md) |
+| EPG5 | Finite aperture and slew can exclude orthogonal ambiguity. | PROVED | DERIVED | [Proof](../03-research/phase-505-endpoint-gauge/FINAL-MEMO.md) |
+| BPS1 | Rank regression controls weighted phase risk. | PROVED | DERIVED | [Proof](../03-research/phase-504-blind-phase-sampling/FINAL-MEMO.md) |
+| BPS2 | Cardinal sampling controls all lag errors jointly. | PROVED | DERIVED | [Proof](../03-research/phase-504-blind-phase-sampling/FINAL-MEMO.md) |
+| BPS3 | Smoothness alone fails for uniform recovery. | NO-GO | KILLED | [Proof](../03-research/phase-504-blind-phase-sampling/FINAL-MEMO.md) |
+| DLY1 | Cardinal-span population threshold follows from line factors. | PROVED | DERIVED | [Proof](../03-research/phase-503-delay-complexity/FINAL-MEMO.md) |
+| DLY2 | Orthogonal concentrated states defeat short menus even with energy data. | PROVED | DERIVED | [Proof](../03-research/phase-503-delay-complexity/FINAL-MEMO.md) |
+| DLY3 | Random shifted grid gives stable finite-copy trace risk. | PROVED | DERIVED | [Proof](../03-research/phase-503-delay-complexity/FINAL-MEMO.md) |
+| DLY4 | Fixed lag count scales linearly under concentration. | PROVED | DERIVED | [Proof](../03-research/phase-503-delay-complexity/FINAL-MEMO.md) |
+| CC1 | Carrier mixing cancels both marginal changes exactly. | PROVED | DERIVED | [Proof](../03-research/phase-502-carrier-cancellation/FINAL-MEMO.md) |
+| CC2 | Two settings read the disk under paid timing noise. | PROVED | DERIVED | [Proof](../03-research/phase-502-carrier-cancellation/FINAL-MEMO.md) |
+| CC3 | Universal finite-lag tomography fails on compact-band mixed states. | NO-GO | KILLED | [Proof](../03-research/phase-502-carrier-cancellation/FINAL-MEMO.md) |
+| CC4 | Accumulating ideal calibrated delays give population injectivity. | PROVED | DERIVED | [Proof](../03-research/phase-502-carrier-cancellation/FINAL-MEMO.md) |
+| CPD1 | Opposite coherences give an ideal Pauli disk. | PROVED | DERIVED | [Proof](../03-research/phase-501-continuous-pauli-disk/FINAL-MEMO.md) |
+| CPD2 | Time-resolved port measurements separate the cancelling fringes. | PROVED | DERIVED | [Proof](../03-research/phase-501-continuous-pauli-disk/FINAL-MEMO.md) |
+| CPD3 | Uniform finite risk includes timing and efficiency estimation. | PROVED | DERIVED | [Proof](../03-research/phase-501-continuous-pauli-disk/FINAL-MEMO.md) |
+| CPD4 | Positive compact band retains a finite-budget minimax separation. | PROVED | DERIVED | [Proof](../03-research/phase-501-continuous-pauli-disk/FINAL-MEMO.md) |
+| TRM1 | Rare translations perturb interior phase scores by a bounded amount. | PROVED | DERIVED | [Proof](../03-research/phase-500-trimmed-registration/FINAL-MEMO.md) |
+| TRM2 | Two rank envelopes control timing origins. | PROVED | DERIVED | [Proof](../03-research/phase-500-trimmed-registration/FINAL-MEMO.md) |
+| TRM3 | Third detection registration survives PTR3. | PROVED | DERIVED | [Proof](../03-research/phase-500-trimmed-registration/FINAL-MEMO.md) |
+| PTR1 | Port-dependent timing kernels average after flip cycling. | PROVED | DERIVED | [Proof](../03-research/phase-499-port-timing/FINAL-MEMO.md) |
+| PTR2 | Six ticks suffice for phase readout. | PROVED | DERIVED | [Proof](../03-research/phase-499-port-timing/FINAL-MEMO.md) |
+| PTR3 | A 300-tick RMS cap fails for minimum registration. | NO-GO | KILLED | [Proof](../03-research/phase-499-port-timing/FINAL-MEMO.md) |
+| EGR1 | Edge conditioning permits reuse with a survival rescaling. | PROVED | DERIVED | [Proof](../03-research/phase-498-edge-registration/FINAL-MEMO.md) |
+| EGR2 | Relative plateau bounds control conditional phase risk. | PROVED | DERIVED | [Proof](../03-research/phase-498-edge-registration/FINAL-MEMO.md) |
+| EGR3 | Clock registration fits within 100000 attempts. | PROVED | DERIVED | [Proof](../03-research/phase-498-edge-registration/FINAL-MEMO.md) |
+| REG1 | Residual registration perturbs histogram risk by a variation bound. | PROVED | DERIVED | [Proof](../03-research/phase-497-registration-gauge/FINAL-MEMO.md) |
+| REG2 | Phase input lag yields an exact ambiguity and rate. | PROVED | DERIVED | [Proof](../03-research/phase-497-registration-gauge/FINAL-MEMO.md) |
+| REG3 | Whole-clock shifts can be estimated from port sums. | PROVED | DERIVED | [Proof](../03-research/phase-497-registration-gauge/FINAL-MEMO.md) |
+| PTB1 | Shared phase factors identify the parameter pointwise. | PROVED | DERIVED | [Proof](../03-research/phase-496-paired-time-bins/FINAL-MEMO.md) |
+| PTB2 | Binned cross products have explicit bias and variance bounds. | PROVED | DERIVED | [Proof](../03-research/phase-496-paired-time-bins/FINAL-MEMO.md) |
+| PTB3 | Root-N order is restored for controlled shared drift. | PROVED | DERIVED | [Proof](../03-research/phase-496-paired-time-bins/FINAL-MEMO.md) |
+| PTB4 | Unrestricted smooth profiles defeat uniform recovery on separate time draws. | NO-GO | KILLED | [Proof](../03-research/phase-496-paired-time-bins/FINAL-MEMO.md) |
+| CDR1 | A phase jump is identifiable by normalized limits. | PROVED | DERIVED | [Proof](../03-research/phase-495-continuous-drift-rate/FINAL-MEMO.md) |
+| CDR2 | One-sided strips give a finite-sample confidence bound. | PROVED | DERIVED | [Proof](../03-research/phase-495-continuous-drift-rate/FINAL-MEMO.md) |
+| CDR3 | Continuity alone prevents uniform finite-shot precision. | NO-GO | KILLED | [Proof](../03-research/phase-495-continuous-drift-rate/FINAL-MEMO.md) |
+| CDR4 | The modulus-dependent minimax order matches. | PROVED | DERIVED | [Proof](../03-research/phase-495-continuous-drift-rate/FINAL-MEMO.md) |
+| AGP1 | Affine population identification from signed measures. | PROVED | DERIVED | [Proof](../03-research/phase-494-affine-gate-phase/FINAL-MEMO.md) |
+| AGP2 | Separate angular and slope confidence from symmetric windows. | PROVED | DERIVED | [Proof](../03-research/phase-494-affine-gate-phase/FINAL-MEMO.md) |
+| AGP3 | Real-mixture test with unknown slope. | PROVED | DERIVED | [Proof](../03-research/phase-494-affine-gate-phase/FINAL-MEMO.md) |
+| AGP4 | Smooth drift without a cap can mimic phase across gaps. | NO-GO | KILLED | [Proof](../03-research/phase-494-affine-gate-phase/FINAL-MEMO.md) |
+| SDR1 | A single delay identifies phase through gated contrasts. | PROVED | DERIVED | [Proof](../03-research/phase-493-single-delay-phase/FINAL-MEMO.md) |
+| SDR2 | Bounded count variance yields a .16 radius. | PROVED | DERIVED | [Proof](../03-research/phase-493-single-delay-phase/FINAL-MEMO.md) |
+| SDR3 | The same counts exclude real mixtures under the stated null. | PROVED | DERIVED | [Proof](../03-research/phase-493-single-delay-phase/FINAL-MEMO.md) |
+| SDR4 | Independent crossing-gate drift defeats identification. | NO-GO | KILLED | [Proof](../03-research/phase-493-single-delay-phase/FINAL-MEMO.md) |
+| CPR1 | Conjugate cycling identifies the inter-lobe phase. | PROVED | DERIVED | [Proof](../03-research/phase-492-conjugate-phase-readout/FINAL-MEMO.md) |
+| CPR2 | Circular confidence radius has optimal sample order. | PROVED | DERIVED | [Proof](../03-research/phase-492-conjugate-phase-readout/FINAL-MEMO.md) |
+| CPR3 | One-sided thermal cost and phase fit the stated trial budget. | PROVED | DERIVED | [Proof](../03-research/phase-492-conjugate-phase-readout/FINAL-MEMO.md) |
+| CPR4 | An unrestricted differential offset defeats the two-delay identification. | NO-GO | KILLED | [Proof](../03-research/phase-492-conjugate-phase-readout/FINAL-MEMO.md) |
+| STW1 | A complex 96-stage synthesis supplies tags. | PROVED | DERIVED | [Proof](../03-research/phase-491-shared-tag-witness/FINAL-MEMO.md) |
+| STW2 | A fixed delay detects complex coherence despite lobe sign ambiguity. | PROVED | DERIVED | [Proof](../03-research/phase-491-shared-tag-witness/FINAL-MEMO.md) |
+| STW3 | Joint witness and calibration fit the attempt budget. | PROVED | DERIVED | [Proof](../03-research/phase-491-shared-tag-witness/FINAL-MEMO.md) |
+| RDW1 | Two-stage coherence has fixed sign on the ordered continuum. | PROVED | DERIVED | [Proof](../03-research/phase-490-random-delay-witness/FINAL-MEMO.md) |
+| RDW2 | Random delay converts ordered coherence to a count contrast. | PROVED | DERIVED | [Proof](../03-research/phase-490-random-delay-witness/FINAL-MEMO.md) |
+| RDW3 | Finite-resolution testing costs 6000 trials under stated assumptions. | PROVED | DERIVED | [Proof](../03-research/phase-490-random-delay-witness/FINAL-MEMO.md) |
+| RDW4 | Unknown preparation phase defeats attribution. | NO-GO | KILLED | [Proof](../03-research/phase-490-random-delay-witness/FINAL-MEMO.md) |
+| PHS1 | Terminal robustness forces nontrivial phase speed. | PROVED | DERIVED | [Proof](../03-research/phase-489-phase-shielding/FINAL-MEMO.md) |
+| PHS2 | Finite bounded terminal uncertainty preserves the release supremum. | PROVED | DERIVED | [Proof](../03-research/phase-489-phase-shielding/FINAL-MEMO.md) |
+| PHS3 | Explicit complex synthesis passes the two-port test. | PROVED | DERIVED | [Proof](../03-research/phase-489-phase-shielding/FINAL-MEMO.md) |
+| PHS4 | Two real preparations simulate complex calibration counts. | PROVED | DERIVED | [Proof](../03-research/phase-489-phase-shielding/FINAL-MEMO.md) |
+| SDM1 | Static projection attains the common-gain supremum. | PROVED | DERIVED | [Proof](../03-research/phase-488-static-drive-mixing/FINAL-MEMO.md) |
+| SDM2 | The 80-stage design fails for downstream errors of .0004. | NO-GO | KILLED | [Proof](../03-research/phase-488-static-drive-mixing/FINAL-MEMO.md) |
+| SDM3 | The final two equal high-rate ports obstruct any fixed real pure preparation. | NO-GO | KILLED | [Proof](../03-research/phase-488-static-drive-mixing/FINAL-MEMO.md) |
+| PDP1 | Averaging produces a common gain and variance penalty. | PROVED | DERIVED | [Proof](../03-research/phase-487-permuted-drives/FINAL-MEMO.md) |
+| PDP2 | A finite random grid controls interval probabilities. | PROVED | DERIVED | [Proof](../03-research/phase-487-permuted-drives/FINAL-MEMO.md) |
+| PDP3 | The scan tolerates unknown line errors under ideal routing. | PROVED | DERIVED | [Proof](../03-research/phase-487-permuted-drives/FINAL-MEMO.md) |
+| CGF1 | Common dilation imposes a release bound. | PROVED | DERIVED | [Proof](../03-research/phase-486-common-gain-frontier/FINAL-MEMO.md) |
+| CGF2 | Finite cascades approach the sharp supremum. | PROVED | DERIVED | [Proof](../03-research/phase-486-common-gain-frontier/FINAL-MEMO.md) |
+| CGF3 | The supply contract has a strict common gain threshold. | PROVED | DERIVED | [Proof](../03-research/phase-486-common-gain-frontier/FINAL-MEMO.md) |
+| CGF4 | A fixed 80-stage preparation covers .014 drift. | PROVED | DERIVED | [Proof](../03-research/phase-486-common-gain-frontier/FINAL-MEMO.md) |
+| CRT1 | Projection gives an explicit correction law. | PROVED | DERIVED | [Proof](../03-research/phase-485-cascade-retuning/FINAL-MEMO.md) |
+| CRT2 | Balanced mismatch and preparation errors have a uniform amplitude bound. | PROVED | DERIVED | [Proof](../03-research/phase-485-cascade-retuning/FINAL-MEMO.md) |
+| CRT3 | Amplitude control preserves the conditional trial budget. | PROVED | DERIVED | [Proof](../03-research/phase-485-cascade-retuning/FINAL-MEMO.md) |
+| CRT4 | Common drift breaks unchanged release. | NO-GO | KILLED | [Proof](../03-research/phase-485-cascade-retuning/FINAL-MEMO.md) |
+| CAB1 | Unequal ordered stages require action above 24. | PROVED | DERIVED | [Proof](../03-research/phase-484-cascade-action/FINAL-MEMO.md) |
+| CAB2 | A 44-stage polynomial certificate meets CTS constraints. | PROVED | DERIVED | [Proof](../03-research/phase-484-cascade-action/FINAL-MEMO.md) |
+| PTC1 | Emission space and obstruction to exact finite synthesis. | PROVED | DERIVED | [Proof](../03-research/phase-483-passive-tag-cascade/FINAL-MEMO.md) |
+| PTC2 | Continuum density approximation with release approaching one. | PROVED | DERIVED | [Proof](../03-research/phase-483-passive-tag-cascade/FINAL-MEMO.md) |
+| PTC3 | Explicit passive cascade supplies sufficient tags. | PROVED | DERIVED | [Proof](../03-research/phase-483-passive-tag-cascade/FINAL-MEMO.md) |
+| CTS1 | Scalar causal gain inverts the survival law. | PROVED | DERIVED | [Proof](../03-research/phase-482-causal-tag-supply/FINAL-MEMO.md) |
+| CTS2 | Fixed gain delay permits explicit bias and action limits. | PROVED | DERIVED | [Proof](../03-research/phase-482-causal-tag-supply/FINAL-MEMO.md) |
+| CTS3 | Biased direct tags suffice for the translated family. | PROVED | DERIVED | [Proof](../03-research/phase-482-causal-tag-supply/FINAL-MEMO.md) |
+| LBC1 | Lossy balanced signs reduce to a binomial comparison. | PROVED | DERIVED | [Proof](../03-research/phase-481-lossy-balanced/FINAL-MEMO.md) |
+| LBC2 | Conditional combined risk below .099156. | PROVED | DERIVED | [Proof](../03-research/phase-481-lossy-balanced/FINAL-MEMO.md) |
+| LBC3 | Weak writer emission cannot provide enough direct samples. | NO-GO | KILLED | [Proof](../03-research/phase-481-lossy-balanced/FINAL-MEMO.md) |
+| BCD1 | Simultaneous safety with corrupted tags. | PROVED | DERIVED | [Proof](../03-research/phase-480-bounded-clock-drift/FINAL-MEMO.md) |
+| BCD2 | Predictable monitor shifts permit thermal estimation. | PROVED | DERIVED | [Proof](../03-research/phase-480-bounded-clock-drift/FINAL-MEMO.md) |
+| BCD3 | Availability and timing with bounded displacements. | PROVED | DERIVED | [Proof](../03-research/phase-480-bounded-clock-drift/FINAL-MEMO.md) |
+| BCD4 | Systematic shifts obscure absolute reference timing. | NO-GO | KILLED | [Proof](../03-research/phase-480-bounded-clock-drift/FINAL-MEMO.md) |
+| SAL1 | Simultaneous safety over continuously selected starts. | PROVED | DERIVED | [Proof](../03-research/phase-479-continuous-alignment/FINAL-MEMO.md) |
+| SAL2 | Thermal cost after alignment has bounded false-output risk. | PROVED | DERIVED | [Proof](../03-research/phase-479-continuous-alignment/FINAL-MEMO.md) |
+| SAL3 | A translated family permits simultaneous timing and thermal accuracy. | PROVED | DERIVED | [Proof](../03-research/phase-479-continuous-alignment/FINAL-MEMO.md) |
+| CSC1 | Paid scans control unsafe acceptance and nominal abstention. | PROVED | DERIVED | [Proof](../03-research/phase-478-core-scan/FINAL-MEMO.md) |
+| CSC2 | Selective thermal estimates fit 100000 ideal trials. | PROVED | DERIVED | [Proof](../03-research/phase-478-core-scan/FINAL-MEMO.md) |
+| CSC3 | Fixed scans lack uniform availability. | NO-GO | KILLED | [Proof](../03-research/phase-478-core-scan/FINAL-MEMO.md) |
+| ICT1 | Direct testing requires order at least ε^(-5/2). | PROVED | DERIVED | [Proof](../03-research/phase-477-intensity-certification/FINAL-MEMO.md) |
+| ICT2 | Weighted bin testing matches the lower order. | PROVED | DERIVED | [Proof](../03-research/phase-477-intensity-certification/FINAL-MEMO.md) |
+| ICT3 | Supplementary device access fails the certification budget. | NO-GO | KILLED | [Proof](../03-research/phase-477-intensity-certification/FINAL-MEMO.md) |
+| NIC1 | Minimum notch cost protects core signs. | PROVED | DERIVED | [Proof](../03-research/phase-476-noisy-intensity-core/FINAL-MEMO.md) |
+| NIC2 | Two local harmonics suffice under the intensity promise. | PROVED | DERIVED | [Proof](../03-research/phase-476-noisy-intensity-core/FINAL-MEMO.md) |
+| NIC3 | Intensity proximity alone fails to preserve core signs. | NO-GO | KILLED | [Proof](../03-research/phase-476-noisy-intensity-core/FINAL-MEMO.md) |
+| IAC1 | Exact intensity radius is twice the maximum cut. | PROVED | DERIVED | [Proof](../03-research/phase-475-intensity-cut/FINAL-MEMO.md) |
+| IAC2 | Intensity fails uniform .04 accuracy at θ=5. | NO-GO | KILLED | [Proof](../03-research/phase-475-intensity-cut/FINAL-MEMO.md) |
+| IAC3 | Two dominant lobes permit failure below .05468. | PROVED | DERIVED | [Proof](../03-research/phase-475-intensity-cut/FINAL-MEMO.md) |
+| TSO1 | Small slew permits a data-free estimate. | PROVED | DERIVED | [Proof](../03-research/phase-474-thermal-slew-order/FINAL-MEMO.md) |
+| TSO2 | Paired microcells hide thermal cost at linear slew. | PROVED | DERIVED | [Proof](../03-research/phase-474-thermal-slew-order/FINAL-MEMO.md) |
+| TSO3 | Critical slew scales linearly at fixed dose. | PROVED | DERIVED | [Proof](../03-research/phase-474-thermal-slew-order/FINAL-MEMO.md) |
+| KIS1 | Two spectrally separated lists share intensity and terminal channel. | PROVED | DERIVED | [Proof](../03-research/phase-473-known-intensity/FINAL-MEMO.md) |
+| KIS2 | Uniform joint monitor guarantee at known intensity fails over scales. | NO-GO | KILLED | [Proof](../03-research/phase-473-known-intensity/FINAL-MEMO.md) |
+| JMB1 | Location family with common terminal channel. | PROVED | DERIVED | [Proof](../03-research/phase-472-joint-monitor-budget/FINAL-MEMO.md) |
+| JMB2 | Purified frame comparison for joint monitoring. | PROVED | DERIVED | [Proof](../03-research/phase-472-joint-monitor-budget/FINAL-MEMO.md) |
+| JMB3 | Adaptive joint register-field lower bound. | NO-GO | KILLED | [Proof](../03-research/phase-472-joint-monitor-budget/FINAL-MEMO.md) |
+| BCT1 | Conditional double-count probability. | PROVED | DERIVED | [Proof](../03-research/phase-471-complete-balanced-counts/FINAL-MEMO.md) |
+| BCT2 | Short-budget obstruction for both balanced bits. | NO-GO | KILLED | [Proof](../03-research/phase-471-complete-balanced-counts/FINAL-MEMO.md) |
+| AML1 | Thermally separated common-channel lists. | PROVED | DERIVED | [Proof](../03-research/phase-470-adaptive-monitor-limit/FINAL-MEMO.md) |
+| AML2 | Short-budget adaptive score obstruction. | NO-GO | KILLED | [Proof](../03-research/phase-470-adaptive-monitor-limit/FINAL-MEMO.md) |
+| RFS1 | Weighted Fourier score. | PROVED | DERIVED | [Proof](../03-research/phase-469-random-field-score/FINAL-MEMO.md) |
+| RFS2 | Finite-grid bias and bandwidth. | PROVED | DERIVED | [Proof](../03-research/phase-469-random-field-score/FINAL-MEMO.md) |
+| RFS3 | Fresh-use confidence and order bounds. | PROVED | DERIVED | [Proof](../03-research/phase-469-random-field-score/FINAL-MEMO.md) |
+| BMB1 | Paired spaces with uniformly separated thermal functionals. | PROVED | DERIVED | [Proof](../03-research/phase-468-blind-monitor-bank/FINAL-MEMO.md) |
+| BMB2 | Exact enlarged-channel blindness. | PROVED | DERIVED | [Proof](../03-research/phase-468-blind-monitor-bank/FINAL-MEMO.md) |
+| BMB3 | Odd constraint lemma. | PROVED | KNOWN | [Proof](../03-research/phase-468-blind-monitor-bank/FINAL-MEMO.md) |
+| BMB4 | Fixed finite monitor obstruction. | NO-GO | KILLED | [Proof](../03-research/phase-468-blind-monitor-bank/FINAL-MEMO.md) |
+| FWI1 | Minimal tailored mode and sufficient shot count. | PROVED | DERIVED | [Proof](../03-research/phase-467-field-witness/FINAL-MEMO.md) |
+| FWI2 | Full-output fresh-use affinity lower bound. | PROVED | DERIVED | [Proof](../03-research/phase-467-field-witness/FINAL-MEMO.md) |
+| HTC1 | Exact terminal channel equivalence. | PROVED | DERIVED | [Proof](../03-research/phase-466-hidden-thermal-cost/FINAL-MEMO.md) |
+| HTC2 | Separated continuum thermal deficit for identical channels. | PROVED | DERIVED | [Proof](../03-research/phase-466-hidden-thermal-cost/FINAL-MEMO.md) |
+| HTC3 | Explicit asymptotic contrast example. | PROVED | DERIVED | [Proof](../03-research/phase-466-hidden-thermal-cost/FINAL-MEMO.md) |
+| MIS1 | Action deficit controls graph leakage. | PROVED | DERIVED | [Proof](../03-research/phase-465-mismatch-scale/FINAL-MEMO.md) |
+| MIS2 | Subcritical uniform protection. | PROVED | DERIVED | [Proof](../03-research/phase-465-mismatch-scale/FINAL-MEMO.md) |
+| MIS3 | Critical-scale resonant counterfamily. | NO-GO | KILLED | [Proof](../03-research/phase-465-mismatch-scale/FINAL-MEMO.md) |
+| UMI1 | Terminal frame realization. | PROVED | DERIVED | [Proof](../03-research/phase-464-unmatched-interface/FINAL-MEMO.md) |
+| UMI2 | Defect-range protection criterion. | PROVED | DERIVED | [Proof](../03-research/phase-464-unmatched-interface/FINAL-MEMO.md) |
+| UMI3 | No fixed action tolerance. | NO-GO | KILLED | [Proof](../03-research/phase-464-unmatched-interface/FINAL-MEMO.md) |
+| RTH1 | Radiating covariance sufficiency. | PROVED | DERIVED | [Proof](../03-research/phase-463-reader-threshold/FINAL-MEMO.md) |
+| RTH2 | Shifted early-pulse necessity. | PROVED | DERIVED | [Proof](../03-research/phase-463-reader-threshold/FINAL-MEMO.md) |
+| RTH3 | Partial population threshold and boundary. | PROVED | DERIVED | [Proof](../03-research/phase-463-reader-threshold/FINAL-MEMO.md) |
+| RTH4 | Independent hot reader record stability and particle cost. | PROVED | DERIVED | [Proof](../03-research/phase-463-reader-threshold/FINAL-MEMO.md) |
+| OCR1 | Residual occupation compression. | PROVED | DERIVED | [Proof](../03-research/phase-462-occupied-resonance/FINAL-MEMO.md) |
+| OCR2 | Occupied thermal floor and uniform equality. | PROVED | DERIVED | [Proof](../03-research/phase-462-occupied-resonance/FINAL-MEMO.md) |
+| OCR3 | Full occupation sign reversal. | NO-GO | KILLED | [Proof](../03-research/phase-462-occupied-resonance/FINAL-MEMO.md) |
+| TOP1 | Interval inverse and truncation error. | PROVED | DERIVED | [Proof](../03-research/phase-461-thermal-optimum/FINAL-MEMO.md) |
+| TOP2 | Positive thermal minimizer and matched infimum. | PROVED | DERIVED | [Proof](../03-research/phase-461-thermal-optimum/FINAL-MEMO.md) |
+| TOP3 | Strict failure of the cold semicircle. | PROVED | DERIVED | [Proof](../03-research/phase-461-thermal-optimum/FINAL-MEMO.md) |
+| TOP4 | Optimized hot coefficient. | PROVED | DERIVED | [Proof](../03-research/phase-461-thermal-optimum/FINAL-MEMO.md) |
+| THD1 | Finite-band subtraction and signed excess. | PROVED | DERIVED | [Proof](../03-research/phase-460-thermal-deficit/FINAL-MEMO.md) |
+| THD2 | Fixed-cut thermal coefficient uniform in temperature. | PROVED | DERIVED | [Proof](../03-research/phase-460-thermal-deficit/FINAL-MEMO.md) |
+| THD3 | Ordered thermal limits. | PROVED | DERIVED | [Proof](../03-research/phase-460-thermal-deficit/FINAL-MEMO.md) |
+| STG1 | Positive spectral remainder decomposition. | PROVED | DERIVED | [Proof](../03-research/phase-459-spectral-tightness/FINAL-MEMO.md) |
+| STG2 | Necessary and sufficient octave condition. | PROVED | DERIVED | [Proof](../03-research/phase-459-spectral-tightness/FINAL-MEMO.md) |
+| STG3 | Unweighted total tail necessity fails. | NO-GO | KILLED | [Proof](../03-research/phase-459-spectral-tightness/FINAL-MEMO.md) |
+| STG4 | Bounded variation upper price. | PROVED | DERIVED | [Proof](../03-research/phase-459-spectral-tightness/FINAL-MEMO.md) |
+| UEF1 | Finite inverse-cubic lower remainder. | PROVED | DERIVED | [Proof](../03-research/phase-458-uniform-edge-floor/FINAL-MEMO.md) |
+| UEF2 | First-slew control constants. | PROVED | DERIVED | [Proof](../03-research/phase-458-uniform-edge-floor/FINAL-MEMO.md) |
+| UEF3 | Resonant sideband obstruction. | NO-GO | KILLED | [Proof](../03-research/phase-458-uniform-edge-floor/FINAL-MEMO.md) |
+| MSC1 | Phase escape at fixed nominal frequency. | NO-GO | KILLED | [Proof](../03-research/phase-457-modular-scattering/FINAL-MEMO.md) |
+| MSC2 | Two-coordinate crossing measure. | PROVED | DERIVED | [Proof](../03-research/phase-457-modular-scattering/FINAL-MEMO.md) |
+| MSC3 | Modular translation bound with jump. | PROVED | DERIVED | [Proof](../03-research/phase-457-modular-scattering/FINAL-MEMO.md) |
+| MSC4 | Simultaneous generator identity. | PROVED | DERIVED | [Proof](../03-research/phase-457-modular-scattering/FINAL-MEMO.md) |
+| TSP1 | Minimum transfer action with exact equality. | PROVED | DERIVED | [Proof](../03-research/phase-456-transfer-spectrum/FINAL-MEMO.md) |
+| TSP2 | Sharp free-frame leading price. | PROVED | DERIVED | [Proof](../03-research/phase-456-transfer-spectrum/FINAL-MEMO.md) |
+| TSP3 | Fixed-frame intensity identity at minimum action. | PROVED | DERIVED | [Proof](../03-research/phase-456-transfer-spectrum/FINAL-MEMO.md) |
+| SEP1 | Exact action-duration deficit. | PROVED | DERIVED | [Proof](../03-research/phase-455-sharp-edge-price/FINAL-MEMO.md) |
+| SEP2 | Endpoint slew correction and sharp infimum. | PROVED | DERIVED | [Proof](../03-research/phase-455-sharp-edge-price/FINAL-MEMO.md) |
+| SEP3 | Matched scalar transfer realizes approximating family. | PROVED | DERIVED | [Proof](../03-research/phase-455-sharp-edge-price/FINAL-MEMO.md) |
+| ESC1 | Sharp sector accounting. | PROVED | DERIVED | [Proof](../03-research/phase-454-edge-scattering/FINAL-MEMO.md) |
+| ESC2 | Common carrier coefficient. | PROVED | DERIVED | [Proof](../03-research/phase-454-edge-scattering/FINAL-MEMO.md) |
+| ESC3 | No compact nontrivial transparent field block. | NO-GO | KILLED | [Proof](../03-research/phase-454-edge-scattering/FINAL-MEMO.md) |
+| ESC4 | Exact polynomial normalization. | PROVED | DERIVED | [Proof](../03-research/phase-454-edge-scattering/FINAL-MEMO.md) |
+| LSC1 | Matched local multimode transfer. | PROVED | DERIVED | [Proof](../03-research/phase-453-local-scattering/FINAL-MEMO.md) |
+| LSC2 | Conditional register error and risk transfer. | PROVED | DERIVED | [Proof](../03-research/phase-453-local-scattering/FINAL-MEMO.md) |
+| LSC3 | Action and peak control prices. | PROVED | DERIVED | [Proof](../03-research/phase-453-local-scattering/FINAL-MEMO.md) |
+| LSC4 | Undelayed field exchange obstruction and scattering identity. | NO-GO | KILLED | [Proof](../03-research/phase-453-local-scattering/FINAL-MEMO.md) |
+| SEXC1 | Exact register transfer under active exchange. | PROVED | DERIVED | [Proof](../03-research/phase-452-sea-exchange/FINAL-MEMO.md) |
+| SEXC2 | Finite sea charge balance and positive holes. | PROVED | DERIVED | [Proof](../03-research/phase-452-sea-exchange/FINAL-MEMO.md) |
+| SEXC3 | Residual channel energy bound. | PROVED | DERIVED | [Proof](../03-research/phase-452-sea-exchange/FINAL-MEMO.md) |
+| CEC1 | Uniform compact isometry transfer. | PROVED | DERIVED | [Proof](../03-research/phase-451-causal-code/FINAL-MEMO.md) |
+| CEC2 | Guard and RMS price with strict support obstruction. | PROVED | DERIVED | [Proof](../03-research/phase-451-causal-code/FINAL-MEMO.md) |
+| CEC3 | Sequential and fine risk transfer. | PROVED | DERIVED | [Proof](../03-research/phase-451-causal-code/FINAL-MEMO.md) |
+| AFC1 | Uniform shuffled Fourier contraction. | PROVED | DERIVED | [Proof](../03-research/phase-450-adaptive-counts/FINAL-MEMO.md) |
+| AFC2 | Information bound for arbitrary posterior. | PROVED | DERIVED | [Proof](../03-research/phase-450-adaptive-counts/FINAL-MEMO.md) |
+| AFC3 | Fresh feedback risk floor. | PROVED | DERIVED | [Proof](../03-research/phase-450-adaptive-counts/FINAL-MEMO.md) |
+| SCI1 | Symmetrized phase likelihood decomposition. | PROVED | DERIVED | [Proof](../03-research/phase-449-schedule-information/FINAL-MEMO.md) |
+| SCI2 | Information ceiling uniform in fixed probe design. | PROVED | DERIVED | [Proof](../03-research/phase-449-schedule-information/FINAL-MEMO.md) |
+| SCI3 | Continuum risk floor for coarse counts. | PROVED | DERIVED | [Proof](../03-research/phase-449-schedule-information/FINAL-MEMO.md) |
+| TBC1 | Physical block decoupling bound. | PROVED | DERIVED | [Proof](../03-research/phase-448-timed-blocks/FINAL-MEMO.md) |
+| TBC2 | Coarse timing minimax separation. | PROVED | DERIVED | [Proof](../03-research/phase-448-timed-blocks/FINAL-MEMO.md) |
+| UPC1 | Short-delay count law reduction. | PROVED | DERIVED | [Proof](../03-research/phase-447-unpaired-counts/FINAL-MEMO.md) |
+| UPC2 | Informative subset and shuffled phase kernel. | PROVED | DERIVED | [Proof](../03-research/phase-447-unpaired-counts/FINAL-MEMO.md) |
+| UPC3 | All-estimator pooled risk separation. | PROVED | DERIVED | [Proof](../03-research/phase-447-unpaired-counts/FINAL-MEMO.md) |
+| PEN1 | Repeated signal marginal minimax obstruction. | PROVED | DERIVED | [Proof](../03-research/phase-446-pooled-energy/FINAL-MEMO.md) |
+| PEN2 | Odd probe schedules identify via pooled energy. | PROVED | DERIVED | [Proof](../03-research/phase-446-pooled-energy/FINAL-MEMO.md) |
+| PEN3 | Direct pooled inverse variance obstruction. | PROVED | DERIVED | [Proof](../03-research/phase-446-pooled-energy/FINAL-MEMO.md) |
+| QCA1 | Floor-free stopped residual bound. | PROVED | DERIVED | [Proof](../03-research/phase-445-quota-calibration/FINAL-MEMO.md) |
+| QCA2 | Observable shortage debit. | PROVED | DERIVED | [Proof](../03-research/phase-445-quota-calibration/FINAL-MEMO.md) |
+| QCA3 | Rare-defect test power obstruction. | NO-GO | KILLED | [Proof](../03-research/phase-445-quota-calibration/FINAL-MEMO.md) |
+| HFO1 | Ready rectangle gain variation. | PROVED | DERIVED | [Proof](../03-research/phase-444-heterogeneous-fanout/FINAL-MEMO.md) |
+| HFO2 | Predictable distortion product bound. | PROVED | DERIVED | [Proof](../03-research/phase-444-heterogeneous-fanout/FINAL-MEMO.md) |
+| HFO3 | Adaptive train risk with heterogeneous detectors. | PROVED | DERIVED | [Proof](../03-research/phase-444-heterogeneous-fanout/FINAL-MEMO.md) |
+| BFO1 | Exact isolated inclusion correction. | PROVED | DERIVED | [Proof](../03-research/phase-443-balanced-fanout/FINAL-MEMO.md) |
+| BFO2 | Mask coupling under arbitrary overload. | PROVED | DERIVED | [Proof](../03-research/phase-443-balanced-fanout/FINAL-MEMO.md) |
+| BFO3 | Local reset train certificate. | PROVED | DERIVED | [Proof](../03-research/phase-443-balanced-fanout/FINAL-MEMO.md) |
+| BRS1 | Live-stack count with hard reset. | PROVED | DERIVED | [Proof](../03-research/phase-442-backward-reset/FINAL-MEMO.md) |
+| BRS2 | Backward comparison for deterministic memory. | PROVED | DERIVED | [Proof](../03-research/phase-442-backward-reset/FINAL-MEMO.md) |
+| BRS3 | One-dead-slot train certificate. | PROVED | DERIVED | [Proof](../03-research/phase-442-backward-reset/FINAL-MEMO.md) |
+| PDM1 | Predictable live-stack risk. | PROVED | DERIVED | [Proof](../03-research/phase-441-predictable-detector/FINAL-MEMO.md) |
+| PDM2 | Persistent controller comparison. | PROVED | DERIVED | [Proof](../03-research/phase-441-predictable-detector/FINAL-MEMO.md) |
+| PDM3 | Event-dependent veto spoof. | NO-GO | KILLED | [Proof](../03-research/phase-441-predictable-detector/FINAL-MEMO.md) |
+| LTR1 | Coordinate oscillation comparison. | PROVED | DERIVED | [Proof](../03-research/phase-440-local-train-risk/FINAL-MEMO.md) |
+| LTR2 | Zero-padded quota sensitivity. | PROVED | DERIVED | [Proof](../03-research/phase-440-local-train-risk/FINAL-MEMO.md) |
+| LTR3 | Period 315T train reconstruction. | PROVED | DERIVED | [Proof](../03-research/phase-440-local-train-risk/FINAL-MEMO.md) |
+| ETR1 | Quadratic cross-gate pinching cost. | PROVED | DERIVED | [Proof](../03-research/phase-439-exchange-train/FINAL-MEMO.md) |
+| ETR2 | Coherent train full-record bound. | PROVED | DERIVED | [Proof](../03-research/phase-439-exchange-train/FINAL-MEMO.md) |
+| ETR3 | Period 900T risk certificate. | PROVED | DERIVED | [Proof](../03-research/phase-439-exchange-train/FINAL-MEMO.md) |
+| NYX1 | Folded exchange law and critical spacing obstruction. | PROVED | DERIVED | [Proof](../03-research/phase-438-nyquist-exchange/FINAL-MEMO.md) |
+| NYX2 | Single-band RMS optimum and gate tail. | PROVED | DERIVED | [Proof](../03-research/phase-438-nyquist-exchange/FINAL-MEMO.md) |
+| NYX3 | Short gate pure reconstruction. | PROVED | DERIVED | [Proof](../03-research/phase-438-nyquist-exchange/FINAL-MEMO.md) |
+| PCT1 | Difference inversion by opposite port contrasts. | PROVED | DERIVED | [Proof](../03-research/phase-437-pure-contrasts/FINAL-MEMO.md) |
+| PCT2 | Exact spanning criterion and eight-setting minimum. | PROVED | DERIVED | [Proof](../03-research/phase-437-pure-contrasts/FINAL-MEMO.md) |
+| PCT3 | Stable linear contrast approximation. | PROVED | DERIVED | [Proof](../03-research/phase-437-pure-contrasts/FINAL-MEMO.md) |
+| PCT4 | Pure protected finite-gate reconstruction budget. | PROVED | DERIVED | [Proof](../03-research/phase-437-pure-contrasts/FINAL-MEMO.md) |
+| CMP1 | Minimal hidden alphabet for the public menu. | PROVED | DERIVED | [Proof](../03-research/phase-436-complement-probe/FINAL-MEMO.md) |
+| CMP2 | Rare intervention minimax order. | PROVED | DERIVED | [Proof](../03-research/phase-436-complement-probe/FINAL-MEMO.md) |
+| CMP3 | Nine-setting finite complementary reference budget. | PROVED | DERIVED | [Proof](../03-research/phase-436-complement-probe/FINAL-MEMO.md) |
+| XCT1 | Crossed ideal gain inversion. | PROVED | DERIVED | [Proof](../03-research/phase-435-crossed-controls/FINAL-MEMO.md) |
+| XCT2 | Population residual decomposition. | PROVED | DERIVED | [Proof](../03-research/phase-435-crossed-controls/FINAL-MEMO.md) |
+| XCT3 | Joint coupling passes crossed diagnostics. | NO-GO | KILLED | [Proof](../03-research/phase-435-crossed-controls/FINAL-MEMO.md) |
+| XCT4 | Finite pooled risk under separable commands. | PROVED | DERIVED | [Proof](../03-research/phase-435-crossed-controls/FINAL-MEMO.md) |
+| TWA1 | Unused route information is unidentifiable. | NO-GO | KILLED | [Proof](../03-research/phase-434-twirled-audit/FINAL-MEMO.md) |
+| TWA2 | Private signal frame at one public probe. | PROVED | DERIVED | [Proof](../03-research/phase-434-twirled-audit/FINAL-MEMO.md) |
+| TWA3 | Two same-shot gain intervals. | PROVED | DERIVED | [Proof](../03-research/phase-434-twirled-audit/FINAL-MEMO.md) |
+| TWA4 | Conditional count certificate and adaptive risk. | PROVED | DERIVED | [Proof](../03-research/phase-434-twirled-audit/FINAL-MEMO.md) |
+| RCH1 | Rank deficient known multiplier channel identifies the state. | PROVED | DERIVED | [Proof](../03-research/phase-433-routing-channel/FINAL-MEMO.md) |
+| RCH2 | Full rank permits indistinguishable spectra. | NO-GO | KILLED | [Proof](../03-research/phase-433-routing-channel/FINAL-MEMO.md) |
+| RCH3 | Finite row variation tolerance under adaptive gains. | PROVED | DERIVED | [Proof](../03-research/phase-433-routing-channel/FINAL-MEMO.md) |
+| RCH4 | Noisy multiplier minimax order. | PROVED | DERIVED | [Proof](../03-research/phase-433-routing-channel/FINAL-MEMO.md) |
+| PRA1 | Minimal two-setting ideal identification. | PROVED | DERIVED | [Proof](../03-research/phase-432-private-routing/FINAL-MEMO.md) |
+| PRA2 | Balanced triple and affine edge coverage. | PROVED | DERIVED | [Proof](../03-research/phase-432-private-routing/FINAL-MEMO.md) |
+| PRA3 | Adaptive conditional mark risk. | PROVED | DERIVED | [Proof](../03-research/phase-432-private-routing/FINAL-MEMO.md) |
+| PRA4 | Finite assignment budgets. | PROVED | DERIVED | [Proof](../03-research/phase-432-private-routing/FINAL-MEMO.md) |
+| FPL1 | Gain calibration via cycle ratios. | PROVED | DERIVED | [Proof](../03-research/phase-431-factorized-loss/FINAL-MEMO.md) |
+| FPL2 | Finite pooled binary risk under bounded correlated gain. | PROVED | DERIVED | [Proof](../03-research/phase-431-factorized-loss/FINAL-MEMO.md) |
+| FPL3 | Correlated gain ambiguity survives all seven bits. | NO-GO | KILLED | [Proof](../03-research/phase-431-factorized-loss/FINAL-MEMO.md) |
+| BIP1 | Exact conditional reference inversion. | PROVED | DERIVED | [Proof](../03-research/phase-430-binary-ports/FINAL-MEMO.md) |
+| BIP2 | Finite-gate perturbation with threshold loss. | PROVED | DERIVED | [Proof](../03-research/phase-430-binary-ports/FINAL-MEMO.md) |
+| BIP3 | Seven binary port budget. | PROVED | DERIVED | [Proof](../03-research/phase-430-binary-ports/FINAL-MEMO.md) |
+| BIP4 | Arbitrary pair thinning hides state changes. | NO-GO | KILLED | [Proof](../03-research/phase-430-binary-ports/FINAL-MEMO.md) |
+| FER1 | Full-line delayed port exchange law. | PROVED | DERIVED | [Proof](../03-research/phase-429-finite-exchange-router/FINAL-MEMO.md) |
+| FER2 | Sharp first harmonic at integer delay depth. | PROVED | DERIVED | [Proof](../03-research/phase-429-finite-exchange-router/FINAL-MEMO.md) |
+| FER3 | Gate and phase tolerance risk with selection bias. | PROVED | DERIVED | [Proof](../03-research/phase-429-finite-exchange-router/FINAL-MEMO.md) |
+| FER4 | Seven-path finite budgets. | PROVED | DERIVED | [Proof](../03-research/phase-429-finite-exchange-router/FINAL-MEMO.md) |
+| EER1 | Periodic four-label energy overlap law. | PROVED | DERIVED | [Proof](../03-research/phase-428-energy-exchange-reference/FINAL-MEMO.md) |
+| EER2 | Sharp homogeneous linear frame second moment cost. | PROVED | DERIVED | [Proof](../03-research/phase-428-energy-exchange-reference/FINAL-MEMO.md) |
+| EER3 | Paid coherent reference mean recovery under common drift. | PROVED | DERIVED | [Proof](../03-research/phase-428-energy-exchange-reference/FINAL-MEMO.md) |
+| EER4 | Diagonal phase ambiguity under energy-only controls. | NO-GO | KILLED | [Proof](../03-research/phase-428-energy-exchange-reference/FINAL-MEMO.md) |
+| DRI1 | Joint time and energy drift identification. | PROVED | DERIVED | [Proof](../03-research/phase-427-drift-identification/FINAL-MEMO.md) |
+| DRI2 | Conditional source mean from shifted exchange. | PROVED | DERIVED | [Proof](../03-research/phase-427-drift-identification/FINAL-MEMO.md) |
+| DRI3 | Fixed finite binning hides mean changes. | NO-GO | KILLED | [Proof](../03-research/phase-427-drift-identification/FINAL-MEMO.md) |
+| DRI4 | No uniform trajectory rate over analytic paths. | NO-GO | KILLED | [Proof](../03-research/phase-427-drift-identification/FINAL-MEMO.md) |
+| IRG1 | State-independent temporal and spectral references. | PROVED | DERIVED | [Proof](../03-research/phase-426-internal-reference/FINAL-MEMO.md) |
+| IRG2 | Paid registration of both offsets for orbit recovery. | PROVED | DERIVED | [Proof](../03-research/phase-426-internal-reference/FINAL-MEMO.md) |
+| IRG3 | Unrestricted spectral registration ambiguity. | NO-GO | KILLED | [Proof](../03-research/phase-426-internal-reference/FINAL-MEMO.md) |
+| XSC1 | Bounded conditional reconstruction without population denominators. | PROVED | DERIVED | [Proof](../03-research/phase-425-exchange-scores/FINAL-MEMO.md) |
+| XSC2 | Midpoint demodulation and tail allowance. | PROVED | DERIVED | [Proof](../03-research/phase-425-exchange-scores/FINAL-MEMO.md) |
+| XSC3 | Finite isolated-pair reconstruction guarantee. | PROVED | DERIVED | [Proof](../03-research/phase-425-exchange-scores/FINAL-MEMO.md) |
+| EXI1 | Delay constraint for translated rectangular bands. | PROVED | DERIVED | [Proof](../03-research/phase-424-exchange-inversion/FINAL-MEMO.md) |
+| EXI2 | Finite coincidence record determines row products. | PROVED | DERIVED | [Proof](../03-research/phase-424-exchange-inversion/FINAL-MEMO.md) |
+| EXI3 | Rotation order suffices for mixed-state identification. | PROVED | DERIVED | [Proof](../03-research/phase-424-exchange-inversion/FINAL-MEMO.md) |
+| EXI4 | Three-band explicit inversion and minimax rate. | PROVED | DERIVED | [Proof](../03-research/phase-424-exchange-inversion/FINAL-MEMO.md) |
+| TBL1 | Pure repeated train marginal transcript invariants. | PROVED | DERIVED | [Proof](../03-research/phase-423-train-blindness/FINAL-MEMO.md) |
+| TBL2 | Sharp pure three-band fiber radius squared one quarter. | PROVED | DERIVED | [Proof](../03-research/phase-423-train-blindness/FINAL-MEMO.md) |
+| TBL3 | Full-family train comparison including marginal exchange. | PROVED | DERIVED | [Proof](../03-research/phase-423-train-blindness/FINAL-MEMO.md) |
+| EXT1 | Product wedge count moment bounds. | PROVED | DERIVED | [Proof](../03-research/phase-422-exchange-train/FINAL-MEMO.md) |
+| EXT2 | Uniform foreign mass by disjoint guard integration. | PROVED | DERIVED | [Proof](../03-research/phase-422-exchange-train/FINAL-MEMO.md) |
+| EXT3 | Finite repetition train certificate. | PROVED | DERIVED | [Proof](../03-research/phase-422-exchange-train/FINAL-MEMO.md) |
+| EXT4 | Independent segment blindness fails for train coincidences. | NO-GO | KILLED | [Proof](../03-research/phase-422-exchange-train/FINAL-MEMO.md) |
+| JTO1 | Translation transfers timing noise before decisions. | PROVED | DERIVED | [Proof](../03-research/phase-421-timing-order/FINAL-MEMO.md) |
+| JTO2 | Guarded tail cost from occupied bandwidth. | PROVED | DERIVED | [Proof](../03-research/phase-421-timing-order/FINAL-MEMO.md) |
+| JTO3 | Pre-gated centered jitter can cost linear acceptance. | NO-GO | KILLED | [Proof](../03-research/phase-421-timing-order/FINAL-MEMO.md) |
+| JTO4 | Eight-reset guarded timing risk. | PROVED | DERIVED | [Proof](../03-research/phase-421-timing-order/FINAL-MEMO.md) |
+| TIK1 | Minimal uniform local subcell counts for exact effects. | PROVED | DERIVED | [Proof](../03-research/phase-420-digital-thinning/FINAL-MEMO.md) |
+| TIK2 | Determinant sign enclosures for digital acceptance. | PROVED | DERIVED | [Proof](../03-research/phase-420-digital-thinning/FINAL-MEMO.md) |
+| TIK3 | Finite binary acceptance retains eight-reset separation. | PROVED | DERIVED | [Proof](../03-research/phase-420-digital-thinning/FINAL-MEMO.md) |
+| CLD1 | Rounded letter inversion meets selector tolerance. | PROVED | DERIVED | [Proof](../03-research/phase-419-click-decoder/FINAL-MEMO.md) |
+| CLD2 | Trace-preserving positivity repair terminates with bounded error. | PROVED | DERIVED | [Proof](../03-research/phase-419-click-decoder/FINAL-MEMO.md) |
+| CLD3 | Letter decoder separates eight predictable jumps. | PROVED | DERIVED | [Proof](../03-research/phase-419-click-decoder/FINAL-MEMO.md) |
+| SPD1 | Exact triangular inverse amplification. | PROVED | DERIVED | [Proof](../03-research/phase-418-splitter-design/FINAL-MEMO.md) |
+| SPD2 | Global triangular sensitivity bracket 112 to 114. | PROVED | DERIVED | [Proof](../03-research/phase-418-splitter-design/FINAL-MEMO.md) |
+| SPD3 | Eight feedback jumps with polynomial selection. | PROVED | DERIVED | [Proof](../03-research/phase-418-splitter-design/FINAL-MEMO.md) |
+| DTR1 | Noisy diameter deletion in general metrics. | PROVED | DERIVED | [Proof](../03-research/phase-417-diameter-trimming/FINAL-MEMO.md) |
+| DTR2 | Polynomial four-reset separation. | PROVED | DERIVED | [Proof](../03-research/phase-417-diameter-trimming/FINAL-MEMO.md) |
+| DTR3 | Integer phase selector score tolerance. | PROVED | DERIVED | [Proof](../03-research/phase-417-diameter-trimming/FINAL-MEMO.md) |
+| TRA0 | Residual cancellation alone fails. | NO-GO | KILLED | [Proof](../03-research/phase-416-trimmed-anchors/FINAL-MEMO.md) |
+| TRA2 | Simultaneous trimmed orbit game bound. | PROVED | DERIVED | [Proof](../03-research/phase-416-trimmed-anchors/FINAL-MEMO.md) |
+| TRA3 | Six predictable resets at 100000 shots. | PROVED | DERIVED | [Proof](../03-research/phase-416-trimmed-anchors/FINAL-MEMO.md) |
+| POA1 | Random interval orbit risk with hidden jumps and drift. | PROVED | DERIVED | [Proof](../03-research/phase-415-pooled-orbits/FINAL-MEMO.md) |
+| POA2 | Full three-band separation at 100000 shots. | PROVED | DERIVED | [Proof](../03-research/phase-415-pooled-orbits/FINAL-MEMO.md) |
+| GBP1 | Uniform rate by adaptive moment scaling. | PROVED | DERIVED | [Proof](../03-research/phase-414-growing-phase-blocks/FINAL-MEMO.md) |
+| GBP2 | Uniform collective block converse. | PROVED | DERIVED | [Proof](../03-research/phase-414-growing-phase-blocks/FINAL-MEMO.md) |
+| GBP3 | Orbit marginal benchmark and pair estimator. | PROVED | DERIVED | [Proof](../03-research/phase-414-growing-phase-blocks/FINAL-MEMO.md) |
+| GBP4 | Paid continuous segment comparison at 100000 trials. | NUMERICAL | DERIVED | [Proof](../03-research/phase-414-growing-phase-blocks/FINAL-MEMO.md) |
+| BLK1 | Bounded relation degrees. | PROVED | DERIVED | [Proof](../03-research/phase-413-phase-blocks/FINAL-MEMO.md) |
+| BLK2 | Uniform orbit stability at zeros. | PROVED | DERIVED | [Proof](../03-research/phase-413-phase-blocks/FINAL-MEMO.md) |
+| BLK3 | Passive moment upper rate. | PROVED | DERIVED | [Proof](../03-research/phase-413-phase-blocks/FINAL-MEMO.md) |
+| BLK4 | Short blocks fail. | NO-GO | DERIVED | [Proof](../03-research/phase-413-phase-blocks/FINAL-MEMO.md) |
+| BLK5 | Collective lower rate. | PROVED | DERIVED | [Proof](../03-research/phase-413-phase-blocks/FINAL-MEMO.md) |
+| BRF1 | Pilot drift and nominal estimate. | PROVED | DERIVED | [Proof](../03-research/phase-412-band-reference/FINAL-MEMO.md) |
+| BRF2 | Exact bounded phase orbit risk. | PROVED | DERIVED | [Proof](../03-research/phase-412-band-reference/FINAL-MEMO.md) |
+| BRF3 | Segment phase threshold. | PROVED | DERIVED | [Proof](../03-research/phase-412-band-reference/FINAL-MEMO.md) |
+| BRF4 | Uniform three-band numerical ceilings. | NUMERICAL | DERIVED | [Proof](../03-research/phase-412-band-reference/FINAL-MEMO.md) |
+| MAT1 | Contractive matched calibration. | PROVED | DERIVED | [Proof](../03-research/phase-411-matched-calibration/FINAL-MEMO.md) |
+| MAT2 | Fixed nine-standard option. | PROVED | DERIVED | [Proof](../03-research/phase-411-matched-calibration/FINAL-MEMO.md) |
+| MAT3 | Explicit calibration and shot budgets. | PROVED | DERIVED | [Proof](../03-research/phase-411-matched-calibration/FINAL-MEMO.md) |
+| MAT4 | Marginal segment obstruction. | PROVED | DERIVED | [Proof](../03-research/phase-411-matched-calibration/FINAL-MEMO.md) |
+| CBR1 | Finite causal dilation and delay obstruction. | PROVED | DERIVED | [Proof](../03-research/phase-410-causal-band-router/FINAL-MEMO.md) |
+| CBR2 | Calibrated response inverse under jitter. | PROVED | DERIVED | [Proof](../03-research/phase-410-causal-band-router/FINAL-MEMO.md) |
+| CBR3 | Calibrated and mismatch risk budgets. | PROVED | DERIVED | [Proof](../03-research/phase-410-causal-band-router/FINAL-MEMO.md) |
+| PBT1 | Static splitter and normalized finite aperture POVM. | PROVED | DERIVED | [Proof](../03-research/phase-409-passive-band-tomography/FINAL-MEMO.md) |
+| PBT2 | Full inverse and minimal resources in stated classes. | PROVED | DERIVED | [Proof](../03-research/phase-409-passive-band-tomography/FINAL-MEMO.md) |
+| PBT3 | Unconditional finite-shot Hilbert–Schmidt risk bound. | PROVED | DERIVED | [Proof](../03-research/phase-409-passive-band-tomography/FINAL-MEMO.md) |
+| PBT4 | Adaptive independent-copy lower benchmark. | PROVED | DERIVED | [Proof](../03-research/phase-409-passive-band-tomography/FINAL-MEMO.md) |
+| CRV1 | Smooth chart likelihood compression. | PROVED | DERIVED | [Proof](../03-research/phase-408-curved-records/FINAL-MEMO.md) |
+| CRV2 | Explicit bounded time-law encoder for translated bands. | PROVED | DERIVED | [Proof](../03-research/phase-408-curved-records/FINAL-MEMO.md) |
+| CRV3 | Sharp rate and invisible orthogonal packet obstruction. | PROVED | DERIVED | [Proof](../03-research/phase-408-curved-records/FINAL-MEMO.md) |
+| DAL1 | Uniform vector likelihood compression by fixed point. | PROVED | DERIVED | [Proof](../03-research/phase-407-dependent-alphabet/FINAL-MEMO.md) |
+| DAL2 | Correlated continuum matching lower rate. | PROVED | DERIVED | [Proof](../03-research/phase-407-dependent-alphabet/FINAL-MEMO.md) |
+| DAL3 | Common normal-state recovery transfer. | PROVED | DERIVED | [Proof](../03-research/phase-407-dependent-alphabet/FINAL-MEMO.md) |
+| SAL1 | Scalar reference-preserving optimum by chord gap. | PROVED | DERIVED | [Proof](../03-research/phase-406-sharp-alphabet/FINAL-MEMO.md) |
+| SAL2 | Inverse-square pair compression after common recovery. | PROVED | DERIVED | [Proof](../03-research/phase-406-sharp-alphabet/FINAL-MEMO.md) |
+| SAL3 | Exact scalar uniform error and matching cube norm exponent. | PROVED | DERIVED | [Proof](../03-research/phase-406-sharp-alphabet/FINAL-MEMO.md) |
+| FPR1 | Square-root likelihood quantization. | PROVED | DERIVED | [Proof](../03-research/phase-405-finite-repreparation/FINAL-MEMO.md) |
+| FPR2 | Finite common recovery and total boundedness. | PROVED | DERIVED | [Proof](../03-research/phase-405-finite-repreparation/FINAL-MEMO.md) |
+| FPR3 | Simultaneous entropy alphabet exponent. | PROVED | DERIVED | [Proof](../03-research/phase-405-finite-repreparation/FINAL-MEMO.md) |
+| ESH1 | Exact cutoff identity. | PROVED | DERIVED | [Proof](../03-research/phase-404-entropy-sharing/FINAL-MEMO.md) |
+| ESH2 | Measured entropy gap equals optimized cost. | PROVED | DERIVED | [Proof](../03-research/phase-404-entropy-sharing/FINAL-MEMO.md) |
+| ESH3 | Three-node stability controls optimized cost via record replacement. | PROVED | DERIVED | [Proof](../03-research/phase-404-entropy-sharing/FINAL-MEMO.md) |
+| ESH4 | Small excess everywhere permits infinite fixed-record cost. | NO-GO | DERIVED | [Proof](../03-research/phase-404-entropy-sharing/FINAL-MEMO.md) |
+| UTS1 | Dilation residual interpolation. | PROVED | DERIVED | [Proof](../03-research/phase-403-uniform-tag-stability/FINAL-MEMO.md) |
+| UTS2 | Uniform tag excess modulus. | PROVED | DERIVED | [Proof](../03-research/phase-403-uniform-tag-stability/FINAL-MEMO.md) |
+| UTS3 | Fixed centralizer stability fails. | NO-GO | DERIVED | [Proof](../03-research/phase-403-uniform-tag-stability/FINAL-MEMO.md) |
+| SHT1 | Exact shared tagged excess. | PROVED | DERIVED | [Proof](../03-research/phase-402-shared-tags/FINAL-MEMO.md) |
+| SHT2 | Three-scale compatibility extends to all scales. | PROVED | DERIVED | [Proof](../03-research/phase-402-shared-tags/FINAL-MEMO.md) |
+| SHT3 | Equivalence to a bounded centralizer density. | PROVED | DERIVED | [Proof](../03-research/phase-402-shared-tags/FINAL-MEMO.md) |
+| SHT4 | Pair witness and both signs of sharing correction. | PROVED | DERIVED | [Proof](../03-research/phase-402-shared-tags/FINAL-MEMO.md) |
+| TAG1 | Tagged quadratic gain yields regularized resolvents. | PROVED | DERIVED | [Proof](../03-research/phase-401-tagged-recovery/FINAL-MEMO.md) |
+| TAG2 | Integrated gaps characterize pair recovery. | PROVED | DERIVED | [Proof](../03-research/phase-401-tagged-recovery/FINAL-MEMO.md) |
+| TAG3 | Dominated states permit direct tagged quadrature. | PROVED | DERIVED | [Proof](../03-research/phase-401-tagged-recovery/FINAL-MEMO.md) |
+| FROT1 | Finite prior rotation dual. | PROVED | DERIVED | [Proof](../03-research/phase-400-finite-rotation/FINAL-MEMO.md) |
+| FROT2 | Radial mean endpoint criterion. | PROVED | DERIVED | [Proof](../03-research/phase-400-finite-rotation/FINAL-MEMO.md) |
+| FROT3 | Endpoint-only reduction can fail. | NO-GO | DERIVED | [Proof](../03-research/phase-400-finite-rotation/FINAL-MEMO.md) |
+| FROT4 | Matched finite disk bounds under hidden rotations. | PROVED | DERIVED | [Proof](../03-research/phase-400-finite-rotation/FINAL-MEMO.md) |
+| RFIB1 | Exact limiting minimax radius for repeatable experiments. | PROVED | DERIVED | [Proof](../03-research/phase-399-record-fibers/FINAL-MEMO.md) |
+| RFIB2 | Finite obstruction size and separation criterion. | PROVED | DERIVED | [Proof](../03-research/phase-399-record-fibers/FINAL-MEMO.md) |
+| RFIB3 | Exact collisions and one-copy closure can both mislead. | NO-GO | DERIVED | [Proof](../03-research/phase-399-record-fibers/FINAL-MEMO.md) |
+| RFIB4 | Rotating-reference floor for the disk. | PROVED | DERIVED | [Proof](../03-research/phase-399-record-fibers/FINAL-MEMO.md) |
+| RDK1 | Joint asymmetric pilot and data bounds. | PROVED | DERIVED | [Proof](../03-research/phase-398-robust-disk/FINAL-MEMO.md) |
+| RDK2 | Reconstruction advantage on the hard calibration box. | PROVED | DERIVED | [Proof](../03-research/phase-398-robust-disk/FINAL-MEMO.md) |
+| LPT1 | Aligned loss dilation. | PROVED | DERIVED | [Proof](../03-research/phase-397-loss-partition/FINAL-MEMO.md) |
+| LPT2 | Full joint record affinity bound. | PROVED | DERIVED | [Proof](../03-research/phase-397-loss-partition/FINAL-MEMO.md) |
+| LPT3 | Finite calibration obstruction. | NO-GO | DERIVED | [Proof](../03-research/phase-397-loss-partition/FINAL-MEMO.md) |
+| PCA1 | Passive count laws confound loss and missed detections. | NO-GO | DERIVED | [Proof](../03-research/phase-396-pointer-calibration/FINAL-MEMO.md) |
+| PCA2 | Resolved port means recover signal and effective detector parameters. | PROVED | DERIVED | [Proof](../03-research/phase-396-pointer-calibration/FINAL-MEMO.md) |
+| PCA3 | Finite harmonic identifies transmission over the full disk. | PROVED | DERIVED | [Proof](../03-research/phase-396-pointer-calibration/FINAL-MEMO.md) |
+| MISS1 | Pilot product ambiguity and joint gains. | PROVED | DERIVED | [Proof](../03-research/phase-395-shared-misses/FINAL-MEMO.md) |
+| MISS2 | Uniform common missed-count risk. | PROVED | DERIVED | [Proof](../03-research/phase-395-shared-misses/FINAL-MEMO.md) |
+| CIND1 | Omitted number signs cancel in matched controls. | PROVED | DERIVED | [Proof](../03-research/phase-394-count-independent/FINAL-MEMO.md) |
+| CIND2 | Paired seed channel cost. | PROVED | DERIVED | [Proof](../03-research/phase-394-count-independent/FINAL-MEMO.md) |
+| CIND3 | Known and unknown symmetric count bounds. | PROVED | DERIVED | [Proof](../03-research/phase-394-count-independent/FINAL-MEMO.md) |
+| CURV1 | Sharp fixed allocation discrepancy. | PROVED | DERIVED | [Proof](../03-research/phase-393-curved-control/FINAL-MEMO.md) |
+| CURV2 | Branch twirl controls nonlinear drift. | PROVED | DERIVED | [Proof](../03-research/phase-393-curved-control/FINAL-MEMO.md) |
+| CURV3 | Exact command feasibility for sufficient inequalities. | PROVED | DERIVED | [Proof](../03-research/phase-393-curved-control/FINAL-MEMO.md) |
+| BDR1 | Equal centroids remove scalar affine drift. | PROVED | DERIVED | [Proof](../03-research/phase-392-balanced-drift/FINAL-MEMO.md) |
+| BDR2 | Randomized residual and serial rate bounds. | PROVED | DERIVED | [Proof](../03-research/phase-392-balanced-drift/FINAL-MEMO.md) |
+| ECX1 | Echo and number correction yield ninth-order exchange error. | PROVED | DERIVED | [Proof](../03-research/phase-391-composite-exchange/FINAL-MEMO.md) |
+| ECX2 | Stable burst risk bound at 0.08 radians. | PROVED | DERIVED | [Proof](../03-research/phase-391-composite-exchange/FINAL-MEMO.md) |
+| PFX1 | A refined local count and prefix encoding remove the exchange uncomputation. | PROVED | DERIVED | [Proof](../03-research/phase-390-prefix-rotation/FINAL-MEMO.md) |
+| PFX2 | Independent sign randomization yields a certified restricted angle-error tolerance. | PROVED | DERIVED | [Proof](../03-research/phase-390-prefix-rotation/FINAL-MEMO.md) |
+| PRC1 | A least-significant-bit phase flip can reverse the register comparison. | NO-GO | KILLED | [Proof](../03-research/phase-389-protected-carry/FINAL-MEMO.md) |
+| PRC2 | Controlled exchanges implement encoded translations using pairwise phases. | PROVED | DERIVED | [Proof](../03-research/phase-389-protected-carry/FINAL-MEMO.md) |
+| PRC3 | Final syndrome correction suffices for independent wire phase histories under the stated bound. | PROVED | DERIVED | [Proof](../03-research/phase-389-protected-carry/FINAL-MEMO.md) |
+| CMP1 | Canonical-phase side inputs dominate common-phase invariant records. | PROVED | DERIVED | [Proof](../03-research/phase-388-common-phase/FINAL-MEMO.md) |
+| CMP2 | Unequal purified releases have an exact lossless radial information law. | PROVED | DERIVED | [Proof](../03-research/phase-388-common-phase/FINAL-MEMO.md) |
+| CMP3 | A joint prior score certificate preserves the finite carry separation. | PROVED | DERIVED | [Proof](../03-research/phase-388-common-phase/FINAL-MEMO.md) |
+| STRP1 | A continuous pointer can be carried between immediate local readouts. | PROVED | DERIVED | [Proof](../03-research/phase-387-streaming-pointer/FINAL-MEMO.md) |
+| STRP2 | The actual input family controls wrap tails in norm. | PROVED | DERIVED | [Proof](../03-research/phase-387-streaming-pointer/FINAL-MEMO.md) |
+| STRP3 | A finite Fourier register approximates the full instrument on the specified states. | PROVED | DERIVED | [Proof](../03-research/phase-387-streaming-pointer/FINAL-MEMO.md) |
+| STRP4 | The paid risk gap survives eight-qubit carry truncation and random translations. | PROVED | DERIVED | [Proof](../03-research/phase-387-streaming-pointer/FINAL-MEMO.md) |
+| JEV1 | The pooled quantum trace bounds collective signal risk from below. | PROVED | DERIVED | [Proof](../03-research/phase-386-joint-envelope/FINAL-MEMO.md) |
+| JEV2 | A corrected weighted pointer measures both disk coordinates in expectation. | PROVED | DERIVED | [Proof](../03-research/phase-386-joint-envelope/FINAL-MEMO.md) |
+| JEV3 | Gaussian backaction has a convergent matrix variance expansion. | PROVED | DERIVED | [Proof](../03-research/phase-386-joint-envelope/FINAL-MEMO.md) |
+| JEV4 | A paid calibrated joint record beats the collective signal-only minimax bound. | PROVED | DERIVED | [Proof](../03-research/phase-386-joint-envelope/FINAL-MEMO.md) |
+| CPO1 | The randomized spin pointer has an exact two-axis variance formula. | PROVED | DERIVED | [Proof](../03-research/phase-385-collective-pointer/FINAL-MEMO.md) |
+| CPO2 | Eight-copy signal batches beat the fixed BLC4 estimator with pilots included. | PROVED | DERIVED | [Proof](../03-research/phase-385-collective-pointer/FINAL-MEMO.md) |
+| RDR1 | The purified phase average has an exact radial score law. | PROVED | DERIVED | [Proof](../03-research/phase-384-radial-record/FINAL-MEMO.md) |
+| RDR2 | A scalar integrated drive bound prices the radial score. | PROVED | DERIVED | [Proof](../03-research/phase-384-radial-record/FINAL-MEMO.md) |
+| RDR3 | The calibrated biased risk gap survives fresh adaptive invariant field branches. | PROVED | DERIVED | [Proof](../03-research/phase-384-radial-record/FINAL-MEMO.md) |
+| BLC1 | A radial measurement attains the single-copy signal trace at fixed loss. | PROVED | DERIVED | [Proof](../03-research/phase-383-biased-loss/FINAL-MEMO.md) |
+| BLC2 | A prior lower bound covers adaptive schedules with biased signal estimators. | PROVED | DERIVED | [Proof](../03-research/phase-383-biased-loss/FINAL-MEMO.md) |
+| BLC3 | The fixed nominal score has uniform total variance over the transmission interval. | PROVED | DERIVED | [Proof](../03-research/phase-383-biased-loss/FINAL-MEMO.md) |
+| BLC4 | A 2000-pilot correction certifies a strict disk-risk advantage under common loss. | PROVED | DERIVED | [Proof](../03-research/phase-383-biased-loss/FINAL-MEMO.md) |
+| VLE1 | Purifying the lost bath gives a two-mode upper experiment per rail with a positive score kernel. | PROVED | DERIVED | [Proof](../03-research/phase-382-loss-envelope/FINAL-MEMO.md) |
+| VLE2 | A rational polynomial bound controls all pooled directional allocations. | PROVED | DERIVED | [Proof](../03-research/phase-382-loss-envelope/FINAL-MEMO.md) |
+| VLE3 | A 1414-slot design separates known-loss directional and locally unbiased two-coordinate comparisons. | PROVED | DERIVED | [Proof](../03-research/phase-382-loss-envelope/FINAL-MEMO.md) |
+| PIF1 | Signal directional information is maximized by 784 equal active releases. | PROVED | DERIVED | [Proof](../03-research/phase-381-pooled-information/FINAL-MEMO.md) |
+| PIF2 | Full-field directional supremum follows the concave half-cost tanh law. | PROVED | DERIVED | [Proof](../03-research/phase-381-pooled-information/FINAL-MEMO.md) |
+| PIF3 | A causal real pulse and complementary field mode approach the envelope. | PROVED | DERIVED | [Proof](../03-research/phase-381-pooled-information/FINAL-MEMO.md) |
+| PIF4 | A four-count schedule beats the exact locally unbiased adaptive signal-only disk risk. | PROVED | DERIVED | [Proof](../03-research/phase-381-pooled-information/FINAL-MEMO.md) |
+| PIF5 | The strict ideal pooled risk separation survives arbitrary signal-only estimator bias. | PROVED | DERIVED | [Proof](../03-research/phase-381-pooled-information/FINAL-MEMO.md) |
+| MDC1 | A paired variance bound survives correlated classical reports with local marginals. | PROVED | DERIVED | [Proof](../03-research/phase-380-matched-drive/FINAL-MEMO.md) |
+| MDC2 | Concentration reverses the fixed-estimator comparison under both pooled budgets. | PROVED | DERIVED | [Proof](../03-research/phase-380-matched-drive/FINAL-MEMO.md) |
+| PLR1 | A concentrated signal-only estimator has uniform risk below .0018. | PROVED | DERIVED | [Proof](../03-research/phase-379-pooled-release/FINAL-MEMO.md) |
+| PLR2 | The weak SPF3 estimator fails to dominate under pooled release. | NO-GO | KILLED | [Proof](../03-research/phase-379-pooled-release/FINAL-MEMO.md) |
+| PLR3 | Integrated coupling strictly increases for this particular concentration. | PROVED | DERIVED | [Proof](../03-research/phase-379-pooled-release/FINAL-MEMO.md) |
+| SPF1 | A conjugation overlap bounds thermal loading under emitter phase control. | PROVED | DERIVED | [Proof](../03-research/phase-378-source-phase/FINAL-MEMO.md) |
+| SPF2 | Adaptive weak source shaping admits a uniform hybrid angular lower bound. | PROVED | DERIVED | [Proof](../03-research/phase-378-source-phase/FINAL-MEMO.md) |
+| SPF3 | Real calibration maintains the finite gap inside 100000 trials. | PROVED | DERIVED | [Proof](../03-research/phase-378-source-phase/FINAL-MEMO.md) |
+| CME1 | Weak memory release gives an exact field covariance and sharp-sea hole budget. | PROVED | DERIVED | [Proof](../03-research/phase-377-causal-emission/FINAL-MEMO.md) |
+| CME2 | A cosine-power carrier suppresses thermal and scattering contamination. | PROVED | DERIVED | [Proof](../03-research/phase-377-causal-emission/FINAL-MEMO.md) |
+| CME3 | Paid physical pilots and private swaps give a fixed-source hybrid risk ratio below .27. | PROVED | DERIVED | [Proof](../03-research/phase-377-causal-emission/FINAL-MEMO.md) |
+| CME4 | Emission and capture have finite peak and rate requirements. | PROVED | DERIVED | [Proof](../03-research/phase-377-causal-emission/FINAL-MEMO.md) |
+| CME5 | The fixed-source lower bound fails for freely programmable emission. | NO-GO | KILLED | [Proof](../03-research/phase-377-causal-emission/FINAL-MEMO.md) |
+| SWC1 | A positive-frequency calibration pair has a specified occupation tolerance. | PROVED | DERIVED | [Proof](../03-research/phase-376-swapped-calibration/FINAL-MEMO.md) |
+| SWC2 | Private exchange removes differential offsets from the mean signed contrast. | PROVED | DERIVED | [Proof](../03-research/phase-376-swapped-calibration/FINAL-MEMO.md) |
+| SWC3 | Paid pilot and population sampling bounds preserve a finite hybrid risk gap. | PROVED | DERIVED | [Proof](../03-research/phase-376-swapped-calibration/FINAL-MEMO.md) |
+| SWC4 | Setting-dependent offsets can mask the mean signed contrast. | NO-GO | KILLED | [Proof](../03-research/phase-376-swapped-calibration/FINAL-MEMO.md) |
+| QPT1 | A broadened modular pair gives controlled cropped and quiet-port transmission. | PROVED | DERIVED | [Proof](../03-research/phase-375-quiet-port/FINAL-MEMO.md) |
+| QPT2 | A low-frequency continuity estimate bounds quiet-port thermal contamination. | PROVED | DERIVED | [Proof](../03-research/phase-375-quiet-port/FINAL-MEMO.md) |
+| QPT3 | Two counts retain a hybrid minimax gap with common unknown gain. | PROVED | DERIVED | [Proof](../03-research/phase-375-quiet-port/FINAL-MEMO.md) |
+| QPT4 | Rms frequencies of the detector and positive-energy source are below 31/T and 44/T. | PROVED | DERIVED | [Proof](../03-research/phase-375-quiet-port/FINAL-MEMO.md) |
+| QPT5 | Scalar capture has explicit finite coupling and slew caps. | PROVED | DERIVED | [Proof](../03-research/phase-375-quiet-port/FINAL-MEMO.md) |
+| HYA1 | A radius oracle dominates fresh-copy hybrid allocations and yields an angular risk bound. | PROVED | DERIVED | [Proof](../03-research/phase-374-hybrid-angle/FINAL-MEMO.md) |
+| HYA2 | A modified common schedule separates the hybrid at 100000 copies. | PROVED | DERIVED | [Proof](../03-research/phase-374-hybrid-angle/FINAL-MEMO.md) |
+| HYA3 | The selected Gaussian port has centered frequency spread exceeding 600000 inverse aperture durations. | PROVED | DERIVED | [Proof](../03-research/phase-374-hybrid-angle/FINAL-MEMO.md) |
+| CHR1 | Gaussian modular profiles produce a finite-energy positive source with controlled transmission. | PROVED | DERIVED | [Proof](../03-research/phase-373-channel-coherences/FINAL-MEMO.md) |
+| CHR2 | Opposite quadratic variance terms cancel for the two-axis total-count schedule. | PROVED | DERIVED | [Proof](../03-research/phase-373-channel-coherences/FINAL-MEMO.md) |
+| CHR3 | Joint aperture signal and channel-preserving records have separate minimax lower bounds. | PROVED | DERIVED | [Proof](../03-research/phase-373-channel-coherences/FINAL-MEMO.md) |
+| CHR4 | Fixed gain and a common thermal complement preserve the risk gap within stated tolerances. | PROVED | DERIVED | [Proof](../03-research/phase-373-channel-coherences/FINAL-MEMO.md) |
+| CHR5 | The selected profiles admit finite energy moments and finite-slew Markov capture. | PROVED | DERIVED | [Proof](../03-research/phase-373-channel-coherences/FINAL-MEMO.md) |
+| API1 | Fixed independent environmental access cannot outperform unrestricted incident POVMs. | PROVED | DERIVED | [Proof](../03-research/phase-372-aperture-information/FINAL-MEMO.md) |
+| API2 | Principal angles bound passive Fisher information at fixed counter count. | PROVED | DERIVED | [Proof](../03-research/phase-372-aperture-information/FINAL-MEMO.md) |
+| API3 | Half-filled projection model attains the directional upper envelope. | PROVED | DERIVED | [Proof](../03-research/phase-372-aperture-information/FINAL-MEMO.md) |
+| API4 | Positive-energy embeddings approach that envelope for an actual sharp sea and bounded time interval. | PROVED | DERIVED | [Proof](../03-research/phase-372-aperture-information/FINAL-MEMO.md) |
+| PBL1 | An unshifted real even bank cannot realize DPA1 by electron-only injection. | NO-GO | KILLED | [Proof](../03-research/phase-371-positive-band/FINAL-MEMO.md) |
+| PBL2 | Finite positive-band precompensation gives the exact detected covariance. | PROVED | DERIVED | [Proof](../03-research/phase-371-positive-band/FINAL-MEMO.md) |
+| PBL3 | Excess marginal blindness and the finite risk gap survive the intrinsic incident signal comparison. | PROVED | DERIVED | [Proof](../03-research/phase-371-positive-band/FINAL-MEMO.md) |
+| PBL4 | Sea cross correlations cannot explain the required block in the shifted bank. | NO-GO | KILLED | [Proof](../03-research/phase-371-positive-band/FINAL-MEMO.md) |
+| DPA1 | A three-axis continuous ambiguity survives full time-only or energy-only counting under sign reversal at symmetric nuisance. | PROVED | DERIVED | [Proof](../03-research/phase-370-differential-pauli/FINAL-MEMO.md) |
+| DPA2 | Differential counts control total risk with real reference anisotropy and bounded imaginary drift. | PROVED | DERIVED | [Proof](../03-research/phase-370-differential-pauli/FINAL-MEMO.md) |
+| DPA3 | The four-counter risk is below 54 percent of the ideal signal-only minimax lower bound. | PROVED | DERIVED | [Proof](../03-research/phase-370-differential-pauli/FINAL-MEMO.md) |
+| DPA4 | A passive Markov memory realizes the noisy mode compression with finite peak and slew. | PROVED | DERIVED | [Proof](../03-research/phase-370-differential-pauli/FINAL-MEMO.md) |
+| RFD1 | Exact local efficient information with paid offset measurements. | PROVED | DERIVED | [Proof](../03-research/phase-369-reference-drift/FINAL-MEMO.md) |
+| RFD2 | Ordinary offset calibration cannot restore a strict local gain. | NO-GO | KILLED | [Proof](../03-research/phase-369-reference-drift/FINAL-MEMO.md) |
+| RFD3 | A tilted Gaussian family precludes large minimax gain at 100000 shots. | PROVED | DERIVED | [Proof](../03-research/phase-369-reference-drift/FINAL-MEMO.md) |
+| RFD4 | Opposite signal shifts cancel common offset information loss. | PROVED | DERIVED | [Proof](../03-research/phase-369-reference-drift/FINAL-MEMO.md) |
+| PSC1 | Passive directional information equals a rank-constrained one-body score quotient. | PROVED | DERIVED | [Proof](../03-research/phase-368-passive-score/FINAL-MEMO.md) |
+| PSC2 | Normalized particle and hole correlations bound counter-matched efficient information. | PROVED | DERIVED | [Proof](../03-research/phase-368-passive-score/FINAL-MEMO.md) |
+| PSC3 | Paid pilot and passive joint counts separate continuous occupation risk at 100000 copies. | PROVED | DERIVED | [Proof](../03-research/phase-368-passive-score/FINAL-MEMO.md) |
+| CUB1 | Gaussian mutual information is at most twice log two times doubled cross nuclear norm, sharply. | PROVED | DERIVED | [Proof](../03-research/phase-367-correlation-budget/FINAL-MEMO.md) |
+| CUB2 | Correlation, entropy defect and nuisance cost control finite-copy reward advantage over simulation. | PROVED | DERIVED | [Proof](../03-research/phase-367-correlation-budget/FINAL-MEMO.md) |
+| CUB3 | The bound extends to continuum CAR effects with explicit chiral aperture escape correction. | PROVED | DERIVED | [Proof](../03-research/phase-367-correlation-budget/FINAL-MEMO.md) |
+| CUB4 | Zero cross covariance need not eliminate a continuous estimation gain beyond Wick. | NO-GO | KILLED | [Proof](../03-research/phase-367-correlation-budget/FINAL-MEMO.md) |
+| CTR1 | Recurrent contacts force a common zero threshold. | PROVED | DERIVED | [Proof](../03-research/phase-366-contact-reset/FINAL-MEMO.md) |
+| CTR2 | A four-site reset respects both amplitude bounds. | PROVED | DERIVED | [Proof](../03-research/phase-366-contact-reset/FINAL-MEMO.md) |
+| CTR3 | Longest-gap selection suppresses correction price even with clustered sites. | PROVED | DERIVED | [Proof](../03-research/phase-366-contact-reset/FINAL-MEMO.md) |
+| CTR4 | Every attained global twelve-command optimum has a finite affine partition for 0<D≤4. | PROVED | DERIVED | [Proof](../03-research/phase-366-contact-reset/FINAL-MEMO.md) |
+| IRS1 | Four separated slope exchanges restore the command and both pole states exactly under punctured slack. | PROVED | DERIVED | [Proof](../03-research/phase-365-interior-reset/FINAL-MEMO.md) |
+| IRS2 | Separated resets retain a fifth-order transverse price on either side. | PROVED | DERIVED | [Proof](../03-research/phase-365-interior-reset/FINAL-MEMO.md) |
+| IRS3 | One-sided accumulation requires recurrent rail contact by an accumulating command. | PROVED | DERIVED | [Proof](../03-research/phase-365-interior-reset/FINAL-MEMO.md) |
+| SCV1 | Decoder rotation gives a common positive curvature matrix for accumulating indices. | PROVED | DERIVED | [Proof](../03-research/phase-364-switch-curvature/FINAL-MEMO.md) |
+| SCV2 | Secant widths control terminal weights. | PROVED | DERIVED | [Proof](../03-research/phase-364-switch-curvature/FINAL-MEMO.md) |
+| SCV3 | Interior endpoints require r_i≤R/84. | PROVED | DERIVED | [Proof](../03-research/phase-364-switch-curvature/FINAL-MEMO.md) |
+| SCV4 | Rail and interior prices exclude terminal accumulation for twelve commands. | PROVED | DERIVED | [Proof](../03-research/phase-364-switch-curvature/FINAL-MEMO.md) |
+| RAI1 | Rail-safe switching weight lower bound | PROVED | DERIVED | [Proof](../03-research/phase-363-terminal-rails/FINAL-MEMO.md) |
+| RAI2 | Relative affine stretch | PROVED | DERIVED | [Proof](../03-research/phase-363-terminal-rails/FINAL-MEMO.md) |
+| RAI3 | Terminal oscillation necessary | PROVED | DERIVED | [Proof](../03-research/phase-363-terminal-rails/FINAL-MEMO.md) |
+| PAC1 | Quadratic transverse value | PROVED | DERIVED | [Proof](../03-research/phase-362-partial-accumulation/FINAL-MEMO.md) |
+| PAC2 | Individual suffix coercivity | PROVED | DERIVED | [Proof](../03-research/phase-362-partial-accumulation/FINAL-MEMO.md) |
+| PAC3 | Terminal switch spacing off the rails | PROVED | DERIVED | [Proof](../03-research/phase-362-partial-accumulation/FINAL-MEMO.md) |
+| DJT1 | Strict terminal sensitivity | PROVED | DERIVED | [Proof](../03-research/phase-361-degenerate-gradients/FINAL-MEMO.md) |
+| DJT2 | No common accumulation | PROVED | DERIVED | [Proof](../03-research/phase-361-degenerate-gradients/FINAL-MEMO.md) |
+| DJT3 | Collapsing code obstruction | NO-GO | DERIVED | [Proof](../03-research/phase-361-degenerate-gradients/FINAL-MEMO.md) |
+| SWJ1 | Necessary switch accumulation jets | PROVED | DERIVED | [Proof](../03-research/phase-360-switch-accumulation/FINAL-MEMO.md) |
+| SWJ2 | Five-moment replacement with eighteen pieces per cell | PROVED | DERIVED | [Proof](../03-research/phase-360-switch-accumulation/FINAL-MEMO.md) |
+| SWJ3 | Cubic and sixth-order approximation rates | PROVED | DERIVED | [Proof](../03-research/phase-360-switch-accumulation/FINAL-MEMO.md) |
+| FSA1 | Deletion and strict orthogonal gain | PROVED | DERIVED | [Proof](../03-research/phase-359-forced-saturation/FINAL-MEMO.md) |
+| FSA2 | All twelve commands must saturate | PROVED | DERIVED | [Proof](../03-research/phase-359-forced-saturation/FINAL-MEMO.md) |
+| FSA3 | Extreme command and finite hull geometry | PROVED | DERIVED | [Proof](../03-research/phase-359-forced-saturation/FINAL-MEMO.md) |
+| SPL1 | Necessary saturation for missed settings | PROVED | DERIVED | [Proof](../03-research/phase-358-signal-splitting/FINAL-MEMO.md) |
+| SPL2 | Strict four-command improvement using original projections | PROVED | DERIVED | [Proof](../03-research/phase-358-signal-splitting/FINAL-MEMO.md) |
+| DSP1 | Exact Gaussian decision subspace | PROVED | DERIVED | [Proof](../03-research/phase-357-decision-span/FINAL-MEMO.md) |
+| DSP2 | Connected conflicts force eleven projections on full-rank codes | PROVED | DERIVED | [Proof](../03-research/phase-357-decision-span/FINAL-MEMO.md) |
+| DSP3 | Two-level discarded direction obstruction | PROVED | DERIVED | [Proof](../03-research/phase-357-decision-span/FINAL-MEMO.md) |
+| JCF1 | Three-way exclusion on the local face | PROVED | DERIVED | [Proof](../03-research/phase-356-joint-conflicts/FINAL-MEMO.md) |
+| JCF2 | Nonduplicated slack penalty | PROVED | DERIVED | [Proof](../03-research/phase-356-joint-conflicts/FINAL-MEMO.md) |
+| JCF3 | Joint timing transfer | CONDITIONAL | DERIVED | [Proof](../03-research/phase-356-joint-conflicts/FINAL-MEMO.md) |
+| JGT1 | Shared table penalty | PROVED | DERIVED | [Proof](../03-research/phase-355-paired-tails/FINAL-MEMO.md) |
+| JGT2 | Uniform Gaussian conflict integral | PROVED | DERIVED | [Proof](../03-research/phase-355-paired-tails/FINAL-MEMO.md) |
+| JGT3 | Improved timing transfer | CONDITIONAL | DERIVED | [Proof](../03-research/phase-355-paired-tails/FINAL-MEMO.md) |
+| GCO1 | Attainment with eleven sufficient projections | PROVED | DERIVED | [Proof](../03-research/phase-354-global-constellations/FINAL-MEMO.md) |
+| GCO2 | Unique unrestricted reward crossing | PROVED | DERIVED | [Proof](../03-research/phase-354-global-constellations/FINAL-MEMO.md) |
+| GCO3 | Quadratic uniform grid error | PROVED | DERIVED | [Proof](../03-research/phase-354-global-constellations/FINAL-MEMO.md) |
+| TRW1 | Grouped ternary decoding | PROVED | DERIVED | [Proof](../03-research/phase-353-triangle-reward/FINAL-MEMO.md) |
+| TRW2 | Gaussian triangle integral and error | PROVED | DERIVED | [Proof](../03-research/phase-353-triangle-reward/FINAL-MEMO.md) |
+| TRW3 | Four-aperture conditional obstruction | CONDITIONAL | DERIVED | [Proof](../03-research/phase-353-triangle-reward/FINAL-MEMO.md) |
+| MWF1 | Exact line optimum with three signals | PROVED | DERIVED | [Proof](../03-research/phase-352-multiple-waveforms/FINAL-MEMO.md) |
+| MWF2 | Two directions beat every line | PROVED | DERIVED | [Proof](../03-research/phase-352-multiple-waveforms/FINAL-MEMO.md) |
+| MWF3 | Line exposure and multidimensional obstruction | CONDITIONAL | DERIVED | [Proof](../03-research/phase-352-multiple-waveforms/FINAL-MEMO.md) |
+| DRL1 | All-waveform decision envelope | PROVED | DERIVED | [Proof](../03-research/phase-351-decision-leakage/FINAL-MEMO.md) |
+| DRL2 | Exact binary reward | PROVED | DERIVED | [Proof](../03-research/phase-351-decision-leakage/FINAL-MEMO.md) |
+| DRL3 | Conditional timing transfer | CONDITIONAL | DERIVED | [Proof](../03-research/phase-351-decision-leakage/FINAL-MEMO.md) |
+| CWN1 | Sharp fixed-covariance radius | PROVED | DERIVED | [Proof](../03-research/phase-350-commitment-window/FINAL-MEMO.md) |
+| CWN2 | Clipped binary capacity on the stated interval | PROVED | DERIVED | [Proof](../03-research/phase-350-commitment-window/FINAL-MEMO.md) |
+| CWN3 | Certified exposure crossings | PROVED | DERIVED | [Proof](../03-research/phase-350-commitment-window/FINAL-MEMO.md) |
+| CWN4 | Conditional delay transfer | CONDITIONAL | DERIVED | [Proof](../03-research/phase-350-commitment-window/FINAL-MEMO.md) |
+| CDR1 | Continuous drive two-tap residual | PROVED | DERIVED | [Proof](../03-research/phase-349-continuous-drive/FINAL-MEMO.md) |
+| CDR2 | Repeated single-tap obstruction | PROVED | DERIVED | [Proof](../03-research/phase-349-continuous-drive/FINAL-MEMO.md) |
+| CDR3 | Continuous monitored transfer | CONDITIONAL | DERIVED | [Proof](../03-research/phase-349-continuous-drive/FINAL-MEMO.md) |
+| CDR4 | Predictable continuation gives zero-tap information certificate | CONDITIONAL | DERIVED | [Proof](../03-research/phase-349-continuous-drive/FINAL-MEMO.md) |
+| SLB1 | Two-tap sufficient drive envelope | PROVED | DERIVED | [Proof](../03-research/phase-348-slew-bank/FINAL-MEMO.md) |
+| SLB2 | One-tap impossibility and amplitude-only control | PROVED | DERIVED | [Proof](../03-research/phase-348-slew-bank/FINAL-MEMO.md) |
+| SLB3 | Finite two-tap budget | CONDITIONAL | DERIVED | [Proof](../03-research/phase-348-slew-bank/FINAL-MEMO.md) |
+| CPL1 | Sharp blind energy for a causal pole | PROVED | DERIVED | [Proof](../03-research/phase-347-causal-leakage/FINAL-MEMO.md) |
+| CPL2 | No finite-bank protection from a pole alone | NO-GO | DERIVED | [Proof](../03-research/phase-347-causal-leakage/FINAL-MEMO.md) |
+| CPL3 | Eight-tap conditional certificate | CONDITIONAL | DERIVED | [Proof](../03-research/phase-347-causal-leakage/FINAL-MEMO.md) |
+| MEMG1 | Cumulative gain gate | PROVED | DERIVED | [Proof](../03-research/phase-346-monitor-memory/FINAL-MEMO.md) |
+| MEMG2 | Adaptive two-delay calibration envelope | PROVED | DERIVED | [Proof](../03-research/phase-346-monitor-memory/FINAL-MEMO.md) |
+| MEMG3 | Bounded noise power transfer | CONDITIONAL | DERIVED | [Proof](../03-research/phase-346-monitor-memory/FINAL-MEMO.md) |
+| MEMG4 | Almost invisible continuum channels | NO-GO | DERIVED | [Proof](../03-research/phase-346-monitor-memory/FINAL-MEMO.md) |
+| SEN1 | Realized divergence charge for adaptive channels | PROVED | DERIVED | [Proof](../03-research/phase-345-source-energy/FINAL-MEMO.md) |
+| SEN2 | Gaussian noisy tap correction | PROVED | DERIVED | [Proof](../03-research/phase-345-source-energy/FINAL-MEMO.md) |
+| SEN3 | Burst power with additional monitor observations | CONDITIONAL | DERIVED | [Proof](../03-research/phase-345-source-energy/FINAL-MEMO.md) |
+| SEN4 | Unmonitored setting copy defeats tap certification | NO-GO | DERIVED | [Proof](../03-research/phase-345-source-energy/FINAL-MEMO.md) |
+| MLG1 | Yes-only simulation at matched leakage | NO-GO | DERIVED | [Proof](../03-research/phase-344-matched-leakage/FINAL-MEMO.md) |
+| MLG2 | Finite two-sided conditional power | CONDITIONAL | DERIVED | [Proof](../03-research/phase-344-matched-leakage/FINAL-MEMO.md) |
+| MLG3 | Average leakage permits block simulation | NO-GO | DERIVED | [Proof](../03-research/phase-344-matched-leakage/FINAL-MEMO.md) |
+| DUA1 | Two-sided factors and exact classical leakage price | PROVED | DERIVED | [Proof](../03-research/phase-343-dual-audit/FINAL-MEMO.md) |
+| DUA2 | Thermal and isotropic finite power | CONDITIONAL | DERIVED | [Proof](../03-research/phase-343-dual-audit/FINAL-MEMO.md) |
+| DUA3 | Restricted mismatch-only converse | PROVED | DERIVED | [Proof](../03-research/phase-343-dual-audit/FINAL-MEMO.md) |
+| SLI1 | Common equalizer under sparse settings | PROVED | DERIVED | [Proof](../03-research/phase-342-sparse-leakage/FINAL-MEMO.md) |
+| SLI2 | Exact one-arm transcript prices | PROVED | DERIVED | [Proof](../03-research/phase-342-sparse-leakage/FINAL-MEMO.md) |
+| SLI3 | Finite sensitivity and block prices | PROVED | DERIVED | [Proof](../03-research/phase-342-sparse-leakage/FINAL-MEMO.md) |
+| SATG1 | Eight minimum designs allow deterministic half-win targets | PROVED | DERIVED | [Proof](../03-research/phase-341-sparse-audit/FINAL-MEMO.md) |
+| SATG2 | Sparse size and corrected audit demand envelope | PROVED | DERIVED | [Proof](../03-research/phase-341-sparse-audit/FINAL-MEMO.md) |
+| SATG3 | Correlated thermal audit transfer | CONDITIONAL | DERIVED | [Proof](../03-research/phase-341-sparse-audit/FINAL-MEMO.md) |
+| SCL1 | Exact projected coefficient region | PROVED | DERIVED | [Proof](../03-research/phase-340-sparse-ceiling/FINAL-MEMO.md) |
+| SCL2 | Twelve signed pairs necessary and sufficient | PROVED | DERIVED | [Proof](../03-research/phase-340-sparse-ceiling/FINAL-MEMO.md) |
+| SCL3 | Common binary response cancellation | PROVED | DERIVED | [Proof](../03-research/phase-340-sparse-ceiling/FINAL-MEMO.md) |
+| MCT1 | Forest completion for occupation tables | PROVED | DERIVED | [Proof](../03-research/phase-339-missing-contexts/FINAL-MEMO.md) |
+| MCT2 | Cycle criterion for uniform hit | PROVED | DERIVED | [Proof](../03-research/phase-339-missing-contexts/FINAL-MEMO.md) |
+| MCT3 | All minimal six-context designs admit local simulation | PROVED | DERIVED | [Proof](../03-research/phase-339-missing-contexts/FINAL-MEMO.md) |
+| KST1 | Weighted binary claims preserve size and audit demand bounds | PROVED | DERIVED | [Proof](../03-research/phase-338-known-settings/FINAL-MEMO.md) |
+| KST2 | Thermal miss ceiling at seventy percent setting floor | CONDITIONAL | DERIVED | [Proof](../03-research/phase-338-known-settings/FINAL-MEMO.md) |
+| KST3 | One missing setting can hide a change of uniform hit probability | NO-GO | DERIVED | [Proof](../03-research/phase-338-known-settings/FINAL-MEMO.md) |
+| SDP1 | Sharp conditional variation and designated information cost | PROVED | DERIVED | [Proof](../03-research/phase-337-setting-dependence/FINAL-MEMO.md) |
+| SDP2 | Full CHSH benchmark and designated comparison | PROVED | DERIVED | [Proof](../03-research/phase-337-setting-dependence/FINAL-MEMO.md) |
+| SDP3 | Thermal test under small conditional bias | CONDITIONAL | DERIVED | [Proof](../03-research/phase-337-setting-dependence/FINAL-MEMO.md) |
+| SDP4 | Hall and Branciard unrestricted CHSH price | CITED | KNOWN | [Proof](../03-research/phase-337-setting-dependence/FINAL-MEMO.md) |
+| BIC1 | Binary designated claim size | PROVED | DERIVED | [Proof](../03-research/phase-336-binary-claim/FINAL-MEMO.md) |
+| BIC2 | Conditional reciprocal comparison | CONDITIONAL | DERIVED | [Proof](../03-research/phase-336-binary-claim/FINAL-MEMO.md) |
+| BIC3 | Direct defect moment bound | PROVED | DERIVED | [Proof](../03-research/phase-336-binary-claim/FINAL-MEMO.md) |
+| BIC4 | Randomized binary retrieval budgets | CONDITIONAL | DERIVED | [Proof](../03-research/phase-336-binary-claim/FINAL-MEMO.md) |
+| BIC5 | Cross-site designation cancels both marginals | PROVED | DERIVED | [Proof](../03-research/phase-336-binary-claim/FINAL-MEMO.md) |
+| BIC6 | Fixed designation with 3350-bit cap | CONDITIONAL | DERIVED | [Proof](../03-research/phase-336-binary-claim/FINAL-MEMO.md) |
+| MAC1 | Directional converse for mixed adaptive audits | PROVED | DERIVED | [Proof](../03-research/phase-335-mixed-access/FINAL-MEMO.md) |
+| MAC2 | Sparse ternary claim audit has size at most one per billion | PROVED | DERIVED | [Proof](../03-research/phase-335-mixed-access/FINAL-MEMO.md) |
+| MAC3 | One-bit thermal audit power with double-error accounting | CONDITIONAL | DERIVED | [Proof](../03-research/phase-335-mixed-access/FINAL-MEMO.md) |
+| LCV1 | Sharp uniform local domination for the ideal binary axes | PROVED | DERIVED | [Proof](../03-research/phase-334-local-cover/FINAL-MEMO.md) |
+| LCV2 | Adaptive paired retrieval requires a cap of at least 161 | PROVED | DERIVED | [Proof](../03-research/phase-334-local-cover/FINAL-MEMO.md) |
+| LCV3 | Fixed-side transcript simulation | NO-GO | DERIVED | [Proof](../03-research/phase-334-local-cover/FINAL-MEMO.md) |
+| LCV4 | One-side postcommitment challenge | CONDITIONAL | DERIVED | [Proof](../03-research/phase-334-local-cover/FINAL-MEMO.md) |
+| SAR1 | Selective audit size with hard cap | PROVED | DERIVED | [Proof](../03-research/phase-333-selective-audit/FINAL-MEMO.md) |
+| SAR2 | Thermal missed detection below 306 per trillion | CONDITIONAL | DERIVED | [Proof](../03-research/phase-333-selective-audit/FINAL-MEMO.md) |
+| SAR3 | Retrieval accounting and simulation converse | PROVED | DERIVED | [Proof](../03-research/phase-333-selective-audit/FINAL-MEMO.md) |
+| PCH1 | Sharp post-response local ceiling | PROVED | DERIVED | [Proof](../03-research/phase-332-private-parity/FINAL-MEMO.md) |
+| PCH2 | Exact partial disclosure penalty and spoofing boundary | PROVED | DERIVED | [Proof](../03-research/phase-332-private-parity/FINAL-MEMO.md) |
+| PCH3 | Audited thermal parity test with finite tails | CONDITIONAL | DERIVED | [Proof](../03-research/phase-332-private-parity/FINAL-MEMO.md) |
+| OET1 | Sharp local ceiling under conditional setting leakage | PROVED | DERIVED | [Proof](../03-research/phase-331-ordered-effects/FINAL-MEMO.md) |
+| OET2 | Increasing event order with local classical feedback | PROVED | DERIVED | [Proof](../03-research/phase-331-ordered-effects/FINAL-MEMO.md) |
+| OET3 | Detuned gate diagonal lower score | PROVED | DERIVED | [Proof](../03-research/phase-331-ordered-effects/FINAL-MEMO.md) |
+| OET4 | Thermal line test with leakage and detuning | CONDITIONAL | DERIVED | [Proof](../03-research/phase-331-ordered-effects/FINAL-MEMO.md) |
+| BPT1 | Joint binary electronics reduce to a parity coefficient | PROVED | DERIVED | [Proof](../03-research/phase-330-blind-parity/FINAL-MEMO.md) |
+| BPT2 | Conditional convex Gaussian and local ceilings with joint postprocessing | PROVED | DERIVED | [Proof](../03-research/phase-330-blind-parity/FINAL-MEMO.md) |
+| BPT3 | Correlated chiral sea two-counter test at 40000 trials | CONDITIONAL | DERIVED | [Proof](../03-research/phase-330-blind-parity/FINAL-MEMO.md) |
+| BWK1 | Exchange twins from a continuous-band mixture | NO-GO | DERIVED | [Proof](../03-research/phase-329-blind-wick/FINAL-MEMO.md) |
+| BWK2 | Relative slope beyond Wick in three settings | PROVED | DERIVED | [Proof](../03-research/phase-329-blind-wick/FINAL-MEMO.md) |
+| BWK3 | Blind determinant equivalence at every accessible order | PROVED | DERIVED | [Proof](../03-research/phase-329-blind-wick/FINAL-MEMO.md) |
+| BWK4 | Fixed counter order misses higher parity perturbations | NO-GO | DERIVED | [Proof](../03-research/phase-329-blind-wick/FINAL-MEMO.md) |
+| UAS1 | Stationary gain-independent relative slope | PROVED | DERIVED | [Proof](../03-research/phase-328-upstream-assignment/FINAL-MEMO.md) |
+| UAS2 | Exact nonzero stationary scale fiber | PROVED | DERIVED | [Proof](../03-research/phase-328-upstream-assignment/FINAL-MEMO.md) |
+| UAS3 | Paid upstream standards bound absolute slope risk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-328-upstream-assignment/FINAL-MEMO.md) |
+| UAS4 | Fixed capture comparison including upstream controls | CONDITIONAL | DERIVED | [Proof](../03-research/phase-328-upstream-assignment/FINAL-MEMO.md) |
+| PTA1 | Vacuum transfer gives exact scalar attenuation and rotation | PROVED | DERIVED | [Proof](../03-research/phase-327-transfer-ambiguity/FINAL-MEMO.md) |
+| PTA2 | Integrated transfer coupling cost | PROVED | DERIVED | [Proof](../03-research/phase-327-transfer-ambiguity/FINAL-MEMO.md) |
+| PTA3 | Matched finite transfer risk separation | CONDITIONAL | DERIVED | [Proof](../03-research/phase-327-transfer-ambiguity/FINAL-MEMO.md) |
+| PTA4 | Unknown differential capture erases opposite slopes | NO-GO | DERIVED | [Proof](../03-research/phase-327-transfer-ambiguity/FINAL-MEMO.md) |
+| SPC1 | Shared phases cannot be averaged independently | NO-GO | DERIVED | [Proof](../03-research/phase-326-shared-phase-cost/FINAL-MEMO.md) |
+| SPC2 | Variation and product bound on phase errors | PROVED | DERIVED | [Proof](../03-research/phase-326-shared-phase-cost/FINAL-MEMO.md) |
+| SPC3 | Paid two-drive response separation | CONDITIONAL | DERIVED | [Proof](../03-research/phase-326-shared-phase-cost/FINAL-MEMO.md) |
+| SPC4 | Monotone single-drive separation through twelve periods | CONDITIONAL | DERIVED | [Proof](../03-research/phase-326-shared-phase-cost/FINAL-MEMO.md) |
+| ATM1 | Hidden temporal coherence defeats uniform quadratic response | NO-GO | DERIVED | [Proof](../03-research/phase-325-aperture-mixing/FINAL-MEMO.md) |
+| ATM2 | Phase averaging bounds arbitrary CAR count error quadratically | PROVED | DERIVED | [Proof](../03-research/phase-325-aperture-mixing/FINAL-MEMO.md) |
+| ATM3 | Finite continuum guard and risk certificates | CONDITIONAL | DERIVED | [Proof](../03-research/phase-325-aperture-mixing/FINAL-MEMO.md) |
+| SWB1 | Guarded risk separation with conditional contamination | PROVED | DERIVED | [Proof](../03-research/phase-324-switch-budget/FINAL-MEMO.md) |
+| SWB2 | First-order response under real two-mode mixing | CONDITIONAL | DERIVED | [Proof](../03-research/phase-324-switch-budget/FINAL-MEMO.md) |
+| SWB3 | Adversarial sign erasure at 1224 ppm | NO-GO | DERIVED | [Proof](../03-research/phase-324-switch-budget/FINAL-MEMO.md) |
+| PRS1 | Interleaved controls and physical exchange bound risk under oblivious drift | PROVED | DERIVED | [Proof](../03-research/phase-323-port-randomization/FINAL-MEMO.md) |
+| PRS2 | Fixed wiring has strictly higher minimax slope risk | PROVED | DERIVED | [Proof](../03-research/phase-323-port-randomization/FINAL-MEMO.md) |
+| PRS3 | Logical-label drift defeats the uniform guarantee | NO-GO | DERIVED | [Proof](../03-research/phase-323-port-randomization/FINAL-MEMO.md) |
+| PCR1 | Uniform slope MSE below .001986 with paid controls | PROVED | DERIVED | [Proof](../03-research/phase-322-paid-calibration/FINAL-MEMO.md) |
+| PCR2 | Calibrated efficient information guarantee | PROVED | DERIVED | [Proof](../03-research/phase-322-paid-calibration/FINAL-MEMO.md) |
+| PCR3 | Negative coincidence contrast fits four bits | PROVED | DERIVED | [Proof](../03-research/phase-322-paid-calibration/FINAL-MEMO.md) |
+| FPR1 | Fifteen-state exact surrogate stream | PROVED | DERIVED | [Proof](../03-research/phase-321-finite-price/FINAL-MEMO.md) |
+| FPR2 | Four-bit loss below 1390 ppm | PROVED | DERIVED | [Proof](../03-research/phase-321-finite-price/FINAL-MEMO.md) |
+| FPR3 | Terminal binary channel floor | PROVED | DERIVED | [Proof](../03-research/phase-321-finite-price/FINAL-MEMO.md) |
+| FPR4 | Five-bit paid flush costs 50 ppm | PROVED | DERIVED | [Proof](../03-research/phase-321-finite-price/FINAL-MEMO.md) |
+| RPR1 | 137 full shapes before sibling tests | PROVED | DERIVED | [Proof](../03-research/phase-320-return-pruning/FINAL-MEMO.md) |
+| RPR2 | No infinite cap-sixteen tree | PROVED | DERIVED | [Proof](../03-research/phase-320-return-pruning/FINAL-MEMO.md) |
+| RPR3 | Exact binary width five under FME1 | PROVED | DERIVED | [Proof](../03-research/phase-320-return-pruning/FINAL-MEMO.md) |
+| LLT1 | Connected full nodes lift locally at every depth | PROVED | DERIVED | [Proof](../03-research/phase-319-local-lift/FINAL-MEMO.md) |
+| LLT2 | Exactly 383 unordered two-round balanced escapes per edge deletion | PROVED | DERIVED | [Proof](../03-research/phase-319-local-lift/FINAL-MEMO.md) |
+| LLT3 | Some full descendant within six rounds in any infinite viable tree | PROVED | DERIVED | [Proof](../03-research/phase-319-local-lift/FINAL-MEMO.md) |
+| SSK1 | Complete normalized parent pool at fifteen | PROVED | DERIVED | [Proof](../03-research/phase-318-shared-slack/FINAL-MEMO.md) |
+| SSK2 | Twenty-two rounds force dimension at least sixteen | PROVED | DERIVED | [Proof](../03-research/phase-318-shared-slack/FINAL-MEMO.md) |
+| SSK3 | An edge deletion avoids forced full children at sixteen | PROVED | DERIVED | [Proof](../03-research/phase-318-shared-slack/FINAL-MEMO.md) |
+| LAY1 | Four-layer moment obstruction at fourteen | PROVED | DERIVED | [Proof](../03-research/phase-317-layer-obstruction/FINAL-MEMO.md) |
+| LAY2 | Seventeen rounds force dimension at least fifteen | PROVED | DERIVED | [Proof](../03-research/phase-317-layer-obstruction/FINAL-MEMO.md) |
+| ACT1 | Closed count router with 19 states | PROVED | DERIVED | [Proof](../03-research/phase-316-adaptive-cuts/FINAL-MEMO.md) |
+| ACT2 | Bounded total four-score Fisher loss | PROVED | DERIVED | [Proof](../03-research/phase-316-adaptive-cuts/FINAL-MEMO.md) |
+| ACT3 | No 18-state router within the fixed cut dictionary | NO-GO | DERIVED | [Proof](../03-research/phase-316-adaptive-cuts/FINAL-MEMO.md) |
+| ESC1 | Short collision exclusion | PROVED | DERIVED | [Proof](../03-research/phase-315-four-scores/FINAL-MEMO.md) |
+| ESC2 | Twelve-state obstruction | PROVED | DERIVED | [Proof](../03-research/phase-315-four-scores/FINAL-MEMO.md) |
+| ESC3 | Universal four-outcome carry | PROVED | DERIVED | [Proof](../03-research/phase-315-four-scores/FINAL-MEMO.md) |
+| FME1 | Finite score tree equivalence | PROVED | DERIVED | [Proof](../03-research/phase-314-finite-memory/FINAL-MEMO.md) |
+| FME2 | Cluster interpolation | PROVED | DERIVED | [Proof](../03-research/phase-314-finite-memory/FINAL-MEMO.md) |
+| FME3 | Uniform routing obstruction | PROVED | DERIVED | [Proof](../03-research/phase-314-finite-memory/FINAL-MEMO.md) |
+| FME4 | Noncollinear triple dimension | PROVED | DERIVED | [Proof](../03-research/phase-314-finite-memory/FINAL-MEMO.md) |
+| FME5 | Finite type pipeline | PROVED | DERIVED | [Proof](../03-research/phase-314-finite-memory/FINAL-MEMO.md) |
+| QMC1 | Four local loss identities | PROVED | DERIVED | [Proof](../03-research/phase-313-singular-memory/FINAL-MEMO.md) |
+| QMC2 | Bounded metric interpolation | PROVED | DERIVED | [Proof](../03-research/phase-313-singular-memory/FINAL-MEMO.md) |
+| QMC3 | Uniform qubit obstruction | PROVED | DERIVED | [Proof](../03-research/phase-313-singular-memory/FINAL-MEMO.md) |
+| QMC4 | Full rate classification | PROVED | DERIVED | [Proof](../03-research/phase-313-singular-memory/FINAL-MEMO.md) |
+| SCM1 | Classical one-bit classification | PROVED | DERIVED | [Proof](../03-research/phase-312-score-memory/FINAL-MEMO.md) |
+| SCM2 | Electron slope and intercept distinction | PROVED | DERIVED | [Proof](../03-research/phase-312-score-memory/FINAL-MEMO.md) |
+| SCM3 | Conditioned qubit obstruction | PROVED | DERIVED | [Proof](../03-research/phase-312-score-memory/FINAL-MEMO.md) |
+| PBR1 | Passive pair constraints | PROVED | DERIVED | [Proof](../03-research/phase-311-passive-bits/FINAL-MEMO.md) |
+| PBR2 | Immediate passive lower bound | PROVED | DERIVED | [Proof](../03-research/phase-311-passive-bits/FINAL-MEMO.md) |
+| PBR3 | Matched carry separation | CONDITIONAL | DERIVED | [Proof](../03-research/phase-311-passive-bits/FINAL-MEMO.md) |
+| PBR4 | Active extension counterexample | NO-GO | KILLED | [Proof](../03-research/phase-311-passive-bits/FINAL-MEMO.md) |
+| MPR1 | Immediate experiment reduction | PROVED | DERIVED | [Proof](../03-research/phase-310-matched-reads/FINAL-MEMO.md) |
+| MPR2 | Raw balanced-pair converse | PROVED | DERIVED | [Proof](../03-research/phase-310-matched-reads/FINAL-MEMO.md) |
+| MPR3 | Redundant tilted measurement | CONDITIONAL | DERIVED | [Proof](../03-research/phase-310-matched-reads/FINAL-MEMO.md) |
+| MPR4 | Passive duplication obstruction | NO-GO | KILLED | [Proof](../03-research/phase-310-matched-reads/FINAL-MEMO.md) |
+| BAF1 | Differentiable compression | PROVED | DERIVED | [Proof](../03-research/phase-309-binary-aperture/FINAL-MEMO.md) |
+| BAF2 | Full noisy binary converse | PROVED | DERIVED | [Proof](../03-research/phase-309-binary-aperture/FINAL-MEMO.md) |
+| BAF3 | Channel-dependent gap | CONDITIONAL | DERIVED | [Proof](../03-research/phase-309-binary-aperture/FINAL-MEMO.md) |
+| BAF4 | Noiseless binary strategy | PROVED | DERIVED | [Proof](../03-research/phase-309-binary-aperture/FINAL-MEMO.md) |
+| EBT1 | Fixed block and prefix encoding | PROVED | DERIVED | [Proof](../03-research/phase-308-equal-bits/FINAL-MEMO.md) |
+| EBT2 | Streaming upper bound | CONDITIONAL | DERIVED | [Proof](../03-research/phase-308-equal-bits/FINAL-MEMO.md) |
+| EBT3 | Public history converse | PROVED | DERIVED | [Proof](../03-research/phase-308-equal-bits/FINAL-MEMO.md) |
+| JSL1 | Plane joint information | PROVED | DERIVED | [Proof](../03-research/phase-307-joint-slope/FINAL-MEMO.md) |
+| JSL2 | Adaptive single-port obstruction | PROVED | DERIVED | [Proof](../03-research/phase-307-joint-slope/FINAL-MEMO.md) |
+| JSL3 | Calibrated joint separation | CONDITIONAL | DERIVED | [Proof](../03-research/phase-307-joint-slope/FINAL-MEMO.md) |
+| JSL4 | Marginal-only spoof | NO-GO | KILLED | [Proof](../03-research/phase-307-joint-slope/FINAL-MEMO.md) |
+| DMO1 | Compatible moment kernels | PROVED | DERIVED | [Proof](../03-research/phase-306-drifting-modes/FINAL-MEMO.md) |
+| DMO2 | Finite drift risk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-306-drifting-modes/FINAL-MEMO.md) |
+| DMO3 | Setting-dependent spoof | NO-GO | KILLED | [Proof](../03-research/phase-306-drifting-modes/FINAL-MEMO.md) |
+| FRS1 | Two orthogonal pulse kernels | PROVED | DERIVED | [Proof](../03-research/phase-305-finite-resolution/FINAL-MEMO.md) |
+| FRS2 | Residual spectral tail | PROVED | DERIVED | [Proof](../03-research/phase-305-finite-resolution/FINAL-MEMO.md) |
+| FRS3 | Calibrated finite budget | CONDITIONAL | DERIVED | [Proof](../03-research/phase-305-finite-resolution/FINAL-MEMO.md) |
+| FRS4 | Collective obstruction | PROVED | DERIVED | [Proof](../03-research/phase-305-finite-resolution/FINAL-MEMO.md) |
+| RES1 | Finite extrapolation | PROVED | DERIVED | [Proof](../03-research/phase-304-noisy-scan/FINAL-MEMO.md) |
+| RES2 | Noisy derivative rate | PROVED | DERIVED | [Proof](../03-research/phase-304-noisy-scan/FINAL-MEMO.md) |
+| RES3 | Moment adversaries | PROVED | DERIVED | [Proof](../03-research/phase-304-noisy-scan/FINAL-MEMO.md) |
+| RES4 | Stationary count minimax rate | PROVED | DERIVED | [Proof](../03-research/phase-304-noisy-scan/FINAL-MEMO.md) |
+| RES5 | Finite collective obstruction | PROVED | DERIVED | [Proof](../03-research/phase-304-noisy-scan/FINAL-MEMO.md) |
+| CGP1 | Critical span derivative | PROVED | DERIVED | [Proof](../03-research/phase-303-merging-windows/FINAL-MEMO.md) |
+| CGP2 | Joint gap crossover | PROVED | DERIVED | [Proof](../03-research/phase-303-merging-windows/FINAL-MEMO.md) |
+| CGP3 | Hard notch slope | PROVED | DERIVED | [Proof](../03-research/phase-303-merging-windows/FINAL-MEMO.md) |
+| CGP4 | Exact but unstable mask inverse | PROVED | DERIVED | [Proof](../03-research/phase-303-merging-windows/FINAL-MEMO.md) |
+| BMQ1 | Boundary velocity quotient | PROVED | DERIVED | [Proof](../03-research/phase-302-boundary-modes/FINAL-MEMO.md) |
+| BMQ2 | Allocation contrast | PROVED | DERIVED | [Proof](../03-research/phase-302-boundary-modes/FINAL-MEMO.md) |
+| BMQ3 | Singular trace realization | PROVED | DERIVED | [Proof](../03-research/phase-302-boundary-modes/FINAL-MEMO.md) |
+| NCL1 | Stationary coefficient cancellation | PROVED | DERIVED | [Proof](../03-research/phase-301-notch-law/FINAL-MEMO.md) |
+| NCL2 | Hard notch crossing | PROVED | DERIVED | [Proof](../03-research/phase-301-notch-law/FINAL-MEMO.md) |
+| NCL3 | Causal approximation at growing latency | PROVED | DERIVED | [Proof](../03-research/phase-301-notch-law/FINAL-MEMO.md) |
+| NCL4 | Early cutoff breaks coefficient equality | NO-GO | KILLED | [Proof](../03-research/phase-301-notch-law/FINAL-MEMO.md) |
+| BAP1 | Sharp high-pass aperture law | PROVED | DERIVED | [Proof](../03-research/phase-300-blind-aperture/FINAL-MEMO.md) |
+| BAP2 | Optimal logarithmic cost onset | PROVED | DERIVED | [Proof](../03-research/phase-300-blind-aperture/FINAL-MEMO.md) |
+| BAP3 | Finite upper response design | CONDITIONAL | DERIVED | [Proof](../03-research/phase-300-blind-aperture/FINAL-MEMO.md) |
+| SPC1 | Exact alarm form reduction | PROVED | DERIVED | [Proof](../03-research/phase-299-spectral-monitor/FINAL-MEMO.md) |
+| SPC2 | Causal finite readout comparison | PROVED | DERIVED | [Proof](../03-research/phase-299-spectral-monitor/FINAL-MEMO.md) |
+| SPC3 | Conditional bandwidth price | CONDITIONAL | DERIVED | [Proof](../03-research/phase-299-spectral-monitor/FINAL-MEMO.md) |
+| SPC4 | Unrestricted spectral obstructions | NO-GO | KILLED | [Proof](../03-research/phase-299-spectral-monitor/FINAL-MEMO.md) |
+| ISO1 | Invisible label extension | NO-GO | KILLED | [Proof](../03-research/phase-298-isolation-monitor/FINAL-MEMO.md) |
+| ISO2 | Forward domination by tap | PROVED | DERIVED | [Proof](../03-research/phase-298-isolation-monitor/FINAL-MEMO.md) |
+| ISO3 | Finite monitored risk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-298-isolation-monitor/FINAL-MEMO.md) |
+| ISO4 | Blind mode and coherent failure | NO-GO | KILLED | [Proof](../03-research/phase-298-isolation-monitor/FINAL-MEMO.md) |
+| SPP1 | Charge sensitive moment bound | PROVED | DERIVED | [Proof](../03-research/phase-297-soft-pilots/FINAL-MEMO.md) |
+| SPP2 | Soft conditional penalty transfer | PROVED | DERIVED | [Proof](../03-research/phase-297-soft-pilots/FINAL-MEMO.md) |
+| SPP3 | Leakage and aggregate tolerance | CONDITIONAL | DERIVED | [Proof](../03-research/phase-297-soft-pilots/FINAL-MEMO.md) |
+| SPP4 | Two percent flag attack | NO-GO | KILLED | [Proof](../03-research/phase-297-soft-pilots/FINAL-MEMO.md) |
+| PPC1 | Conditional response reduction | PROVED | DERIVED | [Proof](../03-research/phase-296-private-pilots/FINAL-MEMO.md) |
+| PPC2 | Uniform size with memory | CONDITIONAL | DERIVED | [Proof](../03-research/phase-296-private-pilots/FINAL-MEMO.md) |
+| PPC3 | Conditional power with veto | CONDITIONAL | DERIVED | [Proof](../03-research/phase-296-private-pilots/FINAL-MEMO.md) |
+| PPC4 | Pilot flag spoof | NO-GO | KILLED | [Proof](../03-research/phase-296-private-pilots/FINAL-MEMO.md) |
+| MCT1 | Extinction-only false positive | NO-GO | KILLED | [Proof](../03-research/phase-295-mask-twirl/FINAL-MEMO.md) |
+| MCT2 | Routing error transfer | PROVED | DERIVED | [Proof](../03-research/phase-295-mask-twirl/FINAL-MEMO.md) |
+| MCT3 | Joint pilot test | CONDITIONAL | DERIVED | [Proof](../03-research/phase-295-mask-twirl/FINAL-MEMO.md) |
+| MCT4 | Interacting spoof | NO-GO | KILLED | [Proof](../03-research/phase-295-mask-twirl/FINAL-MEMO.md) |
+| SHC1 | Masked coherence score | PROVED | DERIVED | [Proof](../03-research/phase-294-probe-calibration/FINAL-MEMO.md) |
+| SHC2 | Leakage and power | PROVED | DERIVED | [Proof](../03-research/phase-294-probe-calibration/FINAL-MEMO.md) |
+| SHC3 | Joint pilot and signal risk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-294-probe-calibration/FINAL-MEMO.md) |
+| PRS1 | Robust reciprocal score certificate | PROVED | DERIVED | [Proof](../03-research/phase-293-probe-risk/FINAL-MEMO.md) |
+| PRS2 | Conditional 40000 trial test | CONDITIONAL | DERIVED | [Proof](../03-research/phase-293-probe-risk/FINAL-MEMO.md) |
+| PSC1 | Real inertia certificate | PROVED | DERIVED | [Proof](../03-research/phase-292-probe-score/FINAL-MEMO.md) |
+| PSC2 | Explicit rank-one score | PROVED | DERIVED | [Proof](../03-research/phase-292-probe-score/FINAL-MEMO.md) |
+| PSC3 | Finite trusted test | CONDITIONAL | DERIVED | [Proof](../03-research/phase-292-probe-score/FINAL-MEMO.md) |
+| LPR1 | Weighted occupation inversion | PROVED | DERIVED | [Proof](../03-research/phase-291-lossy-probe/FINAL-MEMO.md) |
+| LPR2 | Unique pair even against number fluctuations | PROVED | DERIVED | [Proof](../03-research/phase-291-lossy-probe/FINAL-MEMO.md) |
+| LPR3 | Uniform loss rank transition | PROVED | DERIVED | [Proof](../03-research/phase-291-lossy-probe/FINAL-MEMO.md) |
+| PRK1 | Rank one admits Slater simulation | NO-GO | KILLED | [Proof](../03-research/phase-290-probe-rank/FINAL-MEMO.md) |
+| PRK2 | Two directions attain double the sharp Gaussian ceiling | PROVED | DERIVED | [Proof](../03-research/phase-290-probe-rank/FINAL-MEMO.md) |
+| PRK3 | Ideal shot tails | CONDITIONAL | DERIVED | [Proof](../03-research/phase-290-probe-rank/FINAL-MEMO.md) |
+| THR1 | Exterior counting response | PROVED | DERIVED | [Proof](../03-research/phase-289-thermal-response/FINAL-MEMO.md) |
+| THR2 | Occupation bound with spectator | PROVED | DERIVED | [Proof](../03-research/phase-289-thermal-response/FINAL-MEMO.md) |
+| THR3 | Equal covariance count counterexample | NO-GO | DERIVED | [Proof](../03-research/phase-289-thermal-response/FINAL-MEMO.md) |
+| THR4 | Relaxed auxiliary thermal cap | CONDITIONAL | DERIVED | [Proof](../03-research/phase-289-thermal-response/FINAL-MEMO.md) |
+| OPL1 | Even environment replacement | PROVED | DERIVED | [Proof](../03-research/phase-288-occupied-plate/FINAL-MEMO.md) |
+| OPL2 | Occupied scattering rows | PROVED | DERIVED | [Proof](../03-research/phase-288-occupied-plate/FINAL-MEMO.md) |
+| OPL3 | Cold comparison and integrated risk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-288-occupied-plate/FINAL-MEMO.md) |
+| TIE1 | Selection weights of unequal probes | PROVED | DERIVED | [Proof](../03-research/phase-287-tied-transmission/FINAL-MEMO.md) |
+| TIE2 | Single-plate differential loss risk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-287-tied-transmission/FINAL-MEMO.md) |
+| BAL1 | Replica multiplicity threshold | PROVED | DERIVED | [Proof](../03-research/phase-286-loss-balancing/FINAL-MEMO.md) |
+| BAL2 | Tied phase obstruction | NO-GO | DERIVED | [Proof](../03-research/phase-286-loss-balancing/FINAL-MEMO.md) |
+| BAL3 | Imperfect replica risk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-286-loss-balancing/FINAL-MEMO.md) |
+| LPR1 | Matched return error | PROVED | DERIVED | [Proof](../03-research/phase-285-lossy-router/FINAL-MEMO.md) |
+| LPR2 | Lossy switched risk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-285-lossy-router/FINAL-MEMO.md) |
+| TPR1 | Label compression | PROVED | DERIVED | [Proof](../03-research/phase-284-three-path-router/FINAL-MEMO.md) |
+| TPR2 | Three-path degree bounds | PROVED | DERIVED | [Proof](../03-research/phase-284-three-path-router/FINAL-MEMO.md) |
+| TPR3 | Pulse peak and slew | PROVED | DERIVED | [Proof](../03-research/phase-284-three-path-router/FINAL-MEMO.md) |
+| TPR4 | Compressed risk transfer | CONDITIONAL | DERIVED | [Proof](../03-research/phase-284-three-path-router/FINAL-MEMO.md) |
+| EMR1 | Causal emission by reflected synthesis | PROVED | DERIVED | [Proof](../03-research/phase-283-packet-emission/FINAL-MEMO.md) |
+| EMR2 | Finite phase-routing bank | PROVED | DERIVED | [Proof](../03-research/phase-283-packet-emission/FINAL-MEMO.md) |
+| EMR3 | Composed link risk certificate | CONDITIONAL | DERIVED | [Proof](../03-research/phase-283-packet-emission/FINAL-MEMO.md) |
+| PSA1 | Deterministic exchange preparation action | PROVED | DERIVED | [Proof](../03-research/phase-282-preparation-action/FINAL-MEMO.md) |
+| PSA2 | Slater heralding obstruction | NO-GO | DERIVED | [Proof](../03-research/phase-282-preparation-action/FINAL-MEMO.md) |
+| PSA3 | Pre-plate risk budget | CONDITIONAL | DERIVED | [Proof](../03-research/phase-282-preparation-action/FINAL-MEMO.md) |
+| CRP1 | Passive risk with varying contrasts | PROVED | DERIVED | [Proof](../03-research/phase-281-contrast-robustness/FINAL-MEMO.md) |
+| CRP2 | Low-contrast separable floor | PROVED | DERIVED | [Proof](../03-research/phase-281-contrast-robustness/FINAL-MEMO.md) |
+| EBR1 | Separable integrated risk floor | PROVED | DERIVED | [Proof](../03-research/phase-280-exchange-risk/FINAL-MEMO.md) |
+| EBR2 | Finite passive integrated risk | PROVED | DERIVED | [Proof](../03-research/phase-280-exchange-risk/FINAL-MEMO.md) |
+| UEX1 | Directional determinant test | PROVED | DERIVED | [Proof](../03-research/phase-279-exchange-metric/FINAL-MEMO.md) |
+| UEX2 | Unequal passive four-port gain | PROVED | DERIVED | [Proof](../03-research/phase-279-exchange-metric/FINAL-MEMO.md) |
+| UEX3 | Strict Euclidean inverse trace improvement | PROVED | DERIVED | [Proof](../03-research/phase-279-exchange-metric/FINAL-MEMO.md) |
+| SXG1 | Four-port family threshold | PROVED | DERIVED | [Proof](../03-research/phase-278-strong-exchange/FINAL-MEMO.md) |
+| SXG2 | Permutation-balanced exchange gain | PROVED | DERIVED | [Proof](../03-research/phase-278-strong-exchange/FINAL-MEMO.md) |
+| EXI1 | Weak mixing risk obstruction | PROVED | DERIVED | [Proof](../03-research/phase-277-exchange-information/FINAL-MEMO.md) |
+| EXI2 | Sparse frame simulation by flagged erasure | PROVED | DERIVED | [Proof](../03-research/phase-277-exchange-information/FINAL-MEMO.md) |
+| SPR1 | Separable phase risk floor | PROVED | DERIVED | [Proof](../03-research/phase-276-separable-readout/FINAL-MEMO.md) |
+| SPR2 | Passive phase-grid obstruction | NO-GO | DERIVED | [Proof](../03-research/phase-276-separable-readout/FINAL-MEMO.md) |
+| DCR1 | Uniform passive decoder obstruction | NO-GO | DERIVED | [Proof](../03-research/phase-275-decoder-controls/FINAL-MEMO.md) |
+| DCR2 | Three-pulse joint decoder | CONDITIONAL | DERIVED | [Proof](../03-research/phase-275-decoder-controls/FINAL-MEMO.md) |
+| PIF1 | Minimum equal-transfer action | PROVED | DERIVED | [Proof](../03-research/phase-274-packet-interface/FINAL-MEMO.md) |
+| PIF2 | Bounded causal packet loader | PROVED | DERIVED | [Proof](../03-research/phase-274-packet-interface/FINAL-MEMO.md) |
+| PIF3 | Capture error with reference | CONDITIONAL | DERIVED | [Proof](../03-research/phase-274-packet-interface/FINAL-MEMO.md) |
+| CTL1 | Finite-slew rail controls | PROVED | DERIVED | [Proof](../03-research/phase-273-control-envelope/FINAL-MEMO.md) |
+| CTL2 | Uniform rail bath response bound | PROVED | DERIVED | [Proof](../03-research/phase-273-control-envelope/FINAL-MEMO.md) |
+| CTL3 | Risk with gate variation allowance | CONDITIONAL | DERIVED | [Proof](../03-research/phase-273-control-envelope/FINAL-MEMO.md) |
+| UPR1 | Weighted phase information ceiling | PROVED | DERIVED | [Proof](../03-research/phase-272-unequal-risk/FINAL-MEMO.md) |
+| UPR2 | Randomized finite risk separation | PROVED | DERIVED | [Proof](../03-research/phase-272-unequal-risk/FINAL-MEMO.md) |
+| FPR1 | Adaptive unassisted lower risk | PROVED | DERIVED | [Proof](../03-research/phase-271-phase-risk/FINAL-MEMO.md) |
+| FPR2 | Finite calibrated estimator upper risk | PROVED | DERIVED | [Proof](../03-research/phase-271-phase-risk/FINAL-MEMO.md) |
+| CPH1 | Sharp unassisted phase trace | PROVED | DERIVED | [Proof](../03-research/phase-270-continuous-phases/FINAL-MEMO.md) |
+| CPH2 | Nuisance-orthogonal phase decoder | PROVED | DERIVED | [Proof](../03-research/phase-270-continuous-phases/FINAL-MEMO.md) |
+| CPH3 | CAT2 calibrated Fisher accounting | CONDITIONAL | DERIVED | [Proof](../03-research/phase-270-continuous-phases/FINAL-MEMO.md) |
+| ERP1 | Assisted contrast distance | PROVED | DERIVED | [Proof](../03-research/phase-269-reference-probe/FINAL-MEMO.md) |
+| ERP2 | Composite separation by a reference | PROVED | DERIVED | [Proof](../03-research/phase-269-reference-probe/FINAL-MEMO.md) |
+| OCR1 | Exact early Gram lift | PROVED | DERIVED | [Proof](../03-research/phase-268-coherent-record/FINAL-MEMO.md) |
+| OCR2 | Unassisted binary overlap completeness | PROVED | DERIVED | [Proof](../03-research/phase-268-coherent-record/FINAL-MEMO.md) |
+| OCR3 | Coherent separation at CAT2 | PROVED | DERIVED | [Proof](../03-research/phase-268-coherent-record/FINAL-MEMO.md) |
+| AXR1 | Axis overlap support test | PROVED | DERIVED | [Proof](../03-research/phase-267-axis-record/FINAL-MEMO.md) |
+| AXR2 | Strict axis retention advantage | PROVED | DERIVED | [Proof](../03-research/phase-267-axis-record/FINAL-MEMO.md) |
+| PMX1 | Finite bias tolerance | CONDITIONAL | DERIVED | [Proof](../03-research/phase-266-probe-mismatch/FINAL-MEMO.md) |
+| PMX2 | Three-summary collision radius | PROVED | DERIVED | [Proof](../03-research/phase-266-probe-mismatch/FINAL-MEMO.md) |
+| DCT1 | Independent indicator tail comparison | PROVED | DERIVED | [Proof](../03-research/phase-265-calibrated-tails/FINAL-MEMO.md) |
+| DCT2 | Discrete calibrated test at 100000 attempts | CONDITIONAL | DERIVED | [Proof](../03-research/phase-265-calibrated-tails/FINAL-MEMO.md) |
+| CAT1 | Two-contrast vacuum null | PROVED | DERIVED | [Proof](../03-research/phase-264-calibration-test/FINAL-MEMO.md) |
+| CAT2 | Calibration-inclusive power | CONDITIONAL | DERIVED | [Proof](../03-research/phase-264-calibration-test/FINAL-MEMO.md) |
+| NFR1 | Strictness under imperfect bit reliability | PROVED | DERIVED | [Proof](../03-research/phase-263-noisy-frame/FINAL-MEMO.md) |
+| NFR2 | Finite robust transfer gap at two percent bit error | PROVED | DERIVED | [Proof](../03-research/phase-263-noisy-frame/FINAL-MEMO.md) |
+| NFR3 | Conditional vacuum challenge power | CONDITIONAL | DERIVED | [Proof](../03-research/phase-263-noisy-frame/FINAL-MEMO.md) |
+| DFE1 | Exact delayed-frame minimax reduction | PROVED | DERIVED | [Proof](../03-research/phase-262-late-erasure/FINAL-MEMO.md) |
+| DFE2 | Strict gain at common interior budgets | PROVED | DERIVED | [Proof](../03-research/phase-262-late-erasure/FINAL-MEMO.md) |
+| DFE3 | Balanced, ideal detector and one-rail equality limits | PROVED | DERIVED | [Proof](../03-research/phase-262-late-erasure/FINAL-MEMO.md) |
+| SWT1 | Exact post-erasure robust covariance support | PROVED | DERIVED | [Proof](../03-research/phase-261-swap-transfer/FINAL-MEMO.md) |
+| SWT2 | Asymptotic error allocation change | PROVED | DERIVED | [Proof](../03-research/phase-261-swap-transfer/FINAL-MEMO.md) |
+| SWT3 | Positive-transfer frame separation | PROVED | DERIVED | [Proof](../03-research/phase-261-swap-transfer/FINAL-MEMO.md) |
+| URL1 | Unequal rail corner and recovery certificate | PROVED | DERIVED | [Proof](../03-research/phase-260-unequal-rails/FINAL-MEMO.md) |
+| URL2 | Vacuum worst-case failure with unequal rails | NO-GO | KILLED | [Proof](../03-research/phase-260-unequal-rails/FINAL-MEMO.md) |
+| URL3 | Forgotten common swap and sharp vacuum floor | PROVED | DERIVED | [Proof](../03-research/phase-260-unequal-rails/FINAL-MEMO.md) |
+| DLG1 | Robust passive link frontier with output depolarization | PROVED | DERIVED | [Proof](../03-research/phase-259-dispersive-link/FINAL-MEMO.md) |
+| DLG2 | Exact exponential transmission norms | PROVED | DERIVED | [Proof](../03-research/phase-259-dispersive-link/FINAL-MEMO.md) |
+| DLG3 | Delayed sine finite-slew power gap | PROVED | DERIVED | [Proof](../03-research/phase-259-dispersive-link/FINAL-MEMO.md) |
+| DLG4 | Lossy link witness at finite pole | CONDITIONAL | DERIVED | [Proof](../03-research/phase-259-dispersive-link/FINAL-MEMO.md) |
+| CSC1 | Two-port charge law with scattered bath | PROVED | DERIVED | [Proof](../03-research/phase-258-causal-source/FINAL-MEMO.md) |
+| CSC2 | Matched action minimax frontier | PROVED | DERIVED | [Proof](../03-research/phase-258-causal-source/FINAL-MEMO.md) |
+| CSC3 | Finite slew sine-pair witness and spectral tail | CONDITIONAL | DERIVED | [Proof](../03-research/phase-258-causal-source/FINAL-MEMO.md) |
+| TFB1 | Optimal finite-band thermal replacement | PROVED | DERIVED | [Proof](../03-research/phase-257-thermal-band/FINAL-MEMO.md) |
+| TFB2 | Strict finite bandwidth cost and attainment | PROVED | DERIVED | [Proof](../03-research/phase-257-thermal-band/FINAL-MEMO.md) |
+| TFB3 | Finite temperature and blocked-attempt witness | CONDITIONAL | DERIVED | [Proof](../03-research/phase-257-thermal-band/FINAL-MEMO.md) |
+| SLD1 | Two-rail charge and sea loading law | PROVED | DERIVED | [Proof](../03-research/phase-256-sea-disturbance/FINAL-MEMO.md) |
+| SLD2 | Unconditional fixed-loader disturbance frontier | PROVED | DERIVED | [Proof](../03-research/phase-256-sea-disturbance/FINAL-MEMO.md) |
+| SLD3 | Peak and slew supremum with unbounded carrier | PROVED | DERIVED | [Proof](../03-research/phase-256-sea-disturbance/FINAL-MEMO.md) |
+| SLD4 | Finite sinusoidal loader performance under ideal dynamics | CONDITIONAL | DERIVED | [Proof](../03-research/phase-256-sea-disturbance/FINAL-MEMO.md) |
+| SDF1 | Fixed-channel support and exact full-transfer cost | PROVED | DERIVED | [Proof](../03-research/phase-255-disturbance-frontier/FINAL-MEMO.md) |
+| SDF2 | Zero-error classification by conditional qubit states | PROVED | DERIVED | [Proof](../03-research/phase-255-disturbance-frontier/FINAL-MEMO.md) |
+| SDF3 | Exact Bell-mixture disturbance frontier | PROVED | DERIVED | [Proof](../03-research/phase-255-disturbance-frontier/FINAL-MEMO.md) |
+| SPL1 | Exact normal support via spectator intertwiners | PROVED | DERIVED | [Proof](../03-research/phase-254-spectator-law/FINAL-MEMO.md) |
+| SPL2 | Sharp Bell marginal frontier and purified realization | PROVED | DERIVED | [Proof](../03-research/phase-254-spectator-law/FINAL-MEMO.md) |
+| SPL3 | Signal-only obstruction and trace-distance robustness | PROVED | DERIVED | [Proof](../03-research/phase-254-spectator-law/FINAL-MEMO.md) |
+| LCR1 | Normal encoder support and polar equality | PROVED | DERIVED | [Proof](../03-research/phase-253-local-covariance/FINAL-MEMO.md) |
+| LCR2 | Operator radius dual and normal attainment criterion | PROVED | DERIVED | [Proof](../03-research/phase-253-local-covariance/FINAL-MEMO.md) |
+| LCR3 | Channel equality and loss under fixed spectator marginals | PROVED | DERIVED | [Proof](../03-research/phase-253-local-covariance/FINAL-MEMO.md) |
+| ENR1 | Covariance formula for all encoder channels | PROVED | DERIVED | [Proof](../03-research/phase-252-encoder-response/FINAL-MEMO.md) |
+| ENR2 | Exact parity reduction for unrestricted encoders | PROVED | DERIVED | [Proof](../03-research/phase-252-encoder-response/FINAL-MEMO.md) |
+| ENR3 | Strict fixed-decoder unitary gap and family ceiling | PROVED | DERIVED | [Proof](../03-research/phase-252-encoder-response/FINAL-MEMO.md) |
+| RFE1 | Uniform reflection-family onset and equality rigidity | PROVED | DERIVED | [Proof](../03-research/phase-251-reflection-envelope/FINAL-MEMO.md) |
+| REF1 | Three active label equality channels | PROVED | DERIVED | [Proof](../03-research/phase-250-rare-effect/FINAL-MEMO.md) |
+| REF2 | Exact uniform marginal fourth-effect value | PROVED | DERIVED | [Proof](../03-research/phase-250-rare-effect/FINAL-MEMO.md) |
+| REF3 | Finite probabilities and kink necessary for earlier onset | PROVED | DERIVED | [Proof](../03-research/phase-250-rare-effect/FINAL-MEMO.md) |
+| JEP1 | Intact negative slack price | PROVED | DERIVED | [Proof](../03-research/phase-249-joint-price/FINAL-MEMO.md) |
+| JEP2 | Transportation reduction for diagonal payoff | PROVED | DERIVED | [Proof](../03-research/phase-249-joint-price/FINAL-MEMO.md) |
+| JEP3 | Uniform plateau beyond 32 percent | PROVED | DERIVED | [Proof](../03-research/phase-249-joint-price/FINAL-MEMO.md) |
+| PDI1 | Two endpoint prices for one omitted effect | PROVED | DERIVED | [Proof](../03-research/phase-248-paired-dual/FINAL-MEMO.md) |
+| PDI2 | Global qutrit plateau beyond 0.2986239 | PROVED | DERIVED | [Proof](../03-research/phase-248-paired-dual/FINAL-MEMO.md) |
+| FRO1 | Sharp fourth-effect threshold at fixed basis and square | PROVED | DERIVED | [Proof](../03-research/phase-247-fourier-readout/FINAL-MEMO.md) |
+| FRO2 | Improved global visibility upper bound | PROVED | DERIVED | [Proof](../03-research/phase-247-fourier-readout/FINAL-MEMO.md) |
+| EPL1 | Uniform diagonal row replacement penalty | PROVED | DERIVED | [Proof](../03-research/phase-246-effective-plateau/FINAL-MEMO.md) |
+| EPL2 | Effective classical plateau | PROVED | DERIVED | [Proof](../03-research/phase-246-effective-plateau/FINAL-MEMO.md) |
+| EPL3 | Rotated square gain at visibility 0.6884 | PROVED | DERIVED | [Proof](../03-research/phase-246-effective-plateau/FINAL-MEMO.md) |
+| DPH1 | Positive visibility threshold for gain over classical storage | PROVED | DERIVED | [Proof](../03-research/phase-245-dephasing-price/FINAL-MEMO.md) |
+| DPH2 | Sharp weak-noise derivative and Fourier witness | PROVED | DERIVED | [Proof](../03-research/phase-245-dephasing-price/FINAL-MEMO.md) |
+| MAL1 | Rigidity of rank-one full-spark measurements through limited memory | PROVED | DERIVED | [Proof](../03-research/phase-244-memory-algebra/FINAL-MEMO.md) |
+| MAL2 | Restricted saturation forces the square POVM and reversible qutrit storage | PROVED | DERIVED | [Proof](../03-research/phase-244-memory-algebra/FINAL-MEMO.md) |
+| MAL3 | Hybrid memory and irreversible noise separation at ideal coherence | PROVED | DERIVED | [Proof](../03-research/phase-244-memory-algebra/FINAL-MEMO.md) |
+| TSO1 | Exact antipodal three-estimate law and four-letter recovery | PROVED | DERIVED | [Proof](../03-research/phase-243-three-symbol-optimum/FINAL-MEMO.md) |
+| TSO2 | Optimized three-symbol separation including flags and noise | PROVED | DERIVED | [Proof](../03-research/phase-243-three-symbol-optimum/FINAL-MEMO.md) |
+| TRC1 | Exact planar trine norm | PROVED | DERIVED | [Proof](../03-research/phase-242-trine-crossing/FINAL-MEMO.md) |
+| TRC2 | Unconditional fixed-sender crossing on a finite interval | PROVED | DERIVED | [Proof](../03-research/phase-242-trine-crossing/FINAL-MEMO.md) |
+| PPR1 | Planar retention for complex harmonics | PROVED | DERIVED | [Proof](../03-research/phase-241-polar-price/FINAL-MEMO.md) |
+| PPR2 | Exact Hermitian correlation classification | PROVED | DERIVED | [Proof](../03-research/phase-241-polar-price/FINAL-MEMO.md) |
+| PPR3 | Physical sharpness including failure flags | PROVED | DERIVED | [Proof](../03-research/phase-241-polar-price/FINAL-MEMO.md) |
+| PPR4 | Necessary imaginary quadrature budget | PROVED | DERIVED | [Proof](../03-research/phase-241-polar-price/FINAL-MEMO.md) |
+| TOV1 | Uniform order-d mismatch for asymmetric advantages | PROVED | DERIVED | [Proof](../03-research/phase-240-tilt-overlap/FINAL-MEMO.md) |
+| TOV2 | Strict separation above the TFL2 exclusion root | PROVED | DERIVED | [Proof](../03-research/phase-240-tilt-overlap/FINAL-MEMO.md) |
+| TFL1 | Angular penalty for arbitrary failed flags | PROVED | DERIVED | [Proof](../03-research/phase-239-tilted-flags/FINAL-MEMO.md) |
+| TFL2 | Necessary shrinking region for tilted advantages | PROVED | DERIVED | [Proof](../03-research/phase-239-tilted-flags/FINAL-MEMO.md) |
+| OGE1 | Shared-center spectral envelope for two normal Pauli blocks | PROVED | DERIVED | [Proof](../03-research/phase-238-outer-envelope/FINAL-MEMO.md) |
+| OGE2 | Exact optimum and onset over common-basis off-diagonal late unitaries | PROVED | DERIVED | [Proof](../03-research/phase-238-outer-envelope/FINAL-MEMO.md) |
+| CPO1 | Common sender saturation and defect in finite reference dimension | PROVED | DERIVED | [Proof](../03-research/phase-237-common-polar/FINAL-MEMO.md) |
+| CPO2 | Strict pointwise loss for noncommuting rotations | PROVED | DERIVED | [Proof](../03-research/phase-237-common-polar/FINAL-MEMO.md) |
+| SSA1 | Cross allocation angular exclusion | PROVED | DERIVED | [Proof](../03-research/phase-236-shared-sender/FINAL-MEMO.md) |
+| SSA2 | Best split and free-phase exclusion root | PROVED | DERIVED | [Proof](../03-research/phase-236-shared-sender/FINAL-MEMO.md) |
+| BPH1 | Exact commuting score and fixed-setting phase gain | PROVED | DERIVED | [Proof](../03-research/phase-235-block-phases/FINAL-MEMO.md) |
+| BPH2 | Necessary angular separation for free phases | PROVED | DERIVED | [Proof](../03-research/phase-235-block-phases/FINAL-MEMO.md) |
+| IBR1 | Exact all-sender score for independent block rotations | PROVED | DERIVED | [Proof](../03-research/phase-234-second-rotation/FINAL-MEMO.md) |
+| IBR2 | Sharp switch and cubic gain onset for independent rotations | PROVED | DERIVED | [Proof](../03-research/phase-234-second-rotation/FINAL-MEMO.md) |
+| GSW1 | Global ACP2 receiver switch | PROVED | DERIVED | [Proof](../03-research/phase-233-global-switch/FINAL-MEMO.md) |
+| GSW2 | Quadratic onset of optimal excess | PROVED | DERIVED | [Proof](../03-research/phase-233-global-switch/FINAL-MEMO.md) |
+| CSP1 | All-sender reduction at ACP2 decoder | PROVED | DERIVED | [Proof](../03-research/phase-232-central-spectrum/FINAL-MEMO.md) |
+| CSP2 | Improved correlated-center onset | PROVED | DERIVED | [Proof](../03-research/phase-232-central-spectrum/FINAL-MEMO.md) |
+| URG1 | Uniform relative isotropy obstruction | PROVED | DERIVED | [Proof](../03-research/phase-231-uniform-rigidity/FINAL-MEMO.md) |
+| SRG1 | Positive deficit isotropic saturation excluded | NO-GO | KILLED | [Proof](../03-research/phase-230-saturation-rigidity/FINAL-MEMO.md) |
+| SRG2 | Simultaneous sender price | PROVED | DERIVED | [Proof](../03-research/phase-230-saturation-rigidity/FINAL-MEMO.md) |
+| SRG3 | Uniform calibrated exclusion | PROVED | DERIVED | [Proof](../03-research/phase-230-saturation-rigidity/FINAL-MEMO.md) |
+| JDP1 | Bilinear response and trace slack | PROVED | DERIVED | [Proof](../03-research/phase-229-joint-deficit/FINAL-MEMO.md) |
+| JDP2 | Sender deficit with signed axes | PROVED | DERIVED | [Proof](../03-research/phase-229-joint-deficit/FINAL-MEMO.md) |
+| JDP3 | Joint exclusion threshold | PROVED | DERIVED | [Proof](../03-research/phase-229-joint-deficit/FINAL-MEMO.md) |
+| CDP1 | Decoder-aligned weak axis | PROVED | DERIVED | [Proof](../03-research/phase-228-decoder-deficit/FINAL-MEMO.md) |
+| CDP2 | Common receiver exclusion interval | PROVED | DERIVED | [Proof](../03-research/phase-228-decoder-deficit/FINAL-MEMO.md) |
+| EZE1 | Weakest Pauli response estimate | PROVED | DERIVED | [Proof](../03-research/phase-227-entangled-exclusion/FINAL-MEMO.md) |
+| EZE2 | Entangled interval without calibrated advantage | PROVED | DERIVED | [Proof](../03-research/phase-227-entangled-exclusion/FINAL-MEMO.md) |
+| ACP1 | Exact channel optimization law | PROVED | DERIVED | [Proof](../03-research/phase-226-channel-polar/FINAL-MEMO.md) |
+| ACP2 | Lower achievable switch | PROVED | DERIVED | [Proof](../03-research/phase-226-channel-polar/FINAL-MEMO.md) |
+| ACP3 | Separable exclusion | PROVED | DERIVED | [Proof](../03-research/phase-226-channel-polar/FINAL-MEMO.md) |
+| CRE1 | Full controlled encoding score | PROVED | DERIVED | [Proof](../03-research/phase-225-coherent-encoder/FINAL-MEMO.md) |
+| CRE2 | Strict coherent threshold separation | PROVED | DERIVED | [Proof](../03-research/phase-225-coherent-encoder/FINAL-MEMO.md) |
+| JFD8 | Polar residual upper bound for t≤0.31 | PROVED | DERIVED | [Proof](../03-research/phase-224-joint-flag-decoding/POLAR-COST.md) |
+| JFD9 | Exact phase advantage switch | PROVED | DERIVED | [Proof](../03-research/phase-224-joint-flag-decoding/POLAR-COST.md) |
+| JFD5 | Dual locality optimum | PROVED | DERIVED | [Proof](../03-research/phase-224-joint-flag-decoding/DUAL-LOCALITY.md) |
+| JFD6 | Necessary local norm interval | PROVED | DERIVED | [Proof](../03-research/phase-224-joint-flag-decoding/DUAL-LOCALITY.md) |
+| JFD7 | Finite alternating search only | NUMERICAL | DERIVED | [Proof](../03-research/phase-224-joint-flag-decoding/DUAL-LOCALITY.md) |
+| JFD3 | Off-diagonal optimum | PROVED | DERIVED | [Proof](../03-research/phase-224-joint-flag-decoding/BLOCK-OBSTRUCTION.md) |
+| JFD4 | General upper endpoint excluded | PROVED | DERIVED | [Proof](../03-research/phase-224-joint-flag-decoding/BLOCK-OBSTRUCTION.md) |
+| JFD1 | Binary fallback optimality fails | NO-GO | KILLED | [Proof](../03-research/phase-224-joint-flag-decoding/INTERIM.md) |
+| JFD2 | Bell-letter optimum and enclosure | PROVED | DERIVED | [Proof](../03-research/phase-224-joint-flag-decoding/INTERIM.md) |
+| MPC1 | Pulse-independent mirror thresholds | PROVED | DERIVED | [Proof](../03-research/phase-223-mirror-peak/FINAL-MEMO.md) |
+| MPC2 | Sharp leading mirror deficit | PROVED | DERIVED | [Proof](../03-research/phase-223-mirror-peak/FINAL-MEMO.md) |
+| FPT1 | Two-copy separable score | PROVED | DERIVED | [Proof](../03-research/phase-222-finite-phase-test/FINAL-MEMO.md) |
+| FPT2 | Lossy mirror score | PROVED | DERIVED | [Proof](../03-research/phase-222-finite-phase-test/FINAL-MEMO.md) |
+| FPT3 | Conditional finite decision | CONDITIONAL | DERIVED | [Proof](../03-research/phase-222-finite-phase-test/FINAL-MEMO.md) |
+| SPC1 | Ungapped passive purification bound | PROVED | DERIVED | [Proof](../03-research/phase-221-sea-peak-converse/FINAL-MEMO.md) |
+| SPC2 | Phase precision requires reference resources | PROVED | DERIVED | [Proof](../03-research/phase-221-sea-peak-converse/FINAL-MEMO.md) |
+| CNS1 | Correlated block error bound | PROVED | DERIVED | [Proof](../03-research/phase-220-coded-sea/FINAL-MEMO.md) |
+| CNS2 | Polynomial peak and slew sufficiency | PROVED | DERIVED | [Proof](../03-research/phase-220-coded-sea/FINAL-MEMO.md) |
+| SAP1 | Common-stream finite-gate embedding | PROVED | DERIVED | [Proof](../03-research/phase-219-sea-assisted-phase/FINAL-MEMO.md) |
+| SAP2 | Charge-respecting sea-assisted calibrated rate | PROVED | DERIVED | [Proof](../03-research/phase-219-sea-assisted-phase/FINAL-MEMO.md) |
+| CPF1 | Exact pilot factor and classical equivalence | PROVED | DERIVED | [Proof](../03-research/phase-218-calibrated-phase/FINAL-MEMO.md) |
+| CPF2 | Calibrated minimax memory exponents | PROVED | DERIVED | [Proof](../03-research/phase-218-calibrated-phase/FINAL-MEMO.md) |
+| CIM1 | Causal impurity cut converse | PROVED | DERIVED | [Proof](../03-research/phase-217-causal-impurity/FINAL-MEMO.md) |
+| CIM2 | Continuum conditional detuning cumulant | PROVED | DERIVED | [Proof](../03-research/phase-217-causal-impurity/FINAL-MEMO.md) |
+| CIM3 | Stored entanglement control | PROVED | DERIVED | [Proof](../03-research/phase-217-causal-impurity/FINAL-MEMO.md) |
+| SCS1 | Adaptive continuum scattering converse | PROVED | DERIVED | [Proof](../03-research/phase-216-scattered-stream/FINAL-MEMO.md) |
+| SCS2 | Controlled continuum Wick cumulant | PROVED | DERIVED | [Proof](../03-research/phase-216-scattered-stream/FINAL-MEMO.md) |
+| SCS3 | Classical conditional phase countermodel | NO-GO | KILLED | [Proof](../03-research/phase-216-scattered-stream/FINAL-MEMO.md) |
+| SSC1 | Integrated covariance sensitivity for adaptive records | PROVED | DERIVED | [Proof](../03-research/phase-215-smooth-stream/FINAL-MEMO.md) |
+| SSC2 | Peak-only stream memory converse | PROVED | DERIVED | [Proof](../03-research/phase-215-smooth-stream/FINAL-MEMO.md) |
+| ACM1 | Gapped fractional Schmidt bound | PROVED | DERIVED | [Proof](../03-research/phase-214-adaptive-memory/FINAL-MEMO.md) |
+| ACM2 | Adaptive cut memory converse | PROVED | DERIVED | [Proof](../03-research/phase-214-adaptive-memory/FINAL-MEMO.md) |
+| PML1 | Detector cross trace budget | PROVED | DERIVED | [Proof](../03-research/phase-213-peak-memory-law/FINAL-MEMO.md) |
+| PML2 | Peak-duration scaling law | PROVED | DERIVED | [Proof](../03-research/phase-213-peak-memory-law/FINAL-MEMO.md) |
+| RSC1 | Contact trace budget | PROVED | DERIVED | [Proof](../03-research/phase-212-resolution-converse/FINAL-MEMO.md) |
+| RSC2 | Approximate sequential memory construction | PROVED | DERIVED | [Proof](../03-research/phase-212-resolution-converse/FINAL-MEMO.md) |
+| RSC3 | Necessary time-bandwidth scaling | PROVED | DERIVED | [Proof](../03-research/phase-212-resolution-converse/FINAL-MEMO.md) |
+| LAP1 | Matched count correlation | PROVED | DERIVED | [Proof](../03-research/phase-211-logarithmic-apertures/FINAL-MEMO.md) |
+| LAP2 | Robust sequential dimension | PROVED | DERIVED | [Proof](../03-research/phase-211-logarithmic-apertures/FINAL-MEMO.md) |
+| LAP3 | Resolution cost | PROVED | DERIVED | [Proof](../03-research/phase-211-logarithmic-apertures/FINAL-MEMO.md) |
+| APR1 | Quadratic local parity bound | PROVED | DERIVED | [Proof](../03-research/phase-210-approximate-reference/FINAL-MEMO.md) |
+| APR2 | Thermal product comparison | PROVED | DERIVED | [Proof](../03-research/phase-210-approximate-reference/FINAL-MEMO.md) |
+| APR3 | Finite gap receipts | NUMERICAL | DERIVED | [Proof](../03-research/phase-210-approximate-reference/FINAL-MEMO.md) |
+| RFM1 | Strict reflected Fermi kernel | PROVED | DERIVED | [Proof](../03-research/phase-209-reflection-memory/FINAL-MEMO.md) |
+| RFM2 | Full total-count rank | PROVED | DERIVED | [Proof](../03-research/phase-209-reflection-memory/FINAL-MEMO.md) |
+| RFM3 | Sequential memory requirement | PROVED | DERIVED | [Proof](../03-research/phase-209-reflection-memory/FINAL-MEMO.md) |
+| SAT1 | Finite replacement obstruction | NO-GO | DERIVED | [Proof](../03-research/phase-208-source-attribution/FINAL-MEMO.md) |
+| SAT2 | Independent reference criterion | PROVED | DERIVED | [Proof](../03-research/phase-208-source-attribution/FINAL-MEMO.md) |
+| SAT3 | Score-only attribution obstruction | NO-GO | DERIVED | [Proof](../03-research/phase-208-source-attribution/FINAL-MEMO.md) |
+| CHO1 | Uniform carryover bound | PROVED | DERIVED | [Proof](../03-research/phase-207-continuous-handoff/FINAL-MEMO.md) |
+| CHO2 | Finite handoff test | CONDITIONAL | DERIVED | [Proof](../03-research/phase-207-continuous-handoff/FINAL-MEMO.md) |
+| OCP1 | Passive terminal-row stability | PROVED | DERIVED | [Proof](../03-research/phase-206-overlapping-couplers/FINAL-MEMO.md) |
+| OCP2 | Overlapping smooth couplers | CONDITIONAL | DERIVED | [Proof](../03-research/phase-206-overlapping-couplers/FINAL-MEMO.md) |
+| BRK1 | Linear endpoint obstruction | NO-GO | DERIVED | [Proof](../03-research/phase-205-braked-loading/FINAL-MEMO.md) |
+| BRK2 | Clamped pulse tolerances | PROVED | DERIVED | [Proof](../03-research/phase-205-braked-loading/FINAL-MEMO.md) |
+| BRK3 | Tolerant test power | CONDITIONAL | DERIVED | [Proof](../03-research/phase-205-braked-loading/FINAL-MEMO.md) |
+| TPL1 | Optimal singles score | PROVED | DERIVED | [Proof](../03-research/phase-204-thermal-peak-limit/FINAL-MEMO.md) |
+| TPL2 | Thermal width condition | PROVED | DERIVED | [Proof](../03-research/phase-204-thermal-peak-limit/FINAL-MEMO.md) |
+| TPL3 | Necessary peak rate | PROVED | DERIVED | [Proof](../03-research/phase-204-thermal-peak-limit/FINAL-MEMO.md) |
+| TDA1 | Waldie instrument scales | CITED | KNOWN | [Proof](../03-research/phase-203-thermal-device-audit/FINAL-MEMO.md) |
+| TDA2 | Specified pole mismatch | PROVED | DERIVED | [Proof](../03-research/phase-203-thermal-device-audit/FINAL-MEMO.md) |
+| TDA3 | Detuned diagnostic | CONDITIONAL | DERIVED | [Proof](../03-research/phase-203-thermal-device-audit/FINAL-MEMO.md) |
+| FST1 | Smooth one-pole command | PROVED | DERIVED | [Proof](../03-research/phase-202-finite-slew-test/FINAL-MEMO.md) |
+| FST2 | Finite thermal defects | PROVED | DERIVED | [Proof](../03-research/phase-202-finite-slew-test/FINAL-MEMO.md) |
+| FST3 | Coherent gate error power | CONDITIONAL | DERIVED | [Proof](../03-research/phase-202-finite-slew-test/FINAL-MEMO.md) |
+| SST1 | Averaged score reduction | PROVED | DERIVED | [Proof](../03-research/phase-201-single-sea-test/FINAL-MEMO.md) |
+| SST2 | Single-line defect tails | PROVED | DERIVED | [Proof](../03-research/phase-201-single-sea-test/FINAL-MEMO.md) |
+| SST3 | Finite local-gate test | CONDITIONAL | DERIVED | [Proof](../03-research/phase-201-single-sea-test/FINAL-MEMO.md) |
+| OLL1 | One-port compact rows | PROVED | DERIVED | [Proof](../03-research/phase-200-occupied-line-loader/FINAL-MEMO.md) |
+| OLL2 | Integrated slew bound | PROVED | DERIVED | [Proof](../03-research/phase-200-occupied-line-loader/FINAL-MEMO.md) |
+| OLL3 | Thermal readout transfer | CONDITIONAL | DERIVED | [Proof](../03-research/phase-200-occupied-line-loader/FINAL-MEMO.md) |
+| SCTEST1 | Common null score | PROVED | DERIVED | [Proof](../03-research/phase-199-sea-correlation-test/FINAL-MEMO.md) |
+| SCTEST2 | Extended exposure contrast | CONDITIONAL | DERIVED | [Proof](../03-research/phase-199-sea-correlation-test/FINAL-MEMO.md) |
+| SCTEST3 | Finite diagnostic power | CONDITIONAL | DERIVED | [Proof](../03-research/phase-199-sea-correlation-test/FINAL-MEMO.md) |
+| CSW1 | Compact partner covariance | PROVED | DERIVED | [Proof](../03-research/phase-198-compact-sea-witness/FINAL-MEMO.md) |
+| CSW2 | Finite convex Gaussian separation | PROVED | DERIVED | [Proof](../03-research/phase-198-compact-sea-witness/FINAL-MEMO.md) |
+| LFB1 | Chiral storage interaction | PROVED | DERIVED | [Proof](../03-research/phase-197-live-fermi-bath/FINAL-MEMO.md) |
+| LFB2 | Connected finite-time witness | PROVED | DERIVED | [Proof](../03-research/phase-197-live-fermi-bath/FINAL-MEMO.md) |
+| LFB3 | Continuum risk implication | CONDITIONAL | DERIVED | [Proof](../03-research/phase-197-live-fermi-bath/FINAL-MEMO.md) |
+| PBM1 | Uniform operator-valued gain | PROVED | DERIVED | [Proof](../03-research/phase-196-persistent-bath/FINAL-MEMO.md) |
+| PBM2 | Causal variance and bias | PROVED | DERIVED | [Proof](../03-research/phase-196-persistent-bath/FINAL-MEMO.md) |
+| PBM3 | Persistent memory comparison | CONDITIONAL | DERIVED | [Proof](../03-research/phase-196-persistent-bath/FINAL-MEMO.md) |
+| SCT1 | Signed sector commutant | PROVED | DERIVED | [Proof](../03-research/phase-195-signed-chain/FINAL-MEMO.md) |
+| SCT2 | Smooth full-sector echo | CONDITIONAL | DERIVED | [Proof](../03-research/phase-195-signed-chain/FINAL-MEMO.md) |
+| ISC1 | Finite-width swap cancellation | PROVED | DERIVED | [Proof](../03-research/phase-194-interacting-chain/FINAL-MEMO.md) |
+| ISC2 | Interacting storage risk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-194-interacting-chain/FINAL-MEMO.md) |
+| SRE1 | Smooth echo remainder | PROVED | DERIVED | [Proof](../03-research/phase-193-smooth-rail-echo/FINAL-MEMO.md) |
+| SRE2 | Exchange gain stability | PROVED | DERIVED | [Proof](../03-research/phase-193-smooth-rail-echo/FINAL-MEMO.md) |
+| SRE3 | No-pilot risk envelope | CONDITIONAL | DERIVED | [Proof](../03-research/phase-193-smooth-rail-echo/FINAL-MEMO.md) |
+| COS1 | Spectral contrast tail | PROVED | DERIVED | [Proof](../03-research/phase-192-colored-storage/FINAL-MEMO.md) |
+| COS2 | Colored noise comparison | CONDITIONAL | DERIVED | [Proof](../03-research/phase-192-colored-storage/FINAL-MEMO.md) |
+| COS3 | Static offset obstruction | NO-GO | DERIVED | [Proof](../03-research/phase-192-colored-storage/FINAL-MEMO.md) |
+| TRC1 | Disjoint herald sampling | PROVED | DERIVED | [Proof](../03-research/phase-191-trajectory-calibration/FINAL-MEMO.md) |
+| TRC2 | Clipped ratio risk | PROVED | DERIVED | [Proof](../03-research/phase-191-trajectory-calibration/FINAL-MEMO.md) |
+| TRC3 | Thermal trajectory comparison | CONDITIONAL | DERIVED | [Proof](../03-research/phase-191-trajectory-calibration/FINAL-MEMO.md) |
+| ACF1 | Exact flagged delivery frontier | PROVED | DERIVED | [Proof](../03-research/phase-190-acceptance-frontier/FINAL-MEMO.md) |
+| ACF2 | Conditional minimax obstruction | PROVED | DERIVED | [Proof](../03-research/phase-190-acceptance-frontier/FINAL-MEMO.md) |
+| ORJ1 | Sharp erasure distance | PROVED | DERIVED | [Proof](../03-research/phase-189-optimal-rejection/FINAL-MEMO.md) |
+| ORJ2 | Exact rejection overhead | PROVED | DERIVED | [Proof](../03-research/phase-189-optimal-rejection/FINAL-MEMO.md) |
+| CRC1 | Single-block marginal obstruction | NO-GO | DERIVED | [Proof](../03-research/phase-188-correlated-certification/FINAL-MEMO.md) |
+| CRC2 | Accepted-map guarantee | PROVED | DERIVED | [Proof](../03-research/phase-188-correlated-certification/FINAL-MEMO.md) |
+| CRC3 | Availability with independent floor | CONDITIONAL | DERIVED | [Proof](../03-research/phase-188-correlated-certification/FINAL-MEMO.md) |
+| RSTG1 | Common fault lower bound | PROVED | DERIVED | [Proof](../03-research/phase-187-redundant-storage/FINAL-MEMO.md) |
+| RSTG2 | Random parity code bound | PROVED | DERIVED | [Proof](../03-research/phase-187-redundant-storage/FINAL-MEMO.md) |
+| RSTG3 | Positive-rate criterion | PROVED | DERIVED | [Proof](../03-research/phase-187-redundant-storage/FINAL-MEMO.md) |
+| RSTG4 | Illustrative code resources | NUMERICAL | DERIVED | [Proof](../03-research/phase-187-redundant-storage/FINAL-MEMO.md) |
+| CSL1 | Lattice asymptotic | PROVED | DERIVED | [Proof](../03-research/phase-186-contrast-scaling/FINAL-MEMO.md) |
+| CSL2 | Improving-floor threshold | PROVED | DERIVED | [Proof](../03-research/phase-186-contrast-scaling/FINAL-MEMO.md) |
+| CSH1 | Contrast score counts | PROVED | DERIVED | [Proof](../03-research/phase-185-contrast-shells/FINAL-MEMO.md) |
+| CSH2 | Exact cap and transition | PROVED | DERIVED | [Proof](../03-research/phase-185-contrast-shells/FINAL-MEMO.md) |
+| ECS1 | Feasible error-class laws | PROVED | DERIVED | [Proof](../03-research/phase-184-error-cosets/FINAL-MEMO.md) |
+| ECS2 | Sharp correlated minimax reduction | PROVED | DERIVED | [Proof](../03-research/phase-184-error-cosets/FINAL-MEMO.md) |
+| JMC1 | Joint marginal guarantee | PROVED | DERIVED | [Proof](../03-research/phase-183-correlated-memory/FINAL-MEMO.md) |
+| JMC2 | Correlated high-contrast minimax law | PROVED | DERIVED | [Proof](../03-research/phase-183-correlated-memory/FINAL-MEMO.md) |
+| RMM1 | Full-load sign history minimax law | PROVED | DERIVED | [Proof](../03-research/phase-182-relational-minimax/FINAL-MEMO.md) |
+| RMM2 | Stable and changing orientation targets | PROVED | DERIVED | [Proof](../03-research/phase-182-relational-minimax/FINAL-MEMO.md) |
+| USM1 | Unsigned minimax memory law | PROVED | DERIVED | [Proof](../03-research/phase-181-unsigned-memory/FINAL-MEMO.md) |
+| USM2 | Finite unsigned pilot certificate | CONDITIONAL | DERIVED | [Proof](../03-research/phase-181-unsigned-memory/FINAL-MEMO.md) |
+| ALC1 | Complement minimax law | PROVED | DERIVED | [Proof](../03-research/phase-180-algebra-certificate/FINAL-MEMO.md) |
+| ALC2 | Endpoint protected algebra and full obstruction | PROVED | DERIVED | [Proof](../03-research/phase-180-algebra-certificate/FINAL-MEMO.md) |
+| FSL1 | Flat flag and necessity | PROVED | DERIVED | [Proof](../03-research/phase-179-flat-slater/FINAL-MEMO.md) |
+| FSL2 | Common exchange gain | PROVED | DERIVED | [Proof](../03-research/phase-179-flat-slater/FINAL-MEMO.md) |
+| FSL3 | General memory risk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-179-flat-slater/FINAL-MEMO.md) |
+| CNO1 | Restricted phase simulation | PROVED | DERIVED | [Proof](../03-research/phase-178-complement-noise/FINAL-MEMO.md) |
+| CNO2 | Full classicality obstruction | NO-GO | DERIVED | [Proof](../03-research/phase-178-complement-noise/FINAL-MEMO.md) |
+| CNO3 | Continuous phase comparison | CONDITIONAL | DERIVED | [Proof](../03-research/phase-178-complement-noise/FINAL-MEMO.md) |
+| JPR1 | Joint moment and zero contrast | PROVED | DERIVED | [Proof](../03-research/phase-177-joint-parity/FINAL-MEMO.md) |
+| JPR2 | Overlapping ratio bound | PROVED | DERIVED | [Proof](../03-research/phase-177-joint-parity/FINAL-MEMO.md) |
+| JPR3 | Finite correlated storage comparison | CONDITIONAL | DERIVED | [Proof](../03-research/phase-177-joint-parity/FINAL-MEMO.md) |
+| PRT1 | Pair parity reduction | PROVED | DERIVED | [Proof](../03-research/phase-176-paired-routing/FINAL-MEMO.md) |
+| PRT2 | Balanced retry calibration | PROVED | DERIVED | [Proof](../03-research/phase-176-paired-routing/FINAL-MEMO.md) |
+| PRT3 | Unequal storage comparison | CONDITIONAL | DERIVED | [Proof](../03-research/phase-176-paired-routing/FINAL-MEMO.md) |
+| SPC1 | Spectator sample law | PROVED | DERIVED | [Proof](../03-research/phase-175-spectator-calibration/FINAL-MEMO.md) |
+| SPC2 | Storage calibration envelope | CONDITIONAL | DERIVED | [Proof](../03-research/phase-175-spectator-calibration/FINAL-MEMO.md) |
+| DAC1 | Shared anchor covariance | PROVED | DERIVED | [Proof](../03-research/phase-174-dephased-anchors/FINAL-MEMO.md) |
+| DAC2 | Storage timing envelopes | CONDITIONAL | DERIVED | [Proof](../03-research/phase-174-dephased-anchors/FINAL-MEMO.md) |
+| TWC1 | Uniform contact bound | PROVED | DERIVED | [Proof](../03-research/phase-173-touching-windows/FINAL-MEMO.md) |
+| TWC2 | Guard-free thermal comparison | CONDITIONAL | DERIVED | [Proof](../03-research/phase-173-touching-windows/FINAL-MEMO.md) |
+| TOC1 | Guarded thermal product comparison | PROVED | DERIVED | [Proof](../03-research/phase-172-thermal-output/FINAL-MEMO.md) |
+| TOC2 | Retained one-slot comparison | PROVED | DERIVED | [Proof](../03-research/phase-172-thermal-output/FINAL-MEMO.md) |
+| TOC3 | Thermal output design | CONDITIONAL | DERIVED | [Proof](../03-research/phase-172-thermal-output/FINAL-MEMO.md) |
+| TST1 | Thermal noise input infimum | PROVED | DERIVED | [Proof](../03-research/phase-171-thermal-stream/FINAL-MEMO.md) |
+| TST2 | Finite thermal comparison | CONDITIONAL | DERIVED | [Proof](../03-research/phase-171-thermal-stream/FINAL-MEMO.md) |
+| RST1 | Causal retained mode identity | PROVED | DERIVED | [Proof](../03-research/phase-170-repeated-stream/FINAL-MEMO.md) |
+| RST2 | Gauge-invariant adaptive transcript bound | PROVED | DERIVED | [Proof](../03-research/phase-170-repeated-stream/FINAL-MEMO.md) |
+| RST3 | Repeated-stream comparison | CONDITIONAL | DERIVED | [Proof](../03-research/phase-170-repeated-stream/FINAL-MEMO.md) |
+| SGH1 | Eighth moment leakage estimate | PROVED | DERIVED | [Proof](../03-research/phase-169-smooth-heralds/FINAL-MEMO.md) |
+| SGH2 | Full transcript comparison for fresh leads | CONDITIONAL | DERIVED | [Proof](../03-research/phase-169-smooth-heralds/FINAL-MEMO.md) |
+| BRR1 | Retry cost | PROVED | DERIVED | [Proof](../03-research/phase-168-bracketed-retries/FINAL-MEMO.md) |
+| BRR2 | Finite unspaced change budgets | PROVED | DERIVED | [Proof](../03-research/phase-168-bracketed-retries/FINAL-MEMO.md) |
+| HSM1 | Two-path sign herald | PROVED | DERIVED | [Proof](../03-research/phase-167-heralded-sign/FINAL-MEMO.md) |
+| HSM2 | Optimal unambiguous product probe | PROVED | DERIVED | [Proof](../03-research/phase-167-heralded-sign/FINAL-MEMO.md) |
+| ATO1 | Complex neighbor moment risk | PROVED | DERIVED | [Proof](../03-research/phase-166-adjacent-transfer/FINAL-MEMO.md) |
+| ATO2 | Sign schedule upper rate | PROVED | DERIVED | [Proof](../03-research/phase-166-adjacent-transfer/FINAL-MEMO.md) |
+| ATO3 | Markov prior lower rate | PROVED | DERIVED | [Proof](../03-research/phase-166-adjacent-transfer/FINAL-MEMO.md) |
+| JGR1 | Shared pilot change rule | CONDITIONAL | DERIVED | [Proof](../03-research/phase-165-jump-guard/FINAL-MEMO.md) |
+| JGR2 | Uniform sign tail | PROVED | DERIVED | [Proof](../03-research/phase-165-jump-guard/FINAL-MEMO.md) |
+| JGR3 | Selection-safe finite bound | PROVED | DERIVED | [Proof](../03-research/phase-165-jump-guard/FINAL-MEMO.md) |
+| DAM1 | Two-window angular bounds | CONDITIONAL | DERIVED | [Proof](../03-research/phase-164-drifting-masks/FINAL-MEMO.md) |
+| DAM2 | Finite random split risk | PROVED | DERIVED | [Proof](../03-research/phase-164-drifting-masks/FINAL-MEMO.md) |
+| DAM3 | Phase jump defeats normalization | NO-GO | KILLED | [Proof](../03-research/phase-164-drifting-masks/FINAL-MEMO.md) |
+| AMK1 | Training moment bounds | CONDITIONAL | DERIVED | [Proof](../03-research/phase-163-adaptive-masks/FINAL-MEMO.md) |
+| AMK2 | Wedge error bound | PROVED | DERIVED | [Proof](../03-research/phase-163-adaptive-masks/FINAL-MEMO.md) |
+| AMK3 | Adaptive all-run separation | CONDITIONAL | DERIVED | [Proof](../03-research/phase-163-adaptive-masks/FINAL-MEMO.md) |
+| PDMX1 | Six-mask linear inversion | PROVED | DERIVED | [Proof](../03-research/phase-162-phase-demodulation/FINAL-MEMO.md) |
+| PDMX2 | Finite vector calibration | CONDITIONAL | DERIVED | [Proof](../03-research/phase-162-phase-demodulation/FINAL-MEMO.md) |
+| RPL1 | Four-routing quadrature correction | PROVED | DERIVED | [Proof](../03-research/phase-161-phase-spread-law/FINAL-MEMO.md) |
+| RPL2 | Exact central phase-spread envelope | PROVED | DERIVED | [Proof](../03-research/phase-161-phase-spread-law/FINAL-MEMO.md) |
+| RPL3 | Finite differential-phase example | CONDITIONAL | DERIVED | [Proof](../03-research/phase-161-phase-spread-law/FINAL-MEMO.md) |
+| DCH1 | Three character equivalence | PROVED | DERIVED | [Proof](../03-research/phase-160-differential-characters/FINAL-MEMO.md) |
+| DCH2 | Label-resolved Fisher region | PROVED | DERIVED | [Proof](../03-research/phase-160-differential-characters/FINAL-MEMO.md) |
+| DCH3 | Cancellation with intact information | PROVED | DERIVED | [Proof](../03-research/phase-160-differential-characters/FINAL-MEMO.md) |
+| BPC1 | Unbiased signed bypass correction | PROVED | DERIVED | [Proof](../03-research/phase-159-bypass-calibration/FINAL-MEMO.md) |
+| BPC2 | Predictable deficit second moment | PROVED | DERIVED | [Proof](../03-research/phase-159-bypass-calibration/FINAL-MEMO.md) |
+| BPC3 | Shared phase risk and test | CONDITIONAL | DERIVED | [Proof](../03-research/phase-159-bypass-calibration/FINAL-MEMO.md) |
+| SPT1 | Shared pilot exchange identity | PROVED | DERIVED | [Proof](../03-research/phase-158-common-phase-tags/FINAL-MEMO.md) |
+| SPT2 | Combined-count correction | PROVED | DERIVED | [Proof](../03-research/phase-158-common-phase-tags/FINAL-MEMO.md) |
+| SPT3 | Double failure control | PROVED | DERIVED | [Proof](../03-research/phase-158-common-phase-tags/FINAL-MEMO.md) |
+| TPT1 | Predictable two-placement bias | PROVED | DERIVED | [Proof](../03-research/phase-157-phase-tolerant-tags/FINAL-MEMO.md) |
+| TPT2 | Unequal capture sign moment | PROVED | DERIVED | [Proof](../03-research/phase-157-phase-tolerant-tags/FINAL-MEMO.md) |
+| TPT3 | Finite tolerance separation | CONDITIONAL | DERIVED | [Proof](../03-research/phase-157-phase-tolerant-tags/FINAL-MEMO.md) |
+| EMX1 | Full late-record ambiguity | NO-GO | DERIVED | [Proof](../03-research/phase-156-early-mixing/FINAL-MEMO.md) |
+| EMX2 | Exact early gain matching | PROVED | DERIVED | [Proof](../03-research/phase-156-early-mixing/FINAL-MEMO.md) |
+| EMX3 | Window implementation and phase boundary | PROVED | DERIVED | [Proof](../03-research/phase-156-early-mixing/FINAL-MEMO.md) |
+| UCRL1 | Signed permutation factors | PROVED | DERIVED | [Proof](../03-research/phase-155-unequal-capture/FINAL-MEMO.md) |
+| UCRL2 | Sharp paired attenuation envelope | PROVED | DERIVED | [Proof](../03-research/phase-155-unequal-capture/FINAL-MEMO.md) |
+| UCRL3 | Transfer implication for unequal rails | PROVED | DERIVED | [Proof](../03-research/phase-155-unequal-capture/FINAL-MEMO.md) |
+| DSC1 | Destructive gain test | PROVED | DERIVED | [Proof](../03-research/phase-154-destructive-certificate/FINAL-MEMO.md) |
+| DSC2 | Destructive pass-weighted risk | PROVED | DERIVED | [Proof](../03-research/phase-154-destructive-certificate/FINAL-MEMO.md) |
+| DSC3 | Equal service comparison | CONDITIONAL | DERIVED | [Proof](../03-research/phase-154-destructive-certificate/FINAL-MEMO.md) |
+| DSC4 | Always-answer gap | CONDITIONAL | DERIVED | [Proof](../03-research/phase-154-destructive-certificate/FINAL-MEMO.md) |
+| STG1 | Signed capture identity | PROVED | DERIVED | [Proof](../03-research/phase-153-source-tags/FINAL-MEMO.md) |
+| STG2 | Concealed source labels | PROVED | DERIVED | [Proof](../03-research/phase-153-source-tags/FINAL-MEMO.md) |
+| STG3 | Effective transfer witness | PROVED | DERIVED | [Proof](../03-research/phase-153-source-tags/FINAL-MEMO.md) |
+| STG4 | Single score normalization fails | NO-GO | KILLED | [Proof](../03-research/phase-153-source-tags/FINAL-MEMO.md) |
+| PAB1 | Selective classical score lower bound | PROVED | DERIVED | [Proof](../03-research/phase-152-priced-abstention/FINAL-MEMO.md) |
+| PAB2 | Equal issuance comparison | CONDITIONAL | DERIVED | [Proof](../03-research/phase-152-priced-abstention/FINAL-MEMO.md) |
+| PAB3 | Priced abstention comparison | CONDITIONAL | DERIVED | [Proof](../03-research/phase-152-priced-abstention/FINAL-MEMO.md) |
+| OTC1 | Observed transfer certificate | PROVED | DERIVED | [Proof](../03-research/phase-151-observed-transfer/FINAL-MEMO.md) |
+| OTC2 | Pass-weighted risk | PROVED | DERIVED | [Proof](../03-research/phase-151-observed-transfer/FINAL-MEMO.md) |
+| OTC3 | Joint confidence radius | PROVED | DERIVED | [Proof](../03-research/phase-151-observed-transfer/FINAL-MEMO.md) |
+| OTC4 | Adaptive selection counterexample | NO-GO | KILLED | [Proof](../03-research/phase-151-observed-transfer/FINAL-MEMO.md) |
+| JTT1 | Predictable four-mode experiment | CONDITIONAL | DERIVED | [Proof](../03-research/phase-150-joint-transfer-test/FINAL-MEMO.md) |
+| JTT2 | Fixed-horizon classical test errors | PROVED | DERIVED | [Proof](../03-research/phase-150-joint-transfer-test/FINAL-MEMO.md) |
+| JTT3 | Joint finite risk with transfer promise | CONDITIONAL | DERIVED | [Proof](../03-research/phase-150-joint-transfer-test/FINAL-MEMO.md) |
+| CWT1 | Arbitrary channel response | PROVED | DERIVED | [Proof](../03-research/phase-149-complement-witness/FINAL-MEMO.md) |
+| CWT2 | Hidden probe identity | PROVED | DERIVED | [Proof](../03-research/phase-149-complement-witness/FINAL-MEMO.md) |
+| CWT3 | Sharp measure-and-prepare bound | PROVED | DERIVED | [Proof](../03-research/phase-149-complement-witness/FINAL-MEMO.md) |
+| CWT4 | Partial tests misstate transfer | NO-GO | KILLED | [Proof](../03-research/phase-149-complement-witness/FINAL-MEMO.md) |
+| HRP1 | Local concealment by a private tag | PROVED | DERIVED | [Proof](../03-research/phase-148-hidden-rail-probe/FINAL-MEMO.md) |
+| HRP2 | Private tag finite risk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-148-hidden-rail-probe/FINAL-MEMO.md) |
+| HRP3 | Classical pilot simulator | NO-GO | KILLED | [Proof](../03-research/phase-148-hidden-rail-probe/FINAL-MEMO.md) |
+| TAP1 | Destructive probe and closed-path obstruction | PROVED | DERIVED | [Proof](../03-research/phase-147-destructive-probe/FINAL-MEMO.md) |
+| TAP2 | Passive four-mode risk gap | CONDITIONAL | DERIVED | [Proof](../03-research/phase-147-destructive-probe/FINAL-MEMO.md) |
+| PRC1 | Exchange coefficient under noisy storage | PROVED | DERIVED | [Proof](../03-research/phase-146-passive-rail-code/FINAL-MEMO.md) |
+| PRC2 | Uniform passive encoding optimum | PROVED | DERIVED | [Proof](../03-research/phase-146-passive-rail-code/FINAL-MEMO.md) |
+| PRC3 | Full dephasing is classical | NO-GO | KILLED | [Proof](../03-research/phase-146-passive-rail-code/FINAL-MEMO.md) |
+| PDR1 | Protected martingale score | CONDITIONAL | DERIVED | [Proof](../03-research/phase-145-protected-drift/FINAL-MEMO.md) |
+| PDR2 | Finite separation at 0.84 | CONDITIONAL | DERIVED | [Proof](../03-research/phase-145-protected-drift/FINAL-MEMO.md) |
+| FIM1 | Trace-to-direction conversion | PROVED | DERIVED | [Proof](../03-research/phase-144-filtered-memory/FINAL-MEMO.md) |
+| FIM2 | Singular value bound for one filter | PROVED | DERIVED | [Proof](../03-research/phase-144-filtered-memory/FINAL-MEMO.md) |
+| FIM3 | Sharp arbitrary instrument trace law | PROVED | DERIVED | [Proof](../03-research/phase-144-filtered-memory/FINAL-MEMO.md) |
+| PAM1 | Sharp central unitary storage region | PROVED | DERIVED | [Proof](../03-research/phase-143-protected-memory-axis/FINAL-MEMO.md) |
+| PAM2 | Convex hull sensitivity law | PROVED | DERIVED | [Proof](../03-research/phase-143-protected-memory-axis/FINAL-MEMO.md) |
+| PDM1 | Predictable randomized drift score | CONDITIONAL | DERIVED | [Proof](../03-research/phase-142-predictable-memory/FINAL-MEMO.md) |
+| PDM2 | Finite normalization bound | CONDITIONAL | DERIVED | [Proof](../03-research/phase-142-predictable-memory/FINAL-MEMO.md) |
+| PDM3 | Leakage ambiguity | NO-GO | KILLED | [Proof](../03-research/phase-142-predictable-memory/FINAL-MEMO.md) |
+| ACM1 | Quadrature alignment error bound | PROVED | DERIVED | [Proof](../03-research/phase-141-complex-memory/FINAL-MEMO.md) |
+| ACM2 | Finite gap under a modulus promise | CONDITIONAL | DERIVED | [Proof](../03-research/phase-141-complex-memory/FINAL-MEMO.md) |
+| IMP1 | Conditional calibration identity | PROVED | DERIVED | [Proof](../03-research/phase-140-internal-memory-probe/FINAL-MEMO.md) |
+| IMP2 | Finite internal calibration risk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-140-internal-memory-probe/FINAL-MEMO.md) |
+| PMS1 | Direct storage ambiguity | NO-GO | KILLED | [Proof](../03-research/phase-139-priced-memory-standard/FINAL-MEMO.md) |
+| PMS2 | Paid pilot bound | CONDITIONAL | DERIVED | [Proof](../03-research/phase-139-priced-memory-standard/FINAL-MEMO.md) |
+| FMG1 | Adaptive separable risk floor | PROVED | DERIVED | [Proof](../03-research/phase-138-finite-memory-gap/FINAL-MEMO.md) |
+| FMG2 | Calibrated charge risk | PROVED | DERIVED | [Proof](../03-research/phase-138-finite-memory-gap/FINAL-MEMO.md) |
+| FMG3 | Finite memory gap with known dephasing | CONDITIONAL | DERIVED | [Proof](../03-research/phase-138-finite-memory-gap/FINAL-MEMO.md) |
+| SQM1 | Matched complement sector qubits | PROVED | DERIVED | [Proof](../03-research/phase-137-sequential-disk/FINAL-MEMO.md) |
+| SQM2 | Sharp sequential Fisher regions | PROVED | DERIVED | [Proof](../03-research/phase-137-sequential-disk/FINAL-MEMO.md) |
+| SQM3 | Direct dephasing threshold | CONDITIONAL | DERIVED | [Proof](../03-research/phase-137-sequential-disk/FINAL-MEMO.md) |
+| BPR1 | Uniform half-block upper rate | PROVED | DERIVED | [Proof](../03-research/phase-136-block-phase-rate/FINAL-MEMO.md) |
+| BPR2 | Collective detection lower rate | PROVED | DERIVED | [Proof](../03-research/phase-136-block-phase-rate/FINAL-MEMO.md) |
+| BPR3 | Single-pair reset kills the overlap | NO-GO | KILLED | [Proof](../03-research/phase-136-block-phase-rate/FINAL-MEMO.md) |
+| PCA1 | Reversal alone fails | NO-GO | KILLED | [Proof](../03-research/phase-135-port-calibration/FINAL-MEMO.md) |
+| PCA2 | Uniform self calibration at fixed offset | PROVED | DERIVED | [Proof](../03-research/phase-135-port-calibration/FINAL-MEMO.md) |
+| RDI1 | Complex invariant overlap | PROVED | DERIVED | [Proof](../03-research/phase-134-relative-disk/FINAL-MEMO.md) |
+| RDI2 | Paired calibration and risk | PROVED | DERIVED | [Proof](../03-research/phase-134-relative-disk/FINAL-MEMO.md) |
+| RDI3 | Differential phase confounding | NO-GO | KILLED | [Proof](../03-research/phase-134-relative-disk/FINAL-MEMO.md) |
+| PRI1 | Maximal twirled disk experiment | PROVED | DERIVED | [Proof](../03-research/phase-133-paired-rail-invariants/FINAL-MEMO.md) |
+| PRI2 | Exact passive Fisher coefficient | PROVED | DERIVED | [Proof](../03-research/phase-133-paired-rail-invariants/FINAL-MEMO.md) |
+| UFD1 | Uniform finite disk risk | PROVED | DERIVED | [Proof](../03-research/phase-132-unflagged-disk/FINAL-MEMO.md) |
+| UFD2 | Causal positive-band instance | PROVED | DERIVED | [Proof](../03-research/phase-132-unflagged-disk/FINAL-MEMO.md) |
+| UFD3 | Phase flips evade calibration | NO-GO | KILLED | [Proof](../03-research/phase-132-unflagged-disk/FINAL-MEMO.md) |
+| TCF1 | Proper subset risk and exact conditional disk | PROVED | DERIVED | [Proof](../03-research/phase-131-thermal-charge-flag/FINAL-MEMO.md) |
+| TCF2 | Joint charge and phase identification | PROVED | DERIVED | [Proof](../03-research/phase-131-thermal-charge-flag/FINAL-MEMO.md) |
+| TCF3 | Local nuisance and Holevo coefficients | PROVED | DERIVED | [Proof](../03-research/phase-131-thermal-charge-flag/FINAL-MEMO.md) |
+| FBS1 | Binary branch bound on fair input | PROVED | DERIVED | [Proof](../03-research/phase-130-feedback-sorting/FINAL-MEMO.md) |
+| FBS2 | Minimal three-label selection | PROVED | DERIVED | [Proof](../03-research/phase-130-feedback-sorting/FINAL-MEMO.md) |
+| FBS3 | Finite-gap cyclic reset and delivery | PROVED | DERIVED | [Proof](../03-research/phase-130-feedback-sorting/FINAL-MEMO.md) |
+| FBS4 | Feedback defeats extension of quartic advantage | NO-GO | KILLED | [Proof](../03-research/phase-130-feedback-sorting/FINAL-MEMO.md) |
+| ISP1 | Phase modulation defeats nominal detuning | NO-GO | KILLED | [Proof](../03-research/phase-129-interface-spectrum/FINAL-MEMO.md) |
+| ISP2 | Exact weighted derivative identity | PROVED | DERIVED | [Proof](../03-research/phase-129-interface-spectrum/FINAL-MEMO.md) |
+| ISP3 | Uniform contrast bound for disjoint captures | PROVED | DERIVED | [Proof](../03-research/phase-129-interface-spectrum/FINAL-MEMO.md) |
+| ISP4 | Matrix test for overlapping channels | PROVED | DERIVED | [Proof](../03-research/phase-129-interface-spectrum/FINAL-MEMO.md) |
+| SWK1 | Thermal transition work bound | PROVED | DERIVED | [Proof](../03-research/phase-128-switching-work/FINAL-MEMO.md) |
+| SWK2 | Joint scattering commutator control | PROVED | DERIVED | [Proof](../03-research/phase-128-switching-work/FINAL-MEMO.md) |
+| SWK3 | Common bare work cap 1.70 | PROVED | DERIVED | [Proof](../03-research/phase-128-switching-work/FINAL-MEMO.md) |
+| SWK4 | Wider carrier defeats budget-only advantage | NO-GO | KILLED | [Proof](../03-research/phase-128-switching-work/FINAL-MEMO.md) |
+| CAL1 | Finite slew capture and release | PROVED | DERIVED | [Proof](../03-research/phase-127-causal-loading/FINAL-MEMO.md) |
+| CAL2 | Delivered gap exceeds 0.037 | PROVED | DERIVED | [Proof](../03-research/phase-127-causal-loading/FINAL-MEMO.md) |
+| CAL3 | Isolated releveling exceeds 0.92 | PROVED | DERIVED | [Proof](../03-research/phase-127-causal-loading/FINAL-MEMO.md) |
+| CTL1 | Thermal packet contrast separation | PROVED | DERIVED | [Proof](../03-research/phase-126-continuum-loading/FINAL-MEMO.md) |
+| CTL2 | Exterior work error at most eight residual widths | PROVED | DERIVED | [Proof](../03-research/phase-126-continuum-loading/FINAL-MEMO.md) |
+| QTL1 | Minimum work face through 84/125 | PROVED | DERIVED | [Proof](../03-research/phase-125-quartic-loading/FINAL-MEMO.md) |
+| QTL2 | Single quartic rotation reaches 81/125 | PROVED | DERIVED | [Proof](../03-research/phase-125-quartic-loading/FINAL-MEMO.md) |
+| TLF1 | Mean loading work and disposal identity | PROVED | DERIVED | [Proof](../03-research/phase-124-thermal-loading/FINAL-MEMO.md) |
+| TLF2 | Finite passive loading frontier | PROVED | DERIVED | [Proof](../03-research/phase-124-thermal-loading/FINAL-MEMO.md) |
+| TLF3 | Ladder convergence and score rival | PROVED | DERIVED | [Proof](../03-research/phase-124-thermal-loading/FINAL-MEMO.md) |
+| REC1 | Invariant normal-state score envelope | PROVED | DERIVED | [Proof](../03-research/phase-123-reference-entropy/FINAL-MEMO.md) |
+| REC2 | Full Fock reference penalty | PROVED | DERIVED | [Proof](../03-research/phase-123-reference-entropy/FINAL-MEMO.md) |
+| REC3 | Entropy-only recovery obstruction | NO-GO | DERIVED | [Proof](../03-research/phase-123-reference-entropy/FINAL-MEMO.md) |
+| RFC1 | Per-sign branch bounds | PROVED | DERIVED | [Proof](../03-research/phase-122-reference-compression/FINAL-MEMO.md) |
+| RFC2 | Conditional fixed gate comparison | CONDITIONAL | DERIVED | [Proof](../03-research/phase-122-reference-compression/FINAL-MEMO.md) |
+| RFC3 | Pure quantum reference compression | NO-GO | KNOWN | [Proof](../03-research/phase-122-reference-compression/FINAL-MEMO.md) |
+| DTW1 | Two-hold detuned kernel | PROVED | DERIVED | [Proof](../03-research/phase-121-detuned-windows/FINAL-MEMO.md) |
+| DTW2 | Thermal tails and interference cancellation | PROVED | DERIVED | [Proof](../03-research/phase-121-detuned-windows/FINAL-MEMO.md) |
+| DTW3 | Four-cell conditional benchmark | CONDITIONAL | DERIVED | [Proof](../03-research/phase-121-detuned-windows/FINAL-MEMO.md) |
+| DAC1 | Finite-word endpoint reset | PROVED | DERIVED | [Proof](../03-research/phase-120-digital-drive/FINAL-MEMO.md) |
+| DAC2 | Certified two-command table | NUMERICAL | DERIVED | [Proof](../03-research/phase-120-digital-drive/FINAL-MEMO.md) |
+| DAC3 | Timing stress envelope | CONDITIONAL | DERIVED | [Proof](../03-research/phase-120-digital-drive/FINAL-MEMO.md) |
+| ZOH1 | Exact held obstruction and interpolation | PROVED | DERIVED | [Proof](../03-research/phase-119-sampled-register/FINAL-MEMO.md) |
+| ZOH2 | Passive sampled error | PROVED | DERIVED | [Proof](../03-research/phase-119-sampled-register/FINAL-MEMO.md) |
+| ZOH3 | Conditional 160-hold certificate | NUMERICAL | DERIVED | [Proof](../03-research/phase-119-sampled-register/FINAL-MEMO.md) |
+| PLC1 | Fixed-row pole enclosures | NUMERICAL | DERIVED | [Proof](../03-research/phase-118-pole-certificate/FINAL-MEMO.md) |
+| PLC2 | Interval validation method | PROVED | DERIVED | [Proof](../03-research/phase-118-pole-certificate/FINAL-MEMO.md) |
+| RCD1 | Exact peak drive law | PROVED | DERIVED | [Proof](../03-research/phase-117-rotating-capture/FINAL-MEMO.md) |
+| RCD2 | Inverse Gram scalar evaluation | PROVED | DERIVED | [Proof](../03-research/phase-117-rotating-capture/FINAL-MEMO.md) |
+| RCD3 | Dissipative perturbation transfer | PROVED | DERIVED | [Proof](../03-research/phase-117-rotating-capture/FINAL-MEMO.md) |
+| UCR1 | Forward terminal perturbation bound | PROVED | DERIVED | [Proof](../03-research/phase-116-uncertain-register/FINAL-MEMO.md) |
+| UCR2 | Fixed-drive simultaneous response floors | CONDITIONAL | DERIVED | [Proof](../03-research/phase-116-uncertain-register/FINAL-MEMO.md) |
+| TRF1 | Thermal spread envelope | PROVED | DERIVED | [Proof](../03-research/phase-115-thermal-rate-floor/FINAL-MEMO.md) |
+| TRF2 | Finite duration and auxiliary port limits | PROVED | DERIVED | [Proof](../03-research/phase-115-thermal-rate-floor/FINAL-MEMO.md) |
+| TRF3 | Conditional 300 mK device scales | CONDITIONAL | DERIVED | [Proof](../03-research/phase-115-thermal-rate-floor/FINAL-MEMO.md) |
+| SWR1 | Uniform leakage inverse synthesis | PROVED | DERIVED | [Proof](../03-research/phase-114-switch-response/FINAL-MEMO.md) |
+| SWR2 | Conditional simultaneous component envelope | CONDITIONAL | DERIVED | [Proof](../03-research/phase-114-switch-response/FINAL-MEMO.md) |
+| FBA1 | Finite message recovery law | PROVED | DERIVED | [Proof](../03-research/phase-113-feedback-alphabet/FINAL-MEMO.md) |
+| FBA2 | Sharp uniform coherence fraction | PROVED | DERIVED | [Proof](../03-research/phase-113-feedback-alphabet/FINAL-MEMO.md) |
+| FBA3 | Faithful spectral criterion | PROVED | DERIVED | [Proof](../03-research/phase-113-feedback-alphabet/FINAL-MEMO.md) |
+| RAR1 | Intact decision dominance | NO-GO | DERIVED | [Proof](../03-research/phase-112-restricted-recovery/FINAL-MEMO.md) |
+| RAR2 | Exact controlled recovery error | PROVED | DERIVED | [Proof](../03-research/phase-112-restricted-recovery/FINAL-MEMO.md) |
+| RAR3 | Perfect commutant criterion and sharp leakage bound | PROVED | DERIVED | [Proof](../03-research/phase-112-restricted-recovery/FINAL-MEMO.md) |
+| WGC1 | Branch bound for discarded gain | PROVED | DERIVED | [Proof](../03-research/phase-111-weak-gain-calibration/FINAL-MEMO.md) |
+| WGC2 | Joint weak test and calibration | CONDITIONAL | DERIVED | [Proof](../03-research/phase-111-weak-gain-calibration/FINAL-MEMO.md) |
+| WGC3 | Unknown gain risk comparison | CONDITIONAL | DERIVED | [Proof](../03-research/phase-111-weak-gain-calibration/FINAL-MEMO.md) |
+| CPS1 | Finite pulse carrier contrast | PROVED | DERIVED | [Proof](../03-research/phase-110-causal-phase-swap/FINAL-MEMO.md) |
+| CPS2 | Weak two-score test | CONDITIONAL | DERIVED | [Proof](../03-research/phase-110-causal-phase-swap/FINAL-MEMO.md) |
+| CPS3 | Post-gate estimation comparison | CONDITIONAL | DERIVED | [Proof](../03-research/phase-110-causal-phase-swap/FINAL-MEMO.md) |
+| BCD1 | Sharp common-instrument score region | PROVED | DERIVED | [Proof](../03-research/phase-109-branch-channel-disk/FINAL-MEMO.md) |
+| BCD2 | Accessible predual norm pair | PROVED | DERIVED | [Proof](../03-research/phase-109-branch-channel-disk/FINAL-MEMO.md) |
+| BCD3 | Full access criterion and controls | PROVED | DERIVED | [Proof](../03-research/phase-109-branch-channel-disk/FINAL-MEMO.md) |
+| WSC1 | Explicit nearby parent | PROVED | DERIVED | [Proof](../03-research/phase-108-weak-shot-cost/FINAL-MEMO.md) |
+| WSC2 | Continuum parameter enclosures | PROVED | DERIVED | [Proof](../03-research/phase-108-weak-shot-cost/FINAL-MEMO.md) |
+| WSC3 | Weak adaptive testing obstruction | NO-GO | DERIVED | [Proof](../03-research/phase-108-weak-shot-cost/FINAL-MEMO.md) |
+| WSC4 | Weak sufficient score | CONDITIONAL | DERIVED | [Proof](../03-research/phase-108-weak-shot-cost/FINAL-MEMO.md) |
+| WCT1 | Two-input common instrument criterion | PROVED | DERIVED | [Proof](../03-research/phase-107-weak-channel-test/FINAL-MEMO.md) |
+| WCT2 | Linear weak discrepancy bounds | PROVED | DERIVED | [Proof](../03-research/phase-107-weak-channel-test/FINAL-MEMO.md) |
+| MIX1 | Common hidden disk on all weak targets | NO-GO | DERIVED | [Proof](../03-research/phase-106-mixed-disk-threshold/FINAL-MEMO.md) |
+| MIX2 | Exact charge-first boundary | PROVED | DERIVED | [Proof](../03-research/phase-106-mixed-disk-threshold/FINAL-MEMO.md) |
+| STR1 | Memory-robust size | PROVED | DERIVED | [Proof](../03-research/phase-105-steering-receipt/FINAL-MEMO.md) |
+| STR2 | Cold conditional power | CONDITIONAL | DERIVED | [Proof](../03-research/phase-105-steering-receipt/FINAL-MEMO.md) |
+| STR3 | Steering schedule | CONDITIONAL | DERIVED | [Proof](../03-research/phase-105-steering-receipt/FINAL-MEMO.md) |
+| TBB1 | Hidden disk classification | PROVED | DERIVED | [Proof](../03-research/phase-104-two-bath-bases/FINAL-MEMO.md) |
+| TBB2 | Robust two-basis inequality | PROVED | DERIVED | [Proof](../03-research/phase-104-two-bath-bases/FINAL-MEMO.md) |
+| TBB3 | Continuum coherence estimate | PROVED | DERIVED | [Proof](../03-research/phase-104-two-bath-bases/FINAL-MEMO.md) |
+| SCI1 | Stored aperture controls | PROVED | DERIVED | [Proof](../03-research/phase-103-stored-interaction/FINAL-MEMO.md) |
+| SCI2 | Causal projected conditional risk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-103-stored-interaction/FINAL-MEMO.md) |
+| SCI3 | Classical flag simulation | NO-GO | DERIVED | [Proof](../03-research/phase-103-stored-interaction/FINAL-MEMO.md) |
+| LAT1 | Full channel latency obstruction | NO-GO | DERIVED | [Proof](../03-research/phase-102-causal-aperture/FINAL-MEMO.md) |
+| LAT2 | Causal approximation of terminal signal and bit | PROVED | DERIVED | [Proof](../03-research/phase-102-causal-aperture/FINAL-MEMO.md) |
+| LCP1 | Scalar feasibility with delay | PROVED | DERIVED | [Proof](../03-research/phase-101-leaky-capture/FINAL-MEMO.md) |
+| LCP2 | Leaky pulse control and noise | PROVED | DERIVED | [Proof](../03-research/phase-101-leaky-capture/FINAL-MEMO.md) |
+| LCP3 | Combined conditional benchmark | CONDITIONAL | DERIVED | [Proof](../03-research/phase-101-leaky-capture/FINAL-MEMO.md) |
+| SBC1 | Opposite interval bound | PROVED | DERIVED | [Proof](../03-research/phase-100-single-bath-counter/FINAL-MEMO.md) |
+| SBC2 | One tapered power mode | PROVED | DERIVED | [Proof](../03-research/phase-100-single-bath-counter/FINAL-MEMO.md) |
+| SBC3 | One-bit calibrated conditional separation | CONDITIONAL | DERIVED | [Proof](../03-research/phase-100-single-bath-counter/FINAL-MEMO.md) |
+| TDR1 | Moving phase gain bound | PROVED | DERIVED | [Proof](../03-research/phase-099-thermal-delay/FINAL-MEMO.md) |
+| TDR2 | Thermal overlap bound | PROVED | DERIVED | [Proof](../03-research/phase-099-thermal-delay/FINAL-MEMO.md) |
+| TDR3 | Warm calibrated separation | CONDITIONAL | DERIVED | [Proof](../03-research/phase-099-thermal-delay/FINAL-MEMO.md) |
+| DBR1 | Delayed angle equivalence | PROVED | DERIVED | [Proof](../03-research/phase-098-delayed-bath-record/FINAL-MEMO.md) |
+| DBR2 | Tracial centered gain bound | PROVED | DERIVED | [Proof](../03-research/phase-098-delayed-bath-record/FINAL-MEMO.md) |
+| DBR3 | Calibrated tracial risk separation | CONDITIONAL | DERIVED | [Proof](../03-research/phase-098-delayed-bath-record/FINAL-MEMO.md) |
+| LBF1 | Uniform feedback loss floor | PROVED | DERIVED | [Proof](../03-research/phase-097-lost-bath/FINAL-MEMO.md) |
+| LBF2 | Finite bandwidth recovery with attenuation | PROVED | DERIVED | [Proof](../03-research/phase-097-lost-bath/FINAL-MEMO.md) |
+| LBF3 | Sharp aperture explicit loss floor | PROVED | DERIVED | [Proof](../03-research/phase-097-lost-bath/FINAL-MEMO.md) |
+| BWF1 | Optimal tracial counter basis | PROVED | DERIVED | [Proof](../03-research/phase-096-bath-bandwidth/FINAL-MEMO.md) |
+| BWF2 | Fixed-k inverse-square penalty under gap and edge conditions | PROVED | DERIVED | [Proof](../03-research/phase-096-bath-bandwidth/FINAL-MEMO.md) |
+| BWF3 | Growing sine plane guarantee | PROVED | DERIVED | [Proof](../03-research/phase-096-bath-bandwidth/FINAL-MEMO.md) |
+| DSE1 | Controlled sea motion | PROVED | DERIVED | [Proof](../03-research/phase-095-resolved-sea/FINAL-MEMO.md) |
+| DSE2 | Optimal fixed-record phase feedback and strict loss | PROVED | DERIVED | [Proof](../03-research/phase-095-resolved-sea/FINAL-MEMO.md) |
+| DSE3 | Eigenmode tail recovery | PROVED | DERIVED | [Proof](../03-research/phase-095-resolved-sea/FINAL-MEMO.md) |
+| EXC1 | Exterior pair counting | PROVED | DERIVED | [Proof](../03-research/phase-094-correlated-counts/FINAL-MEMO.md) |
+| EXC2 | Connected count and field hierarchies | PROVED | DERIVED | [Proof](../03-research/phase-094-correlated-counts/FINAL-MEMO.md) |
+| EXC3 | Scattering event remainder | PROVED | DERIVED | [Proof](../03-research/phase-094-correlated-counts/FINAL-MEMO.md) |
+| CI1–2 | Projected continuum phase and residual collection bound | PROVED | DERIVED | [Proof](../03-research/phase-093-chiral-interaction/FINAL-MEMO.md) |
+| CI3 | Finite-range joint design power | CONDITIONAL | DERIVED | [Proof](../03-research/phase-093-chiral-interaction/FINAL-MEMO.md) |
+| LR1 | Local table rejection control | PROVED | DERIVED | [Proof](../03-research/phase-092-local-record-test/FINAL-MEMO.md) |
+| LR2–3 | Joint design power at 80 percent | CONDITIONAL | DERIVED | [Proof](../03-research/phase-092-local-record-test/FINAL-MEMO.md) |
+| GW1–3 | Unconditional four-mode witness and continuum transfer | PROVED | DERIVED | [Proof](../03-research/phase-091-paired-mixture-witness/FINAL-MEMO.md) |
+| GW4 | Trusted 10000-trial witness test | CONDITIONAL | DERIVED | [Proof](../03-research/phase-091-paired-mixture-witness/FINAL-MEMO.md) |
+| DG1 | Interleaved 80 percent comparison | CONDITIONAL | DERIVED | [Proof](../03-research/phase-090-drifting-complex-gain/FINAL-MEMO.md) |
+| DG2 | Mean magnitude guarantees calibrated inference | NO-GO | KILLED | [Proof](../03-research/phase-090-drifting-complex-gain/FINAL-MEMO.md) |
+| PC1–3 | Complex calibration and matched finite-shot comparison | CONDITIONAL | DERIVED | [Proof](../03-research/phase-089-phase-cycled-risk/FINAL-MEMO.md) |
+| PC4 | Unknown phase can always be ignored | NO-GO | KILLED | [Proof](../03-research/phase-089-phase-cycled-risk/FINAL-MEMO.md) |
+| MA1–2 | Unflagged transmission thresholds | PROVED | DERIVED | [Proof](../03-research/phase-088-matched-attenuation/FINAL-MEMO.md) |
+| BI1 | Joint risk under exogenous time variation | CONDITIONAL | DERIVED | [Proof](../03-research/phase-087-blind-interleaving/FINAL-MEMO.md) |
+| BI2 | Sorted calibration suffices under arbitrary clock drift | NO-GO | KILLED | [Proof](../03-research/phase-087-blind-interleaving/FINAL-MEMO.md) |
+| SC1–2 | Finite slew and causal capture | PROVED | DERIVED | [Proof](../03-research/phase-086-smooth-converter/FINAL-MEMO.md) |
+| SC3 | Bounded converter and slope under replacement | CONDITIONAL | DERIVED | [Proof](../03-research/phase-086-smooth-converter/FINAL-MEMO.md) |
+| CACT1–2 | Integrated action optimum for distinct complex legs | PROVED | DERIVED | [Proof](../03-research/phase-085-capture-action/FINAL-MEMO.md) |
+| CACT3 | Distinct-leg formula holds for all real frames | NO-GO | KILLED | [Proof](../03-research/phase-085-capture-action/FINAL-MEMO.md) |
+| CACT4 | Equalized loss and sign budget | CONDITIONAL | DERIVED | [Proof](../03-research/phase-085-capture-action/FINAL-MEMO.md) |
+| XC1 | Calibrated two-coordinate comparison with cross-talk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-084-cross-calibration/FINAL-MEMO.md) |
+| XC2 | Calibration transfers across arbitrary preparation-dependent drift | NO-GO | KILLED | [Proof](../03-research/phase-084-cross-calibration/FINAL-MEMO.md) |
+| CD1–3 | Disk Fisher and finite aperture model | PROVED | DERIVED | [Proof](../03-research/phase-083-correlation-disk/FINAL-MEMO.md) |
+| CD4 | Stationary diagonal calibration gap | CONDITIONAL | DERIVED | [Proof](../03-research/phase-083-correlation-disk/FINAL-MEMO.md) |
+| CD5 | Diagonal calibration identifies angular reference | NO-GO | KILLED | [Proof](../03-research/phase-083-correlation-disk/FINAL-MEMO.md) |
+| AR1–2 | Passive feedback simulation and signal-first frontier | PROVED | DERIVED | [Proof](../03-research/phase-082-adaptive-rails/FINAL-MEMO.md) |
+| FR1–3 | Continuous paired Fisher separation on the four-rail source | PROVED | DERIVED | [Proof](../03-research/phase-081-four-rail-correlation/FINAL-MEMO.md) |
+| FR4 | High-visibility calibrated risk comparison | CONDITIONAL | DERIVED | [Proof](../03-research/phase-081-four-rail-correlation/FINAL-MEMO.md) |
+| FR5 | Four-rail gain excludes Slater mixtures | NO-GO | KILLED | [Proof](../03-research/phase-081-four-rail-correlation/FINAL-MEMO.md) |
+| MR1–4 | Simple Majorana retention and passive gap | PROVED | DERIVED | [Proof](../03-research/phase-080-majorana-retention/FINAL-MEMO.md) |
+| MS1 | Paired environment bound with arbitrary reference | PROVED | DERIVED | [Proof](../03-research/phase-079-paired-stability/FINAL-MEMO.md) |
+| MS2 | Covariance shortcuts without hypotheses | NO-GO | KILLED | [Proof](../03-research/phase-079-paired-stability/FINAL-MEMO.md) |
+| ES1,3 | Linear independent-environment control and window transfer | PROVED | DERIVED | [Proof](../03-research/phase-078-environment-stability/FINAL-MEMO.md) |
+| ES2 | Marginal equality suffices under initial correlations | NO-GO | KILLED | [Example](../03-research/phase-078-environment-stability/FINAL-MEMO.md) |
+| OF1,3 | Exact filter law and balanced separation | PROVED | DERIVED | [Proof](../03-research/phase-077-occupied-filter/FINAL-MEMO.md) |
+| OF2 | One aligned filter improves original BC1 weights | NO-GO | KILLED | [Proof](../03-research/phase-077-occupied-filter/FINAL-MEMO.md) |
+| PS1–4 | Two surviving modes and weak sea | PROVED | DERIVED | [Proof](../03-research/phase-076-passive-storage/FINAL-MEMO.md) |
+| BC1–3 | Charge-preserving compact-band separation at finite aperture | PROVED | DERIVED | [Proof](../03-research/phase-075-band-coherence/FINAL-MEMO.md) |
+| CA1–2 | Strict ambient gain for each finite cap in tracial CAR | PROVED | DERIVED | [Proof](../03-research/phase-074-coherent-angle/FINAL-MEMO.md) |
+| LC1 | Uniform angular memory price | PROVED | DERIVED | [Proof](../03-research/phase-073-label-cost/FINAL-MEMO.md) |
+| LC2 | Global Gram or variance minima determine storage loss | NO-GO | KILLED | [Controls](../03-research/phase-073-label-cost/FINAL-MEMO.md) |
+| HM1–3 | Hybrid envelope, sharp threshold and label obstruction | PROVED | DERIVED | [Proof](../03-research/phase-072-hybrid-memory/FINAL-MEMO.md) |
+| RR1 | Uniform risk bound from common recovery | PROVED | DERIVED | [Proof](../03-research/phase-071-recovery-risk/FINAL-MEMO.md) |
+| RR2 | Uniform reverse entropy modulus without tails | NO-GO | KILLED | [Example](../03-research/phase-071-recovery-risk/FINAL-MEMO.md) |
+| CE1 | Compact statistical normal certificate | PROVED | DERIVED | [Proof](../03-research/phase-070-compact-estimation/FINAL-MEMO.md) |
+| CE2 | Continuity alone suffices | NO-GO | KILLED | [Example](../03-research/phase-070-compact-estimation/FINAL-MEMO.md) |
+| NE1–3 | Finite normal envelope, restriction split and spectator calibration | PROVED | DERIVED | [Proof](../03-research/phase-069-normal-envelope/FINAL-MEMO.md) |
 | F26 | Effective optical rotor, sine loss, von Mises equality examples and continuous/discrete expansion | CITED | KNOWN | [F26 §§II–III](../00-references/finite-aperture/) |
 | P0 | Priority for the optical rotor or sinc map alone | NO-GO | KILLED | [Precedent](../03-research/phase-001-fermi-leakage/bibliography/SEARCH-2026-12-12.md) |
 | H06 | Different constrained circular dispersion leads to a Mathieu problem | CITED | KNOWN | [H06](../00-references/finite-aperture/) |
@@ -1477,6 +5405,62 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | AK1–5 | Restricted Gram partitions, fluctuation support and matched energy law. | PROVED | DERIVED | [Record](../03-research/phase-051-access-kernel/FINAL-MEMO.md) |
 | AK6 | Calibrated comparison of two chirps with independent trials. | CONDITIONAL | DERIVED | [Record](../03-research/phase-051-access-kernel/FINAL-MEMO.md) |
 | AK-priority | Standalone novelty of the unrestricted two-sign boundary. | NO-GO | KILLED | [Record](../03-research/phase-051-access-kernel/FINAL-MEMO.md) |
+| MDA1 | Background modular operator in Araki–Wyss representation | CITED | KNOWN | [Record](../03-research/phase-052-modular-access/FINAL-MEMO.md) |
+| MDA2 | Modular invariance iff M1 retention under supported correction | PROVED | DERIVED | [Record](../03-research/phase-052-modular-access/FINAL-MEMO.md) |
+| MDA3 | Tail-corrected leakage bound | PROVED | DERIVED | [Record](../03-research/phase-052-modular-access/FINAL-MEMO.md) |
+| MDA4 | Orbit alone forces uniform positive gain | NO-GO | KILLED | [Record](../03-research/phase-052-modular-access/FINAL-MEMO.md) |
+| AL1 | Tail budget for fixed pulses | PROVED | DERIVED | [Record](../03-research/phase-053-aperture-limit/FINAL-MEMO.md) |
+| AL2 | Dilation preserves excess at a sharp sea edge | PROVED | DERIVED | [Record](../03-research/phase-053-aperture-limit/FINAL-MEMO.md) |
+| AL3 | Interior preparation bound at finite aperture | PROVED | DERIVED | [Record](../03-research/phase-053-aperture-limit/FINAL-MEMO.md) |
+| TC1 | Thermal rank-one ceiling | PROVED | DERIVED | [Record](../03-research/phase-054-thermal-crossover/FINAL-MEMO.md) |
+| TC2 | Fixed-source bulk gain | PROVED | DERIVED | [Record](../03-research/phase-054-thermal-crossover/FINAL-MEMO.md) |
+| TC3 | Thermal dilation bound | PROVED | DERIVED | [Record](../03-research/phase-054-thermal-crossover/FINAL-MEMO.md) |
+| TC4 | Noncommuting cold and dilation limits | PROVED | DERIVED | [Record](../03-research/phase-054-thermal-crossover/FINAL-MEMO.md) |
+| TH1 | Exponential interval chart | CITED | KNOWN | [Record](../03-research/phase-055-thermal-chart/FINAL-MEMO.md) |
+| TH2 | Transported local receiver equivalence | PROVED | DERIVED | [Record](../03-research/phase-055-thermal-chart/FINAL-MEMO.md) |
+| TH3 | Strict finite-width thermometric ratio | PROVED | DERIVED | [Record](../03-research/phase-055-thermal-chart/FINAL-MEMO.md) |
+| TH4 | Independent batch rejection rule | CONDITIONAL | DERIVED | [Record](../03-research/phase-055-thermal-chart/FINAL-MEMO.md) |
+| FBC1 | Calibrated block certificate | PROVED | DERIVED | [Record](../03-research/phase-056-blind-calibration/FINAL-MEMO.md) |
+| FBC2 | Uniform time cell bound | PROVED | DERIVED | [Record](../03-research/phase-056-blind-calibration/FINAL-MEMO.md) |
+| FBC3 | Stationary indistinguishable fillings | PROVED | DERIVED | [Record](../03-research/phase-056-blind-calibration/FINAL-MEMO.md) |
+| OFC1 | Order witness equivalence | PROVED | DERIVED | [Record](../03-research/phase-057-ordered-filling/FINAL-MEMO.md) |
+| OFC2 | Four-mode certificate | PROVED | DERIVED | [Record](../03-research/phase-057-ordered-filling/FINAL-MEMO.md) |
+| OFC3 | Small witness ceiling | PROVED | DERIVED | [Record](../03-research/phase-057-ordered-filling/FINAL-MEMO.md) |
+| OFC4 | Finite integrated excess alone suffices | NO-GO | KILLED | [Record](../03-research/phase-057-ordered-filling/FINAL-MEMO.md) |
+| OWC1 | No point spectrum on bounded time sets | PROVED | DERIVED | [Record](../03-research/phase-058-ordered-window/FINAL-MEMO.md) |
+| OWC2 | Strict modular leakage and binary gain | PROVED | DERIVED | [Record](../03-research/phase-058-ordered-window/FINAL-MEMO.md) |
+| OWC3 | Uniform separating span | PROVED | DERIVED | [Record](../03-research/phase-058-ordered-window/FINAL-MEMO.md) |
+| OWC4 | Grid approximation and escaping edges | PROVED | DERIVED | [Record](../03-research/phase-058-ordered-window/FINAL-MEMO.md) |
+| FRC1 | Fixed rotation guarantee | PROVED | DERIVED | [Record](../03-research/phase-059-fixed-reader/FINAL-MEMO.md) |
+| FRC2 | Least favorable covariance saddle | PROVED | DERIVED | [Record](../03-research/phase-059-fixed-reader/FINAL-MEMO.md) |
+| FRC3 | Robust retained-mode optimum | PROVED | DERIVED | [Record](../03-research/phase-059-fixed-reader/FINAL-MEMO.md) |
+| RPC1 | Robust two-mode alternative | PROVED | DERIVED | [Record](../03-research/phase-060-robust-planes/FINAL-MEMO.md) |
+| RPC2 | Opposite faithful residuals cancel | PROVED | DERIVED | [Record](../03-research/phase-060-robust-planes/FINAL-MEMO.md) |
+| HCR1 | Exact two-counter defect law | PROVED | DERIVED | [Record](../03-research/phase-061-higher-correlations/FINAL-MEMO.md) |
+| HCR2 | Tracial midpoint separation | PROVED | DERIVED | [Record](../03-research/phase-061-higher-correlations/FINAL-MEMO.md) |
+| HCR3 | Noninvariant midpoint with retention | PROVED | DERIVED | [Record](../03-research/phase-061-higher-correlations/FINAL-MEMO.md) |
+| PAC1 | Parity kernel | PROVED | DERIVED | [Record](../03-research/phase-062-parity-access/FINAL-MEMO.md) |
+| PAC2 | Sharp loss contraction | PROVED | DERIVED | [Record](../03-research/phase-062-parity-access/FINAL-MEMO.md) |
+| PAC3 | Hidden rank-two gain | PROVED | DERIVED | [Record](../03-research/phase-062-parity-access/FINAL-MEMO.md) |
+| PAC4 | Prior-specific retention and recovery separation | PROVED | DERIVED | [Record](../03-research/phase-062-parity-access/FINAL-MEMO.md) |
+| RSP1 | Scalar relative weights | PROVED | DERIVED | [Record](../03-research/phase-063-relative-spectrum/FINAL-MEMO.md) |
+| RSP2 | Sharp score envelope and ranking reversal | PROVED | DERIVED | [Record](../03-research/phase-063-relative-spectrum/FINAL-MEMO.md) |
+| RSP3 | Testing curve determines angle multiset | PROVED | DERIVED | [Record](../03-research/phase-063-relative-spectrum/FINAL-MEMO.md) |
+| LAD1 | Relative form on accessible vectors | PROVED | DERIVED | [Record](../03-research/phase-064-local-decisions/FINAL-MEMO.md) |
+| LAD2 | Local support criterion | PROVED | DERIVED | [Record](../03-research/phase-064-local-decisions/FINAL-MEMO.md) |
+| LAD3 | Commutant approximation bound | PROVED | DERIVED | [Record](../03-research/phase-064-local-decisions/FINAL-MEMO.md) |
+| LAD4 | Two-mode check | PROVED | DERIVED | [Record](../03-research/phase-064-local-decisions/FINAL-MEMO.md) |
+| CNL1 | Neutral chiral net and modular restriction | PROVED | DERIVED | [Record](../03-research/phase-065-chiral-locality/FINAL-MEMO.md) |
+| CNL2 | Single-station equivalence | PROVED | DERIVED | [Record](../03-research/phase-065-chiral-locality/FINAL-MEMO.md) |
+| CNL3 | Clocked propagation control | CONDITIONAL | DERIVED | [Record](../03-research/phase-065-chiral-locality/FINAL-MEMO.md) |
+| LNR1 | Maximal normal-state separation | PROVED | DERIVED | [Record](../03-research/phase-066-loss-normality/FINAL-MEMO.md) |
+| LNR2 | Pointwise finite gate simulation | PROVED | DERIVED | [Record](../03-research/phase-066-loss-normality/FINAL-MEMO.md) |
+| RDT1 | Fixed and informed retained ceilings | PROVED | DERIVED | [Record](../03-research/phase-067-robust-test/FINAL-MEMO.md) |
+| RDT2 | Two-phase strict separation and antipodal control | PROVED | DERIVED | [Record](../03-research/phase-067-robust-test/FINAL-MEMO.md) |
+| RDT3 | Two-cell validation | CONDITIONAL | DERIVED | [Record](../03-research/phase-067-robust-test/FINAL-MEMO.md) |
+| RDT4 | Slater enumeration | NUMERICAL | DERIVED | [Record](../03-research/phase-067-robust-test/FINAL-MEMO.md) |
+| PHU1 | Three-mode phase saddle | PROVED | DERIVED | [Record](../03-research/phase-068-phase-hull/FINAL-MEMO.md) |
+| PHU2 | Semicircle and informed thresholds | PROVED | DERIVED | [Record](../03-research/phase-068-phase-hull/FINAL-MEMO.md) |
 
 2026-12-12. M1 with M4 moved from independent derivation to NOVEL CANDIDATE after the [targeted comparison](../03-research/phase-003-fermionic-readout/bibliography/PRIORITY.md). The novelty decision is limited to the exact equivalence with constructive improvement and its aperture consequence. No prior equivalent was identified in the sources inspected. Reclassify if an equivalent is located. M18 refines the last decimal of a difference formed from rounded rates, with the original retained. No retractions to date. [P1](../03-research/phase-001-fermi-leakage/UNIFORM-THRESHOLD.md) remains a question.
 
@@ -1509,3 +5493,3647 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 2026-12-13. FHL5 raises FGU6 without changing the learning game. FHL2 limits one proof. GMR2 uses the known transpose recovery bound. GMR5 kills the cap-free implication. GMR7–8 require different preparations from GMR4. GCP1–10 concern the loaded receiver and do not replace the Paper 02 resources. The original GDT7 margin now shows sufficient decimal places and keeps its original fixed-rejection assumption. No priority promotion or device observation.
 
 2026-12-13. GMD2 sharpens the consequence of GMR6 and GMD5 reduces the sufficient trial count of GMR8. Neither changes the underlying stationary calibration bounds or establishes priority.
+| DC1240A | Cyclic risk | PROVED | DERIVED | [Proof](../03-research/phase-1240-direct-phase-control/FINAL-MEMO.md) |
+| DC1240B | Direct risk | PROVED | DERIVED | [Proof](../03-research/phase-1240-direct-phase-control/FINAL-MEMO.md) |
+| SR1241A | Restricted harmonic | PROVED | DERIVED | [Proof](../03-research/phase-1241-shared-reference-risk/FINAL-MEMO.md) |
+| SR1241B | Shared reference | PROVED | DERIVED | [Proof](../03-research/phase-1241-shared-reference-risk/FINAL-MEMO.md) |
+| ST1242A | Streaming | PROVED | DERIVED | [Proof](../03-research/phase-1242-streaming-reference/FINAL-MEMO.md) |
+| ST1242B | Window | PROVED | DERIVED | [Proof](../03-research/phase-1242-streaming-reference/FINAL-MEMO.md) |
+| DS1243A | Path damping | PROVED | DERIVED | [Proof](../03-research/phase-1243-diffusing-stream/FINAL-MEMO.md) |
+| DS1243B | Sensitivity | PROVED | DERIVED | [Proof](../03-research/phase-1243-diffusing-stream/FINAL-MEMO.md) |
+| DS1243C | Tolerance | PROVED | DERIVED | [Proof](../03-research/phase-1243-diffusing-stream/FINAL-MEMO.md) |
+| RC1244A | Branch recovery | PROVED | DERIVED | [Proof](../03-research/phase-1244-recycled-stream/FINAL-MEMO.md) |
+| RC1244B | Window comparison | PROVED | DERIVED | [Proof](../03-research/phase-1244-recycled-stream/FINAL-MEMO.md) |
+| SD1245A | Optimal slope | PROVED | DERIVED | [Proof](../03-research/phase-1245-storage-diffusion-law/FINAL-MEMO.md) |
+| SD1245B | Finite converse | PROVED | DERIVED | [Proof](../03-research/phase-1245-storage-diffusion-law/FINAL-MEMO.md) |
+| RT1246A | Timing slope | PROVED | DERIVED | [Proof](../03-research/phase-1246-reference-timing/FINAL-MEMO.md) |
+| RT1246B | Timing separation | PROVED | DERIVED | [Proof](../03-research/phase-1246-reference-timing/FINAL-MEMO.md) |
+| RT1246C | Uniform converse | PROVED | DERIVED | [Proof](../03-research/phase-1246-reference-timing/FINAL-MEMO.md) |
+| DT1247A | Passive timing | PROVED | DERIVED | [Proof](../03-research/phase-1247-differential-storage/FINAL-MEMO.md) |
+| DT1247B | Controlled timing | PROVED | DERIVED | [Proof](../03-research/phase-1247-differential-storage/FINAL-MEMO.md) |
+| DT1247C | Finite comparison | PROVED | DERIVED | [Proof](../03-research/phase-1247-differential-storage/FINAL-MEMO.md) |
+| CC1248A | Charge allocation | PROVED | DERIVED | [Proof](../03-research/phase-1248-charge-capped-recovery/FINAL-MEMO.md) |
+| CC1248B | Tilted control | PROVED | DERIVED | [Proof](../03-research/phase-1248-charge-capped-recovery/FINAL-MEMO.md) |
+| TO1249A | Readout rigidity | PROVED | DERIVED | [Proof](../03-research/phase-1249-terminal-observable/FINAL-MEMO.md) |
+| TO1249B | Classical readout | PROVED | DERIVED | [Proof](../03-research/phase-1249-terminal-observable/FINAL-MEMO.md) |
+| TO1249C | Alphabet | PROVED | DERIVED | [Proof](../03-research/phase-1249-terminal-observable/FINAL-MEMO.md) |
+| LS1250A | Last flag | PROVED | DERIVED | [Proof](../03-research/phase-1250-last-probe-span/FINAL-MEMO.md) |
+| LS1250B | Neutral stopping | PROVED | DERIVED | [Proof](../03-research/phase-1250-last-probe-span/FINAL-MEMO.md) |
+| CW1251A | Charge profiles | PROVED | DERIVED | [Proof](../03-research/phase-1251-charge-window-risk/FINAL-MEMO.md) |
+| CW1251B | Flat window | PROVED | DERIVED | [Proof](../03-research/phase-1251-charge-window-risk/FINAL-MEMO.md) |
+| CW1251C | Boundary cut | PROVED | DERIVED | [Proof](../03-research/phase-1251-charge-window-risk/FINAL-MEMO.md) |
+| QC1252A | Grid compression | PROVED | DERIVED | [Proof](../03-research/phase-1252-single-qubit-cut/FINAL-MEMO.md) |
+| QC1252B | Signed update | PROVED | DERIVED | [Proof](../03-research/phase-1252-single-qubit-cut/FINAL-MEMO.md) |
+| QC1252C | Minimum dimension | PROVED | DERIVED | [Proof](../03-research/phase-1252-single-qubit-cut/FINAL-MEMO.md) |
+| SI1253A | Suffix converse | PROVED | DERIVED | [Proof](../03-research/phase-1253-suffix-information/FINAL-MEMO.md) |
+| SI1253B | Collective suffix | PROVED | DERIVED | [Proof](../03-research/phase-1253-suffix-information/FINAL-MEMO.md) |
+| SS1254A | Stationary rotation | PROVED | DERIVED | [Proof](../03-research/phase-1254-stationary-stream/FINAL-MEMO.md) |
+| SS1254B | Edge loss | PROVED | DERIVED | [Proof](../03-research/phase-1254-stationary-stream/FINAL-MEMO.md) |
+| SS1254C | Finite certificate | PROVED | DERIVED | [Proof](../03-research/phase-1254-stationary-stream/FINAL-MEMO.md) |
+| TW1255A | Late width | PROVED | DERIVED | [Proof](../03-research/phase-1255-timing-width-dichotomy/FINAL-MEMO.md) |
+| TW1255B | Early stream | PROVED | DERIVED | [Proof](../03-research/phase-1255-timing-width-dichotomy/FINAL-MEMO.md) |
+| CS1256A | Static strips | PROVED | DERIVED | [Proof](../03-research/phase-1256-cumulative-charge-stream/FINAL-MEMO.md) |
+| CS1256B | Cumulative cancellation | PROVED | DERIVED | [Proof](../03-research/phase-1256-cumulative-charge-stream/FINAL-MEMO.md) |
+| SL1257A | Pointer transfer | PROVED | DERIVED | [Proof](../03-research/phase-1257-single-ladder-efficiency/FINAL-MEMO.md) |
+| SL1257B | Polynomial inference | PROVED | DERIVED | [Proof](../03-research/phase-1257-single-ladder-efficiency/FINAL-MEMO.md) |
+| SL1257C | Memory cost | PROVED | DERIVED | [Proof](../03-research/phase-1257-single-ladder-efficiency/FINAL-MEMO.md) |
+| RW1258A | Charge response | PROVED | DERIVED | [Proof](../03-research/phase-1258-reset-width-converse/FINAL-MEMO.md) |
+| RW1258B | Fixed width | PROVED | DERIVED | [Proof](../03-research/phase-1258-reset-width-converse/FINAL-MEMO.md) |
+| RW1258C | Stationary penalty | PROVED | DERIVED | [Proof](../03-research/phase-1258-reset-width-converse/FINAL-MEMO.md) |
+| AR1259A | Bridge order | PROVED | DERIVED | [Proof](../03-research/phase-1259-adaptive-reset-leakage/FINAL-MEMO.md) |
+| AR1259B | Adaptive leakage | PROVED | DERIVED | [Proof](../03-research/phase-1259-adaptive-reset-leakage/FINAL-MEMO.md) |
+| FR1260A | Posterior control | PROVED | DERIVED | [Proof](../03-research/phase-1260-flat-reset-converse/FINAL-MEMO.md) |
+| FR1260B | Energy transfer | PROVED | DERIVED | [Proof](../03-research/phase-1260-flat-reset-converse/FINAL-MEMO.md) |
+| PT1261A | Prefix translation | PROVED | DERIVED | [Proof](../03-research/phase-1261-prefix-translation/FINAL-MEMO.md) |
+| PT1261B | Residual width | PROVED | DERIVED | [Proof](../03-research/phase-1261-prefix-translation/FINAL-MEMO.md) |
+| NB1262A | Allocation | PROVED | DERIVED | [Proof](../03-research/phase-1262-neutral-block-routing/FINAL-MEMO.md) |
+| NB1262B | Routing | PROVED | DERIVED | [Proof](../03-research/phase-1262-neutral-block-routing/FINAL-MEMO.md) |
+| NB1262C | Workspace | PROVED | DERIVED | [Proof](../03-research/phase-1262-neutral-block-routing/FINAL-MEMO.md) |
+| CP1263A | Centered noise | PROVED | DERIVED | [Proof](../03-research/phase-1263-centered-phase-routing/FINAL-MEMO.md) |
+| CP1263B | Efficiency | PROVED | DERIVED | [Proof](../03-research/phase-1263-centered-phase-routing/FINAL-MEMO.md) |
+| CP1263C | Compression | PROVED | DERIVED | [Proof](../03-research/phase-1263-centered-phase-routing/FINAL-MEMO.md) |
+| FS1264A | Lattice targets | PROVED | DERIVED | [Proof](../03-research/phase-1264-finite-stream-controls/FINAL-MEMO.md) |
+| FS1264B | Delayed discharge | PROVED | DERIVED | [Proof](../03-research/phase-1264-finite-stream-controls/FINAL-MEMO.md) |
+| FS1264C | Finite grids | PROVED | DERIVED | [Proof](../03-research/phase-1264-finite-stream-controls/FINAL-MEMO.md) |
+| PR1265A | Prefix rank | PROVED | DERIVED | [Proof](../03-research/phase-1265-prefix-rank-obstruction/FINAL-MEMO.md) |
+| PR1265B | Initial codes | PROVED | DERIVED | [Proof](../03-research/phase-1265-prefix-rank-obstruction/FINAL-MEMO.md) |
+| PR1265C | Dynamic control | NO-GO | KILLED | [Proof](../03-research/phase-1265-prefix-rank-obstruction/FINAL-MEMO.md) |
+| DG1266A | Dynamic Gram test | PROVED | DERIVED | [Proof](../03-research/phase-1266-dynamic-gram-rigidity/FINAL-MEMO.md) |
+| DG1266B | Suffix rigidity | PROVED | DERIVED | [Proof](../03-research/phase-1266-dynamic-gram-rigidity/FINAL-MEMO.md) |
+| DG1266C | Dimension cost | PROVED | DERIVED | [Proof](../03-research/phase-1266-dynamic-gram-rigidity/FINAL-MEMO.md) |
+| FC1267A | Fractional readout | PROVED | DERIVED | [Proof](../03-research/phase-1267-fractional-cut-recovery/FINAL-MEMO.md) |
+| FC1267B | Weighted stability | PROVED | DERIVED | [Proof](../03-research/phase-1267-fractional-cut-recovery/FINAL-MEMO.md) |
+| FC1267C | Sharp span | PROVED | DERIVED | [Proof](../03-research/phase-1267-fractional-cut-recovery/FINAL-MEMO.md) |
+| CB1268A | Joint phase law | PROVED | DERIVED | [Proof](../03-research/phase-1268-composable-block-phase/FINAL-MEMO.md) |
+| CB1268B | Wrapping | PROVED | DERIVED | [Proof](../03-research/phase-1268-composable-block-phase/FINAL-MEMO.md) |
+| CB1268C | Simultaneous span | PROVED | DERIVED | [Proof](../03-research/phase-1268-composable-block-phase/FINAL-MEMO.md) |
+| RM1269A | Recycled meter | PROVED | DERIVED | [Proof](../03-research/phase-1269-recycled-phase-meter/FINAL-MEMO.md) |
+| RM1269B | Charge control | PROVED | DERIVED | [Proof](../03-research/phase-1269-recycled-phase-meter/FINAL-MEMO.md) |
+| RM1269C | Resource cost | PROVED | DERIVED | [Proof](../03-research/phase-1269-recycled-phase-meter/FINAL-MEMO.md) |
+| ME1270A | Meter variance | PROVED | DERIVED | [Proof](../03-research/phase-1270-meter-escape/FINAL-MEMO.md) |
+| ME1270B | Tilted escape | PROVED | DERIVED | [Proof](../03-research/phase-1270-meter-escape/FINAL-MEMO.md) |
+| ME1270C | Dimension price | PROVED | DERIVED | [Proof](../03-research/phase-1270-meter-escape/FINAL-MEMO.md) |
+| ME1270D | Exact disclosure | PROVED | DERIVED | [Proof](../03-research/phase-1270-meter-escape/FINAL-MEMO.md) |
+| SC1271A | Stopped posterior | PROVED | DERIVED | [Proof](../03-research/phase-1271-stopped-charge-frontier/FINAL-MEMO.md) |
+| SC1271B | Deadline | PROVED | DERIVED | [Proof](../03-research/phase-1271-stopped-charge-frontier/FINAL-MEMO.md) |
+| SC1271C | Attainment | PROVED | DERIVED | [Proof](../03-research/phase-1271-stopped-charge-frontier/FINAL-MEMO.md) |
+| SP1272A | Stopped reduction | PROVED | DERIVED | [Proof](../03-research/phase-1272-stopped-phase-cost/FINAL-MEMO.md) |
+| SP1272B | Tilted readout | PROVED | DERIVED | [Proof](../03-research/phase-1272-stopped-phase-cost/FINAL-MEMO.md) |
+| SP1272C | Interior gain | PROVED | DERIVED | [Proof](../03-research/phase-1272-stopped-phase-cost/FINAL-MEMO.md) |
+| SP1272D | Endpoint | PROVED | DERIVED | [Proof](../03-research/phase-1272-stopped-phase-cost/FINAL-MEMO.md) |
+| NC1273A | Derivative cost | PROVED | DERIVED | [Proof](../03-research/phase-1273-nonlinear-charge-response/FINAL-MEMO.md) |
+| NC1273B | Interior dominance | PROVED | DERIVED | [Proof](../03-research/phase-1273-nonlinear-charge-response/FINAL-MEMO.md) |
+| NC1273C | Additive slope | PROVED | DERIVED | [Proof](../03-research/phase-1273-nonlinear-charge-response/FINAL-MEMO.md) |
+| NC1273D | Signal dependence | PROVED | DERIVED | [Proof](../03-research/phase-1273-nonlinear-charge-response/FINAL-MEMO.md) |
+| GF1274A | Weak score | PROVED | DERIVED | [Proof](../03-research/phase-1274-general-charge-frontier/FINAL-MEMO.md) |
+| GF1274B | Adaptive timing | PROVED | DERIVED | [Proof](../03-research/phase-1274-general-charge-frontier/FINAL-MEMO.md) |
+| GF1274C | Kernel approximation | PROVED | DERIVED | [Proof](../03-research/phase-1274-general-charge-frontier/FINAL-MEMO.md) |
+| GF1274D | Recovery | PROVED | DERIVED | [Proof](../03-research/phase-1274-general-charge-frontier/FINAL-MEMO.md) |
+| DC1275A | Duality | PROVED | DERIVED | [Proof](../03-research/phase-1275-charge-dual-certificates/FINAL-MEMO.md) |
+| DC1275B | Explicit inequality | PROVED | DERIVED | [Proof](../03-research/phase-1275-charge-dual-certificates/FINAL-MEMO.md) |
+| GP1276A | Projection | PROVED | DERIVED | [Proof](../03-research/phase-1276-gaussian-phase-frontier/FINAL-MEMO.md) |
+| GP1276B | Gaussian reference | PROVED | DERIVED | [Proof](../03-research/phase-1276-gaussian-phase-frontier/FINAL-MEMO.md) |
+| GP1276C | Sine comparison | PROVED | DERIVED | [Proof](../03-research/phase-1276-gaussian-phase-frontier/FINAL-MEMO.md) |
+| GP1276D | Certified values | NUMERICAL | DERIVED | [Proof](../03-research/phase-1276-gaussian-phase-frontier/FINAL-MEMO.md) |
+| MS1277A | Matched inputs | PROVED | DERIVED | [Proof](../03-research/phase-1277-matched-reference-separation/FINAL-MEMO.md) |
+| MS1277B | Separation | PROVED | DERIVED | [Proof](../03-research/phase-1277-matched-reference-separation/FINAL-MEMO.md) |
+| MS1277C | Summary sufficiency | NO-GO | KILLED | [Proof](../03-research/phase-1277-matched-reference-separation/FINAL-MEMO.md) |
+| LP1278A | Matched pulses | PROVED | DERIVED | [Proof](../03-research/phase-1278-local-reference-preparation/FINAL-MEMO.md) |
+| LP1278B | Speed | PROVED | DERIVED | [Proof](../03-research/phase-1278-local-reference-preparation/FINAL-MEMO.md) |
+| LP1278C | Tolerance | PROVED | DERIVED | [Proof](../03-research/phase-1278-local-reference-preparation/FINAL-MEMO.md) |
+| LP1278D | Compilation | PROVED | DERIVED | [Proof](../03-research/phase-1278-local-reference-preparation/FINAL-MEMO.md) |
+| CF1279A | Common source | PROVED | DERIVED | [Proof](../03-research/phase-1279-common-finite-standard/FINAL-MEMO.md) |
+| CF1279B | Matched sharpness | PROVED | DERIVED | [Proof](../03-research/phase-1279-common-finite-standard/FINAL-MEMO.md) |
+| CF1279C | Invariant control | PROVED | DERIVED | [Proof](../03-research/phase-1279-common-finite-standard/FINAL-MEMO.md) |
+| RS1280A | Approximate conversion | PROVED | DERIVED | [Proof](../03-research/phase-1280-robust-source-span/FINAL-MEMO.md) |
+| RS1280B | Matched zeros | PROVED | DERIVED | [Proof](../03-research/phase-1280-robust-source-span/FINAL-MEMO.md) |
+| RS1280C | Robust span | PROVED | DERIVED | [Proof](../03-research/phase-1280-robust-source-span/FINAL-MEMO.md) |
+| RS1280D | Edge trimming | PROVED | DERIVED | [Proof](../03-research/phase-1280-robust-source-span/FINAL-MEMO.md) |
+| OS1281A | Alignment | PROVED | DERIVED | [Proof](../03-research/phase-1281-operational-source-rigidity/FINAL-MEMO.md) |
+| OS1281B | Leading rigidity | PROVED | DERIVED | [Proof](../03-research/phase-1281-operational-source-rigidity/FINAL-MEMO.md) |
+| OS1281C | Separated copies | PROVED | DERIVED | [Proof](../03-research/phase-1281-operational-source-rigidity/FINAL-MEMO.md) |
+| HC1282A | Harmonic graph | PROVED | DERIVED | [Proof](../03-research/phase-1282-harmonic-connectivity/FINAL-MEMO.md) |
+| HC1282B | Stability | PROVED | DERIVED | [Proof](../03-research/phase-1282-harmonic-connectivity/FINAL-MEMO.md) |
+| HC1282C | Calibration | PROVED | DERIVED | [Proof](../03-research/phase-1282-harmonic-connectivity/FINAL-MEMO.md) |
+| HC1282D | Two preparations | PROVED | DERIVED | [Proof](../03-research/phase-1282-harmonic-connectivity/FINAL-MEMO.md) |
+| LC1283A | Local readout | PROVED | DERIVED | [Proof](../03-research/phase-1283-local-copy-interference/FINAL-MEMO.md) |
+| LC1283B | Gaussian control | PROVED | DERIVED | [Proof](../03-research/phase-1283-local-copy-interference/FINAL-MEMO.md) |
+| LC1283C | Bell test | PROVED | DERIVED | [Proof](../03-research/phase-1283-local-copy-interference/FINAL-MEMO.md) |
+| LC1283D | Budget | PROVED | DERIVED | [Proof](../03-research/phase-1283-local-copy-interference/FINAL-MEMO.md) |
+| AT1284A | Capture | PROVED | DERIVED | [Proof](../03-research/phase-1284-aperture-transfer/FINAL-MEMO.md) |
+| AT1284B | Transfer | PROVED | DERIVED | [Proof](../03-research/phase-1284-aperture-transfer/FINAL-MEMO.md) |
+| AT1284C | Band | PROVED | DERIVED | [Proof](../03-research/phase-1284-aperture-transfer/FINAL-MEMO.md) |
+| AT1284D | Calibration | PROVED | DERIVED | [Proof](../03-research/phase-1284-aperture-transfer/FINAL-MEMO.md) |
+| RM1285A | Transfer | PROVED | DERIVED | [Proof](../03-research/phase-1285-random-mask-transfer/FINAL-MEMO.md) |
+| RM1285B | Failure | PROVED | DERIVED | [Proof](../03-research/phase-1285-random-mask-transfer/FINAL-MEMO.md) |
+| RM1285C | Caps | PROVED | DERIVED | [Proof](../03-research/phase-1285-random-mask-transfer/FINAL-MEMO.md) |
+| RM1285D | Trials | PROVED | DERIVED | [Proof](../03-research/phase-1285-random-mask-transfer/FINAL-MEMO.md) |
+| FS1286A | Obstruction | PROVED | DERIVED | [Proof](../03-research/phase-1286-full-slew-frontier/FINAL-MEMO.md) |
+| FS1286B | Frontier | PROVED | DERIVED | [Proof](../03-research/phase-1286-full-slew-frontier/FINAL-MEMO.md) |
+| FS1286C | Pulse | PROVED | DERIVED | [Proof](../03-research/phase-1286-full-slew-frontier/FINAL-MEMO.md) |
+| FS1286D | Calibration | PROVED | DERIVED | [Proof](../03-research/phase-1286-full-slew-frontier/FINAL-MEMO.md) |
+| FC1287A | Scalar capture | PROVED | DERIVED | [Proof](../03-research/phase-1287-fixed-source-criterion/FINAL-MEMO.md) |
+| FC1287B | Matrix capture | PROVED | DERIVED | [Proof](../03-research/phase-1287-fixed-source-criterion/FINAL-MEMO.md) |
+| FC1287C | Fixed source | PROVED | DERIVED | [Proof](../03-research/phase-1287-fixed-source-criterion/FINAL-MEMO.md) |
+| FC1287D | Shift | PROVED | DERIVED | [Proof](../03-research/phase-1287-fixed-source-criterion/FINAL-MEMO.md) |
+| DC1288A | Internal energy | PROVED | DERIVED | [Proof](../03-research/phase-1288-detuning-cost/FINAL-MEMO.md) |
+| DC1288B | Speed threshold | PROVED | DERIVED | [Proof](../03-research/phase-1288-detuning-cost/FINAL-MEMO.md) |
+| DC1288C | Equal density | PROVED | DERIVED | [Proof](../03-research/phase-1288-detuning-cost/FINAL-MEMO.md) |
+| DC1288D | Tolerance | PROVED | DERIVED | [Proof](../03-research/phase-1288-detuning-cost/FINAL-MEMO.md) |
+| SC1289A | Independent tests | PROVED | DERIVED | [Proof](../03-research/phase-1289-slater-calibration/FINAL-MEMO.md) |
+| SC1289B | Response | PROVED | DERIVED | [Proof](../03-research/phase-1289-slater-calibration/FINAL-MEMO.md) |
+| SC1289C | Estimation | PROVED | DERIVED | [Proof](../03-research/phase-1289-slater-calibration/FINAL-MEMO.md) |
+| SC1289D | Cost | PROVED | DERIVED | [Proof](../03-research/phase-1289-slater-calibration/FINAL-MEMO.md) |
+| DC1290A | Extreme charge | PROVED | DERIVED | [Proof](../03-research/phase-1290-drift-coherence/FINAL-MEMO.md) |
+| DC1290B | Drift | PROVED | DERIVED | [Proof](../03-research/phase-1290-drift-coherence/FINAL-MEMO.md) |
+| DC1290C | Power | PROVED | DERIVED | [Proof](../03-research/phase-1290-drift-coherence/FINAL-MEMO.md) |
+| DC1290D | Gauge | PROVED | DERIVED | [Proof](../03-research/phase-1290-drift-coherence/FINAL-MEMO.md) |
+| PC1291A | Alias | PROVED | DERIVED | [Proof](../03-research/phase-1291-private-phase-cascade/FINAL-MEMO.md) |
+| PC1291B | Sequence | PROVED | DERIVED | [Proof](../03-research/phase-1291-private-phase-cascade/FINAL-MEMO.md) |
+| PC1291C | Power | PROVED | DERIVED | [Proof](../03-research/phase-1291-private-phase-cascade/FINAL-MEMO.md) |
+| PC1291D | Time | PROVED | DERIVED | [Proof](../03-research/phase-1291-private-phase-cascade/FINAL-MEMO.md) |
+| MS1292A | Monitor | PROVED | DERIVED | [Proof](../03-research/phase-1292-monitored-storage/FINAL-MEMO.md) |
+| MS1292B | Storage | PROVED | DERIVED | [Proof](../03-research/phase-1292-monitored-storage/FINAL-MEMO.md) |
+| MS1292C | Budget | PROVED | DERIVED | [Proof](../03-research/phase-1292-monitored-storage/FINAL-MEMO.md) |
+| MS1292D | Memory | PROVED | DERIVED | [Proof](../03-research/phase-1292-monitored-storage/FINAL-MEMO.md) |
+| SM1293A | Sequence | PROVED | DERIVED | [Proof](../03-research/phase-1293-sequence-monitor/FINAL-MEMO.md) |
+| SM1293B | Calibration | PROVED | DERIVED | [Proof](../03-research/phase-1293-sequence-monitor/FINAL-MEMO.md) |
+| SM1293C | Power | PROVED | DERIVED | [Proof](../03-research/phase-1293-sequence-monitor/FINAL-MEMO.md) |
+| SM1293D | Transfer | PROVED | DERIVED | [Proof](../03-research/phase-1293-sequence-monitor/FINAL-MEMO.md) |
+| SM1293C-old | Original C range withdrawn 2026-12-29, corrected by separate deviations | RETRACTED | KILLED | [Correction](../03-research/phase-1293-sequence-monitor/FINAL-MEMO.md) |
+| PR1294A | Survival | PROVED | DERIVED | [Proof](../03-research/phase-1294-private-routing/FINAL-MEMO.md) |
+| PR1294B | Mismatch | PROVED | DERIVED | [Proof](../03-research/phase-1294-private-routing/FINAL-MEMO.md) |
+| PR1294C | Power | PROVED | DERIVED | [Proof](../03-research/phase-1294-private-routing/FINAL-MEMO.md) |
+| PR1294D | Privacy | PROVED | DERIVED | [Proof](../03-research/phase-1294-private-routing/FINAL-MEMO.md) |
+| CP1295A | Encoding | PROVED | DERIVED | [Proof](../03-research/phase-1295-charge-pointer/FINAL-MEMO.md) |
+| CP1295B | Readout | PROVED | DERIVED | [Proof](../03-research/phase-1295-charge-pointer/FINAL-MEMO.md) |
+| CP1295C | Power | PROVED | DERIVED | [Proof](../03-research/phase-1295-charge-pointer/FINAL-MEMO.md) |
+| CP1295D | Failure | PROVED | DERIVED | [Proof](../03-research/phase-1295-charge-pointer/FINAL-MEMO.md) |
+| PA1296A | Audit | PROVED | DERIVED | [Proof](../03-research/phase-1296-pointer-audit/FINAL-MEMO.md) |
+| PA1296B | Decision | PROVED | DERIVED | [Proof](../03-research/phase-1296-pointer-audit/FINAL-MEMO.md) |
+| PA1296C | Capture | PROVED | DERIVED | [Proof](../03-research/phase-1296-pointer-audit/FINAL-MEMO.md) |
+| PA1296D | Attribution | NO-GO | DERIVED | [Proof](../03-research/phase-1296-pointer-audit/FINAL-MEMO.md) |
+| UA1297A | Source cut | PROVED | DERIVED | [Proof](../03-research/phase-1297-upstream-audit/FINAL-MEMO.md) |
+| UA1297B | Decision | PROVED | DERIVED | [Proof](../03-research/phase-1297-upstream-audit/FINAL-MEMO.md) |
+| UA1297C | Power | PROVED | DERIVED | [Proof](../03-research/phase-1297-upstream-audit/FINAL-MEMO.md) |
+| UA1297D | Spectators | NO-GO | DERIVED | [Proof](../03-research/phase-1297-upstream-audit/FINAL-MEMO.md) |
+| AC1298A | Restriction | PROVED | DERIVED | [Proof](../03-research/phase-1298-assisted-coherence/FINAL-MEMO.md) |
+| AC1298B | Gaussian ceiling | PROVED | DERIVED | [Proof](../03-research/phase-1298-assisted-coherence/FINAL-MEMO.md) |
+| AC1298C | Audit | PROVED | DERIVED | [Proof](../03-research/phase-1298-assisted-coherence/FINAL-MEMO.md) |
+| AC1298D | Marginal | NO-GO | DERIVED | [Proof](../03-research/phase-1298-assisted-coherence/FINAL-MEMO.md) |
+| FM1299A | Contrast | PROVED | DERIVED | [Proof](../03-research/phase-1299-fourier-multiport/FINAL-MEMO.md) |
+| FM1299B | Symmetry | PROVED | DERIVED | [Proof](../03-research/phase-1299-fourier-multiport/FINAL-MEMO.md) |
+| FM1299C | Fisher | PROVED | DERIVED | [Proof](../03-research/phase-1299-fourier-multiport/FINAL-MEMO.md) |
+| FM1299D | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1299-fourier-multiport/FINAL-MEMO.md) |
+| SI1300A | Minimax | PROVED | DERIVED | [Proof](../03-research/phase-1300-shared-phase-information/FINAL-MEMO.md) |
+| SI1300B | Slater ceiling | PROVED | DERIVED | [Proof](../03-research/phase-1300-shared-phase-information/FINAL-MEMO.md) |
+| SI1300C | Sharpness | PROVED | DERIVED | [Proof](../03-research/phase-1300-shared-phase-information/FINAL-MEMO.md) |
+| SI1300D | Circuit | PROVED | DERIVED | [Proof](../03-research/phase-1300-shared-phase-information/FINAL-MEMO.md) |
+| SI1300E | Thermal transfer | PROVED | DERIVED | [Proof](../03-research/phase-1300-shared-phase-information/FINAL-MEMO.md) |
+| CR1301A | Passive floor | PROVED | DERIVED | [Proof](../03-research/phase-1301-calibrated-phase-risk/FINAL-MEMO.md) |
+| CR1301B | Standards | PROVED | DERIVED | [Proof](../03-research/phase-1301-calibrated-phase-risk/FINAL-MEMO.md) |
+| CR1301C | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1301-calibrated-phase-risk/FINAL-MEMO.md) |
+| CR1301D | Device | PROVED | DERIVED | [Proof](../03-research/phase-1301-calibrated-phase-risk/FINAL-MEMO.md) |
+| AR1302A | Pointwise | PROVED | DERIVED | [Proof](../03-research/phase-1302-adaptive-phase-risk/FINAL-MEMO.md) |
+| AR1302B | Adaptive floor | PROVED | DERIVED | [Proof](../03-research/phase-1302-adaptive-phase-risk/FINAL-MEMO.md) |
+| AR1302C | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1302-adaptive-phase-risk/FINAL-MEMO.md) |
+| AR1302D | Comparison | PROVED | DERIVED | [Proof](../03-research/phase-1302-adaptive-phase-risk/FINAL-MEMO.md) |
+| AR1302E | Discrete masks | PROVED | DERIVED | [Proof](../03-research/phase-1302-adaptive-phase-risk/FINAL-MEMO.md) |
+| DR1303A | Mask errors | PROVED | DERIVED | [Proof](../03-research/phase-1303-drifting-phase-risk/FINAL-MEMO.md) |
+| DR1303B | Drift | PROVED | DERIVED | [Proof](../03-research/phase-1303-drifting-phase-risk/FINAL-MEMO.md) |
+| DR1303C | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1303-drifting-phase-risk/FINAL-MEMO.md) |
+| DR1303D | Limits | PROVED | DERIVED | [Proof](../03-research/phase-1303-drifting-phase-risk/FINAL-MEMO.md) |
+| CP1304A | Circuit | PROVED | DERIVED | [Proof](../03-research/phase-1304-clocked-parity/FINAL-MEMO.md) |
+| CP1304B | Cross-talk | PROVED | DERIVED | [Proof](../03-research/phase-1304-clocked-parity/FINAL-MEMO.md) |
+| CP1304C | Clock | PROVED | DERIVED | [Proof](../03-research/phase-1304-clocked-parity/FINAL-MEMO.md) |
+| CP1304D | Timing | PROVED | DERIVED | [Proof](../03-research/phase-1304-clocked-parity/FINAL-MEMO.md) |
+| PE1305A | Evidence | CITED | KNOWN | [Proof](../03-research/phase-1305-parity-echo/FINAL-MEMO.md) |
+| PE1305B | Stress | NO-GO | DERIVED | [Proof](../03-research/phase-1305-parity-echo/FINAL-MEMO.md) |
+| PE1305C | Echo | PROVED | DERIVED | [Proof](../03-research/phase-1305-parity-echo/FINAL-MEMO.md) |
+| PE1305D | Timing | PROVED | DERIVED | [Proof](../03-research/phase-1305-parity-echo/FINAL-MEMO.md) |
+| RE1306A | Swap | PROVED | DERIVED | [Proof](../03-research/phase-1306-randomized-swap-echo/FINAL-MEMO.md) |
+| RE1306B | Arrays | PROVED | DERIVED | [Proof](../03-research/phase-1306-randomized-swap-echo/FINAL-MEMO.md) |
+| RE1306C | Clock | PROVED | DERIVED | [Proof](../03-research/phase-1306-randomized-swap-echo/FINAL-MEMO.md) |
+| RE1306D | Coherence | PROVED | DERIVED | [Proof](../03-research/phase-1306-randomized-swap-echo/FINAL-MEMO.md) |
+| BN1307A | Interpolation | PROVED | DERIVED | [Proof](../03-research/phase-1307-boundary-noise/FINAL-MEMO.md) |
+| BN1307B | Boundary | PROVED | DERIVED | [Proof](../03-research/phase-1307-boundary-noise/FINAL-MEMO.md) |
+| BN1307C | Schedules | PROVED | DERIVED | [Proof](../03-research/phase-1307-boundary-noise/FINAL-MEMO.md) |
+| BN1307D | Stress | PROVED | DERIVED | [Proof](../03-research/phase-1307-boundary-noise/FINAL-MEMO.md) |
+| CC1308A | Covariance | PROVED | DERIVED | [Proof](../03-research/phase-1308-colored-capture/FINAL-MEMO.md) |
+| CC1308B | Loading | PROVED | DERIVED | [Proof](../03-research/phase-1308-colored-capture/FINAL-MEMO.md) |
+| CC1308C | Deadline | PROVED | DERIVED | [Proof](../03-research/phase-1308-colored-capture/FINAL-MEMO.md) |
+| CC1308D | Common mode | NO-GO | DERIVED | [Proof](../03-research/phase-1308-colored-capture/FINAL-MEMO.md) |
+| FB1309A | Band | PROVED | DERIVED | [Proof](../03-research/phase-1309-finite-band-clock/FINAL-MEMO.md) |
+| FB1309B | Controls | PROVED | DERIVED | [Proof](../03-research/phase-1309-finite-band-clock/FINAL-MEMO.md) |
+| FB1309C | Noise | PROVED | DERIVED | [Proof](../03-research/phase-1309-finite-band-clock/FINAL-MEMO.md) |
+| FB1309D | Reset | NO-GO | DERIVED | [Proof](../03-research/phase-1309-finite-band-clock/FINAL-MEMO.md) |
+| SR1310A | Taper | PROVED | DERIVED | [Proof](../03-research/phase-1310-shared-rails/FINAL-MEMO.md) |
+| SR1310B | Gram | PROVED | DERIVED | [Proof](../03-research/phase-1310-shared-rails/FINAL-MEMO.md) |
+| SR1310C | Train | PROVED | DERIVED | [Proof](../03-research/phase-1310-shared-rails/FINAL-MEMO.md) |
+| SR1310D | Slots | NO-GO | DERIVED | [Proof](../03-research/phase-1310-shared-rails/FINAL-MEMO.md) |
+| SE1311A | Ports | PROVED | DERIVED | [Proof](../03-research/phase-1311-serial-emitter/FINAL-MEMO.md) |
+| SE1311B | Noise | PROVED | DERIVED | [Proof](../03-research/phase-1311-serial-emitter/FINAL-MEMO.md) |
+| SE1311C | Memory | PROVED | DERIVED | [Proof](../03-research/phase-1311-serial-emitter/FINAL-MEMO.md) |
+| SE1311D | Timing | NO-GO | DERIVED | [Proof](../03-research/phase-1311-serial-emitter/FINAL-MEMO.md) |
+| MA1312A | Transfer | PROVED | DERIVED | [Proof](../03-research/phase-1312-matched-admission/FINAL-MEMO.md) |
+| MA1312B | Passive | PROVED | DERIVED | [Proof](../03-research/phase-1312-matched-admission/FINAL-MEMO.md) |
+| MA1312C | Clock | PROVED | DERIVED | [Proof](../03-research/phase-1312-matched-admission/FINAL-MEMO.md) |
+| MA1312D | Scope | NO-GO | DERIVED | [Proof](../03-research/phase-1312-matched-admission/FINAL-MEMO.md) |
+| MC1313A | Charge | PROVED | DERIVED | [Proof](../03-research/phase-1313-memory-cuts/FINAL-MEMO.md) |
+| MC1313B | Blocks | PROVED | DERIVED | [Proof](../03-research/phase-1313-memory-cuts/FINAL-MEMO.md) |
+| MC1313C | Harmonic | PROVED | DERIVED | [Proof](../03-research/phase-1313-memory-cuts/FINAL-MEMO.md) |
+| MC1313D | Storage | NO-GO | DERIVED | [Proof](../03-research/phase-1313-memory-cuts/FINAL-MEMO.md) |
+| PD1314A | Axes | PROVED | DERIVED | [Proof](../03-research/phase-1314-persistent-dephasing/FINAL-MEMO.md) |
+| PD1314B | Distance | PROVED | DERIVED | [Proof](../03-research/phase-1314-persistent-dephasing/FINAL-MEMO.md) |
+| PD1314C | Persistence | PROVED | DERIVED | [Proof](../03-research/phase-1314-persistent-dephasing/FINAL-MEMO.md) |
+| PD1314D | Implication | NO-GO | DERIVED | [Proof](../03-research/phase-1314-persistent-dephasing/FINAL-MEMO.md) |
+| CI1315A | Compression | PROVED | DERIVED | [Proof](../03-research/phase-1315-coherent-information/FINAL-MEMO.md) |
+| CI1315B | Output | PROVED | DERIVED | [Proof](../03-research/phase-1315-coherent-information/FINAL-MEMO.md) |
+| CI1315C | Streaming | PROVED | DERIVED | [Proof](../03-research/phase-1315-coherent-information/FINAL-MEMO.md) |
+| CI1315D | Saturation | NO-GO | DERIVED | [Proof](../03-research/phase-1315-coherent-information/FINAL-MEMO.md) |
+| PA1316A | Geometry | PROVED | DERIVED | [Proof](../03-research/phase-1316-passive-attainment/FINAL-MEMO.md) |
+| PA1316B | Mixer | PROVED | DERIVED | [Proof](../03-research/phase-1316-passive-attainment/FINAL-MEMO.md) |
+| PA1316C | Relaxation | PROVED | DERIVED | [Proof](../03-research/phase-1316-passive-attainment/FINAL-MEMO.md) |
+| PA1316D | Feedback | NO-GO | DERIVED | [Proof](../03-research/phase-1316-passive-attainment/FINAL-MEMO.md) |
+| AO1317A | Branches | PROVED | DERIVED | [Proof](../03-research/phase-1317-ancillary-obstruction/FINAL-MEMO.md) |
+| AO1317B | Support | PROVED | DERIVED | [Proof](../03-research/phase-1317-ancillary-obstruction/FINAL-MEMO.md) |
+| AO1317C | Variance | PROVED | DERIVED | [Proof](../03-research/phase-1317-ancillary-obstruction/FINAL-MEMO.md) |
+| AO1317D | Saturation | NO-GO | DERIVED | [Proof](../03-research/phase-1317-ancillary-obstruction/FINAL-MEMO.md) |
+| UG1318A | Tree | PROVED | DERIVED | [Proof](../03-research/phase-1318-uniform-passive-gap/FINAL-MEMO.md) |
+| UG1318B | Isolation | PROVED | DERIVED | [Proof](../03-research/phase-1318-uniform-passive-gap/FINAL-MEMO.md) |
+| UG1318C | Identity | PROVED | DERIVED | [Proof](../03-research/phase-1318-uniform-passive-gap/FINAL-MEMO.md) |
+| UG1318D | Closure | NO-GO | DERIVED | [Proof](../03-research/phase-1318-uniform-passive-gap/FINAL-MEMO.md) |
+| PP1319A | Keys | PROVED | DERIVED | [Proof](../03-research/phase-1319-phase-prediction/FINAL-MEMO.md) |
+| PP1319B | Classes | PROVED | DERIVED | [Proof](../03-research/phase-1319-phase-prediction/FINAL-MEMO.md) |
+| PP1319C | Pooling | NO-GO | DERIVED | [Proof](../03-research/phase-1319-phase-prediction/FINAL-MEMO.md) |
+| PP1319D | Pointer | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1319-phase-prediction/FINAL-MEMO.md) |
+| CT1320A | Mixture | PROVED | DERIVED | [Proof](../03-research/phase-1320-collective-tails/FINAL-MEMO.md) |
+| CT1320B | Pooling | PROVED | DERIVED | [Proof](../03-research/phase-1320-collective-tails/FINAL-MEMO.md) |
+| CT1320E | Dependence | NO-GO | DERIVED | [Proof](../03-research/phase-1320-collective-tails/FINAL-MEMO.md) |
+| CT1320D | Pointer | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1320-collective-tails/FINAL-MEMO.md) |
+| CT1320C | Preparation | PROVED | DERIVED | [Proof](../03-research/phase-1320-collective-tails/FINAL-MEMO.md) |
+| ST1321A | Randomization | PROVED | DERIVED | [Proof](../03-research/phase-1321-source-twirl/FINAL-MEMO.md) |
+| ST1321B | Coding | PROVED | DERIVED | [Proof](../03-research/phase-1321-source-twirl/FINAL-MEMO.md) |
+| ST1321C | Audit | PROVED | DERIVED | [Proof](../03-research/phase-1321-source-twirl/FINAL-MEMO.md) |
+| ST1321D | Pointer | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1321-source-twirl/FINAL-MEMO.md) |
+| ST1321E | Leakage | NO-GO | DERIVED | [Proof](../03-research/phase-1321-source-twirl/FINAL-MEMO.md) |
+| EB1322A | Domination | PROVED | DERIVED | [Proof](../03-research/phase-1322-encoder-budget/FINAL-MEMO.md) |
+| EB1322B | Leakage | PROVED | DERIVED | [Proof](../03-research/phase-1322-encoder-budget/FINAL-MEMO.md) |
+| EB1322C | Audit | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1322-encoder-budget/FINAL-MEMO.md) |
+| EB1322D | Clock | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1322-encoder-budget/FINAL-MEMO.md) |
+| EB1322E | Information | NO-GO | DERIVED | [Proof](../03-research/phase-1322-encoder-budget/FINAL-MEMO.md) |
+| NE1323A | Routing | PROVED | DERIVED | [Proof](../03-research/phase-1323-neighbor-encoder/FINAL-MEMO.md) |
+| NE1323B | Drift | PROVED | DERIVED | [Proof](../03-research/phase-1323-neighbor-encoder/FINAL-MEMO.md) |
+| NE1323C | Clock | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1323-neighbor-encoder/FINAL-MEMO.md) |
+| NE1323D | Offset | NO-GO | DERIVED | [Proof](../03-research/phase-1323-neighbor-encoder/FINAL-MEMO.md) |
+| RT1324A | Frames | PROVED | DERIVED | [Proof](../03-research/phase-1324-route-twirl/FINAL-MEMO.md) |
+| RT1324B | Angles | PROVED | DERIVED | [Proof](../03-research/phase-1324-route-twirl/FINAL-MEMO.md) |
+| RT1324C | Null | PROVED | DERIVED | [Proof](../03-research/phase-1324-route-twirl/FINAL-MEMO.md) |
+| RT1324D | Clock | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1324-route-twirl/FINAL-MEMO.md) |
+| RT1324E | Dependence | NO-GO | DERIVED | [Proof](../03-research/phase-1324-route-twirl/FINAL-MEMO.md) |
+| OS1325A | Order | PROVED | DERIVED | [Proof](../03-research/phase-1325-operator-score/FINAL-MEMO.md) |
+| OS1325B | Encoder | PROVED | DERIVED | [Proof](../03-research/phase-1325-operator-score/FINAL-MEMO.md) |
+| OS1325C | Tilt | PROVED | DERIVED | [Proof](../03-research/phase-1325-operator-score/FINAL-MEMO.md) |
+| OS1325D | Clock | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1325-operator-score/FINAL-MEMO.md) |
+| OS1325E | Signs | NO-GO | DERIVED | [Proof](../03-research/phase-1325-operator-score/FINAL-MEMO.md) |
+| CC1326A | Order | PROVED | DERIVED | [Proof](../03-research/phase-1326-commutant-comparison/FINAL-MEMO.md) |
+| CC1326B | Converse | PROVED | DERIVED | [Proof](../03-research/phase-1326-commutant-comparison/FINAL-MEMO.md) |
+| CC1326C | Cost | PROVED | DERIVED | [Proof](../03-research/phase-1326-commutant-comparison/FINAL-MEMO.md) |
+| CC1326D | Identity | NO-GO | DERIVED | [Proof](../03-research/phase-1326-commutant-comparison/FINAL-MEMO.md) |
+| SC1327A | Parity | PROVED | DERIVED | [Proof](../03-research/phase-1327-continuum-comparison/FINAL-MEMO.md) |
+| SC1327B | Count | PROVED | DERIVED | [Proof](../03-research/phase-1327-continuum-comparison/FINAL-MEMO.md) |
+| SC1327C | Continuum | PROVED | DERIVED | [Proof](../03-research/phase-1327-continuum-comparison/FINAL-MEMO.md) |
+| SC1327D | Cost | PROVED | DERIVED | [Proof](../03-research/phase-1327-continuum-comparison/FINAL-MEMO.md) |
+| SC1327E | Divergence | NO-GO | DERIVED | [Proof](../03-research/phase-1327-continuum-comparison/FINAL-MEMO.md) |
+| SE1328A | Spatial | PROVED | DERIVED | [Proof](../03-research/phase-1328-spatial-energy/FINAL-MEMO.md) |
+| SE1328B | Budget | PROVED | DERIVED | [Proof](../03-research/phase-1328-spatial-energy/FINAL-MEMO.md) |
+| SE1328C | Margin | PROVED | DERIVED | [Proof](../03-research/phase-1328-spatial-energy/FINAL-MEMO.md) |
+| SE1328D | Cutoff | NO-GO | DERIVED | [Proof](../03-research/phase-1328-spatial-energy/FINAL-MEMO.md) |
+| JE1329A | Energy | PROVED | DERIVED | [Proof](../03-research/phase-1329-joint-energy/FINAL-MEMO.md) |
+| JE1329B | Transfer | PROVED | DERIVED | [Proof](../03-research/phase-1329-joint-energy/FINAL-MEMO.md) |
+| JE1329C | Reference | PROVED | DERIVED | [Proof](../03-research/phase-1329-joint-energy/FINAL-MEMO.md) |
+| JE1329D | Continuum | NO-GO | DERIVED | [Proof](../03-research/phase-1329-joint-energy/FINAL-MEMO.md) |
+| CS1330A | Contact | PROVED | DERIVED | [Proof](../03-research/phase-1330-contact-source/FINAL-MEMO.md) |
+| CS1330B | Scattering | PROVED | DERIVED | [Proof](../03-research/phase-1330-contact-source/FINAL-MEMO.md) |
+| CS1330C | Time | PROVED | DERIVED | [Proof](../03-research/phase-1330-contact-source/FINAL-MEMO.md) |
+| CS1330D | Symmetry | NO-GO | DERIVED | [Proof](../03-research/phase-1330-contact-source/FINAL-MEMO.md) |
+| FB1331A | Barrier | PROVED | DERIVED | [Proof](../03-research/phase-1331-finite-barrier/FINAL-MEMO.md) |
+| FB1331B | Strip | PROVED | DERIVED | [Proof](../03-research/phase-1331-finite-barrier/FINAL-MEMO.md) |
+| FB1331C | Extent | PROVED | DERIVED | [Proof](../03-research/phase-1331-finite-barrier/FINAL-MEMO.md) |
+| FB1331D | Scalar | NO-GO | DERIVED | [Proof](../03-research/phase-1331-finite-barrier/FINAL-MEMO.md) |
+| SR1332A | Source | PROVED | DERIVED | [Proof](../03-research/phase-1332-switched-readout/FINAL-MEMO.md) |
+| SR1332B | Pointers | PROVED | DERIVED | [Proof](../03-research/phase-1332-switched-readout/FINAL-MEMO.md) |
+| SR1332C | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1332-switched-readout/FINAL-MEMO.md) |
+| SR1332D | Witness | NO-GO | DERIVED | [Proof](../03-research/phase-1332-switched-readout/FINAL-MEMO.md) |
+| SA1333A | Geometry | PROVED | DERIVED | [Proof](../03-research/phase-1333-spatial-audit/FINAL-MEMO.md) |
+| SA1333B | Leakage | PROVED | DERIVED | [Proof](../03-research/phase-1333-spatial-audit/FINAL-MEMO.md) |
+| SA1333C | Packets | PROVED | DERIVED | [Proof](../03-research/phase-1333-spatial-audit/FINAL-MEMO.md) |
+| SA1333D | Null | NO-GO | DERIVED | [Proof](../03-research/phase-1333-spatial-audit/FINAL-MEMO.md) |
+| UR1334A | Assignment | PROVED | DERIVED | [Proof](../03-research/phase-1334-unlabelled-routing/FINAL-MEMO.md) |
+| UR1334B | Score | PROVED | DERIVED | [Proof](../03-research/phase-1334-unlabelled-routing/FINAL-MEMO.md) |
+| UR1334C | Run | PROVED | DERIVED | [Proof](../03-research/phase-1334-unlabelled-routing/FINAL-MEMO.md) |
+| UR1334D | Snapshot | NO-GO | DERIVED | [Proof](../03-research/phase-1334-unlabelled-routing/FINAL-MEMO.md) |
+| JF1335A | Resolution | PROVED | DERIVED | [Proof](../03-research/phase-1335-joint-flight-audit/FINAL-MEMO.md) |
+| JF1335B | Bins | PROVED | DERIVED | [Proof](../03-research/phase-1335-joint-flight-audit/FINAL-MEMO.md) |
+| JF1335C | Alarms | PROVED | DERIVED | [Proof](../03-research/phase-1335-joint-flight-audit/FINAL-MEMO.md) |
+| JF1335D | Calibration | NO-GO | DERIVED | [Proof](../03-research/phase-1335-joint-flight-audit/FINAL-MEMO.md) |
+| UF1336A | Bias | PROVED | DERIVED | [Proof](../03-research/phase-1336-universal-flight/FINAL-MEMO.md) |
+| UF1336B | Interval | PROVED | DERIVED | [Proof](../03-research/phase-1336-universal-flight/FINAL-MEMO.md) |
+| UF1336C | Dynamics | PROVED | DERIVED | [Proof](../03-research/phase-1336-universal-flight/FINAL-MEMO.md) |
+| UF1336D | Overflow | NO-GO | DERIVED | [Proof](../03-research/phase-1336-universal-flight/FINAL-MEMO.md) |
+| CF1337A | Switching | PROVED | DERIVED | [Proof](../03-research/phase-1337-correlation-frontier/FINAL-MEMO.md) |
+| CF1337B | Spread | PROVED | DERIVED | [Proof](../03-research/phase-1337-correlation-frontier/FINAL-MEMO.md) |
+| CF1337C | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1337-correlation-frontier/FINAL-MEMO.md) |
+| CF1337D | Drift | NO-GO | DERIVED | [Proof](../03-research/phase-1337-correlation-frontier/FINAL-MEMO.md) |
+| CR1338A | Score | PROVED | DERIVED | [Proof](../03-research/phase-1338-correlated-reference/FINAL-MEMO.md) |
+| CR1338B | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1338-correlated-reference/FINAL-MEMO.md) |
+| CR1338C | Access | PROVED | DERIVED | [Proof](../03-research/phase-1338-correlated-reference/FINAL-MEMO.md) |
+| CR1338D | Control | NO-GO | DERIVED | [Proof](../03-research/phase-1338-correlated-reference/FINAL-MEMO.md) |
+| RL1339A | Generation | PROVED | DERIVED | [Proof](../03-research/phase-1339-repulsive-lanes/FINAL-MEMO.md) |
+| RL1339B | Readout | PROVED | DERIVED | [Proof](../03-research/phase-1339-repulsive-lanes/FINAL-MEMO.md) |
+| RL1339C | Repulsion | PROVED | DERIVED | [Proof](../03-research/phase-1339-repulsive-lanes/FINAL-MEMO.md) |
+| RL1339D | Source | NO-GO | DERIVED | [Proof](../03-research/phase-1339-repulsive-lanes/FINAL-MEMO.md) |
+| FS1340A | Time | PROVED | DERIVED | [Proof](../03-research/phase-1340-fixed-strength/FINAL-MEMO.md) |
+| FS1340B | Pulse | PROVED | DERIVED | [Proof](../03-research/phase-1340-fixed-strength/FINAL-MEMO.md) |
+| FS1340C | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1340-fixed-strength/FINAL-MEMO.md) |
+| FS1340D | Cap | NO-GO | DERIVED | [Proof](../03-research/phase-1340-fixed-strength/FINAL-MEMO.md) |
+| DT1341A | Lower | PROVED | DERIVED | [Proof](../03-research/phase-1341-diffusion-threshold/FINAL-MEMO.md) |
+| DT1341B | Pilots | PROVED | DERIVED | [Proof](../03-research/phase-1341-diffusion-threshold/FINAL-MEMO.md) |
+| DT1341C | Gap | PROVED | DERIVED | [Proof](../03-research/phase-1341-diffusion-threshold/FINAL-MEMO.md) |
+| DT1341D | Offset | NO-GO | DERIVED | [Proof](../03-research/phase-1341-diffusion-threshold/FINAL-MEMO.md) |
+| RO1342A | Moment | PROVED | DERIVED | [Proof](../03-research/phase-1342-reference-order/FINAL-MEMO.md) |
+| RO1342B | Collective | PROVED | DERIVED | [Proof](../03-research/phase-1342-reference-order/FINAL-MEMO.md) |
+| RO1342C | Lanes | PROVED | DERIVED | [Proof](../03-research/phase-1342-reference-order/FINAL-MEMO.md) |
+| RO1342D | Energy | NO-GO | DERIVED | [Proof](../03-research/phase-1342-reference-order/FINAL-MEMO.md) |
+| CC1343A | Converse | PROVED | DERIVED | [Proof](../03-research/phase-1343-calibrated-coherence/FINAL-MEMO.md) |
+| CC1343B | Calibration | PROVED | DERIVED | [Proof](../03-research/phase-1343-calibrated-coherence/FINAL-MEMO.md) |
+| CC1343C | Occupancy | PROVED | DERIVED | [Proof](../03-research/phase-1343-calibrated-coherence/FINAL-MEMO.md) |
+| CC1343D | Orientation | NO-GO | DERIVED | [Proof](../03-research/phase-1343-calibrated-coherence/FINAL-MEMO.md) |
+| PT1344A | Pilot | PROVED | DERIVED | [Proof](../03-research/phase-1344-pilot-threshold/FINAL-MEMO.md) |
+| PT1344B | Radius | PROVED | DERIVED | [Proof](../03-research/phase-1344-pilot-threshold/FINAL-MEMO.md) |
+| PT1344C | Scale | PROVED | DERIVED | [Proof](../03-research/phase-1344-pilot-threshold/FINAL-MEMO.md) |
+| PT1344D | Logarithm | NO-GO | DERIVED | [Proof](../03-research/phase-1344-pilot-threshold/FINAL-MEMO.md) |
+| CG1345A | Geometry | PROVED | DERIVED | [Proof](../03-research/phase-1345-calibration-geometry/FINAL-MEMO.md) |
+| CG1345B | Tolerance | PROVED | DERIVED | [Proof](../03-research/phase-1345-calibration-geometry/FINAL-MEMO.md) |
+| CG1345C | Converse | PROVED | DERIVED | [Proof](../03-research/phase-1345-calibration-geometry/FINAL-MEMO.md) |
+| CG1345D | Harmonics | NO-GO | DERIVED | [Proof](../03-research/phase-1345-calibration-geometry/FINAL-MEMO.md) |
+| EB1346A | Exchange | PROVED | DERIVED | [Proof](../03-research/phase-1346-exchange-budget/FINAL-MEMO.md) |
+| EB1346B | Orientation | PROVED | DERIVED | [Proof](../03-research/phase-1346-exchange-budget/FINAL-MEMO.md) |
+| EB1346C | Converse | PROVED | DERIVED | [Proof](../03-research/phase-1346-exchange-budget/FINAL-MEMO.md) |
+| EB1346D | Jitter | NO-GO | DERIVED | [Proof](../03-research/phase-1346-exchange-budget/FINAL-MEMO.md) |
+| CL1347A | Delays | PROVED | DERIVED | [Proof](../03-research/phase-1347-clock-composition/FINAL-MEMO.md) |
+| CL1347B | Schedule | PROVED | DERIVED | [Proof](../03-research/phase-1347-clock-composition/FINAL-MEMO.md) |
+| CL1347C | Gaussian | PROVED | DERIVED | [Proof](../03-research/phase-1347-clock-composition/FINAL-MEMO.md) |
+| CL1347D | Stationarity | NO-GO | DERIVED | [Proof](../03-research/phase-1347-clock-composition/FINAL-MEMO.md) |
+| SH1348A | History | PROVED | DERIVED | [Proof](../03-research/phase-1348-shared-history/FINAL-MEMO.md) |
+| SH1348B | Loss | PROVED | DERIVED | [Proof](../03-research/phase-1348-shared-history/FINAL-MEMO.md) |
+| SH1348C | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1348-shared-history/FINAL-MEMO.md) |
+| SH1348D | Exposure | NO-GO | DERIVED | [Proof](../03-research/phase-1348-shared-history/FINAL-MEMO.md) |
+| EA1349A | Ensemble | PROVED | DERIVED | [Proof](../03-research/phase-1349-exchange-audit/FINAL-MEMO.md) |
+| EA1349B | Memory | PROVED | DERIVED | [Proof](../03-research/phase-1349-exchange-audit/FINAL-MEMO.md) |
+| EA1349C | Phase | PROVED | DERIVED | [Proof](../03-research/phase-1349-exchange-audit/FINAL-MEMO.md) |
+| EA1349D | Mechanism | NO-GO | DERIVED | [Proof](../03-research/phase-1349-exchange-audit/FINAL-MEMO.md) |
+| ER1350A | Endpoint | PROVED | DERIVED | [Proof](../03-research/phase-1350-exchange-resolution/FINAL-MEMO.md) |
+| ER1350B | Coverage | PROVED | DERIVED | [Proof](../03-research/phase-1350-exchange-resolution/FINAL-MEMO.md) |
+| ER1350C | Product | PROVED | DERIVED | [Proof](../03-research/phase-1350-exchange-resolution/FINAL-MEMO.md) |
+| ER1350D | Trust | NO-GO | DERIVED | [Proof](../03-research/phase-1350-exchange-resolution/FINAL-MEMO.md) |
+| CX1351A | Access | PROVED | DERIVED | [Proof](../03-research/phase-1351-collective-exchange/FINAL-MEMO.md) |
+| CX1351B | Variance | PROVED | DERIVED | [Proof](../03-research/phase-1351-collective-exchange/FINAL-MEMO.md) |
+| CX1351C | Coverage | PROVED | DERIVED | [Proof](../03-research/phase-1351-collective-exchange/FINAL-MEMO.md) |
+| CX1351D | Noise | NO-GO | DERIVED | [Proof](../03-research/phase-1351-collective-exchange/FINAL-MEMO.md) |
+| EN1352A | Factor | PROVED | DERIVED | [Proof](../03-research/phase-1352-exchange-network/FINAL-MEMO.md) |
+| EN1352B | Routing | PROVED | DERIVED | [Proof](../03-research/phase-1352-exchange-network/FINAL-MEMO.md) |
+| EN1352C | Cost | PROVED | DERIVED | [Proof](../03-research/phase-1352-exchange-network/FINAL-MEMO.md) |
+| EN1352D | Passive | NO-GO | DERIVED | [Proof](../03-research/phase-1352-exchange-network/FINAL-MEMO.md) |
+| AE1353A | Capture | PROVED | DERIVED | [Proof](../03-research/phase-1353-aperture-exchange/FINAL-MEMO.md) |
+| AE1353B | Moments | PROVED | DERIVED | [Proof](../03-research/phase-1353-aperture-exchange/FINAL-MEMO.md) |
+| AE1353C | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1353-aperture-exchange/FINAL-MEMO.md) |
+| AE1353D | Intensity | NO-GO | DERIVED | [Proof](../03-research/phase-1353-aperture-exchange/FINAL-MEMO.md) |
+| BR1354A | Routing | PROVED | DERIVED | [Proof](../03-research/phase-1354-balanced-routing/FINAL-MEMO.md) |
+| BR1354B | Curvature | PROVED | DERIVED | [Proof](../03-research/phase-1354-balanced-routing/FINAL-MEMO.md) |
+| BR1354C | Loss | PROVED | DERIVED | [Proof](../03-research/phase-1354-balanced-routing/FINAL-MEMO.md) |
+| BR1354D | Terminal | NO-GO | DERIVED | [Proof](../03-research/phase-1354-balanced-routing/FINAL-MEMO.md) |
+| DR1355A | Readout | PROVED | DERIVED | [Proof](../03-research/phase-1355-direct-reconstruction/FINAL-MEMO.md) |
+| DR1355B | Budget | PROVED | DERIVED | [Proof](../03-research/phase-1355-direct-reconstruction/FINAL-MEMO.md) |
+| DR1355C | Baseline | PROVED | DERIVED | [Proof](../03-research/phase-1355-direct-reconstruction/FINAL-MEMO.md) |
+| DR1355D | Transfer | NO-GO | DERIVED | [Proof](../03-research/phase-1355-direct-reconstruction/FINAL-MEMO.md) |
+| RA1356A | Drift | PROVED | DERIVED | [Proof](../03-research/phase-1356-reference-access/FINAL-MEMO.md) |
+| RA1356B | Coherence | PROVED | DERIVED | [Proof](../03-research/phase-1356-reference-access/FINAL-MEMO.md) |
+| RA1356C | Record | PROVED | DERIVED | [Proof](../03-research/phase-1356-reference-access/FINAL-MEMO.md) |
+| RA1356D | Cancellation | NO-GO | DERIVED | [Proof](../03-research/phase-1356-reference-access/FINAL-MEMO.md) |
+| FA1357A | Calibration | PROVED | DERIVED | [Proof](../03-research/phase-1357-finite-access-gap/FINAL-MEMO.md) |
+| FA1357B | Kernel | PROVED | DERIVED | [Proof](../03-research/phase-1357-finite-access-gap/FINAL-MEMO.md) |
+| FA1357C | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1357-finite-access-gap/FINAL-MEMO.md) |
+| FA1357D | Magnitude | NO-GO | DERIVED | [Proof](../03-research/phase-1357-finite-access-gap/FINAL-MEMO.md) |
+| SR1358A | Shape | PROVED | DERIVED | [Proof](../03-research/phase-1358-sparse-reference/FINAL-MEMO.md) |
+| SR1358B | Kernel | PROVED | DERIVED | [Proof](../03-research/phase-1358-sparse-reference/FINAL-MEMO.md) |
+| SR1358C | Cutoff | PROVED | DERIVED | [Proof](../03-research/phase-1358-sparse-reference/FINAL-MEMO.md) |
+| SR1358D | Global | NO-GO | DERIVED | [Proof](../03-research/phase-1358-sparse-reference/FINAL-MEMO.md) |
+| MC1359A | Bands | PROVED | DERIVED | [Proof](../03-research/phase-1359-magnitude-conditioning/FINAL-MEMO.md) |
+| MC1359B | Effects | PROVED | DERIVED | [Proof](../03-research/phase-1359-magnitude-conditioning/FINAL-MEMO.md) |
+| MC1359C | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1359-magnitude-conditioning/FINAL-MEMO.md) |
+| MC1359D | Global | NO-GO | DERIVED | [Proof](../03-research/phase-1359-magnitude-conditioning/FINAL-MEMO.md) |
+| GR1360A | Magnitude | PROVED | DERIVED | [Proof](../03-research/phase-1360-global-reconstruction/FINAL-MEMO.md) |
+| GR1360B | Sign | PROVED | DERIVED | [Proof](../03-research/phase-1360-global-reconstruction/FINAL-MEMO.md) |
+| GR1360C | Global | PROVED | DERIVED | [Proof](../03-research/phase-1360-global-reconstruction/FINAL-MEMO.md) |
+| GR1360D | Blindness | NO-GO | DERIVED | [Proof](../03-research/phase-1360-global-reconstruction/FINAL-MEMO.md) |
+| SE1361A | Joint record | PROVED | DERIVED | [Proof](../03-research/phase-1361-shared-excitation/FINAL-MEMO.md) |
+| SE1361B | Radial cost | PROVED | DERIVED | [Proof](../03-research/phase-1361-shared-excitation/FINAL-MEMO.md) |
+| SE1361C | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1361-shared-excitation/FINAL-MEMO.md) |
+| RI1362A | Radial tangent | PROVED | DERIVED | [Proof](../03-research/phase-1362-radial-information/FINAL-MEMO.md) |
+| RI1362B | Uniform gain | PROVED | DERIVED | [Proof](../03-research/phase-1362-radial-information/FINAL-MEMO.md) |
+| RI1362C | Saturation | NO-GO | DERIVED | [Proof](../03-research/phase-1362-radial-information/FINAL-MEMO.md) |
+| CS1363A | Depth | NO-GO | DERIVED | [Proof](../03-research/phase-1363-collective-scores/FINAL-MEMO.md) |
+| CS1363B | Pointer | PROVED | DERIVED | [Proof](../03-research/phase-1363-collective-scores/FINAL-MEMO.md) |
+| CS1363C | Limit | PROVED | DERIVED | [Proof](../03-research/phase-1363-collective-scores/FINAL-MEMO.md) |
+| DW1364A | Tensor witness | PROVED | DERIVED | [Proof](../03-research/phase-1364-depth-witness/FINAL-MEMO.md) |
+| DW1364B | Depth floor | PROVED | DERIVED | [Proof](../03-research/phase-1364-depth-witness/FINAL-MEMO.md) |
+| DW1364C | Sufficiency | PROVED | DERIVED | [Proof](../03-research/phase-1364-depth-witness/FINAL-MEMO.md) |
+| PF1365A | Angle meter | PROVED | DERIVED | [Proof](../03-research/phase-1365-pointer-feedback/FINAL-MEMO.md) |
+| PF1365B | Correction | PROVED | DERIVED | [Proof](../03-research/phase-1365-pointer-feedback/FINAL-MEMO.md) |
+| PF1365C | Exponent | PROVED | DERIVED | [Proof](../03-research/phase-1365-pointer-feedback/FINAL-MEMO.md) |
+| RP1366A | Reverse meter | PROVED | DERIVED | [Proof](../03-research/phase-1366-reversed-pointer/FINAL-MEMO.md) |
+| RP1366B | Cross correction | PROVED | DERIVED | [Proof](../03-research/phase-1366-reversed-pointer/FINAL-MEMO.md) |
+| RP1366C | Stability | PROVED | DERIVED | [Proof](../03-research/phase-1366-reversed-pointer/FINAL-MEMO.md) |
+| SM1367A | Filter | PROVED | DERIVED | [Proof](../03-research/phase-1367-spectral-meter/FINAL-MEMO.md) |
+| SM1367B | Correction | PROVED | DERIVED | [Proof](../03-research/phase-1367-spectral-meter/FINAL-MEMO.md) |
+| SM1367C | Calibration | PROVED | DERIVED | [Proof](../03-research/phase-1367-spectral-meter/FINAL-MEMO.md) |
+| CD1368A | Commutant | PROVED | DERIVED | [Proof](../03-research/phase-1368-centralizer-depth/FINAL-MEMO.md) |
+| CD1368B | Centralizer | PROVED | DERIVED | [Proof](../03-research/phase-1368-centralizer-depth/FINAL-MEMO.md) |
+| CD1368C | Feedback | PROVED | DERIVED | [Proof](../03-research/phase-1368-centralizer-depth/FINAL-MEMO.md) |
+| CD1368D | Spin | PROVED | DERIVED | [Proof](../03-research/phase-1368-centralizer-depth/FINAL-MEMO.md) |
+| OM1369A | Orbit | PROVED | DERIVED | [Proof](../03-research/phase-1369-orbit-meter/FINAL-MEMO.md) |
+| OM1369B | Meter | PROVED | DERIVED | [Proof](../03-research/phase-1369-orbit-meter/FINAL-MEMO.md) |
+| OM1369C | Correction | PROVED | DERIVED | [Proof](../03-research/phase-1369-orbit-meter/FINAL-MEMO.md) |
+| OM1369D | Classification | PROVED | DERIVED | [Proof](../03-research/phase-1369-orbit-meter/FINAL-MEMO.md) |
+| PC1370A | Converse | PROVED | DERIVED | [Proof](../03-research/phase-1370-polarization-crossover/FINAL-MEMO.md) |
+| PC1370B | Receivers | PROVED | DERIVED | [Proof](../03-research/phase-1370-polarization-crossover/FINAL-MEMO.md) |
+| PC1370C | Transition | PROVED | DERIVED | [Proof](../03-research/phase-1370-polarization-crossover/FINAL-MEMO.md) |
+| CC1371A | Rays | PROVED | DERIVED | [Proof](../03-research/phase-1371-centralizer-crossover/FINAL-MEMO.md) |
+| CC1371B | Lower | PROVED | DERIVED | [Proof](../03-research/phase-1371-centralizer-crossover/FINAL-MEMO.md) |
+| CC1371C | Upper | PROVED | DERIVED | [Proof](../03-research/phase-1371-centralizer-crossover/FINAL-MEMO.md) |
+| CC1371D | Spectrum | NO-GO | DERIVED | [Proof](../03-research/phase-1371-centralizer-crossover/FINAL-MEMO.md) |
+| BO1372A | Law | PROVED | DERIVED | [Proof](../03-research/phase-1372-bending-orbits/FINAL-MEMO.md) |
+| BO1372B | Converse | PROVED | DERIVED | [Proof](../03-research/phase-1372-bending-orbits/FINAL-MEMO.md) |
+| BO1372C | Meter | PROVED | DERIVED | [Proof](../03-research/phase-1372-bending-orbits/FINAL-MEMO.md) |
+| BO1372D | Bending | PROVED | DERIVED | [Proof](../03-research/phase-1372-bending-orbits/FINAL-MEMO.md) |
+| PO1373A | Localization | PROVED | DERIVED | [Proof](../03-research/phase-1373-paid-orbit-learning/FINAL-MEMO.md) |
+| PO1373B | Robustness | PROVED | DERIVED | [Proof](../03-research/phase-1373-paid-orbit-learning/FINAL-MEMO.md) |
+| PO1373C | Reversal | PROVED | DERIVED | [Proof](../03-research/phase-1373-paid-orbit-learning/FINAL-MEMO.md) |
+| PO1373D | Drift | NO-GO | DERIVED | [Proof](../03-research/phase-1373-paid-orbit-learning/FINAL-MEMO.md) |
+| RC1374A | Conditions | PROVED | DERIVED | [Proof](../03-research/phase-1374-reusable-calibration/FINAL-MEMO.md) |
+| RC1374B | Disturbance | PROVED | DERIVED | [Proof](../03-research/phase-1374-reusable-calibration/FINAL-MEMO.md) |
+| RC1374C | Robustness | PROVED | DERIVED | [Proof](../03-research/phase-1374-reusable-calibration/FINAL-MEMO.md) |
+| RC1374D | Efficiency | PROVED | DERIVED | [Proof](../03-research/phase-1374-reusable-calibration/FINAL-MEMO.md) |
+| RC1374E | Symmetry | PROVED | DERIVED | [Proof](../03-research/phase-1374-reusable-calibration/FINAL-MEMO.md) |
+| CT1375A | Criterion | PROVED | DERIVED | [Proof](../03-research/phase-1375-calibration-transversality/FINAL-MEMO.md) |
+| CT1375B | Converse | PROVED | DERIVED | [Proof](../03-research/phase-1375-calibration-transversality/FINAL-MEMO.md) |
+| CT1375C | Probes | PROVED | DERIVED | [Proof](../03-research/phase-1375-calibration-transversality/FINAL-MEMO.md) |
+| CT1375D | Learning | PROVED | DERIVED | [Proof](../03-research/phase-1375-calibration-transversality/FINAL-MEMO.md) |
+| CT1375E | Adaptation | PROVED | DERIVED | [Proof](../03-research/phase-1375-calibration-transversality/FINAL-MEMO.md) |
+| PC1376A | Extension | PROVED | DERIVED | [Proof](../03-research/phase-1376-polynomial-calibration/FINAL-MEMO.md) |
+| PC1376B | Minors | PROVED | DERIVED | [Proof](../03-research/phase-1376-polynomial-calibration/FINAL-MEMO.md) |
+| PC1376C | Scalar | PROVED | DERIVED | [Proof](../03-research/phase-1376-polynomial-calibration/FINAL-MEMO.md) |
+| PC1376D | Efficiency | PROVED | DERIVED | [Proof](../03-research/phase-1376-polynomial-calibration/FINAL-MEMO.md) |
+| PC1376E | Example | PROVED | DERIVED | [Proof](../03-research/phase-1376-polynomial-calibration/FINAL-MEMO.md) |
+| SC1377A | Singularity | NO-GO | DERIVED | [Proof](../03-research/phase-1377-singular-calibration/FINAL-MEMO.md) |
+| SC1377B | Meter | PROVED | DERIVED | [Proof](../03-research/phase-1377-singular-calibration/FINAL-MEMO.md) |
+| SC1377C | Kick | PROVED | DERIVED | [Proof](../03-research/phase-1377-singular-calibration/FINAL-MEMO.md) |
+| SC1377D | Reuse | PROVED | DERIVED | [Proof](../03-research/phase-1377-singular-calibration/FINAL-MEMO.md) |
+| US1378A | Correction | PROVED | DERIVED | [Proof](../03-research/phase-1378-uniform-self-calibration/FINAL-MEMO.md) |
+| US1378B | Kick | PROVED | DERIVED | [Proof](../03-research/phase-1378-uniform-self-calibration/FINAL-MEMO.md) |
+| US1378C | Reuse | PROVED | DERIVED | [Proof](../03-research/phase-1378-uniform-self-calibration/FINAL-MEMO.md) |
+| ST1379A | Carry | PROVED | DERIVED | [Proof](../03-research/phase-1379-streaming-calibration/FINAL-MEMO.md) |
+| ST1379B | Lower | PROVED | DERIVED | [Proof](../03-research/phase-1379-streaming-calibration/FINAL-MEMO.md) |
+| ST1379C | Outcomes | PROVED | DERIVED | [Proof](../03-research/phase-1379-streaming-calibration/FINAL-MEMO.md) |
+| ST1379D | Noise | PROVED | DERIVED | [Proof](../03-research/phase-1379-streaming-calibration/FINAL-MEMO.md) |
+| ST1379E | Resources | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1379-streaming-calibration/FINAL-MEMO.md) |
+| CC1380A | Pulse | PROVED | DERIVED | [Proof](../03-research/phase-1380-capture-crossover/FINAL-MEMO.md) |
+| CC1380B | Cuts | PROVED | DERIVED | [Proof](../03-research/phase-1380-capture-crossover/FINAL-MEMO.md) |
+| CC1380C | Timing | PROVED | DERIVED | [Proof](../03-research/phase-1380-capture-crossover/FINAL-MEMO.md) |
+| CC1380D | Reservoir | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1380-capture-crossover/FINAL-MEMO.md) |
+| CC1380E | Spin | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1380-capture-crossover/FINAL-MEMO.md) |
+| UC1381A | Terminal | PROVED | DERIVED | [Proof](../03-research/phase-1381-unwarned-checkpoints/FINAL-MEMO.md) |
+| UC1381B | Schedule | PROVED | DERIVED | [Proof](../03-research/phase-1381-unwarned-checkpoints/FINAL-MEMO.md) |
+| UC1381C | Disturbance | PROVED | DERIVED | [Proof](../03-research/phase-1381-unwarned-checkpoints/FINAL-MEMO.md) |
+| UC1381D | Capture | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1381-unwarned-checkpoints/FINAL-MEMO.md) |
+| PC1382A | Relaxation | PROVED | DERIVED | [Proof](../03-research/phase-1382-prefix-cost/FINAL-MEMO.md) |
+| PC1382B | Causality | PROVED | DERIVED | [Proof](../03-research/phase-1382-prefix-cost/FINAL-MEMO.md) |
+| PC1382C | Scope | NO-GO | DERIVED | [Proof](../03-research/phase-1382-prefix-cost/FINAL-MEMO.md) |
+| CR1383A | Covariance | PROVED | DERIVED | [Proof](../03-research/phase-1383-correlated-readout/FINAL-MEMO.md) |
+| CR1383B | Order | PROVED | DERIVED | [Proof](../03-research/phase-1383-correlated-readout/FINAL-MEMO.md) |
+| FW1384A | Flip | PROVED | DERIVED | [Proof](../03-research/phase-1384-flip-witness/FINAL-MEMO.md) |
+| FW1384B | Gram | PROVED | DERIVED | [Proof](../03-research/phase-1384-flip-witness/FINAL-MEMO.md) |
+| FW1384C | Order | PROVED | DERIVED | [Proof](../03-research/phase-1384-flip-witness/FINAL-MEMO.md) |
+| PB1385A | Martingale | PROVED | DERIVED | [Proof](../03-research/phase-1385-probe-budget/FINAL-MEMO.md) |
+| PB1385B | Budget | PROVED | DERIVED | [Proof](../03-research/phase-1385-probe-budget/FINAL-MEMO.md) |
+| PB1385C | Schedule | PROVED | DERIVED | [Proof](../03-research/phase-1385-probe-budget/FINAL-MEMO.md) |
+| PT1386A | Strength | PROVED | DERIVED | [Proof](../03-research/phase-1386-pointer-transfer/FINAL-MEMO.md) |
+| PT1386B | Transfer | PROVED | DERIVED | [Proof](../03-research/phase-1386-pointer-transfer/FINAL-MEMO.md) |
+| PT1386C | Classical | PROVED | DERIVED | [Proof](../03-research/phase-1386-pointer-transfer/FINAL-MEMO.md) |
+| PT1386D | Memory | PROVED | DERIVED | [Proof](../03-research/phase-1386-pointer-transfer/FINAL-MEMO.md) |
+| SP1387A | Clock | PROVED | DERIVED | [Proof](../03-research/phase-1387-streaming-pointer/FINAL-MEMO.md) |
+| SP1387B | Dimension | PROVED | DERIVED | [Proof](../03-research/phase-1387-streaming-pointer/FINAL-MEMO.md) |
+| SP1387C | Leakage | PROVED | DERIVED | [Proof](../03-research/phase-1387-streaming-pointer/FINAL-MEMO.md) |
+| CU1388A | Diffusion | PROVED | DERIVED | [Proof](../03-research/phase-1388-clock-unwrapping/FINAL-MEMO.md) |
+| CU1388B | Lift | PROVED | DERIVED | [Proof](../03-research/phase-1388-clock-unwrapping/FINAL-MEMO.md) |
+| CU1388C | Storage | PROVED | DERIVED | [Proof](../03-research/phase-1388-clock-unwrapping/FINAL-MEMO.md) |
+| DC1389A | Diffusion | PROVED | DERIVED | [Proof](../03-research/phase-1389-clock-converse/FINAL-MEMO.md) |
+| DC1389B | Gap | PROVED | DERIVED | [Proof](../03-research/phase-1389-clock-converse/FINAL-MEMO.md) |
+| DC1389C | Timing | PROVED | DERIVED | [Proof](../03-research/phase-1389-clock-converse/FINAL-MEMO.md) |
+| AR1390A | Stopping | PROVED | DERIVED | [Proof](../03-research/phase-1390-adaptive-resets/FINAL-MEMO.md) |
+| AR1390B | Length | PROVED | DERIVED | [Proof](../03-research/phase-1390-adaptive-resets/FINAL-MEMO.md) |
+| AR1390C | Dimension | PROVED | DERIVED | [Proof](../03-research/phase-1390-adaptive-resets/FINAL-MEMO.md) |
+| SC1391A | Moments | PROVED | DERIVED | [Proof](../03-research/phase-1391-stopped-centralizer/FINAL-MEMO.md) |
+| SC1391B | Deficit | PROVED | DERIVED | [Proof](../03-research/phase-1391-stopped-centralizer/FINAL-MEMO.md) |
+| SC1391C | Resets | PROVED | DERIVED | [Proof](../03-research/phase-1391-stopped-centralizer/FINAL-MEMO.md) |
+| SC1391D | Clock | PROVED | DERIVED | [Proof](../03-research/phase-1391-stopped-centralizer/FINAL-MEMO.md) |
+| IB1392A | Mixture | PROVED | DERIVED | [Proof](../03-research/phase-1392-imperfect-boundaries/FINAL-MEMO.md) |
+| IB1392B | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1392-imperfect-boundaries/FINAL-MEMO.md) |
+| IB1392C | Sparse | PROVED | DERIVED | [Proof](../03-research/phase-1392-imperfect-boundaries/FINAL-MEMO.md) |
+| IB1392D | Support | NO-GO | DERIVED | [Proof](../03-research/phase-1392-imperfect-boundaries/FINAL-MEMO.md) |
+| FC1393A | Balance | PROVED | DERIVED | [Proof](../03-research/phase-1393-contracting-carry/FINAL-MEMO.md) |
+| FC1393B | Duration | PROVED | DERIVED | [Proof](../03-research/phase-1393-contracting-carry/FINAL-MEMO.md) |
+| FC1393C | Damping | PROVED | DERIVED | [Proof](../03-research/phase-1393-contracting-carry/FINAL-MEMO.md) |
+| PD1394A | Slack | PROVED | DERIVED | [Proof](../03-research/phase-1394-preserved-diagonal/FINAL-MEMO.md) |
+| PD1394B | Duration | PROVED | DERIVED | [Proof](../03-research/phase-1394-preserved-diagonal/FINAL-MEMO.md) |
+| PD1394C | Trine | PROVED | DERIVED | [Proof](../03-research/phase-1394-preserved-diagonal/FINAL-MEMO.md) |
+| PD1394D | Purity | NO-GO | DERIVED | [Proof](../03-research/phase-1394-preserved-diagonal/FINAL-MEMO.md) |
+| PD1394E | Code | NO-GO | DERIVED | [Proof](../03-research/phase-1394-preserved-diagonal/FINAL-MEMO.md) |
+| SC1395A | Exact | PROVED | DERIVED | [Proof](../03-research/phase-1395-schur-correction/FINAL-MEMO.md) |
+| SC1395B | Approximation | PROVED | DERIVED | [Proof](../03-research/phase-1395-schur-correction/FINAL-MEMO.md) |
+| SC1395C | Duration | PROVED | DERIVED | [Proof](../03-research/phase-1395-schur-correction/FINAL-MEMO.md) |
+| EW1396A | Peak | PROVED | DERIVED | [Proof](../03-research/phase-1396-estimation-width/FINAL-MEMO.md) |
+| EW1396B | Spending | PROVED | DERIVED | [Proof](../03-research/phase-1396-estimation-width/FINAL-MEMO.md) |
+| EW1396C | Limit | PROVED | DERIVED | [Proof](../03-research/phase-1396-estimation-width/FINAL-MEMO.md) |
+| SW1397A | Metrics | PROVED | DERIVED | [Proof](../03-research/phase-1397-singular-width/FINAL-MEMO.md) |
+| SW1397B | Filter | PROVED | DERIVED | [Proof](../03-research/phase-1397-singular-width/FINAL-MEMO.md) |
+| SW1397C | Width | PROVED | DERIVED | [Proof](../03-research/phase-1397-singular-width/FINAL-MEMO.md) |
+| TM1398A | Frame | PROVED | DERIVED | [Proof](../03-research/phase-1398-two-metric-width/FINAL-MEMO.md) |
+| TM1398B | Residual | PROVED | DERIVED | [Proof](../03-research/phase-1398-two-metric-width/FINAL-MEMO.md) |
+| TM1398C | Law | PROVED | DERIVED | [Proof](../03-research/phase-1398-two-metric-width/FINAL-MEMO.md) |
+| TM1398D | Trine | PROVED | DERIVED | [Proof](../03-research/phase-1398-two-metric-width/FINAL-MEMO.md) |
+| CE1399A | Gate | PROVED | DERIVED | [Proof](../03-research/phase-1399-correlated-electron-width/FINAL-MEMO.md) |
+| CE1399B | Hopping | PROVED | DERIVED | [Proof](../03-research/phase-1399-correlated-electron-width/FINAL-MEMO.md) |
+| CE1399C | Width | PROVED | DERIVED | [Proof](../03-research/phase-1399-correlated-electron-width/FINAL-MEMO.md) |
+| CE1399D | Spending | PROVED | DERIVED | [Proof](../03-research/phase-1399-correlated-electron-width/FINAL-MEMO.md) |
+| CB1400A | Control | PROVED | DERIVED | [Proof](../03-research/phase-1400-coherent-blocking/FINAL-MEMO.md) |
+| CB1400B | Order | PROVED | DERIVED | [Proof](../03-research/phase-1400-coherent-blocking/FINAL-MEMO.md) |
+| CB1400C | Fisher | PROVED | DERIVED | [Proof](../03-research/phase-1400-coherent-blocking/FINAL-MEMO.md) |
+| CB1400D | Width | PROVED | DERIVED | [Proof](../03-research/phase-1400-coherent-blocking/FINAL-MEMO.md) |
+| RS1401A | Charge | PROVED | DERIVED | [Proof](../03-research/phase-1401-retained-spectator/FINAL-MEMO.md) |
+| RS1401B | Optimal | PROVED | DERIVED | [Proof](../03-research/phase-1401-retained-spectator/FINAL-MEMO.md) |
+| RS1401C | Collective | PROVED | DERIVED | [Proof](../03-research/phase-1401-retained-spectator/FINAL-MEMO.md) |
+| RS1401D | Budget | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1401-retained-spectator/FINAL-MEMO.md) |
+| FS1402A | Controls | PROVED | DERIVED | [Proof](../03-research/phase-1402-finite-spectator-meter/FINAL-MEMO.md) |
+| FS1402B | Slope | PROVED | DERIVED | [Proof](../03-research/phase-1402-finite-spectator-meter/FINAL-MEMO.md) |
+| FS1402C | Joint | PROVED | DERIVED | [Proof](../03-research/phase-1402-finite-spectator-meter/FINAL-MEMO.md) |
+| FS1402D | Budget | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1402-finite-spectator-meter/FINAL-MEMO.md) |
+| MD1403A | Moments | PROVED | DERIVED | [Proof](../03-research/phase-1403-meter-dephasing/FINAL-MEMO.md) |
+| MD1403B | Gain | PROVED | DERIVED | [Proof](../03-research/phase-1403-meter-dephasing/FINAL-MEMO.md) |
+| MD1403C | Timing | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1403-meter-dephasing/FINAL-MEMO.md) |
+| PW1404A | Workspace | PROVED | DERIVED | [Proof](../03-research/phase-1404-parity-workspace/FINAL-MEMO.md) |
+| PW1404B | Noise | PROVED | DERIVED | [Proof](../03-research/phase-1404-parity-workspace/FINAL-MEMO.md) |
+| PW1404C | Timing | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1404-parity-workspace/FINAL-MEMO.md) |
+| VP1405A | Parity | PROVED | DERIVED | [Proof](../03-research/phase-1405-verified-parity/FINAL-MEMO.md) |
+| VP1405B | Gain | PROVED | DERIVED | [Proof](../03-research/phase-1405-verified-parity/FINAL-MEMO.md) |
+| VP1405C | Timing | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1405-verified-parity/FINAL-MEMO.md) |
+| TP1406A | Clock | PROVED | DERIVED | [Proof](../03-research/phase-1406-triangular-meter/FINAL-MEMO.md) |
+| TP1406B | Errors | PROVED | DERIVED | [Proof](../03-research/phase-1406-triangular-meter/FINAL-MEMO.md) |
+| TP1406C | Timing | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1406-triangular-meter/FINAL-MEMO.md) |
+| BC1407A | Signs | PROVED | DERIVED | [Proof](../03-research/phase-1407-blind-clock/FINAL-MEMO.md) |
+| BC1407B | Mismatch | PROVED | DERIVED | [Proof](../03-research/phase-1407-blind-clock/FINAL-MEMO.md) |
+| BC1407C | Rate | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1407-blind-clock/FINAL-MEMO.md) |
+| FR1408A | Bias | PROVED | DERIVED | [Proof](../03-research/phase-1408-finite-clock-risk/FINAL-MEMO.md) |
+| FR1408B | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1408-finite-clock-risk/FINAL-MEMO.md) |
+| FR1408C | Comparison | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1408-finite-clock-risk/FINAL-MEMO.md) |
+| CT1409A | Transfer | PROVED | DERIVED | [Proof](../03-research/phase-1409-clock-transfer/FINAL-MEMO.md) |
+| CT1409B | Faults | PROVED | DERIVED | [Proof](../03-research/phase-1409-clock-transfer/FINAL-MEMO.md) |
+| CT1409C | Risk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1409-clock-transfer/FINAL-MEMO.md) |
+| BP1410A | Prior | PROVED | DERIVED | [Proof](../03-research/phase-1410-bias-parity/FINAL-MEMO.md) |
+| BP1410B | Interpolation | PROVED | DERIVED | [Proof](../03-research/phase-1410-bias-parity/FINAL-MEMO.md) |
+| BP1410C | Minimax | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1410-bias-parity/FINAL-MEMO.md) |
+| JD1411A | Signs | PROVED | DERIVED | [Proof](../03-research/phase-1411-joint-disk/FINAL-MEMO.md) |
+| JD1411B | Variance | PROVED | DERIVED | [Proof](../03-research/phase-1411-joint-disk/FINAL-MEMO.md) |
+| JD1411C | Joint | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1411-joint-disk/FINAL-MEMO.md) |
+| SA1412A | Restriction | PROVED | DERIVED | [Proof](../03-research/phase-1412-spectator-access/FINAL-MEMO.md) |
+| SA1412B | Leakage | PROVED | DERIVED | [Proof](../03-research/phase-1412-spectator-access/FINAL-MEMO.md) |
+| SA1412C | Range | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1412-spectator-access/FINAL-MEMO.md) |
+| CA1413A | Loss | PROVED | DERIVED | [Proof](../03-research/phase-1413-common-attenuation/FINAL-MEMO.md) |
+| CA1413B | Propagation | PROVED | DERIVED | [Proof](../03-research/phase-1413-common-attenuation/FINAL-MEMO.md) |
+| CA1413C | Risk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1413-common-attenuation/FINAL-MEMO.md) |
+| RP1414A | Rotation | PROVED | DERIVED | [Proof](../03-research/phase-1414-rotated-pair/FINAL-MEMO.md) |
+| RP1414B | Retention | PROVED | DERIVED | [Proof](../03-research/phase-1414-rotated-pair/FINAL-MEMO.md) |
+| RP1414C | Counterexample | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1414-rotated-pair/FINAL-MEMO.md) |
+| ED1415A | Flags | PROVED | DERIVED | [Proof](../03-research/phase-1415-extensive-deficit/FINAL-MEMO.md) |
+| ED1415B | Continuity | PROVED | DERIVED | [Proof](../03-research/phase-1415-extensive-deficit/FINAL-MEMO.md) |
+| ED1415C | Rate | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1415-extensive-deficit/FINAL-MEMO.md) |
+| FR1416A | Counts | PROVED | DERIVED | [Proof](../03-research/phase-1416-flag-routing/FINAL-MEMO.md) |
+| FR1416B | Routing | PROVED | DERIVED | [Proof](../03-research/phase-1416-flag-routing/FINAL-MEMO.md) |
+| FR1416C | Loss | PROVED | DERIVED | [Proof](../03-research/phase-1416-flag-routing/FINAL-MEMO.md) |
+| FI1417A | Transfer | PROVED | DERIVED | [Proof](../03-research/phase-1417-fixed-interferometer/FINAL-MEMO.md) |
+| FI1417B | Mismatch | PROVED | DERIVED | [Proof](../03-research/phase-1417-fixed-interferometer/FINAL-MEMO.md) |
+| FI1417C | Separation | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1417-fixed-interferometer/FINAL-MEMO.md) |
+| ER1418A | Misses | PROVED | DERIVED | [Proof](../03-research/phase-1418-early-rate/FINAL-MEMO.md) |
+| ER1418B | Thinning | PROVED | DERIVED | [Proof](../03-research/phase-1418-early-rate/FINAL-MEMO.md) |
+| ER1418C | Rate | PROVED | DERIVED | [Proof](../03-research/phase-1418-early-rate/FINAL-MEMO.md) |
+| CL1419A | Immediate | PROVED | DERIVED | [Proof](../03-research/phase-1419-causal-link/FINAL-MEMO.md) |
+| CL1419B | List | PROVED | DERIVED | [Proof](../03-research/phase-1419-causal-link/FINAL-MEMO.md) |
+| CL1419C | Overflow | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1419-causal-link/FINAL-MEMO.md) |
+| DP1420A | Prediction | PROVED | DERIVED | [Proof](../03-research/phase-1420-delay-penalty/FINAL-MEMO.md) |
+| DP1420B | Penalty | PROVED | DERIVED | [Proof](../03-research/phase-1420-delay-penalty/FINAL-MEMO.md) |
+| DP1420C | Limit | PROVED | DERIVED | [Proof](../03-research/phase-1420-delay-penalty/FINAL-MEMO.md) |
+| TS1421A | Support | PROVED | DERIVED | [Proof](../03-research/phase-1421-transcript-support/FINAL-MEMO.md) |
+| TS1421B | Test | PROVED | DERIVED | [Proof](../03-research/phase-1421-transcript-support/FINAL-MEMO.md) |
+| TS1421C | Capacity | PROVED | DERIVED | [Proof](../03-research/phase-1421-transcript-support/FINAL-MEMO.md) |
+| IL1422A | Guards | PROVED | DERIVED | [Proof](../03-research/phase-1422-interacting-link/FINAL-MEMO.md) |
+| IL1422B | Rate | PROVED | DERIVED | [Proof](../03-research/phase-1422-interacting-link/FINAL-MEMO.md) |
+| IL1422C | Witness | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1422-interacting-link/FINAL-MEMO.md) |
+| FH1423A | Herald | PROVED | DERIVED | [Proof](../03-research/phase-1423-finite-herald/FINAL-MEMO.md) |
+| FH1423B | Size | PROVED | DERIVED | [Proof](../03-research/phase-1423-finite-herald/FINAL-MEMO.md) |
+| FH1423C | Power | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1423-finite-herald/FINAL-MEMO.md) |
+| SH1424A | Tilt | PROVED | DERIVED | [Proof](../03-research/phase-1424-shared-herald/FINAL-MEMO.md) |
+| SH1424B | Decoder | PROVED | DERIVED | [Proof](../03-research/phase-1424-shared-herald/FINAL-MEMO.md) |
+| SH1424C | Power | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1424-shared-herald/FINAL-MEMO.md) |
+| OV1425A | Simulation | PROVED | DERIVED | [Proof](../03-research/phase-1425-outcome-value/FINAL-MEMO.md) |
+| OV1425B | Heralds | PROVED | DERIVED | [Proof](../03-research/phase-1425-outcome-value/FINAL-MEMO.md) |
+| OV1425C | Signs | PROVED | DERIVED | [Proof](../03-research/phase-1425-outcome-value/FINAL-MEMO.md) |
+| SF1426A | Trace | PROVED | DERIVED | [Proof](../03-research/phase-1426-separable-frontier/FINAL-MEMO.md) |
+| SF1426B | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1426-separable-frontier/FINAL-MEMO.md) |
+| SF1426C | Clock | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1426-separable-frontier/FINAL-MEMO.md) |
+| BC1427A | Transfer | PROVED | DERIVED | [Proof](../03-research/phase-1427-band-clock/FINAL-MEMO.md) |
+| BC1427B | Risk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1427-band-clock/FINAL-MEMO.md) |
+| BC1427C | Alias | NO-GO | KILLED | [Proof](../03-research/phase-1427-band-clock/FINAL-MEMO.md) |
+| PR1428A | Budget | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1428-priced-reference/FINAL-MEMO.md) |
+| PR1428B | Inverse | PROVED | DERIVED | [Proof](../03-research/phase-1428-priced-reference/FINAL-MEMO.md) |
+| PR1428C | Risk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1428-priced-reference/FINAL-MEMO.md) |
+| GP1429A | Moments | PROVED | DERIVED | [Proof](../03-research/phase-1429-gibbs-pilots/FINAL-MEMO.md) |
+| GP1429B | Dependence | PROVED | DERIVED | [Proof](../03-research/phase-1429-gibbs-pilots/FINAL-MEMO.md) |
+| GP1429C | Risk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1429-gibbs-pilots/FINAL-MEMO.md) |
+| CL1430A | Action | PROVED | DERIVED | [Proof](../03-research/phase-1430-clock-loader/FINAL-MEMO.md) |
+| CL1430B | Slew | PROVED | DERIVED | [Proof](../03-research/phase-1430-clock-loader/FINAL-MEMO.md) |
+| CL1430C | Transfer | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1430-clock-loader/FINAL-MEMO.md) |
+| DL1431A | Sectors | PROVED | DERIVED | [Proof](../03-research/phase-1431-direct-loading/FINAL-MEMO.md) |
+| DL1431B | Oracle | PROVED | DERIVED | [Proof](../03-research/phase-1431-direct-loading/FINAL-MEMO.md) |
+| DL1431C | Separation | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1431-direct-loading/FINAL-MEMO.md) |
+| BI1432A | Sector | PROVED | DERIVED | [Proof](../03-research/phase-1432-bridge-information/FINAL-MEMO.md) |
+| BI1432B | Bridges | PROVED | DERIVED | [Proof](../03-research/phase-1432-bridge-information/FINAL-MEMO.md) |
+| BI1432C | Comparison | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1432-bridge-information/FINAL-MEMO.md) |
+| GI1433A | Region | PROVED | DERIVED | [Proof](../03-research/phase-1433-graded-information/FINAL-MEMO.md) |
+| GI1433B | Restriction | PROVED | DERIVED | [Proof](../03-research/phase-1433-graded-information/FINAL-MEMO.md) |
+| GI1433C | Inheritance | NO-GO | KILLED | [Proof](../03-research/phase-1433-graded-information/FINAL-MEMO.md) |
+| FR1434A | Sufficiency | NO-GO | KILLED | [Proof](../03-research/phase-1434-flag-recovery/FINAL-MEMO.md) |
+| FR1434B | Recovery | PROVED | DERIVED | [Proof](../03-research/phase-1434-flag-recovery/FINAL-MEMO.md) |
+| FR1434C | Entropy | PROVED | DERIVED | [Proof](../03-research/phase-1434-flag-recovery/FINAL-MEMO.md) |
+| RS1435A | Tests | PROVED | DERIVED | [Proof](../03-research/phase-1435-reciprocal-scores/FINAL-MEMO.md) |
+| RS1435B | Blocks | PROVED | DERIVED | [Proof](../03-research/phase-1435-reciprocal-scores/FINAL-MEMO.md) |
+| RS1435C | Recovery | PROVED | DERIVED | [Proof](../03-research/phase-1435-reciprocal-scores/FINAL-MEMO.md) |
+| RS1436A | Residual | PROVED | DERIVED | [Proof](../03-research/phase-1436-recovery-stability/FINAL-MEMO.md) |
+| RS1436B | Stability | PROVED | DERIVED | [Proof](../03-research/phase-1436-recovery-stability/FINAL-MEMO.md) |
+| RS1436C | Conditioning | PROVED | DERIVED | [Proof](../03-research/phase-1436-recovery-stability/FINAL-MEMO.md) |
+| DR1437A | Center | PROVED | DERIVED | [Proof](../03-research/phase-1437-diffuse-recovery/FINAL-MEMO.md) |
+| DR1437B | Diffuse | PROVED | DERIVED | [Proof](../03-research/phase-1437-diffuse-recovery/FINAL-MEMO.md) |
+| DR1437C | Trace | PROVED | DERIVED | [Proof](../03-research/phase-1437-diffuse-recovery/FINAL-MEMO.md) |
+| UR1438A | Defect | PROVED | DERIVED | [Proof](../03-research/phase-1438-unbounded-recovery/FINAL-MEMO.md) |
+| UR1438B | Recovery | PROVED | DERIVED | [Proof](../03-research/phase-1438-unbounded-recovery/FINAL-MEMO.md) |
+| UR1438C | Scope | PROVED | DERIVED | [Proof](../03-research/phase-1438-unbounded-recovery/FINAL-MEMO.md) |
+| RR1439A | Recurrence | PROVED | DERIVED | [Proof](../03-research/phase-1439-recurrent-recovery/FINAL-MEMO.md) |
+| RR1439B | Tail | PROVED | DERIVED | [Proof](../03-research/phase-1439-recurrent-recovery/FINAL-MEMO.md) |
+| RR1439C | Transience | NO-GO | KILLED | [Proof](../03-research/phase-1439-recurrent-recovery/FINAL-MEMO.md) |
+| SO1440A | Loops | PROVED | DERIVED | [Proof](../03-research/phase-1440-stationary-obstruction/FINAL-MEMO.md) |
+| SO1440B | Extension | PROVED | DERIVED | [Proof](../03-research/phase-1440-stationary-obstruction/FINAL-MEMO.md) |
+| SO1440C | Endpoints | NO-GO | KILLED | [Proof](../03-research/phase-1440-stationary-obstruction/FINAL-MEMO.md) |
+| JG1441A | Necessity | PROVED | DERIVED | [Proof](../03-research/phase-1441-jordan-gap/FINAL-MEMO.md) |
+| JG1441B | Converse | PROVED | DERIVED | [Proof](../03-research/phase-1441-jordan-gap/FINAL-MEMO.md) |
+| JG1441C | Transience | PROVED | DERIVED | [Proof](../03-research/phase-1441-jordan-gap/FINAL-MEMO.md) |
+| IO1442A | Walk | PROVED | DERIVED | [Proof](../03-research/phase-1442-interior-obstruction/FINAL-MEMO.md) |
+| IO1442B | Order | PROVED | DERIVED | [Proof](../03-research/phase-1442-interior-obstruction/FINAL-MEMO.md) |
+| IO1442C | Interior | NO-GO | KILLED | [Proof](../03-research/phase-1442-interior-obstruction/FINAL-MEMO.md) |
+| FM1443A | Quantitative | PROVED | DERIVED | [Proof](../03-research/phase-1443-finite-records/FINAL-MEMO.md) |
+| FM1443B | Memory | PROVED | DERIVED | [Proof](../03-research/phase-1443-finite-records/FINAL-MEMO.md) |
+| FM1443C | Replica | PROVED | DERIVED | [Proof](../03-research/phase-1443-finite-records/FINAL-MEMO.md) |
+| DF1444A | Opposite | PROVED | DERIVED | [Proof](../03-research/phase-1444-delayed-fisher/FINAL-MEMO.md) |
+| DF1444B | Memory | PROVED | DERIVED | [Proof](../03-research/phase-1444-delayed-fisher/FINAL-MEMO.md) |
+| DF1444C | Timing | PROVED | DERIVED | [Proof](../03-research/phase-1444-delayed-fisher/FINAL-MEMO.md) |
+| DF1444D | Lottery | NO-GO | KILLED | [Proof](../03-research/phase-1444-delayed-fisher/FINAL-MEMO.md) |
+| IM1445A | Source | PROVED | DERIVED | [Proof](../03-research/phase-1445-invisible-memory/FINAL-MEMO.md) |
+| IM1445B | Budget | PROVED | DERIVED | [Proof](../03-research/phase-1445-invisible-memory/FINAL-MEMO.md) |
+| IM1445C | Prediction | PROVED | DERIVED | [Proof](../03-research/phase-1445-invisible-memory/FINAL-MEMO.md) |
+| IM1445D | Capture | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1445-invisible-memory/FINAL-MEMO.md) |
+| CT1446A | Packing | PROVED | DERIVED | [Proof](../03-research/phase-1446-calibrated-train/FINAL-MEMO.md) |
+| CT1446B | Pilots | PROVED | DERIVED | [Proof](../03-research/phase-1446-calibrated-train/FINAL-MEMO.md) |
+| CT1446C | Power | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1446-calibrated-train/FINAL-MEMO.md) |
+| FE1447A | Emission | PROVED | DERIVED | [Proof](../03-research/phase-1447-finite-emitter/FINAL-MEMO.md) |
+| FE1447B | Leakage | PROVED | DERIVED | [Proof](../03-research/phase-1447-finite-emitter/FINAL-MEMO.md) |
+| FE1447C | Errors | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1447-finite-emitter/FINAL-MEMO.md) |
+| SE1448A | Energy | PROVED | DERIVED | [Proof](../03-research/phase-1448-sea-energy/FINAL-MEMO.md) |
+| SE1448B | Locality | PROVED | DERIVED | [Proof](../03-research/phase-1448-sea-energy/FINAL-MEMO.md) |
+| SE1448C | Budget | PROVED | DERIVED | [Proof](../03-research/phase-1448-sea-energy/FINAL-MEMO.md) |
+| TB1449A | Bins | PROVED | DERIVED | [Proof](../03-research/phase-1449-time-bin-energy/FINAL-MEMO.md) |
+| TB1449B | Carrier | PROVED | DERIVED | [Proof](../03-research/phase-1449-time-bin-energy/FINAL-MEMO.md) |
+| TB1449C | Readout | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1449-time-bin-energy/FINAL-MEMO.md) |
+| BO1450A | Ordering | PROVED | DERIVED | [Proof](../03-research/phase-1450-bin-order/FINAL-MEMO.md) |
+| BO1450B | Noise | PROVED | DERIVED | [Proof](../03-research/phase-1450-bin-order/FINAL-MEMO.md) |
+| BO1450C | Benchmark | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1450-bin-order/FINAL-MEMO.md) |
+| CC1451A | Terminal | PROVED | DERIVED | [Proof](../03-research/phase-1451-complement-ceiling/FINAL-MEMO.md) |
+| CC1451B | Signal | PROVED | DERIVED | [Proof](../03-research/phase-1451-complement-ceiling/FINAL-MEMO.md) |
+| CC1451C | Ratio | NO-GO | DERIVED | [Proof](../03-research/phase-1451-complement-ceiling/FINAL-MEMO.md) |
+| HR1452A | Bath | PROVED | DERIVED | [Proof](../03-research/phase-1452-hidden-reference/FINAL-MEMO.md) |
+| HR1452B | Receiver | PROVED | DERIVED | [Proof](../03-research/phase-1452-hidden-reference/FINAL-MEMO.md) |
+| HR1452C | Test | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1452-hidden-reference/FINAL-MEMO.md) |
+| FC1453A | Independent | PROVED | DERIVED | [Proof](../03-research/phase-1453-fixed-charge/FINAL-MEMO.md) |
+| FC1453B | Memory | PROVED | DERIVED | [Proof](../03-research/phase-1453-fixed-charge/FINAL-MEMO.md) |
+| FC1453C | Test | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1453-fixed-charge/FINAL-MEMO.md) |
+| BP1454A | Quadratures | PROVED | DERIVED | [Proof](../03-research/phase-1454-blind-phase/FINAL-MEMO.md) |
+| BP1454B | Drift | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1454-blind-phase/FINAL-MEMO.md) |
+| BP1454C | Redraw | NO-GO | DERIVED | [Proof](../03-research/phase-1454-blind-phase/FINAL-MEMO.md) |
+| PF1455A | Coincidences | PROVED | DERIVED | [Proof](../03-research/phase-1455-phase-free/FINAL-MEMO.md) |
+| PF1455B | Optimum | PROVED | DERIVED | [Proof](../03-research/phase-1455-phase-free/FINAL-MEMO.md) |
+| PF1455C | Training | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1455-phase-free/FINAL-MEMO.md) |
+| PG1456A | Branches | PROVED | DERIVED | [Proof](../03-research/phase-1456-passive-gap/FINAL-MEMO.md) |
+| PG1456B | Minors | PROVED | DERIVED | [Proof](../03-research/phase-1456-passive-gap/FINAL-MEMO.md) |
+| PG1456C | Gap | NO-GO | DERIVED | [Proof](../03-research/phase-1456-passive-gap/FINAL-MEMO.md) |
+| CD1457A | Reduction | PROVED | DERIVED | [Proof](../03-research/phase-1457-charge-decoder/FINAL-MEMO.md) |
+| CD1457B | Circuit | PROVED | DERIVED | [Proof](../03-research/phase-1457-charge-decoder/FINAL-MEMO.md) |
+| CD1457C | Tolerance | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1457-charge-decoder/FINAL-MEMO.md) |
+| BG1458A | Minors | PROVED | DERIVED | [Proof](../03-research/phase-1458-balanced-gap/FINAL-MEMO.md) |
+| BG1458B | Gap | PROVED | DERIVED | [Proof](../03-research/phase-1458-balanced-gap/FINAL-MEMO.md) |
+| BG1458C | Windows | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1458-balanced-gap/FINAL-MEMO.md) |
+| ET1459A | Erasure | NO-GO | DERIVED | [Proof](../03-research/phase-1459-exchange-test/FINAL-MEMO.md) |
+| ET1459B | Exchange | PROVED | DERIVED | [Proof](../03-research/phase-1459-exchange-test/FINAL-MEMO.md) |
+| ET1459C | Resolution | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1459-exchange-test/FINAL-MEMO.md) |
+| OE1460A | Hierarchy | PROVED | DERIVED | [Proof](../03-research/phase-1460-occupied-exchange/FINAL-MEMO.md) |
+| OE1460B | Memory | PROVED | DERIVED | [Proof](../03-research/phase-1460-occupied-exchange/FINAL-MEMO.md) |
+| OE1460C | Test | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1460-occupied-exchange/FINAL-MEMO.md) |
+| PL1461A | Loading | PROVED | DERIVED | [Proof](../03-research/phase-1461-private-loading/FINAL-MEMO.md) |
+| PL1461B | Bath | PROVED | DERIVED | [Proof](../03-research/phase-1461-private-loading/FINAL-MEMO.md) |
+| PL1461C | Audit | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1461-private-loading/FINAL-MEMO.md) |
+| ML1462A | Tilt | PROVED | DERIVED | [Proof](../03-research/phase-1462-mask-leakage/FINAL-MEMO.md) |
+| ML1462B | Tolerance | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1462-mask-leakage/FINAL-MEMO.md) |
+| ML1462C | Mask | NO-GO | DERIVED | [Proof](../03-research/phase-1462-mask-leakage/FINAL-MEMO.md) |
+| LE1463A | Late | PROVED | DERIVED | [Proof](../03-research/phase-1463-late-exchange/FINAL-MEMO.md) |
+| LE1463B | Sharp | PROVED | DERIVED | [Proof](../03-research/phase-1463-late-exchange/FINAL-MEMO.md) |
+| LE1463C | Test | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1463-late-exchange/FINAL-MEMO.md) |
+| LE1463D | Leak | NO-GO | DERIVED | [Proof](../03-research/phase-1463-late-exchange/FINAL-MEMO.md) |
+| FP1464A | Mixer | PROVED | DERIVED | [Proof](../03-research/phase-1464-five-phases/FINAL-MEMO.md) |
+| FP1464B | Minimum | PROVED | DERIVED | [Proof](../03-research/phase-1464-five-phases/FINAL-MEMO.md) |
+| FP1464C | Frontier | PROVED | DERIVED | [Proof](../03-research/phase-1464-five-phases/FINAL-MEMO.md) |
+| FP1464D | Test | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1464-five-phases/FINAL-MEMO.md) |
+| CF1465A | Modulation | PROVED | DERIVED | [Proof](../03-research/phase-1465-cyclic-frontier/FINAL-MEMO.md) |
+| CF1465B | Optimum | PROVED | DERIVED | [Proof](../03-research/phase-1465-cyclic-frontier/FINAL-MEMO.md) |
+| CF1465C | Threshold | PROVED | DERIVED | [Proof](../03-research/phase-1465-cyclic-frontier/FINAL-MEMO.md) |
+| CF1465D | Tails | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1465-cyclic-frontier/FINAL-MEMO.md) |
+| OP1466A | Spectral loss | PROVED | DERIVED | [Proof](../03-research/phase-1466-original-phase/FINAL-MEMO.md) |
+| OP1466B | Bath | PROVED | DERIVED | [Proof](../03-research/phase-1466-original-phase/FINAL-MEMO.md) |
+| OP1466C | Pairs | PROVED | DERIVED | [Proof](../03-research/phase-1466-original-phase/FINAL-MEMO.md) |
+| OP1466D | Genericity | PROVED | DERIVED | [Proof](../03-research/phase-1466-original-phase/FINAL-MEMO.md) |
+| CM1467A | Reflection | PROVED | DERIVED | [Proof](../03-research/phase-1467-continuum-margin/FINAL-MEMO.md) |
+| CM1467B | Scores | PROVED | DERIVED | [Proof](../03-research/phase-1467-continuum-margin/FINAL-MEMO.md) |
+| CM1467C | Margin | PROVED | DERIVED | [Proof](../03-research/phase-1467-continuum-margin/FINAL-MEMO.md) |
+| CM1467D | Calibration | NO-GO | DERIVED | [Proof](../03-research/phase-1467-continuum-margin/FINAL-MEMO.md) |
+| FR1468A | Odds | PROVED | DERIVED | [Proof](../03-research/phase-1468-fixed-readout/FINAL-MEMO.md) |
+| FR1468B | Nuisance | PROVED | DERIVED | [Proof](../03-research/phase-1468-fixed-readout/FINAL-MEMO.md) |
+| FR1468C | Distance | PROVED | DERIVED | [Proof](../03-research/phase-1468-fixed-readout/FINAL-MEMO.md) |
+| FR1468D | Charges | PROVED | DERIVED | [Proof](../03-research/phase-1468-fixed-readout/FINAL-MEMO.md) |
+| BR1469A | Isotropy | PROVED | DERIVED | [Proof](../03-research/phase-1469-bath-rigidity/FINAL-MEMO.md) |
+| BR1469B | Roots | PROVED | DERIVED | [Proof](../03-research/phase-1469-bath-rigidity/FINAL-MEMO.md) |
+| BR1469C | Contrast | PROVED | DERIVED | [Proof](../03-research/phase-1469-bath-rigidity/FINAL-MEMO.md) |
+| BR1469D | Inversion | PROVED | DERIVED | [Proof](../03-research/phase-1469-bath-rigidity/FINAL-MEMO.md) |
+| PP1470A | Reduction | PROVED | DERIVED | [Proof](../03-research/phase-1470-parity-price/FINAL-MEMO.md) |
+| PP1470B | Estimator | PROVED | DERIVED | [Proof](../03-research/phase-1470-parity-price/FINAL-MEMO.md) |
+| PP1470C | Obstruction | PROVED | DERIVED | [Proof](../03-research/phase-1470-parity-price/FINAL-MEMO.md) |
+| PP1470D | Limit | PROVED | DERIVED | [Proof](../03-research/phase-1470-parity-price/FINAL-MEMO.md) |
+| JD1471A | Frame | PROVED | DERIVED | [Proof](../03-research/phase-1471-joint-disk/FINAL-MEMO.md) |
+| JD1471B | Joint | PROVED | DERIVED | [Proof](../03-research/phase-1471-joint-disk/FINAL-MEMO.md) |
+| JD1471C | Oracle | PROVED | DERIVED | [Proof](../03-research/phase-1471-joint-disk/FINAL-MEMO.md) |
+| JD1471D | Limits | PROVED | DERIVED | [Proof](../03-research/phase-1471-joint-disk/FINAL-MEMO.md) |
+| CR1472A | Decoder | PROVED | DERIVED | [Proof](../03-research/phase-1472-capacitive-readout/FINAL-MEMO.md) |
+| CR1472B | Slew | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1472-capacitive-readout/FINAL-MEMO.md) |
+| CR1472C | Tolerance | PROVED | DERIVED | [Proof](../03-research/phase-1472-capacitive-readout/FINAL-MEMO.md) |
+| CR1472D | Ambiguity | NO-GO | DERIVED | [Proof](../03-research/phase-1472-capacitive-readout/FINAL-MEMO.md) |
+| IR1473A | Reference | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1473-interleaved-reference/FINAL-MEMO.md) |
+| IR1473B | Drift | PROVED | DERIVED | [Proof](../03-research/phase-1473-interleaved-reference/FINAL-MEMO.md) |
+| IR1473C | Budget | PROVED | DERIVED | [Proof](../03-research/phase-1473-interleaved-reference/FINAL-MEMO.md) |
+| IR1473D | Mismatch | NO-GO | DERIVED | [Proof](../03-research/phase-1473-interleaved-reference/FINAL-MEMO.md) |
+| OR1474A | Routing | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1474-odd-reference/FINAL-MEMO.md) |
+| OR1474B | Size | PROVED | DERIVED | [Proof](../03-research/phase-1474-odd-reference/FINAL-MEMO.md) |
+| OR1474C | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1474-odd-reference/FINAL-MEMO.md) |
+| OR1474D | Mismatch | NO-GO | DERIVED | [Proof](../03-research/phase-1474-odd-reference/FINAL-MEMO.md) |
+| PO1475A | Structured | PROVED | DERIVED | [Proof](../03-research/phase-1475-phase-order/FINAL-MEMO.md) |
+| PO1475B | Hierarchy | NO-GO | DERIVED | [Proof](../03-research/phase-1475-phase-order/FINAL-MEMO.md) |
+| PO1475C | Timing | PROVED | DERIVED | [Proof](../03-research/phase-1475-phase-order/FINAL-MEMO.md) |
+| PO1475D | Budget | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1475-phase-order/FINAL-MEMO.md) |
+| PB1476A | Cover | PROVED | DERIVED | [Proof](../03-research/phase-1476-passive-boundary/FINAL-MEMO.md) |
+| PB1476B | Clicks | PROVED | DERIVED | [Proof](../03-research/phase-1476-passive-boundary/FINAL-MEMO.md) |
+| PB1476C | Paid | PROVED | DERIVED | [Proof](../03-research/phase-1476-passive-boundary/FINAL-MEMO.md) |
+| PB1476D | Odd | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1476-passive-boundary/FINAL-MEMO.md) |
+| RF1477A | Distance | PROVED | DERIVED | [Proof](../03-research/phase-1477-resource-frontier/FINAL-MEMO.md) |
+| RF1477B | Information | PROVED | DERIVED | [Proof](../03-research/phase-1477-resource-frontier/FINAL-MEMO.md) |
+| RF1477C | Threshold | PROVED | DERIVED | [Proof](../03-research/phase-1477-resource-frontier/FINAL-MEMO.md) |
+| RF1477D | Reversal | PROVED | DERIVED | [Proof](../03-research/phase-1477-resource-frontier/FINAL-MEMO.md) |
+| RC1478A | Rotation | PROVED | DERIVED | [Proof](../03-research/phase-1478-rotated-correlators/FINAL-MEMO.md) |
+| RC1478B | Floor | PROVED | DERIVED | [Proof](../03-research/phase-1478-rotated-correlators/FINAL-MEMO.md) |
+| RC1478C | Optimum | PROVED | DERIVED | [Proof](../03-research/phase-1478-rotated-correlators/FINAL-MEMO.md) |
+| RC1478D | Worst | PROVED | DERIVED | [Proof](../03-research/phase-1478-rotated-correlators/FINAL-MEMO.md) |
+| CL1479A | Tensor | PROVED | DERIVED | [Proof](../03-research/phase-1479-continuous-local/FINAL-MEMO.md) |
+| CL1479B | Bound | PROVED | DERIVED | [Proof](../03-research/phase-1479-continuous-local/FINAL-MEMO.md) |
+| CL1479C | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1479-continuous-local/FINAL-MEMO.md) |
+| CL1479D | Distance | PROVED | DERIVED | [Proof](../03-research/phase-1479-continuous-local/FINAL-MEMO.md) |
+| GR1480A | Cost | PROVED | DERIVED | [Proof](../03-research/phase-1480-global-readout/FINAL-MEMO.md) |
+| GR1480B | Limit | PROVED | DERIVED | [Proof](../03-research/phase-1480-global-readout/FINAL-MEMO.md) |
+| GR1480C | Encoding | PROVED | DERIVED | [Proof](../03-research/phase-1480-global-readout/FINAL-MEMO.md) |
+| GR1480D | Gain | PROVED | DERIVED | [Proof](../03-research/phase-1480-global-readout/FINAL-MEMO.md) |
+| CB1481A | Complement | PROVED | DERIVED | [Proof](../03-research/phase-1481-complement-bound/FINAL-MEMO.md) |
+| CB1481B | Moment | PROVED | DERIVED | [Proof](../03-research/phase-1481-complement-bound/FINAL-MEMO.md) |
+| CB1481C | Global | PROVED | DERIVED | [Proof](../03-research/phase-1481-complement-bound/FINAL-MEMO.md) |
+| CB1481D | Distance | PROVED | DERIVED | [Proof](../03-research/phase-1481-complement-bound/FINAL-MEMO.md) |
+| UB1482A | Direction | PROVED | DERIVED | [Proof](../03-research/phase-1482-unpaired-bound/FINAL-MEMO.md) |
+| UB1482B | Correction | PROVED | DERIVED | [Proof](../03-research/phase-1482-unpaired-bound/FINAL-MEMO.md) |
+| UB1482C | Cancellation | PROVED | DERIVED | [Proof](../03-research/phase-1482-unpaired-bound/FINAL-MEMO.md) |
+| UB1482D | Scope | PROVED | DERIVED | [Proof](../03-research/phase-1482-unpaired-bound/FINAL-MEMO.md) |
+| VB1483A | Pairing | PROVED | DERIVED | [Proof](../03-research/phase-1483-bypass-budget/FINAL-MEMO.md) |
+| VB1483B | Roof | PROVED | DERIVED | [Proof](../03-research/phase-1483-bypass-budget/FINAL-MEMO.md) |
+| VB1483C | Ceiling | PROVED | DERIVED | [Proof](../03-research/phase-1483-bypass-budget/FINAL-MEMO.md) |
+| VB1483D | Sufficiency | PROVED | DERIVED | [Proof](../03-research/phase-1483-bypass-budget/FINAL-MEMO.md) |
+| VR1484A | Span | PROVED | DERIVED | [Proof](../03-research/phase-1484-six-mode-reduction/FINAL-MEMO.md) |
+| VR1484B | Ports | PROVED | DERIVED | [Proof](../03-research/phase-1484-six-mode-reduction/FINAL-MEMO.md) |
+| VR1484C | Sequential | PROVED | DERIVED | [Proof](../03-research/phase-1484-six-mode-reduction/FINAL-MEMO.md) |
+| VR1484D | Outer | PROVED | DERIVED | [Proof](../03-research/phase-1484-six-mode-reduction/FINAL-MEMO.md) |
+| AC1485A | Hidden | PROVED | DERIVED | [Proof](../03-research/phase-1485-activation-ceiling/FINAL-MEMO.md) |
+| AC1485B | Area | PROVED | DERIVED | [Proof](../03-research/phase-1485-activation-ceiling/FINAL-MEMO.md) |
+| AC1485C | Budget | PROVED | DERIVED | [Proof](../03-research/phase-1485-activation-ceiling/FINAL-MEMO.md) |
+| AC1485D | Strictness | OPEN | DERIVED | [Proof](../03-research/phase-1485-activation-ceiling/FINAL-MEMO.md) |
+| SE1486A | Orders | PROVED | DERIVED | [Proof](../03-research/phase-1486-sign-experiment/FINAL-MEMO.md) |
+| SE1486B | Losses | PROVED | DERIVED | [Proof](../03-research/phase-1486-sign-experiment/FINAL-MEMO.md) |
+| SE1486C | Orbit | PROVED | DERIVED | [Proof](../03-research/phase-1486-sign-experiment/FINAL-MEMO.md) |
+| SE1486D | Symmetry | PROVED | DERIVED | [Proof](../03-research/phase-1486-sign-experiment/FINAL-MEMO.md) |
+| AS1487A | Triple | NO-GO | DERIVED | [Proof](../03-research/phase-1487-asymmetric-triples/FINAL-MEMO.md) |
+| AS1487B | Slack | PROVED | DERIVED | [Proof](../03-research/phase-1487-asymmetric-triples/FINAL-MEMO.md) |
+| AS1487C | Pair | PROVED | DERIVED | [Proof](../03-research/phase-1487-asymmetric-triples/FINAL-MEMO.md) |
+| AS1487D | Single | OPEN | DERIVED | [Proof](../03-research/phase-1487-asymmetric-triples/FINAL-MEMO.md) |
+| SL1488A | Excess | PROVED | DERIVED | [Proof](../03-research/phase-1488-sign-leakage/FINAL-MEMO.md) |
+| SL1488B | Leakage | PROVED | DERIVED | [Proof](../03-research/phase-1488-sign-leakage/FINAL-MEMO.md) |
+| SL1488C | Interval | PROVED | DERIVED | [Proof](../03-research/phase-1488-sign-leakage/FINAL-MEMO.md) |
+| SL1488D | Example | PROVED | DERIVED | [Proof](../03-research/phase-1488-sign-leakage/FINAL-MEMO.md) |
+| SP1489A | Hull | PROVED | DERIVED | [Proof](../03-research/phase-1489-sign-polytope/FINAL-MEMO.md) |
+| SP1489B | Activation | PROVED | DERIVED | [Proof](../03-research/phase-1489-sign-polytope/FINAL-MEMO.md) |
+| SP1489C | Paired graphs | PROVED | DERIVED | [Proof](../03-research/phase-1489-sign-polytope/FINAL-MEMO.md) |
+| SP1489D | Overlap | PROVED | DERIVED | [Proof](../03-research/phase-1489-sign-polytope/FINAL-MEMO.md) |
+| CT1490A | Loading | PROVED | DERIVED | [Proof](../03-research/phase-1490-capture-tolerance/FINAL-MEMO.md) |
+| CT1490B | Twirl | PROVED | DERIVED | [Proof](../03-research/phase-1490-capture-tolerance/FINAL-MEMO.md) |
+| CT1490C | Window | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1490-capture-tolerance/FINAL-MEMO.md) |
+| CT1490D | Budget | PROVED | DERIVED | [Proof](../03-research/phase-1490-capture-tolerance/FINAL-MEMO.md) |
+| JR1491A | Totals | NO-GO | DERIVED | [Proof](../03-research/phase-1491-joint-reference/FINAL-MEMO.md) |
+| JR1491B | Feeding | PROVED | DERIVED | [Proof](../03-research/phase-1491-joint-reference/FINAL-MEMO.md) |
+| JR1491C | Pilot | PROVED | DERIVED | [Proof](../03-research/phase-1491-joint-reference/FINAL-MEMO.md) |
+| JR1491D | Qualification | PROVED | DERIVED | [Proof](../03-research/phase-1491-joint-reference/FINAL-MEMO.md) |
+| PC1492A | Scale | NO-GO | DERIVED | [Proof](../03-research/phase-1492-private-character/FINAL-MEMO.md) |
+| PC1492B | Characters | PROVED | DERIVED | [Proof](../03-research/phase-1492-private-character/FINAL-MEMO.md) |
+| PC1492C | Budget | PROVED | DERIVED | [Proof](../03-research/phase-1492-private-character/FINAL-MEMO.md) |
+| PC1492D | Test | PROVED | DERIVED | [Proof](../03-research/phase-1492-private-character/FINAL-MEMO.md) |
+| DP1493A | Disposal | PROVED | DERIVED | [Proof](../03-research/phase-1493-passive-pilots/FINAL-MEMO.md) |
+| DP1493B | Flags | PROVED | DERIVED | [Proof](../03-research/phase-1493-passive-pilots/FINAL-MEMO.md) |
+| DP1493C | Budget | PROVED | DERIVED | [Proof](../03-research/phase-1493-passive-pilots/FINAL-MEMO.md) |
+| DP1493D | Loss | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1493-passive-pilots/FINAL-MEMO.md) |
+| DS1494A | Projection | PROVED | DERIVED | [Proof](../03-research/phase-1494-selective-loss/FINAL-MEMO.md) |
+| DS1494B | Ratio | PROVED | DERIVED | [Proof](../03-research/phase-1494-selective-loss/FINAL-MEMO.md) |
+| DS1494C | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1494-selective-loss/FINAL-MEMO.md) |
+| DS1494D | Dynamics | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1494-selective-loss/FINAL-MEMO.md) |
+| DS1494E | Scale | PROVED | DERIVED | [Proof](../03-research/phase-1494-selective-loss/FINAL-MEMO.md) |
+| AL1495A | Reduction | PROVED | DERIVED | [Proof](../03-research/phase-1495-scale-limit/FINAL-MEMO.md) |
+| AL1495B | Budget | PROVED | DERIVED | [Proof](../03-research/phase-1495-scale-limit/FINAL-MEMO.md) |
+| AL1495C | Sharpness | PROVED | DERIVED | [Proof](../03-research/phase-1495-scale-limit/FINAL-MEMO.md) |
+| RC1496A | Counting | PROVED | DERIVED | [Proof](../03-research/phase-1496-reference-channel/FINAL-MEMO.md) |
+| RC1496B | Simulation | PROVED | DERIVED | [Proof](../03-research/phase-1496-reference-channel/FINAL-MEMO.md) |
+| RC1496C | Price | PROVED | DERIVED | [Proof](../03-research/phase-1496-reference-channel/FINAL-MEMO.md) |
+| RC1496D | Allocation | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1496-reference-channel/FINAL-MEMO.md) |
+| OC1497A | Masks | PROVED | DERIVED | [Proof](../03-research/phase-1497-occupation-price/FINAL-MEMO.md) |
+| OC1497B | Extremum | PROVED | DERIVED | [Proof](../03-research/phase-1497-occupation-price/FINAL-MEMO.md) |
+| OC1497C | Feedback | PROVED | DERIVED | [Proof](../03-research/phase-1497-occupation-price/FINAL-MEMO.md) |
+| CS1498A | Simulation | PROVED | DERIVED | [Proof](../03-research/phase-1498-charge-slice/FINAL-MEMO.md) |
+| CS1498B | Spectrum | PROVED | DERIVED | [Proof](../03-research/phase-1498-charge-slice/FINAL-MEMO.md) |
+| CS1498C | Balance | PROVED | DERIVED | [Proof](../03-research/phase-1498-charge-slice/FINAL-MEMO.md) |
+| BC1499A | Probe | PROVED | DERIVED | [Proof](../03-research/phase-1499-block-charge/FINAL-MEMO.md) |
+| BC1499B | Bath | PROVED | DERIVED | [Proof](../03-research/phase-1499-block-charge/FINAL-MEMO.md) |
+| BC1499C | Price | PROVED | DERIVED | [Proof](../03-research/phase-1499-block-charge/FINAL-MEMO.md) |
+| BC1499D | Parity | PROVED | DERIVED | [Proof](../03-research/phase-1499-block-charge/FINAL-MEMO.md) |
+| PM1500A | Simulation | PROVED | DERIVED | [Proof](../03-research/phase-1500-phase-memory/FINAL-MEMO.md) |
+| PM1500B | Criterion | PROVED | DERIVED | [Proof](../03-research/phase-1500-phase-memory/FINAL-MEMO.md) |
+| PM1500C | Folding | PROVED | DERIVED | [Proof](../03-research/phase-1500-phase-memory/FINAL-MEMO.md) |
+| PM1500D | Budget | PROVED | DERIVED | [Proof](../03-research/phase-1500-phase-memory/FINAL-MEMO.md) |
+| CD1501A | Smooth | PROVED | DERIVED | [Proof](../03-research/phase-1501-continuous-drift/FINAL-MEMO.md) |
+| CD1501B | Rough | PROVED | DERIVED | [Proof](../03-research/phase-1501-continuous-drift/FINAL-MEMO.md) |
+| CD1501C | Critical | PROVED | DERIVED | [Proof](../03-research/phase-1501-continuous-drift/FINAL-MEMO.md) |
+| CD1501D | Budget | PROVED | DERIVED | [Proof](../03-research/phase-1501-continuous-drift/FINAL-MEMO.md) |
+| CD1501E | Shared | PROVED | DERIVED | [Proof](../03-research/phase-1501-continuous-drift/FINAL-MEMO.md) |
+| CE1502A | Reduction | PROVED | DERIVED | [Proof](../03-research/phase-1502-common-experiment/FINAL-MEMO.md) |
+| CE1502B | Spectrum | PROVED | DERIVED | [Proof](../03-research/phase-1502-common-experiment/FINAL-MEMO.md) |
+| CE1502C | Price | PROVED | DERIVED | [Proof](../03-research/phase-1502-common-experiment/FINAL-MEMO.md) |
+| CE1502D | Bounds | PROVED | DERIVED | [Proof](../03-research/phase-1502-common-experiment/FINAL-MEMO.md) |
+| RA1503A | Witness | PROVED | DERIVED | [Proof](../03-research/phase-1503-robust-allocation/FINAL-MEMO.md) |
+| RA1503B | Uniformity | PROVED | DERIVED | [Proof](../03-research/phase-1503-robust-allocation/FINAL-MEMO.md) |
+| RA1503C | Necessity | PROVED | DERIVED | [Proof](../03-research/phase-1503-robust-allocation/FINAL-MEMO.md) |
+| PR1504A | Spin | PROVED | DERIVED | [Proof](../03-research/phase-1504-polar-readout/FINAL-MEMO.md) |
+| PR1504B | Polar | PROVED | DERIVED | [Proof](../03-research/phase-1504-polar-readout/FINAL-MEMO.md) |
+| PR1504C | Minimum | PROVED | DERIVED | [Proof](../03-research/phase-1504-polar-readout/FINAL-MEMO.md) |
+| PR1504D | Source | PROVED | DERIVED | [Proof](../03-research/phase-1504-polar-readout/FINAL-MEMO.md) |
+| PR1504E | Cost | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1504-polar-readout/FINAL-MEMO.md) |
+| CB1505A | Mask | PROVED | DERIVED | [Proof](../03-research/phase-1505-coherent-budget/FINAL-MEMO.md) |
+| CB1505B | Drift | PROVED | DERIVED | [Proof](../03-research/phase-1505-coherent-budget/FINAL-MEMO.md) |
+| CB1505C | Comparison | PROVED | DERIVED | [Proof](../03-research/phase-1505-coherent-budget/FINAL-MEMO.md) |
+| CB1505D | Timing | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1505-coherent-budget/FINAL-MEMO.md) |
+| RE1506A | Hops | PROVED | DERIVED | [Proof](../03-research/phase-1506-reference-echo/FINAL-MEMO.md) |
+| RE1506B | Echo | PROVED | DERIVED | [Proof](../03-research/phase-1506-reference-echo/FINAL-MEMO.md) |
+| RE1506C | Budget | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1506-reference-echo/FINAL-MEMO.md) |
+| RE1506D | Pinch | PROVED | DERIVED | [Proof](../03-research/phase-1506-reference-echo/FINAL-MEMO.md) |
+| PS1507A | Encoding | PROVED | DERIVED | [Proof](../03-research/phase-1507-pinched-spectrum/FINAL-MEMO.md) |
+| PS1507B | Moments | PROVED | DERIVED | [Proof](../03-research/phase-1507-pinched-spectrum/FINAL-MEMO.md) |
+| PS1507C | Budget | PROVED | DERIVED | [Proof](../03-research/phase-1507-pinched-spectrum/FINAL-MEMO.md) |
+| PS1507D | Nuisance | PROVED | DERIVED | [Proof](../03-research/phase-1507-pinched-spectrum/FINAL-MEMO.md) |
+| SW1508A | Static saturation | PROVED | DERIVED | [Proof](../03-research/phase-1508-switched-pinching/FINAL-MEMO.md) |
+| SW1508B | Switch | PROVED | DERIVED | [Proof](../03-research/phase-1508-switched-pinching/FINAL-MEMO.md) |
+| SW1508C | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1508-switched-pinching/FINAL-MEMO.md) |
+| SW1508D | Sensitivity | PROVED | DERIVED | [Proof](../03-research/phase-1508-switched-pinching/FINAL-MEMO.md) |
+| FE1509A | Factorization | PROVED | DERIVED | [Proof](../03-research/phase-1509-first-event/FINAL-MEMO.md) |
+| FE1509B | Nuisance | PROVED | DERIVED | [Proof](../03-research/phase-1509-first-event/FINAL-MEMO.md) |
+| FE1509C | Disk | PROVED | DERIVED | [Proof](../03-research/phase-1509-first-event/FINAL-MEMO.md) |
+| FE1509D | Menu | PROVED | DERIVED | [Proof](../03-research/phase-1509-first-event/FINAL-MEMO.md) |
+| SC1510A | Clock | PROVED | DERIVED | [Proof](../03-research/phase-1510-shared-collisions/FINAL-MEMO.md) |
+| SC1510B | Aliases | PROVED | DERIVED | [Proof](../03-research/phase-1510-shared-collisions/FINAL-MEMO.md) |
+| SC1510C | Disk | PROVED | DERIVED | [Proof](../03-research/phase-1510-shared-collisions/FINAL-MEMO.md) |
+| SC1510D | Angle | PROVED | DERIVED | [Proof](../03-research/phase-1510-shared-collisions/FINAL-MEMO.md) |
+| IA1511A | Criterion | PROVED | DERIVED | [Proof](../03-research/phase-1511-interval-access/FINAL-MEMO.md) |
+| IA1511B | Hierarchy | PROVED | DERIVED | [Proof](../03-research/phase-1511-interval-access/FINAL-MEMO.md) |
+| IA1511C | Optimality | PROVED | DERIVED | [Proof](../03-research/phase-1511-interval-access/FINAL-MEMO.md) |
+| IA1511D | Cost | PROVED | DERIVED | [Proof](../03-research/phase-1511-interval-access/FINAL-MEMO.md) |
+| PA1512A | Envelope | PROVED | DERIVED | [Proof](../03-research/phase-1512-poisson-access/FINAL-MEMO.md) |
+| PA1512B | Memory | PROVED | DERIVED | [Proof](../03-research/phase-1512-poisson-access/FINAL-MEMO.md) |
+| PA1512C | Profile | PROVED | DERIVED | [Proof](../03-research/phase-1512-poisson-access/FINAL-MEMO.md) |
+| PA1512D | Slew | PROVED | DERIVED | [Proof](../03-research/phase-1512-poisson-access/FINAL-MEMO.md) |
+| SC1513A | Multiplier | PROVED | DERIVED | [Proof](../03-research/phase-1513-self-calibration/FINAL-MEMO.md) |
+| SC1513B | Profile | PROVED | DERIVED | [Proof](../03-research/phase-1513-self-calibration/FINAL-MEMO.md) |
+| SC1513C | Ratio | PROVED | DERIVED | [Proof](../03-research/phase-1513-self-calibration/FINAL-MEMO.md) |
+| SC1513D | Drift | PROVED | DERIVED | [Proof](../03-research/phase-1513-self-calibration/FINAL-MEMO.md) |
+| PE1514A | Extraction | PROVED | DERIVED | [Proof](../03-research/phase-1514-parity-envelope/FINAL-MEMO.md) |
+| PE1514B | Simulation | PROVED | DERIVED | [Proof](../03-research/phase-1514-parity-envelope/FINAL-MEMO.md) |
+| PE1514C | Precision | PROVED | DERIVED | [Proof](../03-research/phase-1514-parity-envelope/FINAL-MEMO.md) |
+| PE1514D | Calibration | PROVED | DERIVED | [Proof](../03-research/phase-1514-parity-envelope/FINAL-MEMO.md) |
+| RR1515A | Timing | PROVED | DERIVED | [Proof](../03-research/phase-1515-record-resolution/FINAL-MEMO.md) |
+| RR1515B | Dilation | PROVED | DERIVED | [Proof](../03-research/phase-1515-record-resolution/FINAL-MEMO.md) |
+| RR1515C | Bins | PROVED | DERIVED | [Proof](../03-research/phase-1515-record-resolution/FINAL-MEMO.md) |
+| RR1515D | Cost | PROVED | DERIVED | [Proof](../03-research/phase-1515-record-resolution/FINAL-MEMO.md) |
+| PF1516A | Correction | PROVED | DERIVED | [Proof](../03-research/phase-1516-pilot-free/FINAL-MEMO.md) |
+| PF1516B | Boundary | PROVED | DERIVED | [Proof](../03-research/phase-1516-pilot-free/FINAL-MEMO.md) |
+| PF1516C | Comparator | PROVED | DERIVED | [Proof](../03-research/phase-1516-pilot-free/FINAL-MEMO.md) |
+| PF1516D | Delay | PROVED | DERIVED | [Proof](../03-research/phase-1516-pilot-free/FINAL-MEMO.md) |
+| QP1517A | Imprint | PROVED | DERIVED | [Proof](../03-research/phase-1517-quantum-pointer/FINAL-MEMO.md) |
+| QP1517B | Readout | PROVED | DERIVED | [Proof](../03-research/phase-1517-quantum-pointer/FINAL-MEMO.md) |
+| QP1517C | Cost | PROVED | DERIVED | [Proof](../03-research/phase-1517-quantum-pointer/FINAL-MEMO.md) |
+| QP1517D | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1517-quantum-pointer/FINAL-MEMO.md) |
+| LA1518A | Routing | PROVED | DERIVED | [Proof](../03-research/phase-1518-local-accumulator/FINAL-MEMO.md) |
+| LA1518B | Interaction | PROVED | DERIVED | [Proof](../03-research/phase-1518-local-accumulator/FINAL-MEMO.md) |
+| LA1518C | Dispersion | PROVED | DERIVED | [Proof](../03-research/phase-1518-local-accumulator/FINAL-MEMO.md) |
+| LA1518D | Comparison | PROVED | DERIVED | [Proof](../03-research/phase-1518-local-accumulator/FINAL-MEMO.md) |
+| RP1519A | Resonance | PROVED | DERIVED | [Proof](../03-research/phase-1519-resonant-packets/FINAL-MEMO.md) |
+| RP1519B | Transfer | PROVED | DERIVED | [Proof](../03-research/phase-1519-resonant-packets/FINAL-MEMO.md) |
+| RP1519C | Packets | PROVED | DERIVED | [Proof](../03-research/phase-1519-resonant-packets/FINAL-MEMO.md) |
+| RP1519D | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1519-resonant-packets/FINAL-MEMO.md) |
+| TR1520A | Curvature | PROVED | DERIVED | [Proof](../03-research/phase-1520-traced-resonance/FINAL-MEMO.md) |
+| TR1520B | Endpoints | PROVED | DERIVED | [Proof](../03-research/phase-1520-traced-resonance/FINAL-MEMO.md) |
+| TR1520C | Overlap | PROVED | DERIVED | [Proof](../03-research/phase-1520-traced-resonance/FINAL-MEMO.md) |
+| RT1521A | Orientation | PROVED | DERIVED | [Proof](../03-research/phase-1521-resonance-tolerance/FINAL-MEMO.md) |
+| RT1521B | Profiles | PROVED | DERIVED | [Proof](../03-research/phase-1521-resonance-tolerance/FINAL-MEMO.md) |
+| RT1521C | Gap | PROVED | DERIVED | [Proof](../03-research/phase-1521-resonance-tolerance/FINAL-MEMO.md) |
+| PO1522A | Pulse order | PROVED | DERIVED | [Proof](../03-research/phase-1522-pulse-order/FINAL-MEMO.md) |
+| PO1522B | Score | PROVED | DERIVED | [Proof](../03-research/phase-1522-pulse-order/FINAL-MEMO.md) |
+| PO1522C | Bypass | PROVED | DERIVED | [Proof](../03-research/phase-1522-pulse-order/FINAL-MEMO.md) |
+| PO1522D | Tolerance | PROVED | DERIVED | [Proof](../03-research/phase-1522-pulse-order/FINAL-MEMO.md) |
+| OB1523A | Blocks | PROVED | DERIVED | [Proof](../03-research/phase-1523-orbital-blocks/FINAL-MEMO.md) |
+| OB1523B | Threshold | PROVED | DERIVED | [Proof](../03-research/phase-1523-orbital-blocks/FINAL-MEMO.md) |
+| OB1523C | Collection | PROVED | DERIVED | [Proof](../03-research/phase-1523-orbital-blocks/FINAL-MEMO.md) |
+| OB1523D | Record | PROVED | DERIVED | [Proof](../03-research/phase-1523-orbital-blocks/FINAL-MEMO.md) |
+| TB1524A | Speed | PROVED | DERIVED | [Proof](../03-research/phase-1524-transfer-budget/FINAL-MEMO.md) |
+| TB1524B | Passive | PROVED | DERIVED | [Proof](../03-research/phase-1524-transfer-budget/FINAL-MEMO.md) |
+| TB1524C | Memory | PROVED | DERIVED | [Proof](../03-research/phase-1524-transfer-budget/FINAL-MEMO.md) |
+| TB1524D | Calibration | PROVED | DERIVED | [Proof](../03-research/phase-1524-transfer-budget/FINAL-MEMO.md) |
+| MS1525A | Spectrum | PROVED | DERIVED | [Proof](../03-research/phase-1525-memory-spectrum/FINAL-MEMO.md) |
+| MS1525B | Contrast | PROVED | DERIVED | [Proof](../03-research/phase-1525-memory-spectrum/FINAL-MEMO.md) |
+| MS1525C | Entropy | PROVED | DERIVED | [Proof](../03-research/phase-1525-memory-spectrum/FINAL-MEMO.md) |
+| MS1525D | Disk | PROVED | DERIVED | [Proof](../03-research/phase-1525-memory-spectrum/FINAL-MEMO.md) |
+| MR1526A | Rank | PROVED | DERIVED | [Proof](../03-research/phase-1526-memory-reuse/FINAL-MEMO.md) |
+| MR1526B | Entropy | PROVED | DERIVED | [Proof](../03-research/phase-1526-memory-reuse/FINAL-MEMO.md) |
+| MR1526C | History | PROVED | DERIVED | [Proof](../03-research/phase-1526-memory-reuse/FINAL-MEMO.md) |
+| MR1526D | Disk | PROVED | DERIVED | [Proof](../03-research/phase-1526-memory-reuse/FINAL-MEMO.md) |
+| CE1527A | Index | PROVED | DERIVED | [Proof](../03-research/phase-1527-compressed-erasure/FINAL-MEMO.md) |
+| CE1527B | Tail | PROVED | DERIVED | [Proof](../03-research/phase-1527-compressed-erasure/FINAL-MEMO.md) |
+| CE1527C | Entropy | PROVED | DERIVED | [Proof](../03-research/phase-1527-compressed-erasure/FINAL-MEMO.md) |
+| CE1527D | Disk | PROVED | DERIVED | [Proof](../03-research/phase-1527-compressed-erasure/FINAL-MEMO.md) |
+| DM1528A | Geometry | PROVED | DERIVED | [Proof](../03-research/phase-1528-disk-memory/FINAL-MEMO.md) |
+| DM1528B | Index | PROVED | DERIVED | [Proof](../03-research/phase-1528-disk-memory/FINAL-MEMO.md) |
+| DM1528C | Learning | PROVED | DERIVED | [Proof](../03-research/phase-1528-disk-memory/FINAL-MEMO.md) |
+| DM1528D | Rate | PROVED | DERIVED | [Proof](../03-research/phase-1528-disk-memory/FINAL-MEMO.md) |
+| IR1529A | Rate | PROVED | DERIVED | [Proof](../03-research/phase-1529-intermediate-rate/FINAL-MEMO.md) |
+| IR1529B | Entropy | PROVED | DERIVED | [Proof](../03-research/phase-1529-intermediate-rate/FINAL-MEMO.md) |
+| IR1529C | Probe | PROVED | DERIVED | [Proof](../03-research/phase-1529-intermediate-rate/FINAL-MEMO.md) |
+| IR1529D | Ordering | PROVED | DERIVED | [Proof](../03-research/phase-1529-intermediate-rate/FINAL-MEMO.md) |
+| IR1529E | Tail | PROVED | DERIVED | [Proof](../03-research/phase-1529-intermediate-rate/FINAL-MEMO.md) |
+| LR1530A | Hop | PROVED | DERIVED | [Proof](../03-research/phase-1530-local-register/FINAL-MEMO.md) |
+| LR1530B | Blocks | PROVED | DERIVED | [Proof](../03-research/phase-1530-local-register/FINAL-MEMO.md) |
+| LR1530C | Circuit | PROVED | DERIVED | [Proof](../03-research/phase-1530-local-register/FINAL-MEMO.md) |
+| LR1530D | Line | PROVED | DERIVED | [Proof](../03-research/phase-1530-local-register/FINAL-MEMO.md) |
+| NC1531A | Contraction | PROVED | DERIVED | [Proof](../03-research/phase-1531-noisy-clock/FINAL-MEMO.md) |
+| NC1531B | Cone | PROVED | DERIVED | [Proof](../03-research/phase-1531-noisy-clock/FINAL-MEMO.md) |
+| NC1531C | Recovery | PROVED | DERIVED | [Proof](../03-research/phase-1531-noisy-clock/FINAL-MEMO.md) |
+| NC1531D | Axis | PROVED | DERIVED | [Proof](../03-research/phase-1531-noisy-clock/FINAL-MEMO.md) |
+| PS1532A | Tensor | PROVED | DERIVED | [Proof](../03-research/phase-1532-polarized-storage/FINAL-MEMO.md) |
+| PS1532B | Clock | PROVED | DERIVED | [Proof](../03-research/phase-1532-polarized-storage/FINAL-MEMO.md) |
+| PS1532C | Width | PROVED | DERIVED | [Proof](../03-research/phase-1532-polarized-storage/FINAL-MEMO.md) |
+| TC1533A | Contacts | PROVED | DERIVED | [Proof](../03-research/phase-1533-thermal-clock/FINAL-MEMO.md) |
+| TC1533B | Width | PROVED | DERIVED | [Proof](../03-research/phase-1533-thermal-clock/FINAL-MEMO.md) |
+| TC1533C | Circuit | PROVED | DERIVED | [Proof](../03-research/phase-1533-thermal-clock/FINAL-MEMO.md) |
+| TC1533D | Flux | PROVED | DERIVED | [Proof](../03-research/phase-1533-thermal-clock/FINAL-MEMO.md) |
+| TC1533E | Example | NUMERICAL | DERIVED | [Proof](../03-research/phase-1533-thermal-clock/FINAL-MEMO.md) |
+| TR1534A | Experiment | PROVED | DERIVED | [Proof](../03-research/phase-1534-thermal-risk/FINAL-MEMO.md) |
+| TR1534B | Loss | PROVED | DERIVED | [Proof](../03-research/phase-1534-thermal-risk/FINAL-MEMO.md) |
+| TR1534C | Rates | PROVED | DERIVED | [Proof](../03-research/phase-1534-thermal-risk/FINAL-MEMO.md) |
+| TR1534D | Example | NUMERICAL | DERIVED | [Proof](../03-research/phase-1534-thermal-risk/FINAL-MEMO.md) |
+| PA1535A | Score | PROVED | DERIVED | [Proof](../03-research/phase-1535-private-audit/FINAL-MEMO.md) |
+| PA1535B | Audit | PROVED | DERIVED | [Proof](../03-research/phase-1535-private-audit/FINAL-MEMO.md) |
+| PA1535C | Action | PROVED | DERIVED | [Proof](../03-research/phase-1535-private-audit/FINAL-MEMO.md) |
+| PA1535D | Constants | NUMERICAL | DERIVED | [Proof](../03-research/phase-1535-private-audit/FINAL-MEMO.md) |
+| RL1536A | Tags | PROVED | DERIVED | [Proof](../03-research/phase-1536-role-leakage/FINAL-MEMO.md) |
+| RL1536B | Tolerance | PROVED | DERIVED | [Proof](../03-research/phase-1536-role-leakage/FINAL-MEMO.md) |
+| RL1536C | Diameter | PROVED | DERIVED | [Proof](../03-research/phase-1536-role-leakage/FINAL-MEMO.md) |
+| RL1536D | Arithmetic | NUMERICAL | DERIVED | [Proof](../03-research/phase-1536-role-leakage/FINAL-MEMO.md) |
+| LM1537A | Mixer | PROVED | DERIVED | [Proof](../03-research/phase-1537-late-mixer/FINAL-MEMO.md) |
+| LM1537B | Rank | PROVED | DERIVED | [Proof](../03-research/phase-1537-late-mixer/FINAL-MEMO.md) |
+| LM1537C | Cost | PROVED | DERIVED | [Proof](../03-research/phase-1537-late-mixer/FINAL-MEMO.md) |
+| LM1537D | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1537-late-mixer/FINAL-MEMO.md) |
+| LM1537E | Arithmetic | NUMERICAL | DERIVED | [Proof](../03-research/phase-1537-late-mixer/FINAL-MEMO.md) |
+| SC1538A | Reach | PROVED | DERIVED | [Proof](../03-research/phase-1538-switch-cap/FINAL-MEMO.md) |
+| SC1538B | Cost | PROVED | DERIVED | [Proof](../03-research/phase-1538-switch-cap/FINAL-MEMO.md) |
+| SC1538C | Frontier | PROVED | DERIVED | [Proof](../03-research/phase-1538-switch-cap/FINAL-MEMO.md) |
+| SC1538D | Example | NUMERICAL | DERIVED | [Proof](../03-research/phase-1538-switch-cap/FINAL-MEMO.md) |
+| SC1538E | Mask | NO-GO | DERIVED | [Proof](../03-research/phase-1538-switch-cap/FINAL-MEMO.md) |
+| SP1539A | Axes | PROVED | DERIVED | [Proof](../03-research/phase-1539-spectral-price/FINAL-MEMO.md) |
+| SP1539B | Pulse | PROVED | DERIVED | [Proof](../03-research/phase-1539-spectral-price/FINAL-MEMO.md) |
+| SP1539C | Signs | PROVED | DERIVED | [Proof](../03-research/phase-1539-spectral-price/FINAL-MEMO.md) |
+| SP1539D | Slack | PROVED | DERIVED | [Proof](../03-research/phase-1539-spectral-price/FINAL-MEMO.md) |
+| SP1539E | Example | NUMERICAL | DERIVED | [Proof](../03-research/phase-1539-spectral-price/FINAL-MEMO.md) |
+| SK1540A | Cone | PROVED | DERIVED | [Proof](../03-research/phase-1540-signed-kernel/FINAL-MEMO.md) |
+| SK1540B | Trace | PROVED | DERIVED | [Proof](../03-research/phase-1540-signed-kernel/FINAL-MEMO.md) |
+| SK1540C | Endpoint | PROVED | DERIVED | [Proof](../03-research/phase-1540-signed-kernel/FINAL-MEMO.md) |
+| SK1540D | Gap | PROVED | DERIVED | [Proof](../03-research/phase-1540-signed-kernel/FINAL-MEMO.md) |
+| SK1540E | Check | NUMERICAL | DERIVED | [Proof](../03-research/phase-1540-signed-kernel/FINAL-MEMO.md) |
+| CC1541A | Cone | PROVED | DERIVED | [Proof](../03-research/phase-1541-commutator/FINAL-MEMO.md) |
+| CC1541B | Spectrum | PROVED | DERIVED | [Proof](../03-research/phase-1541-commutator/FINAL-MEMO.md) |
+| CC1541C | Slew | PROVED | DERIVED | [Proof](../03-research/phase-1541-commutator/FINAL-MEMO.md) |
+| CC1541D | Boundary | PROVED | DERIVED | [Proof](../03-research/phase-1541-commutator/FINAL-MEMO.md) |
+| CC1541E | Check | NUMERICAL | DERIVED | [Proof](../03-research/phase-1541-commutator/FINAL-MEMO.md) |
+| EG1542A | Fourier | PROVED | DERIVED | [Proof](../03-research/phase-1542-endpoint-gap/FINAL-MEMO.md) |
+| EG1542B | Pulse | PROVED | DERIVED | [Proof](../03-research/phase-1542-endpoint-gap/FINAL-MEMO.md) |
+| EG1542C | Geometry | PROVED | DERIVED | [Proof](../03-research/phase-1542-endpoint-gap/FINAL-MEMO.md) |
+| EG1542D | Threshold | PROVED | DERIVED | [Proof](../03-research/phase-1542-endpoint-gap/FINAL-MEMO.md) |
+| EG1542E | Constants | NUMERICAL | DERIVED | [Proof](../03-research/phase-1542-endpoint-gap/FINAL-MEMO.md) |
+| SG1543A | Mean | PROVED | DERIVED | [Proof](../03-research/phase-1543-sharp-geometry/FINAL-MEMO.md) |
+| SG1543B | Paths | PROVED | DERIVED | [Proof](../03-research/phase-1543-sharp-geometry/FINAL-MEMO.md) |
+| SG1543C | Penalty | PROVED | DERIVED | [Proof](../03-research/phase-1543-sharp-geometry/FINAL-MEMO.md) |
+| SG1543D | Transition | PROVED | DERIVED | [Proof](../03-research/phase-1543-sharp-geometry/FINAL-MEMO.md) |
+| SG1543E | Arithmetic | NUMERICAL | DERIVED | [Proof](../03-research/phase-1543-sharp-geometry/FINAL-MEMO.md) |
+| RT1544A | Replacement | PROVED | DERIVED | [Proof](../03-research/phase-1544-rotating-tail/FINAL-MEMO.md) |
+| RT1544B | Tail | PROVED | DERIVED | [Proof](../03-research/phase-1544-rotating-tail/FINAL-MEMO.md) |
+| RT1544C | Bins | NUMERICAL | DERIVED | [Proof](../03-research/phase-1544-rotating-tail/FINAL-MEMO.md) |
+| RT1544D | Edges | PROVED | DERIVED | [Proof](../03-research/phase-1544-rotating-tail/FINAL-MEMO.md) |
+| TG1545A | Transverse | PROVED | DERIVED | [Proof](../03-research/phase-1545-transverse-gap/FINAL-MEMO.md) |
+| TG1545B | Criterion | PROVED | DERIVED | [Proof](../03-research/phase-1545-transverse-gap/FINAL-MEMO.md) |
+| TG1545C | Bands | NUMERICAL | DERIVED | [Proof](../03-research/phase-1545-transverse-gap/FINAL-MEMO.md) |
+| BE1546A | Rate | PROVED | DERIVED | [Proof](../03-research/phase-1546-band-exponent/FINAL-MEMO.md) |
+| BE1546B | Modes | PROVED | DERIVED | [Proof](../03-research/phase-1546-band-exponent/FINAL-MEMO.md) |
+| BE1546C | Barrier | PROVED | DERIVED | [Proof](../03-research/phase-1546-band-exponent/FINAL-MEMO.md) |
+| BE1546D | Pulse | PROVED | DERIVED | [Proof](../03-research/phase-1546-band-exponent/FINAL-MEMO.md) |
+| BE1546E | Converse | PROVED | DERIVED | [Proof](../03-research/phase-1546-band-exponent/FINAL-MEMO.md) |
+| BE1546F | Limits | PROVED | DERIVED | [Proof](../03-research/phase-1546-band-exponent/FINAL-MEMO.md) |
+| BE1546G | Example | NUMERICAL | DERIVED | [Proof](../03-research/phase-1546-band-exponent/FINAL-MEMO.md) |
+| TL1547A | Barrier | PROVED | DERIVED | [Proof](../03-research/phase-1547-turning-layer/FINAL-MEMO.md) |
+| TL1547B | Synthesis | PROVED | DERIVED | [Proof](../03-research/phase-1547-turning-layer/FINAL-MEMO.md) |
+| TL1547C | Ratio | PROVED | DERIVED | [Proof](../03-research/phase-1547-turning-layer/FINAL-MEMO.md) |
+| TL1547D | Angles | PROVED | DERIVED | [Proof](../03-research/phase-1547-turning-layer/FINAL-MEMO.md) |
+| CD1548A | Dual | PROVED | DERIVED | [Proof](../03-research/phase-1548-contact-dual/FINAL-MEMO.md) |
+| CD1548B | Limit | PROVED | DERIVED | [Proof](../03-research/phase-1548-contact-dual/FINAL-MEMO.md) |
+| CD1548C | Escape | PROVED | DERIVED | [Proof](../03-research/phase-1548-contact-dual/FINAL-MEMO.md) |
+| CD1548D | Sampling | PROVED | DERIVED | [Proof](../03-research/phase-1548-contact-dual/FINAL-MEMO.md) |
+| MC1549A | Feet | PROVED | DERIVED | [Proof](../03-research/phase-1549-moving-contacts/FINAL-MEMO.md) |
+| MC1549B | Dual | PROVED | DERIVED | [Proof](../03-research/phase-1549-moving-contacts/FINAL-MEMO.md) |
+| MC1549C | Quotient | PROVED | DERIVED | [Proof](../03-research/phase-1549-moving-contacts/FINAL-MEMO.md) |
+| MC1549D | Threshold | PROVED | DERIVED | [Proof](../03-research/phase-1549-moving-contacts/FINAL-MEMO.md) |
+| FM1550A | Motion | PROVED | DERIVED | [Proof](../03-research/phase-1550-fast-motion/FINAL-MEMO.md) |
+| FM1550B | Order | PROVED | DERIVED | [Proof](../03-research/phase-1550-fast-motion/FINAL-MEMO.md) |
+| FM1550C | Price | PROVED | DERIVED | [Proof](../03-research/phase-1550-fast-motion/FINAL-MEMO.md) |
+| FM1550D | Mixtures | PROVED | DERIVED | [Proof](../03-research/phase-1550-fast-motion/FINAL-MEMO.md) |
+| DF1551A | Radius | PROVED | DERIVED | [Proof](../03-research/phase-1551-disk-frontier/FINAL-MEMO.md) |
+| DF1551B | Cost | PROVED | DERIVED | [Proof](../03-research/phase-1551-disk-frontier/FINAL-MEMO.md) |
+| DF1551C | Record | PROVED | DERIVED | [Proof](../03-research/phase-1551-disk-frontier/FINAL-MEMO.md) |
+| DF1551D | Tolerance | NUMERICAL | DERIVED | [Proof](../03-research/phase-1551-disk-frontier/FINAL-MEMO.md) |
+| CB1552A | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1552-charge-benchmark/FINAL-MEMO.md) |
+| CB1552B | Pair | PROVED | DERIVED | [Proof](../03-research/phase-1552-charge-benchmark/FINAL-MEMO.md) |
+| CB1552C | Flag | PROVED | DERIVED | [Proof](../03-research/phase-1552-charge-benchmark/FINAL-MEMO.md) |
+| CB1552D | Bounds | NUMERICAL | DERIVED | [Proof](../03-research/phase-1552-charge-benchmark/FINAL-MEMO.md) |
+| BP1553A | Ports | PROVED | DERIVED | [Proof](../03-research/phase-1553-bath-pattern/FINAL-MEMO.md) |
+| BP1553B | Pattern | PROVED | DERIVED | [Proof](../03-research/phase-1553-bath-pattern/FINAL-MEMO.md) |
+| BP1553C | Oracle | PROVED | DERIVED | [Proof](../03-research/phase-1553-bath-pattern/FINAL-MEMO.md) |
+| BP1553D | Receiver | PROVED | DERIVED | [Proof](../03-research/phase-1553-bath-pattern/FINAL-MEMO.md) |
+| BP1553E | Bounds | NUMERICAL | DERIVED | [Proof](../03-research/phase-1553-bath-pattern/FINAL-MEMO.md) |
+| HP1554A | Port | PROVED | DERIVED | [Proof](../03-research/phase-1554-heralded-port/FINAL-MEMO.md) |
+| HP1554B | Decoder | PROVED | DERIVED | [Proof](../03-research/phase-1554-heralded-port/FINAL-MEMO.md) |
+| HP1554C | Budget | PROVED | DERIVED | [Proof](../03-research/phase-1554-heralded-port/FINAL-MEMO.md) |
+| HP1554D | Oracle | PROVED | DERIVED | [Proof](../03-research/phase-1554-heralded-port/FINAL-MEMO.md) |
+| HP1554E | Check | NUMERICAL | DERIVED | [Proof](../03-research/phase-1554-heralded-port/FINAL-MEMO.md) |
+| DR1555A | Posterior | PROVED | DERIVED | [Proof](../03-research/phase-1555-destructive-reference/FINAL-MEMO.md) |
+| DR1555B | Admission | PROVED | DERIVED | [Proof](../03-research/phase-1555-destructive-reference/FINAL-MEMO.md) |
+| DR1555C | All slots | PROVED | DERIVED | [Proof](../03-research/phase-1555-destructive-reference/FINAL-MEMO.md) |
+| DR1555D | Check | NUMERICAL | DERIVED | [Proof](../03-research/phase-1555-destructive-reference/FINAL-MEMO.md) |
+| RB1556A | Bit | PROVED | DERIVED | [Proof](../03-research/phase-1556-readout-bit/FINAL-MEMO.md) |
+| RB1556B | Leakage | PROVED | DERIVED | [Proof](../03-research/phase-1556-readout-bit/FINAL-MEMO.md) |
+| RB1556C | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1556-readout-bit/FINAL-MEMO.md) |
+| RB1556D | Check | NUMERICAL | DERIVED | [Proof](../03-research/phase-1556-readout-bit/FINAL-MEMO.md) |
+| FC1557A | Preparation | PROVED | DERIVED | [Proof](../03-research/phase-1557-fixed-charge-flag/FINAL-MEMO.md) |
+| FC1557B | Weights | PROVED | DERIVED | [Proof](../03-research/phase-1557-fixed-charge-flag/FINAL-MEMO.md) |
+| FC1557C | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1557-fixed-charge-flag/FINAL-MEMO.md) |
+| FC1557D | Check | NUMERICAL | DERIVED | [Proof](../03-research/phase-1557-fixed-charge-flag/FINAL-MEMO.md) |
+| BC1558A | Band | PROVED | DERIVED | [Proof](../03-research/phase-1558-band-collection/FINAL-MEMO.md) |
+| BC1558B | Capture | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1558-band-collection/FINAL-MEMO.md) |
+| BC1558C | Noise | PROVED | DERIVED | [Proof](../03-research/phase-1558-band-collection/FINAL-MEMO.md) |
+| BC1558D | Check | NUMERICAL | DERIVED | [Proof](../03-research/phase-1558-band-collection/FINAL-MEMO.md) |
+| CS1559A | Train | PROVED | DERIVED | [Proof](../03-research/phase-1559-common-sea/FINAL-MEMO.md) |
+| CS1559B | Channel | PROVED | DERIVED | [Proof](../03-research/phase-1559-common-sea/FINAL-MEMO.md) |
+| CS1559C | Risk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1559-common-sea/FINAL-MEMO.md) |
+| CS1559D | Check | NUMERICAL | DERIVED | [Proof](../03-research/phase-1559-common-sea/FINAL-MEMO.md) |
+| TC1560A | Loading | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1560-thermal-cascade/FINAL-MEMO.md) |
+| TC1560B | Cascade | PROVED | DERIVED | [Proof](../03-research/phase-1560-thermal-cascade/FINAL-MEMO.md) |
+| TC1560C | Current | PROVED | DERIVED | [Proof](../03-research/phase-1560-thermal-cascade/FINAL-MEMO.md) |
+| TC1560D | Check | NUMERICAL | DERIVED | [Proof](../03-research/phase-1560-thermal-cascade/FINAL-MEMO.md) |
+| DL1561A | Link | PROVED | DERIVED | [Proof](../03-research/phase-1561-dispersive-link/FINAL-MEMO.md) |
+| DL1561B | Train | PROVED | DERIVED | [Proof](../03-research/phase-1561-dispersive-link/FINAL-MEMO.md) |
+| DL1561C | Transfer | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1561-dispersive-link/FINAL-MEMO.md) |
+| DL1561D | Check | NUMERICAL | DERIVED | [Proof](../03-research/phase-1561-dispersive-link/FINAL-MEMO.md) |
+| PP1562A | Rotation | NO-GO | DERIVED | [Proof](../03-research/phase-1562-phase-pilots/FINAL-MEMO.md) |
+| PP1562B | Pilot | PROVED | DERIVED | [Proof](../03-research/phase-1562-phase-pilots/FINAL-MEMO.md) |
+| PP1562C | Delay | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1562-phase-pilots/FINAL-MEMO.md) |
+| PP1562D | Check | NUMERICAL | DERIVED | [Proof](../03-research/phase-1562-phase-pilots/FINAL-MEMO.md) |
+| RD1563A | Product | PROVED | DERIVED | [Proof](../03-research/phase-1563-randomized-drift/FINAL-MEMO.md) |
+| RD1563B | Tracking | PROVED | DERIVED | [Proof](../03-research/phase-1563-randomized-drift/FINAL-MEMO.md) |
+| RD1563C | Transfer | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1563-randomized-drift/FINAL-MEMO.md) |
+| RD1563D | Check | NUMERICAL | DERIVED | [Proof](../03-research/phase-1563-randomized-drift/FINAL-MEMO.md) |
+| RD1563E | Reset | NO-GO | DERIVED | [Proof](../03-research/phase-1563-randomized-drift/FINAL-MEMO.md) |
+| RC1564A | Charge | PROVED | DERIVED | [Proof](../03-research/phase-1564-relational-counter/FINAL-MEMO.md) |
+| RC1564B | Information | PROVED | DERIVED | [Proof](../03-research/phase-1564-relational-counter/FINAL-MEMO.md) |
+| RC1564C | Passive | PROVED | DERIVED | [Proof](../03-research/phase-1564-relational-counter/FINAL-MEMO.md) |
+| RC1564D | Check | NUMERICAL | DERIVED | [Proof](../03-research/phase-1564-relational-counter/FINAL-MEMO.md) |
+| DL1565A | Floor | PROVED | DERIVED | [Proof](../03-research/phase-1565-differential-loss/FINAL-MEMO.md) |
+| DL1565B | Prior | PROVED | DERIVED | [Proof](../03-research/phase-1565-differential-loss/FINAL-MEMO.md) |
+| DL1565C | Loss | PROVED | DERIVED | [Proof](../03-research/phase-1565-differential-loss/FINAL-MEMO.md) |
+| DL1565D | Check | NUMERICAL | DERIVED | [Proof](../03-research/phase-1565-differential-loss/FINAL-MEMO.md) |
+| CR1566A | Loss | PROVED | DERIVED | [Proof](../03-research/phase-1566-counter-redundancy/FINAL-MEMO.md) |
+| CR1566B | Prior | PROVED | DERIVED | [Proof](../03-research/phase-1566-counter-redundancy/FINAL-MEMO.md) |
+| CR1566C | Pointers | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1566-counter-redundancy/FINAL-MEMO.md) |
+| CR1566D | Check | NUMERICAL | DERIVED | [Proof](../03-research/phase-1566-counter-redundancy/FINAL-MEMO.md) |
+| BS1567A | Lifetime | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1567-burst-storage/FINAL-MEMO.md) |
+| BS1567B | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1567-burst-storage/FINAL-MEMO.md) |
+| BS1567C | Marginals | NO-GO | DERIVED | [Proof](../03-research/phase-1567-burst-storage/FINAL-MEMO.md) |
+| BS1567D | Check | NUMERICAL | DERIVED | [Proof](../03-research/phase-1567-burst-storage/FINAL-MEMO.md) |
+| PR1568A | Periods | PROVED | DERIVED | [Proof](../03-research/phase-1568-parity-record/FINAL-MEMO.md) |
+| PR1568B | Extraction | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1568-parity-record/FINAL-MEMO.md) |
+| PR1568C | Flags | PROVED | DERIVED | [Proof](../03-research/phase-1568-parity-record/FINAL-MEMO.md) |
+| PR1568D | Cost | NUMERICAL | DERIVED | [Proof](../03-research/phase-1568-parity-record/FINAL-MEMO.md) |
+| RS1569A | Space | PROVED | DERIVED | [Proof](../03-research/phase-1569-reversible-score/FINAL-MEMO.md) |
+| RS1569B | Queries | PROVED | DERIVED | [Proof](../03-research/phase-1569-reversible-score/FINAL-MEMO.md) |
+| RS1569C | Noise | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1569-reversible-score/FINAL-MEMO.md) |
+| RS1569D | Cost | NUMERICAL | DERIVED | [Proof](../03-research/phase-1569-reversible-score/FINAL-MEMO.md) |
+| SC1570A | Minimum | PROVED | DERIVED | [Proof](../03-research/phase-1570-statistical-score/FINAL-MEMO.md) |
+| SC1570B | Variance | PROVED | DERIVED | [Proof](../03-research/phase-1570-statistical-score/FINAL-MEMO.md) |
+| SC1570C | Information | PROVED | DERIVED | [Proof](../03-research/phase-1570-statistical-score/FINAL-MEMO.md) |
+| SC1570D | Check | NUMERICAL | DERIVED | [Proof](../03-research/phase-1570-statistical-score/FINAL-MEMO.md) |
+| PI1571A | Distribution | PROVED | DERIVED | [Proof](../03-research/phase-1571-physical-inspection/FINAL-MEMO.md) |
+| PI1571B | Design | PROVED | DERIVED | [Proof](../03-research/phase-1571-physical-inspection/FINAL-MEMO.md) |
+| PI1571C | Noise | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1571-physical-inspection/FINAL-MEMO.md) |
+| PI1571D | Check | NUMERICAL | DERIVED | [Proof](../03-research/phase-1571-physical-inspection/FINAL-MEMO.md) |
+| AF1572A | Trees | PROVED | DERIVED | [Proof](../03-research/phase-1572-adaptive-frontier/FINAL-MEMO.md) |
+| AF1572B | Uniform | PROVED | DERIVED | [Proof](../03-research/phase-1572-adaptive-frontier/FINAL-MEMO.md) |
+| AF1572C | Frontier | NUMERICAL | DERIVED | [Proof](../03-research/phase-1572-adaptive-frontier/FINAL-MEMO.md) |
+| AF1572D | Sufficiency | PROVED | DERIVED | [Proof](../03-research/phase-1572-adaptive-frontier/FINAL-MEMO.md) |
+| LS1573A | Support | PROVED | DERIVED | [Proof](../03-research/phase-1573-loss-sufficiency/FINAL-MEMO.md) |
+| LS1573B | Efficiency | PROVED | DERIVED | [Proof](../03-research/phase-1573-loss-sufficiency/FINAL-MEMO.md) |
+| LS1573C | Trees | NUMERICAL | DERIVED | [Proof](../03-research/phase-1573-loss-sufficiency/FINAL-MEMO.md) |
+| LS1573D | Uniform | PROVED | DERIVED | [Proof](../03-research/phase-1573-loss-sufficiency/FINAL-MEMO.md) |
+| RA1574A | Scale | PROVED | DERIVED | [Proof](../03-research/phase-1574-rare-sufficiency/FINAL-MEMO.md) |
+| RA1574B | Converse | PROVED | DERIVED | [Proof](../03-research/phase-1574-rare-sufficiency/FINAL-MEMO.md) |
+| RA1574C | Completion | PROVED | DERIVED | [Proof](../03-research/phase-1574-rare-sufficiency/FINAL-MEMO.md) |
+| RA1574D | Cost | NUMERICAL | DERIVED | [Proof](../03-research/phase-1574-rare-sufficiency/FINAL-MEMO.md) |
+| IF1575A | Transcript | PROVED | DERIVED | [Proof](../03-research/phase-1575-interleaved-sufficiency/FINAL-MEMO.md) |
+| IF1575B | Shrinking | PROVED | DERIVED | [Proof](../03-research/phase-1575-interleaved-sufficiency/FINAL-MEMO.md) |
+| IF1575C | Fixed | PROVED | DERIVED | [Proof](../03-research/phase-1575-interleaved-sufficiency/FINAL-MEMO.md) |
+| IF1575D | Check | NUMERICAL | DERIVED | [Proof](../03-research/phase-1575-interleaved-sufficiency/FINAL-MEMO.md) |
+| DE1576A | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1576-disk-efficiency/FINAL-MEMO.md) |
+| DE1576B | Converse | PROVED | DERIVED | [Proof](../03-research/phase-1576-disk-efficiency/FINAL-MEMO.md) |
+| DE1576C | Calibration | PROVED | DERIVED | [Proof](../03-research/phase-1576-disk-efficiency/FINAL-MEMO.md) |
+| DE1576D | Check | NUMERICAL | DERIVED | [Proof](../03-research/phase-1576-disk-efficiency/FINAL-MEMO.md) |
+| FS1577A | Symmetry | PROVED | DERIVED | [Proof](../03-research/phase-1577-finite-split/FINAL-MEMO.md) |
+| FS1577B | Cap | PROVED | DERIVED | [Proof](../03-research/phase-1577-finite-split/FINAL-MEMO.md) |
+| FS1577C | Reuse | PROVED | DERIVED | [Proof](../03-research/phase-1577-finite-split/FINAL-MEMO.md) |
+| FS1577D | Benchmark | NUMERICAL | DERIVED | [Proof](../03-research/phase-1577-finite-split/FINAL-MEMO.md) |
+| PF1578A | Inversion | PROVED | DERIVED | [Proof](../03-research/phase-1578-port-fibers/FINAL-MEMO.md) |
+| PF1578B | Fibers | PROVED | DERIVED | [Proof](../03-research/phase-1578-port-fibers/FINAL-MEMO.md) |
+| PF1578C | Collision | NO-GO | DERIVED | [Proof](../03-research/phase-1578-port-fibers/FINAL-MEMO.md) |
+| PF1578D | Intervention | PROVED | DERIVED | [Proof](../03-research/phase-1578-port-fibers/FINAL-MEMO.md) |
+| PF1578E | Check | NUMERICAL | DERIVED | [Proof](../03-research/phase-1578-port-fibers/FINAL-MEMO.md) |
+| RP1579A | Range | PROVED | DERIVED | [Proof](../03-research/phase-1579-randomized-port/FINAL-MEMO.md) |
+| RP1579B | Budget | PROVED | DERIVED | [Proof](../03-research/phase-1579-randomized-port/FINAL-MEMO.md) |
+| RP1579C | Leakage | NO-GO | DERIVED | [Proof](../03-research/phase-1579-randomized-port/FINAL-MEMO.md) |
+| RP1579D | Check | NUMERICAL | DERIVED | [Proof](../03-research/phase-1579-randomized-port/FINAL-MEMO.md) |
+| CP1580A | Rotation | PROVED | DERIVED | [Proof](../03-research/phase-1580-coherent-pilot/FINAL-MEMO.md) |
+| CP1580B | Aperture | PROVED | DERIVED | [Proof](../03-research/phase-1580-coherent-pilot/FINAL-MEMO.md) |
+| CP1580C | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1580-coherent-pilot/FINAL-MEMO.md) |
+| CP1580D | Exchange | NO-GO | DERIVED | [Proof](../03-research/phase-1580-coherent-pilot/FINAL-MEMO.md) |
+| CP1580E | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1580-coherent-pilot/FINAL-MEMO.md) |
+| OV1581A | Orbit | PROVED | DERIVED | [Proof](../03-research/phase-1581-orbital-visibility/FINAL-MEMO.md) |
+| OV1581B | Access | PROVED | DERIVED | [Proof](../03-research/phase-1581-orbital-visibility/FINAL-MEMO.md) |
+| OV1581C | Transfer | PROVED | DERIVED | [Proof](../03-research/phase-1581-orbital-visibility/FINAL-MEMO.md) |
+| OV1581D | Disclosure | NO-GO | DERIVED | [Proof](../03-research/phase-1581-orbital-visibility/FINAL-MEMO.md) |
+| OV1581E | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1581-orbital-visibility/FINAL-MEMO.md) |
+| OW1582A | Geometry | PROVED | DERIVED | [Proof](../03-research/phase-1582-orbital-width/FINAL-MEMO.md) |
+| OW1582B | Width | PROVED | DERIVED | [Proof](../03-research/phase-1582-orbital-width/FINAL-MEMO.md) |
+| OW1582C | Budget | PROVED | DERIVED | [Proof](../03-research/phase-1582-orbital-width/FINAL-MEMO.md) |
+| OW1582D | Check | NUMERICAL | DERIVED | [Proof](../03-research/phase-1582-orbital-width/FINAL-MEMO.md) |
+| BF1583A | Frame | PROVED | DERIVED | [Proof](../03-research/phase-1583-blind-frame/FINAL-MEMO.md) |
+| BF1583B | Conditioning | PROVED | DERIVED | [Proof](../03-research/phase-1583-blind-frame/FINAL-MEMO.md) |
+| BF1583C | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1583-blind-frame/FINAL-MEMO.md) |
+| BF1583D | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1583-blind-frame/FINAL-MEMO.md) |
+| AL1584A | Converse | PROVED | DERIVED | [Proof](../03-research/phase-1584-alignment-law/FINAL-MEMO.md) |
+| AL1584B | Feedback | PROVED | DERIVED | [Proof](../03-research/phase-1584-alignment-law/FINAL-MEMO.md) |
+| AL1584C | Fixed | PROVED | DERIVED | [Proof](../03-research/phase-1584-alignment-law/FINAL-MEMO.md) |
+| AL1584D | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1584-alignment-law/FINAL-MEMO.md) |
+| FD1585A | Lottery | PROVED | DERIVED | [Proof](../03-research/phase-1585-feedback-divergence/FINAL-MEMO.md) |
+| FD1585B | Divergence | PROVED | DERIVED | [Proof](../03-research/phase-1585-feedback-divergence/FINAL-MEMO.md) |
+| FD1585C | Local | PROVED | DERIVED | [Proof](../03-research/phase-1585-feedback-divergence/FINAL-MEMO.md) |
+| FD1585D | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1585-feedback-divergence/FINAL-MEMO.md) |
+| FP1586A | Parity | PROVED | DERIVED | [Proof](../03-research/phase-1586-filled-parity/FINAL-MEMO.md) |
+| FP1586B | Capture | PROVED | DERIVED | [Proof](../03-research/phase-1586-filled-parity/FINAL-MEMO.md) |
+| FP1586C | Divergence | PROVED | DERIVED | [Proof](../03-research/phase-1586-filled-parity/FINAL-MEMO.md) |
+| FP1586D | Local | PROVED | DERIVED | [Proof](../03-research/phase-1586-filled-parity/FINAL-MEMO.md) |
+| FP1586E | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1586-filled-parity/FINAL-MEMO.md) |
+| CC1587A | Compression | PROVED | DERIVED | [Proof](../03-research/phase-1587-capture-converse/FINAL-MEMO.md) |
+| CC1587B | Benchmark | PROVED | DERIVED | [Proof](../03-research/phase-1587-capture-converse/FINAL-MEMO.md) |
+| CC1587C | Gap | PROVED | DERIVED | [Proof](../03-research/phase-1587-capture-converse/FINAL-MEMO.md) |
+| CC1587D | Gauge | NO-GO | DERIVED | [Proof](../03-research/phase-1587-capture-converse/FINAL-MEMO.md) |
+| CC1587E | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1587-capture-converse/FINAL-MEMO.md) |
+| PR1588A | Reciprocity | PROVED | DERIVED | [Proof](../03-research/phase-1588-preset-reciprocity/FINAL-MEMO.md) |
+| PR1588B | Collision | NO-GO | DERIVED | [Proof](../03-research/phase-1588-preset-reciprocity/FINAL-MEMO.md) |
+| PR1588C | Tilts | PROVED | DERIVED | [Proof](../03-research/phase-1588-preset-reciprocity/FINAL-MEMO.md) |
+| PR1588D | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1588-preset-reciprocity/FINAL-MEMO.md) |
+| DT1589A | Trine | PROVED | DERIVED | [Proof](../03-research/phase-1589-drift-trine/FINAL-MEMO.md) |
+| DT1589B | Threshold | PROVED | DERIVED | [Proof](../03-research/phase-1589-drift-trine/FINAL-MEMO.md) |
+| DT1589C | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1589-drift-trine/FINAL-MEMO.md) |
+| DT1589D | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1589-drift-trine/FINAL-MEMO.md) |
+| DC1590A | Character | PROVED | DERIVED | [Proof](../03-research/phase-1590-drift-character/FINAL-MEMO.md) |
+| DC1590B | Averaging | PROVED | DERIVED | [Proof](../03-research/phase-1590-drift-character/FINAL-MEMO.md) |
+| DC1590C | Recovery | PROVED | DERIVED | [Proof](../03-research/phase-1590-drift-character/FINAL-MEMO.md) |
+| DC1590D | Converse | PROVED | DERIVED | [Proof](../03-research/phase-1590-drift-character/FINAL-MEMO.md) |
+| DC1590E | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1590-drift-character/FINAL-MEMO.md) |
+| TD1591A | Criterion | PROVED | DERIVED | [Proof](../03-research/phase-1591-three-drift/FINAL-MEMO.md) |
+| TD1591B | Triple | NO-GO | DERIVED | [Proof](../03-research/phase-1591-three-drift/FINAL-MEMO.md) |
+| TD1591C | Dilation | PROVED | DERIVED | [Proof](../03-research/phase-1591-three-drift/FINAL-MEMO.md) |
+| TD1591D | Rate | PROVED | DERIVED | [Proof](../03-research/phase-1591-three-drift/FINAL-MEMO.md) |
+| TD1591E | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1591-three-drift/FINAL-MEMO.md) |
+| SC1592A | Relations | PROVED | DERIVED | [Proof](../03-research/phase-1592-six-controls/FINAL-MEMO.md) |
+| SC1592B | Five | PROVED | DERIVED | [Proof](../03-research/phase-1592-six-controls/FINAL-MEMO.md) |
+| SC1592C | Six | PROVED | DERIVED | [Proof](../03-research/phase-1592-six-controls/FINAL-MEMO.md) |
+| SC1592D | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1592-six-controls/FINAL-MEMO.md) |
+| PE1593A | Erasure | PROVED | DERIVED | [Proof](../03-research/phase-1593-plane-erasure/FINAL-MEMO.md) |
+| PE1593B | Cost | PROVED | DERIVED | [Proof](../03-research/phase-1593-plane-erasure/FINAL-MEMO.md) |
+| PE1593C | Extension | PROVED | DERIVED | [Proof](../03-research/phase-1593-plane-erasure/FINAL-MEMO.md) |
+| PE1593D | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1593-plane-erasure/FINAL-MEMO.md) |
+| ST1594A | Rigidity | PROVED | DERIVED | [Proof](../03-research/phase-1594-seven-triangle/FINAL-MEMO.md) |
+| ST1594B | Seven | PROVED | DERIVED | [Proof](../03-research/phase-1594-seven-triangle/FINAL-MEMO.md) |
+| ST1594C | Six | PROVED | DERIVED | [Proof](../03-research/phase-1594-seven-triangle/FINAL-MEMO.md) |
+| ST1594D | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1594-seven-triangle/FINAL-MEMO.md) |
+| ML1595A | Conic | PROVED | DERIVED | [Proof](../03-research/phase-1595-moving-lines/FINAL-MEMO.md) |
+| ML1595B | Triple | NO-GO | DERIVED | [Proof](../03-research/phase-1595-moving-lines/FINAL-MEMO.md) |
+| ML1595C | Pairs | PROVED | DERIVED | [Proof](../03-research/phase-1595-moving-lines/FINAL-MEMO.md) |
+| ML1595D | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1595-moving-lines/FINAL-MEMO.md) |
+| SK1596A | Cycle | PROVED | DERIVED | [Proof](../03-research/phase-1596-skew-cycle/FINAL-MEMO.md) |
+| SK1596B | Support | PROVED | DERIVED | [Proof](../03-research/phase-1596-skew-cycle/FINAL-MEMO.md) |
+| SK1596C | Inverse | PROVED | DERIVED | [Proof](../03-research/phase-1596-skew-cycle/FINAL-MEMO.md) |
+| SK1596D | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1596-skew-cycle/FINAL-MEMO.md) |
+| ES1597A | Controls | PROVED | DERIVED | [Proof](../03-research/phase-1597-explicit-skew/FINAL-MEMO.md) |
+| ES1597B | Axis | PROVED | DERIVED | [Proof](../03-research/phase-1597-explicit-skew/FINAL-MEMO.md) |
+| ES1597C | Rows | PROVED | DERIVED | [Proof](../03-research/phase-1597-explicit-skew/FINAL-MEMO.md) |
+| ES1597D | Exclusion | PROVED | DERIVED | [Proof](../03-research/phase-1597-explicit-skew/FINAL-MEMO.md) |
+| ES1597E | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1597-explicit-skew/FINAL-MEMO.md) |
+| SC1598A | Tangent | PROVED | DERIVED | [Proof](../03-research/phase-1598-six-ceiling/FINAL-MEMO.md) |
+| SC1598B | Ceiling | PROVED | DERIVED | [Proof](../03-research/phase-1598-six-ceiling/FINAL-MEMO.md) |
+| SC1598C | Recovery | PROVED | DERIVED | [Proof](../03-research/phase-1598-six-ceiling/FINAL-MEMO.md) |
+| SC1598D | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1598-six-ceiling/FINAL-MEMO.md) |
+| CR1599A | Corner | PROVED | DERIVED | [Proof](../03-research/phase-1599-common-recovery/FINAL-MEMO.md) |
+| CR1599B | Estimation | PROVED | DERIVED | [Proof](../03-research/phase-1599-common-recovery/FINAL-MEMO.md) |
+| CR1599C | Recovery | PROVED | DERIVED | [Proof](../03-research/phase-1599-common-recovery/FINAL-MEMO.md) |
+| CR1599D | Capture | PROVED | DERIVED | [Proof](../03-research/phase-1599-common-recovery/FINAL-MEMO.md) |
+| CR1599E | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1599-common-recovery/FINAL-MEMO.md) |
+| CE1600A | Loading | PROVED | DERIVED | [Proof](../03-research/phase-1600-correlated-estimation/FINAL-MEMO.md) |
+| CE1600B | Capture | PROVED | DERIVED | [Proof](../03-research/phase-1600-correlated-estimation/FINAL-MEMO.md) |
+| CE1600C | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1600-correlated-estimation/FINAL-MEMO.md) |
+| CE1600D | Witness | PROVED | DERIVED | [Proof](../03-research/phase-1600-correlated-estimation/FINAL-MEMO.md) |
+| CE1600E | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1600-correlated-estimation/FINAL-MEMO.md) |
+| LC1601A | Geometry | NO-GO | DERIVED | [Proof](../03-research/phase-1601-loading-calibration/FINAL-MEMO.md) |
+| LC1601B | Inputs | PROVED | DERIVED | [Proof](../03-research/phase-1601-loading-calibration/FINAL-MEMO.md) |
+| LC1601C | Calibration | PROVED | DERIVED | [Proof](../03-research/phase-1601-loading-calibration/FINAL-MEMO.md) |
+| LC1601D | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1601-loading-calibration/FINAL-MEMO.md) |
+| PL1602A | Blocks | PROVED | DERIVED | [Proof](../03-research/phase-1602-pooled-loading/FINAL-MEMO.md) |
+| PL1602B | Pooling | PROVED | DERIVED | [Proof](../03-research/phase-1602-pooled-loading/FINAL-MEMO.md) |
+| PL1602C | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1602-pooled-loading/FINAL-MEMO.md) |
+| PL1602D | Simulation | NO-GO | DERIVED | [Proof](../03-research/phase-1602-pooled-loading/FINAL-MEMO.md) |
+| PL1602E | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1602-pooled-loading/FINAL-MEMO.md) |
+| CL1603A | Channel | PROVED | DERIVED | [Proof](../03-research/phase-1603-coherent-loading/FINAL-MEMO.md) |
+| CL1603B | Loading | PROVED | DERIVED | [Proof](../03-research/phase-1603-coherent-loading/FINAL-MEMO.md) |
+| CL1603C | Ceiling | PROVED | DERIVED | [Proof](../03-research/phase-1603-coherent-loading/FINAL-MEMO.md) |
+| CL1603D | Bias | PROVED | DERIVED | [Proof](../03-research/phase-1603-coherent-loading/FINAL-MEMO.md) |
+| CL1603E | Bounds | NUMERICAL | DERIVED | [Proof](../03-research/phase-1603-coherent-loading/FINAL-MEMO.md) |
+| FB1604A | Readout | PROVED | DERIVED | [Proof](../03-research/phase-1604-finite-bell-risk/FINAL-MEMO.md) |
+| FB1604B | Sign | PROVED | DERIVED | [Proof](../03-research/phase-1604-finite-bell-risk/FINAL-MEMO.md) |
+| FB1604C | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1604-finite-bell-risk/FINAL-MEMO.md) |
+| FB1604D | Converse | PROVED | DERIVED | [Proof](../03-research/phase-1604-finite-bell-risk/FINAL-MEMO.md) |
+| FB1604E | Bounds | NUMERICAL | DERIVED | [Proof](../03-research/phase-1604-finite-bell-risk/FINAL-MEMO.md) |
+| PC1605A | Orbit | NO-GO | DERIVED | [Proof](../03-research/phase-1605-phase-clock/FINAL-MEMO.md) |
+| PC1605B | Clock | PROVED | DERIVED | [Proof](../03-research/phase-1605-phase-clock/FINAL-MEMO.md) |
+| PC1605C | Labels | PROVED | DERIVED | [Proof](../03-research/phase-1605-phase-clock/FINAL-MEMO.md) |
+| PC1605D | Bounds | NUMERICAL | DERIVED | [Proof](../03-research/phase-1605-phase-clock/FINAL-MEMO.md) |
+| BD1606A | Frontier | PROVED | DERIVED | [Proof](../03-research/phase-1606-binary-dephasing/FINAL-MEMO.md) |
+| BD1606B | Noise | PROVED | DERIVED | [Proof](../03-research/phase-1606-binary-dephasing/FINAL-MEMO.md) |
+| BD1606C | Memory | PROVED | DERIVED | [Proof](../03-research/phase-1606-binary-dephasing/FINAL-MEMO.md) |
+| BD1606D | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1606-binary-dephasing/FINAL-MEMO.md) |
+| BD1606E | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1606-binary-dephasing/FINAL-MEMO.md) |
+| RC1607A | Converse | PROVED | DERIVED | [Proof](../03-research/phase-1607-repeated-clocks/FINAL-MEMO.md) |
+| RC1607B | Repetition | PROVED | DERIVED | [Proof](../03-research/phase-1607-repeated-clocks/FINAL-MEMO.md) |
+| RC1607C | Grid | NUMERICAL | DERIVED | [Proof](../03-research/phase-1607-repeated-clocks/FINAL-MEMO.md) |
+| RC1607D | Obstruction | PROVED | DERIVED | [Proof](../03-research/phase-1607-repeated-clocks/FINAL-MEMO.md) |
+| RC1607E | Risk | NUMERICAL | DERIVED | [Proof](../03-research/phase-1607-repeated-clocks/FINAL-MEMO.md) |
+| LF1608A | Converse | PROVED | DERIVED | [Proof](../03-research/phase-1608-loss-frontier/FINAL-MEMO.md) |
+| LF1608B | Constants | PROVED | DERIVED | [Proof](../03-research/phase-1608-loss-frontier/FINAL-MEMO.md) |
+| LF1608C | Crossover | PROVED | DERIVED | [Proof](../03-research/phase-1608-loss-frontier/FINAL-MEMO.md) |
+| LF1608D | Budget | NUMERICAL | DERIVED | [Proof](../03-research/phase-1608-loss-frontier/FINAL-MEMO.md) |
+| SS1609A | Transfer | PROVED | DERIVED | [Proof](../03-research/phase-1609-shared-standard/FINAL-MEMO.md) |
+| SS1609B | Asymptotics | PROVED | DERIVED | [Proof](../03-research/phase-1609-shared-standard/FINAL-MEMO.md) |
+| SS1609C | Finite | PROVED | DERIVED | [Proof](../03-research/phase-1609-shared-standard/FINAL-MEMO.md) |
+| SS1609D | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1609-shared-standard/FINAL-MEMO.md) |
+| JS1610A | Signal | PROVED | DERIVED | [Proof](../03-research/phase-1610-joint-score/FINAL-MEMO.md) |
+| JS1610B | Weights | PROVED | DERIVED | [Proof](../03-research/phase-1610-joint-score/FINAL-MEMO.md) |
+| JS1610C | Allocation | PROVED | DERIVED | [Proof](../03-research/phase-1610-joint-score/FINAL-MEMO.md) |
+| JS1610D | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1610-joint-score/FINAL-MEMO.md) |
+| CS1611A | Standard | PROVED | DERIVED | [Proof](../03-research/phase-1611-coherent-standard/FINAL-MEMO.md) |
+| CS1611B | Faults | PROVED | DERIVED | [Proof](../03-research/phase-1611-coherent-standard/FINAL-MEMO.md) |
+| CS1611C | Oracle | PROVED | DERIVED | [Proof](../03-research/phase-1611-coherent-standard/FINAL-MEMO.md) |
+| CS1611D | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1611-coherent-standard/FINAL-MEMO.md) |
+| CS1612A | Cascade | PROVED | DERIVED | [Proof](../03-research/phase-1612-causal-standard/FINAL-MEMO.md) |
+| CS1612B | Controls | PROVED | DERIVED | [Proof](../03-research/phase-1612-causal-standard/FINAL-MEMO.md) |
+| CS1612C | Sea | PROVED | DERIVED | [Proof](../03-research/phase-1612-causal-standard/FINAL-MEMO.md) |
+| CS1612D | Link | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1612-causal-standard/FINAL-MEMO.md) |
+| CS1612E | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1612-causal-standard/FINAL-MEMO.md) |
+| RP1613A | Orbit | PROVED | DERIVED | [Proof](../03-research/phase-1613-relative-pairs/FINAL-MEMO.md) |
+| RP1613B | Directions | PROVED | DERIVED | [Proof](../03-research/phase-1613-relative-pairs/FINAL-MEMO.md) |
+| RP1613C | Score | PROVED | DERIVED | [Proof](../03-research/phase-1613-relative-pairs/FINAL-MEMO.md) |
+| RP1613D | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1613-relative-pairs/FINAL-MEMO.md) |
+| DR1614A | Relations | PROVED | DERIVED | [Proof](../03-research/phase-1614-drift-relations/FINAL-MEMO.md) |
+| DR1614B | Transfer | PROVED | DERIVED | [Proof](../03-research/phase-1614-drift-relations/FINAL-MEMO.md) |
+| DR1614C | Jitter | PROVED | DERIVED | [Proof](../03-research/phase-1614-drift-relations/FINAL-MEMO.md) |
+| DR1614D | Budget | NUMERICAL | DERIVED | [Proof](../03-research/phase-1614-drift-relations/FINAL-MEMO.md) |
+| AS1615A | Converse | PROVED | DERIVED | [Proof](../03-research/phase-1615-affine-span/FINAL-MEMO.md) |
+| AS1615B | Pooling | PROVED | DERIVED | [Proof](../03-research/phase-1615-affine-span/FINAL-MEMO.md) |
+| AS1615C | Constants | PROVED | DERIVED | [Proof](../03-research/phase-1615-affine-span/FINAL-MEMO.md) |
+| AS1615D | Span | PROVED | DERIVED | [Proof](../03-research/phase-1615-affine-span/FINAL-MEMO.md) |
+| AS1615E | Budget | NUMERICAL | DERIVED | [Proof](../03-research/phase-1615-affine-span/FINAL-MEMO.md) |
+| HR1616A | Windows | PROVED | DERIVED | [Proof](../03-research/phase-1616-hidden-resets/FINAL-MEMO.md) |
+| HR1616B | Adaptation | PROVED | DERIVED | [Proof](../03-research/phase-1616-hidden-resets/FINAL-MEMO.md) |
+| HR1616C | Ambiguity | NO-GO | DERIVED | [Proof](../03-research/phase-1616-hidden-resets/FINAL-MEMO.md) |
+| HR1616D | Finite | NUMERICAL | DERIVED | [Proof](../03-research/phase-1616-hidden-resets/FINAL-MEMO.md) |
+| LP1617A | Overlap | PROVED | DERIVED | [Proof](../03-research/phase-1617-lag-products/FINAL-MEMO.md) |
+| LP1617B | Adaptation | PROVED | DERIVED | [Proof](../03-research/phase-1617-lag-products/FINAL-MEMO.md) |
+| LP1617C | Sensitivity | PROVED | DERIVED | [Proof](../03-research/phase-1617-lag-products/FINAL-MEMO.md) |
+| LP1617D | Enumeration | NUMERICAL | DERIVED | [Proof](../03-research/phase-1617-lag-products/FINAL-MEMO.md) |
+| SM1618A | Prior | PROVED | DERIVED | [Proof](../03-research/phase-1618-smooth-mixture/FINAL-MEMO.md) |
+| SM1618B | Series | PROVED | DERIVED | [Proof](../03-research/phase-1618-smooth-mixture/FINAL-MEMO.md) |
+| SM1618C | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1618-smooth-mixture/FINAL-MEMO.md) |
+| SM1618D | Enumeration | NUMERICAL | DERIVED | [Proof](../03-research/phase-1618-smooth-mixture/FINAL-MEMO.md) |
+| DD1619A | Scales | PROVED | DERIVED | [Proof](../03-research/phase-1619-dyadic-drift/FINAL-MEMO.md) |
+| DD1619B | Encoding | PROVED | DERIVED | [Proof](../03-research/phase-1619-dyadic-drift/FINAL-MEMO.md) |
+| DD1619C | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1619-dyadic-drift/FINAL-MEMO.md) |
+| DD1619D | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1619-dyadic-drift/FINAL-MEMO.md) |
+| TP1620A | Calibration | PROVED | DERIVED | [Proof](../03-research/phase-1620-thermal-pooling/FINAL-MEMO.md) |
+| TP1620B | Ratio | PROVED | DERIVED | [Proof](../03-research/phase-1620-thermal-pooling/FINAL-MEMO.md) |
+| TP1620C | Adaptation | PROVED | DERIVED | [Proof](../03-research/phase-1620-thermal-pooling/FINAL-MEMO.md) |
+| TP1620D | Columns | NUMERICAL | DERIVED | [Proof](../03-research/phase-1620-thermal-pooling/FINAL-MEMO.md) |
+| NP1621A | Charges | PROVED | DERIVED | [Proof](../03-research/phase-1621-neutral-pilots/FINAL-MEMO.md) |
+| NP1621B | Pilot | PROVED | DERIVED | [Proof](../03-research/phase-1621-neutral-pilots/FINAL-MEMO.md) |
+| NP1621C | Collision | NO-GO | DERIVED | [Proof](../03-research/phase-1621-neutral-pilots/FINAL-MEMO.md) |
+| NP1621D | Columns | NUMERICAL | DERIVED | [Proof](../03-research/phase-1621-neutral-pilots/FINAL-MEMO.md) |
+| LV1622A | Mismatch | PROVED | DERIVED | [Proof](../03-research/phase-1622-loss-variation/FINAL-MEMO.md) |
+| LV1622B | Caps | PROVED | DERIVED | [Proof](../03-research/phase-1622-loss-variation/FINAL-MEMO.md) |
+| LV1622C | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1622-loss-variation/FINAL-MEMO.md) |
+| LV1622D | Floor | PROVED | DERIVED | [Proof](../03-research/phase-1622-loss-variation/FINAL-MEMO.md) |
+| LV1622E | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1622-loss-variation/FINAL-MEMO.md) |
+| SC1623A | Marginals | PROVED | DERIVED | [Proof](../03-research/phase-1623-survival-calibration/FINAL-MEMO.md) |
+| SC1623B | Responses | PROVED | DERIVED | [Proof](../03-research/phase-1623-survival-calibration/FINAL-MEMO.md) |
+| SC1623C | Bounds | PROVED | DERIVED | [Proof](../03-research/phase-1623-survival-calibration/FINAL-MEMO.md) |
+| SC1623D | Boxes | NUMERICAL | DERIVED | [Proof](../03-research/phase-1623-survival-calibration/FINAL-MEMO.md) |
+| PC1624A | Ceiling | PROVED | DERIVED | [Proof](../03-research/phase-1624-passive-coincidences/FINAL-MEMO.md) |
+| PC1624B | Walsh | PROVED | DERIVED | [Proof](../03-research/phase-1624-passive-coincidences/FINAL-MEMO.md) |
+| PC1624C | Unequal | PROVED | DERIVED | [Proof](../03-research/phase-1624-passive-coincidences/FINAL-MEMO.md) |
+| PC1624D | Boxes | NUMERICAL | DERIVED | [Proof](../03-research/phase-1624-passive-coincidences/FINAL-MEMO.md) |
+| IF1625A | Moment | PROVED | DERIVED | [Proof](../03-research/phase-1625-invariant-frame/FINAL-MEMO.md) |
+| IF1625B | Passive | PROVED | DERIVED | [Proof](../03-research/phase-1625-invariant-frame/FINAL-MEMO.md) |
+| IF1625C | Joint | PROVED | DERIVED | [Proof](../03-research/phase-1625-invariant-frame/FINAL-MEMO.md) |
+| IF1625D | Bounds | NUMERICAL | DERIVED | [Proof](../03-research/phase-1625-invariant-frame/FINAL-MEMO.md) |
+| TR1626A | Passive | PROVED | DERIVED | [Proof](../03-research/phase-1626-train-risk/FINAL-MEMO.md) |
+| TR1626B | Joint | PROVED | DERIVED | [Proof](../03-research/phase-1626-train-risk/FINAL-MEMO.md) |
+| TR1626C | Overlaps | PROVED | DERIVED | [Proof](../03-research/phase-1626-train-risk/FINAL-MEMO.md) |
+| TR1626D | Bounds | NUMERICAL | DERIVED | [Proof](../03-research/phase-1626-train-risk/FINAL-MEMO.md) |
+| TR1626E | Controls | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1626-train-risk/FINAL-MEMO.md) |
+| SQ1627A | Storage | PROVED | DERIVED | [Proof](../03-research/phase-1627-stored-quartets/FINAL-MEMO.md) |
+| SQ1627B | Prior | PROVED | DERIVED | [Proof](../03-research/phase-1627-stored-quartets/FINAL-MEMO.md) |
+| SQ1627C | Bias | PROVED | DERIVED | [Proof](../03-research/phase-1627-stored-quartets/FINAL-MEMO.md) |
+| SQ1627D | Bounds | NUMERICAL | DERIVED | [Proof](../03-research/phase-1627-stored-quartets/FINAL-MEMO.md) |
+| PS1628A | Witness | PROVED | DERIVED | [Proof](../03-research/phase-1628-passive-storage/FINAL-MEMO.md) |
+| PS1628B | Adaptive | NO-GO | DERIVED | [Proof](../03-research/phase-1628-passive-storage/FINAL-MEMO.md) |
+| PS1628C | Distance | PROVED | DERIVED | [Proof](../03-research/phase-1628-passive-storage/FINAL-MEMO.md) |
+| PS1628D | Cycle | PROVED | DERIVED | [Proof](../03-research/phase-1628-passive-storage/FINAL-MEMO.md) |
+| PS1628E | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1628-passive-storage/FINAL-MEMO.md) |
+| SI1629A | Identity | PROVED | DERIVED | [Proof](../03-research/phase-1629-storage-information/FINAL-MEMO.md) |
+| SI1629B | Counting | PROVED | DERIVED | [Proof](../03-research/phase-1629-storage-information/FINAL-MEMO.md) |
+| SI1629C | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1629-storage-information/FINAL-MEMO.md) |
+| SI1629D | Prior | PROVED | DERIVED | [Proof](../03-research/phase-1629-storage-information/FINAL-MEMO.md) |
+| SI1629E | Controls | NUMERICAL | DERIVED | [Proof](../03-research/phase-1629-storage-information/FINAL-MEMO.md) |
+| AS1630A | Errors | PROVED | DERIVED | [Proof](../03-research/phase-1630-adaptive-storage/FINAL-MEMO.md) |
+| AS1630B | Exposure | PROVED | DERIVED | [Proof](../03-research/phase-1630-adaptive-storage/FINAL-MEMO.md) |
+| AS1630C | Depth | PROVED | DERIVED | [Proof](../03-research/phase-1630-adaptive-storage/FINAL-MEMO.md) |
+| AS1630D | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1630-adaptive-storage/FINAL-MEMO.md) |
+| AS1630E | Controls | NUMERICAL | DERIVED | [Proof](../03-research/phase-1630-adaptive-storage/FINAL-MEMO.md) |
+| RS1631A | Residual | PROVED | DERIVED | [Proof](../03-research/phase-1631-recycled-storage/FINAL-MEMO.md) |
+| RS1631B | Derivative | PROVED | DERIVED | [Proof](../03-research/phase-1631-recycled-storage/FINAL-MEMO.md) |
+| RS1631C | Uniformity | PROVED | DERIVED | [Proof](../03-research/phase-1631-recycled-storage/FINAL-MEMO.md) |
+| RS1631D | Thermal | PROVED | DERIVED | [Proof](../03-research/phase-1631-recycled-storage/FINAL-MEMO.md) |
+| RS1631E | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1631-recycled-storage/FINAL-MEMO.md) |
+| SF1632A | Interface | PROVED | DERIVED | [Proof](../03-research/phase-1632-shared-flags/FINAL-MEMO.md) |
+| SF1632B | Information | PROVED | DERIVED | [Proof](../03-research/phase-1632-shared-flags/FINAL-MEMO.md) |
+| SF1632C | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1632-shared-flags/FINAL-MEMO.md) |
+| SF1632D | Thermal | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1632-shared-flags/FINAL-MEMO.md) |
+| SF1632E | Stress | NUMERICAL | DERIVED | [Proof](../03-research/phase-1632-shared-flags/FINAL-MEMO.md) |
+| TN1633A | Compression | PROVED | DERIVED | [Proof](../03-research/phase-1633-thermal-nulling/FINAL-MEMO.md) |
+| TN1633B | Translations | PROVED | DERIVED | [Proof](../03-research/phase-1633-thermal-nulling/FINAL-MEMO.md) |
+| TN1633C | Control | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1633-thermal-nulling/FINAL-MEMO.md) |
+| TN1633D | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1633-thermal-nulling/FINAL-MEMO.md) |
+| TN1633E | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1633-thermal-nulling/FINAL-MEMO.md) |
+| CM1634A | Completion | PROVED | DERIVED | [Proof](../03-research/phase-1634-compensation-memory/FINAL-MEMO.md) |
+| CM1634B | Rank | PROVED | DERIVED | [Proof](../03-research/phase-1634-compensation-memory/FINAL-MEMO.md) |
+| CM1634C | Memory | PROVED | DERIVED | [Proof](../03-research/phase-1634-compensation-memory/FINAL-MEMO.md) |
+| CM1634D | Price | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1634-compensation-memory/FINAL-MEMO.md) |
+| CM1634E | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1634-compensation-memory/FINAL-MEMO.md) |
+| AM1635A | Emission | PROVED | DERIVED | [Proof](../03-research/phase-1635-approximate-memory/FINAL-MEMO.md) |
+| AM1635B | Witness | PROVED | DERIVED | [Proof](../03-research/phase-1635-approximate-memory/FINAL-MEMO.md) |
+| AM1635C | Entry | PROVED | DERIVED | [Proof](../03-research/phase-1635-approximate-memory/FINAL-MEMO.md) |
+| AM1635D | Accuracy | NUMERICAL | DERIVED | [Proof](../03-research/phase-1635-approximate-memory/FINAL-MEMO.md) |
+| AM1635E | Controls | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1635-approximate-memory/FINAL-MEMO.md) |
+| RS1636A | Centering | PROVED | DERIVED | [Proof](../03-research/phase-1636-raw-stream/FINAL-MEMO.md) |
+| RS1636B | Counting | PROVED | DERIVED | [Proof](../03-research/phase-1636-raw-stream/FINAL-MEMO.md) |
+| RS1636C | Transfer | PROVED | DERIVED | [Proof](../03-research/phase-1636-raw-stream/FINAL-MEMO.md) |
+| RS1636D | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1636-raw-stream/FINAL-MEMO.md) |
+| LM1637A | Ball | PROVED | DERIVED | [Proof](../03-research/phase-1637-local-minimax/FINAL-MEMO.md) |
+| LM1637B | Bias | PROVED | DERIVED | [Proof](../03-research/phase-1637-local-minimax/FINAL-MEMO.md) |
+| LM1637C | Scale | NUMERICAL | DERIVED | [Proof](../03-research/phase-1637-local-minimax/FINAL-MEMO.md) |
+| GR1638A | Stream | PROVED | DERIVED | [Proof](../03-research/phase-1638-global-risk/FINAL-MEMO.md) |
+| GR1638B | Global | PROVED | DERIVED | [Proof](../03-research/phase-1638-global-risk/FINAL-MEMO.md) |
+| GR1638C | Budget | NUMERICAL | DERIVED | [Proof](../03-research/phase-1638-global-risk/FINAL-MEMO.md) |
+| CE1639A | Cycles | PROVED | DERIVED | [Proof](../03-research/phase-1639-cycle-effects/FINAL-MEMO.md) |
+| CE1639B | Converse | NO-GO | DERIVED | [Proof](../03-research/phase-1639-cycle-effects/FINAL-MEMO.md) |
+| CE1639C | Budget | NUMERICAL | DERIVED | [Proof](../03-research/phase-1639-cycle-effects/FINAL-MEMO.md) |
+| NO1640A | Network | PROVED | DERIVED | [Proof](../03-research/phase-1640-network-overlap/FINAL-MEMO.md) |
+| NO1640B | Floor | NO-GO | DERIVED | [Proof](../03-research/phase-1640-network-overlap/FINAL-MEMO.md) |
+| NO1640C | Budget | NUMERICAL | DERIVED | [Proof](../03-research/phase-1640-network-overlap/FINAL-MEMO.md) |
+| SM1641A | Metric | PROVED | DERIVED | [Proof](../03-research/phase-1641-state-metric/FINAL-MEMO.md) |
+| SM1641B | Transfer | PROVED | DERIVED | [Proof](../03-research/phase-1641-state-metric/FINAL-MEMO.md) |
+| SM1641C | Prior | NO-GO | DERIVED | [Proof](../03-research/phase-1641-state-metric/FINAL-MEMO.md) |
+| SM1641D | Budget | NUMERICAL | DERIVED | [Proof](../03-research/phase-1641-state-metric/FINAL-MEMO.md) |
+| MR1642A | Support | PROVED | DERIVED | [Proof](../03-research/phase-1642-matched-risk/FINAL-MEMO.md) |
+| MR1642B | Prior | PROVED | DERIVED | [Proof](../03-research/phase-1642-matched-risk/FINAL-MEMO.md) |
+| MR1642C | Transfer | PROVED | DERIVED | [Proof](../03-research/phase-1642-matched-risk/FINAL-MEMO.md) |
+| MR1642D | Budget | NUMERICAL | DERIVED | [Proof](../03-research/phase-1642-matched-risk/FINAL-MEMO.md) |
+| BD1643A | Survival | PROVED | DERIVED | [Proof](../03-research/phase-1643-blind-drift/FINAL-MEMO.md) |
+| BD1643B | Drift | PROVED | DERIVED | [Proof](../03-research/phase-1643-blind-drift/FINAL-MEMO.md) |
+| BD1643C | Balanced | PROVED | DERIVED | [Proof](../03-research/phase-1643-blind-drift/FINAL-MEMO.md) |
+| BD1643D | Budget | NUMERICAL | DERIVED | [Proof](../03-research/phase-1643-blind-drift/FINAL-MEMO.md) |
+| QR1644A | Circuit | PROVED | DERIVED | [Proof](../03-research/phase-1644-quartet-readout/FINAL-MEMO.md) |
+| QR1644B | Faults | PROVED | DERIVED | [Proof](../03-research/phase-1644-quartet-readout/FINAL-MEMO.md) |
+| QR1644C | Transfer | PROVED | DERIVED | [Proof](../03-research/phase-1644-quartet-readout/FINAL-MEMO.md) |
+| QR1644D | Budget | NUMERICAL | DERIVED | [Proof](../03-research/phase-1644-quartet-readout/FINAL-MEMO.md) |
+| QR1644E | Timing | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1644-quartet-readout/FINAL-MEMO.md) |
+| QR1644F | Parallel | PROVED | DERIVED | [Proof](../03-research/phase-1644-quartet-readout/FINAL-MEMO.md) |
+| OL1645A | Frame | PROVED | DERIVED | [Proof](../03-research/phase-1645-open-loop/FINAL-MEMO.md) |
+| OL1645B | Clock | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1645-open-loop/FINAL-MEMO.md) |
+| OL1645C | Jumps | PROVED | DERIVED | [Proof](../03-research/phase-1645-open-loop/FINAL-MEMO.md) |
+| OL1645D | Lifetime | NUMERICAL | DERIVED | [Proof](../03-research/phase-1645-open-loop/FINAL-MEMO.md) |
+| SE1646A | Storage | PROVED | DERIVED | [Proof](../03-research/phase-1646-storage-envelope/FINAL-MEMO.md) |
+| SE1646B | Ceiling | PROVED | DERIVED | [Proof](../03-research/phase-1646-storage-envelope/FINAL-MEMO.md) |
+| SE1646C | Transfer | PROVED | DERIVED | [Proof](../03-research/phase-1646-storage-envelope/FINAL-MEMO.md) |
+| SE1646D | Lifetime | NUMERICAL | DERIVED | [Proof](../03-research/phase-1646-storage-envelope/FINAL-MEMO.md) |
+| PS1647A | Characters | PROVED | DERIVED | [Proof](../03-research/phase-1647-persistent-source/FINAL-MEMO.md) |
+| PS1647B | Covariance | PROVED | DERIVED | [Proof](../03-research/phase-1647-persistent-source/FINAL-MEMO.md) |
+| PS1647C | Resets | NO-GO | DERIVED | [Proof](../03-research/phase-1647-persistent-source/FINAL-MEMO.md) |
+| PS1647D | Budget | NUMERICAL | DERIVED | [Proof](../03-research/phase-1647-persistent-source/FINAL-MEMO.md) |
+| PD1648A | Controls | PROVED | DERIVED | [Proof](../03-research/phase-1648-persistent-drift/FINAL-MEMO.md) |
+| PD1648B | Overlap | PROVED | DERIVED | [Proof](../03-research/phase-1648-persistent-drift/FINAL-MEMO.md) |
+| PD1648C | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1648-persistent-drift/FINAL-MEMO.md) |
+| PD1648D | Budget | NUMERICAL | DERIVED | [Proof](../03-research/phase-1648-persistent-drift/FINAL-MEMO.md) |
+| SC1649A | Radius | PROVED | DERIVED | [Proof](../03-research/phase-1649-spectator-ceiling/FINAL-MEMO.md) |
+| SC1649B | Simulation | PROVED | DERIVED | [Proof](../03-research/phase-1649-spectator-ceiling/FINAL-MEMO.md) |
+| SC1649C | Carrier | PROVED | DERIVED | [Proof](../03-research/phase-1649-spectator-ceiling/FINAL-MEMO.md) |
+| SC1649D | Budget | NUMERICAL | DERIVED | [Proof](../03-research/phase-1649-spectator-ceiling/FINAL-MEMO.md) |
+| SC1649E | Leakage | NO-GO | DERIVED | [Proof](../03-research/phase-1649-spectator-ceiling/FINAL-MEMO.md) |
+| SC1649F | Temperature | PROVED | DERIVED | [Proof](../03-research/phase-1649-spectator-ceiling/FINAL-MEMO.md) |
+| EP1650A | Edge | PROVED | DERIVED | [Proof](../03-research/phase-1650-edge-pair/FINAL-MEMO.md) |
+| EP1650B | Counts | RETRACTED | KILLED | [Proof](../03-research/phase-1650-edge-pair/FINAL-MEMO.md) |
+| EP1650C | Plane | PROVED | DERIVED | [Proof](../03-research/phase-1650-edge-pair/FINAL-MEMO.md) |
+| EP1650D | Budget | RETRACTED | KILLED | [Proof](../03-research/phase-1650-edge-pair/FINAL-MEMO.md) |
+| EP1650E | Interface | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1650-edge-pair/FINAL-MEMO.md) |
+| EC1650B | Corrected Counts | PROVED | DERIVED | [Proof](../03-research/phase-1650-edge-pair/FINAL-MEMO.md) |
+| EC1650D | Corrected Budget | NUMERICAL | DERIVED | [Proof](../03-research/phase-1650-edge-pair/FINAL-MEMO.md) |
+| PI1651A | Variance | PROVED | DERIVED | [Proof](../03-research/phase-1651-programmable-interface/FINAL-MEMO.md) |
+| PI1651B | Routing | PROVED | DERIVED | [Proof](../03-research/phase-1651-programmable-interface/FINAL-MEMO.md) |
+| PI1651C | Vacuum | PROVED | DERIVED | [Proof](../03-research/phase-1651-programmable-interface/FINAL-MEMO.md) |
+| PI1651D | Mixing | NO-GO | DERIVED | [Proof](../03-research/phase-1651-programmable-interface/FINAL-MEMO.md) |
+| PI1651E | Budget | NUMERICAL | DERIVED | [Proof](../03-research/phase-1651-programmable-interface/FINAL-MEMO.md) |
+| CP1652A | Channel | PROVED | DERIVED | [Proof](../03-research/phase-1652-coherent-partner/FINAL-MEMO.md) |
+| CP1652B | Meter | PROVED | DERIVED | [Proof](../03-research/phase-1652-coherent-partner/FINAL-MEMO.md) |
+| CP1652C | Programs | PROVED | DERIVED | [Proof](../03-research/phase-1652-coherent-partner/FINAL-MEMO.md) |
+| CP1652D | Budget | NUMERICAL | DERIVED | [Proof](../03-research/phase-1652-coherent-partner/FINAL-MEMO.md) |
+| CP1653A | Program | PROVED | DERIVED | [Proof](../03-research/phase-1653-correlated-program/FINAL-MEMO.md) |
+| CP1653B | Meter | PROVED | DERIVED | [Proof](../03-research/phase-1653-correlated-program/FINAL-MEMO.md) |
+| CP1653C | Radius | PROVED | DERIVED | [Proof](../03-research/phase-1653-correlated-program/FINAL-MEMO.md) |
+| CP1653D | Risk | NUMERICAL | DERIVED | [Proof](../03-research/phase-1653-correlated-program/FINAL-MEMO.md) |
+| PP1654A | Angles | PROVED | DERIVED | [Proof](../03-research/phase-1654-passive-pairs/FINAL-MEMO.md) |
+| PP1654B | Axes | PROVED | DERIVED | [Proof](../03-research/phase-1654-passive-pairs/FINAL-MEMO.md) |
+| PP1654C | Grid | PROVED | DERIVED | [Proof](../03-research/phase-1654-passive-pairs/FINAL-MEMO.md) |
+| PP1654D | Meter | PROVED | DERIVED | [Proof](../03-research/phase-1654-passive-pairs/FINAL-MEMO.md) |
+| PP1654E | Budget | NUMERICAL | DERIVED | [Proof](../03-research/phase-1654-passive-pairs/FINAL-MEMO.md) |
+| BL1655A | Gauge | PROVED | DERIVED | [Proof](../03-research/phase-1655-bank-law/FINAL-MEMO.md) |
+| BL1655B | Banks | PROVED | DERIVED | [Proof](../03-research/phase-1655-bank-law/FINAL-MEMO.md) |
+| BL1655C | Sharpness | PROVED | DERIVED | [Proof](../03-research/phase-1655-bank-law/FINAL-MEMO.md) |
+| BL1655D | Aperture | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1655-bank-law/FINAL-MEMO.md) |
+| BL1655E | Budget | NUMERICAL | DERIVED | [Proof](../03-research/phase-1655-bank-law/FINAL-MEMO.md) |
+| DR1656A | Filter | PROVED | DERIVED | [Proof](../03-research/phase-1656-disk-risk/FINAL-MEMO.md) |
+| DR1656B | Meter | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1656-disk-risk/FINAL-MEMO.md) |
+| DR1656C | Risk | NUMERICAL | DERIVED | [Proof](../03-research/phase-1656-disk-risk/FINAL-MEMO.md) |
+| BM1657A | Basis | PROVED | DERIVED | [Proof](../03-research/phase-1657-blind-mixer/FINAL-MEMO.md) |
+| BM1657B | Bias | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1657-blind-mixer/FINAL-MEMO.md) |
+| BM1657C | Box | NUMERICAL | DERIVED | [Proof](../03-research/phase-1657-blind-mixer/FINAL-MEMO.md) |
+| SB1658A | Twirl | PROVED | DERIVED | [Proof](../03-research/phase-1658-streaming-bell/FINAL-MEMO.md) |
+| SB1658B | Carry | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1658-streaming-bell/FINAL-MEMO.md) |
+| SB1658C | Budget | NUMERICAL | DERIVED | [Proof](../03-research/phase-1658-streaming-bell/FINAL-MEMO.md) |
+| NC1659A | Spectrum | PROVED | DERIVED | [Proof](../03-research/phase-1659-noisy-carry/FINAL-MEMO.md) |
+| NC1659B | Walk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1659-noisy-carry/FINAL-MEMO.md) |
+| NC1659C | Budget | NUMERICAL | DERIVED | [Proof](../03-research/phase-1659-noisy-carry/FINAL-MEMO.md) |
+| SC1660A | Sector | PROVED | DERIVED | [Proof](../03-research/phase-1660-separable-ceiling/FINAL-MEMO.md) |
+| SC1660B | Separable | PROVED | DERIVED | [Proof](../03-research/phase-1660-separable-ceiling/FINAL-MEMO.md) |
+| SC1660C | Budget | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1660-separable-ceiling/FINAL-MEMO.md) |
+| PQ1661A | Triplet | PROVED | DERIVED | [Proof](../03-research/phase-1661-one-qubit/FINAL-MEMO.md) |
+| PQ1661B | Flag | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1661-one-qubit/FINAL-MEMO.md) |
+| PQ1661C | Run | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1661-one-qubit/FINAL-MEMO.md) |
+| PD1662A | Dual | PROVED | DERIVED | [Proof](../03-research/phase-1662-pair-dual/FINAL-MEMO.md) |
+| PD1662B | Transport | PROVED | DERIVED | [Proof](../03-research/phase-1662-pair-dual/FINAL-MEMO.md) |
+| PD1662C | Risk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1662-pair-dual/FINAL-MEMO.md) |
+| RM1663A | Binary | PROVED | DERIVED | [Proof](../03-research/phase-1663-ramsey-memory/FINAL-MEMO.md) |
+| RM1663B | Three | PROVED | DERIVED | [Proof](../03-research/phase-1663-ramsey-memory/FINAL-MEMO.md) |
+| RM1663C | Risk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1663-ramsey-memory/FINAL-MEMO.md) |
+| JR1664A | Projection | PROVED | DERIVED | [Proof](../03-research/phase-1664-joint-ramsey/FINAL-MEMO.md) |
+| JR1664B | Depth | PROVED | DERIVED | [Proof](../03-research/phase-1664-joint-ramsey/FINAL-MEMO.md) |
+| JR1664C | Triples | PROVED | DERIVED | [Proof](../03-research/phase-1664-joint-ramsey/FINAL-MEMO.md) |
+| CM1665A | Geometry | PROVED | DERIVED | [Proof](../03-research/phase-1665-controlled-memory/FINAL-MEMO.md) |
+| CM1665B | Feedback | PROVED | DERIVED | [Proof](../03-research/phase-1665-controlled-memory/FINAL-MEMO.md) |
+| CM1665C | Sharpness | PROVED | DERIVED | [Proof](../03-research/phase-1665-controlled-memory/FINAL-MEMO.md) |
+| AC1666A | Budget | PROVED | DERIVED | [Proof](../03-research/phase-1666-strong-control/FINAL-MEMO.md) |
+| AC1666B | Split | PROVED | DERIVED | [Proof](../03-research/phase-1666-strong-control/FINAL-MEMO.md) |
+| AC1666C | Scale | PROVED | DERIVED | [Proof](../03-research/phase-1666-strong-control/FINAL-MEMO.md) |
+| PM1667A | Monitor | PROVED | DERIVED | [Proof](../03-research/phase-1667-partial-meter/FINAL-MEMO.md) |
+| PM1667B | Bridge | PROVED | DERIVED | [Proof](../03-research/phase-1667-partial-meter/FINAL-MEMO.md) |
+| PM1667C | Scale | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1667-partial-meter/FINAL-MEMO.md) |
+| MO1668A | Quadrature | PROVED | DERIVED | [Proof](../03-research/phase-1668-midpoint-optimum/FINAL-MEMO.md) |
+| MO1668B | Residual | PROVED | DERIVED | [Proof](../03-research/phase-1668-midpoint-optimum/FINAL-MEMO.md) |
+| MO1668C | Budget | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1668-midpoint-optimum/FINAL-MEMO.md) |
+| UR1669A | Projection | PROVED | DERIVED | [Proof](../03-research/phase-1669-uncapped-reset/FINAL-MEMO.md) |
+| UR1669B | Remainder | PROVED | DERIVED | [Proof](../03-research/phase-1669-uncapped-reset/FINAL-MEMO.md) |
+| UR1669C | Budget | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1669-uncapped-reset/FINAL-MEMO.md) |
+| RR1670A | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1670-risk-reversal/FINAL-MEMO.md) |
+| RR1670B | Alias | PROVED | DERIVED | [Proof](../03-research/phase-1670-risk-reversal/FINAL-MEMO.md) |
+| RR1670C | Reversal | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1670-risk-reversal/FINAL-MEMO.md) |
+| TS1671A | Dimension | PROVED | DERIVED | [Proof](../03-research/phase-1671-two-scales/FINAL-MEMO.md) |
+| TS1671B | Two scales | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1671-two-scales/FINAL-MEMO.md) |
+| TS1671C | Reset | RETRACTED | KILLED | [Proof](../03-research/phase-1671-two-scales/FINAL-MEMO.md) |
+| CR1672A | Floor | PROVED | DERIVED | [Proof](../03-research/phase-1672-calibrated-register/FINAL-MEMO.md) |
+| CR1672B | Meter | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1672-calibrated-register/FINAL-MEMO.md) |
+| CR1672C | Rate | PROVED | DERIVED | [Proof](../03-research/phase-1672-calibrated-register/FINAL-MEMO.md) |
+| QR1673A | Dyadic | PROVED | DERIVED | [Proof](../03-research/phase-1673-recycled-rate/FINAL-MEMO.md) |
+| QR1673B | Floor | PROVED | DERIVED | [Proof](../03-research/phase-1673-recycled-rate/FINAL-MEMO.md) |
+| QR1673C | Budget | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1673-recycled-rate/FINAL-MEMO.md) |
+| CL1674A | Contraction | PROVED | DERIVED | [Proof](../03-research/phase-1674-coherence-law/FINAL-MEMO.md) |
+| CL1674B | Zoom | PROVED | DERIVED | [Proof](../03-research/phase-1674-coherence-law/FINAL-MEMO.md) |
+| CL1674C | Budget | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1674-coherence-law/FINAL-MEMO.md) |
+| UL1675A | Plane | PROVED | DERIVED | [Proof](../03-research/phase-1675-unital-lifetime/FINAL-MEMO.md) |
+| UL1675B | Rate | PROVED | DERIVED | [Proof](../03-research/phase-1675-unital-lifetime/FINAL-MEMO.md) |
+| UL1675C | Static | NO-GO | DERIVED | [Proof](../03-research/phase-1675-unital-lifetime/FINAL-MEMO.md) |
+| MM1676A | Bridge | PROVED | DERIVED | [Proof](../03-research/phase-1676-markov-memory/FINAL-MEMO.md) |
+| MM1676B | Pairs | PROVED | DERIVED | [Proof](../03-research/phase-1676-markov-memory/FINAL-MEMO.md) |
+| MM1676C | Mixing | NO-GO | DERIVED | [Proof](../03-research/phase-1676-markov-memory/FINAL-MEMO.md) |
+| CE1677A | Return | PROVED | DERIVED | [Proof](../03-research/phase-1677-coherent-echo/FINAL-MEMO.md) |
+| CE1677B | Cost | PROVED | DERIVED | [Proof](../03-research/phase-1677-coherent-echo/FINAL-MEMO.md) |
+| CE1677C | Monitor | NO-GO | DERIVED | [Proof](../03-research/phase-1677-coherent-echo/FINAL-MEMO.md) |
+| PM1678A | Boundary | PROVED | DERIVED | [Proof](../03-research/phase-1678-partial-monitor/FINAL-MEMO.md) |
+| PM1678B | Echo | PROVED | DERIVED | [Proof](../03-research/phase-1678-partial-monitor/FINAL-MEMO.md) |
+| PM1678C | Threshold | PROVED | DERIVED | [Proof](../03-research/phase-1678-partial-monitor/FINAL-MEMO.md) |
+| AB1679A | Cut | PROVED | DERIVED | [Proof](../03-research/phase-1679-adaptive-bath/FINAL-MEMO.md) |
+| AB1679B | Disk | PROVED | DERIVED | [Proof](../03-research/phase-1679-adaptive-bath/FINAL-MEMO.md) |
+| AB1679C | Adaptive | PROVED | DERIVED | [Proof](../03-research/phase-1679-adaptive-bath/FINAL-MEMO.md) |
+| VC1680A | Contraction | PROVED | DERIVED | [Proof](../03-research/phase-1680-virtual-cuts/FINAL-MEMO.md) |
+| VC1680B | Tangent | NO-GO | DERIVED | [Proof](../03-research/phase-1680-virtual-cuts/FINAL-MEMO.md) |
+| VC1680C | Parity | PROVED | DERIVED | [Proof](../03-research/phase-1680-virtual-cuts/FINAL-MEMO.md) |
+| TC1681A | Area | PROVED | DERIVED | [Proof](../03-research/phase-1681-tangent-contraction/FINAL-MEMO.md) |
+| TC1681B | Rare | NO-GO | DERIVED | [Proof](../03-research/phase-1681-tangent-contraction/FINAL-MEMO.md) |
+| TC1681C | Lift | PROVED | DERIVED | [Proof](../03-research/phase-1681-tangent-contraction/FINAL-MEMO.md) |
+| TC1681D | Cost | PROVED | DERIVED | [Proof](../03-research/phase-1681-tangent-contraction/FINAL-MEMO.md) |
+| SM1682A | Sectors | PROVED | DERIVED | [Proof](../03-research/phase-1682-spectral-monitor/FINAL-MEMO.md) |
+| SM1682B | Echo | PROVED | DERIVED | [Proof](../03-research/phase-1682-spectral-monitor/FINAL-MEMO.md) |
+| SM1682C | Cost | PROVED | DERIVED | [Proof](../03-research/phase-1682-spectral-monitor/FINAL-MEMO.md) |
+| SM1682D | Bands | NO-GO | DERIVED | [Proof](../03-research/phase-1682-spectral-monitor/FINAL-MEMO.md) |
+| SR1683A | Cycle | PROVED | DERIVED | [Proof](../03-research/phase-1683-sector-refresh/FINAL-MEMO.md) |
+| SR1683B | Average | PROVED | DERIVED | [Proof](../03-research/phase-1683-sector-refresh/FINAL-MEMO.md) |
+| SR1683C | Boundary | PROVED | DERIVED | [Proof](../03-research/phase-1683-sector-refresh/FINAL-MEMO.md) |
+| SR1683D | Timing | NO-GO | DERIVED | [Proof](../03-research/phase-1683-sector-refresh/FINAL-MEMO.md) |
+| GS1684A | Chain | PROVED | DERIVED | [Proof](../03-research/phase-1684-geometric-switching/FINAL-MEMO.md) |
+| GS1684B | Grouping | PROVED | DERIVED | [Proof](../03-research/phase-1684-geometric-switching/FINAL-MEMO.md) |
+| GS1684C | Parity | PROVED | DERIVED | [Proof](../03-research/phase-1684-geometric-switching/FINAL-MEMO.md) |
+| GS1684D | Marginal | NO-GO | DERIVED | [Proof](../03-research/phase-1684-geometric-switching/FINAL-MEMO.md) |
+| GS1685A | Frame | PROVED | DERIVED | [Proof](../03-research/phase-1685-switch-frame/FINAL-MEMO.md) |
+| GS1685B | Echo | PROVED | DERIVED | [Proof](../03-research/phase-1685-switch-frame/FINAL-MEMO.md) |
+| GS1685C | Cost | PROVED | DERIVED | [Proof](../03-research/phase-1685-switch-frame/FINAL-MEMO.md) |
+| GS1685D | Angle | NO-GO | DERIVED | [Proof](../03-research/phase-1685-switch-frame/FINAL-MEMO.md) |
+| RE1686A | Frame | PROVED | DERIVED | [Proof](../03-research/phase-1686-reflection-equivalence/FINAL-MEMO.md) |
+| RE1686B | Cost | PROVED | DERIVED | [Proof](../03-research/phase-1686-reflection-equivalence/FINAL-MEMO.md) |
+| RE1686C | Probes | PROVED | DERIVED | [Proof](../03-research/phase-1686-reflection-equivalence/FINAL-MEMO.md) |
+| RE1686D | Exceptions | PROVED | DERIVED | [Proof](../03-research/phase-1686-reflection-equivalence/FINAL-MEMO.md) |
+| AD1687A | Residence | PROVED | DERIVED | [Proof](../03-research/phase-1687-asymmetric-dwell/FINAL-MEMO.md) |
+| AD1687B | Labels | PROVED | DERIVED | [Proof](../03-research/phase-1687-asymmetric-dwell/FINAL-MEMO.md) |
+| AD1687C | Uniform | PROVED | DERIVED | [Proof](../03-research/phase-1687-asymmetric-dwell/FINAL-MEMO.md) |
+| AD1687D | Visits | PROVED | DERIVED | [Proof](../03-research/phase-1687-asymmetric-dwell/FINAL-MEMO.md) |
+| RR1688A | Penalty | PROVED | DERIVED | [Proof](../03-research/phase-1688-rare-residence/FINAL-MEMO.md) |
+| RR1688B | Runs | PROVED | DERIVED | [Proof](../03-research/phase-1688-rare-residence/FINAL-MEMO.md) |
+| RR1688C | Search | PROVED | DERIVED | [Proof](../03-research/phase-1688-rare-residence/FINAL-MEMO.md) |
+| RR1688D | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1688-rare-residence/FINAL-MEMO.md) |
+| CS1689A | Selection | PROVED | DERIVED | [Proof](../03-research/phase-1689-critical-search/FINAL-MEMO.md) |
+| CS1689B | Screen | PROVED | DERIVED | [Proof](../03-research/phase-1689-critical-search/FINAL-MEMO.md) |
+| CS1689C | Lift | PROVED | DERIVED | [Proof](../03-research/phase-1689-critical-search/FINAL-MEMO.md) |
+| EX1690A | Cell | PROVED | DERIVED | [Proof](../03-research/phase-1690-excursion-bound/FINAL-MEMO.md) |
+| EX1690B | Window | PROVED | DERIVED | [Proof](../03-research/phase-1690-excursion-bound/FINAL-MEMO.md) |
+| EX1690C | Screen | PROVED | DERIVED | [Proof](../03-research/phase-1690-excursion-bound/FINAL-MEMO.md) |
+| ME1691A | Pair | PROVED | DERIVED | [Proof](../03-research/phase-1691-monitored-excursions/FINAL-MEMO.md) |
+| ME1691B | Cut | PROVED | DERIVED | [Proof](../03-research/phase-1691-monitored-excursions/FINAL-MEMO.md) |
+| ME1691C | Excursion | PROVED | DERIVED | [Proof](../03-research/phase-1691-monitored-excursions/FINAL-MEMO.md) |
+| ME1691D | Flags | PROVED | DERIVED | [Proof](../03-research/phase-1691-monitored-excursions/FINAL-MEMO.md) |
+| WE1692A | Echo | PROVED | DERIVED | [Proof](../03-research/phase-1692-weak-switch-echo/FINAL-MEMO.md) |
+| WE1692B | Cost | PROVED | DERIVED | [Proof](../03-research/phase-1692-weak-switch-echo/FINAL-MEMO.md) |
+| WE1692C | Contrast | PROVED | DERIVED | [Proof](../03-research/phase-1692-weak-switch-echo/FINAL-MEMO.md) |
+| MC1693A | Endpoint | PROVED | DERIVED | [Proof](../03-research/phase-1693-monitoring-crossover/FINAL-MEMO.md) |
+| MC1693B | Cost | PROVED | DERIVED | [Proof](../03-research/phase-1693-monitoring-crossover/FINAL-MEMO.md) |
+| MC1693C | Reserve | PROVED | DERIVED | [Proof](../03-research/phase-1693-monitoring-crossover/FINAL-MEMO.md) |
+| MC1693D | Screen | PROVED | DERIVED | [Proof](../03-research/phase-1693-monitoring-crossover/FINAL-MEMO.md) |
+| MC1693E | Precision | PROVED | DERIVED | [Proof](../03-research/phase-1693-monitoring-crossover/FINAL-MEMO.md) |
+| CC1694A | Loss | PROVED | DERIVED | [Proof](../03-research/phase-1694-clock-coherence/FINAL-MEMO.md) |
+| CC1694B | Repair | PROVED | DERIVED | [Proof](../03-research/phase-1694-clock-coherence/FINAL-MEMO.md) |
+| CC1694C | Clock | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1694-clock-coherence/FINAL-MEMO.md) |
+| CC1694D | Timing | NUMERICAL | DERIVED | [Proof](../03-research/phase-1694-clock-coherence/FINAL-MEMO.md) |
+| CS1695A | Score | PROVED | DERIVED | [Proof](../03-research/phase-1695-capacitive-score/FINAL-MEMO.md) |
+| CS1695B | Passive | NO-GO | DERIVED | [Proof](../03-research/phase-1695-capacitive-score/FINAL-MEMO.md) |
+| CS1695C | Circuit | PROVED | DERIVED | [Proof](../03-research/phase-1695-capacitive-score/FINAL-MEMO.md) |
+| CS1695D | Clock | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1695-capacitive-score/FINAL-MEMO.md) |
+| CS1695E | Grid | NUMERICAL | DERIVED | [Proof](../03-research/phase-1695-capacitive-score/FINAL-MEMO.md) |
+| PF1696A | Meter | PROVED | DERIVED | [Proof](../03-research/phase-1696-parity-feedback/FINAL-MEMO.md) |
+| PF1696B | Sensitivity | PROVED | DERIVED | [Proof](../03-research/phase-1696-parity-feedback/FINAL-MEMO.md) |
+| PF1696C | Ramsey | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1696-parity-feedback/FINAL-MEMO.md) |
+| PF1696D | Latency | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1696-parity-feedback/FINAL-MEMO.md) |
+| PF1696E | Grid | NUMERICAL | DERIVED | [Proof](../03-research/phase-1696-parity-feedback/FINAL-MEMO.md) |
+| TP1697A | Correction | PROVED | DERIVED | [Proof](../03-research/phase-1697-terminal-parity/FINAL-MEMO.md) |
+| TP1697B | Offsets | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1697-terminal-parity/FINAL-MEMO.md) |
+| TP1697C | Schedule | NUMERICAL | DERIVED | [Proof](../03-research/phase-1697-terminal-parity/FINAL-MEMO.md) |
+| SC1698A | Aperture | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1698-source-capture/FINAL-MEMO.md) |
+| SC1698B | Flag | PROVED | DERIVED | [Proof](../03-research/phase-1698-source-capture/FINAL-MEMO.md) |
+| SC1698C | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1698-source-capture/FINAL-MEMO.md) |
+| SC1698D | Grid | NUMERICAL | DERIVED | [Proof](../03-research/phase-1698-source-capture/FINAL-MEMO.md) |
+| OC1699A | Inverse | PROVED | DERIVED | [Proof](../03-research/phase-1699-sea-calibration/FINAL-MEMO.md) |
+| OC1699B | Collision | NO-GO | DERIVED | [Proof](../03-research/phase-1699-sea-calibration/FINAL-MEMO.md) |
+| OC1699C | Blanks | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1699-sea-calibration/FINAL-MEMO.md) |
+| OC1699D | Budget | NUMERICAL | DERIVED | [Proof](../03-research/phase-1699-sea-calibration/FINAL-MEMO.md) |
+| DR1700A | Radius | PROVED | DERIVED | [Proof](../03-research/phase-1700-drift-radius/FINAL-MEMO.md) |
+| DR1700B | Minimax | PROVED | DERIVED | [Proof](../03-research/phase-1700-drift-radius/FINAL-MEMO.md) |
+| DR1700C | Pilot | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1700-drift-radius/FINAL-MEMO.md) |
+| DR1700D | Comparison | NUMERICAL | DERIVED | [Proof](../03-research/phase-1700-drift-radius/FINAL-MEMO.md) |
+| PE1701A | Estimator | PROVED | DERIVED | [Proof](../03-research/phase-1701-pilot-envelope/FINAL-MEMO.md) |
+| PE1701B | Menu | PROVED | DERIVED | [Proof](../03-research/phase-1701-pilot-envelope/FINAL-MEMO.md) |
+| PE1701C | Tolerance | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1701-pilot-envelope/FINAL-MEMO.md) |
+| PE1701D | Budget | NUMERICAL | DERIVED | [Proof](../03-research/phase-1701-pilot-envelope/FINAL-MEMO.md) |
+| LM1702A | Channel | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1702-linked-moments/FINAL-MEMO.md) |
+| LM1702B | Limit | PROVED | DERIVED | [Proof](../03-research/phase-1702-linked-moments/FINAL-MEMO.md) |
+| LM1702C | Sampling | PROVED | DERIVED | [Proof](../03-research/phase-1702-linked-moments/FINAL-MEMO.md) |
+| LM1702D | Budget | NUMERICAL | DERIVED | [Proof](../03-research/phase-1702-linked-moments/FINAL-MEMO.md) |
+| DP1703A | Transport | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1703-dispersive-pilots/FINAL-MEMO.md) |
+| DP1703B | Range | PROVED | DERIVED | [Proof](../03-research/phase-1703-dispersive-pilots/FINAL-MEMO.md) |
+| DP1703C | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1703-dispersive-pilots/FINAL-MEMO.md) |
+| DP1703D | Failure | NO-GO | DERIVED | [Proof](../03-research/phase-1703-dispersive-pilots/FINAL-MEMO.md) |
+| DP1703E | Budget | NUMERICAL | DERIVED | [Proof](../03-research/phase-1703-dispersive-pilots/FINAL-MEMO.md) |
+| CP1704A | Modes | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1704-common-pair/FINAL-MEMO.md) |
+| CP1704B | Pair | PROVED | DERIVED | [Proof](../03-research/phase-1704-common-pair/FINAL-MEMO.md) |
+| CP1704C | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1704-common-pair/FINAL-MEMO.md) |
+| CP1704D | Coherence | PROVED | DERIVED | [Proof](../03-research/phase-1704-common-pair/FINAL-MEMO.md) |
+| CP1704E | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1704-common-pair/FINAL-MEMO.md) |
+| SO1705A | Orbit | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1705-stationary-obstruction/FINAL-MEMO.md) |
+| SO1705B | Sharing | PROVED | DERIVED | [Proof](../03-research/phase-1705-stationary-obstruction/FINAL-MEMO.md) |
+| SO1705C | Swap | NO-GO | DERIVED | [Proof](../03-research/phase-1705-stationary-obstruction/FINAL-MEMO.md) |
+| SO1705D | Stability | PROVED | DERIVED | [Proof](../03-research/phase-1705-stationary-obstruction/FINAL-MEMO.md) |
+| SO1705E | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1705-stationary-obstruction/FINAL-MEMO.md) |
+| IL1706A | Storage | PROVED | DERIVED | [Proof](../03-research/phase-1706-interaction-lock/FINAL-MEMO.md) |
+| IL1706B | Rivals | NO-GO | DERIVED | [Proof](../03-research/phase-1706-interaction-lock/FINAL-MEMO.md) |
+| IL1706C | Witness | PROVED | DERIVED | [Proof](../03-research/phase-1706-interaction-lock/FINAL-MEMO.md) |
+| IL1706D | Trials | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1706-interaction-lock/FINAL-MEMO.md) |
+| IL1706E | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1706-interaction-lock/FINAL-MEMO.md) |
+| AW1707A | Threshold | PROVED | DERIVED | [Proof](../03-research/phase-1707-aperture-witness/FINAL-MEMO.md) |
+| AW1707B | Aperture | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1707-aperture-witness/FINAL-MEMO.md) |
+| AW1707C | Trials | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1707-aperture-witness/FINAL-MEMO.md) |
+| AW1707D | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1707-aperture-witness/FINAL-MEMO.md) |
+| AC1708A | Rival | PROVED | DERIVED | [Proof](../03-research/phase-1708-aperture-cost/FINAL-MEMO.md) |
+| AC1708B | Budget | NO-GO | DERIVED | [Proof](../03-research/phase-1708-aperture-cost/FINAL-MEMO.md) |
+| AC1708C | Rate | PROVED | DERIVED | [Proof](../03-research/phase-1708-aperture-cost/FINAL-MEMO.md) |
+| AC1708D | Bounds | NUMERICAL | DERIVED | [Proof](../03-research/phase-1708-aperture-cost/FINAL-MEMO.md) |
+| BR1709A | Orbitals | PROVED | DERIVED | [Proof](../03-research/phase-1709-band-redesign/FINAL-MEMO.md) |
+| BR1709B | Control | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1709-band-redesign/FINAL-MEMO.md) |
+| BR1709C | Thermal | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1709-band-redesign/FINAL-MEMO.md) |
+| BR1709D | Trials | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1709-band-redesign/FINAL-MEMO.md) |
+| BR1709E | Constants | NUMERICAL | DERIVED | [Proof](../03-research/phase-1709-band-redesign/FINAL-MEMO.md) |
+| PD1710A | Fibres | PROVED | DERIVED | [Proof](../03-research/phase-1710-pair-disk/FINAL-MEMO.md) |
+| PD1710B | Counts | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1710-pair-disk/FINAL-MEMO.md) |
+| PD1710C | Calibration | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1710-pair-disk/FINAL-MEMO.md) |
+| PD1710D | Bypass | NO-GO | DERIVED | [Proof](../03-research/phase-1710-pair-disk/FINAL-MEMO.md) |
+| PD1710E | Budget | NUMERICAL | DERIVED | [Proof](../03-research/phase-1710-pair-disk/FINAL-MEMO.md) |
+| JC1711A | Channel | PROVED | DERIVED | [Proof](../03-research/phase-1711-joint-charge-code/FINAL-MEMO.md) |
+| JC1711B | Ceiling | PROVED | DERIVED | [Proof](../03-research/phase-1711-joint-charge-code/FINAL-MEMO.md) |
+| JC1711C | Capture | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1711-joint-charge-code/FINAL-MEMO.md) |
+| JC1711D | Meter | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1711-joint-charge-code/FINAL-MEMO.md) |
+| JC1711E | Budget | NUMERICAL | DERIVED | [Proof](../03-research/phase-1711-joint-charge-code/FINAL-MEMO.md) |
+| CR1712A | Routing | PROVED | DERIVED | [Proof](../03-research/phase-1712-charge-rigidity/FINAL-MEMO.md) |
+| CR1712B | Complement | PROVED | DERIVED | [Proof](../03-research/phase-1712-charge-rigidity/FINAL-MEMO.md) |
+| CR1712C | Packing | PROVED | DERIVED | [Proof](../03-research/phase-1712-charge-rigidity/FINAL-MEMO.md) |
+| CR1712D | Escape | NO-GO | DERIVED | [Proof](../03-research/phase-1712-charge-rigidity/FINAL-MEMO.md) |
+| CR1712E | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1712-charge-rigidity/FINAL-MEMO.md) |
+| PI1713A | Routing | PROVED | DERIVED | [Proof](../03-research/phase-1713-passive-interleaving/FINAL-MEMO.md) |
+| PI1713B | Pair | PROVED | DERIVED | [Proof](../03-research/phase-1713-passive-interleaving/FINAL-MEMO.md) |
+| PI1713C | Ideal | NO-GO | DERIVED | [Proof](../03-research/phase-1713-passive-interleaving/FINAL-MEMO.md) |
+| PI1713D | Loaded | PROVED | DERIVED | [Proof](../03-research/phase-1713-passive-interleaving/FINAL-MEMO.md) |
+| PI1713E | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1713-passive-interleaving/FINAL-MEMO.md) |
+| IC1714A | Loader | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1714-isolated-charges/FINAL-MEMO.md) |
+| IC1714B | Slots | PROVED | DERIVED | [Proof](../03-research/phase-1714-isolated-charges/FINAL-MEMO.md) |
+| IC1714C | Bank | PROVED | DERIVED | [Proof](../03-research/phase-1714-isolated-charges/FINAL-MEMO.md) |
+| IC1714D | Dense | NO-GO | DERIVED | [Proof](../03-research/phase-1714-isolated-charges/FINAL-MEMO.md) |
+| IC1714E | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1714-isolated-charges/FINAL-MEMO.md) |
+| CD1715A | Deficit | PROVED | DERIVED | [Proof](../03-research/phase-1715-charge-deficit/FINAL-MEMO.md) |
+| CD1715B | Character | PROVED | DERIVED | [Proof](../03-research/phase-1715-charge-deficit/FINAL-MEMO.md) |
+| CD1715C | Fourier | PROVED | DERIVED | [Proof](../03-research/phase-1715-charge-deficit/FINAL-MEMO.md) |
+| CD1715D | Placement | NUMERICAL | DERIVED | [Proof](../03-research/phase-1715-charge-deficit/FINAL-MEMO.md) |
+| CB1716A | Projection | PROVED | DERIVED | [Proof](../03-research/phase-1716-commutant-balance/FINAL-MEMO.md) |
+| CB1716B | Balance | PROVED | DERIVED | [Proof](../03-research/phase-1716-commutant-balance/FINAL-MEMO.md) |
+| CB1716C | Channel | PROVED | DERIVED | [Proof](../03-research/phase-1716-commutant-balance/FINAL-MEMO.md) |
+| CB1716D | Masks | NO-GO | DERIVED | [Proof](../03-research/phase-1716-commutant-balance/FINAL-MEMO.md) |
+| CB1716E | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1716-commutant-balance/FINAL-MEMO.md) |
+| SS1717A | Record | PROVED | DERIVED | [Proof](../03-research/phase-1717-shared-score/FINAL-MEMO.md) |
+| SS1717B | Block | PROVED | DERIVED | [Proof](../03-research/phase-1717-shared-score/FINAL-MEMO.md) |
+| SS1717C | Equality | PROVED | DERIVED | [Proof](../03-research/phase-1717-shared-score/FINAL-MEMO.md) |
+| SS1717D | Clifford | PROVED | DERIVED | [Proof](../03-research/phase-1717-shared-score/FINAL-MEMO.md) |
+| SS1717E | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1717-shared-score/FINAL-MEMO.md) |
+| CC1718A | Product | PROVED | DERIVED | [Proof](../03-research/phase-1718-collective-balance/FINAL-MEMO.md) |
+| CC1718B | Pointers | PROVED | DERIVED | [Proof](../03-research/phase-1718-collective-balance/FINAL-MEMO.md) |
+| CC1718C | Limit | PROVED | DERIVED | [Proof](../03-research/phase-1718-collective-balance/FINAL-MEMO.md) |
+| CC1718D | Passive | PROVED | DERIVED | [Proof](../03-research/phase-1718-collective-balance/FINAL-MEMO.md) |
+| CC1718E | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1718-collective-balance/FINAL-MEMO.md) |
+| SR1719A | Reflection | PROVED | DERIVED | [Proof](../03-research/phase-1719-streaming-reflection/FINAL-MEMO.md) |
+| SR1719B | Register | PROVED | DERIVED | [Proof](../03-research/phase-1719-streaming-reflection/FINAL-MEMO.md) |
+| SR1719C | Noise | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1719-streaming-reflection/FINAL-MEMO.md) |
+| SR1719D | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1719-streaming-reflection/FINAL-MEMO.md) |
+| MF1720A | Pulse | PROVED | DERIVED | [Proof](../03-research/phase-1720-meter-frontier/FINAL-MEMO.md) |
+| MF1720B | Damping | PROVED | DERIVED | [Proof](../03-research/phase-1720-meter-frontier/FINAL-MEMO.md) |
+| MF1720C | Gap | PROVED | DERIVED | [Proof](../03-research/phase-1720-meter-frontier/FINAL-MEMO.md) |
+| MF1720D | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1720-meter-frontier/FINAL-MEMO.md) |
+| EC1721A | Passive | NO-GO | DERIVED | [Proof](../03-research/phase-1721-charge-compiler/FINAL-MEMO.md) |
+| EC1721B | Compression | PROVED | DERIVED | [Proof](../03-research/phase-1721-charge-compiler/FINAL-MEMO.md) |
+| EC1721C | Compilation | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1721-charge-compiler/FINAL-MEMO.md) |
+| EC1721D | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1721-charge-compiler/FINAL-MEMO.md) |
+| SH1722A | Code | PROVED | DERIVED | [Proof](../03-research/phase-1722-syndrome-history/FINAL-MEMO.md) |
+| SH1722B | History | PROVED | DERIVED | [Proof](../03-research/phase-1722-syndrome-history/FINAL-MEMO.md) |
+| SH1722C | Storage | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1722-syndrome-history/FINAL-MEMO.md) |
+| SH1722D | Fault | NO-GO | DERIVED | [Proof](../03-research/phase-1722-syndrome-history/FINAL-MEMO.md) |
+| SH1722E | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1722-syndrome-history/FINAL-MEMO.md) |
+| DR1723A | Transfer | PROVED | DERIVED | [Proof](../03-research/phase-1723-diagonal-refresh/FINAL-MEMO.md) |
+| DR1723B | Timing | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1723-diagonal-refresh/FINAL-MEMO.md) |
+| DR1723C | Mixture | PROVED | DERIVED | [Proof](../03-research/phase-1723-diagonal-refresh/FINAL-MEMO.md) |
+| DR1723D | Correlation | NO-GO | DERIVED | [Proof](../03-research/phase-1723-diagonal-refresh/FINAL-MEMO.md) |
+| DR1723E | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1723-diagonal-refresh/FINAL-MEMO.md) |
+| SC1724A | Source | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1724-signal-comparison/FINAL-MEMO.md) |
+| SC1724B | Counts | PROVED | DERIVED | [Proof](../03-research/phase-1724-signal-comparison/FINAL-MEMO.md) |
+| SC1724C | Meter | PROVED | DERIVED | [Proof](../03-research/phase-1724-signal-comparison/FINAL-MEMO.md) |
+| SC1724D | Comparison | NO-GO | DERIVED | [Proof](../03-research/phase-1724-signal-comparison/FINAL-MEMO.md) |
+| SC1724E | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1724-signal-comparison/FINAL-MEMO.md) |
+| SE1725A | Spin | PROVED | DERIVED | [Proof](../03-research/phase-1725-spin-envelope/FINAL-MEMO.md) |
+| SE1725B | Charges | PROVED | DERIVED | [Proof](../03-research/phase-1725-spin-envelope/FINAL-MEMO.md) |
+| SE1725C | Loader | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1725-spin-envelope/FINAL-MEMO.md) |
+| SE1725D | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1725-spin-envelope/FINAL-MEMO.md) |
+| EX1726A | Exposure | PROVED | DERIVED | [Proof](../03-research/phase-1726-exposed-charge/FINAL-MEMO.md) |
+| EX1726B | Gap | PROVED | DERIVED | [Proof](../03-research/phase-1726-exposed-charge/FINAL-MEMO.md) |
+| EX1726C | Loss | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1726-exposed-charge/FINAL-MEMO.md) |
+| EX1726D | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1726-exposed-charge/FINAL-MEMO.md) |
+| VG1727A | Test | PROVED | DERIVED | [Proof](../03-research/phase-1727-vacancy-gap/FINAL-MEMO.md) |
+| VG1727B | Local | PROVED | DERIVED | [Proof](../03-research/phase-1727-vacancy-gap/FINAL-MEMO.md) |
+| VG1727C | Variance | PROVED | DERIVED | [Proof](../03-research/phase-1727-vacancy-gap/FINAL-MEMO.md) |
+| VG1727D | Loader | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1727-vacancy-gap/FINAL-MEMO.md) |
+| VG1727E | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1727-vacancy-gap/FINAL-MEMO.md) |
+| LR1728A | Rigidity | PROVED | DERIVED | [Proof](../03-research/phase-1728-local-rigidity/FINAL-MEMO.md) |
+| LR1728B | Compactness | PROVED | DERIVED | [Proof](../03-research/phase-1728-local-rigidity/FINAL-MEMO.md) |
+| LR1728C | Variance | PROVED | DERIVED | [Proof](../03-research/phase-1728-local-rigidity/FINAL-MEMO.md) |
+| LR1728D | Dispersion | NO-GO | DERIVED | [Proof](../03-research/phase-1728-local-rigidity/FINAL-MEMO.md) |
+| LR1728E | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1728-local-rigidity/FINAL-MEMO.md) |
+| SE1729A | Entropy | PROVED | DERIVED | [Proof](../03-research/phase-1729-sign-entropy/FINAL-MEMO.md) |
+| SE1729B | Weight | PROVED | DERIVED | [Proof](../03-research/phase-1729-sign-entropy/FINAL-MEMO.md) |
+| SE1729C | Tail | PROVED | DERIVED | [Proof](../03-research/phase-1729-sign-entropy/FINAL-MEMO.md) |
+| SE1729D | Loader | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1729-sign-entropy/FINAL-MEMO.md) |
+| SE1729E | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1729-sign-entropy/FINAL-MEMO.md) |
+| AB1730A | Optics | PROVED | DERIVED | [Proof](../03-research/phase-1730-aligned-bank/FINAL-MEMO.md) |
+| AB1730B | Counts | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1730-aligned-bank/FINAL-MEMO.md) |
+| AB1730C | Caps | PROVED | DERIVED | [Proof](../03-research/phase-1730-aligned-bank/FINAL-MEMO.md) |
+| AB1730D | Preview | PROVED | DERIVED | [Proof](../03-research/phase-1730-aligned-bank/FINAL-MEMO.md) |
+| AB1730E | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1730-aligned-bank/FINAL-MEMO.md) |
+| RW1731A | Totals | PROVED | DERIVED | [Proof](../03-research/phase-1731-resolved-words/FINAL-MEMO.md) |
+| RW1731B | Coincidence | PROVED | DERIVED | [Proof](../03-research/phase-1731-resolved-words/FINAL-MEMO.md) |
+| RW1731C | Size | PROVED | DERIVED | [Proof](../03-research/phase-1731-resolved-words/FINAL-MEMO.md) |
+| RW1731D | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1731-resolved-words/FINAL-MEMO.md) |
+| CL1732A | Space | PROVED | DERIVED | [Proof](../03-research/phase-1732-coincidence-limit/FINAL-MEMO.md) |
+| CL1732B | Moments | PROVED | DERIVED | [Proof](../03-research/phase-1732-coincidence-limit/FINAL-MEMO.md) |
+| CL1732C | Upper | PROVED | DERIVED | [Proof](../03-research/phase-1732-coincidence-limit/FINAL-MEMO.md) |
+| CL1732D | Lower | PROVED | DERIVED | [Proof](../03-research/phase-1732-coincidence-limit/FINAL-MEMO.md) |
+| CL1732E | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1732-coincidence-limit/FINAL-MEMO.md) |
+| CL1732D-erratum | 2026-12-30 independent minus strings withdrawn, joint mass 1/8. Hölder restores CL1732D. | RETRACTED | KILLED | [Correction](../03-research/phase-1732-coincidence-limit/FINAL-MEMO.md) |
+| FS1733A | Fold | PROVED | DERIVED | [Proof](../03-research/phase-1733-folded-signs/FINAL-MEMO.md) |
+| FS1733B | Walsh | PROVED | DERIVED | [Proof](../03-research/phase-1733-folded-signs/FINAL-MEMO.md) |
+| FS1733C | Application | PROVED | DERIVED | [Proof](../03-research/phase-1733-folded-signs/FINAL-MEMO.md) |
+| FS1733D | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1733-folded-signs/FINAL-MEMO.md) |
+| FH1734A | Holes | PROVED | DERIVED | [Proof](../03-research/phase-1734-fourier-holes/FINAL-MEMO.md) |
+| FH1734B | Scores | PROVED | DERIVED | [Proof](../03-research/phase-1734-fourier-holes/FINAL-MEMO.md) |
+| FH1734C | Gain | PROVED | DERIVED | [Proof](../03-research/phase-1734-fourier-holes/FINAL-MEMO.md) |
+| FH1734D | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1734-fourier-holes/FINAL-MEMO.md) |
+| CD1735A | Projection | PROVED | DERIVED | [Proof](../03-research/phase-1735-count-degree/FINAL-MEMO.md) |
+| CD1735B | Noise | PROVED | DERIVED | [Proof](../03-research/phase-1735-count-degree/FINAL-MEMO.md) |
+| CD1735C | Moments | PROVED | DERIVED | [Proof](../03-research/phase-1735-count-degree/FINAL-MEMO.md) |
+| CD1735D | Growth | PROVED | DERIVED | [Proof](../03-research/phase-1735-count-degree/FINAL-MEMO.md) |
+| CD1735E | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1735-count-degree/FINAL-MEMO.md) |
+| PT1736A | Limit | PROVED | DERIVED | [Proof](../03-research/phase-1736-paired-tail/FINAL-MEMO.md) |
+| PT1736B | Minors | PROVED | DERIVED | [Proof](../03-research/phase-1736-paired-tail/FINAL-MEMO.md) |
+| PT1736C | Tail | PROVED | DERIVED | [Proof](../03-research/phase-1736-paired-tail/FINAL-MEMO.md) |
+| PT1736D | Measure | PROVED | DERIVED | [Proof](../03-research/phase-1736-paired-tail/FINAL-MEMO.md) |
+| PT1736E | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1736-paired-tail/FINAL-MEMO.md) |
+| RM1737A | Limit | PROVED | DERIVED | [Proof](../03-research/phase-1737-random-mixers/FINAL-MEMO.md) |
+| RM1737B | Mass | PROVED | DERIVED | [Proof](../03-research/phase-1737-random-mixers/FINAL-MEMO.md) |
+| RM1737C | Tail | PROVED | DERIVED | [Proof](../03-research/phase-1737-random-mixers/FINAL-MEMO.md) |
+| RM1737D | Measure | PROVED | DERIVED | [Proof](../03-research/phase-1737-random-mixers/FINAL-MEMO.md) |
+| RM1737E | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1737-random-mixers/FINAL-MEMO.md) |
+| FC1738A | Bias | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1738-flag-calibration/FINAL-MEMO.md) |
+| FC1738B | Meter | PROVED | DERIVED | [Proof](../03-research/phase-1738-flag-calibration/FINAL-MEMO.md) |
+| FC1738C | Risk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1738-flag-calibration/FINAL-MEMO.md) |
+| FC1738D | Converse | PROVED | DERIVED | [Proof](../03-research/phase-1738-flag-calibration/FINAL-MEMO.md) |
+| FC1738E | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1738-flag-calibration/FINAL-MEMO.md) |
+| RM1739A | Protection | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1739-reflected-meter/FINAL-MEMO.md) |
+| RM1739B | Angles | PROVED | DERIVED | [Proof](../03-research/phase-1739-reflected-meter/FINAL-MEMO.md) |
+| RM1739C | Risk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1739-reflected-meter/FINAL-MEMO.md) |
+| RM1739D | Drift | NO-GO | DERIVED | [Proof](../03-research/phase-1739-reflected-meter/FINAL-MEMO.md) |
+| RM1739E | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1739-reflected-meter/FINAL-MEMO.md) |
+| MP1740A | Circuit | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1740-meter-pulses/FINAL-MEMO.md) |
+| MP1740B | Pulses | PROVED | DERIVED | [Proof](../03-research/phase-1740-meter-pulses/FINAL-MEMO.md) |
+| MP1740C | Risk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1740-meter-pulses/FINAL-MEMO.md) |
+| MP1740D | Drift | NO-GO | DERIVED | [Proof](../03-research/phase-1740-meter-pulses/FINAL-MEMO.md) |
+| MP1740E | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1740-meter-pulses/FINAL-MEMO.md) |
+| FE1741A | Circuit | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1741-fourier-echo/FINAL-MEMO.md) |
+| FE1741B | Moments | PROVED | DERIVED | [Proof](../03-research/phase-1741-fourier-echo/FINAL-MEMO.md) |
+| FE1741C | Risk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1741-fourier-echo/FINAL-MEMO.md) |
+| FE1741D | Drift | NO-GO | DERIVED | [Proof](../03-research/phase-1741-fourier-echo/FINAL-MEMO.md) |
+| FE1741E | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1741-fourier-echo/FINAL-MEMO.md) |
+| MR1742A | Storage | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1742-matched-rails/FINAL-MEMO.md) |
+| MR1742B | Bath | PROVED | DERIVED | [Proof](../03-research/phase-1742-matched-rails/FINAL-MEMO.md) |
+| MR1742C | Risk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1742-matched-rails/FINAL-MEMO.md) |
+| MR1742D | Limits | NO-GO | DERIVED | [Proof](../03-research/phase-1742-matched-rails/FINAL-MEMO.md) |
+| MR1742E | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1742-matched-rails/FINAL-MEMO.md) |
+| DE1743A | Rotation | PROVED | DERIVED | [Proof](../03-research/phase-1743-drive-energy/FINAL-MEMO.md) |
+| DE1743B | Reuse | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1743-drive-energy/FINAL-MEMO.md) |
+| DE1743C | Energy | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1743-drive-energy/FINAL-MEMO.md) |
+| DE1743D | Additivity | NO-GO | DERIVED | [Proof](../03-research/phase-1743-drive-energy/FINAL-MEMO.md) |
+| DE1743E | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1743-drive-energy/FINAL-MEMO.md) |
+| LC1744A | Crossover | PROVED | DERIVED | [Proof](../03-research/phase-1744-loss-crossover/FINAL-MEMO.md) |
+| LC1744B | Converse | PROVED | DERIVED | [Proof](../03-research/phase-1744-loss-crossover/FINAL-MEMO.md) |
+| LC1744C | Floor | PROVED | DERIVED | [Proof](../03-research/phase-1744-loss-crossover/FINAL-MEMO.md) |
+| LC1744D | Ports | NO-GO | DERIVED | [Proof](../03-research/phase-1744-loss-crossover/FINAL-MEMO.md) |
+| LC1744E | Reuse | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1744-loss-crossover/FINAL-MEMO.md) |
+| LC1744F | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1744-loss-crossover/FINAL-MEMO.md) |
+| DL1745A | Gain | PROVED | DERIVED | [Proof](../03-research/phase-1745-distributed-loss/FINAL-MEMO.md) |
+| DL1745B | Error | PROVED | DERIVED | [Proof](../03-research/phase-1745-distributed-loss/FINAL-MEMO.md) |
+| DL1745C | Bound | PROVED | DERIVED | [Proof](../03-research/phase-1745-distributed-loss/FINAL-MEMO.md) |
+| DL1745D | Timing | NO-GO | DERIVED | [Proof](../03-research/phase-1745-distributed-loss/FINAL-MEMO.md) |
+| DL1745E | Risk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1745-distributed-loss/FINAL-MEMO.md) |
+| DL1745F | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1745-distributed-loss/FINAL-MEMO.md) |
+| EX1746A | Invariant | PROVED | DERIVED | [Proof](../03-research/phase-1746-exchange-drive/FINAL-MEMO.md) |
+| EX1746B | Energy | PROVED | DERIVED | [Proof](../03-research/phase-1746-exchange-drive/FINAL-MEMO.md) |
+| EX1746C | Risk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1746-exchange-drive/FINAL-MEMO.md) |
+| EX1746D | Orientation | NO-GO | DERIVED | [Proof](../03-research/phase-1746-exchange-drive/FINAL-MEMO.md) |
+| EX1746E | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1746-exchange-drive/FINAL-MEMO.md) |
+| EG1747A | Kernel | PROVED | DERIVED | [Proof](../03-research/phase-1747-exchange-geometry/FINAL-MEMO.md) |
+| EG1747B | Gate | PROVED | DERIVED | [Proof](../03-research/phase-1747-exchange-geometry/FINAL-MEMO.md) |
+| EG1747C | Polarization | NO-GO | DERIVED | [Proof](../03-research/phase-1747-exchange-geometry/FINAL-MEMO.md) |
+| EG1747D | Exposure | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1747-exchange-geometry/FINAL-MEMO.md) |
+| EG1747E | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1747-exchange-geometry/FINAL-MEMO.md) |
+| EM1748A | Simulation | NO-GO | DERIVED | [Proof](../03-research/phase-1748-exchange-memory/FINAL-MEMO.md) |
+| EM1748B | Transfer | PROVED | DERIVED | [Proof](../03-research/phase-1748-exchange-memory/FINAL-MEMO.md) |
+| EM1748C | Test | PROVED | DERIVED | [Proof](../03-research/phase-1748-exchange-memory/FINAL-MEMO.md) |
+| EM1748D | Sectors | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1748-exchange-memory/FINAL-MEMO.md) |
+| EM1748E | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1748-exchange-memory/FINAL-MEMO.md) |
+| AR1749A | Frontier | PROVED | DERIVED | [Proof](../03-research/phase-1749-audited-reset/FINAL-MEMO.md) |
+| AR1749B | Pinching | PROVED | DERIVED | [Proof](../03-research/phase-1749-audited-reset/FINAL-MEMO.md) |
+| AR1749C | Transfer | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1749-audited-reset/FINAL-MEMO.md) |
+| AR1749D | Audit | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1749-audited-reset/FINAL-MEMO.md) |
+| AR1749E | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1749-audited-reset/FINAL-MEMO.md) |
+| DF1750A | Frontier | PROVED | DERIVED | [Proof](../03-research/phase-1750-disk-frontier/FINAL-MEMO.md) |
+| DF1750B | Converse | PROVED | DERIVED | [Proof](../03-research/phase-1750-disk-frontier/FINAL-MEMO.md) |
+| DF1750C | Attainment | PROVED | DERIVED | [Proof](../03-research/phase-1750-disk-frontier/FINAL-MEMO.md) |
+| DF1750D | Scope | NO-GO | DERIVED | [Proof](../03-research/phase-1750-disk-frontier/FINAL-MEMO.md) |
+| DF1750E | Transfer | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1750-disk-frontier/FINAL-MEMO.md) |
+| DF1750F | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1750-disk-frontier/FINAL-MEMO.md) |
+| BF1751A | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1751-triple-frontier/FINAL-MEMO.md) |
+| BF1751B | Center | PROVED | DERIVED | [Proof](../03-research/phase-1751-triple-frontier/FINAL-MEMO.md) |
+| BF1751C | Interior | PROVED | DERIVED | [Proof](../03-research/phase-1751-triple-frontier/FINAL-MEMO.md) |
+| BF1751D | Attainment | PROVED | DERIVED | [Proof](../03-research/phase-1751-triple-frontier/FINAL-MEMO.md) |
+| BF1751E | Scope | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1751-triple-frontier/FINAL-MEMO.md) |
+| BF1751F | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1751-triple-frontier/FINAL-MEMO.md) |
+| QC1752A | Model | PROVED | DERIVED | [Proof](../03-research/phase-1752-qubit-clock/FINAL-MEMO.md) |
+| QC1752B | Contraction | PROVED | DERIVED | [Proof](../03-research/phase-1752-qubit-clock/FINAL-MEMO.md) |
+| QC1752C | Attainment | PROVED | DERIVED | [Proof](../03-research/phase-1752-qubit-clock/FINAL-MEMO.md) |
+| QC1752D | Minimax | PROVED | DERIVED | [Proof](../03-research/phase-1752-qubit-clock/FINAL-MEMO.md) |
+| QC1752E | Disk | PROVED | DERIVED | [Proof](../03-research/phase-1752-qubit-clock/FINAL-MEMO.md) |
+| QC1752F | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1752-qubit-clock/FINAL-MEMO.md) |
+| AC1753A | Reduction | PROVED | DERIVED | [Proof](../03-research/phase-1753-aperture-clock/FINAL-MEMO.md) |
+| AC1753B | Control | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1753-aperture-clock/FINAL-MEMO.md) |
+| AC1753C | Trace | PROVED | DERIVED | [Proof](../03-research/phase-1753-aperture-clock/FINAL-MEMO.md) |
+| AC1753D | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1753-aperture-clock/FINAL-MEMO.md) |
+| CA1754A | Scale | PROVED | DERIVED | [Proof](../03-research/phase-1754-calibrated-aperture/FINAL-MEMO.md) |
+| CA1754B | Response | PROVED | DERIVED | [Proof](../03-research/phase-1754-calibrated-aperture/FINAL-MEMO.md) |
+| CA1754C | Trace | PROVED | DERIVED | [Proof](../03-research/phase-1754-calibrated-aperture/FINAL-MEMO.md) |
+| CA1754D | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1754-calibrated-aperture/FINAL-MEMO.md) |
+| DR1755A | Converse | PROVED | DERIVED | [Proof](../03-research/phase-1755-drift-risk/FINAL-MEMO.md) |
+| DR1755B | Decoder | PROVED | DERIVED | [Proof](../03-research/phase-1755-drift-risk/FINAL-MEMO.md) |
+| DR1755C | Risk | NUMERICAL | DERIVED | [Proof](../03-research/phase-1755-drift-risk/FINAL-MEMO.md) |
+| DR1755D | Transfer | NO-GO | DERIVED | [Proof](../03-research/phase-1755-drift-risk/FINAL-MEMO.md) |
+| BC1756A | Control | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1756-bath-clock/FINAL-MEMO.md) |
+| BC1756B | Bath | PROVED | DERIVED | [Proof](../03-research/phase-1756-bath-clock/FINAL-MEMO.md) |
+| BC1756C | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1756-bath-clock/FINAL-MEMO.md) |
+| BC1756D | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1756-bath-clock/FINAL-MEMO.md) |
+| BC1756E | Failure | NO-GO | DERIVED | [Proof](../03-research/phase-1756-bath-clock/FINAL-MEMO.md) |
+| CF1757A | Charge | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1757-capacitive-frontier/FINAL-MEMO.md) |
+| CF1757B | Bath | PROVED | DERIVED | [Proof](../03-research/phase-1757-capacitive-frontier/FINAL-MEMO.md) |
+| CF1757C | Pulse | PROVED | DERIVED | [Proof](../03-research/phase-1757-capacitive-frontier/FINAL-MEMO.md) |
+| CF1757D | Risk | NUMERICAL | DERIVED | [Proof](../03-research/phase-1757-capacitive-frontier/FINAL-MEMO.md) |
+| CF1757E | Transfer | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1757-capacitive-frontier/FINAL-MEMO.md) |
+| LT1758A | Record | PROVED | DERIVED | [Proof](../03-research/phase-1758-lifetime-threshold/FINAL-MEMO.md) |
+| LT1758B | Angles | PROVED | DERIVED | [Proof](../03-research/phase-1758-lifetime-threshold/FINAL-MEMO.md) |
+| LT1758C | Length | NUMERICAL | DERIVED | [Proof](../03-research/phase-1758-lifetime-threshold/FINAL-MEMO.md) |
+| LT1758D | Scale | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1758-lifetime-threshold/FINAL-MEMO.md) |
+| AS1759A | Feedback | PROVED | DERIVED | [Proof](../03-research/phase-1759-axis-storage/FINAL-MEMO.md) |
+| AS1759B | Storage | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1759-axis-storage/FINAL-MEMO.md) |
+| AS1759C | Order | PROVED | DERIVED | [Proof](../03-research/phase-1759-axis-storage/FINAL-MEMO.md) |
+| AS1759D | Length | NUMERICAL | DERIVED | [Proof](../03-research/phase-1759-axis-storage/FINAL-MEMO.md) |
+| AS1759E | Turns | PROVED | DERIVED | [Proof](../03-research/phase-1759-axis-storage/FINAL-MEMO.md) |
+| LC1760A | Pipeline | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1760-loss-clock/FINAL-MEMO.md) |
+| LC1760B | Masks | PROVED | DERIVED | [Proof](../03-research/phase-1760-loss-clock/FINAL-MEMO.md) |
+| LC1760C | Ceiling | PROVED | DERIVED | [Proof](../03-research/phase-1760-loss-clock/FINAL-MEMO.md) |
+| LC1760D | Latency | NUMERICAL | DERIVED | [Proof](../03-research/phase-1760-loss-clock/FINAL-MEMO.md) |
+| LC1760E | Channels | PROVED | DERIVED | [Proof](../03-research/phase-1760-loss-clock/FINAL-MEMO.md) |
+| LC1760F | Flips | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1760-loss-clock/FINAL-MEMO.md) |
+| GM1761A | Law | PROVED | DERIVED | [Proof](../03-research/phase-1761-gaussian-memory/FINAL-MEMO.md) |
+| GM1761B | Escape | PROVED | DERIVED | [Proof](../03-research/phase-1761-gaussian-memory/FINAL-MEMO.md) |
+| GM1761C | Cost | PROVED | DERIVED | [Proof](../03-research/phase-1761-gaussian-memory/FINAL-MEMO.md) |
+| GM1761D | Device | PROVED | DERIVED | [Proof](../03-research/phase-1761-gaussian-memory/FINAL-MEMO.md) |
+| GM1761E | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1761-gaussian-memory/FINAL-MEMO.md) |
+| CR1762A | Register | PROVED | DERIVED | [Proof](../03-research/phase-1762-calibrated-register/FINAL-MEMO.md) |
+| CR1762B | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1762-calibrated-register/FINAL-MEMO.md) |
+| CR1762C | Frame | PROVED | DERIVED | [Proof](../03-research/phase-1762-calibrated-register/FINAL-MEMO.md) |
+| CR1762D | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1762-calibrated-register/FINAL-MEMO.md) |
+| FR1763A | Pilot | PROVED | DERIVED | [Proof](../03-research/phase-1763-frame-resets/FINAL-MEMO.md) |
+| FR1763B | Pooling | PROVED | DERIVED | [Proof](../03-research/phase-1763-frame-resets/FINAL-MEMO.md) |
+| FR1763C | Budget | NUMERICAL | DERIVED | [Proof](../03-research/phase-1763-frame-resets/FINAL-MEMO.md) |
+| FR1763D | Hardware | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1763-frame-resets/FINAL-MEMO.md) |
+| FR1763E | Ambiguity | NO-GO | DERIVED | [Proof](../03-research/phase-1763-frame-resets/FINAL-MEMO.md) |
+| FR1763F | Unpaired drift | PROVED | DERIVED | [Proof](../03-research/phase-1763-frame-resets/FINAL-MEMO.md) |
+| OR1764A | Record | PROVED | DERIVED | [Proof](../03-research/phase-1764-orbit-risk/FINAL-MEMO.md) |
+| OR1764B | Paths | PROVED | DERIVED | [Proof](../03-research/phase-1764-orbit-risk/FINAL-MEMO.md) |
+| OR1764C | Drift | PROVED | DERIVED | [Proof](../03-research/phase-1764-orbit-risk/FINAL-MEMO.md) |
+| OR1764D | Budget | NUMERICAL | DERIVED | [Proof](../03-research/phase-1764-orbit-risk/FINAL-MEMO.md) |
+| QF1765A | Scores | PROVED | DERIVED | [Proof](../03-research/phase-1765-quantum-frame/FINAL-MEMO.md) |
+| QF1765B | Reference | PROVED | DERIVED | [Proof](../03-research/phase-1765-quantum-frame/FINAL-MEMO.md) |
+| QF1765C | Restriction | PROVED | DERIVED | [Proof](../03-research/phase-1765-quantum-frame/FINAL-MEMO.md) |
+| QF1765D | Electron | PROVED | DERIVED | [Proof](../03-research/phase-1765-quantum-frame/FINAL-MEMO.md) |
+| QF1765E | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1765-quantum-frame/FINAL-MEMO.md) |
+| QF1765F | Passive analyzer | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1765-quantum-frame/FINAL-MEMO.md) |
+| MS1766A | Stability | PROVED | DERIVED | [Proof](../03-research/phase-1766-modular-stability/FINAL-MEMO.md) |
+| MS1766B | Modular | PROVED | DERIVED | [Proof](../03-research/phase-1766-modular-stability/FINAL-MEMO.md) |
+| MS1766C | Pointer | PROVED | DERIVED | [Proof](../03-research/phase-1766-modular-stability/FINAL-MEMO.md) |
+| MS1766D | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1766-modular-stability/FINAL-MEMO.md) |
+| MS1766E | Boundedness | NO-GO | DERIVED | [Proof](../03-research/phase-1766-modular-stability/FINAL-MEMO.md) |
+| GD1767A | Law | PROVED | DERIVED | [Proof](../03-research/phase-1767-gram-distance/FINAL-MEMO.md) |
+| GD1767B | Construction | PROVED | DERIVED | [Proof](../03-research/phase-1767-gram-distance/FINAL-MEMO.md) |
+| GD1767C | Restriction | PROVED | DERIVED | [Proof](../03-research/phase-1767-gram-distance/FINAL-MEMO.md) |
+| GD1767D | Tiles | PROVED | DERIVED | [Proof](../03-research/phase-1767-gram-distance/FINAL-MEMO.md) |
+| GD1767E | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1767-gram-distance/FINAL-MEMO.md) |
+| CE1768A | Domain | PROVED | DERIVED | [Proof](../03-research/phase-1768-canonical-envelope/FINAL-MEMO.md) |
+| CE1768B | Lower | PROVED | DERIVED | [Proof](../03-research/phase-1768-canonical-envelope/FINAL-MEMO.md) |
+| CE1768C | Upper | PROVED | DERIVED | [Proof](../03-research/phase-1768-canonical-envelope/FINAL-MEMO.md) |
+| CE1768D | Range | PROVED | DERIVED | [Proof](../03-research/phase-1768-canonical-envelope/FINAL-MEMO.md) |
+| CE1768E | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1768-canonical-envelope/FINAL-MEMO.md) |
+| GA1769A | Access | PROVED | DERIVED | [Proof](../03-research/phase-1769-gaussian-access/FINAL-MEMO.md) |
+| GA1769B | Covariance | PROVED | DERIVED | [Proof](../03-research/phase-1769-gaussian-access/FINAL-MEMO.md) |
+| GA1769C | Orbit | PROVED | DERIVED | [Proof](../03-research/phase-1769-gaussian-access/FINAL-MEMO.md) |
+| GA1769D | Attribution | NO-GO | DERIVED | [Proof](../03-research/phase-1769-gaussian-access/FINAL-MEMO.md) |
+| GA1769E | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1769-gaussian-access/FINAL-MEMO.md) |
+| OP1770A | Level | PROVED | DERIVED | [Proof](../03-research/phase-1770-orbital-parity/FINAL-MEMO.md) |
+| OP1770B | Parity | PROVED | DERIVED | [Proof](../03-research/phase-1770-orbital-parity/FINAL-MEMO.md) |
+| OP1770C | Support | PROVED | DERIVED | [Proof](../03-research/phase-1770-orbital-parity/FINAL-MEMO.md) |
+| OP1770D | Sorter | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1770-orbital-parity/FINAL-MEMO.md) |
+| OP1770E | Noise | NUMERICAL | DERIVED | [Proof](../03-research/phase-1770-orbital-parity/FINAL-MEMO.md) |
+| NO1771A | Upper | PROVED | DERIVED | [Proof](../03-research/phase-1771-noisy-orbit/FINAL-MEMO.md) |
+| NO1771B | Converse | PROVED | DERIVED | [Proof](../03-research/phase-1771-noisy-orbit/FINAL-MEMO.md) |
+| NO1771C | Channel | PROVED | DERIVED | [Proof](../03-research/phase-1771-noisy-orbit/FINAL-MEMO.md) |
+| NO1771D | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1771-noisy-orbit/FINAL-MEMO.md) |
+| SA1772A | Ports | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1772-selective-analyzer/FINAL-MEMO.md) |
+| SA1772B | Leakage | PROVED | DERIVED | [Proof](../03-research/phase-1772-selective-analyzer/FINAL-MEMO.md) |
+| SA1772C | Noise | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1772-selective-analyzer/FINAL-MEMO.md) |
+| SA1772D | Budget | NUMERICAL | DERIVED | [Proof](../03-research/phase-1772-selective-analyzer/FINAL-MEMO.md) |
+| CA1773A | Chirp | PROVED | DERIVED | [Proof](../03-research/phase-1773-chirped-analyzer/FINAL-MEMO.md) |
+| CA1773B | Leakage | PROVED | DERIVED | [Proof](../03-research/phase-1773-chirped-analyzer/FINAL-MEMO.md) |
+| CA1773C | Risk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1773-chirped-analyzer/FINAL-MEMO.md) |
+| CA1773D | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1773-chirped-analyzer/FINAL-MEMO.md) |
+| ST1774A | Spacing | PROVED | DERIVED | [Proof](../03-research/phase-1774-spectral-tolerance/FINAL-MEMO.md) |
+| ST1774B | Tail | PROVED | DERIVED | [Proof](../03-research/phase-1774-spectral-tolerance/FINAL-MEMO.md) |
+| ST1774C | Risk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1774-spectral-tolerance/FINAL-MEMO.md) |
+| ST1774D | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1774-spectral-tolerance/FINAL-MEMO.md) |
+| LO1775A | Locality | NO-GO | DERIVED | [Proof](../03-research/phase-1775-local-obstruction/FINAL-MEMO.md) |
+| LO1775B | Quartic | PROVED | DERIVED | [Proof](../03-research/phase-1775-local-obstruction/FINAL-MEMO.md) |
+| LO1775C | Transfer | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1775-local-obstruction/FINAL-MEMO.md) |
+| LO1775D | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1775-local-obstruction/FINAL-MEMO.md) |
+| RE1776A | Encoding | PROVED | DERIVED | [Proof](../03-research/phase-1776-radial-erasure/FINAL-MEMO.md) |
+| RE1776B | Readout | PROVED | DERIVED | [Proof](../03-research/phase-1776-radial-erasure/FINAL-MEMO.md) |
+| RE1776C | Cost | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1776-radial-erasure/FINAL-MEMO.md) |
+| RE1776D | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1776-radial-erasure/FINAL-MEMO.md) |
+| PV1777A | Capped | PROVED | DERIVED | [Proof](../03-research/phase-1777-path-visibility/FINAL-MEMO.md) |
+| PV1777B | Support | PROVED | DERIVED | [Proof](../03-research/phase-1777-path-visibility/FINAL-MEMO.md) |
+| PV1777C | Cost | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1777-path-visibility/FINAL-MEMO.md) |
+| PV1777D | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1777-path-visibility/FINAL-MEMO.md) |
+| CE1778A | Phase | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1778-calibrated-erasure/FINAL-MEMO.md) |
+| CE1778B | Rare | PROVED | DERIVED | [Proof](../03-research/phase-1778-calibrated-erasure/FINAL-MEMO.md) |
+| CE1778C | Recovery | PROVED | DERIVED | [Proof](../03-research/phase-1778-calibrated-erasure/FINAL-MEMO.md) |
+| CE1778D | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1778-calibrated-erasure/FINAL-MEMO.md) |
+| CC1779A | Law | PROVED | DERIVED | [Proof](../03-research/phase-1779-coherent-calibration/FINAL-MEMO.md) |
+| CC1779B | Program | PROVED | DERIVED | [Proof](../03-research/phase-1779-coherent-calibration/FINAL-MEMO.md) |
+| CC1779C | Classical | PROVED | DERIVED | [Proof](../03-research/phase-1779-coherent-calibration/FINAL-MEMO.md) |
+| CC1779D | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1779-coherent-calibration/FINAL-MEMO.md) |
+| NP1780A | Classical | PROVED | DERIVED | [Proof](../03-research/phase-1780-noisy-program/FINAL-MEMO.md) |
+| NP1780B | Program | PROVED | DERIVED | [Proof](../03-research/phase-1780-noisy-program/FINAL-MEMO.md) |
+| NP1780C | Cost | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1780-noisy-program/FINAL-MEMO.md) |
+| NP1780D | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1780-noisy-program/FINAL-MEMO.md) |
+| PP1781A | Posterior | PROVED | DERIVED | [Proof](../03-research/phase-1781-phase-pooling/FINAL-MEMO.md) |
+| PP1781B | Fast | PROVED | DERIVED | [Proof](../03-research/phase-1781-phase-pooling/FINAL-MEMO.md) |
+| PP1781C | Slow | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1781-phase-pooling/FINAL-MEMO.md) |
+| PP1781D | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1781-phase-pooling/FINAL-MEMO.md) |
+| HS1782A | Score | PROVED | DERIVED | [Proof](../03-research/phase-1782-hybrid-score/FINAL-MEMO.md) |
+| HS1782B | Equality | PROVED | DERIVED | [Proof](../03-research/phase-1782-hybrid-score/FINAL-MEMO.md) |
+| HS1782C | Separation | PROVED | DERIVED | [Proof](../03-research/phase-1782-hybrid-score/FINAL-MEMO.md) |
+| HS1782D | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1782-hybrid-score/FINAL-MEMO.md) |
+| SS1783A | Score | PROVED | DERIVED | [Proof](../03-research/phase-1783-subnormal-score/FINAL-MEMO.md) |
+| SS1783B | Equality | PROVED | DERIVED | [Proof](../03-research/phase-1783-subnormal-score/FINAL-MEMO.md) |
+| SS1783C | Shift | NO-GO | DERIVED | [Proof](../03-research/phase-1783-subnormal-score/FINAL-MEMO.md) |
+| SS1783D | Cutoff | PROVED | DERIVED | [Proof](../03-research/phase-1783-subnormal-score/FINAL-MEMO.md) |
+| SS1783E | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1783-subnormal-score/FINAL-MEMO.md) |
+| MS1784A | Curve | PROVED | DERIVED | [Proof](../03-research/phase-1784-modular-split/FINAL-MEMO.md) |
+| MS1784B | Split | PROVED | DERIVED | [Proof](../03-research/phase-1784-modular-split/FINAL-MEMO.md) |
+| MS1784C | Caps | PROVED | DERIVED | [Proof](../03-research/phase-1784-modular-split/FINAL-MEMO.md) |
+| MS1784D | Blindness | NO-GO | DERIVED | [Proof](../03-research/phase-1784-modular-split/FINAL-MEMO.md) |
+| MS1784E | Check | NUMERICAL | DERIVED | [Proof](../03-research/phase-1784-modular-split/FINAL-MEMO.md) |
+| HR1785A | Flags | NO-GO | DERIVED | [Proof](../03-research/phase-1785-harmonic-recovery/FINAL-MEMO.md) |
+| HR1785B | Channel | PROVED | DERIVED | [Proof](../03-research/phase-1785-harmonic-recovery/FINAL-MEMO.md) |
+| HR1785C | Weight | PROVED | DERIVED | [Proof](../03-research/phase-1785-harmonic-recovery/FINAL-MEMO.md) |
+| HR1785D | Ensemble | PROVED | DERIVED | [Proof](../03-research/phase-1785-harmonic-recovery/FINAL-MEMO.md) |
+| HR1785E | Check | NUMERICAL | DERIVED | [Proof](../03-research/phase-1785-harmonic-recovery/FINAL-MEMO.md) |
+| VP1786A | Probe | PROVED | DERIVED | [Proof](../03-research/phase-1786-visibility-probe/FINAL-MEMO.md) |
+| VP1786B | Grid | PROVED | DERIVED | [Proof](../03-research/phase-1786-visibility-probe/FINAL-MEMO.md) |
+| VP1786C | Electron | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1786-visibility-probe/FINAL-MEMO.md) |
+| VP1786D | Check | NUMERICAL | DERIVED | [Proof](../03-research/phase-1786-visibility-probe/FINAL-MEMO.md) |
+| PV1787A | Orbit | PROVED | DERIVED | [Proof](../03-research/phase-1787-private-visibility/FINAL-MEMO.md) |
+| PV1787B | Reader | PROVED | DERIVED | [Proof](../03-research/phase-1787-private-visibility/FINAL-MEMO.md) |
+| PV1787C | Test | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1787-private-visibility/FINAL-MEMO.md) |
+| PV1787D | Trust | NO-GO | DERIVED | [Proof](../03-research/phase-1787-private-visibility/FINAL-MEMO.md) |
+| PV1787E | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1787-private-visibility/FINAL-MEMO.md) |
+| DC1788A | Gate | PROVED | DERIVED | [Proof](../03-research/phase-1788-dispersive-challenge/FINAL-MEMO.md) |
+| DC1788B | Transfer | PROVED | DERIVED | [Proof](../03-research/phase-1788-dispersive-challenge/FINAL-MEMO.md) |
+| DC1788C | Leak | PROVED | DERIVED | [Proof](../03-research/phase-1788-dispersive-challenge/FINAL-MEMO.md) |
+| DC1788D | Test | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1788-dispersive-challenge/FINAL-MEMO.md) |
+| DC1788E | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1788-dispersive-challenge/FINAL-MEMO.md) |
+| CE1789A | Sea | PROVED | DERIVED | [Proof](../03-research/phase-1789-current-echo/FINAL-MEMO.md) |
+| CE1789B | Return | PROVED | DERIVED | [Proof](../03-research/phase-1789-current-echo/FINAL-MEMO.md) |
+| CE1789C | Line | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1789-current-echo/FINAL-MEMO.md) |
+| CE1789D | Resonance | NO-GO | DERIVED | [Proof](../03-research/phase-1789-current-echo/FINAL-MEMO.md) |
+| CE1789E | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1789-current-echo/FINAL-MEMO.md) |
+| FL1790A | Drift | PROVED | DERIVED | [Proof](../03-research/phase-1790-filtered-line/FINAL-MEMO.md) |
+| FL1790B | Line | PROVED | DERIVED | [Proof](../03-research/phase-1790-filtered-line/FINAL-MEMO.md) |
+| FL1790C | Infrared | NO-GO | DERIVED | [Proof](../03-research/phase-1790-filtered-line/FINAL-MEMO.md) |
+| FL1790D | Test | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1790-filtered-line/FINAL-MEMO.md) |
+| FL1790E | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1790-filtered-line/FINAL-MEMO.md) |
+| QD1791A | Control | PROVED | DERIVED | [Proof](../03-research/phase-1791-quantized-drive/FINAL-MEMO.md) |
+| QD1791B | Tap | PROVED | DERIVED | [Proof](../03-research/phase-1791-quantized-drive/FINAL-MEMO.md) |
+| QD1791C | Budget | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1791-quantized-drive/FINAL-MEMO.md) |
+| QD1791D | Leakage | NO-GO | DERIVED | [Proof](../03-research/phase-1791-quantized-drive/FINAL-MEMO.md) |
+| QD1791E | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1791-quantized-drive/FINAL-MEMO.md) |
+| SC1792A | Echo | PROVED | DERIVED | [Proof](../03-research/phase-1792-squeezed-controller/FINAL-MEMO.md) |
+| SC1792B | Energy | PROVED | DERIVED | [Proof](../03-research/phase-1792-squeezed-controller/FINAL-MEMO.md) |
+| SC1792C | Tap | PROVED | DERIVED | [Proof](../03-research/phase-1792-squeezed-controller/FINAL-MEMO.md) |
+| SC1792D | Budget | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1792-squeezed-controller/FINAL-MEMO.md) |
+| SC1792E | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1792-squeezed-controller/FINAL-MEMO.md) |
+| CU1793A | Bound | PROVED | DERIVED | [Proof](../03-research/phase-1793-controller-uncertainty/FINAL-MEMO.md) |
+| CU1793B | Gaussian | PROVED | DERIVED | [Proof](../03-research/phase-1793-controller-uncertainty/FINAL-MEMO.md) |
+| CU1793C | Drift | PROVED | DERIVED | [Proof](../03-research/phase-1793-controller-uncertainty/FINAL-MEMO.md) |
+| CU1793D | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1793-controller-uncertainty/FINAL-MEMO.md) |
+| RC1794A | Control | PROVED | DERIVED | [Proof](../03-research/phase-1794-residue-controller/FINAL-MEMO.md) |
+| RC1794B | Privacy | PROVED | DERIVED | [Proof](../03-research/phase-1794-residue-controller/FINAL-MEMO.md) |
+| RC1794C | Orbit | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1794-residue-controller/FINAL-MEMO.md) |
+| RC1794D | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1794-residue-controller/FINAL-MEMO.md) |
+| IL1795A | Field | PROVED | DERIVED | [Proof](../03-research/phase-1795-intrapulse-residue/FINAL-MEMO.md) |
+| IL1795B | Noise | PROVED | DERIVED | [Proof](../03-research/phase-1795-intrapulse-residue/FINAL-MEMO.md) |
+| IL1795C | Orbit | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1795-intrapulse-residue/FINAL-MEMO.md) |
+| IL1795D | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1795-intrapulse-residue/FINAL-MEMO.md) |
+| LF1796A | Timing | PROVED | DERIVED | [Proof](../03-research/phase-1796-loss-feedback/FINAL-MEMO.md) |
+| LF1796B | Power | NO-GO | DERIVED | [Proof](../03-research/phase-1796-loss-feedback/FINAL-MEMO.md) |
+| LF1796C | Orbit | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1796-loss-feedback/FINAL-MEMO.md) |
+| LF1796D | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1796-loss-feedback/FINAL-MEMO.md) |
+| OR1797A | Readout | PROVED | DERIVED | [Proof](../03-research/phase-1797-offline-orbit/FINAL-MEMO.md) |
+| OR1797B | Ceiling | PROVED | DERIVED | [Proof](../03-research/phase-1797-offline-orbit/FINAL-MEMO.md) |
+| OR1797C | Calibration | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1797-offline-orbit/FINAL-MEMO.md) |
+| OR1797D | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1797-offline-orbit/FINAL-MEMO.md) |
+| RP1798A | Optimum | PROVED | DERIVED | [Proof](../03-research/phase-1798-remote-parity/FINAL-MEMO.md) |
+| RP1798B | Line | PROVED | DERIVED | [Proof](../03-research/phase-1798-remote-parity/FINAL-MEMO.md) |
+| RP1798C | Risk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1798-remote-parity/FINAL-MEMO.md) |
+| RP1798D | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1798-remote-parity/FINAL-MEMO.md) |
+| LT1799A | Loading | PROVED | DERIVED | [Proof](../03-research/phase-1799-local-parity-train/FINAL-MEMO.md) |
+| LT1799B | Train | PROVED | DERIVED | [Proof](../03-research/phase-1799-local-parity-train/FINAL-MEMO.md) |
+| LT1799C | Dump | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1799-local-parity-train/FINAL-MEMO.md) |
+| LT1799D | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1799-local-parity-train/FINAL-MEMO.md) |
+| ST1800A | Kernel | PROVED | DERIVED | [Proof](../03-research/phase-1800-short-train/FINAL-MEMO.md) |
+| ST1800B | Joint | PROVED | DERIVED | [Proof](../03-research/phase-1800-short-train/FINAL-MEMO.md) |
+| ST1800C | Separate | PROVED | DERIVED | [Proof](../03-research/phase-1800-short-train/FINAL-MEMO.md) |
+| ST1800D | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1800-short-train/FINAL-MEMO.md) |
+| SR1801A | Supply | PROVED | DERIVED | [Proof](../03-research/phase-1801-sublattice-reset/FINAL-MEMO.md) |
+| SR1801B | Delivery | PROVED | DERIVED | [Proof](../03-research/phase-1801-sublattice-reset/FINAL-MEMO.md) |
+| SR1801C | Bias | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1801-sublattice-reset/FINAL-MEMO.md) |
+| SR1801D | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1801-sublattice-reset/FINAL-MEMO.md) |
+| PR1802A | Chain | PROVED | DERIVED | [Proof](../03-research/phase-1802-passive-reset/FINAL-MEMO.md) |
+| PR1802B | Pulse | PROVED | DERIVED | [Proof](../03-research/phase-1802-passive-reset/FINAL-MEMO.md) |
+| PR1802C | Supply | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1802-passive-reset/FINAL-MEMO.md) |
+| PR1802D | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1802-passive-reset/FINAL-MEMO.md) |
+| PS1803A | Timing | PROVED | DERIVED | [Proof](../03-research/phase-1803-private-sign-reset/FINAL-MEMO.md) |
+| PS1803B | Signs | PROVED | DERIVED | [Proof](../03-research/phase-1803-private-sign-reset/FINAL-MEMO.md) |
+| PS1803C | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1803-private-sign-reset/FINAL-MEMO.md) |
+| PS1803D | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1803-private-sign-reset/FINAL-MEMO.md) |
+| CG1804A | Grid | PROVED | DERIVED | [Proof](../03-research/phase-1804-clock-guard/FINAL-MEMO.md) |
+| CG1804B | Slots | PROVED | DERIVED | [Proof](../03-research/phase-1804-clock-guard/FINAL-MEMO.md) |
+| CG1804C | Risk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1804-clock-guard/FINAL-MEMO.md) |
+| CG1804D | Alias | NO-GO | DERIVED | [Proof](../03-research/phase-1804-clock-guard/FINAL-MEMO.md) |
+| CG1804E | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1804-clock-guard/FINAL-MEMO.md) |
+| RC1805A | Grid | PROVED | DERIVED | [Proof](../03-research/phase-1805-returning-contacts/FINAL-MEMO.md) |
+| RC1805B | Memory | PROVED | DERIVED | [Proof](../03-research/phase-1805-returning-contacts/FINAL-MEMO.md) |
+| RC1805C | Purity | PROVED | DERIVED | [Proof](../03-research/phase-1805-returning-contacts/FINAL-MEMO.md) |
+| RC1805D | Transfer | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1805-returning-contacts/FINAL-MEMO.md) |
+| RC1805E | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1805-returning-contacts/FINAL-MEMO.md) |
+| IM1806A | Schedule | PROVED | DERIVED | [Proof](../03-research/phase-1806-intermittent-memory/FINAL-MEMO.md) |
+| IM1806B | History | PROVED | DERIVED | [Proof](../03-research/phase-1806-intermittent-memory/FINAL-MEMO.md) |
+| IM1806C | Purity | PROVED | DERIVED | [Proof](../03-research/phase-1806-intermittent-memory/FINAL-MEMO.md) |
+| IM1806D | Transfer | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1806-intermittent-memory/FINAL-MEMO.md) |
+| IM1806E | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1806-intermittent-memory/FINAL-MEMO.md) |
+| TC1807A | Distance | PROVED | DERIVED | [Proof](../03-research/phase-1807-thermal-compression/FINAL-MEMO.md) |
+| TC1807B | Trace | PROVED | DERIVED | [Proof](../03-research/phase-1807-thermal-compression/FINAL-MEMO.md) |
+| TC1807C | Restriction | PROVED | DERIVED | [Proof](../03-research/phase-1807-thermal-compression/FINAL-MEMO.md) |
+| TC1807D | Risk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1807-thermal-compression/FINAL-MEMO.md) |
+| TC1807E | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1807-thermal-compression/FINAL-MEMO.md) |
+| CI1808A | Support | PROVED | DERIVED | [Proof](../03-research/phase-1808-causal-influence/FINAL-MEMO.md) |
+| CI1808B | Influence | PROVED | DERIVED | [Proof](../03-research/phase-1808-causal-influence/FINAL-MEMO.md) |
+| CI1808C | Train | PROVED | DERIVED | [Proof](../03-research/phase-1808-causal-influence/FINAL-MEMO.md) |
+| CI1808D | Risk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1808-causal-influence/FINAL-MEMO.md) |
+| CI1808E | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1808-causal-influence/FINAL-MEMO.md) |
+| GI1809A | Influence | PROVED | DERIVED | [Proof](../03-research/phase-1809-graded-influence/FINAL-MEMO.md) |
+| GI1809B | Pairing | PROVED | DERIVED | [Proof](../03-research/phase-1809-graded-influence/FINAL-MEMO.md) |
+| GI1809C | Sharpness | PROVED | DERIVED | [Proof](../03-research/phase-1809-graded-influence/FINAL-MEMO.md) |
+| GI1809D | Train | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1809-graded-influence/FINAL-MEMO.md) |
+| GI1809E | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1809-graded-influence/FINAL-MEMO.md) |
+| DI1810A | Contour | PROVED | DERIVED | [Proof](../03-research/phase-1810-contour-influence/FINAL-MEMO.md) |
+| DI1810B | Tail | PROVED | DERIVED | [Proof](../03-research/phase-1810-contour-influence/FINAL-MEMO.md) |
+| DI1810C | Dynamics | PROVED | DERIVED | [Proof](../03-research/phase-1810-contour-influence/FINAL-MEMO.md) |
+| DI1810D | Readout | PROVED | DERIVED | [Proof](../03-research/phase-1810-contour-influence/FINAL-MEMO.md) |
+| DI1810E | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1810-contour-influence/FINAL-MEMO.md) |
+| DP1811A | Flags | NO-GO | DERIVED | [Proof](../03-research/phase-1811-driven-parity/FINAL-MEMO.md) |
+| DP1811B | Drive | PROVED | DERIVED | [Proof](../03-research/phase-1811-driven-parity/FINAL-MEMO.md) |
+| DP1811C | Nulls | PROVED | DERIVED | [Proof](../03-research/phase-1811-driven-parity/FINAL-MEMO.md) |
+| DP1811D | Inference | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1811-driven-parity/FINAL-MEMO.md) |
+| DP1811E | Replay | NUMERICAL | DERIVED | [Proof](../03-research/phase-1811-driven-parity/FINAL-MEMO.md) |
+| PE1812A | Record | PROVED | DERIVED | [Proof](../03-research/phase-1812-passive-emulator/FINAL-MEMO.md) |
+| PE1812B | Charge | PROVED | DERIVED | [Proof](../03-research/phase-1812-passive-emulator/FINAL-MEMO.md) |
+| PE1812C | Gate | NUMERICAL | DERIVED | [Proof](../03-research/phase-1812-passive-emulator/FINAL-MEMO.md) |
+| PE1812D | Parity | PROVED | DERIVED | [Proof](../03-research/phase-1812-passive-emulator/FINAL-MEMO.md) |
+| PE1812E | Calibration | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1812-passive-emulator/FINAL-MEMO.md) |
+| CT1813A | Moments | PROVED | DERIVED | [Proof](../03-research/phase-1813-copy-threshold/FINAL-MEMO.md) |
+| CT1813B | Contrast | PROVED | DERIVED | [Proof](../03-research/phase-1813-copy-threshold/FINAL-MEMO.md) |
+| CT1813C | Window | PROVED | DERIVED | [Proof](../03-research/phase-1813-copy-threshold/FINAL-MEMO.md) |
+| CT1813D | Calibration | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1813-copy-threshold/FINAL-MEMO.md) |
+| CT1813E | Loss | NUMERICAL | DERIVED | [Proof](../03-research/phase-1813-copy-threshold/FINAL-MEMO.md) |
+| LF1814A | Full | PROVED | DERIVED | [Proof](../03-research/phase-1814-loss-flags/FINAL-MEMO.md) |
+| LF1814B | Necessity | PROVED | DERIVED | [Proof](../03-research/phase-1814-loss-flags/FINAL-MEMO.md) |
+| LF1814C | Threshold | PROVED | DERIVED | [Proof](../03-research/phase-1814-loss-flags/FINAL-MEMO.md) |
+| LF1814D | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1814-loss-flags/FINAL-MEMO.md) |
+| PD1815A | Dual | PROVED | DERIVED | [Proof](../03-research/phase-1815-pooled-deficit/FINAL-MEMO.md) |
+| PD1815B | Gram | PROVED | DERIVED | [Proof](../03-research/phase-1815-pooled-deficit/FINAL-MEMO.md) |
+| PD1815C | Allocation | PROVED | DERIVED | [Proof](../03-research/phase-1815-pooled-deficit/FINAL-MEMO.md) |
+| PD1815D | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1815-pooled-deficit/FINAL-MEMO.md) |
+| AF1816A | Omission | PROVED | DERIVED | [Proof](../03-research/phase-1816-allocation-frontier/FINAL-MEMO.md) |
+| AF1816B | Independent | PROVED | DERIVED | [Proof](../03-research/phase-1816-allocation-frontier/FINAL-MEMO.md) |
+| AF1816C | Pooling | PROVED | DERIVED | [Proof](../03-research/phase-1816-allocation-frontier/FINAL-MEMO.md) |
+| AF1816D | Checks | NUMERICAL | DERIVED | [Proof](../03-research/phase-1816-allocation-frontier/FINAL-MEMO.md) |
+| SC1817A | Test | PROVED | DERIVED | [Proof](../03-research/phase-1817-score-compatibility/FINAL-MEMO.md) |
+| SC1817B | Gram | PROVED | DERIVED | [Proof](../03-research/phase-1817-score-compatibility/FINAL-MEMO.md) |
+| SC1817C | Bound | PROVED | DERIVED | [Proof](../03-research/phase-1817-score-compatibility/FINAL-MEMO.md) |
+| SC1817D | Signs | NUMERICAL | DERIVED | [Proof](../03-research/phase-1817-score-compatibility/FINAL-MEMO.md) |
+| IS1818A | Test | PROVED | DERIVED | [Proof](../03-research/phase-1818-intact-score/FINAL-MEMO.md) |
+| IS1818B | Gram | PROVED | DERIVED | [Proof](../03-research/phase-1818-intact-score/FINAL-MEMO.md) |
+| IS1818C | Bound | PROVED | DERIVED | [Proof](../03-research/phase-1818-intact-score/FINAL-MEMO.md) |
+| IS1818D | Signs | NUMERICAL | DERIVED | [Proof](../03-research/phase-1818-intact-score/FINAL-MEMO.md) |
+| SD1819A | Ranks | PROVED | DERIVED | [Proof](../03-research/phase-1819-shared-disk/FINAL-MEMO.md) |
+| SD1819B | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1819-shared-disk/FINAL-MEMO.md) |
+| SD1819C | Budget | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1819-shared-disk/FINAL-MEMO.md) |
+| SD1819D | Audit | NUMERICAL | DERIVED | [Proof](../03-research/phase-1819-shared-disk/FINAL-MEMO.md) |
+| ST1820A | Gain | PROVED | DERIVED | [Proof](../03-research/phase-1820-streaming-disk/FINAL-MEMO.md) |
+| ST1820B | Meter | PROVED | DERIVED | [Proof](../03-research/phase-1820-streaming-disk/FINAL-MEMO.md) |
+| ST1820C | Control | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1820-streaming-disk/FINAL-MEMO.md) |
+| ST1820D | Audit | NUMERICAL | DERIVED | [Proof](../03-research/phase-1820-streaming-disk/FINAL-MEMO.md) |
+| NR1821A | Path | PROVED | DERIVED | [Proof](../03-research/phase-1821-noisy-register/FINAL-MEMO.md) |
+| NR1821B | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1821-noisy-register/FINAL-MEMO.md) |
+| NR1821C | Pulses | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1821-noisy-register/FINAL-MEMO.md) |
+| NR1821D | Drift | NO-GO | DERIVED | [Proof](../03-research/phase-1821-noisy-register/FINAL-MEMO.md) |
+| NR1821E | Audit | NUMERICAL | DERIVED | [Proof](../03-research/phase-1821-noisy-register/FINAL-MEMO.md) |
+| BC1822A | Bath | PROVED | DERIVED | [Proof](../03-research/phase-1822-bath-curvature/FINAL-MEMO.md) |
+| BC1822B | Risk | PROVED | DERIVED | [Proof](../03-research/phase-1822-bath-curvature/FINAL-MEMO.md) |
+| BC1822C | Control | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1822-bath-curvature/FINAL-MEMO.md) |
+| BC1822D | Record | NO-GO | DERIVED | [Proof](../03-research/phase-1822-bath-curvature/FINAL-MEMO.md) |
+| BC1822E | Audit | NUMERICAL | DERIVED | [Proof](../03-research/phase-1822-bath-curvature/FINAL-MEMO.md) |
+| FQ1823A | Algebra | PROVED | DERIVED | [Proof](../03-research/phase-1823-frequency-quotient/FINAL-MEMO.md) |
+| FQ1823B | Threshold | PROVED | DERIVED | [Proof](../03-research/phase-1823-frequency-quotient/FINAL-MEMO.md) |
+| FQ1823C | Noise | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1823-frequency-quotient/FINAL-MEMO.md) |
+| FQ1823D | Transfer | PROVED | DERIVED | [Proof](../03-research/phase-1823-frequency-quotient/FINAL-MEMO.md) |
+| FQ1823E | Audit | NUMERICAL | DERIVED | [Proof](../03-research/phase-1823-frequency-quotient/FINAL-MEMO.md) |
+| SR1824A | Planes | PROVED | DERIVED | [Proof](../03-research/phase-1824-shared-rigidity/FINAL-MEMO.md) |
+| SR1824B | Transfer | PROVED | DERIVED | [Proof](../03-research/phase-1824-shared-rigidity/FINAL-MEMO.md) |
+| SR1824C | Region | PROVED | DERIVED | [Proof](../03-research/phase-1824-shared-rigidity/FINAL-MEMO.md) |
+| SR1824D | Signs | NUMERICAL | DERIVED | [Proof](../03-research/phase-1824-shared-rigidity/FINAL-MEMO.md) |
+| PW1825A | Dense | PROVED | DERIVED | [Proof](../03-research/phase-1825-pooling-window/FINAL-MEMO.md) |
+| PW1825B | Local | PROVED | DERIVED | [Proof](../03-research/phase-1825-pooling-window/FINAL-MEMO.md) |
+| PW1825C | Weak | PROVED | DERIVED | [Proof](../03-research/phase-1825-pooling-window/FINAL-MEMO.md) |
+| PW1825D | Audit | NUMERICAL | DERIVED | [Proof](../03-research/phase-1825-pooling-window/FINAL-MEMO.md) |
+| BM1826A | Penalty | PROVED | DERIVED | [Proof](../03-research/phase-1826-balanced-compressions/BALANCED-BOUND.md) |
+| BM1826B | Symmetry | PROVED | DERIVED | [Proof](../03-research/phase-1826-balanced-compressions/BALANCED-BOUND.md) |
+| BM1826C | Strip | NUMERICAL | DERIVED | [Proof](../03-research/phase-1826-balanced-compressions/BALANCED-BOUND.md) |
+| BM1826D | Plane | NO-GO | DERIVED | [Proof](../03-research/phase-1826-balanced-compressions/BALANCED-BOUND.md) |
+| BM1826E | Channel | PROVED | DERIVED | [Proof](../03-research/phase-1826-balanced-compressions/PHYSICAL-TRACE.md) |
+| BM1826F | Scores | NUMERICAL | DERIVED | [Proof](../03-research/phase-1826-balanced-compressions/PHYSICAL-TRACE.md) |
+| BM1826G | Blocks | NO-GO | DERIVED | [Proof](../03-research/phase-1826-balanced-compressions/PHYSICAL-TRACE.md) |
+| BM1826H | Split | NO-GO | DERIVED | [Proof](../03-research/phase-1826-balanced-compressions/REVERSE-TRANSITIONS.md) |
+| BM1826I | Reverse | PROVED | DERIVED | [Proof](../03-research/phase-1826-balanced-compressions/REVERSE-TRANSITIONS.md) |
+| BM1826J | Edge | NUMERICAL | DERIVED | [Proof](../03-research/phase-1826-balanced-compressions/REVERSE-TRANSITIONS.md) |
+| BM1826K | Coupling | PROVED | DERIVED | [Proof](../03-research/phase-1826-balanced-compressions/FINAL-MEMO.md) |
+| BM1826L | Triangle | NUMERICAL | DERIVED | [Proof](../03-research/phase-1826-balanced-compressions/FINAL-MEMO.md) |
+| AP1827A | Trace window | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/TRACE.md) |
+| AP1827B | Scalar test | NO-GO | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/TRACE.md) |
+| AP1827C | Dilution | NO-GO | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/FLAGS.md) |
+| AP1827D | Flag reduction | RETRACTED | KILLED | [Correction](../03-research/phase-1827-asymmetric-pooling/CONCENTRATION.md) · [Original](../03-research/phase-1827-asymmetric-pooling/FLAGS.md) |
+| AP1827E | Mixed rigidity | RETRACTED | KILLED | [Correction](../03-research/phase-1827-asymmetric-pooling/CONCENTRATION.md) · [Original](../03-research/phase-1827-asymmetric-pooling/MIXED.md) |
+| AP1827F | Heterogeneous omissions | RETRACTED | KILLED | [Correction](../03-research/phase-1827-asymmetric-pooling/CONCENTRATION.md) · [Original](../03-research/phase-1827-asymmetric-pooling/IMBALANCE.md) |
+| AP1827G | Direct substitution | NO-GO | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/PAIR-TRACES.md) |
+| AP1827H | Pair envelope | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/PAIR-TRACES.md) |
+| AP1827I | Pair weights | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/PAIR-TRACES.md) |
+| AP1827J | Score transport | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/COUPLED-BLOCKS.md) |
+| AP1827K | Coupled blocks | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/COUPLED-BLOCKS.md) |
+| AP1827L | Uniform local optimality | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/EQUALITY.md) |
+| AP1827M | Wedge Gram | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/WEDGE.md) |
+| AP1827N | Finite departures | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/WEDGE.md) |
+| AP1827O | Combined orders | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/INTERFERENCE.md) |
+| AP1827P | Ten copies | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/INTERFERENCE.md) |
+| AP1827Q | Fractional limit | NO-GO | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/INTERFERENCE.md) |
+| AP1827R | Corrected edges | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/RECIPIENT.md) |
+| AP1827S | Fractional tail | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/RECIPIENT.md) |
+| AP1827T | Mixed endpoints | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/CROSS.md) |
+| AP1827U | Cyclic example | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/CROSS.md) |
+| AP1827V | Graph repair | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/GRAPH.md) |
+| AP1827W | Interior example | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/GRAPH.md) |
+| AP1827X | Lift costs | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/GRAPH.md) |
+| AP1827Y | Vacuum entry | NO-GO | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/CONCENTRATION.md) |
+| AP1827Z | Partner average | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/CONCENTRATION.md) |
+| AP1827AA | Diagonal graphs | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/CONCENTRATION.md) |
+| AP1827AB | Mixed trace | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/TRACE-REPAIR.md) |
+| AP1827AC | Perturbed trace | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/TRACE-REPAIR.md) |
+| AP1827AD | Lifted mean | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/LIFTED-TRACE.md) |
+| AP1827AE | Four copies | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/LIFTED-TRACE.md) |
+| AP1827AF | Unequal reduction | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/UNEQUAL.md) |
+| AP1827AG | Two squares | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/UNEQUAL.md) |
+| AP1827AH | Negative rectangle | NO-GO | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/UNEQUAL.md) |
+| AP1827AI | Priced edges | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/REGULAR.md) |
+| AP1827AJ | Homogeneous square | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/REGULAR.md) |
+| AP1827AK | Cross traffic | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/ROUTING.md) |
+| AP1827AL | Homogeneous routing | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/ROUTING.md) |
+| AP1827AM | Mixed Fourier test | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/ROUTING.md) |
+| AP1827AN | Heterogeneous traffic | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/TRAFFIC.md) |
+| AP1827AO | Full cross fraction | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/TRAFFIC.md) |
+| AP1827AP | Worst endpoint | NO-GO | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/TRAFFIC.md) |
+| AP1827AQ | Graded derivative | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/GRADED.md) |
+| AP1827AR | Unified endpoint | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/GRADED.md) |
+| AP1827AS | Exact derivative | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/MODULAR-COST.md) |
+| AP1827AT | Transition ratios | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/MODULAR-COST.md) |
+| AP1827AU | Matched costs | NO-GO | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/MODULAR-COST.md) |
+| AP1827AV | One endpoint | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/MIXED-EDGES.md) |
+| AP1827AW | Matched closure | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/MIXED-EDGES.md) |
+| AP1827AX | Optimized C rows | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/SPECTRAL-DONORS.md) |
+| AP1827AY | Worst orientation | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/SPECTRAL-DONORS.md) |
+| AP1827AZ | Spectral window | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/SPECTRAL-DONORS.md) |
+| AP1827BA | Coupled floor | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/JOINT-FLOOR.md) |
+| AP1827BB | Extended spectral window | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/JOINT-FLOOR.md) |
+| AP1827BC | Floor obstruction | NO-GO | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/JOINT-FLOOR.md) |
+| AP1827BD | Blind quadrature | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/BLIND-PLANE.md) |
+| AP1827BE | Singular exclusions | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/BLIND-PLANE.md) |
+| AP1827BF | Uniform ceiling | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/BLIND-PLANE.md) |
+| AP1827BG | Principal angle extremum | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/ANGLES.md) |
+| AP1827BH | Uniform 13/20 | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/ANGLES.md) |
+| AP1827BI | Inverse penalty averaging | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/SPLIT-ANGLES.md) |
+| AP1827BJ | Ordered spectral cover | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/SPLIT-ANGLES.md) |
+| AP1827BK | Complementary loss | NO-GO | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/SPLIT-ANGLES.md) |
+| AP1827BL | Complementary tests | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/COMPLEMENT.md) |
+| AP1827BM | Retained rank | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/COMPLEMENT.md) |
+| AP1827BN | Rank transfer | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/RATE-TRANSFER.md) |
+| AP1827BO | Reflected score meter | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/RATE-TRANSFER.md) |
+| AP1827BP | Two budget tests | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/RATE-TRANSFER.md) |
+| AP1827BQ | Signed tilted tests | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/HIGH-RATE.md) |
+| AP1827BR | Two local lines | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/HIGH-RATE.md) |
+| AP1827BS | High-rate optimum | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/HIGH-RATE.md) |
+| AP1827BT | Angular cost | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/ANGLE-COST.md) |
+| AP1827BU | Joint rank comparison | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/ANGLE-COST.md) |
+| AP1827BV | Scalar tuning obstruction | NO-GO | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/ANGLE-COST.md) |
+| AP1827BW | Frame extremum | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/FRAME.md) |
+| AP1827BX | Frame perturbation | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/FRAME.md) |
+| AP1827BY | Local relaxation limit | NO-GO | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/FRAME.md) |
+| AP1827BZ | Two-way reciprocal estimate | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/PARTNER-ODDS.md) |
+| AP1827CA | Unrestricted partner pooling | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/PARTNER-ODDS.md) |
+| AP1827CB | Mixed transfer costs | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/FLAG-ODDS.md) |
+| AP1827CC | Low trace mixed routing | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/FLAG-ODDS.md) |
+| AP1827CD | All triple projections | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/FULL-TRIPLES.md) |
+| AP1827CE | Hybrid rank comparison | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/HYBRID-SITES.md) |
+| AP1827CF | Same-site obstruction | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/HYBRID-SITES.md) |
+| AP1827CG | Mixed reverse prices | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/REVERSE-CUT.md) |
+| AP1827CH | Coupled localization | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/REVERSE-CUT.md) |
+| AP1827CI | Uniform lift | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/UNIFORM-LIFT.md) |
+| AP1827CJ | Nonaligned stress family | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/UNIFORM-LIFT.md) |
+| AP1827CK | Derivative gap | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/LIFT-GAP.md) |
+| AP1827CL | Heterogeneous leakage | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/LIFT-GAP.md) |
+| AP1827CM | Stress radius | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/LIFT-GAP.md) |
+| AP1827CN | Frame repair | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/FRAME-LIFT.md) |
+| AP1827CO | Permutation leakage | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/FRAME-LIFT.md) |
+| AP1827CP | Internal parity | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/OVERLAP.md) |
+| AP1827CQ | Routing moment | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/OVERLAP.md) |
+| AP1827CR | Phase concentration | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/OVERLAP.md) |
+| AP1827CS | Local parity budget | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/LOCAL-PARITY.md) |
+| AP1827CT | General linear price | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/LOCAL-PARITY.md) |
+| AP1827CU | Optimized phase exclusion | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/LOCAL-PARITY.md) |
+| AP1827CV | Local returns | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/RECENTER.md) |
+| AP1827CW | Ideal derivative | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/RECENTER.md) |
+| AP1827CX | Mean deficit | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/RECENTER.md) |
+| AP1827CY | Conditional rigidity | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/RECENTER.md) |
+| AP1827CZ | Inverse stability | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/RIGIDITY.md) |
+| AP1827DA | Direct stability | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/RIGIDITY.md) |
+| AP1827DB | Two-sided mixing window | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/MIXING.md) |
+| AP1827DC | Eligible spectral mass | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/MIXING.md) |
+| AP1827DD | Two local prices | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/INCIDENCE.md) |
+| AP1827DE | Edge capacity | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/INCIDENCE.md) |
+| AP1827DF | Incidence compensation | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/INCIDENCE.md) |
+| AP1827DG | Four-site obstruction | NO-GO | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/INCIDENCE.md) |
+| AP1827DH | Matching corrections | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/MATCHING-CYCLE.md) |
+| AP1827DI | Overlapping lifts | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/RECIPROCAL.md) |
+| AP1827DJ | Distributed lifts | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/DISTRIBUTED.md) |
+| AP1827DK | Residual norm | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/NEIGHBOR.md) |
+| AP1827DL | Rank rigidity | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/NEIGHBOR.md) |
+| AP1827DM | Local lift bound | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/SPECTRAL-LIFTS.md) |
+| AP1827DN | Residual separation | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/SPECTRAL-LIFTS.md) |
+| AP1827DO | Fixed counts | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/FLAG-COUNTER.md) |
+| AP1827DP | [Units and risk correction](../03-research/phase-1827-asymmetric-pooling/DISK-RISK.md) · Conditional trace | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/FLAG-COUNTER.md) |
+| AP1827DQ | [Units and risk correction](../03-research/phase-1827-asymmetric-pooling/DISK-RISK.md) · Disk risk | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/FLAG-COUNTER.md) |
+| AP1827DR | Loss calibration | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/FLAG-COUNTER.md) |
+| AP1827DS | Flag simulation | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/FREE-FLAGS.md) |
+| AP1827DT | [Units and risk correction](../03-research/phase-1827-asymmetric-pooling/DISK-RISK.md) · Free flag optimum | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/FREE-FLAGS.md) |
+| AP1827DU | [Units and risk correction](../03-research/phase-1827-asymmetric-pooling/DISK-RISK.md) · Free flag risk | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/FREE-FLAGS.md) |
+| AP1827DV | Flag side state | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/TWO-OUTPUTS.md) |
+| AP1827DW | Joint likelihood | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/TWO-OUTPUTS.md) |
+| AP1827DX | [Units and risk correction](../03-research/phase-1827-asymmetric-pooling/DISK-RISK.md) · Opposite ports | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/TWO-OUTPUTS.md) |
+| AP1827DY | Plane readout | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/PLANE-READOUT.md) |
+| AP1827DZ | [Units and risk correction](../03-research/phase-1827-asymmetric-pooling/DISK-RISK.md) · Parallel responses | NO-GO | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/PLANE-READOUT.md) |
+| AP1827EA | [Units and risk correction](../03-research/phase-1827-asymmetric-pooling/DISK-RISK.md) · Uniform plane comparison | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/PLANE-BOUND.md) |
+| AP1827EB | Equal-bit obstruction | NO-GO | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/PLANE-BOUND.md) |
+| AP1827EC | [Units and risk correction](../03-research/phase-1827-asymmetric-pooling/DISK-RISK.md) · Free sites and planes | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/ALL-SEPARATIONS.md) |
+| AP1827ED | Trace normalization | RETRACTED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/DISK-RISK.md) |
+| AP1827EE | Repaired finite bounds | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/DISK-RISK.md) |
+| AP1827EF | Two-port disk risk | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/DISK-RISK.md) |
+| AP1827EG | Calibrated disk risk | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/DISK-RISK.md) |
+| AP1827EH | Finite response frontier | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/FINITE-FRONTIER.md) |
+| AP1827EI | Necessary attenuation | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/FINITE-FRONTIER.md) |
+| AP1827EJ | Prior barrier | NO-GO | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/FINITE-FRONTIER.md) |
+| AP1827EK | Radial sufficient threshold | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/FINITE-FRONTIER.md) |
+| AP1827EL | Four-outcome envelope | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/SCORE-ENVELOPE.md) |
+| AP1827EM | Unrestricted risk comparison | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/SCORE-ENVELOPE.md) |
+| AP1827EN | Small-budget obstruction | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/SCORE-ENVELOPE.md) |
+| AP1827EO | Projected coincidence | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/CURVATURE.md) |
+| AP1827EP | Knot envelope | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/CURVATURE.md) |
+| AP1827EQ | Six million inputs | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/CURVATURE.md) |
+| AP1827ER | Outer extension barrier | NO-GO | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/CURVATURE.md) |
+| AP1827ES | Diagonal residual dual | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/PORT-DUAL.md) |
+| AP1827ET | Optimal Fourier ports | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/PORT-DUAL.md) |
+| AP1827EU | Pointwise trace obstruction | NO-GO | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/PORT-DUAL.md) |
+| AP1827EV | Directional finite comparison | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/DIRECTIONAL.md) |
+| AP1827EW | Uniform separate-arm comparison | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/DIRECTIONAL.md) |
+| AP1827EX | Off-center tilt | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/DIRECTIONAL.md) |
+| AP1827EY | Transverse center loss | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/DIRECTIONAL.md) |
+| AP1827EZ | Global graph localization | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/DIRECTIONAL.md) |
+| AP1827FA | Tangent localization | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/CHARGE-GAP.md) |
+| AP1827FB | Charge necessity | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/CHARGE-GAP.md) |
+| AP1827FC | Equal flags with charge | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/CHARGE-GAP.md) |
+| AP1827FD | Mixed flags with charge | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/CHARGE-GAP.md) |
+| AP1827FE | Sharp asymptotic risk | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/CHARGE-GAP.md) |
+| AP1827FF | Charge premium | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/CHARGE-GAP.md) |
+| AP1827FG | Adaptive curvature | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/CHARGE-GAP.md) |
+| AP1827FH | Half-disk stress test | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/ALL-PARTNER-QUADRATIC.md) |
+| AP1827FI | All-count quadratic rank law | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/ALL-PARTNER-QUADRATIC.md) |
+| AP1827FJ | Signed triangle rank | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/COMPLEMENTARY-ROUTES.md) |
+| AP1827FK | Complementary traffic | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/COMPLEMENTARY-ROUTES.md) |
+| AP1827FL | Shared edges and affine price | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/COMPLEMENTARY-ROUTES.md) |
+| AP1827FM | Harmonic tail credit | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/COMPLEMENTARY-ROUTES.md) |
+| AP1827FN | Single endpoint flag correction | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/COMPLEMENTARY-ROUTES.md) |
+| AP1827FO | Fractional mixed endpoints | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/COMPLEMENTARY-ROUTES.md) |
+| AP1827FP | Second angular penalty | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/COMPLEMENTARY-ROUTES.md) |
+| AP1827FQ | Branch overlap with correction interference | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/COMPLEMENTARY-ROUTES.md) |
+| AP1827FR | Hybrid stability | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/HYBRID-STABILITY.md) |
+| AP1827FS | Extensive deficit necessity | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/HYBRID-STABILITY.md) |
+| AP1827FT | Spectral spread planes | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/SPECTRAL-SPREAD.md) |
+| AP1827FU | Vanishing-mixing frontier | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/SPECTRAL-SPREAD.md) |
+| AP1827FV | Stable fixed-spread comparison | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/SPECTRAL-SPREAD.md) |
+| AP1827FW | Exterior wedge price | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/EXTERIOR-WEDGE.md) |
+| AP1827FX | Remote trace funding | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/EXTERIOR-WEDGE.md) |
+| AP1827FY | Branch replacement law | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/EXTERIOR-WEDGE.md) |
+| AP1827FZ | Bank spectral condition | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/EXTERIOR-WEDGE.md) |
+| AP1827GA | Full pooled fibres | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/POOLED-FIBRES.md) |
+| AP1827GB | Equal blocks | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/POOLED-FIBRES.md) |
+| AP1827GC | Disk and radius risks | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/POOLED-FIBRES.md) |
+| AP1827GD | Tangent quotient | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/VIRTUAL-SCORES.md) |
+| AP1827GE | Robust quotient | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/VIRTUAL-SCORES.md) |
+| AP1827GF | Coherent stability | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/COHERENT-LEAKAGE.md) |
+| AP1827GG | Delocalized exclusion | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/COHERENT-LEAKAGE.md) |
+| AP1827GH | Bounded purification correction | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/FINITE-ANGLES.md) |
+| AP1827GI | Finite-angle stability | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/FINITE-ANGLES.md) |
+| AP1827GJ | Partition criterion | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/FINITE-ANGLES.md) |
+| AP1827GK | Two outputs | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/MAJORITY.md) |
+| AP1827GL | Majority decomposition | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/MAJORITY.md) |
+| AP1827GM | Conditional contraction | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/MAJORITY.md) |
+| AP1827GN | Two-source ranks | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/MAJORITY.md) |
+| AP1827GO | Two discarded modes | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/TWO-MISSES.md) |
+| AP1827GP | Two-discard rigidity | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/TWO-MISSES.md) |
+| AP1827GQ | Reference risk metric | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/REFERENCE-LOSS.md) |
+| AP1827GR | Residual trace margin | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/REFERENCE-LOSS.md) |
+| AP1827GS | Complementary angle restrictions | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/REFERENCE-LOSS.md) |
+| AP1827GT | Counted shared row | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/SHARED-ROW.md) |
+| AP1827GTa | Unmeasured shared row | NO-GO | KILLED | [Proof](../03-research/phase-1827-asymmetric-pooling/SHARED-ROW.md) |
+| AP1827GU | Five-mode interference | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/SHARED-ROW.md) |
+| AP1827GV | Loss-independent readout | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/SHARED-ROW.md) |
+| AP1827GW | One fractional angle | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/SHARED-ROW.md) |
+| AP1827GX | Five-mode Fisher audit | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/FIVE-RISK.md) |
+| AP1827GY | Collective lower bound | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/FIVE-RISK.md) |
+| AP1827GZ | Self-calibrating independent allocation | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/FIVE-RISK.md) |
+| AP1827HA | GU estimation advantage | NO-GO | KILLED | [Proof](../03-research/phase-1827-asymmetric-pooling/FIVE-RISK.md) |
+| AP1827HB | Two partners | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/DUAL-FLAGS.md) |
+| AP1827HC | Three partners | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/DUAL-FLAGS.md) |
+| AP1827HD | Fixed allocation | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/DUAL-FLAGS.md) |
+| AP1827HE | Flexible allocation | NO-GO | KILLED | [Proof](../03-research/phase-1827-asymmetric-pooling/DUAL-FLAGS.md) |
+| AP1827HF | Flag-controlled counts | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/SWITCHED-COUNTS.md) |
+| AP1827HG | Nominal score table | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/SWITCHED-COUNTS.md) |
+| AP1827HH | Independent pair converse | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/SWITCHED-COUNTS.md) |
+| AP1827HI | Pair-local separation | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/SWITCHED-COUNTS.md) |
+| AP1827HJ | Differential transmission | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/LATENCY.md) |
+| AP1827HK | Adverse storage regime | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/LATENCY.md) |
+| AP1827HL | Slew-limited slot | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/LATENCY.md) |
+| AP1827HM | Visibility fibres | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/PHASE-MEMORY.md) |
+| AP1827HN | Robust phase record | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/PHASE-MEMORY.md) |
+| AP1827HO | Pulse dephasing | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/PHASE-MEMORY.md) |
+| AP1827HP | Visibility nuisance path | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/PHASE-MEMORY.md) |
+| AP1827HQ | Calibration shot cost | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/PHASE-MEMORY.md) |
+| AP1827HR | Internal visibility | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/INTERNAL-PHASE.md) |
+| AP1827HS | Simultaneous calibration | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/INTERNAL-PHASE.md) |
+| AP1827HT | Passive null ceiling | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/INTERNAL-PHASE.md) |
+| AP1827HU | Residual nuisance cost | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/INTERNAL-PHASE.md) |
+| AP1827HV | Static partner trace | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/STORAGE-ECHO.md) |
+| AP1827HW | Blind Markov control | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/STORAGE-ECHO.md) |
+| AP1827HX | Three-rail echo | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/STORAGE-ECHO.md) |
+| AP1827HY | Hold histories | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/MIXED-STORAGE.md) |
+| AP1827HZ | Simultaneous noise | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/MIXED-STORAGE.md) |
+| AP1827IA | Idle converse | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/MIXED-STORAGE.md) |
+| AP1827IB | Thermal aperture | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/THERMAL-LOADER.md) |
+| AP1827IC | Resonant capture | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/THERMAL-LOADER.md) |
+| AP1827ID | Whole-window clustering | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/SHARED-SEA.md) |
+| AP1827IE | Shared train risk | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/SHARED-SEA.md) |
+| AP1827IF | Parity cancellation | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/EDGE-TRAIN.md) |
+| AP1827IG | Long guard | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/EDGE-TRAIN.md) |
+| AP1827IH | Short guard | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/EDGE-TRAIN.md) |
+| AP1827II | Causal disk emission | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/CAUSAL-DRAIN.md) |
+| AP1827IJ | Undrained covariance | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/CAUSAL-DRAIN.md) |
+| AP1827IK | Stationary drain | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/CAUSAL-DRAIN.md) |
+| AP1827IL | Equilibrium conditioning | NO-GO | KILLED | [Proof](../03-research/phase-1827-asymmetric-pooling/WARM-PORTS.md) |
+| AP1827IM | Occupied thermal ports | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/WARM-PORTS.md) |
+| AP1827IN | Bare sea separability | NO-GO | KILLED | [Proof](../03-research/phase-1827-asymmetric-pooling/SEA-PAIR.md) |
+| AP1827IO | Fractional interval bound | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/SEA-PAIR.md) |
+| AP1827IP | Parity divergence | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/PARITY-DIVERGENCE.md) |
+| AP1827IQ | Bare causal guard | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/PARITY-DIVERGENCE.md) |
+| AP1827IR | Directional regression | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/SCORE-TRANSFER.md) |
+| AP1827IS | Adaptive causal scores | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/SCORE-TRANSFER.md) |
+| AP1827IT | Local score cancellation | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/LOCAL-SCORE.md) |
+| AP1827IU | Weighted tail | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/LOCAL-SCORE.md) |
+| AP1827IV | Disconnected feedback | NO-GO | KILLED | [Proof](../03-research/phase-1827-asymmetric-pooling/FEEDBACK-PAIRS.md) |
+| AP1827IW | Prefix score support | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/FEEDBACK-PAIRS.md) |
+| AP1827IX | Physical deletion ratio | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/PATH-CONTROL.md) |
+| AP1827IY | Matched sharp line | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/PATH-CONTROL.md) |
+| AP1827IZ | Common bath simulation | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/BATH-SIMULATION.md) |
+| AP1827JA | Matched rare outcomes | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/BATH-SIMULATION.md) |
+| AP1827JB | Low temporal directions | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/BATH-SIMULATION.md) |
+| AP1827JC | Sparse unrestricted access | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/BATH-SIMULATION.md) |
+| AP1827JD | Discarded tangent | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/FLAG-PRICE.md) |
+| AP1827JE | Flag orientation | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/FLAG-PRICE.md) |
+| AP1827JF | Dense low transmission | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/FLAG-PRICE.md) |
+| AP1827JG | One shared bath mode | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/SINGLE-BATH.md) |
+| AP1827JH | Dense one-mode access | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/SINGLE-BATH.md) |
+| AP1827JI | Noisy flag trace | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/SINGLE-BATH.md) |
+| AP1827JJ | Asymmetric sea herald | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/ONLINE-PAIR.md) |
+| AP1827JK | Online disk witness | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/ONLINE-PAIR.md) |
+| AP1827JL | One-sided spectral cost | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/HERALD-CEILING.md) |
+| AP1827JM | Visibility-independent obstruction | NO-GO | KILLED | [Proof](../03-research/phase-1827-asymmetric-pooling/HERALD-CEILING.md) |
+| AP1827JN | Fixed pair ceiling | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/HERALD-CEILING.md) |
+| AP1827JO | Triplet envelope | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/ADJACENT-GAIN.md) |
+| AP1827JP | Sharpness at contact | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/ADJACENT-GAIN.md) |
+| AP1827JQ | Finite adjacent cost | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/ADJACENT-GAIN.md) |
+| AP1827JR | Unequal qubit optimum | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/PAIR-OPTIMUM.md) |
+| AP1827JS | Branch triggering | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/PAIR-OPTIMUM.md) |
+| AP1827JT | Charge ceiling | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/PAIR-OPTIMUM.md) |
+| AP1827JU | Local reference | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/PAIR-REFERENCE.md) |
+| AP1827JV | Paired transfer | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/PAIR-REFERENCE.md) |
+| AP1827JW | Even transfer | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/PAIR-REFERENCE.md) |
+| AP1827JX | Biased orbit law | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/BELL-BIAS.md) |
+| AP1827JY | Bell record | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/BELL-BIAS.md) |
+| AP1827JZ | One-way seed | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/FILTER-GAIN.md) |
+| AP1827KA | Filtered pairs | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/FILTER-GAIN.md) |
+| AP1827KB | Normal control | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/FILTER-GAIN.md) |
+| AP1827KC | Thermal normal ceiling | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/RESET-GAP.md) |
+| AP1827KD | Stored pair separation | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/RESET-GAP.md) |
+| AP1827KE | Thermal contact | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/CONTACT.md) |
+| AP1827KF | Adaptive contact | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/CONTACT.md) |
+| AP1827KG | Common parent | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/CONTACT.md) |
+| AP1827KH | Contact separation | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/CONTACT.md) |
+| AP1827KI | Occupation dispersion | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/COLD-EDGE.md) |
+| AP1827KJ | Cold filtered ceiling | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/COLD-EDGE.md) |
+| AP1827KK | Sharp edge comparison | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/COLD-EDGE.md) |
+| AP1827KL | Rare quantum delivery | PROVED | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/WEAK-RECORD.md) |
+| AP1827KM | Continuum weak transfer | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1827-asymmetric-pooling/WEAK-RECORD.md) |
+| EC1828A | Uniform multiplicative curvature bounds. | PROVED | DERIVED | [Proof](../03-research/phase-1828-entropy-curvature/CURVATURE.md) |
+| EC1828B | Exact three-term identity. | PROVED | DERIVED | [Proof](../03-research/phase-1828-entropy-curvature/CURVATURE.md) |
+| EC1828C | One channel controls every tangent. | PROVED | DERIVED | [Proof](../03-research/phase-1828-entropy-curvature/CURVATURE.md) |
+| EC1828D | Each term can occur alone. | PROVED | DERIVED | [Proof](../03-research/phase-1828-entropy-curvature/CURVATURE.md) |
+| EC1828E | Exact classical slack (unit bound audited in Z). | PROVED | DERIVED | [Proof](../03-research/phase-1828-entropy-curvature/CLASSICAL-RECOVERY.md) |
+| EC1828F | Uniform matrix and alphabet bounds. | PROVED | DERIVED | [Proof](../03-research/phase-1828-entropy-curvature/CLASSICAL-RECOVERY.md) |
+| EC1828G | Preserving symmetric information need not allow recovery. | NO-GO | KNOWN | [Proof](../03-research/phase-1828-entropy-curvature/CLASSICAL-RECOVERY.md) |
+| EC1828H | Exact projection slack for averaged recovery (bound audited in Z). | PROVED | DERIVED | [Proof](../03-research/phase-1828-entropy-curvature/HYBRID.md) |
+| EC1828I | Unrotated recovery violates the unit score bound. | NO-GO | DERIVED | [Proof](../03-research/phase-1828-entropy-curvature/HYBRID.md) |
+| EC1828J | Exact weighted modular domain. | PROVED | DERIVED | [Proof](../03-research/phase-1828-entropy-curvature/DOMAIN.md) |
+| EC1828K | Same sharp identity on the finite form domain. | PROVED | DERIVED | [Proof](../03-research/phase-1828-entropy-curvature/DOMAIN.md) |
+| EC1828L | Equal velocities can have different curvature. | NO-GO | DERIVED | [Proof](../03-research/phase-1828-entropy-curvature/DOMAIN.md) |
+| EC1828M | Exactly a common abelian centralizer representation. | PROVED | DERIVED | [Proof](../03-research/phase-1828-entropy-curvature/DOMAIN.md) |
+| EC1828N | Both bounds use one signed modular law. | PROVED | DERIVED | [Proof](../03-research/phase-1828-entropy-curvature/PREPARATION.md) |
+| EC1828O | Exact attainable envelope for two score directions. | PROVED | DERIVED | [Proof](../03-research/phase-1828-entropy-curvature/PREPARATION.md) |
+| EC1828P | Strict improvement at fixed score units with access to a second mode. | PROVED | DERIVED | [Proof](../03-research/phase-1828-entropy-curvature/PREPARATION.md) |
+| EC1828Q | Signed law reweighted by four times squared spectral coordinate. | PROVED | DERIVED | [Proof](../03-research/phase-1828-entropy-curvature/FIXED-SHIFT.md) |
+| EC1828R | Sharp two-mode minimum. | PROVED | DERIVED | [Proof](../03-research/phase-1828-entropy-curvature/FIXED-SHIFT.md) |
+| EC1828S | Trace improvement above 35.3 percent in the specified trial. | PROVED | DERIVED | [Proof](../03-research/phase-1828-entropy-curvature/FIXED-SHIFT.md) |
+| EC1828T | Sharp trace supremum approached with divergent curvature. | PROVED | DERIVED | [Proof](../03-research/phase-1828-entropy-curvature/FIXED-SHIFT.md) |
+| EC1828U | Exact trace between 1.804 and 1.805. | PROVED | DERIVED | [Proof](../03-research/phase-1828-entropy-curvature/SEPARABLE.md) |
+| EC1828V | Trace below 1.761 for arbitrary readout. | PROVED | DERIVED | [Proof](../03-research/phase-1828-entropy-curvature/SEPARABLE.md) |
+| EC1828W | Faithful separable trace above 2.4426. | NO-GO | DERIVED | [Proof](../03-research/phase-1828-entropy-curvature/SEPARABLE.md) |
+| EC1828X | Sharp separable variance floor above the trial. | PROVED | DERIVED | [Proof](../03-research/phase-1828-entropy-curvature/SEPARABLE.md) |
+| EC1828Y | Hollands bounds measured entropy after averaging. | CITED | KNOWN | [Proof](../03-research/phase-1828-entropy-curvature/RECOVERY-AUDIT.md) |
+| EC1828Z | Unit score inequality follows directly from Hollands. | PROVED | KILLED | [Proof](../03-research/phase-1828-entropy-curvature/RECOVERY-AUDIT.md) |
+| EC1828AA | Exact integrated slack below twice the curvature drop for positive drop. | PROVED | DERIVED | [Proof](../03-research/phase-1828-entropy-curvature/RECOVERY-AUDIT.md) |
+| EC1828AB | Labelled unit factor fails at odds four. | NO-GO | DERIVED | [Proof](../03-research/phase-1828-entropy-curvature/RECOVERY-AUDIT.md) |
+| EC1828AC | Sharp labelled coefficient with and without spectral floor. | PROVED | DERIVED | [Proof](../03-research/phase-1828-entropy-curvature/SHARP-ROTATIONS.md) |
+| EC1828AD | Sharp variational coefficient below 7/4 for labelled classical readout. | PROVED | DERIVED | [Proof](../03-research/phase-1828-entropy-curvature/CLASSICAL-LABEL.md) |
+| EC1828AE | Sharp separate costs with coefficient strictly below the restricted optimum. | PROVED | DERIVED | [Proof](../03-research/phase-1828-entropy-curvature/FULL-ACCESS.md) |
+| EC1828AF | The full-access constant lies between c and C_* even for type III factors. | PROVED | DERIVED | [Proof](../03-research/phase-1828-entropy-curvature/FULL-ACCESS.md) |
+| EC1828AG | Two incompatible questions on three levels can exceed c. | NO-GO | DERIVED | [Proof](../03-research/phase-1828-entropy-curvature/OPTIMAL-FACTOR.md) |
+| EC1828AH | Sharp full-access coefficient C_* over finite lists, including type III factors. | PROVED | DERIVED | [Proof](../03-research/phase-1828-entropy-curvature/OPTIMAL-FACTOR.md) |
+| EC1828AI | Sharp full-access coefficient C_* for exactly two incompatible scores. | PROVED | DERIVED | [Proof](../03-research/phase-1828-entropy-curvature/TWO-QUESTIONS.md) |
+| EC1828AJ | Strict uniform gap at positive normalized mean commutator. | PROVED | DERIVED | [Proof](../03-research/phase-1828-entropy-curvature/WEIGHTED-GAP.md) |
+| EC1828AK | Absolute mean commutator alone cannot lower C_*. | NO-GO | DERIVED | [Proof](../03-research/phase-1828-entropy-curvature/WEIGHTED-GAP.md) |
+| EC1828AL | Canonical shift recovery coefficient strictly below C_* at finite energy budget. | PROVED | DERIVED | [Proof](../03-research/phase-1828-entropy-curvature/WEIGHTED-GAP.md) |
+| EC1828AM | Uniform recovery gap at least a positive constant over signal energy. | PROVED | DERIVED | [Proof](../03-research/phase-1828-entropy-curvature/ENERGY-RATE.md) |
+| EC1828AN | Sharp inverse-energy order even for full-access Fisher-optimal readouts. | PROVED | DERIVED | [Proof](../03-research/phase-1828-entropy-curvature/ENERGY-RATE.md) |
+| EC1828AO | Uniform gap lower bound of cube-root order at fixed deficit. | PROVED | DERIVED | [Proof](../03-research/phase-1828-entropy-curvature/FIXED-DEFICIT.md) |
+| EC1828AP | Sharp inverse cube-root energy order even counting both auxiliary bare energies. | PROVED | DERIVED | [Proof](../03-research/phase-1828-entropy-curvature/FIXED-DEFICIT.md) |
+| EC1828AQ | Exact upper envelope with at most five atoms. | PROVED | DERIVED | [Proof](../03-research/phase-1828-entropy-curvature/FRACTIONAL.md) |
+| EC1828AR | Distinct sharp linear slopes for the general readout class. | PROVED | DERIVED | [Proof](../03-research/phase-1828-entropy-curvature/FRACTIONAL.md) |
+| EC1828AS | Linear order for both full-access Weyl loss floors. | PROVED | DERIVED | [Proof](../03-research/phase-1828-entropy-curvature/FRACTIONAL.md) |
+| EC1828AT | Yang states a finite matrix boundary identity. | CITED | KNOWN | [Proof](../03-research/phase-1828-entropy-curvature/GATE-AUDIT.md) |
+| EC1828AU | Standalone matrix inequality follows from AT. | PROVED | KILLED | [Proof](../03-research/phase-1828-entropy-curvature/GATE-AUDIT.md) |
+| EC1828AV | Compression need not be an algebra. | NO-GO | DERIVED | [Proof](../03-research/phase-1828-entropy-curvature/GATE-AUDIT.md) |
+| EC1828AW | The trace can stay fixed while one score disappears. | PROVED | DERIVED | [Proof](../03-research/phase-1828-entropy-curvature/GATE-AUDIT.md) |
+| DE1829A | Attained primal, least favorable prior and unique normal fixed-prior dual. | PROVED | DERIVED | [Proof](../03-research/phase-1829-delayed-estimation/CERTIFICATE.md) |
+| DE1829B | Continuous decoding need not attain the floor. | NO-GO | DERIVED | [Proof](../03-research/phase-1829-delayed-estimation/CERTIFICATE.md) |
+| DE1829C | Explicit uniform loss bound with finite label and action nets. | PROVED | DERIVED | [Proof](../03-research/phase-1829-delayed-estimation/CERTIFICATE.md) |
+| DE1829D | The normal bound covers jointly measurable strategies. | PROVED | DERIVED | [Proof](../03-research/phase-1829-delayed-estimation/AUDIT.md) |
+| DE1829E | Exact dimension criterion for flat unique sharp optima and finite witnesses for general strict gaps. | PROVED | DERIVED | [Proof](../03-research/phase-1829-delayed-estimation/AUDIT.md) |
+| DE1829F | A low advance question masks incompatible sharp decisions. | NO-GO | DERIVED | [Proof](../03-research/phase-1829-delayed-estimation/AUDIT.md) |
+| LD1830A | Least curvature attainment gives uniform quadratic sign gain convergence. | PROVED | DERIVED | [Proof](../03-research/phase-1830-local-decisions/UNIFORM.md) |
+| LD1830B | The limit commutes with delayed optimization under uniform path assumptions. | PROVED | DERIVED | [Proof](../03-research/phase-1830-local-decisions/UNIFORM.md) |
+| LD1830C | A finite excess curvature can hide order-two gain at zero velocity. | NO-GO | DERIVED | [Proof](../03-research/phase-1830-local-decisions/UNIFORM.md) |
+| LD1830D | Optimized excess equals worst absolute error up to o(1), equivalent to uniform square integrability. | PROVED | DERIVED | [Proof](../03-research/phase-1830-local-decisions/CRITERION.md) |
+| LD1830E | Uniformity survives a strict excess in entropy curvature. | PROVED | DERIVED | [Proof](../03-research/phase-1830-local-decisions/CRITERION.md) |
+| LD1830F | Sharp logarithmic output order in a rare-event model. | PROVED | DERIVED | [Proof](../03-research/phase-1830-local-decisions/CRITERION.md) |
+| LD1830G | Second-order predual expansion suffices. | PROVED | DERIVED | [Proof](../03-research/phase-1830-local-decisions/CRITERION.md) |
+| LD1830H | All subunit Holder exponents together fail. | NO-GO | DERIVED | [Proof](../03-research/phase-1830-local-decisions/CRITERION.md) |
+| LD1830I | Lipschitz derivative does not imply uniform convergence. | NO-GO | DERIVED | [Proof](../03-research/phase-1830-local-decisions/CRITERION.md) |
+| HS1831A | Attainment for finite score lists. | PROVED | DERIVED | [Proof](../03-research/phase-1831-hybrid-saturation/SATURATION.md) |
+| HS1831B | Common recovery and centralizer score closure in a d-subhomogeneous algebra are necessary and sufficient. | PROVED | DERIVED | [Proof](../03-research/phase-1831-hybrid-saturation/SATURATION.md) |
+| HS1831C | Two versus four with one qubit and a free diffuse label. | PROVED | DERIVED | [Proof](../03-research/phase-1831-hybrid-saturation/SATURATION.md) |
+| HS1831D | A normal minimizing functional exists. | PROVED | DERIVED | [Proof](../03-research/phase-1831-hybrid-saturation/SATURATION.md) |
+| RR1832A | Every saturating record admits common reference and velocity recovery. | PROVED | DERIVED | [Proof](../03-research/phase-1832-record-recovery/RECOVERY.md) |
+| RR1832B | Exact lift of the input clip algebra characterizes saturation with modular fixedness. | PROVED | DERIVED | [Proof](../03-research/phase-1832-record-recovery/RECOVERY.md) |
+| RR1832C | Neither converse about arbitrary state recovery holds. | NO-GO | DERIVED | [Proof](../03-research/phase-1832-record-recovery/RECOVERY.md) |
+| RR1832D | Uniform clipping unnecessary for dual existence. | PROVED | DERIVED | [Proof](../03-research/phase-1832-record-recovery/RECOVERY.md) |
+| CS1833A | Correction and complementary privacy are equivalent. | CITED | KNOWN | [Proof](../03-research/phase-1833-correctable-scores/CORRECTION.md) |
+| CS1833B | Only the lift is forced in general. | PROVED | DERIVED | [Proof](../03-research/phase-1833-correctable-scores/CORRECTION.md) |
+| CS1833C | The middle local cost equals complementary rotated Fisher information. | PROVED | DERIVED | [Proof](../03-research/phase-1833-correctable-scores/CORRECTION.md) |
+| CS1833D | Normalized Gram does not suffice for uniform correction. | NO-GO | DERIVED | [Proof](../03-research/phase-1833-correctable-scores/CORRECTION.md) |
+| CS1833E | A conditioned completely bounded error estimate holds. | PROVED | DERIVED | [Proof](../03-research/phase-1833-correctable-scores/CORRECTION.md) |
+| CS1833F | Square-root loss estimate with spectral floor. | PROVED | DERIVED | [Proof](../03-research/phase-1833-correctable-scores/CORRECTION.md) |
+| WS1834A | Each letter costs at most the square root of twice its Fisher loss in reference RMS. | PROVED | DERIVED | [Proof](../03-research/phase-1834-weighted-stability/STABILITY.md) |
+| WS1834B | Product-reference amplified Pauli RMS is at most √(6δ). | PROVED | DERIVED | [Proof](../03-research/phase-1834-weighted-stability/STABILITY.md) |
+| WS1834C | Square-root exponent is optimal even with a type III spectator. | PROVED | DERIVED | [Proof](../03-research/phase-1834-weighted-stability/STABILITY.md) |
+| WS1834D | A hidden symmetry retains unit RMS error at vanishing loss. | NO-GO | KILLED | [Proof](../03-research/phase-1834-weighted-stability/STABILITY.md) |
+| WS1834E | A generator gap γ gives full ball RMS at most 2√(2δ/γ). | PROVED | DERIVED | [Proof](../03-research/phase-1834-weighted-stability/STABILITY.md) |
+| RR1835A | Peterson–Popa (0.2) records CP rigidity. | CITED | KNOWN | [Proof](../03-research/phase-1835-recovery-rigidity/RIGIDITY.md) |
+| RR1835B | The RMS modulus lies between g(2t)²/8 and 2g(2t). | PROVED | DERIVED | [Proof](../03-research/phase-1835-recovery-rigidity/RIGIDITY.md) |
+| RR1835C | Vanishing uniform recovery error is equivalent to self-inclusion rigidity. | PROVED | DERIVED | [Proof](../03-research/phase-1835-recovery-rigidity/RIGIDITY.md) |
+| RR1835D | Unrestricted gap is unnecessary for qualitative recovery. | NO-GO | KILLED | [Proof](../03-research/phase-1835-recovery-rigidity/RIGIDITY.md) |
+| RR1835E | Square-root dilation stability is equivalent to the bitracial gap. | PROVED | DERIVED | [Proof](../03-research/phase-1835-recovery-rigidity/RIGIDITY.md) |
+| RG1836A | Square-root recovery implies an inner L² gap modulo the center. | PROVED | DERIVED | [Proof](../03-research/phase-1836-rms-gap/GAP.md) |
+| RG1836B | Squared central distance is bounded by 16 C times the square root of sector mass times energy under RG1836B hypotheses. | PROVED | DERIVED | [Proof](../03-research/phase-1836-rms-gap/GAP.md) |
+| RG1836C | Uniform square-root RMS forces the unrestricted normal bimodule gap. | PROVED | DERIVED | [Proof](../03-research/phase-1836-rms-gap/GAP.md) |
+| RG1836D | Four rate and gap conditions coincide and qualitative rigidity is strictly weaker. | PROVED | DERIVED | [Proof](../03-research/phase-1836-rms-gap/GAP.md) |
+| FR1837A | Even pointwise contraction approximation has the tracial rigidity threshold. | PROVED | DERIVED | [Proof](../03-research/phase-1837-free-return/DRIFT.md) |
+| FR1837B | A localized central-distance bound holds without stationarity. | PROVED | DERIVED | [Proof](../03-research/phase-1837-free-return/DRIFT.md) |
+| FR1837C | The same generator gap characterizes the free and pointwise RMS square-root rates. | PROVED | DERIVED | [Proof](../03-research/phase-1837-free-return/DRIFT.md) |
+| FR1837D | All projection tests with pointwise effects have the same qualitative and rate thresholds. | PROVED | DERIVED | [Proof](../03-research/phase-1837-free-return/DRIFT.md) |
+| FR1837E | Squared errors 2/5 and 4/9 disprove channelwise equality. | NO-GO | KILLED | [Proof](../03-research/phase-1837-free-return/DRIFT.md) |
+| RT1838A | The SLD loss is an infimum of reference expectations of positive residuals. | PROVED | DERIVED | [Proof](../03-research/phase-1838-reference-transfer/TRANSFER.md) |
+| RT1838B | Vanishing loss and free qualitative recovery transfer across faithful references for fixed symmetries. | PROVED | DERIVED | [Proof](../03-research/phase-1838-reference-transfer/TRANSFER.md) |
+| RT1838C | Two-sided comparison to a centralizing state preserves the free gap threshold. | PROVED | DERIVED | [Proof](../03-research/phase-1838-reference-transfer/TRANSFER.md) |
+| RT1838D | Stationarity can fail at zero loss and requires a preserving expectation for uniform recovery. | NO-GO | KILLED | [Proof](../03-research/phase-1838-reference-transfer/TRANSFER.md) |
+| RT1838E | An expectation and rigidity suffice under a centralizing comparison, with a gap rate for bounded ratios. | PROVED | DERIVED | [Proof](../03-research/phase-1838-reference-transfer/TRANSFER.md) |
+| RT1838F | Stationary thresholds add exactly the expectation condition in the stated comparison regimes. | PROVED | DERIVED | [Proof](../03-research/phase-1838-reference-transfer/TRANSFER.md) |
+| IO1839A | Total SLD loss across the sequence is at most four times the tuple size. | PROVED | DERIVED | [Proof](../03-research/phase-1839-infinite-obstruction/INFINITE.md) |
+| IO1839B | Infinite units preclude uniform recovery even for separate projection tests. | NO-GO | KILLED | [Proof](../03-research/phase-1839-infinite-obstruction/INFINITE.md) |
+| IO1839C | For properly infinite units all positive budgets have maximal worst-case RMS. | PROVED | DERIVED | [Proof](../03-research/phase-1839-infinite-obstruction/INFINITE.md) |
+| IO1839D | At zero loss a supported exact algebra lift exists. | PROVED | DERIVED | [Proof](../03-research/phase-1839-infinite-obstruction/INFINITE.md) |
+| IO1839E | Pointwise approximation converges uniformly on reference-norm totally bounded sets. | PROVED | DERIVED | [Proof](../03-research/phase-1839-infinite-obstruction/INFINITE.md) |
+| IO1839F | Finiteness, preserving expectation and tracial rigidity characterize qualitative stationary recovery. | PROVED | DERIVED | [Proof](../03-research/phase-1839-infinite-obstruction/INFINITE.md) |
+| MO1840A | The supremum of curvature drops is nonnegative and excludes intrinsic readout costs. | PROVED | DERIVED | [Proof](../03-research/phase-1840-modular-obstruction/MODULAR.md) |
+| MO1840B | Resolvent tests have optimizers bounded by one over twice the square root of t. | PROVED | DERIVED | [Proof](../03-research/phase-1840-modular-obstruction/MODULAR.md) |
+| MO1840C | Pinching has uniform curvature loss at most √α times 2+2π+log(1/√α). | PROVED | DERIVED | [Proof](../03-research/phase-1840-modular-obstruction/MODULAR.md) |
+| MO1840D | Zero budget gives exact stationary recovery and fixed operators admit pointwise approximants at vanishing loss. | PROVED | DERIVED | [Proof](../03-research/phase-1840-modular-obstruction/MODULAR.md) |
+| MO1840E | Properly infinite targets still have maximal worst-ball RMS at every positive budget. | PROVED | DERIVED | [Proof](../03-research/phase-1840-modular-obstruction/MODULAR.md) |
+| MO1840F | Uniform commutant approximation at every tolerance suffices for stationary recovery. | PROVED | DERIVED | [Proof](../03-research/phase-1840-modular-obstruction/MODULAR.md) |
+| MO1840G | Adding fixed finite faithful entropy probes cannot remove the jump. | PROVED | DERIVED | [Proof](../03-research/phase-1840-modular-obstruction/MODULAR.md) |
+| MO1840H | Uniform absolute continuity on projections is necessary and sufficient for uniform stationary recovery under the order-interval curvature budget. | PROVED | DERIVED | [Proof](../03-research/phase-1840-modular-obstruction/MODULAR.md) |
+| TF1841A | One stationary return bounds centered squared RMS by the uniform curvature loss for tracial input. | PROVED | DERIVED | [Proof](../03-research/phase-1841-tracial-frontier/FRONTIER.md) |
+| TF1841B | The universal stationary self-adjoint envelope is 2√t/(1+t) up to t=1 and one above. | PROVED | DERIVED | [Proof](../03-research/phase-1841-tracial-frontier/FRONTIER.md) |
+| TF1841C | The centered envelope min(√t,1) is attained on one fixed infinite algebra. | PROVED | DERIVED | [Proof](../03-research/phase-1841-tracial-frontier/FRONTIER.md) |
+| TF1841D | Centered centralizer squared RMS is at most twice the loss and the exponent is optimal. | PROVED | DERIVED | [Proof](../03-research/phase-1841-tracial-frontier/FRONTIER.md) |
+| CL1842A | One stationary decoder realizes all stored SLDs for centralizer targets. | PROVED | DERIVED | [Proof](../03-research/phase-1842-centralizer-law/LAW.md) |
+| CL1842B | The centered centralizer squared RMS d of this return satisfies G(d)≤Δ. | PROVED | DERIVED | [Proof](../03-research/phase-1842-centralizer-law/LAW.md) |
+| CL1842C | The full loss approaches G(r²) while the forced RMS approaches r. | PROVED | DERIVED | [Proof](../03-research/phase-1842-centralizer-law/LAW.md) |
+| CL1842D | The centered centralizer envelope is √G⁻¹(t) up to unit budget, with optimal squared coefficient 3/2. | PROVED | DERIVED | [Proof](../03-research/phase-1842-centralizer-law/LAW.md) |
+| CL1842E | At each fixed frequency the RMS exponent 1/2 is optimal. | PROVED | DERIVED | [Proof](../03-research/phase-1842-centralizer-law/LAW.md) |
+| MB1843A | The weak square-root intertwining defect is bounded at each scale under the 1840 budget. | PROVED | DERIVED | [Proof](../03-research/phase-1843-modular-bands/BANDS.md) |
+| MB1843B | One log-frequency tent has RMS contribution bounded by 65 H_c. | PROVED | DERIVED | [Proof](../03-research/phase-1843-modular-bands/BANDS.md) |
+| MB1843C | Every fixed finite modular band admits a dimension-independent square-root upper rate. | PROVED | DERIVED | [Proof](../03-research/phase-1843-modular-bands/BANDS.md) |
+| MB1843D | The exponent is sharp and the optimal constant has log growth rate one half in bandwidth. | PROVED | DERIVED | [Proof](../03-research/phase-1843-modular-bands/BANDS.md) |
+| MB1843E | Uniform exponential log spectral tails give the stated power rate. | PROVED | DERIVED | [Proof](../03-research/phase-1843-modular-bands/BANDS.md) |
+| RP1844A | Uniform curvature loss is twice the active rare mass for the specified field. | PROVED | DERIVED | [Proof](../03-research/phase-1844-rare-population/POPULATION.md) |
+| RP1844B | Every stationary return incurs the stated transition floor, attained for constant populations on the transition. | PROVED | DERIVED | [Proof](../03-research/phase-1844-rare-population/POPULATION.md) |
+| RP1844C | Optimal stationary band cost is Θ(exp(Λ/2)). | PROVED | DERIVED | [Proof](../03-research/phase-1844-rare-population/POPULATION.md) |
+| RP1844D | The stationary exponent β/(2β+1) is optimal for tails bounded by exp(−βN). | PROVED | DERIVED | [Proof](../03-research/phase-1844-rare-population/POPULATION.md) |
+| RP1844E | Uniform log modular spectral tightness is necessary and sufficient for the order-interval recovery criterion. | PROVED | DERIVED | [Proof](../03-research/phase-1844-rare-population/POPULATION.md) |
+| SS1845A | The excess shared RMS is bounded by the stationary dilation error. | PROVED | DERIVED | [Proof](../03-research/phase-1845-shared-spectrum/SHARED.md) |
+| SS1845B | Pairwise commutation and uniform log modular tightness are necessary and sufficient for uniform vanishing. | PROVED | DERIVED | [Proof](../03-research/phase-1845-shared-spectrum/SHARED.md) |
+| SS1845C | The 1843 band and tail bounds apply to shared RMS excess. | PROVED | DERIVED | [Proof](../03-research/phase-1845-shared-spectrum/SHARED.md) |
+| SS1845D | Equatorial shared squared noise equals region mass minus half the integrated squared visibility. | PROVED | DERIVED | [Proof](../03-research/phase-1845-shared-spectrum/SHARED.md) |
+| SS1845E | The uniform band exponent is sharp but the rare population stationary obstruction does not transfer to classical excess. | PROVED | DERIVED | [Proof](../03-research/phase-1845-shared-spectrum/SHARED.md) |
+| FR1846A | The first filter gives nonvanishing excess only with bounded reports in the rare limit. | PROVED | DERIVED | [Proof](../03-research/phase-1846-filtered-record/FILTER.md) |
+| FR1846B | The two-branch curvature budget lies between twice and four times the rare population per level. | PROVED | DERIVED | [Proof](../03-research/phase-1846-filtered-record/FILTER.md) |
+| FR1846C | Shared squared cost rises from v−v² to v−v²/2 even with unrestricted reports. | PROVED | DERIVED | [Proof](../03-research/phase-1846-filtered-record/FILTER.md) |
+| FR1846D | Shared excess is of order min(1,exp(Λ/2)√t) over band-limited experiments. | PROVED | DERIVED | [Proof](../03-research/phase-1846-filtered-record/FILTER.md) |
+| FR1846E | Classical excess has sharp tail minimax exponent β/(2β+1). | PROVED | DERIVED | [Proof](../03-research/phase-1846-filtered-record/FILTER.md) |
+| AL1847A | Preparation, uniform curvature loss and global modular score Gram measures agree across the model. | PROVED | DERIVED | [Proof](../03-research/phase-1847-angle-law/ANGLES.md) |
+| AL1847B | The exact weighted optimum is the square-root transform of the normalized commutator magnitude law in this model. | PROVED | DERIVED | [Proof](../03-research/phase-1847-angle-law/ANGLES.md) |
+| AL1847C | The entire curve identifies the distribution at known scale. | PROVED | DERIVED | [Proof](../03-research/phase-1847-angle-law/ANGLES.md) |
+| AL1847D | The refined mixed-state regret bound is known. | CITED | KNOWN | [Proof](../03-research/phase-1847-angle-law/ANGLES.md) |
+| AL1847E | At fixed scalar mean the exact normalized penalty ranges from 1−√(1−c²) to c. | PROVED | DERIVED | [Proof](../03-research/phase-1847-angle-law/ANGLES.md) |
+| AL1847F | Even the scalar and symmetric minimax point together do not identify the frontier. | PROVED | DERIVED | [Proof](../03-research/phase-1847-angle-law/ANGLES.md) |
+| CB1848A | All visibilities give the same diagonal record but different coherent link weights. | PROVED | DERIVED | [Proof](../03-research/phase-1848-coherent-branches/COHERENCE.md) |
+| CB1848B | The two-variable concave allocation law is exact and attained by eight bounded reports. | PROVED | DERIVED | [Proof](../03-research/phase-1848-coherent-branches/COHERENCE.md) |
+| CB1848C | One visibility threshold has λ_c/r→4 and squared noise converges uniformly to (1−λ)/2. | PROVED | DERIVED | [Proof](../03-research/phase-1848-coherent-branches/COHERENCE.md) |
+| CB1848D | Classical squared cost is v−v²κ²/(1+κ²) and cannot improve on perfect flag reading. | PROVED | DERIVED | [Proof](../03-research/phase-1848-coherent-branches/COHERENCE.md) |
+| CB1848E | The refined bound is asymptotically tight at fixed visibility but can be loose at finite population. | PROVED | DERIVED | [Proof](../03-research/phase-1848-coherent-branches/COHERENCE.md) |
+| CI1849A | The limiting summed Fisher gain is half the trace plus trace norm in CI1849A. | PROVED | DERIVED | [Proof](../03-research/phase-1849-coherent-invariant/INVARIANT.md) |
+| CI1849B | Limiting summed Fisher deficit equals (Tr S minus root fidelity)/2. | PROVED | DERIVED | [Proof](../03-research/phase-1849-coherent-invariant/INVARIANT.md) |
+| CI1849C | The normalized trace norm is √(1−(1−λ²)sin² φ). | PROVED | DERIVED | [Proof](../03-research/phase-1849-coherent-invariant/INVARIANT.md) |
+| CI1849D | Bounded equal-risk readout attains the coherent limit with bracket width at most 2r/q². | PROVED | DERIVED | [Proof](../03-research/phase-1849-coherent-invariant/INVARIANT.md) |
+| CI1849E | Equal limiting scalar does not determine finite-population error. | NO-GO | KILLED | [Proof](../03-research/phase-1849-coherent-invariant/INVARIANT.md) |
+| CI1849F | The limiting squared noise averages (1−d)/2 for observed labels. | PROVED | DERIVED | [Proof](../03-research/phase-1849-coherent-invariant/INVARIANT.md) |
+| FF1850A | At most three triples and twelve effects solve the coherent minimax task exactly. | PROVED | DERIVED | [Proof](../03-research/phase-1850-finite-frontier/FRONTIER.md) |
+| FF1850B | Three prices and a two-by-two polynomial inequality give an attained dual. | PROVED | DERIVED | [Proof](../03-research/phase-1850-finite-frontier/FRONTIER.md) |
+| FF1850C | A price and quadratic test characterizes optimality of the full triple. | PROVED | DERIVED | [Proof](../03-research/phase-1850-finite-frontier/FRONTIER.md) |
+| FF1850D | For c≥1/2 a population threshold separates two explicit optimal constructions. | PROVED | DERIVED | [Proof](../03-research/phase-1850-finite-frontier/FRONTIER.md) |
+| FF1850E | Population, common spectrum and circular-link invariant suffice within this family. | PROVED | DERIVED | [Proof](../03-research/phase-1850-finite-frontier/FRONTIER.md) |
+| FF1850F | At a=3/4, c=1/2 and r=3/70 the certified squared risk is 737/3584. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1850-finite-frontier/FRONTIER.md) |
+| TD1851A | Normal prices exactly certify shared local Fisher trace. | PROVED | DERIVED | [Proof](../03-research/phase-1851-transition-duality/DUAL.md) |
+| TD1851B | A single possibly infinite record attains the supremum. | PROVED | DERIVED | [Proof](../03-research/phase-1851-transition-duality/DUAL.md) |
+| TD1851C | Two-corner domination is exact. | PROVED | DERIVED | [Proof](../03-research/phase-1851-transition-duality/DUAL.md) |
+| TD1851D | Finite block dimensions give explicit Fisher and bounded minimax record caps. | PROVED | DERIVED | [Proof](../03-research/phase-1851-transition-duality/DUAL.md) |
+| TD1851E | Equal one-sided values 2/3 allow distinct joint optima 1/3 and 1/4. | PROVED | DERIVED | [Proof](../03-research/phase-1851-transition-duality/DUAL.md) |
+| ES1852A | The star path is predual differentiable. | PROVED | DERIVED | [Proof](../03-research/phase-1852-entropy-star/STAR.md) |
+| ES1852B | Each separate Fisher maximum equals input relative entropy. | PROVED | DERIVED | [Proof](../03-research/phase-1852-entropy-star/STAR.md) |
+| ES1852C | The total deficit splits into entropy drops and simultaneous contact slack. | PROVED | DERIVED | [Proof](../03-research/phase-1852-entropy-star/STAR.md) |
+| ES1852D | Classical inputs allow strict contact loss at exact recovery. | PROVED | DERIVED | [Proof](../03-research/phase-1852-entropy-star/STAR.md) |
+| MS1853A | All uniform couplings preserve separate entropy gains. | PROVED | DERIVED | [Proof](../03-research/phase-1853-modular-support/SUPPORT.md) |
+| MS1853B | The minimal reference centralizer support equals the resolvent support. | PROVED | DERIVED | [Proof](../03-research/phase-1853-modular-support/SUPPORT.md) |
+| MS1853C | Pairwise full label support makes modular orthogonality necessary and sufficient. | PROVED | DERIVED | [Proof](../03-research/phase-1853-modular-support/SUPPORT.md) |
+| MS1853D | Disjoint changes can have strict loss. | PROVED | DERIVED | [Proof](../03-research/phase-1853-modular-support/SUPPORT.md) |
+| DS1854A | Saturation annihilates all spectral difference filters. | PROVED | DERIVED | [Proof](../03-research/phase-1854-synchronized-support/SYNC.md) |
+| DS1854B | The cross distribution vanishes off the spectral diagonal. | PROVED | DERIVED | [Proof](../03-research/phase-1854-synchronized-support/SYNC.md) |
+| DS1854C | Synchronized saturation is equivalent to pairwise modular orthogonality. | PROVED | DERIVED | [Proof](../03-research/phase-1854-synchronized-support/SYNC.md) |
+| SO1855A | The discrimination error lower bounds the deficit with the same zero set for synchronized or independent labels. | PROVED | DERIVED | [Proof](../03-research/phase-1855-score-overlap/OVERLAP.md) |
+| SO1855B | A bounded trial gives a discrimination plus residual upper certificate. | PROVED | DERIVED | [Proof](../03-research/phase-1855-score-overlap/OVERLAP.md) |
+| SO1855C | A simplex optimization is exact on finite classical inputs. | PROVED | DERIVED | [Proof](../03-research/phase-1855-score-overlap/OVERLAP.md) |
+| SO1855D | The unit constant is sharp and full overlap permits vanishing loss at fixed entropies. | PROVED | DERIVED | [Proof](../03-research/phase-1855-score-overlap/OVERLAP.md) |
+| SA1856A | An optimal record supported on coordinate axes exists. | PROVED | DERIVED | [Proof](../03-research/phase-1856-star-allocation/ALLOCATION.md) |
+| SA1856B | The operator allocation infimum is exact. | PROVED | DERIVED | [Proof](../03-research/phase-1856-star-allocation/ALLOCATION.md) |
+| SA1856C | A square root converse holds for all star couplings. | PROVED | DERIVED | [Proof](../03-research/phase-1856-star-allocation/ALLOCATION.md) |
+| SA1856D | No exponent above one half holds even for synchronized entropy stars. | PROVED | DERIVED | [Proof](../03-research/phase-1856-star-allocation/ALLOCATION.md) |
+| SA1856E | The upper envelope is sharp for general stars at fixed bottom mass and error. | PROVED | DERIVED | [Proof](../03-research/phase-1856-star-allocation/ALLOCATION.md) |
+| FB1857A | The harmonic envelope TH/(T+H) is universal. | PROVED | DERIVED | [Proof](../03-research/phase-1857-fixed-budget/BUDGET.md) |
+| FB1857B | The envelope is sharp at and above the stated threshold. | PROVED | DERIVED | [Proof](../03-research/phase-1857-fixed-budget/BUDGET.md) |
+| FB1857C | A clipped simplex root gives the exact classical supremum. | PROVED | DERIVED | [Proof](../03-research/phase-1857-fixed-budget/BUDGET.md) |
+| FB1857D | At d=2,M=5,L=1,T=6 the unrestricted supremum lies between 2 and 12/5. | PROVED | DERIVED | [Proof](../03-research/phase-1857-fixed-budget/BUDGET.md) |
+| QG1858A | A split receiver and dual vector bracket the shared optimum. | PROVED | DERIVED | [Proof](../03-research/phase-1858-quantum-gap/GAP.md) |
+| QG1858B | Faithful models exceed loss 11/5 at N=100 and approach 9/4. | PROVED | DERIVED | [Proof](../03-research/phase-1858-quantum-gap/GAP.md) |
+| QG1858C | The supremum lies in [9/4,12/5] also with arbitrary faithful spectator factors. | PROVED | DERIVED | [Proof](../03-research/phase-1858-quantum-gap/GAP.md) |
+| QG1858D | Three rational enclosures exceed 11/5. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1858-quantum-gap/GAP.md) |
+| BF1859A | The binary loss is a root fidelity penalized quadratic minimum. | PROVED | DERIVED | [Proof](../03-research/phase-1859-binary-fidelity/FIDELITY.md) |
+| BF1859B | The fixed-budget single-column supremum is 9/4. | PROVED | DERIVED | [Proof](../03-research/phase-1859-binary-fidelity/FIDELITY.md) |
+| BF1859C | Scalar bottom densities obey the bound, but the weighted-mean sign can fail. | PROVED | DERIVED | [Proof](../03-research/phase-1859-binary-fidelity/FIDELITY.md) |
+| TC1860A | Equal covariance dual matrices bound every receiver. | PROVED | DERIVED | [Proof](../03-research/phase-1860-tilted-columns/TILT.md) |
+| TC1860B | Identical nonscalar bottom densities yield a tilted certificate. | PROVED | DERIVED | [Proof](../03-research/phase-1860-tilted-columns/TILT.md) |
+| TC1860C | The combined model has M=5,L=1,T=6 exactly. | PROVED | DERIVED | [Proof](../03-research/phase-1860-tilted-columns/TILT.md) |
+| TC1860D | Optimal loss exceeds 283/125. | PROVED | DERIVED | [Proof](../03-research/phase-1860-tilted-columns/TILT.md) |
+| RL1861A | A finite faithful star exceeds 58/25. | PROVED | DERIVED | [Proof](../03-research/phase-1861-reflected-limit/LIMIT.md) |
+| RL1861B | The optimal limit is algebraic and strictly exceeds 931/400. | PROVED | DERIVED | [Proof](../03-research/phase-1861-reflected-limit/LIMIT.md) |
+| RL1861C | No finite faithful matrix star attains the endpoint. | PROVED | DERIVED | [Proof](../03-research/phase-1861-reflected-limit/LIMIT.md) |
+| PG1862A | Two trace errors are at most 34e and 2.5e. | PROVED | DERIVED | [Proof](../03-research/phase-1862-purity-gap/PURITY.md) |
+| PG1862B | The Hermitian sum is within 110e of a positive matrix in Hilbert–Schmidt norm. | PROVED | DERIVED | [Proof](../03-research/phase-1862-purity-gap/PURITY.md) |
+| PG1862C | The gap is at least squared purity divided by 9000000. | PROVED | DERIVED | [Proof](../03-research/phase-1862-purity-gap/PURITY.md) |
+| PG1862D | Faithful type I factors with finite scores obey the purity law. | PROVED | DERIVED | [Proof](../03-research/phase-1862-purity-gap/PURITY.md) |
+| MD1863A | The gap dominates min(1/100,δ/34) squared. | PROVED | DERIVED | [Proof](../03-research/phase-1863-modular-defect/DEFECT.md) |
+| MD1863B | Every faithful normal star at these budgets has positive defect including type III. | PROVED | DERIVED | [Proof](../03-research/phase-1863-modular-defect/DEFECT.md) |
+| MD1863C | The defect is invariant under independent faithful spectator amplification. | PROVED | DERIVED | [Proof](../03-research/phase-1863-modular-defect/DEFECT.md) |
+| ME1864A | The limiting sum is a state invariant on the regular algebra. | PROVED | DERIVED | [Proof](../03-research/phase-1864-modular-escape/ESCAPE.md) |
+| ME1864B | An anchor t with eventual displacement at most 1/20 forces a floor exp(−1/(16t))/30 at all widths up to t/20. | PROVED | DERIVED | [Proof](../03-research/phase-1864-modular-escape/ESCAPE.md) |
+| ME1864C | Every approaching sequence has strictly positive short-scale liminf of the limiting upper displacement. | PROVED | DERIVED | [Proof](../03-research/phase-1864-modular-escape/ESCAPE.md) |
+| ME1864D | Unshifted cost is at most 4+log(1/t) and shifted cost at most one. | PROVED | DERIVED | [Proof](../03-research/phase-1864-modular-escape/FILTER.md) |
+| ME1864E | Eventual displacement at most 1/20 at t≤1 forces a floor 1/[100(4+log(1/t))] for r≤t/100. | PROVED | DERIVED | [Proof](../03-research/phase-1864-modular-escape/FILTER.md) |
+| ME1864F | Uniform shifted cost and fixed positive band comparison force logarithmic unshifted norm growth. | NO-GO | DERIVED | [Proof](../03-research/phase-1864-modular-escape/FILTER.md) |
+| ME1864G | A common domination K forces a displacement floor 1/(100√K). | PROVED | DERIVED | [Proof](../03-research/phase-1864-modular-escape/WEIGHTS.md) |
+| ME1864H | Weighted costs can grow logarithmically even at allocation contact. | PROVED | DERIVED | [Proof](../03-research/phase-1864-modular-escape/WEIGHTS.md) |
+| ME1864I | If approaching sequences exist then some have arbitrarily growing moving-scale weighted costs. | PROVED | DERIVED | [Proof](../03-research/phase-1864-modular-escape/WEIGHTS.md) |
+| ME1864J | Faithful stars realize prescribed positive graph densities at exact allocation contact. | PROVED | DERIVED | [Proof](../03-research/phase-1864-modular-escape/CUTS.md) |
+| ME1864K | The regular equations permit positive weighted cost on a null graph test. | NO-GO | DERIVED | [Proof](../03-research/phase-1864-modular-escape/CUTS.md) |
+| ME1864L | Each ordered corner costs at most 34e plus the square root ratio times the edge mass. | PROVED | DERIVED | [Proof](../03-research/phase-1864-modular-escape/CUTS.md) |
+| ME1864M | Every fixed finite log-band count and width gives a uniform matrix gap. | PROVED | DERIVED | [Proof](../03-research/phase-1864-modular-escape/CUTS.md) |
+| ME1864N | The gap is at least (5/1904)² divided by the fourth power of the multiplier norm. | PROVED | DERIVED | [Proof](../03-research/phase-1864-modular-escape/BANDS.md) |
+| ME1864O | Multiplier norm is at most 12 plus twice the ceiling of log base two of occupied bin count. | PROVED | DERIVED | [Proof](../03-research/phase-1864-modular-escape/BANDS.md) |
+| ME1864P | Approaching within ε requires m≥2^((√(5/1904) ε^(−1/4)−14)/2). | PROVED | DERIVED | [Proof](../03-research/phase-1864-modular-escape/BANDS.md) |
+| ME1864Q | Every selected cover satisfies 5/7≤272e K₀²+90K₀√τ. | PROVED | DERIVED | [Proof](../03-research/phase-1864-modular-escape/BANDS.md) |
+| ME1864R | On m unit transfer bins the lift costs at most 5√m. | PROVED | DERIVED | [Proof](../03-research/phase-1864-modular-escape/TRANSFERS.md) |
+| ME1864S | The gap is at least 1/(12600² m³) for exact m-bin classifiers, and the approximation profile is spectator invariant. | PROVED | DERIVED | [Proof](../03-research/phase-1864-modular-escape/TRANSFERS.md) |
+| ME1864T | The limiting lower displacement at fixed m is at least 1/(112√m). | PROVED | DERIVED | [Proof](../03-research/phase-1864-modular-escape/TRANSFERS.md) |
+| ME1864U | The lift costs at most eight on either compact half-line spectrum. | PROVED | DERIVED | [Proof](../03-research/phase-1864-modular-escape/TAILS.md) |
+| ME1864V | Equation (1) prices only sign-crossing support sums beyond the baseline. | PROVED | DERIVED | [Proof](../03-research/phase-1864-modular-escape/TAILS.md) |
+| ME1864W | Uniformly vanishing high shell amplitudes at bounded summed norm exclude approach. | PROVED | DERIVED | [Proof](../03-research/phase-1864-modular-escape/TAILS.md) |
+| ME1864X | The infimal product-sensitive price is invariant. | PROVED | DERIVED | [Proof](../03-research/phase-1864-modular-escape/TAILS.md) |
+| ME1864Y | At unit top cost the infimum of V is f squared. | PROVED | DERIVED | [Proof](../03-research/phase-1864-modular-escape/ENDPOINT.md) |
+| ME1864Z | Both products admit vanishing trace corrections to lower triangular matrices. | PROVED | DERIVED | [Proof](../03-research/phase-1864-modular-escape/ENDPOINT.md) |
+| ME1864AA | The supremum at fixed budgets is 12/5 already in finite matrices, without attainment. | PROVED | DERIVED | [Proof](../03-research/phase-1864-modular-escape/ENDPOINT.md) |
+| ME1864AB | A single moving active octave permits approach with fixed-width displacement tending to one. | PROVED | DERIVED | [Proof](../03-research/phase-1864-modular-escape/ENDPOINT.md) |
+| ME1864AC | Three existence bounds checked, including loss above 2.3999999. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1864-modular-escape/ENDPOINT.md) |
+| BE1865A | The two-edge upper bound is T h/(T+h) with h twice the geometric mean of L and M−L. | PROVED | DERIVED | [Proof](../03-research/phase-1865-binary-envelope/LAW.md) |
+| BE1865B | Finite faithful stars approach the envelope for all strict low budgets. | PROVED | DERIVED | [Proof](../03-research/phase-1865-binary-envelope/LAW.md) |
+| BE1865C | No faithful normal model attains the strict low envelope. | PROVED | DERIVED | [Proof](../03-research/phase-1865-binary-envelope/LAW.md) |
+| BE1865D | Type I attainment fails at the positive-error threshold. | PROVED | DERIVED | [Proof](../03-research/phase-1865-binary-envelope/LAW.md) |
+| BE1865E | No faithful normal model attains the positive-error threshold. | PROVED | DERIVED | [Proof](../03-research/phase-1865-binary-envelope/LAW.md) |
+| BE1865F | 81 interiors and nine threshold ratios checked. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1865-binary-envelope/LAW.md) |
+| MT1866A | Every saturating classifier reduces to projections on the active sector. | PROVED | DERIVED | [Proof](../03-research/phase-1866-many-threshold/LAW.md) |
+| MT1866B | All bottom score supports coincide at saturation. | PROVED | DERIVED | [Proof](../03-research/phase-1866-many-threshold/LAW.md) |
+| MT1866C | At the scalar threshold the harmonic supremum is never attained for any finite number of directions with positive nonmaximal error. | PROVED | DERIVED | [Proof](../03-research/phase-1866-many-threshold/LAW.md) |
+| CS1867A | Each P R_j* is positive in the core. | PROVED | DERIVED | [Proof](../03-research/phase-1867-core-sign/LAW.md) |
+| CS1867B | Every faithful normal star falls strictly below the harmonic bound below threshold at positive error, for any finite number of directions. | PROVED | DERIVED | [Proof](../03-research/phase-1867-core-sign/LAW.md) |
+| CS1867C | Positive-error equality is possible exactly above threshold. | PROVED | DERIVED | [Proof](../03-research/phase-1867-core-sign/LAW.md) |
+| ED1868A | Extra masses my fit up to y=min(a,z²) in ED1868A. | PROVED | DERIVED | [Proof](../03-research/phase-1868-extra-directions/LAW.md) |
+| ED1868B | For every interior error and finite d≥3 unrestricted loss strictly exceeds the flagged scalar supremum at sufficiently small positive common cost. | PROVED | DERIVED | [Proof](../03-research/phase-1868-extra-directions/LAW.md) |
+| ED1868C | 1782 rational controls passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1868-extra-directions/LAW.md) |
+| AC1869A | Square compression preserves budgets and cannot lower loss. | PROVED | DERIVED | [Proof](../03-research/phase-1869-active-classifier/LAW.md) |
+| AC1869B | Balanced irreducible models price each missing label by at least δ(1−x)m/d. | PROVED | DERIVED | [Proof](../03-research/phase-1869-active-classifier/LAW.md) |
+| AC1869C | The finite matrix supremum is unchanged under irreducibility and a unique balanced projective classifier requiring every label. | PROVED | DERIVED | [Proof](../03-research/phase-1869-active-classifier/LAW.md) |
+| RT1870A | The dual gap splits into three positive terms. | PROVED | DERIVED | [Proof](../03-research/phase-1870-residual-test/LAW.md) |
+| RT1870B | Sharpness forces zero similarity defect. | PROVED | DERIVED | [Proof](../03-research/phase-1870-residual-test/LAW.md) |
+| RT1870C | Zero defect suffices at exact budgets. | PROVED | DERIVED | [Proof](../03-research/phase-1870-residual-test/LAW.md) |
+| RT1870D | Harmonic sharpness over finite matrices is equivalent to zero common similarity defect and to absence of uniform contraction improvement. | PROVED | DERIVED | [Proof](../03-research/phase-1870-residual-test/LAW.md) |
+| SB1871A | The repaired seed dominates its pinching times q/g. | PROVED | DERIVED | [Proof](../03-research/phase-1871-spectral-bins/LAW.md) |
+| SB1871B | A uniformly bounded change of metric exposes negative mass while controlling bin count. | PROVED | DERIVED | [Proof](../03-research/phase-1871-spectral-bins/LAW.md) |
+| SB1871C | Every fixed occupied log-bin count forces a positive dimension-independent gap below threshold for every finite number of directions. | PROVED | DERIVED | [Proof](../03-research/phase-1871-spectral-bins/LAW.md) |
+| SS1872A | Tight right tails exclude persistent negative trace after bounded metric transport. | PROVED | DERIVED | [Proof](../03-research/phase-1872-score-spread/LAW.md) |
+| SS1872B | No approaching subsequence has tight bottom score mass on moving bins. | PROVED | DERIVED | [Proof](../03-research/phase-1872-score-spread/LAW.md) |
+| SS1872C | Approaching the strict low harmonic bound forces divergence of binned bottom score entropy, but divergence alone is insufficient. | PROVED | DERIVED | [Proof](../03-research/phase-1872-score-spread/LAW.md) |
+| RS1873A | Independent faithful tensor factors preserve the relative law. | PROVED | DERIVED | [Proof](../03-research/phase-1873-relative-score/LAW.md) |
+| RS1873B | Uniform bottom functional continuity forces weighted sign regularity at near equality. | PROVED | DERIVED | [Proof](../03-research/phase-1873-relative-score/LAW.md) |
+| RS1873C | At every strict low binary budget approaching stars lose uniform modular continuity of the bottom functionals and relative score tightness. | PROVED | DERIVED | [Proof](../03-research/phase-1873-relative-score/LAW.md) |
+| RS1873D | Half the relative mass can escape with invariant bottom functionals and no sharpness. | NO-GO | DERIVED | [Proof](../03-research/phase-1873-relative-score/LAW.md) |
+| MR1874A | Uniform bottom continuity yields a projective optimal classifier in the regular bidual at limiting equality. | PROVED | DERIVED | [Proof](../03-research/phase-1874-modular-test/LAW.md) |
+| MR1874B | The summed correct-sector deficit obeys the tanh sum rule. | PROVED | DERIVED | [Proof](../03-research/phase-1874-modular-test/LAW.md) |
+| MR1874C | For every finite direction count and interior error an explicit low interval requires relative score escape on arbitrary faithful normal stars approaching the bound. | PROVED | DERIVED | [Proof](../03-research/phase-1874-modular-test/LAW.md) |
+| CR1875A | Regular classifier success equals the supremum of fixed-width ultralimit optima. | PROVED | DERIVED | [Proof](../03-research/phase-1875-centered-response/LAW.md) |
+| CR1875B | The response and centered overlap satisfy a strict disk bound. | PROVED | DERIVED | [Proof](../03-research/phase-1875-centered-response/LAW.md) |
+| CR1875C | Centered overlap strictly extends the low exclusion interval for every d≥3 and rules out full success even for reoptimized regular classifiers there. | PROVED | DERIVED | [Proof](../03-research/phase-1875-centered-response/LAW.md) |
+| PR1876A | Full regular success requires A strictly below D(c). | PROVED | DERIVED | [Proof](../03-research/phase-1876-paired-response/LAW.md) |
+| PR1876B | The relaxation has supremum D(c) and admits every smaller positive target. | PROVED | DERIVED | [Proof](../03-research/phase-1876-paired-response/LAW.md) |
+| PR1876C | The paired frequency test strictly improves the disk for all d≥3 and is sharp for the summed scalar constraints. | PROVED | DERIVED | [Proof](../03-research/phase-1876-paired-response/LAW.md) |
+| SR1877A | Both responses are supported on the invariant support and decision projections reduce it. | PROVED | DERIVED | [Proof](../03-research/phase-1877-shifted-range/LAW.md) |
+| SR1877B | A bounded analytic decision on the half strip contradicts positivity. | PROVED | DERIVED | [Proof](../03-research/phase-1877-shifted-range/LAW.md) |
+| SR1877C | Full regular success below threshold forces unbounded modular frequency support for every positive-mass limiting decision. | PROVED | DERIVED | [Proof](../03-research/phase-1877-shifted-range/LAW.md) |
+| VR1878A | Finite opposite half-power vectors give the transported column. | PROVED | DERIVED | [Proof](../03-research/phase-1878-vector-range/LAW.md) |
+| VR1878B | Full regular success below threshold requires infinite absolute exponential moment of order one for every positive-mass limiting decision. | PROVED | DERIVED | [Proof](../03-research/phase-1878-vector-range/LAW.md) |
+| VR1878C | Vector domains allow unbounded shifts and exclude unbounded scalar examples. | PROVED | DERIVED | [Proof](../03-research/phase-1878-vector-range/LAW.md) |
+| NT1879A | Finite negative moments give the right graph bound (1). | PROVED | DERIVED | [Proof](../03-research/phase-1879-negative-tail/LAW.md) |
+| NT1879B | Simultaneous finite negative moments force finite positive moments and a contradiction. | PROVED | DERIVED | [Proof](../03-research/phase-1879-negative-tail/LAW.md) |
+| NT1879C | Full regular success below threshold forces divergent negative exponential moments for at least two limiting decisions. | PROVED | DERIVED | [Proof](../03-research/phase-1879-negative-tail/LAW.md) |
+| JS1880A | The joint multiplier determines every nonzero-frequency response vector. | PROVED | DERIVED | [Proof](../03-research/phase-1880-joint-spectrum/LAW.md) |
+| JS1880B | Opposite-sign mass strictly exceeds A/c. | PROVED | DERIVED | [Proof](../03-research/phase-1880-joint-spectrum/LAW.md) |
+| JS1880C | Full regular success forces a quantitative opposite-sign mass for the two modular generators and excludes proportional slopes at least −1. | PROVED | DERIVED | [Proof](../03-research/phase-1880-joint-spectrum/LAW.md) |
+| RF1881A | A positive power of the reference times the response is positive. | PROVED | DERIVED | [Proof](../03-research/phase-1881-reverse-flow/LAW.md) |
+| RF1881B | Positivity contradicts the strict low sign. | PROVED | DERIVED | [Proof](../03-research/phase-1881-reverse-flow/LAW.md) |
+| RF1881C | No common real slope is possible. | PROVED | DERIVED | [Proof](../03-research/phase-1881-reverse-flow/LAW.md) |
+| RF1881D | Full regular success below threshold requires at least one decision whose joint modular spectrum lies on no line of finite slope λ=t h. | PROVED | DERIVED | [Proof](../03-research/phase-1881-reverse-flow/LAW.md) |
+| FT1882A | A transported action has bounded strip factors with unitary upper boundary. | PROVED | DERIVED | [Proof](../03-research/phase-1882-flow-transport/LAW.md) |
+| FT1882B | A Hermitian bounded similarity of a positive half-shift is positive. | PROVED | DERIVED | [Proof](../03-research/phase-1882-flow-transport/LAW.md) |
+| FT1882C | Below threshold every approaching sequence loses full regular classifier success for arbitrary flows and every finite d≥3. | PROVED | DERIVED | [Proof](../03-research/phase-1882-flow-transport/LAW.md) |
+| FR1883A | Exact raw columns coexist with shifted responses on entire tests. | PROVED | DERIVED | [Proof](../03-research/phase-1883-fixed-resolution/LAW.md) |
+| FR1883B | The column error is bounded by a constant times the square root of the success deficit. | PROVED | DERIVED | [Proof](../03-research/phase-1883-fixed-resolution/LAW.md) |
+| FR1883C | Every fixed positive Gaussian modular width forces an explicit asymptotic loss of bottom classifier success, uniform over approaching sequences. | PROVED | DERIVED | [Proof](../03-research/phase-1883-fixed-resolution/LAW.md) |
+| SM1884A | Finite graph amplification preserves optimal loss and permits a sharp raw classifier. | PROVED | DERIVED | [Proof](../03-research/phase-1884-single-model/LAW.md) |
+| SM1884B | Seed and shifted response errors are bounded linearly in the square root of the harmonic gap. | PROVED | DERIVED | [Proof](../03-research/phase-1884-single-model/LAW.md) |
+| SM1884C | A single-model inequality links the harmonic gap, Gaussian classifier loss and relative score dispersion at every fixed width. | PROVED | DERIVED | [Proof](../03-research/phase-1884-single-model/LAW.md) |
+| SM1884D | The control floor lies between 10^(-98) and 10^(-97). | NUMERICAL | DERIVED | [Proof](../03-research/phase-1884-single-model/LAW.md) |
+| DR1885A | A quadratic bounds smoothed success for arbitrary finite direction counts. | PROVED | DERIVED | [Proof](../03-research/phase-1885-direct-response/LAW.md) |
+| DR1885B | Binary loss obeys the explicit J inequality in B. | PROVED | DERIVED | [Proof](../03-research/phase-1885-direct-response/LAW.md) |
+| DR1885C | Positive loss transfers with single exponential decay in inverse width. | PROVED | DERIVED | [Proof](../03-research/phase-1885-direct-response/LAW.md) |
+| DR1885D | Direct response bounds the limiting normalized classifier loss above 15.4 percentage points in the binary control. | PROVED | DERIVED | [Proof](../03-research/phase-1885-direct-response/LAW.md) |
+| DR1885E | Normalized loss exceeds 0.144 for defect at most 10⁻⁸ in D. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1885-direct-response/LAW.md) |
+| OD1886A | Limiting raw contrast obeys a sech convolution cap. | PROVED | DERIVED | [Proof](../03-research/phase-1886-orbit-duality/LAW.md) |
+| OD1886B | The scalar maximum equals an attained TV and residual minimum. | PROVED | DERIVED | [Proof](../03-research/phase-1886-orbit-duality/LAW.md) |
+| OD1886C | The absolute kernel estimate is strict and every optimal measure has infinite discrete support. | PROVED | DERIVED | [Proof](../03-research/phase-1886-orbit-duality/LAW.md) |
+| SC1887A | Three signed samples with opposite outer signs have total shortfall at least D. | PROVED | DERIVED | [Proof](../03-research/phase-1887-shift-conflict/LAW.md) |
+| SC1887B | Stationary pair correlations exclude even asymptotic realization of the scalar Gaussian optimum. | PROVED | DERIVED | [Proof](../03-research/phase-1887-shift-conflict/LAW.md) |
+| SC1887C | At least one signed contrast misses by 8/3249 or more in the control. | PROVED | DERIVED | [Proof](../03-research/phase-1887-shift-conflict/LAW.md) |
+| SR1888A | Centered response has spectral variation at most 1−1/d. | PROVED | DERIVED | [Proof](../03-research/phase-1888-spectral-response/LAW.md) |
+| SR1888B | The Gaussian multiplier peaks at zero exactly for w at least 1/8 and bounds limiting success. | PROVED | DERIVED | [Proof](../03-research/phase-1888-spectral-response/LAW.md) |
+| SR1888C | The stationary optimum requires the unique maximizing cosine response. | PROVED | DERIVED | [Proof](../03-research/phase-1888-spectral-response/LAW.md) |
+| SR1888D | Limiting normalized binary success is below 61 percent at the control. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1888-spectral-response/LAW.md) |
+| TC1889A | The critical tilt equals U/A. | PROVED | DERIVED | [Proof](../03-research/phase-1889-tilted-chain/LAW.md) |
+| TC1889B | Faithful approaching stars realize limiting bottom imbalance U. | PROVED | DERIVED | [Proof](../03-research/phase-1889-tilted-chain/LAW.md) |
+| TC1889C | For w≥1/8 the exact binary approaching envelope is T/2, achievable by label bias or an accessible balanced flag. | PROVED | DERIVED | [Proof](../03-research/phase-1889-tilted-chain/LAW.md) |
+| TC1889D | 361 exact parameter checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1889-tilted-chain/LAW.md) |
+| CC1890A | Weighted reflections preserve positivity up to u=tB. | PROVED | DERIVED | [Proof](../03-research/phase-1890-coherent-chain/LAW.md) |
+| CC1890B | Faithful approaching stars have identical invariant classifier statistics. | PROVED | DERIVED | [Proof](../03-research/phase-1890-coherent-chain/LAW.md) |
+| CC1890C | Limiting contrast is U B exp(−wξ²) and the coarse supremum survives exact blindness. | PROVED | DERIVED | [Proof](../03-research/phase-1890-coherent-chain/LAW.md) |
+| CC1890D | 729 rational pair checks pass and limiting control success exceeds 59.4 percent. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1890-coherent-chain/LAW.md) |
+| CS1891A | Under (1) the response lies on an explicit curve of opposite modular signs. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1891-compressed-spectrum/LAW.md) |
+| CS1891B | Under (1) a gap s bounds contrast by U B(s) exp(−w s²). | PROVED | DERIVED | [Proof](../03-research/phase-1891-compressed-spectrum/LAW.md) |
+| CS1891C | The gap bound is attained in the compressed class including type III spectators. | PROVED | DERIVED | [Proof](../03-research/phase-1891-compressed-spectrum/LAW.md) |
+| CS1891D | Positive restriction alone fails to give self-adjoint compression. | NO-GO | DERIVED | [Proof](../03-research/phase-1891-compressed-spectrum/LAW.md) |
+| RD1892A | The squared off-diagonal response is bounded by min(x(1−a),ya) for compressed parents. | PROVED | DERIVED | [Proof](../03-research/phase-1892-restricted-doublet/LAW.md) |
+| RD1892B | Faithful parents approach the bound for every interior population. | PROVED | DERIVED | [Proof](../03-research/phase-1892-restricted-doublet/LAW.md) |
+| RD1892C | Approaching stars realize the resonant restriction in the limit. | PROVED | DERIVED | [Proof](../03-research/phase-1892-restricted-doublet/LAW.md) |
+| RD1892D | A tracial invariant restriction with nonzero frequency violates internal compression. | NO-GO | DERIVED | [Proof](../03-research/phase-1892-restricted-doublet/LAW.md) |
+| SF1893A | Squared normalized amplitudes sum to at most one for compressed parents. | PROVED | DERIVED | [Proof](../03-research/phase-1893-shared-frequencies/LAW.md) |
+| SF1893B | The ellipsoid is sufficient in closure for marginal data. | PROVED | DERIVED | [Proof](../03-research/phase-1893-shared-frequencies/LAW.md) |
+| SF1893C | Every allowed finite list has an approaching binary graph realization. | PROVED | DERIVED | [Proof](../03-research/phase-1893-shared-frequencies/LAW.md) |
+| SF1893D | Separate-query support equals the weighted Euclidean norm in D. | PROVED | DERIVED | [Proof](../03-research/phase-1893-shared-frequencies/LAW.md) |
+| BR1894A | Matched saturation forces canonical anticommutation on the active slots. | PROVED | DERIVED | [Proof](../03-research/phase-1894-boundary-record/LAW.md) |
+| BR1894B | Slicing preserves all isolated component tasks. | PROVED | DERIVED | [Proof](../03-research/phase-1894-boundary-record/LAW.md) |
+| BR1894C | Calibrated normalized biases fill the positive Euclidean unit ball. | PROVED | DERIVED | [Proof](../03-research/phase-1894-boundary-record/LAW.md) |
+| BR1894D | Unrestricted delayed support strictly exceeds calibrated support with two or more positive weights. | PROVED | DERIVED | [Proof](../03-research/phase-1894-boundary-record/LAW.md) |
+| ST1895A | State-norm anticommutator errors satisfy the explicit square-root bound A. | PROVED | DERIVED | [Proof](../03-research/phase-1895-stable-record/LAW.md) |
+| ST1895B | Normalized component tasks converge in norm to the symmetrized questions. | PROVED | DERIVED | [Proof](../03-research/phase-1895-stable-record/LAW.md) |
+| ST1895C | Unrestricted support converges uniformly to the boundary optimum at fixed parameters. | PROVED | DERIVED | [Proof](../03-research/phase-1895-stable-record/LAW.md) |
+| ST1895D | At least half the boundary gap persists sufficiently near saturation for two positive weights. | PROVED | DERIVED | [Proof](../03-research/phase-1895-stable-record/LAW.md) |
+| ER1896A | The boundary margin is at least g in A. | PROVED | DERIVED | [Proof](../03-research/phase-1896-explicit-record/LAW.md) |
+| ER1896B | Calibrated support is at most 1+B F √δ. | PROVED | DERIVED | [Proof](../03-research/phase-1896-explicit-record/LAW.md) |
+| ER1896C | The radius of C guarantees at least half the explicit margin. | PROVED | DERIVED | [Proof](../03-research/phase-1896-explicit-record/LAW.md) |
+| ER1896D | The control certifies normalized support gap at least 324/21875 for deficit at most 10^(-20). | NUMERICAL | DERIVED | [Proof](../03-research/phase-1896-explicit-record/LAW.md) |
+| SR1897A | Single slot product error is at most 6e/l₀. | PROVED | DERIVED | [Proof](../03-research/phase-1897-sequential-record/LAW.md) |
+| SR1897B | Residual columns propagate with additive mirror error. | PROVED | DERIVED | [Proof](../03-research/phase-1897-sequential-record/LAW.md) |
+| SR1897C | Unrestricted transfer cost is polynomial in n,R,1/l₀. | PROVED | DERIVED | [Proof](../03-research/phase-1897-sequential-record/LAW.md) |
+| SR1897D | Two-slot calibrated support is at most 1+B c₀ e. | PROVED | DERIVED | [Proof](../03-research/phase-1897-sequential-record/LAW.md) |
+| SR1897E | Rounded sufficient deficit increases a millionfold to 10^(-14). | NUMERICAL | DERIVED | [Proof](../03-research/phase-1897-sequential-record/LAW.md) |
+| RR1898A | Extracted sign ensembles approximate normalized scores with error c_i d e. | PROVED | DERIVED | [Proof](../03-research/phase-1898-reverse-record/LAW.md) |
+| RR1898B | Unrestricted support has polynomial upper and lower transfer costs. | PROVED | DERIVED | [Proof](../03-research/phase-1898-reverse-record/LAW.md) |
+| RR1898C | Sandwiched calibrated margins have trace error at most p e. | PROVED | DERIVED | [Proof](../03-research/phase-1898-reverse-record/LAW.md) |
+| RR1898D | Calibrated excess has polynomial cost under logarithmic total log distortion. | PROVED | DERIVED | [Proof](../03-research/phase-1898-reverse-record/LAW.md) |
+| RR1898E | The many-slot threshold in E guarantees half the certified margin. | PROVED | DERIVED | [Proof](../03-research/phase-1898-reverse-record/LAW.md) |
+| RC1899A | Matched compressed parents have deficit at most 4 times 2^(-n/16). | PROVED | DERIVED | [Proof](../03-research/phase-1899-rare-cube/LAW.md) |
+| RC1899B | A single POVM has all modified flip margins at visibility 2/√n. | PROVED | DERIVED | [Proof](../03-research/phase-1899-rare-cube/LAW.md) |
+| RC1899C | Any fixed positive deficit power needs an exponential coefficient on this family. | NO-GO | DERIVED | [Proof](../03-research/phase-1899-rare-cube/LAW.md) |
+| RC1899D | 1024 edges and the n=2048 deficit certificate pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1899-rare-cube/LAW.md) |
+| CF1900A | Calibrated limsup is at most 8/√15. | PROVED | DERIVED | [Proof](../03-research/phase-1900-cube-frontiers/LAW.md) |
+| CF1900B | Calibrated support converges to 8/√15. | PROVED | DERIVED | [Proof](../03-research/phase-1900-cube-frontiers/LAW.md) |
+| CF1900C | Delayed support converges to √[64 log(255/127)]. | PROVED | DERIVED | [Proof](../03-research/phase-1900-cube-frontiers/LAW.md) |
+| CF1900D | At 2048 slots calibrated support is below 2.327 and delayed support at least 6.358. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1900-cube-frontiers/LAW.md) |
+| AR1901A | Full entropy retention is pH(r) and minimax coherent recovery error is (1−p)r/2. | PROVED | DERIVED | [Proof](../03-research/phase-1901-aperture-recovery/LAW.md) |
+| AR1901B | The value pJ(r) requires a uniform equatorial direction law and loss separation at positive radius. | PROVED | DERIVED | [Proof](../03-research/phase-1901-aperture-recovery/LAW.md) |
+| AR1901C | Worst classical recovery error is r(1−p/2)/2 and the entropy optimizer attains it. | PROVED | DERIVED | [Proof](../03-research/phase-1901-aperture-recovery/LAW.md) |
+| AR1901D | Two axes match local Fisher and optimal recovery but miss finite entropy. | NO-GO | DERIVED | [Proof](../03-research/phase-1901-aperture-recovery/LAW.md) |
+| AX1902A | Uniform-prior information is independent of the number of axes. | PROVED | DERIVED | [Proof](../03-research/phase-1902-axis-budget/LAW.md) |
+| AX1902B | Optimal shortfall has order p q^(2N)/N² at fixed mixed radius. | PROVED | DERIVED | [Proof](../03-research/phase-1902-axis-budget/LAW.md) |
+| AX1902C | Pure shortfall lies between p/(3200 N³) and p/(2 N³). | PROVED | DERIVED | [Proof](../03-research/phase-1902-axis-budget/LAW.md) |
+| AX1902D | The uniform disk requirement costs order (p/ε)^(1/3) settings. | PROVED | DERIVED | [Proof](../03-research/phase-1902-axis-budget/LAW.md) |
+| FA1903A | The two informative masses satisfy c<p<w. | PROVED | DERIVED | [Proof](../03-research/phase-1903-filled-aperture/LAW.md) |
+| FA1903B | Every passive record obeys the sharp visibility and integrated contrast bounds in B. | PROVED | DERIVED | [Proof](../03-research/phase-1903-filled-aperture/LAW.md) |
+| FA1903C | Under independent occupied loading passive counting ties optimal classical trace recovery but loses worst-phase entropy and center Petz performance. | PROVED | DERIVED | [Proof](../03-research/phase-1903-filled-aperture/LAW.md) |
+| FA1903D | Pure incident states have exponential axis convergence at fixed interior loading. | PROVED | DERIVED | [Proof](../03-research/phase-1903-filled-aperture/LAW.md) |
+| FA1903E | Classical unit-radius error is 119/400 and 7371 angle tuples pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1903-filled-aperture/LAW.md) |
+| CP1904A | Only the four cross words change under the signed perturbation. | PROVED | DERIVED | [Proof](../03-research/phase-1904-correlated-pairing/LAW.md) |
+| CP1904B | The sharp passive mass is p+min(u,v) for both objectives. | PROVED | DERIVED | [Proof](../03-research/phase-1904-correlated-pairing/LAW.md) |
+| CP1904C | Equal randomization attains the exact two-sign minimax value. | PROVED | DERIVED | [Proof](../03-research/phase-1904-correlated-pairing/LAW.md) |
+| CP1904D | 48 probabilities pass and known-sign relative Fisher gain is 9/65513. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1904-correlated-pairing/LAW.md) |
+| CP1905A | Only the added U entry and adjoint survive as changes. | PROVED | DERIVED | [Proof](../03-research/phase-1905-coherent-pairing/LAW.md) |
+| CP1905B | The sharp value averages f(w−a) and f(w+a) when v≥u+a. | PROVED | DERIVED | [Proof](../03-research/phase-1905-coherent-pairing/LAW.md) |
+| CP1905C | Diagonal loading can mimic Fisher in range but cannot mimic the phase switch. | PROVED | DERIVED | [Proof](../03-research/phase-1905-coherent-pairing/LAW.md) |
+| CP1905D | Nominal score difference is 9/40000. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1905-coherent-pairing/LAW.md) |
+| BS1906A | Two lowest blind costs bound both objectives. | PROVED | DERIVED | [Proof](../03-research/phase-1906-blind-spectrum/LAW.md) |
+| BS1906B | Spin-flip invariance suffices for equality. | PROVED | DERIVED | [Proof](../03-research/phase-1906-blind-spectrum/LAW.md) |
+| BS1906C | Equal spectra can give strictly different passive optima. | PROVED | DERIVED | [Proof](../03-research/phase-1906-blind-spectrum/LAW.md) |
+| BS1906D | Nominal relative gain over splitters is 589617/8586264968. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1906-blind-spectrum/LAW.md) |
+| BS1906E | The passive gap survives fixed full spectra and total I/2. | PROVED | DERIVED | [Proof](../03-research/phase-1906-blind-spectrum/LAW.md) |
+| SS1907A | Spectral equality requires a saturating finite relaxed frame. | PROVED | DERIVED | [Proof](../03-research/phase-1907-spectral-saturation/LAW.md) |
+| SS1907B | For positive B equality requires and suffices to have two lowest orthonormal J-real eigenvectors. | PROVED | DERIVED | [Proof](../03-research/phase-1907-spectral-saturation/LAW.md) |
+| SS1907C | A strict passive gap survives fixed spectra and sectorwise one-body matrices. | PROVED | DERIVED | [Proof](../03-research/phase-1907-spectral-saturation/LAW.md) |
+| SS1907D | At c=1/2 both Fisher bounds are 31/96. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1907-spectral-saturation/LAW.md) |
+| PS1908A | The deficit is at least K E/2 for separated positive low costs. | PROVED | DERIVED | [Proof](../03-research/phase-1908-passive-stability/LAW.md) |
+| PS1908B | Loss is at most L times spectral width times E/2. | PROVED | DERIVED | [Proof](../03-research/phase-1908-passive-stability/LAW.md) |
+| PS1908C | No positive uniform lower coefficient on E survives collisions. | NO-GO | DERIVED | [Proof](../03-research/phase-1908-passive-stability/LAW.md) |
+| PS1908D | Relative deficit lies between 5/41261 and 1/961. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1908-passive-stability/LAW.md) |
+| RC1909A | Real averaging bounds the loss both ways for positive third cost and finite slope and curvature bounds. | PROVED | DERIVED | [Proof](../03-research/phase-1909-real-compression/LAW.md) |
+| RC1909B | A common quadratic spectral drop controls both interior losses and vanishes at rank one. | PROVED | DERIVED | [Proof](../03-research/phase-1909-real-compression/LAW.md) |
+| RC1909C | Identical odd spectra permit zero and positive deficits. | PROVED | DERIVED | [Proof](../03-research/phase-1909-real-compression/LAW.md) |
+| RC1909D | Quadratic drops are zero and 1/1600. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1909-real-compression/LAW.md) |
+| UT1910A | Interior losses are linearly comparable without spectral assumptions. | PROVED | DERIVED | [Proof](../03-research/phase-1910-uniform-transfer/LAW.md) |
+| UT1910B | The endpoint upper exponent 3/4 holds uniformly. | PROVED | DERIVED | [Proof](../03-research/phase-1910-uniform-transfer/LAW.md) |
+| UT1910C | No larger uniform exponent holds for the endpoint disk. | PROVED | DERIVED | [Proof](../03-research/phase-1910-uniform-transfer/LAW.md) |
+| UT1910D | Ten rational controls satisfy the certificate ordering. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1910-uniform-transfer/LAW.md) |
+| IP1911A | SLD drop is the midpoint and BKM drop the mean of a nonnegative profile. | PROVED | DERIVED | [Proof](../03-research/phase-1911-inclusion-profile/LAW.md) |
+| IP1911B | A logarithmic reverse bound holds without a trace or modular gap. | PROVED | DERIVED | [Proof](../03-research/phase-1911-inclusion-profile/LAW.md) |
+| IP1911C | Zero Fisher drop permits positive entropy curvature drop even in type III. | NO-GO | DERIVED | [Proof](../03-research/phase-1911-inclusion-profile/LAW.md) |
+| IP1911D | 31 samples pass and the drop lies between 1/48 and 1/40. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1911-inclusion-profile/LAW.md) |
+| LS1912A | An order-bounded tangent gives an exact rational Schur residual. | PROVED | DERIVED | [Proof](../03-research/phase-1912-logarithmic-sharpness/LAW.md) |
+| LS1912B | The logarithmic multiplier has sharp order for diverging W/D. | PROVED | DERIVED | [Proof](../03-research/phase-1912-logarithmic-sharpness/LAW.md) |
+| LS1912C | One fixed type III reference and inclusion suffice. | PROVED | DERIVED | [Proof](../03-research/phase-1912-logarithmic-sharpness/LAW.md) |
+| LS1912D | Four sizes pass exact interpolation checks. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1912-logarithmic-sharpness/LAW.md) |
+| SQ1913A | Alignment bounds the trace and radial contrast on either algebra. | PROVED | DERIVED | [Proof](../03-research/phase-1913-shared-quadratures/LAW.md) |
+| SQ1913B | The Fisher region is the positive trace ball and sign contrasts fill a quadrant disk. | PROVED | DERIVED | [Proof](../03-research/phase-1913-shared-quadratures/LAW.md) |
+| SQ1913C | The shared Fisher loss has logarithmic order with zero sign restriction loss even in type III. | PROVED | DERIVED | [Proof](../03-research/phase-1913-shared-quadratures/LAW.md) |
+| SQ1913D | Four axes and four midpoint controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1913-shared-quadratures/LAW.md) |
+| CO1914A | A binary split and two quadratic refinements give the joint support. | PROVED | DERIVED | [Proof](../03-research/phase-1914-common-optimum/LAW.md) |
+| CO1914B | The best normalized sign contrast at full Fisher is the mean absolute SLD. | PROVED | DERIVED | [Proof](../03-research/phase-1914-common-optimum/LAW.md) |
+| CO1914C | Both access levels fail the common optimum criterion. | PROVED | DERIVED | [Proof](../03-research/phase-1914-common-optimum/LAW.md) |
+| CO1914D | Four sizes pass strictness and a scalar control attains equality. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1914-common-optimum/LAW.md) |
+| LT1915A | Exponential moment error is bounded by k exp(k) times the square root of the deficit. | PROVED | DERIVED | [Proof](../03-research/phase-1915-logarithmic-tradeoff/LAW.md) |
+| LT1915B | The positive sign excess is uniformly O(1/log(1/δ)). | PROVED | DERIVED | [Proof](../03-research/phase-1915-logarithmic-tradeoff/LAW.md) |
+| LT1915C | A rotating family matches inverse-logarithmic order. | PROVED | DERIVED | [Proof](../03-research/phase-1915-logarithmic-tradeoff/LAW.md) |
+| LT1915D | Four path sizes pass exact endpoint and tail checks. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1915-logarithmic-tradeoff/LAW.md) |
+| CT1916A | The gain is at most twice b(κ) times the square root of the deficit. | PROVED | DERIVED | [Proof](../03-research/phase-1916-conditioned-tradeoff/LAW.md) |
+| CT1916B | The explicit sign reward grows linearly at quadratic Fisher cost. | PROVED | DERIVED | [Proof](../03-research/phase-1916-conditioned-tradeoff/LAW.md) |
+| CT1916C | The normalized coefficient lies between b(κ)/10 and 2b(κ) in the stated range. | PROVED | DERIVED | [Proof](../03-research/phase-1916-conditioned-tradeoff/LAW.md) |
+| CT1916D | Eighteen tilt controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1916-conditioned-tradeoff/LAW.md) |
+| UC1917A | An additional quadratic ceiling holds near condition one. | PROVED | DERIVED | [Proof](../03-research/phase-1917-uniform-crossover/LAW.md) |
+| UC1917B | The gain is at least α/(100n) at cost 2α²q^(2n)/(Zn²). | PROVED | DERIVED | [Proof](../03-research/phase-1917-uniform-crossover/LAW.md) |
+| UC1917C | The three-term minimum is sharp up to absolute constants. | PROVED | DERIVED | [Proof](../03-research/phase-1917-uniform-crossover/LAW.md) |
+| UC1917D | Five path lengths pass endpoint and cost controls. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1917-uniform-crossover/LAW.md) |
+| RP1918A | The score length law gives a dual lower bound. | PROVED | DERIVED | [Proof](../03-research/phase-1918-recovery-profile/LAW.md) |
+| RP1918B | The endpoint recovery infimum equals the orbit dual even with the best compatible sign reward. | PROVED | DERIVED | [Proof](../03-research/phase-1918-recovery-profile/LAW.md) |
+| RP1918C | Equal optimal statistics allow strictly different optimal recovery errors. | PROVED | DERIVED | [Proof](../03-research/phase-1918-recovery-profile/LAW.md) |
+| RP1918D | Displaced error exceeds 9/50 and is at most 39/200 versus 3/20 centered. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1918-recovery-profile/LAW.md) |
+| PA1919A | The canonical response is half the symmetric embedding of the accessible SLD. | PROVED | DERIVED | [Proof](../03-research/phase-1919-petz-allocation/LAW.md) |
+| PA1919B | A compact allocation program gives the exact flagged optimum. | PROVED | DERIVED | [Proof](../03-research/phase-1919-petz-allocation/LAW.md) |
+| PA1919C | Opposite ordering of costs and absolute prices is necessary and sufficient. | PROVED | DERIVED | [Proof](../03-research/phase-1919-petz-allocation/LAW.md) |
+| PA1919D | At radius one error falls from 31/200 to 29/200. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1919-petz-allocation/LAW.md) |
+| ND1920A | Reference preservation restores normality and ensures attainment. | PROVED | DERIVED | [Proof](../03-research/phase-1920-normal-decoder/LAW.md) |
+| ND1920B | Two vanishing slacks characterize Petz optimality. | PROVED | DERIVED | [Proof](../03-research/phase-1920-normal-decoder/LAW.md) |
+| ND1920C | Petz is minimax exactly at the invisible lower bound under uniform noise on an affine ball. | PROVED | DERIVED | [Proof](../03-research/phase-1920-normal-decoder/LAW.md) |
+| ND1920D | Rank loss allows optimality under noise and zero noise allows full-rank optimality. | PROVED | DERIVED | [Proof](../03-research/phase-1920-normal-decoder/LAW.md) |
+| FP1921A | The normalized first variation imposes a Hermitian multiplier identity. | PROVED | DERIVED | [Proof](../03-research/phase-1921-faithful-posteriors/LAW.md) |
+| FP1921B | The closed tangent cone is the entire centered fixed-sum space. | PROVED | DERIVED | [Proof](../03-research/phase-1921-faithful-posteriors/LAW.md) |
+| FP1921C | A faithful finite decoder is minimax exactly at the invisible lower bound. | PROVED | DERIVED | [Proof](../03-research/phase-1921-faithful-posteriors/LAW.md) |
+| FP1921D | Petz error 5/9 exceeds the optimal 1/3 without a floor. | PROVED | DERIVED | [Proof](../03-research/phase-1921-faithful-posteriors/LAW.md) |
+| CP1922A | Supporting score tests must be constant modulo scalars. | PROVED | DERIVED | [Proof](../03-research/phase-1922-continuous-posteriors/LAW.md) |
+| CP1922B | The response cone closure is the entire centered visible space and the invisible test holds. | PROVED | DERIVED | [Proof](../03-research/phase-1922-continuous-posteriors/LAW.md) |
+| CP1922C | A sharp circle has faithful positive bins and optimal Petz at full rank. | PROVED | DERIVED | [Proof](../03-research/phase-1922-continuous-posteriors/LAW.md) |
+| CP1922D | Uniform setting gives 5/12 versus 3/8 and sharp gives 1/4 for both. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1922-continuous-posteriors/LAW.md) |
+| ST1923A | Score compression preserves every decoded affine state. | PROVED | DERIVED | [Proof](../03-research/phase-1923-score-tail/LAW.md) |
+| ST1923B | The closed cone contains exactly the compact centered visible maps. | PROVED | DERIVED | [Proof](../03-research/phase-1923-score-tail/LAW.md) |
+| ST1923C | Minimaxity is equivalent to meeting the intrinsic weak-direction floor for faithful conditional kernels. | PROVED | DERIVED | [Proof](../03-research/phase-1923-score-tail/LAW.md) |
+| ST1923D | Injective Fisher information permits faithful minimax Petz even with pointwise improvements in all directions. | PROVED | DERIVED | [Proof](../03-research/phase-1923-score-tail/LAW.md) |
+| ET1924A | The tangent map is compact even before imposing energy. | PROVED | DERIVED | [Proof](../03-research/phase-1924-energy-threshold/LAW.md) |
+| ET1924B | Both risks are at least the square root of the threshold mass fraction. | PROVED | DERIVED | [Proof](../03-research/phase-1924-energy-threshold/LAW.md) |
+| ET1924C | The limiting floor is exact and positive continuous bands have maximal finite-copy risk. | PROVED | DERIVED | [Proof](../03-research/phase-1924-energy-threshold/LAW.md) |
+| ET1924D | Four sample sizes certify 4799/10000 below the limiting 3/5 example. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1924-energy-threshold/LAW.md) |
+| WM1925A | A pure subnormalized minimizer exists and its mass exceeds the probability threshold. | PROVED | DERIVED | [Proof](../03-research/phase-1925-window-mass/LAW.md) |
+| WM1925B | Both limits equal the square root of one minus minimum mass. | PROVED | DERIVED | [Proof](../03-research/phase-1925-window-mass/LAW.md) |
+| WM1925C | Only maximal feasible concentration eliminates the floor at positive threshold. | PROVED | DERIVED | [Proof](../03-research/phase-1925-window-mass/LAW.md) |
+| WM1925D | Four sample sizes certify error above 705099/1000000. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1925-window-mass/LAW.md) |
+| WS1926A | A compact spectral minimum gives the curve with a unique pure optimizer. | PROVED | DERIVED | [Proof](../03-research/phase-1926-window-spectrum/LAW.md) |
+| WS1926B | The scaled probability equals L plus log L plus 1 plus C to O(log L/L). | PROVED | DERIVED | [Proof](../03-research/phase-1926-window-spectrum/LAW.md) |
+| WS1926C | Every fixed fraction strictly between zero and one yields limiting floor approaching one. | PROVED | DERIVED | [Proof](../03-research/phase-1926-window-spectrum/LAW.md) |
+| WS1926D | Three positive budgets have rational probability enclosures. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1926-window-spectrum/LAW.md) |
+| PR1927A | The supporting form is dominated by its positive rank-one part for y≤1/100. | PROVED | DERIVED | [Proof](../03-research/phase-1927-prior-radius/LAW.md) |
+| PR1927B | A fixed pure estimate attains the finite-copy floor in the stated range. | PROVED | DERIVED | [Proof](../03-research/phase-1927-prior-radius/LAW.md) |
+| PR1927C | The transition variable is relative capture deficit times log(1/x). | PROVED | DERIVED | [Proof](../03-research/phase-1927-prior-radius/LAW.md) |
+| PR1927D | At x=1/100000 and α=2x the common squared risk lies between 1/2 and 99/100. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1927-prior-radius/LAW.md) |
+| MT1928A | A second positive direction exists precisely below the residual norm threshold. | PROVED | DERIVED | [Proof](../03-research/phase-1928-measurement-threshold/LAW.md) |
+| MT1928B | Approaching the floor forces convergence to the rescaled optimizer. | PROVED | DERIVED | [Proof](../03-research/phase-1928-measurement-threshold/LAW.md) |
+| MT1928C | Some finite sample improves exactly for submaximal capture below the critical slope. | PROVED | DERIVED | [Proof](../03-research/phase-1928-measurement-threshold/LAW.md) |
+| MT1928D | The unique critical rescaled energy lies strictly between 1/100 and 15. | PROVED | DERIVED | [Proof](../03-research/phase-1928-measurement-threshold/LAW.md) |
+| OC1929A | A constant minimizer exists and admissible pure mixtures are dense. | PROVED | DERIVED | [Proof](../03-research/phase-1929-one-copy/LAW.md) |
+| OC1929B | Near-worst pure inputs expose a nonvanishing feasible signal. | PROVED | DERIVED | [Proof](../03-research/phase-1929-one-copy/LAW.md) |
+| OC1929C | The strict-benefit condition holds already for one copy and expected distance. | PROVED | DERIVED | [Proof](../03-research/phase-1929-one-copy/LAW.md) |
+| OC1929D | Four rational witnesses pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1929-one-copy/LAW.md) |
+| FW1930A | The prior radius and the uniform response admit explicit bounds. | PROVED | DERIVED | [Proof](../03-research/phase-1930-finite-window-gain/LAW.md) |
+| FW1930B | A finite POVM gives the exact fourth moment with amplitude bound. | PROVED | DERIVED | [Proof](../03-research/phase-1930-finite-window-gain/LAW.md) |
+| FW1930C | One-copy expected trace distance beats every constant strategy by more than 10⁻¹⁷. | PROVED | DERIVED | [Proof](../03-research/phase-1930-finite-window-gain/LAW.md) |
+| FW1930D | Both scaled rewards exceed 0.5008. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1930-finite-window-gain/LAW.md) |
+| SA1931A | 16047 orthonormal packets meet the same capture threshold. | PROVED | DERIVED | [Proof](../03-research/phase-1931-sparse-aperture/LAW.md) |
+| SA1931B | 98304 modes and at most 17179705346 labels suffice. | PROVED | DERIVED | [Proof](../03-research/phase-1931-sparse-aperture/LAW.md) |
+| SA1931C | Worst expected gain exceeds 6·10⁻⁷ at x=16384π. | PROVED | DERIVED | [Proof](../03-research/phase-1931-sparse-aperture/LAW.md) |
+| SA1931D | Both scaled rewards exceed 0.516. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1931-sparse-aperture/LAW.md) |
+| NW1932A | The projector contribution is bounded by the cross moment from below. | PROVED | DERIVED | [Proof](../03-research/phase-1932-noisy-window/LAW.md) |
+| NW1932B | The certified margin exceeds 4·10⁻⁷ for the joint budget. | PROVED | DERIVED | [Proof](../03-research/phase-1932-noisy-window/LAW.md) |
+| NW1932C | Operator error 0.009 and mean absolute jitter 10⁻⁹ of the window suffice together. | PROVED | DERIVED | [Proof](../03-research/phase-1932-noisy-window/LAW.md) |
+| NW1932D | All scaled rewards exceed 0.514. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1932-noisy-window/LAW.md) |
+| SL1933A | The resolvent increment admits a weighted projector bound. | PROVED | DERIVED | [Proof](../03-research/phase-1933-selective-loss/LAW.md) |
+| SL1933B | The joint guarantee survives at a per-label floor of 80%. | PROVED | DERIVED | [Proof](../03-research/phase-1933-selective-loss/LAW.md) |
+| SL1933C | Average survival alone fails to guarantee proportional overlap in general. | NO-GO | KILLED | [Proof](../03-research/phase-1933-selective-loss/LAW.md) |
+| SL1933D | All 42 intervals exceed 0.5116. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1933-selective-loss/LAW.md) |
+| EE1934A | An attained normal inner dual gives the finite decision value, with uniform grid limits for compact estimation. | PROVED | DERIVED | [Proof](../03-research/phase-1934-erasure-envelope/LAW.md) |
+| EE1934B | Equality is equivalent to a balanced optimal parent and prior-optimal fallback. | PROVED | DERIVED | [Proof](../03-research/phase-1934-erasure-envelope/LAW.md) |
+| EE1934C | Pauli gain scales proportionally but the biased orthogonal reward is one minus the smaller of half the budget and minority prior. | PROVED | DERIVED | [Proof](../03-research/phase-1934-erasure-envelope/LAW.md) |
+| EE1934D | 5324 cases pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1934-erasure-envelope/LAW.md) |
+| MM1935A | Independent loss attains the worst optimal Bayes value under operator domination. | PROVED | DERIVED | [Proof](../03-research/phase-1935-merged-miss/LAW.md) |
+| MM1935B | One corner state certifies the optimum and admits approximate input preparation. | PROVED | DERIVED | [Proof](../03-research/phase-1935-merged-miss/LAW.md) |
+| MM1935C | Signal-only tests can fail even for two commuting inputs. | PROVED | DERIVED | [Proof](../03-research/phase-1935-merged-miss/LAW.md) |
+| MM1935D | 2275 reward identities pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1935-merged-miss/LAW.md) |
+| MD1936A | Endpoint and midpoint tests bound all POVMs under selective deletion. | PROVED | DERIVED | [Proof](../03-research/phase-1936-minimax-deletion/LAW.md) |
+| MD1936B | Selective risk reaches the constant-estimate threshold at e=2r/(1+r). | PROVED | DERIVED | [Proof](../03-research/phase-1936-minimax-deletion/LAW.md) |
+| MD1936C | The known-rate optimum has two analytic regimes. | PROVED | DERIVED | [Proof](../03-research/phase-1936-minimax-deletion/LAW.md) |
+| MD1936D | 3250 risk comparisons pass after correcting the hand conversion. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1936-minimax-deletion/LAW.md) |
+| MD1936E | A noncommuting family has physical risk gap at least 61/37800. | PROVED | DERIVED | [Proof](../03-research/phase-1936-minimax-deletion/LAW.md) |
+| ME1937A | The attained attack value equals an infimum over finite normal prices. | PROVED | DERIVED | [Proof](../03-research/phase-1937-minimax-envelope/LAW.md) |
+| ME1937B | Uniform value is preserved exactly under simultaneous approximate price feasibility. | PROVED | DERIVED | [Proof](../03-research/phase-1937-minimax-envelope/LAW.md) |
+| ME1937C | Finite labels admit a normal dual with finitely supported adverse priors inside the price infimum. | PROVED | DERIVED | [Proof](../03-research/phase-1937-minimax-envelope/LAW.md) |
+| ME1937D | Merging can raise the increment from 1/20 to 1/5. | PROVED | DERIVED | [Proof](../03-research/phase-1937-minimax-envelope/LAW.md) |
+| ME1937E | 4851 modulus cases pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1937-minimax-envelope/LAW.md) |
+| ME1937F | The fixed-design modulus m(1−m) is sharp for a single input law per risk. | PROVED | DERIVED | [Proof](../03-research/phase-1937-minimax-envelope/LAW.md) |
+| OM1938A | The optimized excess is at most AB/(A+B) under local domination. | PROVED | DERIVED | [Proof](../03-research/phase-1938-optimized-modulus/LAW.md) |
+| OM1938B | The upper curve is a supremum for bounded decisions at fixed uniform risk. | PROVED | DERIVED | [Proof](../03-research/phase-1938-optimized-modulus/LAW.md) |
+| OM1938C | Central readout equates total and local optima and gives exact symmetric reconstruction risks. | PROVED | DERIVED | [Proof](../03-research/phase-1938-optimized-modulus/LAW.md) |
+| OM1938E | 6524 risk comparisons and 1444 threshold checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1938-optimized-modulus/LAW.md) |
+| FS1939A | The decoder impurity is at most K times the clean sum deficit. | PROVED | DERIVED | [Proof](../03-research/phase-1939-frame-separation/LAW.md) |
+| FS1939B | Exact small-loss total and local successes differ by e(1−1/n)(1−p) in the matrix receiver. | PROVED | DERIVED | [Proof](../03-research/phase-1939-frame-separation/LAW.md) |
+| FS1939C | Pure ancillary access closes the gap for frames under enlarged calibration. | PROVED | DERIVED | [Proof](../03-research/phase-1939-frame-separation/LAW.md) |
+| FS1939D | The optimal total versus uniform reconstruction excess has sharp leading coefficient one across problems. | PROVED | DERIVED | [Proof](../03-research/phase-1939-frame-separation/LAW.md) |
+| FS1939E | 993 tensor choices pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1939-frame-separation/LAW.md) |
+| MA1940A | One unused direction suffices for exact trine optimality in type I. | PROVED | DERIVED | [Proof](../03-research/phase-1940-mixed-ancilla/LAW.md) |
+| MA1940B | Faithfulness precludes exact attainment on arbitrary ancillary algebras. | PROVED | DERIVED | [Proof](../03-research/phase-1940-mixed-ancilla/LAW.md) |
+| MA1940C | The finite penalty is of order the minimum eigenvalue at fixed positive budget near zero. | PROVED | DERIVED | [Proof](../03-research/phase-1940-mixed-ancilla/LAW.md) |
+| MA1940D | Properly infinite auxiliaries have optimal supremum for every normal state. | PROVED | DERIVED | [Proof](../03-research/phase-1940-mixed-ancilla/LAW.md) |
+| MA1940E | 100 budgets and 7380 weighted deletions pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1940-mixed-ancilla/LAW.md) |
+| FC1941A | Norm-one effects with equal correct probabilities are necessary and sufficient for calibrated equality in the small-loss regime. | PROVED | DERIVED | [Proof](../03-research/phase-1941-frame-criterion/LAW.md) |
+| FC1941B | Independent projectors need exactly ceil((n−d)/d) empty auxiliary directions. | PROVED | DERIVED | [Proof](../03-research/phase-1941-frame-criterion/LAW.md) |
+| FC1941C | Faithful finite attainment occurs for certain basis unions and fails for pairwise overlapping frames in dimension above one. | PROVED | DERIVED | [Proof](../03-research/phase-1941-frame-criterion/LAW.md) |
+| FC1941D | The gap decreases by at most twice the neighborhood radius. | PROVED | DERIVED | [Proof](../03-research/phase-1941-frame-criterion/LAW.md) |
+| FC1941E | All 81 overlaps and 2016 basis weights pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1941-frame-criterion/LAW.md) |
+| IR1942A | Norm one suffices and is necessary for single-effect protection on separable B(H). | PROVED | DERIVED | [Proof](../03-research/phase-1942-infinite-refinement/LAW.md) |
+| IR1942B | Compact countable refinements fail without a maximizing eigenvector. | PROVED | DERIVED | [Proof](../03-research/phase-1942-infinite-refinement/LAW.md) |
+| IR1942C | A faithful ancillary state admits exact protection of a coarse design with no normal norming states. | PROVED | DERIVED | [Proof](../03-research/phase-1942-infinite-refinement/LAW.md) |
+| IR1942D | Measurable basis selection characterizes equality and the heavy atom forces a strict gap. | PROVED | DERIVED | [Proof](../03-research/phase-1942-infinite-refinement/LAW.md) |
+| IR1942E | 52 sign checks and 100 paired truncations pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1942-infinite-refinement/LAW.md) |
+| FP1943A | Balanced extraction has arbitrarily small relative subeffect discrepancy. | PROVED | DERIVED | [Proof](../03-research/phase-1943-factor-protection/LAW.md) |
+| FP1943B | Finite positive partitions approach the absolute mass difference. | PROVED | DERIVED | [Proof](../03-research/phase-1943-factor-protection/LAW.md) |
+| FP1943C | Norm one is necessary and sufficient in any factor including types II and III. | PROVED | DERIVED | [Proof](../03-research/phase-1943-factor-protection/LAW.md) |
+| FP1943D | Frame attainment extends to factors while two classical sectors defeat global norm alone. | PROVED | DERIVED | [Proof](../03-research/phase-1943-factor-protection/LAW.md) |
+| FP1943E | 3375 tail reservations and 999 central tests pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1943-factor-protection/LAW.md) |
+| CE1944A | Central scaling gives the unavoidable loss profile. | PROVED | DERIVED | [Proof](../03-research/phase-1944-central-envelope/LAW.md) |
+| CE1944B | Finite partitions approach the central discrepancy. | PROVED | DERIVED | [Proof](../03-research/phase-1944-central-envelope/LAW.md) |
+| CE1944C | One record attains the upper bound without fiberwise selection. | PROVED | DERIVED | [Proof](../03-research/phase-1944-central-envelope/LAW.md) |
+| CE1944D | The central majorant must equal one on the click-law support and this suffices. | PROVED | DERIVED | [Proof](../03-research/phase-1944-central-envelope/LAW.md) |
+| CE1944E | 2197 central tests and 99 exact integrals pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1944-central-envelope/LAW.md) |
+| SP1945A | A simultaneous moment criterion is necessary and sufficient in finite dimension. | PROVED | DERIVED | [Proof](../03-research/phase-1945-simultaneous-protection/LAW.md) |
+| SP1945B | Any two work for a norm-one matrix effect but a qubit triple fails. | PROVED | DERIVED | [Proof](../03-research/phase-1945-simultaneous-protection/LAW.md) |
+| SP1945C | Nonprojections fail for countable labels or finite upper tails on separable B(H). | PROVED | DERIVED | [Proof](../03-research/phase-1945-simultaneous-protection/LAW.md) |
+| SP1945D | Infinite rank in every upper tail suffices on separable B(H). | PROVED | DERIVED | [Proof](../03-research/phase-1945-simultaneous-protection/LAW.md) |
+| SP1945E | Three pairs and 432 Fourier shift bounds pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1945-simultaneous-protection/LAW.md) |
+| AC1946A | Every receiver pays at least the two-branch lower bound. | PROVED | DERIVED | [Proof](../03-research/phase-1946-alphabet-cost/LAW.md) |
+| AC1946B | The bounds coincide for e at most h/(1+h). | PROVED | DERIVED | [Proof](../03-research/phase-1946-alphabet-cost/LAW.md) |
+| AC1946C | For e at most 1/3 the top multiplicity must cover m−1 copies of the bottom eigenspace and this suffices. | PROVED | DERIVED | [Proof](../03-research/phase-1946-alphabet-cost/LAW.md) |
+| AC1946D | 21 click labels suffice and are necessary at 20 percent loss plus one point of tolerance. | PROVED | DERIVED | [Proof](../03-research/phase-1946-alphabet-cost/LAW.md) |
+| AC1946E | 11232 attack controls and 1650 rounding tests pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1946-alphabet-cost/LAW.md) |
+| PO1947A | The compressed effects are exactly those below a scalar cap, forcing blindness at minimum budget. | PROVED | DERIVED | [Proof](../03-research/phase-1947-protected-observables/LAW.md) |
+| PO1947B | The clean shared score is sharp for multiples of four labels. | PROVED | DERIVED | [Proof](../03-research/phase-1947-protected-observables/LAW.md) |
+| PO1947C | The guaranteed advantage equals the nominal optimum times survival at the stated operating points. | PROVED | DERIVED | [Proof](../03-research/phase-1947-protected-observables/LAW.md) |
+| PO1947D | The exact uncalibrated radius is e divided by √2(2−e) for at least eight repeated active labels in this design. | PROVED | DERIVED | [Proof](../03-research/phase-1947-protected-observables/LAW.md) |
+| PO1947E | Under ideal spectral capture and mode control the two questions correspond to band imbalance and a time harmonic. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-1947-protected-observables/LAW.md) |
+| PO1947F | 780 operating points and 100 corner identities pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1947-protected-observables/LAW.md) |
+| CP1948A | 30000 references and 70000 signals suffice for RMS below 0.02. | PROVED | DERIVED | [Proof](../03-research/phase-1948-calibration-price/LAW.md) |
+| CP1948B | Fixed readout and mixed probes cannot reach 0.01 RMS within 100000 shots. | PROVED | DERIVED | [Proof](../03-research/phase-1948-calibration-price/LAW.md) |
+| CP1948C | Fresh private reversal attains RMS at most 0.006300 in 100000 trials. | PROVED | DERIVED | [Proof](../03-research/phase-1948-calibration-price/LAW.md) |
+| CP1948D | The leading squared-risk constant is 15/4 under trusted controls and setting leakage can restore ambiguity. | PROVED | DERIVED | [Proof](../03-research/phase-1948-calibration-price/LAW.md) |
+| CP1948E | Finite RMS and necessary reference counts pass rational controls. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1948-calibration-price/LAW.md) |
+| RR1949A | Conditional sign means obey a fractional linear distortion with q=d/(8+d). | PROVED | DERIVED | [Proof](../03-research/phase-1949-reversal-robustness/LAW.md) |
+| RR1949B | The worst asymptotic RMS is q/√2 with perfect reversal. | PROVED | DERIVED | [Proof](../03-research/phase-1949-reversal-robustness/LAW.md) |
+| RR1949C | The joint RMS certificate is below 0.009 at d=0.02 and angle 0.002 with 100000 trials. | PROVED | DERIVED | [Proof](../03-research/phase-1949-reversal-robustness/LAW.md) |
+| RR1949D | Coherent error forces RMS at least half the smaller of sin(Θ/2) and 1/9. | PROVED | DERIVED | [Proof](../03-research/phase-1949-reversal-robustness/LAW.md) |
+| RR1949E | 1001 paired identities and four sufficient angle screens pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1949-reversal-robustness/LAW.md) |
+| RT1950A | Group arrival marks eliminate predictable common coefficients. | PROVED | DERIVED | [Proof](../03-research/phase-1950-reference-transition/LAW.md) |
+| RT1950B | RMS is below 0.013 at 100000 trials with leading squared-risk constant at most 15. | PROVED | DERIVED | [Proof](../03-research/phase-1950-reference-transition/LAW.md) |
+| RT1950C | The minimax leading constant is 15 when root N times leakage diverges. | PROVED | DERIVED | [Proof](../03-research/phase-1950-reference-transition/LAW.md) |
+| RT1950D | The private constant is 15/4 and disclosed source labels can restore the floor. | PROVED | DERIVED | [Proof](../03-research/phase-1950-reference-transition/LAW.md) |
+| RT1950E | At TV 0.4 the 100000-trial optimal RMS lies between 0.010162 and 0.012932. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1950-reference-transition/LAW.md) |
+| RT1950F | Every positive critical leakage scale strictly increases the leading lower bound. | PROVED | DERIVED | [Proof](../03-research/phase-1950-reference-transition/LAW.md) |
+| AT1951A | The private leading constant survives when limsup root N times the half-angle sine is at most two. | PROVED | DERIVED | [Proof](../03-research/phase-1951-angular-threshold/LAW.md) |
+| AT1951B | One feedback update is feasible without current bit access. | PROVED | DERIVED | [Proof](../03-research/phase-1951-angular-threshold/LAW.md) |
+| AT1951C | Every positive critical allowance raises the leading lower bound under delayed feedback. | PROVED | DERIVED | [Proof](../03-research/phase-1951-angular-threshold/LAW.md) |
+| AT1951D | Both root-N scaled allowances must vanish and this suffices in the full feedback model. | PROVED | DERIVED | [Proof](../03-research/phase-1951-angular-threshold/LAW.md) |
+| AT1951E | 1000 critical allowances pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1951-angular-threshold/LAW.md) |
+| HB1952A | Sublinear queries preserve the leading constant at the stated angular scale. | PROVED | DERIVED | [Proof](../03-research/phase-1952-history-bit/LAW.md) |
+| HB1952B | The parameter-independent encoder gives a positive correlation bound after accounting for missing signals. | PROVED | DERIVED | [Proof](../03-research/phase-1952-history-bit/LAW.md) |
+| HB1952C | Every fixed positive link quality permits a strict leading penalty. | PROVED | DERIVED | [Proof](../03-research/phase-1952-history-bit/LAW.md) |
+| HB1952D | Vanishing binary link quality is necessary and sufficient at the unit critical angle. | PROVED | DERIVED | [Proof](../03-research/phase-1952-history-bit/LAW.md) |
+| HB1952E | 1600 parameter pairs pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1952-history-bit/LAW.md) |
+| FE1953A | The input dominates its quadratic term and the classical remainder admits a quartic bound. | PROVED | DERIVED | [Proof](../03-research/phase-1953-finite-entropy/LAW.md) |
+| FE1953B | Loss is even and convex. | PROVED | DERIVED | [Proof](../03-research/phase-1953-finite-entropy/LAW.md) |
+| FE1953C | A power 3/2 lower bound holds uniformly. | PROVED | DERIVED | [Proof](../03-research/phase-1953-finite-entropy/LAW.md) |
+| FE1953D | Finite zero is equivalent to zero Fisher gap. | PROVED | DERIVED | [Proof](../03-research/phase-1953-finite-entropy/LAW.md) |
+| FE1953E | 10100 controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1953-finite-entropy/LAW.md) |
+| TP1954A | The symmetric testing formula holds for bounded tracial densities with baseline bounded below. | PROVED | DERIVED | [Proof](../03-research/phase-1954-testing-profile/LAW.md) |
+| TP1954B | The formula holds with arbitrary faithful normal baseline. | PROVED | DERIVED | [Proof](../03-research/phase-1954-testing-profile/LAW.md) |
+| TP1954C | The normalized gap lies between g/2 and g/(2(1−u²)). | PROVED | DERIVED | [Proof](../03-research/phase-1954-testing-profile/LAW.md) |
+| TP1954D | Both constants are optimal even for optimized restricted observations. | PROVED | DERIVED | [Proof](../03-research/phase-1954-testing-profile/LAW.md) |
+| TP1954E | 950 rational controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1954-testing-profile/LAW.md) |
+| OR1955A | The fraction is at least u²/(2j(u)). | PROVED | DERIVED | [Proof](../03-research/phase-1955-optimal-record/LAW.md) |
+| OR1955B | Both optima reduce to maxima of axis integrals. | PROVED | DERIVED | [Proof](../03-research/phase-1955-optimal-record/LAW.md) |
+| OR1955C | No, the universal fraction is sharp with strict separation. | PROVED | DERIVED | [Proof](../03-research/phase-1955-optimal-record/LAW.md) |
+| OR1955D | Arbitrarily many changes are possible across designs. | PROVED | DERIVED | [Proof](../03-research/phase-1955-optimal-record/LAW.md) |
+| OR1955E | Opposite winners certified at 1/2 and 4/5. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1955-optimal-record/LAW.md) |
+| RA1956A | The dual envelope controls the optimal retained fraction. | PROVED | DERIVED | [Proof](../03-research/phase-1956-robust-amplitude/LAW.md) |
+| RA1956B | Score decay is bounded by a logistic factor times 84/(25(L−t)). | PROVED | DERIVED | [Proof](../03-research/phase-1956-robust-amplitude/LAW.md) |
+| RA1956C | The prior envelope is at most twice √B divided by 1+√B. | PROVED | DERIVED | [Proof](../03-research/phase-1956-robust-amplitude/LAW.md) |
+| RA1956D | The sharp minimax fraction is (1+1/√(2 log 2))/2. | PROVED | DERIVED | [Proof](../03-research/phase-1956-robust-amplitude/LAW.md) |
+| RA1956E | The fraction lies between 0.92466090 and 0.92466091. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1956-robust-amplitude/LAW.md) |
+| NA1957A | Integrated laws vary continuously for Bochner measurable directions. | PROVED | DERIVED | [Proof](../03-research/phase-1957-normal-amplitude/LAW.md) |
+| NA1957B | The calibrated profile set is compact convex and the optimum is attained. | PROVED | DERIVED | [Proof](../03-research/phase-1957-normal-amplitude/LAW.md) |
+| NA1957C | A positive normal price attains each prior value. | PROVED | DERIVED | [Proof](../03-research/phase-1957-normal-amplitude/LAW.md) |
+| NA1957D | The two-axis mixture has an explicit normal certificate. | PROVED | DERIVED | [Proof](../03-research/phase-1957-normal-amplitude/LAW.md) |
+| NA1957E | The two-axis floor lies between 0.961273 and 0.961274 with 165 tangent checks. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1957-normal-amplitude/LAW.md) |
+| RC1958A | The full robust value is approximable at fixed coherent dimension. | PROVED | DERIVED | [Proof](../03-research/phase-1958-record-cost/LAW.md) |
+| RC1958B | K bins per score cost at most 2π²/K² in normalized profile. | PROVED | DERIVED | [Proof](../03-research/phase-1958-record-cost/LAW.md) |
+| RC1958C | The cube precludes countable attainment and has sharp storage exponent 2/m. | PROVED | DERIVED | [Proof](../03-research/phase-1958-record-cost/LAW.md) |
+| RC1958D | Fixed capacity retains arbitrarily little as m grows. | PROVED | DERIVED | [Proof](../03-research/phase-1958-record-cost/LAW.md) |
+| RC1958E | 490 scalar controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1958-record-cost/LAW.md) |
+| GC1959A | Classical records retain at most 5/(4m) of the coherent oracle. | PROVED | DERIVED | [Proof](../03-research/phase-1959-clifford-cost/LAW.md) |
+| GC1959B | Each Gram entry has a stored observable with risk at most twice the sum of the two Fisher deficits. | PROVED | DERIVED | [Proof](../03-research/phase-1959-clifford-cost/LAW.md) |
+| GC1959C | The exact deficit exponent is 2/r for d at least the spin dimension. | PROVED | DERIVED | [Proof](../03-research/phase-1959-clifford-cost/LAW.md) |
+| GC1959D | Identical effective anticommutators do not fix the memory exponent. | PROVED | DERIVED | [Proof](../03-research/phase-1959-clifford-cost/LAW.md) |
+| GC1959E | 1701 product bounds and grid tests pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1959-clifford-cost/LAW.md) |
+| FM1960A | The binary scores generate the full infinite spin factor. | PROVED | DERIVED | [Proof](../03-research/phase-1960-factor-memory/LAW.md) |
+| FM1960B | Each coordinate prediction error is bounded by twice the corresponding sum of Fisher deficits. | PROVED | DERIVED | [Proof](../03-research/phase-1960-factor-memory/LAW.md) |
+| FM1960C | The deficit is at least d^(−2/r)/(2m times 512 squared). | PROVED | DERIVED | [Proof](../03-research/phase-1960-factor-memory/LAW.md) |
+| FM1960D | The exponent is sharp and matched averaged data admit a one-qubit control. | PROVED | DERIVED | [Proof](../03-research/phase-1960-factor-memory/LAW.md) |
+| FM1960E | 5460 pairs and 8192 dimension cases pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1960-factor-memory/LAW.md) |
+| TS1961A | Each score rotates under modular flow for positive polarization and curvature is c² atanh(b)/b. | PROVED | DERIVED | [Proof](../03-research/phase-1961-thermal-score/LAW.md) |
+| TS1961B | The optimal classical sign information is j(uc). | PROVED | DERIVED | [Proof](../03-research/phase-1961-thermal-score/LAW.md) |
+| TS1961C | The memory price has exponent 2/r uniformly in normalized amplitude for fixed b,c. | PROVED | DERIVED | [Proof](../03-research/phase-1961-thermal-score/LAW.md) |
+| TS1961D | The irreducible curvature gap is c²(atanh(b)/b−1). | PROVED | DERIVED | [Proof](../03-research/phase-1961-thermal-score/LAW.md) |
+| TS1961E | 3170 rational controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1961-thermal-score/LAW.md) |
+| TS1961F | The normalized curvature can be at most 8/9 at a specified point, ruling out a unit lower bound. | NO-GO | KILLED | [Proof](../03-research/phase-1961-thermal-score/LAW.md) |
+| TR1962A | The local scores generate a type III factor and retain the thermal input gap. | PROVED | DERIVED | [Proof](../03-research/phase-1962-thermal-registers/LAW.md) |
+| TR1962B | High accuracy forces negative conditional entropy at each good site. | PROVED | DERIVED | [Proof](../03-research/phase-1962-thermal-registers/LAW.md) |
+| TR1962C | At most log₂(d)/κ_b sites are accurate regardless of classical labels. | PROVED | DERIVED | [Proof](../03-research/phase-1962-thermal-registers/LAW.md) |
+| TR1962D | Power tails give matching logarithmic order for the deficit. | PROVED | DERIVED | [Proof](../03-research/phase-1962-thermal-registers/LAW.md) |
+| TR1962E | At b=3/5 the stated threshold forces at least a quarter bit per accurate site and 1000 arithmetic cases pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1962-thermal-registers/LAW.md) |
+| TT1963A | Two transverse scores generate the factor and reduce quadratic prediction exactly to Fisher retention. | PROVED | DERIVED | [Proof](../03-research/phase-1963-two-thermal-scores/LAW.md) |
+| TT1963B | Prefix error admits an explicit polarization penalty. | PROVED | DERIVED | [Proof](../03-research/phase-1963-two-thermal-scores/LAW.md) |
+| TT1963C | Every finite coherent dimension has a positive gap, with a convergent prefix strategy. | PROVED | DERIVED | [Proof](../03-research/phase-1963-two-thermal-scores/LAW.md) |
+| TT1963D | Strict Shannon loss holds for sufficiently small signals at fixed dimension. | PROVED | DERIVED | [Proof](../03-research/phase-1963-two-thermal-scores/LAW.md) |
+| TT1963E | 9 variance, 540 density and 4096 dimension checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1963-two-thermal-scores/LAW.md) |
+| SA1964A | The optimal posterior observable is unique and optimal reports are sharp after calibration. | PROVED | DERIVED | [Proof](../03-research/phase-1964-shannon-algebra/LAW.md) |
+| SA1964B | Equality holds exactly for a d-subhomogeneous posterior algebra. | PROVED | DERIVED | [Proof](../03-research/phase-1964-shannon-algebra/LAW.md) |
+| SA1964C | The normalized optimizer is analytic for absolute amplitude times H below 1/8. | PROVED | DERIVED | [Proof](../03-research/phase-1964-shannon-algebra/LAW.md) |
+| SA1964D | All finite dimensions fail simultaneously outside at most countably many amplitudes in the stated interval. | PROVED | DERIVED | [Proof](../03-research/phase-1964-shannon-algebra/LAW.md) |
+| SA1964E | Image radius 7/40 and Lipschitz bound 14/25 pass with orders 2 through 8. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1964-shannon-algebra/LAW.md) |
+| MI1965A | Two graded letters suffice for the stationary equation. | PROVED | DERIVED | [Proof](../03-research/phase-1965-modular-inversion/LAW.md) |
+| MI1965B | The nonlinear weighted derivative is at most 419/517. | PROVED | DERIVED | [Proof](../03-research/phase-1965-modular-inversion/LAW.md) |
+| MI1965C | Algebras coincide throughout the enlarged interval without exceptions. | PROVED | DERIVED | [Proof](../03-research/phase-1965-modular-inversion/LAW.md) |
+| MI1965D | The iteration converges geometrically on the full prior interval. | PROVED | DERIVED | [Proof](../03-research/phase-1965-modular-inversion/LAW.md) |
+| MI1965E | Rational margins and 2730 word tests pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1965-modular-inversion/LAW.md) |
+| SP1966A | A positive integrated intertwining error lower bounds regret. | PROVED | DERIVED | [Proof](../03-research/phase-1966-shannon-price/LAW.md) |
+| SP1966B | A weighted prefix estimate and quadratic truncation upper bound hold. | PROVED | DERIVED | [Proof](../03-research/phase-1966-shannon-price/LAW.md) |
+| SP1966C | Finite iterations recover approximate score measurements with explicit error. | PROVED | DERIVED | [Proof](../03-research/phase-1966-shannon-price/LAW.md) |
+| SP1966D | The Shannon deficit is at least λ²((1−b)/4)^n for n equal to ceiling log₂ d plus 20. | PROVED | DERIVED | [Proof](../03-research/phase-1966-shannon-price/LAW.md) |
+| SP1966E | 1701 clipping pairs and 102 resolvent checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1966-shannon-price/LAW.md) |
+| TC1967A | Signed trace error is at most twice the posterior bound times the inclusive binomial tail. | PROVED | DERIVED | [Proof](../03-research/phase-1967-thermal-coding/LAW.md) |
+| TC1967B | The information penalty is bounded by 2a atanh(a) times the inclusive tail. | PROVED | DERIVED | [Proof](../03-research/phase-1967-thermal-coding/LAW.md) |
+| TC1967C | A strictly faster power is achievable when K exceeds twice binary entropy. | PROVED | DERIVED | [Proof](../03-research/phase-1967-thermal-coding/LAW.md) |
+| TC1967D | At fixed signal the achievable exponent exceeds 12/5. | PROVED | DERIVED | [Proof](../03-research/phase-1967-thermal-coding/LAW.md) |
+| TC1967E | The rank fits 321 qubits, the 334-qubit loss ratio is below 2^(-80), and 94206 boundary tests pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1967-thermal-coding/LAW.md) |
+| CC1968A | Every sliced single flip has a uniform inverse entry lower bound. | PROVED | DERIVED | [Proof](../03-research/phase-1968-cutoff-converse/LAW.md) |
+| CC1968B | Loss dominates weighted edge cuts. | PROVED | DERIVED | [Proof](../03-research/phase-1968-cutoff-converse/LAW.md) |
+| CC1968C | The cutoff exponent is two above or at the product threshold and 2/h(q*) below. | PROVED | DERIVED | [Proof](../03-research/phase-1968-cutoff-converse/LAW.md) |
+| CC1968D | The partition exponent is at most (2+K(q))/h(q) for each tilt. | PROVED | DERIVED | [Proof](../03-research/phase-1968-cutoff-converse/LAW.md) |
+| CC1968E | 276 biased partitions and rational margins pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1968-cutoff-converse/LAW.md) |
+| OC1969A | The posterior inverse gives thermal score errors bounded by a constant times square root regret. | PROVED | DERIVED | [Proof](../03-research/phase-1969-orbit-converse/LAW.md) |
+| OC1969B | The error cost is controlled by a positive product integral. | PROVED | DERIVED | [Proof](../03-research/phase-1969-orbit-converse/LAW.md) |
+| OC1969C | The transfer test passes with z=147/100 at p=1/4096. | PROVED | DERIVED | [Proof](../03-research/phase-1969-orbit-converse/LAW.md) |
+| OC1969D | The unrestricted limsup exponent is bounded by twice log₂ of 2/(z√p). | PROVED | DERIVED | [Proof](../03-research/phase-1969-orbit-converse/LAW.md) |
+| OC1969E | Thermal margins, 2036 orbit differences and 31 list sizes pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1969-orbit-converse/LAW.md) |
+| ST1970A | The diagonal class contains the cutoff strategies up to unused flags. | PROVED | DERIVED | [Proof](../03-research/phase-1970-suffix-tilt/LAW.md) |
+| ST1970B | Mean squared edge variation is bounded by C times 4^j times regret. | PROVED | DERIVED | [Proof](../03-research/phase-1970-suffix-tilt/LAW.md) |
+| ST1970C | Small regret forces vanishing mean endpoint label distance for K at most two. | PROVED | DERIVED | [Proof](../03-research/phase-1970-suffix-tilt/LAW.md) |
+| ST1970D | The exact diagonal exponent equals the cutoff exponent. | PROVED | DERIVED | [Proof](../03-research/phase-1970-suffix-tilt/LAW.md) |
+| ST1970E | Rank one does not bound the number of possible energy inputs by one. | NO-GO | KILLED | [Proof](../03-research/phase-1970-suffix-tilt/LAW.md) |
+| ST1970F | 5456 paths, 20 suffix laws and 124 Walsh checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1970-suffix-tilt/LAW.md) |
+| CB1971A | Rank at most d bounds unmasked word support by d under block diagonality. | PROVED | DERIVED | [Proof](../03-research/phase-1971-coherent-blocks/LAW.md) |
+| CB1971B | Resolvent flip blocks have uniform inverse bounds. | PROVED | DERIVED | [Proof](../03-research/phase-1971-coherent-blocks/LAW.md) |
+| CB1971C | Event variations satisfy a weighted edge estimate with mask cost. | PROVED | DERIVED | [Proof](../03-research/phase-1971-coherent-blocks/LAW.md) |
+| CB1971D | Endpoint errors remain exponentially small summed over subexponentially many masks. | PROVED | DERIVED | [Proof](../03-research/phase-1971-coherent-blocks/LAW.md) |
+| CB1971E | The optimal power remains exactly 2/h for the stated class. | PROVED | DERIVED | [Proof](../03-research/phase-1971-coherent-blocks/LAW.md) |
+| CB1971F | 121 matrix identities, 510 word pairs and 44 mask counts pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1971-coherent-blocks/LAW.md) |
+| EB1972A | The cutoff power is achievable in the parity class. | PROVED | DERIVED | [Proof](../03-research/phase-1972-entangled-bases/LAW.md) |
+| EB1972B | Integrated thermal trace norms of block commutators cost at most constant times square root regret. | PROVED | DERIVED | [Proof](../03-research/phase-1972-entangled-bases/LAW.md) |
+| EB1972C | Local label effects approach block identity in the specified weighted norm. | PROVED | DERIVED | [Proof](../03-research/phase-1972-entangled-bases/LAW.md) |
+| EB1972D | The exact exponent is 2/h for the stated class. | PROVED | DERIVED | [Proof](../03-research/phase-1972-entangled-bases/LAW.md) |
+| EB1972E | A rank-one example needs a full mask while preserving pair parity. | PROVED | DERIVED | [Proof](../03-research/phase-1972-entangled-bases/LAW.md) |
+| EB1972F | 30306 parity checks, 126 overlaps and 510 rank bounds pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1972-entangled-bases/LAW.md) |
+| LC1973A | Finite branch rank reduction holds without parity. | PROVED | DERIVED | [Proof](../03-research/phase-1973-lacunary-converse/LAW.md) |
+| LC1973B | Tilted commutators cost O(e_j). | PROVED | DERIVED | [Proof](../03-research/phase-1973-lacunary-converse/LAW.md) |
+| LC1973C | Integrated bit erasure costs O(4^j e_j) plus exponentially small tails. | PROVED | DERIVED | [Proof](../03-research/phase-1973-lacunary-converse/LAW.md) |
+| LC1973D | The unrestricted exponent is at most 4/h₂(q₄). | PROVED | DERIVED | [Proof](../03-research/phase-1973-lacunary-converse/LAW.md) |
+| LC1973E | The example cap falls below 25/6. | PROVED | DERIVED | [Proof](../03-research/phase-1973-lacunary-converse/LAW.md) |
+| LC1973F | 10795 pairs and 9722 selector checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1973-lacunary-converse/LAW.md) |
+| OB1974A | The least scalar is the relative density norm. | PROVED | DERIVED | [Proof](../03-research/phase-1974-orbit-barrier/LAW.md) |
+| OB1974B | The integrated price is at least π p^(−n/2). | PROVED | DERIVED | [Proof](../03-research/phase-1974-orbit-barrier/LAW.md) |
+| OB1974C | The mean cost is at least L p^(−n/2)/N for trace coverage. | PROVED | DERIVED | [Proof](../03-research/phase-1974-orbit-barrier/LAW.md) |
+| OB1974D | The scalar route requires exponent at least 12 at p=1/4096. | NO-GO | DERIVED | [Proof](../03-research/phase-1974-orbit-barrier/LAW.md) |
+| OB1974E | Scalar transfer can overcharge even constant errors exponentially. | PROVED | DERIVED | [Proof](../03-research/phase-1974-orbit-barrier/LAW.md) |
+| OB1974F | 87380 frequency checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1974-orbit-barrier/LAW.md) |
+| TR1975A | The common ensemble cost has the same loss exponents. | PROVED | DERIVED | [Proof](../03-research/phase-1975-thermal-roof/LAW.md) |
+| TR1975B | Both quadratic losses reduce to weighted defects with the same ensemble. | PROVED | DERIVED | [Proof](../03-research/phase-1975-thermal-roof/LAW.md) |
+| TR1975C | Clipping at √R is exact and the root truncation error is at most √2 times 2^(−n). | PROVED | DERIVED | [Proof](../03-research/phase-1975-thermal-roof/LAW.md) |
+| TR1975D | Regret dominates the cost times λ²(1−γ)²/392. | PROVED | DERIVED | [Proof](../03-research/phase-1975-thermal-roof/LAW.md) |
+| TR1975E | Regret is at most 8λ²(1+γ)² times the cost. | PROVED | DERIVED | [Proof](../03-research/phase-1975-thermal-roof/LAW.md) |
+| TR1975F | 1944 least squares and 225 clipping tests plus two Bell rows pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1975-thermal-roof/LAW.md) |
+| SE1976A | F_n/2 ≤ J_n ≤ R F_n uniformly in prefix and memory. | PROVED | DERIVED | [Proof](../03-research/phase-1976-schmidt-energy/LAW.md) |
+| SE1976B | The canonical ensemble costs at most R F_n. | PROVED | DERIVED | [Proof](../03-research/phase-1976-schmidt-energy/LAW.md) |
+| SE1976C | Every amplitude costs at least half its input defect. | PROVED | DERIVED | [Proof](../03-research/phase-1976-schmidt-energy/LAW.md) |
+| SE1976D | Unique ground ray and lower bound g_n(1−P_d), with a closing gap. | PROVED | DERIVED | [Proof](../03-research/phase-1976-schmidt-energy/LAW.md) |
+| SE1976E | Both envelopes preserve the Shannon loss powers. | PROVED | DERIVED | [Proof](../03-research/phase-1976-schmidt-energy/LAW.md) |
+| SE1976F | 8820 identities and 19 thermal pairs pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1976-schmidt-energy/LAW.md) |
+| MC1977A | The collective energy controls L_4 uniformly. | PROVED | DERIVED | [Proof](../03-research/phase-1977-local-comparison/LAW.md) |
+| MC1977B | Weighted off-diagonal mass is bounded by the energy. | PROVED | DERIVED | [Proof](../03-research/phase-1977-local-comparison/LAW.md) |
+| MC1977C | The diagonal contribution also admits the fourth-power comparison. | PROVED | DERIVED | [Proof](../03-research/phase-1977-local-comparison/LAW.md) |
+| MC1977D | The local power is at most a/h(q_a). | PROVED | DERIVED | [Proof](../03-research/phase-1977-local-comparison/LAW.md) |
+| MC1977E | Local power is exactly a/h(q_a) for either marginal convention. | PROVED | DERIVED | [Proof](../03-research/phase-1977-local-comparison/LAW.md) |
+| MC1977F | 43435 pairs, 3550 selectors and 44 cutoff tests pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1977-local-comparison/LAW.md) |
+| DV1978A | The cap is −log₂(p(1−p)). | PROVED | DERIVED | [Proof](../03-research/phase-1978-dual-vacuum/LAW.md) |
+| DV1978B | The reciprocal thermal functional costs κ. | PROVED | DERIVED | [Proof](../03-research/phase-1978-dual-vacuum/LAW.md) |
+| DV1978C | Suffix root energy costs at most (2κ)^(j−1). | PROVED | DERIVED | [Proof](../03-research/phase-1978-dual-vacuum/LAW.md) |
+| DV1978D | Every L_{a+ε} is controlled uniformly. | PROVED | DERIVED | [Proof](../03-research/phase-1978-dual-vacuum/LAW.md) |
+| DV1978E | The excess cap near zero polarization is quadratic. | PROVED | DERIVED | [Proof](../03-research/phase-1978-dual-vacuum/LAW.md) |
+| DV1978F | 640 component checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1978-dual-vacuum/LAW.md) |
+| EX1979A | The diagonal to unrestricted loss ratio grows at least logarithmically in the stated interval. | PROVED | DERIVED | [Proof](../03-research/phase-1979-exchange-coding/LAW.md) |
+| EX1979B | Number-preserving exchange leaves a centered fluctuation and controlled remainder. | PROVED | DERIVED | [Proof](../03-research/phase-1979-exchange-coding/LAW.md) |
+| EX1979C | Loss is O(1/(d² log d)) at fixed positive b in the small-signal regime. | PROVED | DERIVED | [Proof](../03-research/phase-1979-exchange-coding/LAW.md) |
+| EX1979D | Local L₂ costs at least constant times 4^(−N) when K(1/2)<2 and d≤2^(N−1). | PROVED | DERIVED | [Proof](../03-research/phase-1979-exchange-coding/LAW.md) |
+| EX1979E | Diagonal regret is Ω(1/d²) in the stated range and constant H versus L₂ domination fails. | PROVED | DERIVED | [Proof](../03-research/phase-1979-exchange-coding/LAW.md) |
+| EX1979F | 744 columns and 15 variances pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1979-exchange-coding/LAW.md) |
+| RE1980A | The achievable exponent exceeds two at each fixed positive polarization in the small-signal range. | PROVED | DERIVED | [Proof](../03-research/phase-1980-recursive-exchange/LAW.md) |
+| RE1980B | Its thermal norm scales with the actual adjoint error times √(2p)b/w. | PROVED | DERIVED | [Proof](../03-research/phase-1980-recursive-exchange/LAW.md) |
+| RE1980C | The exact error contracts by at most θ for the specified spacing. | PROVED | DERIVED | [Proof](../03-research/phase-1980-recursive-exchange/LAW.md) |
+| RE1980D | The infinite-source exponent is at least 2+2 log₂(1/θ)/(g+1) for θ<1. | PROVED | DERIVED | [Proof](../03-research/phase-1980-recursive-exchange/LAW.md) |
+| RE1980E | At p=1/4096 the coherent exponent exceeds 26/9 while diagonal power is below 20/7. | PROVED | DERIVED | [Proof](../03-research/phase-1980-recursive-exchange/LAW.md) |
+| RE1980F | 36 operators and 1000 schedules pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1980-recursive-exchange/LAW.md) |
+| RE1980G | Subpower second-power domination fails at K(1/2)<2. | NO-GO | DERIVED | [Corollary](../03-research/phase-1980-recursive-exchange/LAW.md) |
+| CE1981A | F(α) bounds the unrestricted lower exponent from below. | PROVED | DERIVED | [Proof](../03-research/phase-1981-compressed-exchange/LAW.md) |
+| CE1981B | The cutoff adds at most twice the thermal boundary probability to each second-stage squared error. | PROVED | DERIVED | [Proof](../03-research/phase-1981-compressed-exchange/LAW.md) |
+| CE1981C | F(α)>F(2) for every admissible α>2. | PROVED | DERIVED | [Proof](../03-research/phase-1981-compressed-exchange/LAW.md) |
+| CE1981D | The exponent gap is O(1/(log₂ L)²) with L=log₂(1/p) after the memory limit. | PROVED | DERIVED | [Proof](../03-research/phase-1981-compressed-exchange/LAW.md) |
+| CE1981E | At p=1/4096 the lower exponent exceeds 670/207. | PROVED | DERIVED | [Proof](../03-research/phase-1981-compressed-exchange/LAW.md) |
+| CE1981F | 36868 flip checks and ten flag bounds pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1981-compressed-exchange/LAW.md) |
+| EC1982A | The scaled gain lies asymptotically between 1/4 and 1. | PROVED | DERIVED | [Proof](../03-research/phase-1982-exchange-curvature/LAW.md) |
+| EC1982B | Both squared tangent norms are at most M r². | PROVED | DERIVED | [Proof](../03-research/phase-1982-exchange-curvature/LAW.md) |
+| EC1982C | The squared contraction factor is at most 1−b²/M. | PROVED | DERIVED | [Proof](../03-research/phase-1982-exchange-curvature/LAW.md) |
+| EC1982D | The lower power is at least 2+b²/(4 ln 2). | PROVED | DERIVED | [Proof](../03-research/phase-1982-exchange-curvature/LAW.md) |
+| EC1982E | At p=1/4096 the lower power exceeds 200/57. | PROVED | DERIVED | [Proof](../03-research/phase-1982-exchange-curvature/LAW.md) |
+| EC1982F | 36 graded pairs and scalar comparisons pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1982-exchange-curvature/LAW.md) |
+| CC1983A | Both scaled gains tend to one. | PROVED | DERIVED | [Proof](../03-research/phase-1983-collective-coefficient/LAW.md) |
+| CC1983B | The tangent majorant is diagonal plus a rank-one quadratic form. | PROVED | DERIVED | [Proof](../03-research/phase-1983-collective-coefficient/LAW.md) |
+| CC1983C | The certified squared contraction is 1/(1+b² S_k). | PROVED | DERIVED | [Proof](../03-research/phase-1983-collective-coefficient/LAW.md) |
+| CC1983D | The optimum power gain has leading term b²/ln(2). | PROVED | DERIVED | [Proof](../03-research/phase-1983-collective-coefficient/LAW.md) |
+| CC1983E | The best scaled block certificate loses √(2C)b+o(b). | PROVED | DERIVED | [Proof](../03-research/phase-1983-collective-coefficient/LAW.md) |
+| CC1983F | 24 tangent cases, 12 minimizers and the fixed example pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1983-collective-coefficient/LAW.md) |
+| RM1984A | Both envelopes have zero cubic correction. | PROVED | DERIVED | [Proof](../03-research/phase-1984-residual-memory/LAW.md) |
+| RM1984B | The relative operator scale decays geometrically for b≤1/10. | PROVED | DERIVED | [Proof](../03-research/phase-1984-residual-memory/LAW.md) |
+| RM1984C | The uniform depth limsup is O(b). | PROVED | DERIVED | [Proof](../03-research/phase-1984-residual-memory/LAW.md) |
+| RM1984D | The limiting tangent ratio squared is bounded above by (2/3+O(b))b². | PROVED | DERIVED | [Proof](../03-research/phase-1984-residual-memory/LAW.md) |
+| RM1984E | Scaled quartic envelopes lie asymptotically between −1/6 and 1/2. | PROVED | DERIVED | [Proof](../03-research/phase-1984-residual-memory/LAW.md) |
+| RM1984F | 48 tangent cases and denominator test pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1984-residual-memory/LAW.md) |
+| GC1985A | The lower scaled quartic coefficient is at least 1/72. | PROVED | DERIVED | [Proof](../03-research/phase-1985-graded-correction/LAW.md) |
+| GC1985B | Relative operator size still vanishes geometrically. | PROVED | DERIVED | [Proof](../03-research/phase-1985-graded-correction/LAW.md) |
+| GC1985C | The relative step error is given by two squared terms up to a depth-vanishing remainder. | PROVED | DERIVED | [Proof](../03-research/phase-1985-graded-correction/LAW.md) |
+| GC1985D | The uncorrected tangent ratio squared has leading coefficient 2/3 even along the modified sweep. | PROVED | DERIVED | [Proof](../03-research/phase-1985-graded-correction/LAW.md) |
+| GC1985E | Two sites give cost 35/72 versus 2/3 without corrections. | PROVED | DERIVED | [Proof](../03-research/phase-1985-graded-correction/LAW.md) |
+| GC1985F | 30 commutator cases and 20 decreasing costs pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1985-graded-correction/LAW.md) |
+| PT1986A | The scaled lower coefficient exceeds 1/16. | PROVED | DERIVED | [Proof](../03-research/phase-1986-pair-tangents/LAW.md) |
+| PT1986B | The ideal output is orthogonal to both linear corrections. | PROVED | DERIVED | [Proof](../03-research/phase-1986-pair-tangents/LAW.md) |
+| PT1986C | Larger supports cannot improve the stated leading proxy cost. | PROVED | DERIVED | [Proof](../03-research/phase-1986-pair-tangents/LAW.md) |
+| PT1986D | The pair minimum is 3v²/(2+v²+2v⁴). | PROVED | DERIVED | [Proof](../03-research/phase-1986-pair-tangents/LAW.md) |
+| PT1986E | Six sites suffice for the stated lower bound. | PROVED | DERIVED | [Proof](../03-research/phase-1986-pair-tangents/LAW.md) |
+| PT1986F | 60 norms and 12 minimizers pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1986-pair-tangents/LAW.md) |
+| PC1987A | Both envelopes have coefficient C given by the same convergent series. | PROVED | DERIVED | [Proof](../03-research/phase-1987-pair-converse/LAW.md) |
+| PC1987B | A_k bounds the unrestricted power from above. | PROVED | DERIVED | [Proof](../03-research/phase-1987-pair-converse/LAW.md) |
+| PC1987C | The squared distance fraction is 3q²/(2+q²+2q⁴). | PROVED | DERIVED | [Proof](../03-research/phase-1987-pair-converse/LAW.md) |
+| PC1987D | The discarded energy has the stated pair-sum lower bound at quartic order. | PROVED | DERIVED | [Proof](../03-research/phase-1987-pair-converse/LAW.md) |
+| PC1987E | The converse matches the 1986 coefficient without interchanging limits. | PROVED | DERIVED | [Proof](../03-research/phase-1987-pair-converse/LAW.md) |
+| PC1987F | 96 distances pass and 62594081781 < 10^12 C < 62594081782. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1987-pair-converse/LAW.md) |
+| PW1988A | The coefficient is one half minus the period-averaged lag series. | PROVED | DERIVED | [Proof](../03-research/phase-1988-periodic-weights/LAW.md) |
+| PW1988B | The normalized scores still generate the full product algebra. | PROVED | DERIVED | [Proof](../03-research/phase-1988-periodic-weights/LAW.md) |
+| PW1988C | The period average caps both quartic coefficients. | PROVED | DERIVED | [Proof](../03-research/phase-1988-periodic-weights/LAW.md) |
+| PW1988D | The lower exponent matches the upper expansion through fourth order. | PROVED | DERIVED | [Proof](../03-research/phase-1988-periodic-weights/LAW.md) |
+| PW1988E | The same Gram data allow opposite quartic signs. | PROVED | DERIVED | [Proof](../03-research/phase-1988-periodic-weights/LAW.md) |
+| PW1988F | Dyadic C is positive and periodic C negative. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1988-periodic-weights/LAW.md) |
+| MR1989A | The matched data do not fix the power. | PROVED | DERIVED | [Proof](../03-research/phase-1989-matched-recovery/LAW.md) |
+| MR1989B | Every prescribed finite degree can be matched. | PROVED | DERIVED | [Proof](../03-research/phase-1989-matched-recovery/LAW.md) |
+| MR1989C | All pairwise drops reduce to the hidden binary divergence. | PROVED | DERIVED | [Proof](../03-research/phase-1989-matched-recovery/LAW.md) |
+| MR1989D | Appending the reference is optimal for average and worst trace distance and squared fidelity. | PROVED | DERIVED | [Proof](../03-research/phase-1989-matched-recovery/LAW.md) |
+| MR1989E | Finite moments allow opposite signs but the entire sequence determines these weights. | PROVED | DERIVED | [Proof](../03-research/phase-1989-matched-recovery/LAW.md) |
+| MR1989F | 8 Jacobians, 10 identities and 779 recovery comparisons pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1989-matched-recovery/LAW.md) |
+| II1990A | The relative commutant is scalar. | PROVED | DERIVED | [Proof](../03-research/phase-1990-irreducible-inclusion/LAW.md) |
+| II1990B | Two original questions suffice with equal entropy drops. | PROVED | DERIVED | [Proof](../03-research/phase-1990-irreducible-inclusion/LAW.md) |
+| II1990C | Trace error z/2 and squared fidelity (1+√(1−z²))/2 are optimal. | PROVED | DERIVED | [Proof](../03-research/phase-1990-irreducible-inclusion/LAW.md) |
+| II1990D | Positive common transverse bias separates both optima. | PROVED | DERIVED | [Proof](../03-research/phase-1990-irreducible-inclusion/LAW.md) |
+| II1990E | Quantum qubit erasure still simulates this family despite irreducibility. | NO-GO | DERIVED | [Proof](../03-research/phase-1990-irreducible-inclusion/LAW.md) |
+| II1990F | 6 prefixes and 1512 comparisons pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1990-irreducible-inclusion/LAW.md) |
+| CE1991A | The same proper irreducible inclusion admits this control. | PROVED | DERIVED | [Proof](../03-research/phase-1991-conditional-erasure/LAW.md) |
+| CE1991B | The opposite quartic signs and matched finite words and drops persist. | PROVED | DERIVED | [Proof](../03-research/phase-1991-conditional-erasure/LAW.md) |
+| CE1991C | Optimal squared fidelity is the mean of the two sector optima. | PROVED | DERIVED | [Proof](../03-research/phase-1991-conditional-erasure/LAW.md) |
+| CE1991D | The cross-question fidelity ratio must be unchanged by sign averaging. | PROVED | DERIVED | [Proof](../03-research/phase-1991-conditional-erasure/LAW.md) |
+| CE1991E | The positive ratio gap rules out independent product equivalence. | NO-GO | DERIVED | [Proof](../03-research/phase-1991-conditional-erasure/LAW.md) |
+| CE1991F | 1080 rational comparisons pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1991-conditional-erasure/LAW.md) |
+| CE1991G | Per-state simulation error is at least M⁴/160000 at fixed signal. | PROVED | DERIVED | [Proof](../03-research/phase-1991-conditional-erasure/LAW.md) |
+| CM1992A | The full reference is the midpoint for either question. | PROVED | DERIVED | [Proof](../03-research/phase-1992-common-midpoint/LAW.md) |
+| CM1992B | Matched finite score data and entropy drops coexist with opposite quartic signs. | PROVED | DERIVED | [Proof](../03-research/phase-1992-common-midpoint/LAW.md) |
+| CM1992C | Optimal Bayes and worst trace distances are λ/4. | PROVED | DERIVED | [Proof](../03-research/phase-1992-common-midpoint/LAW.md) |
+| CM1992D | Every product simulation has error at least λs/[16(1+s)]. | NO-GO | DERIVED | [Proof](../03-research/phase-1992-common-midpoint/LAW.md) |
+| CM1992E | Entangled physical inputs admit a conditional logical-qubit simulation. | PROVED | DERIVED | [Proof](../03-research/phase-1992-common-midpoint/LAW.md) |
+| CM1992F | 64 spectral cases and 192 thresholds pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1992-common-midpoint/LAW.md) |
+| FS1993A | Both midpoints are fixed without an accessible flag. | PROVED | DERIVED | [Proof](../03-research/phase-1993-flagless-scores/LAW.md) |
+| FS1993B | Finite words and Petz errors agree despite opposite quartic signs. | PROVED | DERIVED | [Proof](../03-research/phase-1993-flagless-scores/LAW.md) |
+| FS1993C | Nondisturbing events are scalar maps on the minimal factors. | PROVED | DERIVED | [Proof](../03-research/phase-1993-flagless-scores/LAW.md) |
+| FS1993D | No countable shared routing works. | NO-GO | DERIVED | [Proof](../03-research/phase-1993-flagless-scores/LAW.md) |
+| FS1993E | One common reference-preserving rotation improves every trace error. | PROVED | DERIVED | [Proof](../03-research/phase-1993-flagless-scores/LAW.md) |
+| FS1993F | Two exchange identities and 49 thermal cases pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1993-flagless-scores/LAW.md) |
+| FS1993G | No measurable shared product routing works under the direct-integral hypotheses. | NO-GO | DERIVED | [Proof](../03-research/phase-1993-flagless-scores/LAW.md) |
+| SR1994A | Uniform and worst optimal risks agree. | PROVED | DERIVED | [Proof](../03-research/phase-1994-shift-recovery/LAW.md) |
+| SR1994B | Dominant coefficients control norms within inverse g. | PROVED | DERIVED | [Proof](../03-research/phase-1994-shift-recovery/LAW.md) |
+| SR1994C | Shift is optimal at trace and beats Petz near trace. | PROVED | DERIVED | [Proof](../03-research/phase-1994-shift-recovery/LAW.md) |
+| SR1994D | Gram matching allows distinct recovery risks. | PROVED | DERIVED | [Proof](../03-research/phase-1994-shift-recovery/LAW.md) |
+| SR1994E | Exact matching holds at each small bias for either convention separately. | PROVED | DERIVED | [Proof](../03-research/phase-1994-shift-recovery/LAW.md) |
+| SR1994F | Opposite quartic corrections survive tuning. | PROVED | DERIVED | [Proof](../03-research/phase-1994-shift-recovery/LAW.md) |
+| SR1994G | Finite controls passed for lengths two through nine. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1994-shift-recovery/LAW.md) |
+| EC1995A | Joint matching holds with any prescribed finite moment order. | PROVED | DERIVED | [Proof](../03-research/phase-1995-entropy-crossing/LAW.md) |
+| EC1995B | Divergences are continuous on the prefix family. | PROVED | DERIVED | [Proof](../03-research/phase-1995-entropy-crossing/LAW.md) |
+| EC1995C | Two higher even moments vary independently. | PROVED | DERIVED | [Proof](../03-research/phase-1995-entropy-crossing/LAW.md) |
+| EC1995D | A positive determinant coefficient gives local rank two. | PROVED | DERIVED | [Proof](../03-research/phase-1995-entropy-crossing/LAW.md) |
+| EC1995E | An exact root exists at each sufficiently small positive bias. | PROVED | DERIVED | [Proof](../03-research/phase-1995-entropy-crossing/LAW.md) |
+| EC1995F | Opposite quartic corrections survive joint matching. | PROVED | DERIVED | [Proof](../03-research/phase-1995-entropy-crossing/LAW.md) |
+| EC1995G | Finite checks passed for even orders four through twenty. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1995-entropy-crossing/LAW.md) |
+| EI1996A | One exact curve suffices at generic bias. | PROVED | DERIVED | [Proof](../03-research/phase-1996-entropy-inversion/LAW.md) |
+| EI1996B | Coefficient bounds are dimension independent. | PROVED | DERIVED | [Proof](../03-research/phase-1996-entropy-inversion/LAW.md) |
+| EI1996C | Each coefficient uses finitely many power sums. | PROVED | DERIVED | [Proof](../03-research/phase-1996-entropy-inversion/LAW.md) |
+| EI1996D | Loss alone recovers all positive weights outside a countable exceptional set. | PROVED | DERIVED | [Proof](../03-research/phase-1996-entropy-inversion/LAW.md) |
+| EI1996E | Uniform curve accuracy cannot ensure uniform power accuracy. | NO-GO | DERIVED | [Proof](../03-research/phase-1996-entropy-inversion/LAW.md) |
+| EI1996F | No finite copy budget beats guessing uniformly for tail class. | NO-GO | DERIVED | [Proof](../03-research/phase-1996-entropy-inversion/LAW.md) |
+| EI1996G | First ten orders agree. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1996-entropy-inversion/LAW.md) |
+| SB1997A | Each coefficient is rational plus rational times log odds. | PROVED | DERIVED | [Proof](../03-research/phase-1997-safe-bias/LAW.md) |
+| SB1997B | No triangular coefficient vanishes at rational log odds. | PROVED | DERIVED | [Proof](../03-research/phase-1997-safe-bias/LAW.md) |
+| SB1997C | Raw curvature fixes nonnegative bias. | PROVED | DERIVED | [Proof](../03-research/phase-1997-safe-bias/LAW.md) |
+| SB1997D | The fixed channel preserves both axes at quarter amplitude. | PROVED | DERIVED | [Proof](../03-research/phase-1997-safe-bias/LAW.md) |
+| SB1997E | The product channel extends normally between reference representations. | PROVED | DERIVED | [Proof](../03-research/phase-1997-safe-bias/LAW.md) |
+| SB1997F | Two data sources suffice for all input biases. | PROVED | DERIVED | [Proof](../03-research/phase-1997-safe-bias/LAW.md) |
+| SB1997G | Rational controls passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1997-safe-bias/LAW.md) |
+| OS1998A | Local reflections preserve directional entropies. | PROVED | DERIVED | [Proof](../03-research/phase-1998-oriented-scores/LAW.md) |
+| OS1998B | Safe directional data identify the local Gram multiset. | PROVED | DERIVED | [Proof](../03-research/phase-1998-oriented-scores/LAW.md) |
+| OS1998C | Holevo cost lower bounds bounded locally unbiased risk. | PROVED | DERIVED | [Proof](../03-research/phase-1998-oriented-scores/LAW.md) |
+| OS1998D | A scalar maximum gives the exact Holevo functional. | PROVED | DERIVED | [Proof](../03-research/phase-1998-oriented-scores/LAW.md) |
+| OS1998E | Infinite paired products have identical surfaces and different costs. | NO-GO | DERIVED | [Proof](../03-research/phase-1998-oriented-scores/LAW.md) |
+| OS1998F | A relative quarter turn supplies the missing cost scalar. | PROVED | DERIVED | [Proof](../03-research/phase-1998-oriented-scores/LAW.md) |
+| OS1998G | Exact finite controls passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1998-oriented-scores/LAW.md) |
+| AO1999A | The scaled risks straddle 12.4 and 12.6 at 1024 copies. | PROVED | DERIVED | [Proof](../03-research/phase-1999-attainable-orientation/LAW.md) |
+| AO1999B | Eight sites per copy suffice for the strict upper bound. | PROVED | DERIVED | [Proof](../03-research/phase-1999-attainable-orientation/LAW.md) |
+| AO1999C | Scaled risk dominates the bounded-tuple Holevo functional. | PROVED | DERIVED | [Proof](../03-research/phase-1999-attainable-orientation/LAW.md) |
+| AO1999D | Only skew pair terms and pointer variances survive. | PROVED | DERIVED | [Proof](../03-research/phase-1999-attainable-orientation/LAW.md) |
+| AO1999E | The pointwise scaled risk converges to the Holevo infimum. | PROVED | DERIVED | [Proof](../03-research/phase-1999-attainable-orientation/LAW.md) |
+| AO1999F | The limits are 12 and 12.6. | PROVED | DERIVED | [Proof](../03-research/phase-1999-attainable-orientation/LAW.md) |
+| AO1999G | Exact rational controls passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-1999-attainable-orientation/LAW.md) |
+| RE2000A | The identity slice equals the closed feasible vector set. | PROVED | DERIVED | [Proof](../03-research/phase-2000-restriction-equality/LAW.md) |
+| RE2000B | Faithfulness gives strict convexity without a gap. | PROVED | DERIVED | [Proof](../03-research/phase-2000-restriction-equality/LAW.md) |
+| RE2000C | One active skew multiplier must annihilate all full feasible directions. | PROVED | DERIVED | [Proof](../03-research/phase-2000-restriction-equality/LAW.md) |
+| RE2000D | Exact tangent recovery preserves every finite-copy local risk. | PROVED | DERIVED | [Proof](../03-research/phase-2000-restriction-equality/LAW.md) |
+| RE2000E | All-copy equality permits positive optimal midpoint-preserving error. | NO-GO | DERIVED | [Proof](../03-research/phase-2000-restriction-equality/LAW.md) |
+| RE2000F | Entropy drops and unequal prior decision gaps can be strictly positive. | PROVED | DERIVED | [Proof](../03-research/phase-2000-restriction-equality/LAW.md) |
+| RE2000G | Exact finite controls passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2000-restriction-equality/LAW.md) |
+| CR2001A | Rational priors suffice for exact common recovery. | PROVED | DERIVED | [Proof](../03-research/phase-2001-common-return/LAW.md) |
+| CR2001B | Four times area equals midpoint curvature drop. | PROVED | DERIVED | [Proof](../03-research/phase-2001-common-return/LAW.md) |
+| CR2001C | Weighted testing loss bounds squared predual error for dominated states. | PROVED | DERIVED | [Proof](../03-research/phase-2001-common-return/LAW.md) |
+| CR2001D | Exact common recovery holds without domination. | PROVED | DERIVED | [Proof](../03-research/phase-2001-common-return/LAW.md) |
+| CR2001E | Binary preservation implies local precision preservation for neighborhoods. | PROVED | DERIVED | [Proof](../03-research/phase-2001-common-return/LAW.md) |
+| CR2001F | Equal-prior tests plus all local quadratic weights can miss recovery failure. | NO-GO | DERIVED | [Proof](../03-research/phase-2001-common-return/LAW.md) |
+| CR2001G | Erased bit saturates the weighted bound. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2001-common-return/LAW.md) |
+| RL2002A | Two alternatives already prevent an anchor-only modulus. | NO-GO | DERIVED | [Proof](../03-research/phase-2002-rare-lists/LAW.md) |
+| RL2002B | All prior gaps are bounded by k/n. | PROVED | DERIVED | [Proof](../03-research/phase-2002-rare-lists/LAW.md) |
+| RL2002C | The exact common error is one minus inverse list size. | PROVED | DERIVED | [Proof](../03-research/phase-2002-rare-lists/LAW.md) |
+| RL2002D | Uniformly small pair losses allow maximal common error on a fixed readout. | NO-GO | DERIVED | [Proof](../03-research/phase-2002-rare-lists/LAW.md) |
+| RL2002E | Balanced mixtures give a gap tending to one half. | PROVED | DERIVED | [Proof](../03-research/phase-2002-rare-lists/LAW.md) |
+| RL2002F | A finite net gives an explicit size-dependent sufficient bound. | PROVED | DERIVED | [Proof](../03-research/phase-2002-rare-lists/LAW.md) |
+| RL2002G | All enumerated controls passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2002-rare-lists/LAW.md) |
+| MD2003A | One deterministic table meets both requirements. | PROVED | DERIVED | [Proof](../03-research/phase-2003-multiscale-decisions/LAW.md) |
+| MD2003B | All games with at most n squared actions lose at most 3/L. | PROVED | DERIVED | [Proof](../03-research/phase-2003-multiscale-decisions/LAW.md) |
+| MD2003C | Every reported block overlaps any candidate child in fraction at most 1/q. | PROVED | DERIVED | [Proof](../03-research/phase-2003-multiscale-decisions/LAW.md) |
+| MD2003D | Common error is exactly one minus inverse branching. | PROVED | DERIVED | [Proof](../03-research/phase-2003-multiscale-decisions/LAW.md) |
+| MD2003E | Binary mixture losses can vanish uniformly with maximal common error. | NO-GO | DERIVED | [Proof](../03-research/phase-2003-multiscale-decisions/LAW.md) |
+| MD2003F | Full alphabet action count suffices for finite classical experiments. | PROVED | DERIVED | [Proof](../03-research/phase-2003-multiscale-decisions/LAW.md) |
+| MD2003G | Small partition values agree after correction. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2003-multiscale-decisions/LAW.md) |
+| QA2004A | The game lists have dimension at most n times the squared interface product. | PROVED | DERIVED | [Proof](../03-research/phase-2004-quantum-actions/LAW.md) |
+| QA2004B | For any fixed polynomial budget there are tables with vanishing game losses and near maximal return error. | PROVED | DERIVED | [Proof](../03-research/phase-2004-quantum-actions/LAW.md) |
+| QA2004C | Dense coding detects the full error in this example. | PROVED | DERIVED | [Proof](../03-research/phase-2004-quantum-actions/LAW.md) |
+| QA2004D | The maximal game gap equals worst matrix decision simulation error. | PROVED | DERIVED | [Proof](../03-research/phase-2004-quantum-actions/LAW.md) |
+| QA2004E | Recovery lies between the game gap and that gap plus full encoding error. | PROVED | DERIVED | [Proof](../03-research/phase-2004-quantum-actions/LAW.md) |
+| QA2004F | No fixed polynomial dimension suffices uniformly over finite experiments. | NO-GO | DERIVED | [Proof](../03-research/phase-2004-quantum-actions/LAW.md) |
+| QA2004G | Integer controls passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2004-quantum-actions/LAW.md) |
+| BS2005A | Conditional contraction norm controls every such score. | PROVED | DERIVED | [Proof](../03-research/phase-2005-binary-side/LAW.md) |
+| BS2005B | Mean square operator deviations are bounded by inverse block size. | PROVED | DERIVED | [Proof](../03-research/phase-2005-binary-side/LAW.md) |
+| BS2005C | Clipping preserves conditional means within a dimension-free bound. | PROVED | DERIVED | [Proof](../03-research/phase-2005-binary-side/LAW.md) |
+| BS2005D | Smaller balanced blocks simulate each bit with controlled error. | PROVED | DERIVED | [Proof](../03-research/phase-2005-binary-side/LAW.md) |
+| BS2005E | A single table has exact error one minus inverse branching. | PROVED | DERIVED | [Proof](../03-research/phase-2005-binary-side/LAW.md) |
+| BS2005F | No vanishing modulus holds with a classical bit. | NO-GO | DERIVED | [Proof](../03-research/phase-2005-binary-side/LAW.md) |
+| BS2005G | Exact controls passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2005-binary-side/LAW.md) |
+| CO2006A | Conditional channel simulation controls all scores. | PROVED | DERIVED | [Proof](../03-research/phase-2006-coherent-output/LAW.md) |
+| CO2006B | The matrix estimate is unbiased with bounded variance. | PROVED | DERIVED | [Proof](../03-research/phase-2006-coherent-output/LAW.md) |
+| CO2006C | The repair is a channel with bounded mean negative mass. | PROVED | DERIVED | [Proof](../03-research/phase-2006-coherent-output/LAW.md) |
+| CO2006D | The bound is independent of input and reference dimension. | PROVED | DERIVED | [Proof](../03-research/phase-2006-coherent-output/LAW.md) |
+| CO2006E | No uniform modulus exists for fixed coherent output. | NO-GO | DERIVED | [Proof](../03-research/phase-2006-coherent-output/LAW.md) |
+| CO2006F | The exponent of the logarithmic qubit budget bounds the limiting detectable fraction. | PROVED | DERIVED | [Proof](../03-research/phase-2006-coherent-output/LAW.md) |
+| CO2006G | Exact controls passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2006-coherent-output/LAW.md) |
+| PF2007A | One structured sequence realizes the exponent law. | PROVED | DERIVED | [Proof](../03-research/phase-2007-prefix-frontier/LAW.md) |
+| PF2007B | The energy estimate survives despite failure of exact balance. | PROVED | DERIVED | [Proof](../03-research/phase-2007-prefix-frontier/LAW.md) |
+| PF2007C | The same transfer constants hold after fiber correction. | PROVED | DERIVED | [Proof](../03-research/phase-2007-prefix-frontier/LAW.md) |
+| PF2007D | Every projected parent meets any eligible child in fraction at most inverse branching. | PROVED | DERIVED | [Proof](../03-research/phase-2007-prefix-frontier/LAW.md) |
+| PF2007E | Detectable fraction tracks the logarithm of the budget within a bounded number of levels. | PROVED | DERIVED | [Proof](../03-research/phase-2007-prefix-frontier/LAW.md) |
+| PF2007F | The exponent equals the target fraction on the prefix sequence. | PROVED | DERIVED | [Proof](../03-research/phase-2007-prefix-frontier/LAW.md) |
+| PF2007G | Exact controls passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2007-prefix-frontier/LAW.md) |
+| CR2008A | Erasure costs half the enclosing radius. | PROVED | DERIVED | [Proof](../03-research/phase-2008-clifford-radius/LAW.md) |
+| CR2008B | The supremal classical gap is one quarter of diameter. | PROVED | DERIVED | [Proof](../03-research/phase-2008-clifford-radius/LAW.md) |
+| CR2008C | One classical bit with fixed entanglement has the same gap. | PROVED | DERIVED | [Proof](../03-research/phase-2008-clifford-radius/LAW.md) |
+| CR2008D | Finite coherent actions exhaust the radius in supremum. | PROVED | DERIVED | [Proof](../03-research/phase-2008-clifford-radius/LAW.md) |
+| CR2008E | Exact dimension is two to the half simplex dimension. | PROVED | DERIVED | [Proof](../03-research/phase-2008-clifford-radius/LAW.md) |
+| CR2008F | Coherent versus classical gain ratio is square root of three halves. | PROVED | DERIVED | [Proof](../03-research/phase-2008-clifford-radius/LAW.md) |
+| CR2008G | Exact controls passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2008-clifford-radius/LAW.md) |
+| CQ2009A | The leading cost is K/2 qubits for diverging effective size K. | PROVED | DERIVED | [Proof](../03-research/phase-2009-clifford-rate/LAW.md) |
+| CQ2009B | The upper budget is the ceiling of (K−1)/2. | PROVED | DERIVED | [Proof](../03-research/phase-2009-clifford-rate/LAW.md) |
+| CQ2009C | At least a fraction approaching one of K directions must be good. | PROVED | DERIVED | [Proof](../03-research/phase-2009-clifford-rate/LAW.md) |
+| CQ2009D | Commuting input bits are individually decodable with small error. | PROVED | DERIVED | [Proof](../03-research/phase-2009-clifford-rate/LAW.md) |
+| CQ2009E | The leading constant matches for growing simplex and infinite families. | PROVED | DERIVED | [Proof](../03-research/phase-2009-clifford-rate/LAW.md) |
+| CQ2009F | Every fixed finite dimension has worst reconstruction error at least s/2 on the infinite family. | PROVED | DERIVED | [Proof](../03-research/phase-2009-clifford-rate/LAW.md) |
+| CQ2009G | Finite controls passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2009-clifford-rate/LAW.md) |
+| FP2010A | The full coherent gain equals sM/2. | PROVED | DERIVED | [Proof](../03-research/phase-2010-fixed-prior/LAW.md) |
+| FP2010B | Half the retained count rounded up suffices. | PROVED | DERIVED | [Proof](../03-research/phase-2010-fixed-prior/LAW.md) |
+| FP2010C | Many orthogonal directions have small squared prediction error. | PROVED | DERIVED | [Proof](../03-research/phase-2010-fixed-prior/LAW.md) |
+| FP2010D | A prior quantile yields an entropy lower bound. | PROVED | DERIVED | [Proof](../03-research/phase-2010-fixed-prior/LAW.md) |
+| FP2010E | Geometric and uniform leading rates match and power tails have matching order. | PROVED | DERIVED | [Proof](../03-research/phase-2010-fixed-prior/LAW.md) |
+| FP2010F | Worst-case reconstruction still fails on the infinite family. | PROVED | DERIVED | [Proof](../03-research/phase-2010-fixed-prior/LAW.md) |
+| FP2010G | Rational controls passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2010-fixed-prior/LAW.md) |
+| SF2011A | A scalar convex allocation describes simultaneous thresholds. | PROVED | DERIVED | [Proof](../03-research/phase-2011-shared-frontier/LAW.md) |
+| SF2011B | Every classical record obeys the diagonal Fisher budget. | PROVED | DERIVED | [Proof](../03-research/phase-2011-shared-frontier/LAW.md) |
+| SF2011C | Inverse Fisher trace bounds worst recovery error. | PROVED | DERIVED | [Proof](../03-research/phase-2011-shared-frontier/LAW.md) |
+| SF2011D | One POVM attains all three allocation bounds. | PROVED | DERIVED | [Proof](../03-research/phase-2011-shared-frontier/LAW.md) |
+| SF2011E | Equal access is necessary and sufficient for simultaneous individual optima. | PROVED | DERIVED | [Proof](../03-research/phase-2011-shared-frontier/LAW.md) |
+| SF2011F | Coherent return error equals half the radius times the largest attenuation loss. | PROVED | DERIVED | [Proof](../03-research/phase-2011-shared-frontier/LAW.md) |
+| SF2011G | Rational checks passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2011-shared-frontier/LAW.md) |
+| DF2012A | Even boundary laws suffice for simultaneous thresholds. | PROVED | DERIVED | [Proof](../03-research/phase-2012-directional-frontier/LAW.md) |
+| DF2012B | Every infeasible target has a finite separation certificate. | PROVED | DERIVED | [Proof](../03-research/phase-2012-directional-frontier/LAW.md) |
+| DF2012C | The exact maximum is the spherical absolute moment divided by mean inverse stretch. | PROVED | DERIVED | [Proof](../03-research/phase-2012-directional-frontier/LAW.md) |
+| DF2012D | The even law and optimal companion costs are fixed. | PROVED | DERIVED | [Proof](../03-research/phase-2012-directional-frontier/LAW.md) |
+| DF2012E | All three optima coexist exactly at equal access. | PROVED | DERIVED | [Proof](../03-research/phase-2012-directional-frontier/LAW.md) |
+| DF2012F | The access triple gives closed formulas for both companion costs. | PROVED | DERIVED | [Proof](../03-research/phase-2012-directional-frontier/LAW.md) |
+| DF2012G | Certified intervals separate both costs from the individual minima. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2012-directional-frontier/LAW.md) |
+| FD2013A | The planar ratio is at most x cot x with x equal to pi over twice the outcome count. | PROVED | DERIVED | [Proof](../03-research/phase-2013-finite-directions/LAW.md) |
+| FD2013B | In the isotropic plane equality holds exactly at counts that are not powers of two. | PROVED | DERIVED | [Proof](../03-research/phase-2013-finite-directions/LAW.md) |
+| FD2013C | The leading constant is pi over square root of twelve. | PROVED | DERIVED | [Proof](../03-research/phase-2013-finite-directions/LAW.md) |
+| FD2013D | A square root inverse accuracy budget is necessary. | PROVED | DERIVED | [Proof](../03-research/phase-2013-finite-directions/LAW.md) |
+| FD2013E | Fisher and return matrices match exactly with quadratic mesh error. | PROVED | DERIVED | [Proof](../03-research/phase-2013-finite-directions/LAW.md) |
+| FD2013F | A deterministic small rule exists by concentration. | PROVED | DERIVED | [Proof](../03-research/phase-2013-finite-directions/LAW.md) |
+| FD2013G | Counts 10, 29 and 91 are certified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2013-finite-directions/LAW.md) |
+| TF2014A | Joint moment conditions characterize feasibility. | PROVED | DERIVED | [Proof](../03-research/phase-2014-thermal-frontier/LAW.md) |
+| TF2014B | No Fisher budget gain is possible. | PROVED | DERIVED | [Proof](../03-research/phase-2014-thermal-frontier/LAW.md) |
+| TF2014C | One scalar minimum gives the exact thermal recovery threshold. | PROVED | DERIVED | [Proof](../03-research/phase-2014-thermal-frontier/LAW.md) |
+| TF2014D | A simplex and scalar dual determine the sphere return. | PROVED | DERIVED | [Proof](../03-research/phase-2014-thermal-frontier/LAW.md) |
+| TF2014E | Adaptation improves recovery strictly at unequal access and positive bias. | PROVED | DERIVED | [Proof](../03-research/phase-2014-thermal-frontier/LAW.md) |
+| TF2014F | Entropy loss increases under bias in attenuated directions despite unchanged contrast. | PROVED | DERIVED | [Proof](../03-research/phase-2014-thermal-frontier/LAW.md) |
+| TF2014G | Exact controls bracket the optimizer and improve on calibration. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2014-thermal-frontier/LAW.md) |
+| TS2015A | Isolated sign success and symmetric Gram remain fixed. | PROVED | DERIVED | [Proof](../03-research/phase-2015-thermal-subsets/LAW.md) |
+| TS2015B | Every finite subset imposes a weighted Fisher inequality. | PROVED | DERIVED | [Proof](../03-research/phase-2015-thermal-subsets/LAW.md) |
+| TS2015C | Ordered sublists generate the entire finite diagonal region. | PROVED | DERIVED | [Proof](../03-research/phase-2015-thermal-subsets/LAW.md) |
+| TS2015D | All finite constraints suffice on the countable product. | PROVED | DERIVED | [Proof](../03-research/phase-2015-thermal-subsets/LAW.md) |
+| TS2015E | Distinct thermal gaps allow strict improvement over both tracial optima. | PROVED | DERIVED | [Proof](../03-research/phase-2015-thermal-subsets/LAW.md) |
+| TS2015F | Changing the midpoint alone cannot alter delayed contrasts. | NO-GO | DERIVED | [Proof](../03-research/phase-2015-thermal-subsets/LAW.md) |
+| TS2015G | 1040 exact inequalities passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2015-thermal-subsets/LAW.md) |
+| PF2016A | The paired continuum map is canonical. | PROVED | DERIVED | [Proof](../03-research/phase-2016-paired-fibres/LAW.md) |
+| PF2016B | Opposite signed rank one excess kernels give the likelihoods. | PROVED | DERIVED | [Proof](../03-research/phase-2016-paired-fibres/LAW.md) |
+| PF2016C | Each active rail yields a packet piece up to constant phase. | PROVED | DERIVED | [Proof](../03-research/phase-2016-paired-fibres/LAW.md) |
+| PF2016D | Two active pieces require positive overlap mass for a unique ray. | PROVED | DERIVED | [Proof](../03-research/phase-2016-paired-fibres/LAW.md) |
+| PF2016E | Worst expected projector distance is at least one half for every finite budget. | NO-GO | DERIVED | [Proof](../03-research/phase-2016-paired-fibres/LAW.md) |
+| PF2016F | The alignment cost is controlled by inverse overlap norm after piece recovery. | PROVED | DERIVED | [Proof](../03-research/phase-2016-paired-fibres/LAW.md) |
+| PF2016G | Exact mask controls passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2016-paired-fibres/LAW.md) |

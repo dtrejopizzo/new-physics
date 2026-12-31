@@ -1,0 +1,1 @@
+tail upper ppm 8527 contrast lower ppm 958891 gain lower ppm 904818

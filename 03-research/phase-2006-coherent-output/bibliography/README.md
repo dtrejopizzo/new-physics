@@ -1,0 +1,2 @@
+# Search record
+2026-12-31. Read [2005](../../phase-2005-binary-side/LAW.md) and [2004](../../phase-2004-quantum-actions/LAW.md). Project, context and route searches on Choi normalization, channel clipping and coherent qubit output found no verified equivalent transfer. GS arxiv-kb-tex/idx/1701 token refresh failed. Local /tmp/1829-earlier.md lists Jenčová arXiv:1512.07016 and 1601.06370. Metadata only. Independent checks of quantum comparison, Choi normalization and dimension lower bounds remain open.

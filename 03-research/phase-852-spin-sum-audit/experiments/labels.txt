@@ -1,0 +1,2 @@
+reads 5250000 discrepancy bound 88179/9765625000000
+conditional risk constant < 3.865

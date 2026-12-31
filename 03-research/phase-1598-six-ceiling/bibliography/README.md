@@ -1,0 +1,2 @@
+# Priority screen
+2026-12-30. Read after design. Project and context searches for drift secants and orbital endpoint stability reached 1597 and earlier unrelated bounds. GS idx/2612 failed noninteractive reauthentication. Web query on convex group orbits surfaced [Orbitopes](https://www.cambridge.org/core/journals/mathematika/article/abs/orbitopes/D3F4F30231E0A797BCE46CB489EF51B2), abstract only. No independent priority clearance.

@@ -1,0 +1,3 @@
+pilot mean modulus lower 837/1600
+conditional mean lower 649369/1339200
+failure upper 61/3600

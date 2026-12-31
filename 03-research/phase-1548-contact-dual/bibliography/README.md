@@ -1,0 +1,2 @@
+# Screening
+2026-12-29. Read 1547, compare 1543 and 1546. Local search including context for transverse duality and actuator multipliers. GS idx/2612 failed noninteractive reauthentication. No TeX read. Web search on prolate commutators and concentration surfaced finite-transform approximation leads without a verified equivalent. Audit control duality, measure multipliers and spectral contact limits independently. Priority open.

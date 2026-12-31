@@ -1,0 +1,3 @@
+spread 0 upper in 1e-9 rad^2 214288
+spread 1/200 upper in 1e-9 rad^2 226457
+lower in 1e-9 rad^2 233284

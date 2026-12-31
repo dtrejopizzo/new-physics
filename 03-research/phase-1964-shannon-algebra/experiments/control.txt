@@ -1,0 +1,2 @@
+radius image 7/40 Lipschitz 14/25
+one surviving matrix-unit path at orders 2 through 8

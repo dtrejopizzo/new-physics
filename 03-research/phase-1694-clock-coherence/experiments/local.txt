@@ -1,0 +1,7 @@
+area/pi 1 minimum ps 30
+area/pi 1/8 minimum ps 10
+area/pi 1/2 minimum ps 20
+T2 ps 20000 gaps 1 visibility times 10^8 99750312 99750313
+T2 ps 20000 gaps 45 visibility times 10^8 89359734 89359735
+T2 ps 200000 gaps 1 visibility times 10^8 99975003 99975004
+T2 ps 200000 gaps 45 visibility times 10^8 98881304 98881305

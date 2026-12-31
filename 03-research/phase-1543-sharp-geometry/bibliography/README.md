@@ -1,0 +1,2 @@
+# Screening
+2026-12-29. Read 1542 C,D. Local search including context for endpoint penalty, rotating fields and quaternion paths. GS idx/2612 failed noninteractive reauthentication. No TeX accessed. Web searches on SU(2) times R3, rolling, isoholonomic and sub-Riemannian geodesics surfaced S3 constrained geometry leads but no priority determination. Check direct product distances, geometric phase, horizontal loops, composite pulse constraints and energy minimization independently.

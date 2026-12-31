@@ -1,0 +1,2 @@
+# Bibliography
+2026-12-30. Project, context and routes searched for Gaussian shift, finite pointer dimension, collective and binomial pointers. 848-2, 1402-1 and [1387](../../phase-1387-streaming-pointer/) already use phase registers. Here dimension stays fixed and spectral schedules can vary with block size. GS idx/2612 token refresh failed. Web excluding arxiv.org on collective spin pointer and Fisher estimation surfaced [multiparameter review](https://doi.org/10.1088/1751-8121/ab5d4d), excerpt only. Priority OPEN.

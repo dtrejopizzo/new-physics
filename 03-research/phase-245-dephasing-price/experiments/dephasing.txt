@@ -1,0 +1,2 @@
+linear witness crossing in (0.7556,0.7557)
+5151 diagonal weight controls passed

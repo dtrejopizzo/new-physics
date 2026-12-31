@@ -1,0 +1,2 @@
+# Center sweep
+Read [local.txt](local.txt) after checks. The local script prints a defect ceiling in billionths, then center in hundredths, information cap in millionths rounded up, joint upper, passive lower and difference lower in trillionths of squared loss. Negative differences are inconclusive. Preliminary conservative variance coefficient 89/4 was tightened to the direct sum 73/4 before final replay.

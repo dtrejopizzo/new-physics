@@ -1,0 +1,2 @@
+# Coverage
+2026-12-30. Read after design. Local and context search for differential drift, invariant degree, phase increments and affine phase reached 413, 414, 494, 1500 and 1591. GS idx/2612 failed noninteractive reauthentication. Web query orbit recovery invariant degree sample complexity located [Estimation under group actions: Recovering orbits from invariants](https://www.sciencedirect.com/science/article/pii/S1063520323000465), journal abstract on additive Gaussian noise. Degree-based arguments are prior tools. No independent priority clearance.

@@ -1,0 +1,5 @@
+132 wedge rows, only shared vacuum entries, normalized overlap 8
+tangent at 1377925/10539594 global upper 1561804226198707/2822662345528132
+paired 6/7 2/7 50708416/63979501
+paired 1 0 5/6
+paired 7/8 3/8 52450419/67512304

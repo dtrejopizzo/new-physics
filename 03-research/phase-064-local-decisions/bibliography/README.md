@@ -1,0 +1,5 @@
+# Bibliography
+
+Read after the [design](../DESIGN.md). Source comparisons from the verified mirror and public literature.
+
+26 December 2026. Searched the [verified GCS quant-ph extract](../../../05-meta-and-planning/20-GOAL.md) for post.measurement information and relative modular operator. Leads 1003.0716, 1804.09693, 2203.01964. Public comparison with Claudio Carmeli, Teiko Heinosaari and Alessandro Toigo, [State discrimination with post-measurement information and incompatibility of quantum measurements](https://arxiv.org/pdf/1804.09693), 2018 preprint identifier, p. 5 Theorem 1, equation 14, also [024 item 3](../../phase-024-delayed-axis/bibliography/PRIORITY.md). Equality via compatible optimizers is established. Edward Witten, [APS Medal for Exceptional Achievement in Research: Invited article on entanglement properties of quantum field theory](https://arxiv.org/pdf/1803.04993), 2018 preprint, §3.2, relative Tomita convention, compare vector order explicitly below. Priority on quantitative incompatibility must include joint measurement error bounds and standard form approximation. No novelty claim.

@@ -1,0 +1,1 @@
+millionths: ideal timing lower 11383 finite pointer upper 9860

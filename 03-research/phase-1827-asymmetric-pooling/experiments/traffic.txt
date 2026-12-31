@@ -1,0 +1,12 @@
+flag range 47/50 24/25 partner range 0 1/2 leaves 1
+flag range 24/25 49/50 partner range 0 1/2 leaves 1
+flag range 49/50 1 partner range 0 1/2 leaves 4
+uncorrected edge Gram, reciprocal domination, off-grid checks OK
+strip 47/50 97/100 endpoint 0 leaves 7
+strip 47/50 97/100 endpoint 1 leaves 1
+strip 97/100 99/100 endpoint 0 leaves 7
+strip 97/100 99/100 endpoint 1 leaves 1
+strip 99/100 1 endpoint 0 leaves 1
+strip 99/100 1 endpoint 1 leaves 1
+69-copy example: full cross fraction, spare flag mass 441/5000
+single worst-endpoint price fails even at zero fee

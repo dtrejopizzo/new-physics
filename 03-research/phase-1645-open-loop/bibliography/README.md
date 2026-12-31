@@ -1,0 +1,2 @@
+# Screen · 2026-12-30
+Read after design. Context and project search for deferred measurement, latency and trine phases located 1458 and 1644. GS idx/2612 failed reauthentication. Web query charge qubit double dot Ramsey coherence located [Quantum coherence in a one-electron semiconductor charge qubit](https://pubmed.ncbi.nlm.nih.gov/21231547/), abstract on a single double dot. No device constants used. Full texts, phase-frame priority and device feasibility pending.

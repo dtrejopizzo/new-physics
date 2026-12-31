@@ -1,0 +1,35 @@
+# What the stored classical record costs
+## Record check
+[Protocol](DESIGN.md), [1957](../phase-1957-normal-amplitude/LAW.md), [1829 C](../phase-1829-delayed-estimation/CERTIFICATE.md), [screen](bibliography/). Here the denominator stays fixed even as storage is reduced.
+
+## RC1958A · PROVED · General finite approximation
+Keep 1957 notation. Let V_L denote the supremal floor with at most L labels and d levels divided pointwise by the unrestricted b(y) for this d. No additional correlated randomness crosses disclosure. Fresh local decoder randomness and final output space are free. Let β=b(0)>0. Choose m representative dominated directions h_i and a measurable assignment i(q) with mean predual error τ. Arbitrarily small τ is possible by essential separability and boundedness (assign to a countable net of actual values and truncate the tail). For integer n≥1 and 0<δ<1,
+
+    V_L ≥ V − [1/(2(n+1)) + (B+2S_n)(2δ+2τ)]/β,
+    L = ceil((1+2/δ)^((m+1)d²)),   S_n=Σ_{j=0}^n 2/(2j+1), B=2 log 2.
+
+Indeed start with an attained calibrated instrument of 1957. Relative to the baseline label law μ the stored matrix densities of s,h₁,…,h_m are σ(t),H₁(t),…,H_m(t) by entrywise Radon–Nikodym. Almost surely σ is a density matrix and −σ≤H_i≤σ, hence each matrix has trace norm at most one (test on its positive and negative spectral spaces). Cover the product of unit balls in maximum trace norm by a δ-net with the stated bound via disjoint radius δ/2 balls in real dimension (m+1)d². Store only the cell and the original quantum system. At decoding sample a synthetic label t' from μ conditioned on that cell and apply the old decoder for q,t'. This is implementable by a Borel mixture within the decoder and requires no seed crossing disclosure.
+
+For representative inputs the joint experiment indexed by synthetic t' now uses the cell means instead of the original densities. Each difference in trace norm is at most 2δ. Thus the baseline and signed output measures on question and report differ from the originals in total variation norm (full variation) by at most 2δ and 2δ+2τ respectively. The latter uses contractivity on the actual and compressed experiments when replacing the directions, without changing q or its decoder.
+
+Truncate φ_y(a)=a²k(ya²) after index n. Its tangent at the old report has slope bounded by S_n and intercept bounded by B+S_n uniformly in y. The expectation is the intercept integrated against baseline plus slope against signed measure. Before compression this equals the truncated profile by calibration. Afterwards it lower bounds the true profile by convexity evaluated at the actual posterior. The omitted tail costs at most 1/(2(n+1)) by 1957C. This proves the estimate. Taking n large first proves V_L→V. The bound prices storage only.
+
+## RC1958B · PROVED · A sharper commuting output bound
+For d=1 and m questions one may instead store the m posterior scores rounded to K bins each, using K^m labels. Indeed the original classical label determines all m scores by Radon–Nikodym and processing cannot improve any convex posterior reward. For z=cos θ use equal bins in θ on [0,π] and representative a=cos α at the midpoint. For all y the tangent error at a is at most that of φ₁, by the positive even-power series. This last error is twice the binary relative entropy between probabilities (1+z)/2 and (1+a)/2, at most 2(z−a)²/(1−a²) by log x≤x−1. Along the bin sin θ≤2 sin α by concavity and nonnegativity on the bin. Hence |z−a|≤π sin α/K. Recalibrating after rounding loses at most 2π²/K² in profile, so at most 2π²/(β K²) in floor. Endpoint scores are allowed.
+
+## RC1958C · PROVED · Continuum obstruction even with quantum memory
+Take the commutative algebra of the uniform cube X on [−1,1]^m with baseline integration and directions h_i of densities X_i, uniformly requested. Observing X before disclosure is allowed and optimal by data processing, so V=1 and β=1/3. A fixed faithful type III spectator does not help by slicing. For finite L put D=Ld. The stored system is a D-dimensional block diagonal state ρ_x depending measurably on x (matrix entries of the instrument adjoint). Write Y_i for the chosen final output including any retained label and z_i=E[X_i|Y_i]. At y=0 the fractional deficit is 3 times the average mean squared error e of these estimators. Then
+
+    1−V_L ≥ 6/(π exp(1)) D^(−2/m).
+
+Here is the information argument, in nats. For independent coordinates Σ I(X_i;Y_i)≤log D even when the output measurements are incompatible. First quantize each coordinate on a finite dyadic partition, producing independent symbols U_i. Data processing gives I(U_i;Y_i)≤I(U_i;stored). By the chain rule and independence the sum is at most I(U;stored) (each term increases on adjoining previous symbols to storage). This equals the entropy of the mean matrix minus the mean entropy of the conditional matrices, at most log D. These steps use standard finite quantum entropy data processing, with finite output partitions followed by supremum for general classical outcomes. Increasing the input partitions gives the claim by relative entropy convergence on generating partitions, equivalently by approximating every finite input partition in measure with dyadic unions and continuity of finite table information.
+
+For coordinate error e_i, compare its conditional law given Y_i to the Gaussian centered at z_i of variance e_i. Nonnegative conditional divergence and the constant uniform input density give I(X_i;Y_i)≥log 2−log(2π exp(1)e_i)/2. A zero error would give infinite information by sending the trial variance to zero. Average and use log concavity to obtain the displayed bound. In the other direction let K=floor(D^(1/m)). The B grid fits in D perfectly distinguishable slots by using orthogonal levels within each label. Thus 1−V_L≤6π²/K². Together these give the exact exponent at fixed m, not a sharp prefactor.
+
+Even countably many labels cannot attain one for this example at finite d. Condition on any positive-probability label under baseline. The coordinate still has a nonatomic distribution by absolute continuity. Exact recovery would transmit its equiprobable partitions of every size with zero error through d levels, contradicting the same log d bound. Attaining the zero-amplitude limit requires precisely zero error in each coordinate.
+
+## RC1958D · PROVED · No uniform positive fraction at fixed capacity
+For the same cube the posterior law given Y_i has divergence from the uniform marginal at least z_i²/2 by Pinsker in full variation norm and |X_i|≤1. Thus V_L≤min(1,6 log(D)/m) at the Fisher endpoint. The infimum over m is zero even at fixed β. The general approximation cannot omit question complexity. The obstruction is classical already and does not diagnose a quantum interaction.
+
+## RC1958E · NUMERICAL · Controls
+[Exact controls](checks/control.py) compare a scalar uniform grid Fisher error with the two conservative bounds when D is a perfect mth power, and test tangent intercept, slope and tail estimates. They do not simulate the robust optimum.

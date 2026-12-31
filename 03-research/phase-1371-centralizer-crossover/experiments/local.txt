@@ -1,0 +1,4 @@
+real ray (0, 0, 0, 1) rank 0 determinant 0
+real ray (1, 0, 0, 0) rank 1 determinant 0
+real ray (1, 2, 0, 0) rank 2 determinant 36/125
+complex ray mean slope 1

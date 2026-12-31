@@ -1,0 +1,3 @@
+logical failure upper per bit 3125/12582912 coherence lower 6288331/6291456
+data and check bits 162 156 layer units at zero overhead 2304
+small histories 256 failures 128

@@ -1,0 +1,4 @@
+4 compression, resolvent and exchange controls
+16 compression, resolvent and exchange controls
+64 compression, resolvent and exchange controls
+256 compression, resolvent and exchange controls

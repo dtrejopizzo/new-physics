@@ -1,0 +1,2 @@
+overlap, crossed trace, local trace, crossed angular 256/625 560/4369 16/289 13/125
+one-sided count grids 81

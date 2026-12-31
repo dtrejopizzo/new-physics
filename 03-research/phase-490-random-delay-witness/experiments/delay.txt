@@ -1,0 +1,2 @@
+ideal contrast and robust mean lower millionths 112869 82609
+attempts and per-hypothesis error upper percent 6000 1

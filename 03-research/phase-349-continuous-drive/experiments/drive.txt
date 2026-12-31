@@ -1,0 +1,3 @@
+two-tap residual upper thousandths 11689
+one-tap blind lower thousandths 14933
+total response energy upper 405/2

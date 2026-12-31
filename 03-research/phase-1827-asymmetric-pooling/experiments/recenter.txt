@@ -1,0 +1,3 @@
+ratio floor 143/200 inverse 8 margin 187050335458/71003465121875
+ratio floor 997/1000 inverse 41/10 margin 81921630998237/165668000998500000
+column derivative and aggregate budget OK

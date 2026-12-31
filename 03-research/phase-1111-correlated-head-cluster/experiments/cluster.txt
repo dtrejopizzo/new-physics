@@ -1,0 +1,1 @@
+32 rotated tail and register projection bounds passed

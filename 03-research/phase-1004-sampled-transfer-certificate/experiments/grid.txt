@@ -1,0 +1,4 @@
+quadrature degree 1 third derivative energy below 11/50
+quadrature degree 2 third derivative energy below 6023/5000
+periodic L2 error below 162/1000000
+cell error including memory and clock below 3523/12500000

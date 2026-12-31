@@ -1,0 +1,4 @@
+serial sections per selected slot 255
+installed segments per slot across both tags 130560
+installed bias exposures per slot 65280
+attempted serial sections at cap 66300

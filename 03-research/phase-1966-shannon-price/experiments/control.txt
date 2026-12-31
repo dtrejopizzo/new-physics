@@ -1,0 +1,1 @@
+1701 clipping pairs, 102 noncommuting resolvent identities and scalar margins passed

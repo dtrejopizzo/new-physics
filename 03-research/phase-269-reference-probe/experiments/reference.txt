@@ -1,0 +1,1 @@
+bias .00528: unassisted overlap, assisted dual margin > .0002

@@ -1,0 +1,2 @@
+35781177/30312500000 68375552989313/1515625000000000
+Exact Gaussian inertia, target moments and reciprocal test OK

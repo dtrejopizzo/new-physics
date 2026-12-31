@@ -1,0 +1,2 @@
+12800 exact rate identities
+optimized signed/positive information per RMS duration > 23/5 in the limit

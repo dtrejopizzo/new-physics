@@ -1,0 +1,1 @@
+1720 sector directions, pulse counts and finite differences passed

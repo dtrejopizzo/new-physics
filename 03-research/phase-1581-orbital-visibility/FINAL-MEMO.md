@@ -1,0 +1,37 @@
+# CLOSED · Blind orbital tomography on a restricted algebra
+## Record check
+[Screen](bibliography/). [1580](../phase-1580-coherent-pilot/FINAL-MEMO.md) fixed the upstream rotation and [1492](../phase-1492-private-character/FINAL-MEMO.md) calibrated logical readout. Here the environment and accessible effects are fixed independently of the selected rotation, with no herald. The tensor norm, rank test and risk bounds are post-design. Priority OPEN.
+
+## OV1581A · PROVED · The signal representation
+Use the four-orbital two-electron disk of 1580 in ascending pair order. On the exterior square let J be antilinear signed complementation, with sign given by the permutation taking 1234 to the pair followed by its increasing complement. It squares to one. For inner product linear in the second slot, ⟨Ju,v⟩ is the volume coefficient of u wedge v. Thus SU(4) acts by real special orthogonal matrices in a J-fixed orthonormal basis (take sums and imaginary differences of complementary signed partners divided by √2). The image is all SO(6): diagonalize any skew-Hermitian generator, whose induced eigenvalues are pair sums. If all vanish the generator vanishes. The 15-dimensional differential is therefore onto, so the image contains an identity neighborhood and generates the connected target.
+
+The density commutes with J by complementary equality and conjugate off-diagonals. Subtract I/6 to obtain
+
+    S(z)=S₀+x S₁+y S₂,  z=x+iy.
+
+Here S₀ is diagonal in pair order with 1/12 at 12,34 and −1/24 elsewhere. S₁,S₂ have entries 1/4,i/4 respectively at (12,34) and their conjugates. In real coordinates these are mutually orthogonal symmetric traceless matrices of squared Hilbert–Schmidt norms 1/48,1/8,1/8. Write V for this real 20-dimensional traceless space and R(O)S=OSOᵀ.
+
+Every endomorphism commuting with R is scalar. Even sign flips separate all off-diagonal symmetric lines by their distinct nontrivial pair characters (two subsets agree only up to complement). Oriented signed permutations act transitively on them. Plane rotations through π/4 take those lines to diagonal differences, completing a spanning set. Hence Haar averaging R X Rᵀ on End(V) gives tr(X)I/20 by invariance and trace. The mean of R is zero since invariant symmetric tensors are scalar.
+
+## OV1581B · PROVED · Necessary and sufficient visibility
+Allow any fixed normal unital completely positive pullback Φ from accessible von Neumann algebra N to the six-dimensional input matrices, including restriction after interactions. For each effect E let B be the real symmetric traceless part of Φ(E) in the J basis. Then
+
+    p_E(O)=tr Φ(E)/6 + ⟨B,R(O)S(z)⟩,
+    20 ∫ p_E(O) R(O) dO = B S(z)ᵀ.
+
+The second identity follows entrywise from A by averaging matrix units. Denote this matrix by M. If B≠0, M S₀= B/48 and M S_j=B z_j/8 for j=1,2. These recover B and z uniquely even against a different unknown fixed channel reproducing the records. If B=0 for all available effects every record is constant in z. For full access use all effects, for a fixed POVM use its events. This is population identifiability with labelled controls, not uniform search for a useful effect on an unspecified algebra. The integral can be replaced by finitely many fixed rotations: the first and second entries' moments lie in the convex hull of the compact image (approximate by sums, eliminate affine dependences to at most 1+400+400² terms, then use compactness).
+
+For a fixed effect the Haar mean squared probability difference at the same channel is exactly ||B||² |Δz|²/160. At interior points the binary classical Fisher matrix averaged over controls dominates ||B||² I/40 by p(1−p)≤1/4 (zero derivatives at deterministic interior outcomes). This is known-channel information. With unknown B and N independent Haar trials, estimate M by averaging 20 times click times R. Put b=48 Mhat S₀ and u_j=8 Mhat S_j. Project (⟨b,u_j⟩/||b||²) onto the disk, returning zero at b=0. The second moments of b−B and u_j−z_j B are bounded by 19200/N and 3200/N by orthogonality of R. On ||b−B||≤||B||/2 the error norm is at most 2 times the sum of the two-column Frobenius error and pilot error divided by ||B||. Else loss is at most four. Squaring, averaging and applying Markov gives risk ≤512000/(N||B||²), also capped by four. This conservative consistency result gives no useful 100000-shot advantage.
+
+## OV1581C · PROVED · Passive continuum threshold
+Take a passive one-particle isometry from source plus independent even environment into collected and lost fields. Let K map the four input orbitals to the collected Hilbert space. Assume arbitrary output mode selection and coincidence counting. If rank K≤1 every collected polynomial pulls back to source words on at most one orbital after tracing the environment. Its reduced density is fixed by charge symmetry and one-body density I/2 for every rotation. Norm density of CAR polynomials and normality on the generated algebra extend equality to all effects.
+
+Otherwise select two orthonormal output modes with independent source rows a,b (e.g. left singular vectors). For coincidence n₁n₂ the all-source term is the projector onto a wedge b with unnormalized vector. All lower terms are constant on the orbit by charge and fixed one-body density, regardless of bath cumulants. Since a decomposable vector wedges with itself to zero, its J-real and imaginary parts are orthogonal of equal norm. Putting q=||a wedge b||², the real part of its projector has eigenvalues q/2 twice and zero four times. Thus ||B||²=q²/3 after trace subtraction. The pair maximizing q has q equal to the product of the two largest squared singular values by diagonalizing the exterior square. This optimizes the displayed contrast over single coincidence events only. In particular exact visibility can coexist with arbitrarily poor stability.
+
+For a concrete infinite filled input use four chiral rails L²(R) with negative frequencies occupied and the positive band packet f of [1580 B](../phase-1580-coherent-pilot/FINAL-MEMO.md) on each rail. The remaining positive modes are empty. The sea defines an even CAR state by its consistent finite-mode restrictions (diagonalize the compressed negative-frequency projector and take independent occupations, giving determinant moments by multilinearity). Static orbital rotations preserve the sea. Restrict to a finite interval and on two rails count normalized modes w f/||w f|| with w the nonnegative cosine taper of 1580 B. Each source overlap is ∫w|f|²/||wf||≥||wf||≥√.95. Hence q≥.95², even though the observed modes include occupied sea components. These are bounded local CAR effects. Counting individual temporal modes requires a coherent sorter beyond a time gate. The envelope is finite-slew, physical sorter cost remains open.
+
+## OV1581D · NO-GO · Leaking control
+If the independent bath can be prepared conditional on O, at equal source and bath weights supply the same rotated opposite disk as in 1580 D. Exchanging the roles preserves each collected state even with labelled settings. This invalidates the fixed-map premise. No claim of insensitivity to arbitrary setting disclosure.
+
+## OV1581E · NUMERICAL · Exact checks
+[Checks](checks/local.py) verify the character separation, pilot norms, passive coefficient and risk arithmetic. [Output](experiments/local.txt). Next derive a resource-matched finite design and test stability against approximate channel dependence. All gates OPEN.

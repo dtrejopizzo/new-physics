@@ -1,0 +1,6 @@
+beta 9/4 TV and joint upper, separate lower in trillionths 4746107 8990895149 1234609262623
+beta 2 TV and joint upper, separate lower in trillionths 43902138 9147519271 1234452638501
+beta 39/20 TV and joint upper, separate lower in trillionths 71107934 9256342457 1234343815315
+beta 19/10 TV and joint upper, separate lower in trillionths 116806418 9439136393 1234161021379
+beta 37/20 TV and joint upper, separate lower in trillionths 194757158 9750939353 1233849218419
+beta 9/5 TV and joint upper, separate lower in trillionths 329908174 10291543416 1233308614356

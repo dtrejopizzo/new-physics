@@ -1,0 +1,3 @@
+endpoint distance loss at least 1/5
+two-mode integrated deficit lower 1/200
+mean squared recovery error lower 1/200

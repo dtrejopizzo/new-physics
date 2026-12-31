@@ -1,0 +1,2 @@
+# Screen · 2026-12-30
+Read after design. Local phrase hits include 516 and 604, with no equivalence established. Immediate comparison is 1625. GS idx/2612 failed noninteractive reauthentication. External search quantum tomography tight informationally complete measurements optimal linear unbiased Scott frame theory found [Tight informationally complete quantum measurements](https://iopscience.iop.org/article/10.1088/0305-4470/39/43/009), publisher abstract on linear reconstruction. Full texts, versions, citation chains and priority remain OPEN. No imported theorem.

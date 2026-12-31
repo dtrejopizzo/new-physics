@@ -1,0 +1,2 @@
+(3, 4, 1, 2) geometry 0 Fisher enclosure 0 0
+(1, 2, 3, 4) geometry 1/1600 Fisher enclosure 49/1369952 1/2976

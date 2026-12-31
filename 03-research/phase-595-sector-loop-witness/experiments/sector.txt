@@ -1,0 +1,3 @@
+false bound ppm 3664
+ideal-source miss bound ppm 2904
+mean deficit lower millionths 12

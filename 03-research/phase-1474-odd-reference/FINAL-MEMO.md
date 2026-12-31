@@ -1,0 +1,27 @@
+# CLOSED · Reusing the phase-blind sectors
+## Record check
+[Coverage](bibliography/). DERIVED. Reopen 1473-4. Post-design extension to a constant imperfect flag and choice of numerical cutoffs. Keep 1471 random frame inversion, known a=c=.4, iid fresh gauge-invariant baths, mixed disk and N=100000 shots. Condition on any exogenous 1472 analyzer sequence with |δ_i|≤.28, control coherence λ_i in [0,1] and mean μ of v_i=λ_i cos²(δ_i/2) at least .88. Independent trials given this sequence. The same λ_i applies to a coherence of the one-electron control pair for any target occupancy. A stronger physical assumption than matching only the two-particle logical block is required.
+
+## OR1474A · CONDITIONAL · Charge-preserving routing
+Assume a fresh two-level meter in the plus state with integrated coupling (π+e)|1〉〈1| tensor K to total collected charge K, fixed |e|≤.04. A sine-squared envelope of peak 2(π+e)/T over duration T realizes this action for commuting dynamics. Measure meter X. Conditional on charge k its amplitudes are (1±exp(−ik(π+e)))/2, scalar on the entire sector. Therefore even a wrong flag leaves each fixed-charge state intact. There is no intercharge coherence. In particular the chance of a minus flag for k=2 is sin² e ≤.0016. Unequal rail couplings are excluded.
+
+For a plus flag run the usual swapped decoder with a uniform random quadrature. Use zero signal outside the logical sector. For minus, resolve occupations nondestructively. This can use four more ideal meter operations with individual occupations in place of K and e=0. For even charge report zero signal and no calibration. For k=1 or 3 use a conditional permutation to place one electron in control rail zero and the remaining electrons in the target pair. Apply a control Hadamard. Record control X after the same target Hadamards and capacitive interaction. A target vacuum or double occupancy is invariant up to a phase under target mixing. With vacuum the signed mean is λ_i. With double occupancy reverse the control sign to obtain λ_i cos δ_i. The result uses no separate known state loaded onto the four signal rails. Meters, feedback, storage and trusted rotations are required. The budget counts signal preparations, not meter resets or elapsed time.
+
+## OR1474B · PROVED · Random calibration size
+Use only minus flags with actual odd charge as references. The odd probabilities in order of bath count are 12/25, 66/125, 896/1875, 302/625, 308/625 by [enumeration](experiments/local.txt). Each odd k has correct flag probability ≥1−(3e/2)². Thus reference indicators are iid Bernoulli with unknown p between .475 and .528 independent of z. Conditional on M references their locations are uniform. For b=.28²/8=.0098 subtract b from the vacuum report and add b to the double report. Both means differ from v_i by at most b since λ_i sin²(δ_i/2) lies in [0,2b].
+
+For M≥40000 project the corrected average to [.88,1] to obtain g. Otherwise use .94. For fixed M above threshold the expectation before projection differs from μ by at most b. The variance is at most [(1+b)²−(.88−b)²]/M. Indeed the selected reference reports have absolute value ≤1+b and common marginal mean ≥.88−b. Distinct randomly ordered locations have covariance equal to minus the population variance of the conditional means divided by N−1 by sampling without replacement. Conditional outcome noise is independent. Projection only reduces distance to μ. Chebyshev bounds the fallback probability by (N/4)/(.475N−40000)². Hence the RMS of g−μ is below .0103.
+
+## OR1474C · PROVED · Joint finite comparison
+Use the 1473 signal vector S e_j/H with H=.04 on plus flags and zero on minus flags. Average over all N and divide by g, then project to the unit disk. Condition only on the reference indicators I_i and the reference reports, not on the remaining flags. The conditional mean of the vector average before division is d z with
+
+    d = cos²(e) Σ_i (1−I_i)v_i / [N(1−p)].
+
+Indeed the informative charge-two block is never a reference and is retained with probability cos²(e). The unconditioned second moment per trial is at most 112 by 1473 C, so the expected conditional variance trace of the average is at most 112/N by conditional independence. The RMS of d−μ is bounded by e² plus √[p/(N(1−p))] < .0016+.0034. This term prices the common sample used for calibration and readout. Conditional centering and the triangle inequality therefore bound disk risk by
+
+    [112/N + (.0103+.0016+.0034)²]/.88² < .00176.
+
+The oracle passive risk exceeds .00177 by 1473 C. This is a narrow sufficient separation. All shots still return true charge, giving bath parity RMS below .157 by 1470 B. The comparator has passive counting, without access to arbitrary interacting meters. The initial total-charge flag alone is a randomized function of charge, which can already be granted to the single-copy passive bound.
+
+## OR1474D · NO-GO · Unmatched charge response
+Even with an ideal meter and zero pulse error, let odd branches have perfect coherence while charge two has λ=.9 for z=1 or λ=1 for z=.9. The frame-averaged charge-two diagonal is unchanged and all informative coherence after damping agrees. Odd and other blind records agree too. Thus this routing cannot distinguish the pair if charge-selective damping is allowed. Midpoint risk is at least .0025. No universal detector self-calibration follows. Next test whether independent orbital dephasing on all four rails creates this ambiguity and whether changing the control pair can identify the missing coherence.

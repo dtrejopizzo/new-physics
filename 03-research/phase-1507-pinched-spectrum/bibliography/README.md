@@ -1,0 +1,2 @@
+# Coverage
+2026-12-29. Read 1506 A,D, 1502 A–C, 1499 B and 1504 A. Local context, project and routes searched for pinched resource, pinching basis and unknown pinching. GS arxiv-kb-tex/idx/2612 listing failed reauthentication. Web search on nuisance dephasing and simultaneous phase estimation excluding arxiv.org surfaced [noise metrology](https://doi.org/10.1088/1367-2630/15/7/073043), search excerpt only. No external theorem used. Primary literature and priority pending.

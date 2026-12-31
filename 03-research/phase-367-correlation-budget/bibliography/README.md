@@ -1,0 +1,3 @@
+# Bibliography
+
+2026-12-27 GS cached quant-ph index queries mutual information with quasifree, quasi-free or fermionic Gaussian, conditional mutual information with recovery. Hits include 1803.08883, 2207.07760, 2412.20244, 2610.01860. Checked GS arXiv_src_2610_011.jsonl and searched its complete cached TeX for Negari et al., Approximation theorems for fermionic Gaussian states (2026, preprint 2610.01860 v1), especially Power-series expansion of the conditional mutual information and Quantitative decay of conditional mutual information. Buffer clustering differs from the proposed direct cut bound. No theorem imported. No comprehensive journal, citing or math-ph survey. Priority OPEN.

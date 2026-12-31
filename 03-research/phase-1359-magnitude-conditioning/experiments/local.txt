@@ -1,0 +1,6 @@
+radius 1/100 risk floor in 1e-9 97024
+upper in 1e-9 96677 relative gap ppm floor 3592
+radius 7/500 risk floor in 1e-9 183851
+upper in 1e-9 183713 relative gap ppm floor 758
+radius 3/100 risk floor in 1e-9 565404
+radius 9/200 risk floor in 1e-9 0

@@ -1,0 +1,2 @@
+# Coverage
+2026-12-30. Project searches for fixed degree, Wick polynomials and Appell in context and routes. [1732](../../phase-1732-coincidence-limit/FINAL-MEMO.md) treats weighted doubles. GS idx/2612 failed token refresh. Web query excluding arxiv.org for Appell polynomials non Gaussian Wick cumulant expansion returned general Wick and Appell material. No priority clearance. Independent finite algebra argument.

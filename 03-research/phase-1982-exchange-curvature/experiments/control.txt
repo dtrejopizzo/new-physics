@@ -1,0 +1,1 @@
+36 graded pairs and exact power comparisons passed

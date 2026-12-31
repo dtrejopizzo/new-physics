@@ -1,0 +1,4 @@
+period 12, matched rows, ratio 32000 sufficient test True
+period 12, matched rows, ratio 40000 sufficient test True
+period 12, matched rows, ratio 60000 sufficient test False
+late directional score <= 1/500, independent scaled risk > 3.94 under stated conditions

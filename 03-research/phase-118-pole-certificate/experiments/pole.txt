@@ -1,0 +1,7 @@
+K 0 tau units 1/10000 2252 2262 cells 2942 failure at (7, 64)
+K 16 tau units 1/10000 4614 4633 cells 467 failure at (3, 128)
+K 64 tau units 1/10000 4672 4692 cells 129 failure at (1, 64)
+K 8000 tau units 1/10000 4672 4692 cells 129 failure at (1, 64)
+GHz in thousandths 35185 35342
+GHz in thousandths 17178 17250
+GHz in thousandths 16962 17036

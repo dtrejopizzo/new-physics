@@ -1,0 +1,3 @@
+witness lower ppm 72449
+tail exponent floor 8
+tail exponent floor 5

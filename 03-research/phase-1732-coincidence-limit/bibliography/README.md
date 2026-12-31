@@ -1,0 +1,2 @@
+# Coverage
+2026-12-30. Local context and route queries conditional coincidence and hypergeometric Fisher. [1731](../../phase-1731-resolved-words/FINAL-MEMO.md) supplies the marginal law. GS idx/2612 token renewal failed. Web search excluding arxiv.org on variance of overlap of independent determinantal processes and negative correlation surfaced generic approximation work. Derivation below uses direct two-row minors. Priority OPEN.

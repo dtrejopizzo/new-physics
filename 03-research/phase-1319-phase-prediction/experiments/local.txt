@@ -1,0 +1,2 @@
+21 distinct frequencies; passive <= .075; conditional pointer > .1484
+24000 independent blocks of four: each one-sided error < 1e-6

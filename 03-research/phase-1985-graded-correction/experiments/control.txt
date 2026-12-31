@@ -1,0 +1,1 @@
+30 commutator and orthogonality cases, 20 decreasing costs and two-site value passed

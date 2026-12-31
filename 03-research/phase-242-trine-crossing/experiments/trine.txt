@@ -1,0 +1,2 @@
+b in [0.493,0.500], visibility 3/4: full > 1.001, restricted < 0.984
+four exact Fourier controls passed

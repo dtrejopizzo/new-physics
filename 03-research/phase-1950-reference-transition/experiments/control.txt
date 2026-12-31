@@ -1,0 +1,2 @@
+2001 variance identities; RMS millionths at d=2/5: 10162 12932
+5 critical-scale strict bounds passed

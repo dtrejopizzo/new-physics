@@ -1,0 +1,3 @@
+matched risk > 139/1000000
+partner risk < 95/1000000
+ideal pair Fisher 2/7 partner quadrature 3/5

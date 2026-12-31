@@ -1,0 +1,5 @@
+lower ppm odd, even, combined: 13457 2186 15644
+185 fixed/adaptive upper ppm rounded up 10477 671096
+300 fixed/adaptive upper ppm rounded up 26 5337
+1000 fixed/adaptive upper ppm rounded up 1 1
+common classical parent certified at dimensionless temperature >=1000

@@ -1,0 +1,4 @@
+2 floor squared ratios times 10^9 981298332 981298332
+3 floor squared ratios times 10^9 987552007 987552007
+5 floor squared ratios times 10^9 992535366 992535366
+8 floor squared ratios times 10^9 995335317 995335317

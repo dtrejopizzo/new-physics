@@ -1,0 +1,7 @@
+series 549/1600 101/1600 trace upper millionths 1601562
+1 folded fraction millionths 111111
+2 folded fraction millionths 200000
+5 folded fraction millionths 232469
+20 folded fraction millionths 249790
+40 folded fraction millionths 252667
+joint occupation 1/8, spin difference variance 3/4

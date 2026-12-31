@@ -1,0 +1,1 @@
+Variance, energy, performance margins and 100 convolution tail controls passed

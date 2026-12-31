@@ -1,0 +1,5 @@
+1/10 9/10 81/40000 six baths
+1/10 1 1/400 six baths
+4/5 9/10 81/625 six baths
+4/5 1 4/25 six baths
+exponent 21000733/4500000 exp lower floor 106

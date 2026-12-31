@@ -1,0 +1,2 @@
+# Coverage
+Read after design. 2026-12-30. Project, context and routes screened for sign reversal, telegraph, geometric switching and nonorthogonal bands. Direct comparisons 1682 and 1685. GS gs://arxiv-kb-tex/idx/2612/ failed token refresh. APS search classical noise simulation quantum dephasing probe bath indistinguishable spectroscopy found [PRL 116 150503](https://doi.org/10.1103/PhysRevLett.116.150503), introductory snippet on non-Gaussian spectroscopy. Background only. Priority OPEN, no full-text clearance.

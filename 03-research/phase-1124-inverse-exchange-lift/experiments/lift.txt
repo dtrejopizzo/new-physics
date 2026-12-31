@@ -1,0 +1,6 @@
+2 nine series and six block inverse checks passed
+4 nine series and six block inverse checks passed
+8 nine series and six block inverse checks passed
+16 nine series and six block inverse checks passed
+32 nine series and six block inverse checks passed
+169 two-sector interference bounds passed

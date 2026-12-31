@@ -1,0 +1,2 @@
+pair 2/5 10/17 17/42 triple slack 3333/85000
+endpoint grids 9261

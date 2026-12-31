@@ -1,0 +1,2 @@
+30 vertex sets passed, spectral line checks 71745
+balanced perfect-prediction loss strictly between 14.6445 and 14.6450 percentage points

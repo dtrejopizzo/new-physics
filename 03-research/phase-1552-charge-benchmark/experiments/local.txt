@@ -1,0 +1,3 @@
+charge laws 4/25 38/125 276/625 286/625 244/625
+upper, lower, guaranteed ratio 148/49005 147/26000 1440747/769600
+drift upper 16129/3920400 flag identities 16

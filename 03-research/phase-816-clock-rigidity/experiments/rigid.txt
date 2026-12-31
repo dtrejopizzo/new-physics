@@ -1,0 +1,3 @@
+half-gap comparisons 1274
+switch weight identities 101
+odd suffix checks through six acquisitions

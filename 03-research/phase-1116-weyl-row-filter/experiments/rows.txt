@@ -1,0 +1,3 @@
+2 Walsh shifts, all matrix units and row sums passed
+4 Walsh shifts, all matrix units and row sums passed
+8 Walsh shifts, all matrix units and row sums passed

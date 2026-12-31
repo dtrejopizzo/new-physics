@@ -1,0 +1,2 @@
+# Coverage
+2026-12-30. Routes, context and phases searched for two-arm frequencies and momentum permutations. [1731](../../phase-1731-resolved-words/FINAL-MEMO.md) uses direct minors. GS idx/2612 failed token renewal. Web search excluding arxiv.org for fermionic Fourier interferometer multiport suppression laws many particle interference occupation correlations found nearby Sylvester suppression literature, no priority audit completed.

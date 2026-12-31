@@ -1,0 +1,3 @@
+# Bibliography
+
+2026-12-27. GS quant-ph index searched for bandwidth-limited control and pulse shaping. Troy W. Borneman and David G. Cory, Bandwidth-Limited Control and Ringdown Suppression in High-Q Resonators (2012 preprint 1207.1139), GS idx/1207 shard 002, tex/1207/arXiv_src_1207_002.tex.tar.xz, TeX SHA256 783d977270b98aed6c5035add88165f7897a5e7eab17e9f0bc3042f050ec8e26, revision unspecified. CITED lines 131–168 discuss impulse response and several poles. Our single-pole constraint is an explicit model. See [085](../../phase-085-capture-action/bibliography/) for memory precedents. Control and patent priority remain open.

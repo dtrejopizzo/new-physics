@@ -1,0 +1,2 @@
+quadratic minimum 11/14400
+819 rational endpoint-weight and imbalance pairs OK

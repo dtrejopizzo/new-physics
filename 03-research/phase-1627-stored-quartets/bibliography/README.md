@@ -1,0 +1,2 @@
+# Screen · 2026-12-30
+Read after design. No direct quartet collective match in project or context search. The score proof builds on 1625–26. GS idx/2612 failed noninteractive reauthentication. External search Gill Levit van Trees Bayesian bound returned [MathWorld, van Trees Inequality](https://mathworld.wolfram.com/vanTreesInequality.html), opening scalar description. Background only. Integration by parts proved here. Full texts, versions, coherent orbit measurements and priority remain unaudited.

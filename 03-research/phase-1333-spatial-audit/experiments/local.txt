@@ -1,0 +1,2 @@
+linear leakage coefficient < 197; joint null tail < 1e-7
+conditional on science schedule: chord risk < .00054

@@ -1,0 +1,2 @@
+# Coverage
+2026-12-29. Read 1470 A, 1471 A, 1473 B and 1490 B–D in order. Local context, project and route searches for storage survival, charge contrast, pre-storage reference and charge-only identification. GS arxiv-kb-tex/idx/2612 listing failed reauthentication. Web screen on detector efficiency, binomial thinning, particle multiplicity and factorial moments excluding arxiv.org surfaced GSI multiplicity material. No external result invoked. Equivalent statistical experiments, full texts and priority remain unaudited.

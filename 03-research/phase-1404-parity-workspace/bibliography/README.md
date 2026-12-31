@@ -1,0 +1,2 @@
+# Coverage
+After design. 2026-12-29. Project, routes and context searches on parity conversion, Pauli twirling and randomized compiling. Read FS1402 and MD1403. GS idx/2612 failed reauthentication. Nature search on charge qubit rotations returned [Progress toward a capacitively mediated CNOT between two charge qubits in Si/SiGe](https://doi.org/10.1038/s41534-020-00314-w), npj Quantum Information (2020), abstract snippet on capacitive coupling. No device times or fidelities imported. Full texts, pulse synthesis, phase errors and priority pending.

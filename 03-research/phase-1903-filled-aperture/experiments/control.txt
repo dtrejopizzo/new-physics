@@ -1,0 +1,5 @@
+contrast, logical mass, pair mass 81/100 65161/80000 32761/40000
+classical minimax error at unit radius 119/400
+Fisher trace, Petz error 52488/65161 38917/130322
+Fisher trace, Petz error 26244/32761 19639/65522
+angle grids checked 7371

@@ -1,0 +1,3 @@
+pair resolution OK, frame bits 2176 two buffers plus waiting state 4354
+78.66 < steady trace < 78.67, internal Fisher ratio > 1.3332
+slots 99072 decoded 96768 local risk ratio < .77

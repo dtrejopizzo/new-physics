@@ -1,0 +1,2 @@
+# Coverage
+Read after design. 2026-12-30. Project, context and route search for Markov signs, phases and flips surfaced 166, 1403 and 1404, with 1675 the direct baseline. GS gs://arxiv-kb-tex/idx/2612/ failed token refresh. Web metadata search Markov correlated Pauli noise quantum metrology adaptive correlated dephasing Fisher memory channels returned quant-ph/0305010 section D on correlated channels. Snippet only, no full text or priority clearance. Priority OPEN.

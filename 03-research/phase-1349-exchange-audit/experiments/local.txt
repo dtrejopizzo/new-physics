@@ -1,0 +1,2 @@
+miss factor 63/71 Bernstein exponent 650547/101230 absolute x error 497/107500
+phase defect mean 21/25000

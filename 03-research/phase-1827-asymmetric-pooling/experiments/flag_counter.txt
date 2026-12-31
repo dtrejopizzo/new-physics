@@ -1,0 +1,4 @@
+fixed ratio lower 1234/1225
+adaptive traces 7/16 600787/1000000 150197/250000
+known loss risk B upper 800/600787 A lower 184/132375
+adaptive prior inflation upper 13347/12500

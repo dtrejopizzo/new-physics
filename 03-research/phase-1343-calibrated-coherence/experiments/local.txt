@@ -1,0 +1,4 @@
+256 rare 1 diffuse 1/64
+65536 rare 4 diffuse 1/1024
+16777216 rare 16 diffuse 1/16384
+binomial second moments OK

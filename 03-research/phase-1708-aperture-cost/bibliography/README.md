@@ -1,0 +1,2 @@
+# Coverage
+2026-12-30. Research and context search for convex Gaussian fidelity and Slater fidelity returned 091 and 198 among earlier witness work. GS idx/2612 failed reauthentication. Web search for fidelity, trace distance and Fuchs–van de Graaf returned textbook snippets without a verified aperture comparison. Derive the pure-state testing bound directly. Gaussian classification precedent in 1707. Full text, lower bounds in lossy optics and independent priority audit pending.

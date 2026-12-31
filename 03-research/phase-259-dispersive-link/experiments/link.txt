@@ -1,0 +1,2 @@
+delayed sine: tau > 0.96867; delta < 0.098; L > 0.355
+gap to full-line power ceiling < 0.0012; delay 12.5 ps at 400 ps

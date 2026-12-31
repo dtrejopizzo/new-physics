@@ -1,0 +1,5 @@
+critical squared half-width 56/25
+A squared 1 radial fraction 0 shrinkage 0 scaled upper 221/36
+A squared 56/25 radial fraction 0 shrinkage 0 scaled upper 7
+A squared 4 radial fraction 22/225 shrinkage 11/29 scaled upper 225/29
+A squared 16 radial fraction 43/225 shrinkage 43/52 scaled upper 225/26

@@ -1,0 +1,6 @@
+# Bibliography
+
+Read after design. Phase-local bibliography. Analytic work only, no software or data.
+
+## 2026-12-31 · Priority
+Cached GS quant-ph title search for Nagaoka, Fisher tradeoffs and multiparameter estimation. GS idx/2008/arXiv_src_2008_014.jsonl from the 1847 index download, fresh tex/2008/arXiv_src_2008_014.tex.tar.xz. Full member 2008/2008.02612/NH_bound.tex SHA256 3108e2fda00dab15c7ba3419e3cde4615918681b77958a6d3966006f252f69c4. Lorcán Conlon, Jun Suzuki, Ping Koy Lam and Syed M. Assad, Efficient computation of the Nagaoka–Hayashi bound for multi-parameter estimation with separable measurements, 2020 preprint 2008.02612, lines 204–217. The commutator trace term there appears in a locally unbiased estimator bound. Here the optimized functional is Fisher gain at a point or bounded pointer noise. See [1847](../../phase-1847-angle-law/bibliography/) for Lu–Wang and Wang–Chen–Yuan. Searches of project and context for coherent flags, trace-norm pencils, polar frames and Nagaoka included [1717C](../../phase-1717-shared-score/FINAL-MEMO.md) and [1848](../../phase-1848-coherent-branches/COHERENCE.md). Trace-norm duality and root fidelity are standard. No independent novelty clearance or exhaustive survey of singular estimation limits.

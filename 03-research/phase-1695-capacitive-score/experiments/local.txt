@@ -1,0 +1,4 @@
+X 64 score entries passed, energy 3/5
+Y 64 score entries passed, energy 3/5
+16 contact identities passed
+serial micro-ps bounds 338232744 338232758

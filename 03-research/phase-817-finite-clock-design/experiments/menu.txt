@@ -1,0 +1,3 @@
+switch inequality floor 2/9765625
+grid exponent 800, block exponent 2500, blocks per edge exponent 15100
+64-edge conditional union bound below 10^-70

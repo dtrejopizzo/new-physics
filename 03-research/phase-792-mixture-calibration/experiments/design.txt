@@ -1,0 +1,2 @@
+27 positive-cone examples, 27 rows each, scale and volume comparisons OK
+16-coordinate crude tree plus basis cap 370715887873217

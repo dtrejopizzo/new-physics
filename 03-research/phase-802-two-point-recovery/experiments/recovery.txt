@@ -1,0 +1,2 @@
+tilted residual entries 578
+forced preparation determinant -1/16

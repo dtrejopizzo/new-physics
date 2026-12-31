@@ -1,0 +1,5 @@
+ideal upper x1e6 290622
+100000 risk upper x1e6 408621
+300000 risk upper x1e6 336040
+600000 risk upper x1e6 319020
+1000000 risk upper x1e6 312338

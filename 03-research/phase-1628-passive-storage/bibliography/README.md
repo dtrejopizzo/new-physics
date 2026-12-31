@@ -1,0 +1,2 @@
+# Priority screen · 2026-12-30
+Read after design. Local phrase search surfaced 009 and 1066, with passive branch methods in 1456. GS idx/2612 failed noninteractive reauthentication. External search linear optics distinguishability first detected photon conditional states returned [Simple criteria for the implementation of projective measurements with linear optics](https://journals.aps.org/pra/abstract/10.1103/PhysRevA.69.012302), Phys Rev A 69, 012302, abstract on exact implementation criteria. Lead only. Full text, fermion adaptations, GHZ and priority checks pending.

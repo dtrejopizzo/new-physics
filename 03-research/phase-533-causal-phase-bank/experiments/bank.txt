@@ -1,0 +1,8 @@
+grid degree stages 1572864 1572858 3145716
+max nominal offset two banks 79092289
+max unit exposures 22950000
+leak 2029 ppb floored
+err 24058 ppb floored
+bias 144349 ppb floored
+radius 36415861 ppb floored
+floor 93896546 ppb floored

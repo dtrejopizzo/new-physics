@@ -1,0 +1,1 @@
+128 score variances and interior widths 16 through 150 checked

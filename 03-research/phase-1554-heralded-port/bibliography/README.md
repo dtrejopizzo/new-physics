@@ -1,0 +1,2 @@
+# Screening
+2026-12-29. Compare 1553, 1472 and 540. Local searches including context for complementary reference and heralded charge. GS idx/2612 failed noninteractive reauthentication. No TeX inspected. Journal search on electronic charge detection retrieved [Charge Detection Enables Free-Electron Quantum Computation](https://doi.org/10.1103/PhysRevLett.93.020501), abstract lead on charge-enabled processing. No priority inference. Audit fermionic postselection, reference monitoring and noisy interferometry independently.

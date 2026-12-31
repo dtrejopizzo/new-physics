@@ -1,0 +1,2 @@
+# Coverage
+Read [passive simulations](../../phase-1477-resource-frontier/FINAL-MEMO.md), [score constraints](../../phase-1485-activation-ceiling/FINAL-MEMO.md), [orbit average](../../phase-1486-sign-experiment/FINAL-MEMO.md). On 2026-12-29 searched routes, context and research for asymmetric signs and sign orbit averages. GS idx/2612 token refresh failed. Web search Fisher information less noisy binary output divergence produced no verified equivalent in inspected snippets. No independent priority audit. DERIVED.

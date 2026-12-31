@@ -1,0 +1,1 @@
+Hellinger coefficient 80, lower 1/4096, upper 576

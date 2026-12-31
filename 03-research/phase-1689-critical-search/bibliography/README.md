@@ -1,0 +1,2 @@
+# Coverage
+Read after design. 2026-12-30. Local project, context and route search for sequential screening, all-high experiment, rare residence and no-switch event found 1687–88. GS gs://arxiv-kb-tex/idx/2612/ failed token refresh. Metadata search sequential search rare events multiple populations sequential thresholding Malloy returned preprint 1209.1380, The Sample Complexity of Search over Multiple Populations, abstract on population search. No source text or priority clearance. Priority OPEN.

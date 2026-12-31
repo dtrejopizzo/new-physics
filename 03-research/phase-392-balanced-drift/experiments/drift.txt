@@ -1,0 +1,2 @@
+9 error 791016649/976562500000000 phases per copy 5184 total 7330176 risk ceiling trillionths 656929653
+3 error 43/50000000 phases per copy 1728 total 2443392 risk ceiling trillionths 656937984

@@ -1,0 +1,3 @@
+levels 500501 scaled upper millionths 3934424
+levels 550501 scaled upper millionths 3932057
+stationary checks OK

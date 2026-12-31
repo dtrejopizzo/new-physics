@@ -1,0 +1,6 @@
+11/100 mean electrons x1e15 ceil 141 risk x1e9 ceil 3582776680010753
+9/10 mean electrons x1e15 ceil 10420 risk x1e9 ceil 178410802
+19/20 mean electrons x1e15 ceil 22408 risk x1e9 ceil 115763695
+49/50 mean electrons x1e15 ceil 61215 risk x1e9 ceil 90271907
+memory 199980 400000
+transform and sign witness OK

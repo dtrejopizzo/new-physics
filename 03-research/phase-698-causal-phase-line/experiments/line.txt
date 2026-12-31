@@ -1,0 +1,4 @@
+phase 3/62500 spill amplitude ppm ceiling 26
+combined ppm ceiling 86
+normalized MSE ppm ceiling 10556
+unitary comparison ppm ceiling 14

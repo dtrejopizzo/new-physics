@@ -1,0 +1,2 @@
+# Coverage
+2026-12-29. Read 1502 A–D, including channel enumeration, and 1499 B. Local project, routes and context searches for robust allocation and least-favourable bath. GS arxiv-kb-tex/idx/2612 failed reauthentication. Web screen excluding arxiv.org on quantum minimax design with nuisance parameters surfaced [general quantum decision theory](https://link.springer.com/article/10.1007/s11128-025-04924-1). No external theorem imported. Full texts, optimal design literature, quantum optics and priority remain pending.

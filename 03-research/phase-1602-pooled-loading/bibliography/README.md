@@ -1,0 +1,2 @@
+# Coverage
+2026-12-30. Read after design. Setting pooling, pooled settings, simultaneous coherences and Blackwell search in project records including context led to 1601. GS idx/2612 failed noninteractive reauthentication. Web search on Blackwell quantum statistical comparison located Francesco Buscemi, Comparison of quantum statistical models, abstract-level lead on sufficiency only. Priority OPEN. Proof below uses an explicit simulation.

@@ -1,0 +1,2 @@
+endpoint SNR 11/18 linear 225/29 nonlinear upper 4608925/598328
+upper ceil ppm 7703008

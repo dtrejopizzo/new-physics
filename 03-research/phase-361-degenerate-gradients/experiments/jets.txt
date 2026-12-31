@@ -1,0 +1,2 @@
+unit bump norm squared 1200/323323 admissible scale 1/4986420
+trace margin positive for 0 < r <= .18

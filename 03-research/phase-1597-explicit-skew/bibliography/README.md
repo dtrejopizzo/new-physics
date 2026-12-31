@@ -1,0 +1,2 @@
+# Priority screen
+2026-12-30. Read after design. Project and context searches for phase cutoff and skew cycle reached 1596. GS idx/2612 failed noninteractive reauthentication. A web query on phase retrieval stability surfaced [Balan and Zou on Lipschitz analysis and synthesis](https://www.sciencedirect.com/science/article/pii/S0024379516000586), abstract lead only. No independent full-text priority clearance.

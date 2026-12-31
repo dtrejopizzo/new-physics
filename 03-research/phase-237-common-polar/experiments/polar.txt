@@ -1,0 +1,1 @@
+iZ,iX: defect >= 3/16 and exact defect 2-sqrt(3) is larger

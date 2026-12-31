@@ -1,0 +1,3 @@
+angle slope lower 1920/4353013
+pilot variance ceiling 6522566 half cost ceiling 5231387698832128683948621441
+loss coefficients ppm 182401 112857

@@ -1,0 +1,2 @@
+# Coverage
+2026-12-29. Read before proof. Routes and project including 01-context searched for interleaved phase and phase drift. Phases 707 and 1187 treat randomized tracking in other experiments. GS idx/2612 failed noninteractive reauthentication. Nature search for optical phase tracking returned [Nature Photonics 2015](https://doi.org/10.1038/nphoton.2015.139) on optical feedback, snippet only. No full-text or priority clearance.

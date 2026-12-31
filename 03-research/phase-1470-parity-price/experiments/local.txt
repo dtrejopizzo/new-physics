@@ -1,0 +1,8 @@
+ceilings [699, 834, 1084, 1557, 2443]
+second moment 7327/3
+ceilings [25, 140, 621, 1007, 1198]
+second moment 44293/37
+information 1/576 max score 1/4
+risk scaled by million 5089
+information 211/245952 max score 1/9
+risk scaled by million 9794

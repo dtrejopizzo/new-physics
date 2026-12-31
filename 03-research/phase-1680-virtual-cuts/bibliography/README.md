@@ -1,0 +1,2 @@
+# Coverage
+Read after design. 2026-12-30. Project, context and routes checked for triple cuts and partial monitoring, finding 1677–79 and 1515 bibliography. GS gs://arxiv-kb-tex/idx/2612/ failed token refresh. APS search adaptive quantum metrology correlated noise classical simulation channel Fisher information returned [PRA 109 042406](https://doi.org/10.1103/PhysRevA.109.042406) p. 8 reference list on error correction. Lead only. No full priority clearance.

@@ -1,0 +1,2 @@
+# Coverage
+2026-12-29. Read before proof. Routes and project including 01-context searched for direct score and parity pointer. Phase 1304 considers simultaneous parity in a different clock protocol. GS idx/2612 failed noninteractive reauthentication. APS query on fermionic parity meters returned [PRX 8 021058](https://doi.org/10.1103/PhysRevX.8.021058), snippet only. Linear sketches, parity circuits, counter hardware and priority remain unaudited.

@@ -1,0 +1,4 @@
+period 12, slots 50000 band [512,1536]
+scaled risk transfer cost < 1/1000
+controlled < 3.94, independent > 3.97
+rotating envelope command < 15, slew < 3000

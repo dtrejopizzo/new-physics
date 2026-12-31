@@ -1,0 +1,3 @@
+# Bibliography
+
+2026-12-26. GS quant-ph metadata search for prolate spheroidal and time-bandwidth product, then follow [005](../../phase-005-detector-response/bibliography/MATH-REVIEW.md) to Viktor Eisler and Ingo Peschel, Free-fermion entanglement and spheroidal functions (2013, arXiv 1302.2239, prior review v2). GS idx/1302 shard 004, tex/1302/arXiv_src_1302_004.tex.tar.xz, TeX SHA256 517f10d3d26927cefff7022fdce625b8703bd711bfc86453a3064f4b89b54797, bucket revision unspecified. CITED lines 249–265 and 294–307 for sine kernel and prolate identification. Read [095](../../phase-095-resolved-sea/bibliography/) next for the determinant background. Feedback optimization and rate priority remain unaudited, including quantum erasure and optical mode sorting.

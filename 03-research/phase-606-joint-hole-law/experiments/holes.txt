@@ -1,0 +1,4 @@
+0 contrast 0 off 1/40 risk floor 1/2
+1/1000000 contrast 1/1000000 off 2500007/100000000 risk floor 9/20
+1/4 contrast 1/4 off 17/400 risk floor 0
+1/2 contrast 1/2 off 3/50 risk floor 0

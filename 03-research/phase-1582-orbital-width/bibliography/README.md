@@ -1,0 +1,2 @@
+# Priority screen
+2026-12-29. Read after design. Repository and context queries for blind orbital, orbital visibility and traceless orbit reached 028, 936 and 1581. Here an aligned detector allows explicit bounded errors. GS idx/2612 noninteractive reauthentication failed. Journal query on self-calibrating tomography, unknown detector rotations and Fisher design surfaced [QND detector tomography](https://doi.org/10.1103/PhysRevLett.129.010402), abstract lead only. No full-text coverage of robust design or independent novelty clearance.

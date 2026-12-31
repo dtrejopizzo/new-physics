@@ -1,0 +1,4 @@
+variance upper millionths 42979
+flip and efficiency floor ppm 100175 937599
+flip and efficiency floor ppm 100181 937613
+relative slope MSE upper millionths 77191

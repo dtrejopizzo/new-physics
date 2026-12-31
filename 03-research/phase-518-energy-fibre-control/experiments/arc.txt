@@ -1,0 +1,5 @@
+success lower millionths 540332
+passive upper millionths 125000
+difference lower millionths 415332
+robust success lower millionths 307899
+robust difference lower millionths 182899

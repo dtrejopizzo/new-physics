@@ -1,0 +1,3 @@
+1276/10000 < squared contrast ratio < 1277/10000
+risk upper with cell error 3/10000 13010321/186777600
+rejection probability < 1/131072

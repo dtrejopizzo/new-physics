@@ -1,0 +1,2 @@
+# Screen · 2026-12-30
+Read after design. Context and project searches for persistent latent variables, redraw and train length located 1624 and 1626. GS idx/2612 failed noninteractive reauthentication. Web search multi-reference alignment invariant moments orbit recovery surfaced [Statistical estimation under group actions](https://krzakala.github.io/cargese.io/AB.pdf), invariant features slide excerpt. No theorem imported. Full versions and priority pending.

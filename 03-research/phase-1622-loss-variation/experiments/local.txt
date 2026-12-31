@@ -1,0 +1,6 @@
+mixed difference and squared mismatch OK
+cap comparisons 39960
+binary jump paths 1008
+power step 1/50 risk floor 1/6255001
+power step 1/5 risk floor 1/676
+power step 1/2 risk floor 1/25

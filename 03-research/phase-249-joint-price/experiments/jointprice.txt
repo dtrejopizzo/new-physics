@@ -1,0 +1,2 @@
+96 unordered tables, maximum squared radius 13/18
+all 32 percent inequalities strict

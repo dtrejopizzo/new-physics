@@ -1,0 +1,2 @@
+# Coverage
+2026-12-30. Read after design. Local search including context for semiclassical Fourier, sine state and binary clock found 007, 566, 672 and 891. GS idx/2612 failed noninteractive reauthentication. Web search noisy multipass phase estimation binary weights dephasing sine probe surfaced [Estimating phase with a random generator](https://nottingham-repository.worktribe.com/OutputFile/864520), page 3 excerpt on Fisher optimization only. No dedicated priority clearance for the dyadic law. Sequential generation and Fourier readout are prior methods.

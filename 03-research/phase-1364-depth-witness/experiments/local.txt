@@ -1,0 +1,7 @@
+commutator lower ppm 313022 depth constant ppm 3061
+inverse loss 10 necessary 1 sufficient 2000 total 6600000
+inverse loss 100 necessary 1 sufficient 200000 total 642000000
+inverse loss 1000 necessary 4 sufficient 20000000 total 64020000000
+inverse loss 10000 necessary 31 sufficient 2000000000 total 6400200000000
+100000 retention ppm 572930
+100000 retention ppm 571590

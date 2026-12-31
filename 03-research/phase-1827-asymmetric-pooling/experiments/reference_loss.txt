@@ -1,0 +1,8 @@
+rank one residual, axis 0 boxes 13
+rank one residual, axis 1 boxes 36
+cap two 0 10 5 tenths, certified boxes 69
+cap two 10 13 5 tenths, certified boxes 10
+cap two 13 17 8 tenths, certified boxes 16
+cap two 17 20 10 tenths, certified boxes 8
+retained 4 strict radius 3/2000 spread threshold 1000/1863
+retained 5 strict radius 1/250 spread threshold 3137/7452

@@ -1,0 +1,8 @@
+norm squared 499/192 peak squared 3072/499 slope squared 12582912/499
+kernel lower ppm 1740249
+cross lower ppm 273524
+contrast lower ppm 299262
+effective lower ppm 218162
+Fisher lower ppm 47594
+squared chord risk upper ppm 5977
+separate risk lower ppm 1682000

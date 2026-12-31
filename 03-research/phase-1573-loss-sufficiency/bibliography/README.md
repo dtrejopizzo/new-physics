@@ -1,0 +1,2 @@
+# Coverage
+2026-12-29. Read before proof. Searched routes, project and 01-context for unknown efficiency and lossy inspection. Phase 411 considers calibration in a different channel. GS idx/2612 failed noninteractive reauthentication. APS search for detector efficiency nuisance Fisher information returned [PRA 95 063829](https://doi.org/10.1103/PhysRevA.95.063829), snippet on array estimation only. Sufficiency, detector thinning and adaptive testing priority remain open.

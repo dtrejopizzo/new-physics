@@ -1,0 +1,3 @@
+arm amplitude >= 3/10, normalized mean error <= 19/500
+uniform squared chord risk < 0.00957
+exact rational upper bound 13450562500009/1406250000000000

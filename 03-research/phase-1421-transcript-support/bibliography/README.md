@@ -1,0 +1,2 @@
+# Coverage
+2026-12-29. Project and context search for inverse thinning and causal masks. Prior routes 1418–20. GS idx/2612 reauthentication failed. Web abstract lead [On Limited-Delay Lossy Coding and Filtering of Individual Sequences](https://web.stanford.edu/~tsachy/pdf_files/On%20limited-delay%20lossy%20coding%20and%20filtering%20of%20individual%20se.pdf), related coding setting. No external result assumed. Full text and priority audit OPEN.

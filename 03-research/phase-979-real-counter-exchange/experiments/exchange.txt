@@ -1,0 +1,3 @@
+single information >= 513802240/314721 error <= 14025/566272
+auxiliary information >= 102760448/136125 error <= 20625/566272
+single-row inverse caps OK

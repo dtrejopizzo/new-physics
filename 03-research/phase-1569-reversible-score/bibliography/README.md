@@ -1,0 +1,2 @@
+# Coverage
+2026-12-29. Read before proof. Searched routes, project and 01-context for nonlinear validity, branching program, ternary pointer and reversible automata. Phase 1568 covers linear parities. GS idx/2612 failed noninteractive reauthentication. Web search for reversible read-once branching programs and exact quantum finite automata returned [Gruska, Quantum Computing](https://qaita.org/qbook1.pdf), snippet only. No priority clearance. Check exact ordered quantum branching programs, reversible automata, query rank bounds and charge readout hardware.

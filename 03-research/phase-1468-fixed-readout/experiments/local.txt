@@ -1,0 +1,3 @@
+centered index 1 variance and derivative certified
+centered index 2 variance and derivative certified
+uniform gain exceeds 1/250000

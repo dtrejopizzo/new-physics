@@ -1,0 +1,4 @@
+pointer dimension 288230376151711744
+delay ceiling 863901993253
+intrinsic clean loss upper ppb 8
+maximum accepted mode count 4204800

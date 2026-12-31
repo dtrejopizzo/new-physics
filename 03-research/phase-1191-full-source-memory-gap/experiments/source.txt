@@ -1,0 +1,10 @@
+D 4 drive 51
+N/4 scaled upper ceil ppm 2281118 lower floor ppm 2547752
+D 8 drive 84
+N/4 scaled upper ceil ppm 2290069 lower floor ppm 4769952
+full input memory 2 lower floor ppm 2705293
+D 16 drive 154
+N/4 scaled upper ceil ppm 2308943 lower floor ppm 7713328
+full input memory 4 lower floor ppm 2705293
+D 32 drive 346
+N/4 scaled upper ceil ppm 9651721 lower floor ppm 11914488

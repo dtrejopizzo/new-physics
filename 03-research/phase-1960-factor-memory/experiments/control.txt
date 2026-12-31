@@ -1,0 +1,1 @@
+5460 Walsh and bin pairs, 8192 coherent dimension cases passed

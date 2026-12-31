@@ -1,0 +1,2 @@
+# Screen · 2026-12-30
+Read after design. Project and context search for Gill–Massar and state dependent scores found 019, 020 and 083. Nearby 1640 uses the null. GS idx/2612 failed reauthentication. Web search Gill Massar Fisher single qubit separable estimation surfaced Gill and Massar, State estimation for large ensembles (preprint quant-ph/9902063, abstract excerpt only). No theorem imported. Prior work on metric tradeoffs must be checked in full before priority assessment. OPEN.

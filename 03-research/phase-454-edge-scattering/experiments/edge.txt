@@ -1,0 +1,2 @@
+action, interior, exterior, pi^4 times coefficient 16/15 1088/315 128/35 2/9
+80 crossing widths passed

@@ -1,0 +1,3 @@
+201 phase bounds; maximum, floor, risk upper 9801/12544 17161/42693156 566002287352/144596263741875
+ceiling millionths 3915
+variance-refined upper 43107147504464432/11296583104833984375 ceiling millionths 3816

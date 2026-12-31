@@ -1,0 +1,3 @@
+Fisher ceilings millionths 6225 6579
+MSE lower and upper millionths 1471 1370
+Unknown symmetric flip MSE upper millionths 1375

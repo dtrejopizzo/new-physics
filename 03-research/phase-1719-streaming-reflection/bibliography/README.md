@@ -1,0 +1,2 @@
+# Coverage
+2026-12-30. Searched local phases, routes and context for streaming pointer, common pointer and reflected score. Closest starting point [1718](../../phase-1718-collective-balance/bibliography/) includes conjugate pairing. GS idx/2612 token renewal failed. Web search excluding arxiv.org for collective measurement Fisher information conjugate antiparallel quantum estimation Gaussian pointer weak commutativity finite copies returned waveform estimation among unrelated matches. No full text priority audit. OPEN.

@@ -1,0 +1,2 @@
+# Coverage
+2026-12-29. Read before the proof. Routes and project including 01-context searched for simultaneous reference, relational phase and harmonic mean. Phase 1277 considers a different reference ladder, 1563 gives the separate-pilot obstruction. GS idx/2612 failed noninteractive reauthentication. APS search on reference frames and superselection surfaced [PRL 91 097903](https://doi.org/10.1103/PhysRevLett.91.097903) on entanglement constraints, snippet only. Check asymmetry modes, superselection Fisher information and multi-copy interference before any priority claim.

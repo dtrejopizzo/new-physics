@@ -1,0 +1,2 @@
+BT=200 angular; action < 36; peak < 2700; slew < 1e10
+packet TV < .000091; remaining post-herald allowance .000059

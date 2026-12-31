@@ -1,0 +1,4 @@
+upper ceil / lower floor in 1e-9 67996 71124
+minimum improvement basis points 1066
+blocks 165 peak position 2012 pulses 444622200
+unprotected floor / separate achievable ceil in 1e-9 2696436 90010

@@ -1,0 +1,2 @@
+residual squared coefficients 23762/15481 nominal minimum 8281/781250
+commutator per block 384/3125 root per sqrt block 2518/3125 J cap 1585081/3125000

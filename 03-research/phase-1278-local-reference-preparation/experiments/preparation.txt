@@ -1,0 +1,5 @@
+1890 two-pulse identities
+A upper in millionths: 516
+B lower in millionths: 5803
+Ratio lower in hundredths: 1126
+Conditional projector and density conjugation identities passed

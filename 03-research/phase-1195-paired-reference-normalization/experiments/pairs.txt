@@ -1,0 +1,2 @@
+assignments 720 pair mean 311/375 cross mean 622/1875 -311/625
+fixed arc normalized lower 225/64

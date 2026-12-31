@@ -1,0 +1,2 @@
+# Priority screen · 2026-12-30
+Read after design. The phrase search in design found no direct project or context match. GS idx/2612 failed noninteractive reauthentication. External search quantum reference frames superselection rules U(1) twirling review APS returned [Quantum resource theories](https://link.aps.org/accepted/10.1103/RevModPhys.91.025001#page=23), accepted manuscript p. 23 on twirling. Search excerpt only. No theorem imported. Full text, unequal-loss identifiability, calibration literature and citation chains remain unaudited. Priority OPEN.

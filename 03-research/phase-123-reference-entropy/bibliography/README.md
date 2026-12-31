@@ -1,0 +1,3 @@
+# Bibliography
+
+2026-12-27. GS quant-ph metadata searches on thermodynamic cost of measurement and free energy identified 1211.1037, 1603.06509 and 1805.01477 as leads only. Reopened [071](../../phase-071-recovery-risk/bibliography/) source Thomas Faulkner and Stefan Hollands, Approximate recoverability and relative entropy II, 2010.05513 v1 (2020), GS tex/2010 shard 032 main.tex SHA256 bd075238dd6d3c8d035e31b92d9e7dfaa7040ec0830cd8f75dbf96b1a22b03cf. CITED lines 268–275 equation dpi, lines 517–523 Theorem 2. No priority claim on divergence inequalities, thermodynamic resource theories or channel games.

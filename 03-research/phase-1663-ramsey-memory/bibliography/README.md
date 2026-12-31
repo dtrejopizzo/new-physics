@@ -1,0 +1,2 @@
+# Screen
+Read before proof. Project and context search Ramsey pointer, binary pointer, qubit pointer and qutrit pointer found 566, 660, 661. Route search had no exact Ramsey pointer hit. GS idx/2612 failed reauthentication. Web search sequential qubit memory weak measurements Fisher Ramsey returned Fisher information rates in sequentially measured quantum systems, DOI 10.1088/1367-2630/ad345c abstract. Full priority comparison OPEN.

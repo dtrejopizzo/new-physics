@@ -1,0 +1,1 @@
+fixed packet loss < 1/70000, tails < 1/400, shifted transfer < .045

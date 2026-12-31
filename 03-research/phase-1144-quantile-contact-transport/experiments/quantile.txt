@@ -1,0 +1,4 @@
+9 22 53 strong pairs and removed directions
+15 53 115 strong pairs and removed directions
+31 166 343 strong pairs and removed directions
+63 493 999 strong pairs and removed directions

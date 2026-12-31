@@ -1,0 +1,1 @@
+1024 exact directed cut and transport checks

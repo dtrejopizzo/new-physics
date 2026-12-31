@@ -1,0 +1,5 @@
+2 power 8 sections 112 latency/T 28 jitter/T 1/8000 beta upper thousandths 172 risk upper millionths 7249
+3 power 9 sections 198 latency/T 33 jitter/T 1/27000 beta upper thousandths 152 risk upper millionths 16186
+4 power 10 sections 300 latency/T 75/2 jitter/T 1/64000 beta upper thousandths 112 risk upper millionths 26719
+8 power 11 sections 682 latency/T 341/8 jitter/T 1/512000 beta upper thousandths 150 risk upper millionths 119747
+16 power 12 sections 1512 latency/T 189/4 jitter/T 1/4096000 beta upper thousandths 227 risk upper millionths 587659

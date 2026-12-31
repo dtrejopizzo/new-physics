@@ -1,0 +1,3 @@
+quartets 83329583375000 frame diagonals [128, 512, 128, 512, 512, 256, 256, 512, 512]
+2/25 joint lower floor 68 passive upper ceil 54 ratio floor per mille 1275
+11/100 joint lower floor 872 passive upper ceil 682 ratio floor per mille 1279

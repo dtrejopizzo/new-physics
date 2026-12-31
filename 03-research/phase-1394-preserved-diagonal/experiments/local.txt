@@ -1,0 +1,2 @@
+trine and two-basis identities, 1000 exact slack ratios
+both decoded basis isometries have identical auxiliary amplitudes

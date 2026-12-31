@@ -1,0 +1,2 @@
+# Coverage
+After design. 2026-12-29. Project, routes and context search for flip witness, hypercube edge and score-basis flip. UC1381, PC1382 and CR1383 are local baselines. GS idx/2612 reauthentication failed. APS search for quantum finite-difference bounds surfaced M. Tsang, [Ziv-Zakai Error Bounds for Quantum Parameter Estimation](https://doi.org/10.1103/PhysRevLett.108.230401), PRL 108 (2012), abstract only, adjacent estimation bounds. No reliance on external theorems. Priority OPEN pending full texts including quantum Weiss-Weinstein and indirect spin estimation.

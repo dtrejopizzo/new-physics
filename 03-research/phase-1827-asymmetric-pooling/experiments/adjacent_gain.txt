@@ -1,0 +1,3 @@
+relative supremum in (0.01376, 0.01379)
+log width 96: relative gain > 0.01, initiation > 0.17, peak rate T > 10^32
+log width 64: relative gain > 0.006

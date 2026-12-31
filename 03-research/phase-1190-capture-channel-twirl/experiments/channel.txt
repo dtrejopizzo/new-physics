@@ -1,0 +1,3 @@
+success and contrast floors ppm 241367 999734
+upper ceil ppm 2273147 lower floor ppm 2280070
+common channel effective transmission ceiling ppm 243412

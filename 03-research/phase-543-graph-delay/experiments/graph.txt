@@ -1,0 +1,4 @@
+tail upper 1e-28 units 133
+per rail error upper 1e-18 units 1
+bank half, common, sorter degree bounds 1687313067 3374647979 21368348282
+signal longest stages 28117600550

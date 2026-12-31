@@ -1,0 +1,2 @@
+DJ DK FK tilt audit OK
+128 cells, angular coefficients negative, affine intercept < 6943/10000

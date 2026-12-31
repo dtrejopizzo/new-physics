@@ -1,0 +1,2 @@
+# Bibliography
+2026-12-30. Project, routes and context searched for Massar–Spindel, unitary uncertainty, Weyl uncertainty and circular variance. GS physics quant-ph annual 2021–26 headings on unitary uncertainty and energy of quantum gates. Title leads 2201.08886, 2202.01839 and 2401.07409. No theorem imported from these titles. Priority OPEN for oscillator characteristic functions, modular variables and energy-constrained control.

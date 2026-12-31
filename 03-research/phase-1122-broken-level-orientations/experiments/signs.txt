@@ -1,0 +1,5 @@
+16 distinct levels, cutoff and strong exchange passed
+32 distinct levels, cutoff and strong exchange passed
+64 distinct levels, cutoff and strong exchange passed
+128 distinct levels, cutoff and strong exchange passed
+64 sign-averaged entries passed

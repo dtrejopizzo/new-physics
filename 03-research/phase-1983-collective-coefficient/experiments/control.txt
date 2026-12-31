@@ -1,0 +1,1 @@
+24 block tangent cases, 12 rational minimizers and five-site power check passed

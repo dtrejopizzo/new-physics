@@ -1,0 +1,5 @@
+2400 scaled cost ceiling 587 risk upper trillionths 21117935
+12000 scaled cost ceiling 588 risk upper trillionths 17600004
+16000 scaled cost ceiling 588 risk upper trillionths 17596132
+20000 scaled cost ceiling 588 risk upper trillionths 17595074
+12100 scaled cost ceiling 588 risk upper trillionths 17599819

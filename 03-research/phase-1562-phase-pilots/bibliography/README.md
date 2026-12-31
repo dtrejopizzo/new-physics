@@ -1,0 +1,2 @@
+# Coverage
+2026-12-29. Read before the proof. Searched routes, project and 01-context for phase pilots and phase calibration. Phase 1187 prices interleaved paths for another experiment. Local phase-calibration index inspected. GS idx/2612 failed noninteractive reauthentication. APS query on phase reference and superselection returned [PRA 73 052323](https://doi.org/10.1103/PhysRevA.73.052323), unrelated snippet on reduced densities. No full-text or priority clearance.

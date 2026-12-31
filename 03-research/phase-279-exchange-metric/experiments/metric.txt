@@ -1,0 +1,3 @@
+lower weighted trace in millionths 1004352
+lower weighted trace in millionths 1031534
+exact edge metric: all active, trace > 1.03

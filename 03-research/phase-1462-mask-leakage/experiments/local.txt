@@ -1,0 +1,6 @@
+null exponent floor 8
+tail ceiling ppb 170473
+miss exponent floor 9
+tail ceiling ppb 64164
+spoof miss exponent floor 40
+tail ceiling ppb 1

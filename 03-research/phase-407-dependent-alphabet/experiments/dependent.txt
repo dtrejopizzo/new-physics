@@ -1,0 +1,4 @@
+local triples 5149 largest covariance 1/64
+dimension 2 alphabet 16 cross covariance 7/384 lower 9/102400 upper 3/128
+dimension 3 alphabet 64 cross covariance 7/576 lower 9/102400 upper 3/128
+dimension 8 alphabet 65536 cross covariance 7/1536 lower 9/102400 upper 3/128

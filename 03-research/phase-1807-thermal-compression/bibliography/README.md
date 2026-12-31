@@ -1,0 +1,2 @@
+# Bibliography
+2026-12-30. GS listados/physics/quant-ph/quant-ph-202[2-6].md title sample on thermal fermions, Gaussian state distance and collision models returned 2204.02358, 2207.13628, 2208.04353 and 2210.11976. Index leads only. No priority clearance. Local context, research and routes screened for thermal compression, Christoffel kernels and thermal defects. Depend on phases 1802, 1804 and 1806.

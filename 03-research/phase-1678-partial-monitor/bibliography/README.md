@@ -1,0 +1,2 @@
+# Coverage
+Read after design. 2026-12-30. Route scan and project/context search for partial monitoring and bath dephasing found 1515 bibliography and 1677. GS gs://arxiv-kb-tex/idx/2612/ failed token refresh. APS search dynamical decoupling spin bath optimal control entanglement fidelity Markovian dephasing no go returned [PRB 98 064306](https://doi.org/10.1103/PhysRevB.98.064306), accepted manuscript p. 2 snippet on controlled spin baths. Background lead only. No full-text or independent priority clearance. Priority OPEN.

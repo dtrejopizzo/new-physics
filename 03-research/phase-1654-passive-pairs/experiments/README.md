@@ -1,0 +1,2 @@
+# Pair envelope
+Read [local.txt](local.txt) after the check description. First row gives grid bounds for ranks one and two and maximizing rank-two indices. Next rows are continuous upper bounds in millionths, then ideal and physical meter floors in millionths. An initial rank-one run failed normalization because the collision check assumed four electrons. It now uses the actual word length. The exploratory scalar solver was replaced by exact simultaneous elimination.

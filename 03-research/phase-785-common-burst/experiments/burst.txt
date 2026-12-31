@@ -1,0 +1,4 @@
+2500 guard, scale and floor checks OK
+eta 1/16 common / independent scale ratio 130321/4096
+eta 1/256 common / independent scale ratio 4499860561/65536
+eta 1/4096 common / independent scale ratio 282300516843601/1048576

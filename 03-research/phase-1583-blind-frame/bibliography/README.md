@@ -1,0 +1,2 @@
+# Priority screen
+2026-12-29. Read after design. Project and context search for blind orbital, unknown detector plane and orbital alignment reached 028, 936, 763, 1581 and 1582. GS idx/2612 failed noninteractive reauthentication. Web search for Grassmannian cubature and tight fusion frames found [Bachoc and Ehler, Tight p-fusion frames](https://www.math.u-bordeaux.fr/~cbachocb/articles/Tight-pFF-ACHA.pdf), snippet only. Tight-frame methodology has antecedents. No priority clearance for simultaneous oriented frames or the disk estimator.

@@ -1,0 +1,3 @@
+contrast lower in trillionths 1 243185
+contrast lower in trillionths 11/100 26750
+uniform ratio lower millionths 1519

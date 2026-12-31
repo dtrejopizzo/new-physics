@@ -1,0 +1,3 @@
+# Bibliography
+
+2026-12-27. GS quant-ph index query differential interferometry and differential phase estimation surfaced 1409.1703 and 1607.05160. M. Landini, M. Fattori, L. Pezzè and A. Smerzi, Phase-noise protection in quantum-enhanced differential interferometry (2014 preprint 1409.1703, GS revision unspecified). GS idx/1409 shard 003 and tex/1409/arXiv_src_1409_003.tex.tar.xz. Full extracted TeX SHA256 df6d681e16fb74b1fd3f9a4400ab976562f5c911761d5f6518d63717e0fbba1a. CITED lines 670 and 719 on Fourier coefficients controlling the NOON Fisher calculation. The general spectral idea has precedent. Priority OPEN.

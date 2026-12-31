@@ -1,0 +1,7 @@
+inverse 10 zero overlap endpoint 12/3993037
+unrestricted sufficient endpoint 1/159721001
+tail exponent per site at 1/1000000 256445825933476/163331329873506795
+inverse 4 zero overlap endpoint 1/49060
+unrestricted sufficient endpoint 1/23548321
+tail exponent per site at 1/100000 2562848000/3622516674471
+connected, opposite vertices at distance two, alternating phases sum to zero

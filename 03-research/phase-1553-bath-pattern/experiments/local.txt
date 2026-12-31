@@ -1,0 +1,2 @@
+nominal pattern masses 3281/5000 73/5000 73/5000 73/5000 73/5000 3281/5000
+outward millionths mass, risk upper, lower, ratio 15167 52528 83734 1594108

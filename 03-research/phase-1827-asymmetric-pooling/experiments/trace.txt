@@ -1,0 +1,4 @@
+Bernstein coefficients 147 positive 134
+zero corners [(0, 0, 0), (0, 0, 2), (6, 6, 2)]
+local diagonal and swap Gram including vacuum OK
+imbalance costs fit trace slack

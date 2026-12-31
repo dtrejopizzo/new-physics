@@ -1,0 +1,2 @@
+# Bibliography
+2026-12-30. GS listados/physics/quant-ph/quant-ph-202[2-6].md title screen for chain transfer, spectral engineering, autonomous reset and orthogonal clocks returned 2305.16710 and 2410.14053. Leads only. Full texts and priority not audited. Local context, research and routes screened for spectral combs, contact memory and Jacobi clocks. Compare 839 finite-band loading and 1801 switched supply.

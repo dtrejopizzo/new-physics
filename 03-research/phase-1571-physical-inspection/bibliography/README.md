@@ -1,0 +1,2 @@
+# Coverage
+2026-12-29. Read before proof. Searched routes, project and 01-context for partial inspection, distribution-aware inspection, biased shadows and data-dependent sampling. Phase 1570 supplies the completion argument. GS idx/2612 failed noninteractive reauthentication. APS search for locally biased classical shadows returned [PRB 109 094209](https://doi.org/10.1103/PhysRevB.109.094209), snippet on measurement channels only. Experimental design, importance sampling and priority remain unaudited.

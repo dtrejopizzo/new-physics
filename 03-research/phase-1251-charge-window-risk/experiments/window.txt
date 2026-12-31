@@ -1,0 +1,2 @@
+Two-weight upper in units 1e-14 1759995739
+Hypergeometric window identities checked for n=0..8, m=1..6, D=1..8

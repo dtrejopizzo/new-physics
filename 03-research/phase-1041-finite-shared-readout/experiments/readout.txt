@@ -1,0 +1,4 @@
+transmission 4/5 capture 4/5 detector 4/5 risk <= 487/50000
+transmission 4/5 capture 4/5 detector 1 risk <= 91/12500
+transmission 1 capture 4/5 detector 4/5 risk <= 103/12500
+transmission 1 capture 4/5 detector 1 risk <= 19/3125

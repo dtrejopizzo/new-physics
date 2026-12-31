@@ -1,0 +1,5 @@
+band half-width 256, carrier 512, time unit capture duration
+out-of-band mass <= 14641/120846286848
+five-port thermal fault < 25/10000000
+envelope command < 6, slew < 82, response time 1/100
+scaled risk < 3.94 < 10125/2546

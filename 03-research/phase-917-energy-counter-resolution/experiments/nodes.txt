@@ -1,0 +1,16 @@
+1 4 moments exact, mean < 6
+2 16 moments exact, mean < 6
+3 64 moments exact, mean < 6
+4 256 moments exact, mean < 6
+5 1024 moments exact, mean < 6
+6 4096 moments exact, mean < 6
+7 16384 moments exact, mean < 6
+8 65536 moments exact, mean < 6
+9 262144 moments exact, mean < 6
+10 1048576 moments exact, mean < 6
+11 4194304 moments exact, mean < 6
+12 16777216 moments exact, mean < 6
+13 67108864 moments exact, mean < 6
+14 268435456 moments exact, mean < 6
+15 1073741824 moments exact, mean < 6
+16 4294967296 moments exact, mean < 6

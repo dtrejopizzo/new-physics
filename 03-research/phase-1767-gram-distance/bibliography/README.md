@@ -1,0 +1,2 @@
+# Bibliography
+2026-12-30. Project, context and routes searched for Gram separability, moment cones, geometric entanglement and Bures distance. [1766 E](../../phase-1766-modular-stability/) supplies the Tiles obstruction. GS idx/2612 failed token refresh. Web excluding arxiv.org searched geometric entanglement, convex roof fidelity, and Hayashi–Ouyang conic estimation. [Streltsov et al.](https://doi.org/10.1088/1367-2630/12/12/123004), abstract only, establishes related fidelity and convex roof precedents. No priority claim for that connection. Full equivalence audit OPEN.

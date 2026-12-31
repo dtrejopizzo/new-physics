@@ -1,0 +1,4 @@
+minor terms 10151
+ancillary electrons per pair 86400001
+0 10097065 10494752
+1/7 10097065 10263929

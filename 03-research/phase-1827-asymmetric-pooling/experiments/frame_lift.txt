@@ -1,0 +1,10 @@
+0 0 1 328909571/4800000000
+0 1 10 82227826691/1200000000000
+0 10 100 978071741/12000000000
+1 0 1 834654341/40000000000
+1 1 10 81996491/4000000000
+1 10 100 13343141/400000000
+inverse 10 split False strict upper endpoint 1/239581501
+inverse 10 split True strict upper endpoint 12/3993037
+inverse 4 split False strict upper endpoint 1/35322481
+inverse 4 split True strict upper endpoint 1/49060

@@ -1,0 +1,5 @@
+96 labels, 12 balanced rows, phase miss below .048 at .58 rad
+G miss upper ppm 862
+L miss upper ppm 5911
+joint power lower ppm 989037
+combined lower ppm 941037

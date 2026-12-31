@@ -1,0 +1,3 @@
+paired MSE strictly below 358613/5390043750
+passive MSE strictly above 583/8232260
+drift minimax lower 1/9801

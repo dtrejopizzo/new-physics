@@ -1,0 +1,1 @@
+vacuum gap 1/192 finite aperture separation above 0.0052

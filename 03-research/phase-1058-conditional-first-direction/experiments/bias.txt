@@ -1,0 +1,2 @@
+base slope penalty 29/25 8/75 401/1250
+upper fraction 30177462677/72500000000

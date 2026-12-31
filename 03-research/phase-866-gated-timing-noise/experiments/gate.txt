@@ -1,0 +1,5 @@
+293 scaled minimax in millionths 3958229 3958231
+294 scaled minimax in millionths 3932206 3932207
+tail in units of 1e-15 8
+loss x 1e8 7 scaled millionths 3939205 3939206
+loss x 1e8 8 scaled millionths 3940205 3940206

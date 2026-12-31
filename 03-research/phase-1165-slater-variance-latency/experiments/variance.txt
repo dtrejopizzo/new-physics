@@ -1,0 +1,1 @@
+variance factors, short-delay margin above 8e-6, long-delay reversal OK

@@ -1,0 +1,1 @@
+10201 charge controls; sine loader: disturbance < 0.095, transfer > 0.477

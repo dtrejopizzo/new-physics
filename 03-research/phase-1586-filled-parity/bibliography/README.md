@@ -1,0 +1,2 @@
+# Priority screen
+2026-12-29. Read after design. Project and context searches for physical coincidence offset, occupied sorter, thermal sorter, Volterra capture and initial dot occupation reached 1309 bibliography. GS idx/2612 failed noninteractive reauthentication. Journal query for fermionic parity and electron counting statistics surfaced [Counting Statistics and Detector Properties of Quantum Point Contacts](https://doi.org/10.1103/PhysRevLett.95.126803), abstract lead only. No full-text coverage or priority clearance for the feedback comparison.

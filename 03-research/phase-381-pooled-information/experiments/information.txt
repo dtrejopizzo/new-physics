@@ -1,0 +1,3 @@
+signal factor in (401.12808,401.12809), full supremum 98000/199
+finite assisted risk below 0.001017 and ratio below 0.82
+arbitrary bias signal-only minimax above 0.001044, assisted ratio below 0.975

@@ -1,0 +1,2 @@
+lower millionths: gap, stability 11316 376
+slew upper millionths 999256

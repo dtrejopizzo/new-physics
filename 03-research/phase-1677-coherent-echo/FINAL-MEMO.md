@@ -1,0 +1,20 @@
+# CLOSED · What a monitored bath fails to predict
+## Record check
+[Screen](bibliography/). Reopen [1676 C](../phase-1676-markov-memory/FINAL-MEMO.md) by changing the mechanism, keeping its monitored record. The continuum extension and free control were added during analysis. Priority OPEN.
+
+## CE1677A · PROVED · Exact return of the accessible algebra
+Use the continuous calibrated square and one-qubit architecture of 1676. On an arbitrary bath Hilbert space take unitaries A,B. The gap W is diagonal in the memory basis with entries A,B. After two gaps exchange memory labels by X, after two more restore them by X. Intervening slots use zero signal coupling. The total is
+    (X W² X) W² = diag(B²A²,A²B²).
+Thus the complete memory algebra is fixed pointwise in Heisenberg picture iff the squares commute (test the off-diagonal matrix unit). This exact condition for this sequence permits arbitrary initial correlations. It does not require bath reset. The bath itself can evolve.
+
+Take an involution Z=Z* and A unitary with ZAZ=A*. Set B=ZA. Then B²=I. For example on L²([0,1],du) ⊗ C² use Z=diag(1,−1) and A a real plane rotation through u radians fiberwise. A has no eigenvectors since each eigenphase level set has zero measure. The identity holds on the whole direct integral for every normal bath input. This is a continuous spectral bath, without a claim of local chiral-device implementation.
+
+## CE1677B · PROVED · Calibrated reading order
+Use slots 1,5,9,... for the original controlled interactions, with rotations at their boundaries and the echo between. Ignore idle departing records. By A the reduced experiment including every adaptive reading coincides with the noiseless one on ceil(n/4) inputs. Use independent proportional gain pilots as before. The [1674 B](../phase-1674-coherence-law/FINAL-MEMO.md) noiseless construction gives uniform O(1/n) summed squared error with O(log n) binary readings. Conversely on the silent line y=0, gain one, each departing outcome has scalar memory effect by [1664](../phase-1664-joint-ramsey/FINAL-MEMO.md), hence remains silent after tensoring with the bath identity. No bath data are available. Replacing each binary reading by a fair coin dominates the actual transcript with factor 2^M. The [1672 A](../phase-1672-calibrated-register/FINAL-MEMO.md) floor R²/(3·4^M) implies Ω(log n). This charges skipped slots and assumes ideal instantaneous pulses. It determines order only.
+
+## CE1677C · NO-GO · Identical monitored histories
+Specialize A to a fixed real rotation θ in (0,π/4], bath initially maximally mixed on C². A gap rotates the bath then applies memory Z conditional on bath bit one. If the bath bit is projectively recorded after every gap, the first bit is fair and subsequent flips are independent with probability p=sin²θ. Indeed projection leaves a basis state and either memory branch gives the same transition probabilities. Even the conditional memory action is precisely the recorded phase flip. Discarding that monitored record produces the classical model of 1676. With no monitoring, the isolated first gap still completely dephases, yet B gives logarithmic reading order against linear for the discarded-record experiment at fixed p. Monitoring and forgetting physically changes the process.
+
+Independent diagnostic chosen after the derivation. Start memory along +X with no signal. Four free gaps give X mean tr(A⁴)/2=cos(4θ), while the echo gives one. Any exogenous binary Z sequence independent of pulse choice gives identical means for these two settings since commuting X past Z introduces only a global sign. Thus the contrast 8p(1−p) excludes that entire null, even with temporal correlations. At p=1/2 it is two. Continuous classical phases, control-dependent disturbances and invasive classical models are outside this test. This is not a fermionic non-Gaussianity or contextuality certificate.
+
+[Checks](experiments/local.txt) use rational half-angle tangents. Next test how unobserved partial monitoring competes with coherent return, including a converse over adaptive control. All gates OPEN.

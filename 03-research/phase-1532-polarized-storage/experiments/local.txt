@@ -1,0 +1,1 @@
+33 ordered spectra; q=1/10 m=13 lower half 62053429/625000000000 N=100000 pair distance < .045

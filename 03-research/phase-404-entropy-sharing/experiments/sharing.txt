@@ -1,0 +1,4 @@
+tilted tag penalty bracket millionths 535255 550589
+K 1 sqrt-delta coefficient 3
+K 2 sqrt-delta coefficient 5
+K 4 sqrt-delta coefficient 9

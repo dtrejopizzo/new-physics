@@ -1,0 +1,3 @@
+matched comparison fails 320/921 100/303
+excess coefficient 2189/2015 compensating deficit 3628964/2260643
+minimum sacrifice per unit gain 36745540/24867073

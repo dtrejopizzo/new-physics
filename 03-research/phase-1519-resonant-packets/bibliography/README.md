@@ -1,0 +1,2 @@
+# Screening
+2026-12-29. Start with 1518 and 541. Local transmission resonance and resonant barrier searches including context surfaced 029 bibliography. GS idx/2612 failed noninteractive reauthentication, no TeX reviewed. Rectangular barrier resonance search returned [lecture notes on resonance and the S matrix](https://advancedmath.org/Physics/Quantum/QM1/MIT-QM14.pdf), secondary screening lead only. No novelty claimed for barrier transmission. Wave-packet estimates, conditional gates and patent searches require independent review.

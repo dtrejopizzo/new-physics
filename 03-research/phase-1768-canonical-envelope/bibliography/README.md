@@ -1,0 +1,4 @@
+# Bibliography
+2026-12-30. Searched project, routes and context for thermal oscillator, heterodyne, Husimi, pure joint error and Branciard. GS idx/2612 token refresh failed. Web excluding arxiv.org for optimal quadrature joint errors, Hall, Branciard and thermal heterodyne. [Branciard 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC3637717/) establishes prior tight pure-state error tradeoffs. [Gaussian probe estimation](https://doi.org/10.1103/PhysRevA.97.012106) concerns a parameter task. Excerpts only. No priority claim for the pure tradeoff or Gaussian estimation. Full equivalence audit OPEN.
+
+Follow-up: M. J. W. Hall, [Prior information: How to circumvent the standard joint-measurement uncertainty relation](https://doi.org/10.1103/PhysRevA.69.052113), Phys. Rev. A 69 (2004), abstract. Directly relevant to the prior-dependent estimator, full comparison pending.

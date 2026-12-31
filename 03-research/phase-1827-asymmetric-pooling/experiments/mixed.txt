@@ -1,0 +1,5 @@
+two-site real swap projected costs verified
+(False, False) 15/16
+(True, False) 75/16
+(False, True) 153/160
+(True, True) 39/8

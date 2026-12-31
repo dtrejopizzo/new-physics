@@ -1,0 +1,2 @@
+trace per incident > 13468 /10000
+shots 99968

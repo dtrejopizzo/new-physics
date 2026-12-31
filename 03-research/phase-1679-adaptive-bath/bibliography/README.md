@@ -1,0 +1,2 @@
+# Coverage
+Read after design. 2026-12-30. Project, context and routes screened for partial monitoring and bath dephasing. Nearby 1515 bibliography and 1677–78. GS gs://arxiv-kb-tex/idx/2612/ token refresh failed. APS search adaptive quantum metrology correlated noise Fisher information memory channels returned [RMP 90 035006](https://doi.org/10.1103/RevModPhys.90.035006) p. 11 snippet on correlated channels. No full-text or priority clearance. Priority OPEN.

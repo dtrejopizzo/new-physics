@@ -1,0 +1,2 @@
+# Bibliography
+2026-12-30. Project, context and routes searched for noisy parity, thermal labels, orbital flags and parity excess. GS idx/2612 failed token refresh. Web excluding arxiv.org for noisy one-bit oscillator parity and simultaneous position momentum measurement found no direct match in reviewed snippets. No full-text coverage. See [1770](../../phase-1770-orbital-parity/bibliography/). Priority OPEN.

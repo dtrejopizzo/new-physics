@@ -1,0 +1,2 @@
+population norm lower 1694173/2048000 error 3/80 gap over inflated null 269719/6144000
+80000 trials, failure < 1/50000, angle < 0.08 radians

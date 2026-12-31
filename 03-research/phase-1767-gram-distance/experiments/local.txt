@@ -1,0 +1,2 @@
+minimum normalized determinant squared 1/6
+support error floor 4/7604199

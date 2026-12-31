@@ -1,0 +1,2 @@
+# Coverage
+2026-12-29. Routes, context and project search for fixed normalization and response calibration, including phases 987 and 1407. GS idx/2612 reauthentication failed. No TeX. Web survey lead on maximal correlations, R. C. Bradley (2005), [Basic Properties of Strong Mixing Conditions](https://www2.stat.duke.edu/~scs/Projects/Stable/Conditions/BradleyStrongMixingSurvey2005.pdf), section 1. Independent derivation below. Priority OPEN.

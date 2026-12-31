@@ -1,0 +1,2 @@
+average risk upper, millionths rounded up: 4271 adaptive floor: 1/226
+five-phase risk upper, millionths rounded up: 4305

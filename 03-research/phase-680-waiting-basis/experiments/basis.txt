@@ -1,0 +1,6 @@
+loss 0 ratio ceiling /10000 9933
+loss 1/1000 ratio ceiling /10000 9952
+loss 1/500 ratio ceiling /10000 9971
+loss 3/1000 ratio ceiling /10000 9991
+zero diagonal, visibility 1 limit root bracket /100000 78947 78948
+zero diagonal, visibility 1/2 limit root bracket /100000 75918 75919

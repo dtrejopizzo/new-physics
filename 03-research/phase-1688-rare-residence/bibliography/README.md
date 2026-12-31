@@ -1,0 +1,2 @@
+# Coverage
+Read after design. 2026-12-30. Project, context and routes screened for no-switch event and intermediate dwell. Direct comparison 1687. GS gs://arxiv-kb-tex/idx/2612/ failed token refresh. Web search Markov binomial distribution occupation time two state Markov chain rare events longest run returned McGill MATH447 stochastic processes notes p. 7, generic Markov transition background only. No matching theorem established by this screen. Full priority audit OPEN.

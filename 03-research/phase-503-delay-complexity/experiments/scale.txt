@@ -1,0 +1,2 @@
+mean trace distance < .135 for 4 cells at 100000 copies
+10000 cells at 1% leakage: 3800 positive lags insufficient

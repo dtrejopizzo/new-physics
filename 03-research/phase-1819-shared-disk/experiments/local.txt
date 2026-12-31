@@ -1,0 +1,4 @@
+copies 99996 modes 199992 three-mode copies 66664
+asymptotic scaled risk separate 9 joint 45/8
+risk units 1e-9 separate lower floor 73854 joint upper ceil 59745
+guaranteed reduction basis points 1910

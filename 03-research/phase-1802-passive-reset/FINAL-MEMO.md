@@ -1,0 +1,38 @@
+# CLOSED · Static chain delivery during finite contact windows
+## Record check
+[Screen](bibliography/). Replace the phased swaps of [1801](../phase-1801-sublattice-reset/FINAL-MEMO.md) by time-independent chains. Compare [839](../phase-839-finite-band-terminal/) for a different loading task. The spectral order, contact polynomial, area and tolerances were chosen during analysis. Priority OPEN.
+
+## PR1802A · PROVED · Orthogonal contact spaces
+Use time units U=11T/π, so reset centers are π apart. Set N=100000. Let X be uniform on (2j+1−N)/N, j=0,…,N−1. Take endpoint spectral measure μ equal to the law of
+    ω=±(17+X₁+⋯+X₁₆)
+with a single independent fair overall sign and independent copies of X. In L²(μ) let H be multiplication by ω and e the constant unit vector. The two bands lie inside [−33,−1] and [1,33]. This finite self-adjoint operator on the full space is a nearest-neighbor chain in the orthonormal polynomial basis starting at e. Indeed multiplication raises degree by one and symmetry of the matrix excludes lower entries beyond the first subdiagonal. The diagonal vanishes by reflection symmetry. Each positive band support point has positive weight since every integer from 0 through 16(N−1) is a possible sum of digit indices. Thus each chain has 2[16(N−1)+1] sites and all hopping magnitudes are bounded by 33/U. Use one independent chain per dot.
+
+Within each band the characteristic function vanishes to order at least 16 at kπ for integers 0<|k|<N: the single-digit sum is zero by the geometric series and independent summation raises it to power 16. For slot j let S_j consist of exp(iωjπ) times arbitrary polynomials of degree ≤7 separately on each band. Inner products of different slots use derivatives through order 14 of those characteristic functions, hence vanish. These spaces have dimension 16 each. The construction needs at least 16N dimensions for this particular orthogonal-space specification. At separation Nπ every exponential equals the same sign, so the space repeats exactly. The finite-use restriction matters.
+
+In the interaction picture the endpoint vector during the slot is e_j(s)=exp(iω(jπ+s)), |s|≤1/100. Let P_j project onto S_j. Factoring out exp(±17is) on each band and Taylor expanding the remaining exponential gives
+    ‖(I−P_j)e_j(s)‖ ≤ (.16)^8/8! = δ
+by the integral remainder. Thus finite duration is controlled in norm, not just by orthogonality at isolated times.
+
+## PR1802B · PROVED · Pulse and return certificate
+Take a resonant dot with zero drift during contact. In units U use a hopping pulse to the first site of width w=1/50 and amplitude A p(x)/w with x running from 0 to 1, p(x)=6x(1−x), A=1.5769219953. It integrates to A. At area ≤1.6 the peak and absolute slope are bounded by 120/U and 24000/U². It fits inside the old T reset window, with the same 11T slot. Only the endpoint coupling is switched. All generators here are bounded on the finite Fock space.
+
+For an initially occupied one-particle dot and empty chain amplitudes, elimination of the chain amplitudes gives the dot survival amplitude
+    a'(x)=−A² p(x) ∫₀ˣ p(y) K(x−y) a(y) dy,   a(0)=1,
+    K(t)=E cos(ω t/50).
+Indeed integrating the chain equation produces one free propagator and two hopping factors. This matrix element of the passive unitary does not assume the many-body reservoir is empty.
+
+[Replay](checks/local.py) computes the moments of X by telescoping powers of consecutive integers, convolves 16 times starting at 17, and uses even moments through 16 for K. Its uniform error is κ=(33/50)^18/18!. Write a(1) as the iterated integral series through j=12 pairs. The j-pair norm is ≤A^(2j)/(2j)! because the ordered product integrates over a simplex of identical normalized pulse weights. This proves convergence, bounds the omitted tail by 2(1.6)^26/26!, and bounds kernel replacement in each retained term by jκ(1+κ)^(j−1) times the same majorant. For an inner monomial y^r the kernel power (x−y)^k/k! integrates to r! x^(r+k+1)/(r+k+1)! by repeated integration by parts. The area was found by bisection before this independent rational evaluation. Write σ for the resulting bound on |a(1)|.
+
+In the interaction picture replace e_j by P_j e_j in the nominal pulse. The operator-norm cost on Fock space is ≤Aδ by integration of the generator difference: a single hopping link to a vector of norm d has one-particle eigenvalues ±d and zeros, hence second quantization still has norm d. The projected survival modulus is ≤σ+Aδ. Its dot output row can be rotated to its normalized bath component by an angle arcsin of that modulus, ≤2(σ+Aδ). A two-mode rotation costs at most its angle on Fock space as in 1799 C. This correction is for comparison only. Including pulse area deviations ≤ξ with unchanged shape, actual and comparison unitary differ by at most
+    ξ+1.6δ+2(σ+1.6δ).
+This controls arbitrary inputs and old dot contents, even entangled with later records. In the comparison each slot acts only on the dot and S_j, with its output dot supplied solely by that space. Spent amplitudes cannot affect any later ideal contact within the train.
+
+## PR1802C · CONDITIONAL · Sharp and thermal supplies
+The normalized incident bath row in B has equal norm on the two bands. In fact the antiunitary f(ω)↦conjugate(f(−ω)) fixes e_j(s), preserves S_j and commutes with P_j. Extend it to the dot by negative conjugation. It negates the real hopping Hamiltonian and therefore commutes with its anti-Hermitian evolution generator. The pulled-back dot vector is odd under this antiunitary, as is its bath component. This proves the equal weights. For a sharp filled lower band, off-diagonal covariances between input rows vanish by separate band orthogonality, and each diagonal is 1/2. The compressed gauge-invariant quasifree state is exactly the ideal supply of 1801 A. For dimensionless auxiliary temperature ≤1/7 at zero chemical potential the covariance differs in norm from the sharp projector by ≤exp(−7)<.001. Compression cannot increase that bound, so 1801 C applies without treating individual thermal rows as independent. Only the input rows are used. Tracing complementary rows is valid because the comparison map has no later access to the remainder of each S_j.
+
+Retain all signal assumptions of [1800](../phase-1800-short-train/FINAL-MEMO.md), the two independent auxiliary preparations and their inaccessible outputs. Require exact chain spectrum and timing, resonant contact, and ξ≤5·10⁻¹⁰ radians in integrated hopping per call. No uniform tolerance to spectral fabrication errors is claimed. The old signal Markov model is unchanged.
+
+## PR1802D · NUMERICAL · Gate count versus precision
+[Output](experiments/local.txt) bounds the train half trace distance by .000110422 using 2N times B's error, via purification and telescoping. Conservatively start with 1801 D's rounded bounds, which already include a surplus for switched gate error, and pay four times this distance for squared chord loss. Joint risk is ≤.008226898 and separate risk ≥1.050099951. This covers 50000 calibration and 50000 signal trials for joint sensing against the same fixed separate comparator.
+
+The schedule replaces 40000000000 composite exchanges by 200000 contact pulses, while increasing the total site count from 400000 to 6399940. Constant Hamiltonian evolution still consumes physical resources. Peak and slew bounds do not give strict Fourier support for the pulses. The very small area tolerance is sufficient, not necessary. This is not a feasible-device verdict. Next address accumulation of coherent contact errors under static propagation with imperfect pulse areas or clock drift. All four gates remain open.

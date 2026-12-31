@@ -1,0 +1,4 @@
+classes 17 offline error per shot at most 2431/12500000000000000
+D 16 drive 154
+N/4 scaled upper ceil ppm 2467214 lower floor ppm 7713328
+full input memory 4 lower floor ppm 2705293

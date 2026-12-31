@@ -1,0 +1,2 @@
+# Coverage
+After design. 2026-12-29. Project, context and routes checked for adaptive resets, stopped centralizer and reset-free intervals. Direct comparisons CD1368, CU1388 and DC1389. GS idx/2612 failed reauthentication. APS search on qubit estimation returned [Separable Measurement Estimation of Density Matrices and its Fidelity Gap with Collective Protocols](https://doi.org/10.1103/PhysRevLett.97.130501), PRL 97 (2006), abstract on separable versus collective estimation. Adjacent background only. Full texts and stopped-instrument equivalents pending. Priority OPEN.

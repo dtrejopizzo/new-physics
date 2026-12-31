@@ -1,0 +1,2 @@
+risk upper millionths rounded up 4354
+ten labels; deadline slots 106 /10000; 10 percent overhead loses bound

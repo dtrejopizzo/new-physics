@@ -1,0 +1,3 @@
+three paths; delay stages <= 132; added delay < .155 T
+half-width 180; maximum 5580; peak < 476; slew < 330000000
+uniform dark bands require forward polynomial degree >= 12

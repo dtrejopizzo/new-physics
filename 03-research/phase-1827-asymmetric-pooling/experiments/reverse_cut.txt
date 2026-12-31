@@ -1,0 +1,4 @@
+ratio 4 flag, minus, plus 59/35 59/35 94/55
+ratio 2 flag, minus, plus 79/60 79/60 53/40
+402 reverse entries OK
+quadratic margin 42599/653400

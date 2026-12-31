@@ -1,0 +1,3 @@
+inverse scale 6250/101161 noise correction 202197/202322
+true budget 250 noisy threshold 530
+overflow exponent lower 2190/49 overflow below 1e-17

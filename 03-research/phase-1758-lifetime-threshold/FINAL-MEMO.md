@@ -1,0 +1,23 @@
+# CLOSED · A necessary lifetime for the quadrature record
+## Record check
+[Screen and source audit](bibliography/). Change [1757](../phase-1757-capacitive-frontier/FINAL-MEMO.md) to a center converse over lengths instead of certifying a chosen Bayes protocol. The equal-angle exploratory scan suggested 45, then unequal predetermined rotations were included.
+
+## LT1758A · PROVED · Full joint record
+Assume fresh ideal disk qubits as in [1752](../phase-1752-qubit-clock/FINAL-MEMO.md), one +X meter per block, predetermined gates exp(−i h_i X_i Z_meter/2), immediate input Y signs b_i and terminal meter Y sign m. Charge one full slot of duration τ per gate including readout, with independent longitudinal Markov decay of coherence exp(−τ/T₂) throughout. No unknown phase, intermediate feedback or final quadrature change. Write R=T₂/τ, v=exp(−n/R), c_i=cos h_i, s_i=sin h_i. The full record mass is
+    2^(−n−1)[Π(c_i b_i y+1) + m v Im Π(c_i+i s_i x+b_i y)].
+Indeed the diagonal meter branches rotate the input Y mean to c_i y. For the off-diagonal branch trace the input effect (I+b_iY)/2 against UρU with U=exp(i h_i X/2), using UYU=Y and U²=c_i I+i s_i X. Branches multiply by input independence. Markov dephasing scales only the off-diagonal. Consequently at zero the record is uniform with scores m v Σ s_i Π_{j≠i} c_j and Σ b_i c_i. In particular the two marginal informations already exhaust the joint trace there.
+
+## LT1758B · PROVED · Optimal length test
+Let z_i=s_i² and p=Σ z_i. Signs cannot increase the absolute first score beyond aligned positive terms. If p≥1, [1752 B](../phase-1752-qubit-clock/FINAL-MEMO.md) bounds the squared sum by n(1−1/n)^(n−1), attained at equal z_i=1/n which also improves or preserves direct trace n−p. If p<1 replace any two entries by their average. Their cosine product increases by arithmetic-geometric means. Their combined sine contribution squared, after stripping other cosines, is
+    d−2w+2√(w(1−d+w)),   d=z_i+z_j, w=z_i z_j.
+This increases with w by differentiation and (1−d+2w)²≥4w(1−d+w), including zero by continuity. All other terms benefit from the cosine product. Repeated averaging of the largest and smallest converges to equality since each step reduces squared spread about the mean by half the squared range. Thus equal angles are globally sufficient. At n=1 trace ≤1.
+
+For n≥2 the optimal per-slot trace maximizes 1−z+v² n z(1−z)^(n−1). It exceeds the [ideal pair](../phase-1751-triple-frontier/FINAL-MEMO.md) value 4/3 exactly when
+    G_n=max_z 3nz(1−z)^(n−1)/(1+3z) > exp(2n/R).
+Differentiation gives the unique positive maximizer nz+3(n−1)z²=1. This maximizes the threshold ratio, not necessarily trace at fixed R. Random mixtures and adaptive selection between completed blocks cannot evade the bound since conditional scores add in mean square. The threshold concerns per-slot information for complete blocks, not minimax risk.
+
+## LT1758C · NUMERICAL · Exact length certificate
+[Replay](experiments/local.txt) isolates each root by integer bisection. Evaluate the ratio at the lower endpoint for a lower bound, use the upper numerator z and lower z elsewhere for an upper bound. Exponential Taylor sums through 16 have remainder below twice the next term for the tested arguments in (0,1). For n≥150, G_n≤3(1−1/n)^(n−1)≤3(149/150)^149 since the log derivative is log(1−1/n)+1/n<0. This is below 1+300/1911. Thus the unique first crossing is n=45 at R*=90/log G_45 in (1910.361,1910.362). Equality ties, strict gain requires R>R*. This excludes arbitrary predetermined angle schedules in the stated model below threshold. It does not exclude other instruments or establish finite risk above threshold.
+
+## LT1758D · CONDITIONAL · Scale audit
+Take a hypothetical minimum 10–90 percent rise of 40 ps on the actual differential tent, motivated only by [Ward](bibliography/). The [1757 E](../phase-1757-capacitive-frontier/FINAL-MEMO.md) tent rises linearly over τ/8, hence τ≥400 ps. At this floor the optimistic Markov test requires T₂>764.1444 ns and the earlier sufficient lifetime 250000τ costs 100 μs. The resonant hopping peak in cycles per second is 4/τ, hence 10 GHz at the floor. Slowing the slot eases hopping but increases required lifetime. These joint specifications apply only under the proposed rise convention and waveform. A generator rise time is not a device transfer bound. Inhomogeneous dephasing and echo times from a different device cannot be substituted for an irreversible rate. OPEN — obtain matched control transfer and homogeneous loss on one platform. A change of stored degree of freedom or readout calls for a fresh score calculation. No experimental or priority claim.

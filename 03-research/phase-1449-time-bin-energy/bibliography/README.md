@@ -1,0 +1,2 @@
+# Coverage
+Read after design. On 2026-12-29 searched the project and context for scattering energy, time-bin emission, sequential emitters and scalar emitters. Compare [454 ESC2](../../phase-454-edge-scattering/FINAL-MEMO.md) for jump asymptotics and [1448](../../phase-1448-sea-energy/FINAL-MEMO.md) for additivity. GS arxiv-kb-tex/idx/2612 failed reauthentication before listing. No TeX inspected. Nature time-bin electronic emission search returned a photon result in the excerpt inspected. Priority OPEN.

@@ -1,0 +1,2 @@
+millionths: unmarked lower 6822 marked upper 3354
+12-bit finite register upper millionths 3505

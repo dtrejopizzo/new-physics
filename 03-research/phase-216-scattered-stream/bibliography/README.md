@@ -1,0 +1,3 @@
+# Bibliography
+
+2026-12-27 GS Physics quant-ph.jsonl. Interacting fermion impurity and electron conditional phase / Coulomb interferometry. 1609.00735 complexity lead only. J. Dressel, Y. Choi and A. N. Jordan, Measuring Which-Path Information with Coupled Electronic Mach-Zehnder Interferometers, 2011 preprint https://arxiv.org/abs/1105.2587 (identifier only). GS idx/1105 and tex/1105 arXiv_src_1105_003, full 1105/1105.2587/mzi_prb.tex SHA256 007e4a1ea2dd6a72bb14f58cf17aadd95fa810aa54fe7d2ebe17399068da2576 retrieved, lines 131–140 checked. CITED co-occupation phase precedent in a two-interferometer model. Revision number unconfirmed. No inference of hardware feasibility for arbitrary smeared modes. Priority OPEN.

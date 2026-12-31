@@ -1,0 +1,4 @@
+coupling 1/10 retention upper ppm 47923 risk lower ppm 622387
+coupling 3/25 retention upper ppm 53185 risk lower ppm 507151
+memory survival lower ppm 826151 fourfold lower ppm 465841
+attempts 99990 passive upper ppm 41822 eight bin lower ppm 50956

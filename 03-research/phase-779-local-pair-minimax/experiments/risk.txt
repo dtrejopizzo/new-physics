@@ -1,0 +1,12 @@
+eta 4/5 range 1/2 bins 4 risk upper millionths 36479
+eta 4/5 range 1/4 bins 8 risk upper millionths 49152
+eta 4/5 range 1/10 bins 20 risk upper millionths 208976
+eta 4/5 range 1/20 bins 40 risk upper millionths 791082
+eta 1/2 range 1/2 bins 4 risk upper millionths 124125
+eta 1/2 range 1/4 bins 8 risk upper millionths 300402
+eta 1/2 range 1/10 bins 20 risk upper millionths 1576005
+eta 1/2 range 1/20 bins 40 risk upper millionths 4000000
+eta 1/10 range 1/2 bins 4 risk upper millionths 4000000
+eta 1/10 range 1/4 bins 8 risk upper millionths 4000000
+eta 1/10 range 1/10 bins 20 risk upper millionths 4000000
+eta 1/10 range 1/20 bins 40 risk upper millionths 4000000

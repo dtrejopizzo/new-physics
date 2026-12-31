@@ -1,0 +1,2 @@
+# Search
+2026-12-30. Searched local context and routes for commutant charge, vacancy scores, Bessel and random signs. [1716](../../phase-1716-commutant-balance/FINAL-MEMO.md) supplies complementary projection. GS idx/2612 failed token refresh. Web query fermionic product states noncommutative Efron Stein inequality variance CAR algebra Poincare excluding arxiv.org surfaced tracial Clifford material at janmaas.org/papers/fermion.pdf. Independent proof here, no priority clearance.

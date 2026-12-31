@@ -1,0 +1,6 @@
+time second moment 5/2
+time second moment 117/2
+aperture mass upper 13/15088550400
+squared TV upper 1625/4715172
+TV below 19/1000
+capture above 9/100, absolute minimax risk above 981/1000

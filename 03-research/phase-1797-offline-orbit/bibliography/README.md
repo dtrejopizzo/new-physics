@@ -1,0 +1,2 @@
+# Bibliography
+2026-12-30. GS listados/physics/quant-ph/quant-ph-202[2-6].md title sample for covariant or qubit phase estimation and postmeasurement information returned 2303.12503, 2403.14647, 2505.17842, 2601.16474. These title leads do not settle priority. Full texts and citation trails not audited. Local delayed-axis and finite setting precedents include 024 and 862. Here the shift comes from the 1796 emitted record.

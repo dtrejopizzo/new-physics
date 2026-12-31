@@ -1,0 +1,10 @@
+bits 0 local trace 1/17 global cap 16/255
+with hint trace cap 1/10 risk lower floor ppm 7713328
+bits 1 local trace 99/850 global cap 264/2125
+with hint trace cap 17/100 risk lower floor ppm 4769952
+bits 2 local trace 9801/42500 global cap 13068/53125
+with hint trace cap 3/10 risk lower floor ppm 2791602
+bits 3 local trace 970299/2125000 global cap 646866/1328125
+bits 4 local trace 96059601/106250000 global cap 32019867/33203125
+oracle upper ceil ppm 1106085 pilot lower floor ppm 1704191
+burst lower 2547752

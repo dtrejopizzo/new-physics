@@ -1,0 +1,5 @@
+SLD per coordinate full 498808/1443825 counted 8/75
+full minimax lower 35056071/323927246875
+independent minimax upper 34216780979241/351524481025000000
+signed exterior contractions verified
+independent sign and loss moments verified

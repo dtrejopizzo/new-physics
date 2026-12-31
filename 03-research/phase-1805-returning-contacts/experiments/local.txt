@@ -1,0 +1,6 @@
+calls, grid, returns 100000 99996 4
+cosine upper trillionths 241550523648
+projection upper trillionths 87357867
+prefix TV upper trillionths 14474329925
+joint risk upper trillionths 9364656094
+separate risk lower trillionths 1058652201539

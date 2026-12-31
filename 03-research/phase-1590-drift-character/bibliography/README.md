@@ -1,0 +1,2 @@
+# Priority screen
+2026-12-29. Read after design. Project and context queries for orbital twirl, within-pair mismatch and SO(6) character reached 1523 bibliography and 1589. GS idx/2612 failed noninteractive reauthentication. Web search on twirling and quantum frames surfaced [Changing quantum reference frames](https://doi.org/10.1103/PhysRevA.89.052121), abstract lead only. Group averaging is background. No full-text independent priority clearance.

@@ -1,0 +1,2 @@
+# Screening
+2026-12-29. Compare 1549, 1546 and 1543. Local searches for endpoint and transverse Hessians including context. GS idx/2612 failed noninteractive reauthentication. No TeX read. Web search on periodic quaternion Fourier modes, geometric phase and holonomy surfaced general holonomy notes without verified equivalence. Audit high-frequency averaging, Magnus expansions, control geometry and concentration independently. Priority open.

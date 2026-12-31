@@ -1,0 +1,4 @@
+Minimal pair mass 73322236978137/97000000000000
+Exponent 112861/31250
+Exponent 49448/15625
+Spoof exponent 441/1280

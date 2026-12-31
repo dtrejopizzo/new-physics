@@ -1,0 +1,10 @@
+1 alignment scaled x 10^6 34308200 34308201
+2 alignment scaled x 10^6 195993 195994
+3 alignment scaled x 10^6 194779 194780
+scaled total upper millionths 3932270
+4 alignment scaled x 10^6 204333 204334
+5 alignment scaled x 10^6 215115 215116
+6 alignment scaled x 10^6 227110 227111
+7 alignment scaled x 10^6 240516 240517
+8 alignment scaled x 10^6 255590 255591
+9 alignment scaled x 10^6 272661 272662

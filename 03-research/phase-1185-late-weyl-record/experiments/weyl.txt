@@ -1,0 +1,13 @@
+D memory fraction 2 1 2/3
+D memory fraction 4 1 4/15
+D memory fraction 4 2 8/15
+D memory fraction 8 1 8/63
+D memory fraction 8 2 16/63
+D memory fraction 8 4 32/63
+D memory fraction 16 1 16/255
+D memory fraction 16 2 32/255
+D memory fraction 16 4 64/255
+D memory fraction 16 8 128/255
+memory 1 lower ppm floor 2730734
+memory 2 lower ppm floor 1543490
+upper ppm ceil 985513

@@ -1,0 +1,7 @@
+period 100 leak ppb 331220 risk ppm 125200
+period 120 leak ppb 234655 risk ppm 124651
+period 160 leak ppb 137612 risk ppm 124111
+period 200 leak ppb 91880 risk ppm 123860
+period 300 leak ppb 45337 risk ppm 123607
+period 1000 leak ppb 7597 risk ppm 123404
+multi-hit packing, remainder gain and overflow passed

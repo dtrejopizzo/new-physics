@@ -1,0 +1,2 @@
+# Coverage
+2026-12-29. Project, routes and context search for alternating drift and maximum coordinate risk, phases 1408 and 1410. GS idx/2612 reauthentication failed. Web search on multiparameter qubit minimax estimation returned Gill and Massar, State estimation for large ensembles, quant-ph/9902063, abstract snippet on quadratic errors only. No direct arXiv retrieval or TeX review. This is a lead, no external theorem invoked. Priority OPEN.

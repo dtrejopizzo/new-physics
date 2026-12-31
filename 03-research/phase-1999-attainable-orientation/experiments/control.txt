@@ -1,0 +1,4 @@
+prefix 85/512 response floor 539/544 scaled upper before clipping 445942528/36315125
+skew 1/20 minimum noise 1/10
+skew 2/3 minimum noise 4/3
+skew 1 minimum noise 2

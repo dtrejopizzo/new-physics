@@ -1,0 +1,4 @@
+all three reciprocal comparisons OK
+active upper millionths 693320
+36 full sites, nine omitted, rank 90
+six overlap identities, f penalty > .005, q squared penalty > .02

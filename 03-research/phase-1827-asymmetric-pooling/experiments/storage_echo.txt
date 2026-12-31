@@ -1,0 +1,5 @@
+fixed basis trace maximum 44/45, balanced 14/15
+echo scaled risk cap 27398425396702736633352978586651336104504711590983/6977503410736838728632385708800000000000000000000
+dimensionless slot witness 6 cycles
+necessary no-jump fraction to match HF 139/975
+speed and slew upper budgets verified

@@ -1,0 +1,3 @@
+[Fraction(12, 25), Fraction(66, 125), Fraction(896, 1875), Fraction(302, 625), Fraction(308, 625)]
+calibration MSE bound 260503/2500000000
+disk risk bound 135409/77440000

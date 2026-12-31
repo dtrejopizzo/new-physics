@@ -1,0 +1,4 @@
+12 probes, 9 basis inversions, dual norm square 96
+probe distance 0 pair mislabel 0 upper millionths 9757
+probe distance 1/100 pair mislabel 1/1000 upper millionths 12455
+probe distance 1/20 pair mislabel 1/100 upper millionths 128487

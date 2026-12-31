@@ -1,0 +1,2 @@
+feedback product 1/20000 fixed reward shift -1/640000 mixed information 0
+feedback product -1/20000 fixed reward shift 1/640000 mixed information 0

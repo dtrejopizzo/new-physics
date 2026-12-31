@@ -1,0 +1,5 @@
+bias 1/10 success 11/20
+variances 3/8 1/2
+orthogonal root lower 4543/9000
+tilted root upper 4033/8000
+squared fidelity gap at least 3414127/5184000000

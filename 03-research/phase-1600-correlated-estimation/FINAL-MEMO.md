@@ -1,0 +1,45 @@
+# CLOSED · Correlations change a four-task estimation frontier at fixed recovery error
+## Record check
+[Screen](bibliography/). Reopen [1599 D](../phase-1599-common-recovery/FINAL-MEMO.md) with a coherent preparation before the loading interface. The finite minimax comparison, four independent targets and constants are post-design. This is a trusted interface experiment. Priority OPEN.
+
+## CE1600A · PROVED · Resource and control contract
+Use four distinct unknown disk coordinates z_xy, one per setting pair x,y in {0,1}. They need not coincide. For each setting use the same receiver and prepare its disk as in 1599. The two loading stations receive only their own setting, no source information or communication, with one dot electron each in rails (1,3) and (2,4). A local classical loader may use arbitrary shared randomness independent of the settings and stochastic responses. Use fresh independent identical response laws across repetitions, no history or schedule information at loaders and no side information about their random bits at readout. The receiver knows x,y and may know all response probabilities. Each copy is measured separately, with arbitrary classical feedback at the decoder. This deliberately prices four separate tasks, not pooling four measurements of one common parameter.
+
+Before separation prepare a dual-rail Bell pair. In the side-ordered creation convention start with |++⟩ and apply exp(−iπ n₃ n₄), then a Hadamard on the second side, producing (|00⟩+|11⟩)/√2. This follows from the four amplitudes (1,1,1,−1)/2 before the Hadamard. A repulsive density coupling in angular units 2π sin²(πu/T)/T for 0≤u≤T has the required area, peak 2π/T and slew 2π²/T². Single-particle rotations can use the bounded generator construction in 1582 C. This state has fidelity one against the corresponding Bell projector and violates the convex Gaussian bound 1/2 of [091 GW1](../phase-091-paired-mixture-witness/FINAL-MEMO.md) up to rail labels and a sign. With exactly one electron on each side a convex Gaussian loader is separable: each pure component must have that support by positivity, and the Pfaffian identity in GW1 gives zero two-by-two amplitude determinant. Thus it is included in the local control.
+
+Measure local axes Z,X and (Z+X)/√2,(Z−X)/√2 by rotating the dots and dephasing in the occupation basis. Same-axis Bell correlations for X and Z are one, crossed ones zero. For bits u,v the probability w_xy of u XOR v=xy is (2+√2)/4 at each setting. A trusted common stage now flips the second bit by 1 XOR xy, then complements both with an independent fair coin. It may implement these operations by rail swaps without recording the bits. Hence wins give split words 14 or 23 and losses aligned words 12 or 34, equiprobably within each class. This stage is fixed identically for all competitors. The bound concerns the local inputs to it. Every deterministic local table loses at least once since the four parity equations XOR to a contradiction. Thus mean w≤3/4, attainable equally by mixing tables losing at each specified cell (the other three equations form a tree). This is a CHSH resource comparison, not a loophole-free test with a central mapping.
+
+## CE1600B · PROVED · Same continuum capture for all settings
+Use the four-output [1599](../phase-1599-common-recovery/FINAL-MEMO.md) channel, now with t=.38, η=.98, λ>.99 and α=t/(ηλ)<.392 in the occupied aperture of [1586 B](../phase-1586-filled-parity/FINAL-MEMO.md). The same slew and peak bounds suffice since α decreased. Let d=η(1−α) and h the spectator contribution, so .596≤d≤.600 and 0≤h≤.004. The coupling is recalibrated once for the known incident packet. These are model assumptions, not measured parameters. Use the same gain for all four tasks.
+
+Conditional site means are t J_i+h+d W_i as in 1599 D. Let A and B be active-word probabilities (exactly 12 or 34) conditional on aligned or split loading. Complement symmetrization and rail symmetry give equal active masses p_xy/2 with
+
+    p_xy=(1−w_xy)A+w_xy B,     a=t²/4=.0361.
+
+The transmitted complementary coherence is az_xy. All other entries are diagonal independent of the disk. The one-body density is (t/2+h+d/2)I across all settings and strategies. To enclose A,B, let occupied loading increments vary independently at their four site endpoints [.596,.604] for occupied and [0,.004] for empty rails, added to t J_i. For a common value within each group, expand the multi-affine word law by independently selecting endpoints with the appropriate linear weights. Conditional on the number of upper selections per group, the mean is the uniform subset average. The nine rational group averages therefore enclose the entire rectangle by convexity. The [certificate](checks/local.py) sums all source words and the two active outputs and obtains
+
+    .454<A<.468,  .089<B<.092,
+    p_quantum<.14633,    mean p_local>.18038.
+
+The last bounds use the unrounded rational extrema. Thus all cases have p<1/2. By 1599 A–C quantum and classical preparation recovery errors are respectively .2139 and .23195 for every cell of every strategy. The worst-cell J=a²/max p, hence ideal optimal shared-record center Fisher trace and one-shot risk reduction both improve by a factor above 1.23 against the best local worst cell. This does not mean a 23 percent reduction of total one-shot error.
+
+## CE1600C · PROVED · Finite risk separation, conditional on the contract
+Use n=25000 fresh copies per cell, 100000 total. Minimize the maximum cell squared Euclidean risk over arbitrary choices of all four disk points. Measure the active logical X or Y with equal probability, recording zero on every inactive output. With e_j the chosen coordinate vector and sign s including zero, return the disk projection of the mean of s e_j/a. The unprojected vector is unbiased because the unconditional signed means on the chosen axes are 2a z_j. Its risk is at most p/(na²)<.0045 in every quantum-loaded cell. This requires coherent measurement of the two logical words. A two-level number-preserving exchange Hamiltonian proportional to i(|34⟩⟨12|−h.c.) with a selectable phase implements the basis change by pulse area π/4 followed by counting. A sine-squared envelope of duration T has peak π/(2T) and slew π²/(2T²) in angular units. The direct four-fermion control is assumed available to both classes, not derived from a passive dot readout.
+
+For any fixed local loading law choose its cell with p>.18038. Even grant the decoder the other disk points. An arbitrary single-copy POVM can be refined by flagging active versus inactive since there is no coherence across that split. Only the active qubit carries information, with Bloch vector k z, k=2a/p. Conditional POVM probabilities have form b_i(1+k v_i·z), with ||v_i||≤1, Σ b_i=1, Σ b_i v_i=0 by the two-by-two effect expansion. Integrals work identically. For ||z||≤1/2, the information trace per supplied trial is bounded by
+
+    p k² Σ b_i ||v_i||²/(1+k v_i·z) ≤ 4a²/[p(1−(a/p)²)].
+
+Use 1/(1+t)=(1−t)/(1−t²) and zero mean, then data processing for any coarsening. Conditional scores add in mean square for adaptive classical measurement choices. The remaining cells carry zero conditional score for this parameter.
+
+Use a prior proportional to (1−||z||²/R²)² on radius R=1/2. Its trace information is 24/R²=96 by integration of the squared radial log derivative (the scaled squared radius has density 3(1−u)²). Integration by parts with vanishing boundary gives expected dot product of error and joint score two. Cauchy–Schwarz therefore lower bounds worst risk by
+
+    4 / (96 + 4na²/[p(1−(a/p)²)]) > .0047.
+
+This compares against all local loading laws in A and arbitrary adaptive single-copy POVMs after the hidden loading, not collective quantum memories or varying loader policies. The witness is not merely a comparison of two estimators.
+
+## CE1600D · PROVED · What the same records can certify
+The indicator of a nonzero result has mean p independent of the disk. Threshold the total active fraction at .163, declaring the local bound violated below it. For independent trials both worst false-positive probability under A and missed detection probability at the ideal Bell load are below exp(−55): the two one-sided Hoeffding exponents 2N times the squared respective margins exceed 55 (bounded-score proof in 1579 B). This is a trusted-channel count witness. A centralized loader seeing both settings can sample the same diagonal words after the mapping, reproducing the entire record. An unrestricted classical simulator is therefore not excluded. The original question of necessarily quantum enhancement without this control contract is OPEN.
+
+## CE1600E · NUMERICAL · Scope
+[Exact enumeration](checks/local.py) and [output](experiments/local.txt) give the extrema, constants and risk controls. The cost of preparing a Bell resource, protecting it from leakage and calibrating the response has not been translated into a realistic device budget. Next test whether calibration can be included and global label-dependent routing removed while retaining a common-record advantage. All four gates OPEN.

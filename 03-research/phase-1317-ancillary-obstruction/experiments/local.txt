@@ -1,0 +1,3 @@
+k 1 uniform exterior variance 1/4 matching variance 1/4
+k 2 uniform exterior variance 1/3 matching variance 1/2
+k 3 uniform exterior variance 9/20 matching variance 3/4

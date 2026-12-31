@@ -1,0 +1,1 @@
+interior triples 81 thresholds 9 benchmark 12/5

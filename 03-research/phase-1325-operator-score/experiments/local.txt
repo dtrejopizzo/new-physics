@@ -1,0 +1,2 @@
+20 orientations x 36; coherence error 9/125 clock 62243478/625
+passive < 1e-14; fresh joint error < 1e-8

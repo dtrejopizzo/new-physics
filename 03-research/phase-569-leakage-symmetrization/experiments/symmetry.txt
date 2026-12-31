@@ -1,0 +1,4 @@
+cycle discrepancy ceiling ppb 40691
+alarm floor ppm 192
+clean ceiling ppb 481
+intervals per shot 237568

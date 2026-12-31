@@ -1,0 +1,7 @@
+lower ppm 752773 459982
+100 upper ppm 496267
+200 upper ppm 438462
+250 upper ppm 427662
+300 upper ppm 420875
+500 upper ppm 409727
+700 upper ppm 407661

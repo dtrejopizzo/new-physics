@@ -1,0 +1,4 @@
+one direction, normalized mean, vacuum-inclusive cost 4/9 25/72 4/5
+constant linear quadratic 104/625 -981/1250 1224/625
+normalized average loss per partner at least 3/10
+diagonal graph margin before errors 16/675

@@ -1,0 +1,1 @@
+2601 regret checks, trace fraction above 996/1000

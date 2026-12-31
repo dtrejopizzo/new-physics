@@ -1,0 +1,8 @@
+fixed RMS lower and upper in millionths 10236 16557
+reversal RMS lower and upper in millionths 5853 6300
+necessary references for 1/50 1293
+necessary references for 17/1000 3660
+necessary references for 1/100 19779
+25000 references RMS upper millionths 21069
+30000 references RMS upper millionths 19727
+35000 references RMS upper millionths 18777

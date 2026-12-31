@@ -1,0 +1,2 @@
+rank with flag needs 321 qubits; tail < 2^-800; loss ratio < 2^-80
+94206 deleted-entry support tests passed

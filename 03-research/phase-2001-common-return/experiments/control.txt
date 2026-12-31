@@ -1,0 +1,2 @@
+area 1/12 weighted bound 1
+tilted gap in (11/1000,12/1000)

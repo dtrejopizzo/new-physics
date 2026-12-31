@@ -1,0 +1,4 @@
+pilot error ceiling /1e6 3501
+bad blocks tail ceiling /1e6 1
+tail exponent floor 20
+tail exponent floor 17

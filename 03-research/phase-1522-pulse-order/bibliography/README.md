@@ -1,0 +1,2 @@
+# Screening
+2026-12-29. Read 1521 then 1471 D. Local imperfect swap and conjugate correction searches including context surfaced 706 and 776. GS idx/2612 failed noninteractive reauthentication. No TeX inspected. Web journal search for reciprocal beam splitter errors and composite pulses surfaced [PRA 108, 053319](https://doi.org/10.1103/PhysRevA.108.053319) on optimized pulses, excerpt only. The commutant condition and passive score are not claimed novel. Review noiseless observables, compatible measurements and orbital encoding separately.

@@ -1,0 +1,2 @@
+equal normalized and mixed (d, squared response, adjusted response) (Fraction(1, 2), Fraction(1, 1), Fraction(3, 2)) (Fraction(1143545, 2699872), Fraction(28270489, 134993600), Fraction(84811467, 259667650))
+B attained, A upper, ratio lower 118861214/129833825 56396/64099 3809442478093/3661054197350

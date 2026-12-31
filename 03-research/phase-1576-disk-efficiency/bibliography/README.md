@@ -1,0 +1,2 @@
+# Coverage
+2026-12-29. Read before proof. Searched routes, project and 01-context for disk-only and disk minimax. Phase 1527 has different sequential resources. GS idx/2612 failed noninteractive reauthentication. IOP search returned [Quantum state estimation with nuisance parameters](https://doi.org/10.1088/1751-8121/ab8b78), metadata only. No full-text comparison, independent priority audit or novelty claim.

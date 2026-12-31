@@ -1,0 +1,2 @@
+# Priority screen · 2026-12-30
+Read after design. Project and context searches for passive biased comparisons and spherical or axis priors located 1629 D and earlier axis work including 449. GS idx/2612 reauthentication failed. Web search for bounded normal mean minimax ball spherical prior located [On the minimax estimator of a bounded normal mean](https://www.sciencedirect.com/science/article/pii/S0167715202000895), abstract excerpt on Gaussian balls. Analogy only. No theorem imported. Full texts, citations and quantum precedents pending. Priority OPEN.

@@ -1,0 +1,2 @@
+# Priority screen
+2026-12-30. Read after design. Local distributed loading, central setting map and local routing search including context reached 1600, 743 and 744. GS idx/2612 failed noninteractive reauthentication. Web query CHSH nonlocal games multiple access channels found Leditzky et al., [Playing games with multiple access channels](https://www.nature.com/articles/s41467-020-15240-w), 2020 journal introduction on entanglement-assisted communication, a conceptual precedent. No full text equivalence or citation audit. Priority OPEN.

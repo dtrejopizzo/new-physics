@@ -1,0 +1,6 @@
+signal floor ppm 59862
+slope floor ppm 133184
+second floor ppm 134565
+assisted floor ppm 131818
+ratio floor ppm 2202017
+exponents floor 25 34

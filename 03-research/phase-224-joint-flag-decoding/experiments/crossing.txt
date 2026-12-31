@@ -1,0 +1,2 @@
+strict crossing bracket in trillionths 450167416361 450167416362
+polar residual bounds OK

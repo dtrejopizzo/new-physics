@@ -1,0 +1,37 @@
+# CLOSED · Six fixed preparations are necessary and sufficient below π/4
+## Record check
+[Screen](bibliography/). Reopen [1591 B](../phase-1591-three-drift/FINAL-MEMO.md) with dependent lists. All results use its fixed deterministic alphabet of passive source rotations with private index choices, fresh disk copies, invariant spectators, no extra transmitted reference and arbitrary exogenous mixer pairs. The relative SO(6) angle cap α is defined in [1590](../phase-1590-drift-character/FINAL-MEMO.md). No setting errors. The pencil classification and contrast reduction are post-design. Priority OPEN.
+
+## SC1592A · PROVED · Constant relations obstruct recovery
+Let X(z) contain the prepared traceless densities as columns in V. On any nonconstant arc of disk points with constant kernel, select independent columns at an interior point. Locally the remaining columns are the same fixed combinations by the kernel assumption. Apply 1591 B's interior perturbation to the independent submatrix: the convex hull of the allowed R(D) has interior for every α>0. Thus distinct nearby points have matching averaged ordered Gram matrices on the submatrix and hence on all columns. The Haar first-mixer construction of 1591 A then rules out uniform consistency even with classical feedback. This includes the case of full column rank at one point, which persists locally.
+
+## SC1592B · PROVED · Five or fewer always have an obstruction
+Write each preparation as an isometric real six-by-two frame F_i. On radius 1/2 the tensor is (P_i−I/6)/4 where P_i projects onto F_i u with u a real unit two-vector parametrized by half the disk angle. Remove duplicates up to overall sign. Two frame line maps identical on an arc differ only by such a sign by continuity and linearity. Excluding finitely many angles, the remaining lines are distinct, since pairwise wedges are nonzero homogeneous quadratic polynomials in u. For at most five controls, relations on these traceless tensors are exactly projector relations by testing on the nonempty orthogonal complement.
+
+A dependent subset of at most five such projectors forces four lines in a two-dimensional subspace. Indeed in a minimal relation separate positive and negative coefficients. The two positive weighted sums have equal range, the span on each side. The smaller side has at most two lines, and one cannot suffice for distinct lines. With five terms all five lie in this plane. By A, dependence is necessary at each generic angle. Some fixed quadruple therefore spans at most two dimensions identically: its three-column minors vanish at infinitely many angles and hence identically. If a fifth exists it is either generically outside that span or identically inside by the same polynomial test.
+
+For two members put W(u)=F₁u ∧ F₂u. It is not identically zero. Consider the degree of the greatest common homogeneous divisor of its nonzero components.
+
+* Degree zero. For any member F inside the moving plane, F₁u ∧ Fu is a rational multiple of W, since the wedges are proportional wherever W is nonzero. In reduced form the denominator must divide every component of W. The multiplier is therefore polynomial and constant by equal degree (including the zero case). Likewise for Fu ∧ F₂u. Hence Fu is a constant combination of F₁u,F₂u. All projector relations are independent of u on a generic arc: they are the relations among outer products of the fixed two-component coefficient vectors, transported by a full-column-rank matrix. A fifth outside the span adds no relation. Apply A.
+* Degree one. Rotate input coordinates to put the common root at (1,0) and choose signs. The first frames have columns (e,v₁),(e,v₂) with unit e perpendicular to both unit v_i. Put d=v₂−v₁. The three vectors e,v₁,v₂ are independent, else the wedge has a fixed direction and divisor of degree two. For any further frame (p,q) in the moving plane, xp+yq belongs generically to span(xe+yv₁,d). In the quotient by d, comparison of coefficients (or taking the wedge with xe+yv₁) gives p=a e+b d, q=a v₁+c d. Orthogonality requires b(c−a/2)=0 since v₁·d=−||d||²/2. If b is nonzero, ||q||=|a| ||(v₁+v₂)/2||<1 since ||p||=1. Otherwise |a|=1 and ||q||=1 gives c=0 or c=a. Only duplicates result, a contradiction.
+* Degree two. W points along a fixed exterior line, so the four frames have the same image plane. For any fixed disk direction vary the radius in (0,1/2). Within that plane every column has the same nonzero pilot plus a traceless plane tensor scaled by radius. Pilot and traceless plane tensors are orthogonal, so relations are independent of positive radius. A fifth with another image plane cannot enter these relations: remove the common trace subtraction by testing outside the union span, then its positive rank-two block has range outside the common plane. A fifth with the same plane obeys the same radial rule. Apply A.
+
+These cases exhaust the nonzero quadratic wedge. Thus no fixed list of size at most five suffices at any positive cap.
+
+## SC1592C · PROVED · A six-setting inverse
+Use the real coordinate planes (1,2) and (1,3), each with three in-plane frame rotations at angles 0,π/3,2π/3. Extend to SO(6) and lift as in [1581 A](../phase-1581-orbital-visibility/FINAL-MEMO.md). For plane j=2,3 write P_j for its projector, D_j=e₁e₁ᵀ−e_j e_jᵀ and F_j=e₁e_jᵀ+e_j e₁ᵀ. Eight times the traceless column at angle θ/2 is
+
+    P_j−I/3 + 2 cos θ (x D_j + y F_j) + 2 sin θ (−y D_j + x F_j).
+
+Subtract the j=3 column from j=2. Average the difference with respective weights 1, cos θ, sin θ over the three angles. With A=D₃−D₂=P₂−P₃ and B=F₃−F₂, negate the last two averages to obtain the columns
+
+    Y=[A, x A+y B, −y A+x B].
+
+The signs follow directly from the definitions. These known linear combinations require no additional physical controls.
+
+Estimate all ordered pair entries by private randomized assignments and the signed plane statistic of 1591 A. Symmetrize the resulting matrix and apply the same linear combinations on both sides. Its expectation conditional on any exogenous path is Yᵀ H Y where H is the average of q₁q₂ sym R(D). For every D, R(D) is conjugation on real symmetric traceless matrices. Its complex eigenangles are sums of two orbital angles (restrict the tensor square), so H≥.81² cos(2α) I when α<π/4. Also H≤I. The matrix therefore has kernel exactly ker Y. At zero its rank is one. Else it has rank two and kernel spanned by (r²,−x,y), r²=x²+y². Normalizing the first coordinate to one gives (1,u,v) and recovers (x,y)=(−u,v)/(u²+v²).
+
+For statistical stability avoid raw kernel inversion. Minimize Frobenius discrepancy over the closed disk and all H between the two displayed bounds. This is a compact family with disjoint fibers by the kernel argument, including at zero. The bounded entry estimators have uniformly vanishing variance, hence the separation argument of 1591 A gives uniform consistency. This does not assert Lipschitz stability at zero. Combined with B the minimum is exactly six for 0<α<π/4. At zero the minimum is three by 1588 B–C. The sufficient cap is not established as a universal upper limit for six.
+
+## SC1592D · NUMERICAL · Controls
+[Exact checks](checks/local.py) verify the contrast table and kernel on a rational grid using symbolic trine sums. [Output](experiments/local.txt). Next test whether at π/4 an admissible drift destroys identifiability for these six or for every six-setting design. All gates OPEN.

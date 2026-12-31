@@ -1,0 +1,6 @@
+10 opposite signs, cubic imaginary part and pair identity exact
+20 opposite signs, cubic imaginary part and pair identity exact
+40 opposite signs, cubic imaginary part and pair identity exact
+80 opposite signs, cubic imaginary part and pair identity exact
+160 opposite signs, cubic imaginary part and pair identity exact
+320 opposite signs, cubic imaginary part and pair identity exact

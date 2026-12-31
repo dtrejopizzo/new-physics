@@ -1,0 +1,2 @@
+equal prior error lower in parts per million 10240
+risk / midpoint upper ppm 568335

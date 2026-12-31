@@ -1,0 +1,2 @@
+289 disk points, 288 directional corrections
+63 fourth-root balances

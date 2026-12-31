@@ -1,0 +1,2 @@
+discrete moment control through order 19
+split pilot quadratures exact on rational disk grid

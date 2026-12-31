@@ -1,0 +1,2 @@
+# Bibliography
+2026-12-30. Searched project, routes and context for quantum eraser, eraser basis, simultaneous Uhlmann and Uhlmann with erasure. GS physics quant-ph 2023–26 annual headings quantum eras*, multipath duality or coherence. First hits include 2302.13474, 2304.04006, 2306.13620 and 2306.13821. Title screen only, no source claim. Priority OPEN, especially environment-assisted recovery and interferometric visibility.

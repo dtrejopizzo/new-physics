@@ -1,0 +1,5 @@
+routing 107 ppm floored
+tail 10486 ppm floored
+phase 39829 ppm floored
+success 413734 ppm floored
+gap 186626 ppm floored

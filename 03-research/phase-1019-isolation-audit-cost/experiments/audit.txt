@@ -1,0 +1,3 @@
+erasure audit minimum 43831
+pairs 17000 4500 78404 positive controls 96
+exponent above 7425 /1000

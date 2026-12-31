@@ -1,0 +1,2 @@
+# Coverage
+2026-12-30. Research and context search passive bank loss, passive erasure, collective thinning found 1652 and neighbouring work. APS search SLD information loss returned [Hierarchy of measurement-induced Fisher information for composite states](https://doi.org/10.1103/PhysRevA.86.022342), PRA 86 (2012), general background only. GS idx/2612 failed reauthentication. No primary equivalence verified. Passive encoding, information preservation, erasure flags and citation audit pending.

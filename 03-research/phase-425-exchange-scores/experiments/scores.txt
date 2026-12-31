@@ -1,0 +1,8 @@
+20 100156
+24 72196
+28 56534
+32 46847
+48 30147
+64 24464
+96 20293
+normalized three-row identities passed

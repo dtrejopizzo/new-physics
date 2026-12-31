@@ -1,0 +1,2 @@
+# Search
+2026-12-30. Project, context and routes searched for asymmetric attenuation, Schwinger loss, exchange drive, suffix integrals and gate covariance. [1745](../../phase-1745-distributed-loss/) supplies a commuting benchmark. [1746](../../phase-1746-exchange-drive/) treats symmetry. GS idx/2612 refresh failed. Web excluding arxiv.org on asymmetric two-mode interferometry, Schwinger moments and phase diffusion surfaced [phase estimation without a reference beam](https://doi.org/10.1088/1572-9494/ade6da), search screen only. No imported theorem. Priority OPEN.

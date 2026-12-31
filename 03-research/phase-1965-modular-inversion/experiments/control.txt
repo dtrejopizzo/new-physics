@@ -1,0 +1,2 @@
+rational margins passed, gamma = 419/517
+2730 odd words and all cuts passed at R=4

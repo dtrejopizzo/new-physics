@@ -1,0 +1,2 @@
+# Search
+Read before proof. Project and context strong pulses and strong coupling memory searches plus route search found 1665. GS idx/2612 failed reauthentication. Web search quantum sequential adaptive metrology qubit parallel dephasing Fisher information channel control asymptotic bounds returned Quantum metrology using quantum combs and tensor network formalism DOI 10.1088/1367-2630/ada8d1 excerpt. No full priority review. Priority OPEN.

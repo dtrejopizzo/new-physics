@@ -1,0 +1,4 @@
+32 compressed branch entries and quadratic interpolation OK
+16 growth coefficient bits 215
+20 growth coefficient bits 273
+116 growth coefficient bits 2000

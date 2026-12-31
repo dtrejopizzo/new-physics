@@ -1,0 +1,2 @@
+interpolation constants and exact oblique residual examples passed
+rank-preserving skew split checked on a four-dimensional example

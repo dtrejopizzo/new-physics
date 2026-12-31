@@ -1,0 +1,3 @@
+access 1/5 4/5 J 8/25 collision 2/25 residual eigenvalue 8/25
+access 1/3 1/3 J 1/3 collision 1/12 residual eigenvalue 2/3
+access 0 4/5 J 0 collision 0 residual eigenvalue 1/3

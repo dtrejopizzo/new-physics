@@ -1,0 +1,2 @@
+# Certificates
+[Output](local.txt) from the local rational check starts with the matching sum. Next three rows report K, split in thousandths, gap, floor in millionths and factor over 1636. Remaining rows give train count and scaled upper and lower risks rounded outward in thousandths. Exploratory c=1/80 gave overlapping bounds at ten trillion trains (lower rounded down 2893.403). Final sweep uses c=.009.

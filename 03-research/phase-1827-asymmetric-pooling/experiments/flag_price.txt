@@ -1,0 +1,2 @@
+transmission caps 3/5 3/5 scaled risk >= 54000/13567
+transmission caps 1 9/20 scaled risk >= 162000/40781

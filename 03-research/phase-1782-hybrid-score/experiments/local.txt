@@ -1,0 +1,4 @@
+retention 24/25 gain lower ppm 612109
+retention 97/100 gain lower ppm 620652
+retention 49/50 gain lower ppm 629195
+retention 1 gain lower ppm 646280

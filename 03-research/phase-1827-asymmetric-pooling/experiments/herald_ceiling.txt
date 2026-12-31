@@ -1,0 +1,5 @@
+profitable Bell-triplet: first occupation < 10^-1100
+first RMS angular frequency times duration > 1600
+charge-preserving fixed-row separable-relative trace gain < 8/10^10
+50000 independent blocks: charge-only entangled mixture budget < 4/10^5
+arbitrary local parity readout: relative trace gain < 64/10^10

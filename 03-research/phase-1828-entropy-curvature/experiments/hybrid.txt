@@ -1,0 +1,1 @@
+After division by 2/13: curvature drop < 219/1000, unrotated squared score error > 221/1000.

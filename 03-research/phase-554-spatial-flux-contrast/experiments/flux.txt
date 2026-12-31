@@ -1,0 +1,3 @@
+max excursion sum per segment 8/125
+bias radians 1/12500 expanded radius 4407/400000
+max square traversals 265200

@@ -1,0 +1,2 @@
+# Priority screen
+2026-12-30. Read after design. Repository and context searches for two trines, isoclinic planes and complex structures did not identify this endpoint argument. GS idx/2612 failed noninteractive reauthentication. Web search on orthogonal complex structures and SO(6) surfaced [Twistor geometry and warped product](https://sites.math.rutgers.edu/~borisov/pubs/pdf/BSV.pdf), snippet only. No independent full-text priority clearance.

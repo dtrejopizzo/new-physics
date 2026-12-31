@@ -1,0 +1,2 @@
+# Prior work
+Read [emitter](../../phase-1449-time-bin-energy/FINAL-MEMO.md), [splitter](../../phase-1451-complement-ceiling/FINAL-MEMO.md), [spectral obstruction](../../phase-1466-original-phase/FINAL-MEMO.md). On 2026-12-29 searched context, routes and research for forbidden overlap and spectral variance with Slater. GS idx/2612 token refresh failed. Web search Slater overlap two fermions optimal Slater approximation located [PRA 94 032513](https://doi.org/10.1103/PhysRevA.94.032513) as a lead only. No reliance on it. No independent priority audit. DERIVED.

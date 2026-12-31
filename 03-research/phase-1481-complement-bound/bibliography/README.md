@@ -1,0 +1,2 @@
+# Coverage
+Read [distance](../../phase-1477-resource-frontier/FINAL-MEMO.md), [passive limit](../../phase-1479-continuous-local/FINAL-MEMO.md) and [input construction](../../phase-1480-global-readout/FINAL-MEMO.md). On 2026-12-29 searched context, research and routes for Slater collision and pinched passive Fisher terms. GS idx/2612 token refresh failed. Web query Fisher information monotone loss channel dephasing fermionic linear optics separable measurements returned no verified close match among inspected snippets. No independent priority audit. DERIVED.

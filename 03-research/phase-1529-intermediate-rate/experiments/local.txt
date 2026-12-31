@@ -1,0 +1,3 @@
+252 exact branch checks; four rational floor systems verified
+disk rate millionths between 71157 71158
+universal rate millionths between 76653 76654

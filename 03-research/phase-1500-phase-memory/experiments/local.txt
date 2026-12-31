@@ -1,0 +1,3 @@
+930399/280000
+risk fraction 149609089599/220902688000
+zero means, cross moments, folded variance passed

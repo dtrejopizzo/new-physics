@@ -1,0 +1,11 @@
+0 labels 5 information 100/21
+1 labels 14 information 93876800/13582023
+2 labels 19 information 2424848500/317208549
+3 labels 14 information 93876800/13582023
+4 labels 5 information 100/21
+lower price 317208549/96993940
+charge 0 exchange ceiling 3
+charge 1 exchange ceiling 27/8
+charge 2 exchange ceiling 860399/240000
+charge 3 exchange ceiling 290399/80000
+charge 4 exchange ceiling 140399/40000

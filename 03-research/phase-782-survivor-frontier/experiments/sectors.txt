@@ -1,0 +1,2 @@
+18 stopped rotation and parity identities OK
+600 rational crossover checks OK

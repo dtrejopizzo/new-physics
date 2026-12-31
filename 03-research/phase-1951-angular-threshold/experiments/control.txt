@@ -1,0 +1,1 @@
+1000 critical allowances; t=1 asymptotic lower 7864320/2097151

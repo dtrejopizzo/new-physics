@@ -1,0 +1,7 @@
+1 trace upper in millionths 909448
+2 trace upper in millionths 827709
+3 trace upper in millionths 803545
+4 trace upper in millionths 816269
+5 trace upper in millionths 791820
+6 trace upper in millionths 791462
+7 trace upper in millionths 791898

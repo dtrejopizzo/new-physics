@@ -1,0 +1,2 @@
+six probe commutator diagonals vanish, cubic trace 6
+budget checks 2405

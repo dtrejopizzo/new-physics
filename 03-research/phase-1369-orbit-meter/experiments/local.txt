@@ -1,0 +1,2 @@
+raw orbit determinant 1/36
+binomial fourth moment checks 96

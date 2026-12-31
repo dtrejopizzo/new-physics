@@ -32,3 +32,5 @@ CLOSED
 4. [Reproduction](checks/), [outputs](experiments/) and [final memo](FINAL-MEMO.md).
 
 The phase follows [002](../phase-002-excess-contrast/FINAL-MEMO.md). [Paper 01](../../04-papers/01-two-mode-discrimination/) develops the theorem, example and protocol. See the [PDF](../../04-papers/01-two-mode-discrimination/main.pdf).
+
+Discussed in [Paper 04](../../04-papers/04-shared-records/).

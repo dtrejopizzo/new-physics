@@ -1,0 +1,2 @@
+minimum taps 8, residual below 13 at 1000
+reads 400000 threshold 508 overflow exponent above 25

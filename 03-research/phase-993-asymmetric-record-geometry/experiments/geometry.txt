@@ -1,0 +1,4 @@
+random fraction 0 accuracy 2/3 least eigenvalue 0
+random fraction 1/100 accuracy 2/3 least eigenvalue 1/600
+random fraction 1/2 accuracy 2/3 least eigenvalue 1/12
+random fraction 1 accuracy 2/3 least eigenvalue 1/6

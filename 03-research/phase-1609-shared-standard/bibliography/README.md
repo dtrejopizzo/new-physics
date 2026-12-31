@@ -1,0 +1,2 @@
+# Screen
+2026-12-30. Read after design. Local and context searches on pilot allocation, gain self-calibration and joint allocation found 844, 1194 and 1496. GS idx/2612 failed noninteractive reauthentication. Web search quantum state estimation nuisance calibration found Suzuki et al., Quantum state estimation with nuisance parameters, preprint 1911.02790, abstract-level lead only. No independent priority determination.

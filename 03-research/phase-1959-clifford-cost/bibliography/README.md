@@ -1,0 +1,5 @@
+# bibliography
+
+Phase 1959 local bibliography. Read after design. No laboratory inputs.
+
+2026-12-31. Cached GS physics index searches for Clifford algebras, anticommuting observables and random access codes. Live GS idx/1402/arXiv_src_1402_011.jsonl located tex/1402/arXiv_src_1402_011.tex.tar.xz. Full TeX extracted, 1402/1402.5722/mainBody.tex SHA256 8e5a6c4787a31a3862cf6bf26e7e612a7ababb8248986f600209a5ecf75de03f. CITED. Jędrzej Kaniewski, Marco Tomamichel and Stephanie Wehner, [Entropic uncertainty from effective anti-commutators](https://doi.org/10.48550/arXiv.1402.5722), 2014 preprint, lines 57–62 eq:def-anti-comm and ensuing expectation-vector argument. Effective anticommutators and preparation geometry are prior art. Our question concerns the cost of delayed access to independently varying sector data. Also screen Chailloux, Kerenidis, Kundu and Sikora (2014), Optimal bounds for parity-oblivious random access codes, 1404.5153 (index only). Audit approximate representations, programmable measurements, sufficient compression and random access distortion before attributing priority. OPEN.

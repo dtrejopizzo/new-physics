@@ -1,0 +1,6 @@
+bands 2 reports 5 HS squared upper millionths 4168
+bands 3 reports 10 HS squared upper millionths 10419
+bands 4 reports 17 HS squared upper millionths 19449
+bands 8 reports 65 HS squared upper millionths 83349
+bands 16 reports 257 HS squared upper millionths 344509
+bands 32 reports 1025 HS squared upper millionths 1400261

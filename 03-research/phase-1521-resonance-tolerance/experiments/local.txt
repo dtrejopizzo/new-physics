@@ -1,0 +1,2 @@
+millionths: squared distance 787 moment 7258 timing lower 10619 marked upper 8038
+millionths: squared distance 1493 moment 7258 timing lower 10016 marked upper 8378

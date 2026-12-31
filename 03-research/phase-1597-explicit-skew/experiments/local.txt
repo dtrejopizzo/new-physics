@@ -1,0 +1,1 @@
+cosine radius 1/1000000 ratio grid 101 UU margin 36733/150000

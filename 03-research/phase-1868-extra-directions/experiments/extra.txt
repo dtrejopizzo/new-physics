@@ -1,0 +1,2 @@
+rational controls 1782
+d=3 m=1 L 9/8 u=1/100 gap at least 95959/491600

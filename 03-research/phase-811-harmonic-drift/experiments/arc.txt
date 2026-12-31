@@ -1,0 +1,2 @@
+K=2 margin 1/3
+root multiplicities through K=24 and five-step terminal frequencies through K=4 OK

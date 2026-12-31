@@ -1,0 +1,2 @@
+# Screen
+2026-12-29. Compare 1552, 1471 and 1472. Local searches including context for bath flags, monitoring and purification. GS idx/2612 failed noninteractive reauthentication. No TeX accessed. Journal search on environment-assisted metrology and monitored loss returned [probe thermometry](https://doi.org/10.1088/1367-2630/ad0e8a), title lead only. Review side information, noise monitoring, flagged channels and fermionic metrology independently. Priority open.

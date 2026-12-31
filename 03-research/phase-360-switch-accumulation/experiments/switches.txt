@@ -1,0 +1,4 @@
+cells 64 pieces 1152 uniform error upper trillionths 5316636
+cells 128 pieces 2304 uniform error upper trillionths 664580
+cells 256 pieces 4608 uniform error upper trillionths 83073
+cells 512 pieces 9216 uniform error upper trillionths 10385

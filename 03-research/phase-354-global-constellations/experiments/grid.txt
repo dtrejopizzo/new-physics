@@ -1,0 +1,3 @@
+160 46 levels, error upper in trillionths 5503681 grid reward lower in trillionths 11611596320
+320 91 levels, error upper in trillionths 1375921 grid reward lower in trillionths 11615724080
+640 181 levels, error upper in trillionths 343981 grid reward lower in trillionths 11616756020

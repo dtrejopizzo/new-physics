@@ -1,0 +1,2 @@
+# Screening
+2026-12-29. Read 1546 and compare 1543, 1545. Local search including context on cap multipliers, slew and duality. GS idx/2612 failed noninteractive reauthentication. No TeX read. Web search on semiclassical prolate turning points and Lipschitz projection approximation returned bandpass approximation leads without an equivalent theorem verified. Audit uniform prolate asymptotics and quantitative spectral cutoffs independently. Priority open.

@@ -1,0 +1,3 @@
+24180 98667
+4414246 4484089
+matched clock and injected electrons: active upper < .004415; passive lower > .004484

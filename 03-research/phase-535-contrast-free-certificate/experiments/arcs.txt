@@ -1,0 +1,4 @@
+near far side center ppm floored 498435 31776 732691 967585
+thresholds at 48 35 43
+availability lower ppm floored 248040
+trimmed central mass ppm floored 481193

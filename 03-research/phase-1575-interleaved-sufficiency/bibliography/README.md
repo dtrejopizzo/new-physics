@@ -1,0 +1,2 @@
+# Coverage
+2026-12-29. Read before proof. Routes and project including 01-context searched for adaptive affinity and intershot feedback. Prior phase 1497 concerns a different adaptive experiment. GS idx/2612 failed noninteractive reauthentication. Web search on interactive transcripts and rectangles returned [communication complexity lecture notes](https://www.khoury.northeastern.edu/home/viola/classes/spepf17-lectures/L12-13.pdf), snippet only. The rectangle observation is elementary. Statistical comparison, adaptive information complexity and priority remain unaudited.

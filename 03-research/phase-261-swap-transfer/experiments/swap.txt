@@ -1,0 +1,2 @@
+delta = 4175387/24000000 and L > 0.192
+201 slope allocation controls

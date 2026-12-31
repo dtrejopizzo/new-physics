@@ -1,0 +1,2 @@
+sectors 729 charge pulses <= 238
+loss ceiling at 4e-7 rad in trillionths 36253

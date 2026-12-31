@@ -1,0 +1,2 @@
+# Bibliography
+2026-12-30. GS listados/physics/quant-ph/quant-ph-202[2-6].md sampled non-Gaussian bath, fermionic cumulant and influence, multi-time correlation and error-bound titles. Leads 2312.00376, 2502.19137, 2504.08068 and 2605.03011. Index leads only. No priority clearance. Local records, context and routes screened for Grassmann cumulants, graded derivatives and non-Gaussian bath bounds. See 1808 B. Full-text comparison pending.

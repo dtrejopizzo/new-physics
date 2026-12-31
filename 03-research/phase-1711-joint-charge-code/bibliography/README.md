@@ -1,0 +1,2 @@
+# Coverage
+2026-12-30. Research and context search collective dephasing and decoherence-free subspace found 1292 and 823. Related internal controls 1654–55 and 1709–10. GS idx/2612 failed reauthentication. APS search found Zanardi and Rasetti, [Noiseless Quantum Codes](https://doi.org/10.1103/PhysRevLett.79.3306), PRL 79 (1997), abstract on collective environments and decoupled subspaces. Protection by symmetry is prior art. Full review of fermionic encoders, simultaneous estimation and priority pending.

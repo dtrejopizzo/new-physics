@@ -1,0 +1,2 @@
+# Coverage
+Read after design. On 2026-12-29 searched project and context for cyclic disclosure, posterior Fisher laws and leakage harmonics. Direct inputs are [1463](../../phase-1463-late-exchange/FINAL-MEMO.md) and [1464](../../phase-1464-five-phases/FINAL-MEMO.md). GS arxiv-kb-tex/idx/2612 required reauthentication. No TeX inspected. APS search on two-fermion decompositions surfaced [a four-mode lead](https://doi.org/10.1103/PhysRevA.100.062104) via snippet only. Priority OPEN including restricted discrimination and fermionic concurrence.

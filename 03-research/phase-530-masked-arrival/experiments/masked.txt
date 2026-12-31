@@ -1,0 +1,6 @@
+routing error 12861 ppm floored
+tail 54 ppm floored
+lower 382601 ppm floored
+upper 143054 ppm floored
+gap 239547 ppm floored
+moment slope 359344 ppm floored

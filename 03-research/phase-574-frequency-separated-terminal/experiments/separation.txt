@@ -1,0 +1,2 @@
+event upper trillionths 6482
+radius reduction factor 20000000000000

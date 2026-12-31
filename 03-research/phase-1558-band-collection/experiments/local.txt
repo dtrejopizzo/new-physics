@@ -1,0 +1,2 @@
+tail upper in trillionths 7
+risk penalty upper, risk upper, reduction floor in millionths 640 43695 555531

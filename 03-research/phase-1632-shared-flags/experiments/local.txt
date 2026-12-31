@@ -1,0 +1,8 @@
+stream 11/100 worst case certified False null risk x1e9 3582776680010752 3951453085387954
+mixture 11/100 cross excess per train x1e9 0
+stream 9/10 worst case certified True null risk x1e9 178410801 178410803
+mixture 9/10 cross excess per train x1e9 8119502523
+stream 19/20 worst case certified True null risk x1e9 115763694 115763695
+mixture 19/20 cross excess per train x1e9 759666562
+stream 49/50 worst case certified True null risk x1e9 90271906 90271907
+mixture 49/50 cross excess per train x1e9 -673386175

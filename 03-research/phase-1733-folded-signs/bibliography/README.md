@@ -1,0 +1,2 @@
+# Coverage
+2026-12-30. Local searches of context, routes and research for conditional coincidence and hypergeometric overlap. [1731](../../phase-1731-resolved-words/FINAL-MEMO.md) supplies the table. GS idx/2612 token refresh failed. Web query excluding arxiv.org for folded normal Fisher information missing conditional variance surfaced general distribution material. No Gaussian approximation used. Priority OPEN.

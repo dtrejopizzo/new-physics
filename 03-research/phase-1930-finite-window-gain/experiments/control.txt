@@ -1,0 +1,3 @@
+b 1 scaled reward above 501007 millionths
+b 19/20 scaled reward above 525643 millionths
+gain lower bound 2187/156218750000000000000

@@ -1,0 +1,1 @@
+Both square completions pass. Original below 0.095. Revised above 0.096.

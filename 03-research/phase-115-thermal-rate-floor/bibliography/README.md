@@ -1,0 +1,3 @@
+# Bibliography
+
+2026-12-27. GS quant-ph metadata search for flying electron, electron quantum optics, quantum Hall edge and single-electron source. Followed [005](../../phase-005-detector-response/bibliography/DEVICE-REVIEW.md) to J. Waldie et al., Measurement and control of electron wave packets from a single-electron source (2015 preprint 1503.07140, prior review v3). GS idx/1503 shard 014, tex/1503/arXiv_src_1503_014.tex.tar.xz, TeX SHA256 334a50b1da465b272d51b8ae6a63b99cfc2bf9a40bea348194ac9aee16439c2f, bucket revision unspecified. CITED line 113 experimental setup and line 149 sampling structure. This is an experimental scale comparison, not evidence for the proposed gate. Broader device, controls and priority audit remains open.

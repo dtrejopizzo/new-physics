@@ -1,0 +1,2 @@
+# Priority screen · 2026-12-30
+Read after design. The prefix method comes from [1066 B–C](../../phase-1066-finite-reservoir-stability/FINAL-MEMO.md), with a different obstruction. GS idx/2612 failed noninteractive reauthentication. External search fermionic linear optics adaptive measurements Slater determinant occupation returned Fermionic Linear Optics Revisited (quant-ph/0403031, search abstract on simulation and measurement restrictions). Full text, related adaptive discrimination and priority audit pending. No imported theorem.

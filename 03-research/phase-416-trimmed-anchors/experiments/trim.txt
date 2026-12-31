@@ -1,0 +1,8 @@
+resets 1 anchors 4 length 25000 upper millionths 26056
+resets 2 anchors 8 length 12500 upper millionths 45924
+resets 3 anchors 12 length 8333 upper millionths 65520
+resets 4 anchors 16 length 6250 upper millionths 84959
+resets 5 anchors 20 length 5000 upper millionths 104302
+resets 6 anchors 24 length 4166 upper millionths 123591
+resets 7 anchors 28 length 3571 upper millionths 142805
+resets 8 anchors 32 length 3125 upper millionths 161962

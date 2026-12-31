@@ -1,0 +1,2 @@
+# Coverage · 2026-12-29
+Read [085](../../phase-085-capture-action/), [200](../../phase-200-occupied-line-loader/) then [1287](../../phase-1287-fixed-source-criterion/). Project and context queries for multimode capture, backward recurrence and Vandermonde slew. GS arXiv idx/2612 failed reauthentication. No source TeX checked. APS search for Yamamoto James zero dynamics passive memory was inconclusive. No claim of priority for inverse loading or interpolation. DERIVED.

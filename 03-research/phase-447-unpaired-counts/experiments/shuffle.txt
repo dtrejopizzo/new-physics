@@ -1,0 +1,7 @@
+TV below 19/1000 risk above 981/2000
+binary shuffle size 1 passed
+binary shuffle size 2 passed
+binary shuffle size 3 passed
+binary shuffle size 4 passed
+binary shuffle size 5 passed
+binary shuffle size 6 passed

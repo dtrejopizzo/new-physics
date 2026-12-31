@@ -1,0 +1,2 @@
+# Search record
+2026-12-31. Read [2001](../../phase-2001-common-return/LAW.md) and compare [803](../../phase-803-quantum-record-recovery/FINAL-MEMO.md). Project, routes and context screened for rare-event, pairwise and subset recovery. GS arxiv-kb-tex/idx/1701 token refresh failed. Local /tmp/1829-earlier.md recoverability titles concerned fidelity, multipartite systems and entropy. Full text, list decoding, approximate Blackwell comparison, multi-hypothesis testing and priority audit pending. No originality claim.

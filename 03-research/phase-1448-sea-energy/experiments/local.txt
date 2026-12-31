@@ -1,0 +1,3 @@
+scattering energy upper 29250000000
+total upper 29250024192
+total lower 15528447/20000

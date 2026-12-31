@@ -1,0 +1,2 @@
+# Coverage
+2026-12-30. Read after design. Local search for adjacent coherence, environmental fidelity and redundant binary clocks including context reached 1282, 873, 566 and 1606. Web search for Higgins Berry nonadaptive phase estimation repeated powers reached a [Griffith repository paper](https://research-repository.griffith.edu.au/bitstream/10072/30941/1/58562_1.pdf), page 18 snippet on repeated phase measurements. This is a priority lead only. GS idx/2612 failed noninteractive reauthentication. No novelty claim or independent clearance.

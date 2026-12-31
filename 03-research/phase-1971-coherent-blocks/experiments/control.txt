@@ -1,0 +1,1 @@
+121 trace identities, 510 word pairs, 44 mask counts and inverse margin passed

@@ -1,0 +1,2 @@
+optimal populations 8/57 65/114 11/38
+mean zero and exact stationary equation passed

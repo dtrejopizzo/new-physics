@@ -1,0 +1,4 @@
+endpoint outward millionths 673667 673668
+quadratic at two thirds [Fraction(249, 398), Fraction(1203, 3184), Fraction(-5139, 3184)]
+leading constants 199 17531/105
+off-diagonal slope 1/25 central trace 4/199

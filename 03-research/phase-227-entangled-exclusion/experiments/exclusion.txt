@@ -1,0 +1,2 @@
+sufficient exclusion endpoint in trillionths 209208120644 209208120645
+negative partial transpose eigenvalue before normalization -1113470239/1000000000000

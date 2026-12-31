@@ -1,0 +1,2 @@
+trine uniform local total 5/8 11/18 7/12 ancilla gain 1/36
+993 tensor choices passed

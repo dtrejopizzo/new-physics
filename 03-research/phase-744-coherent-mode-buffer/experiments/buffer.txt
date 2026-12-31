@@ -1,0 +1,2 @@
+entry error, real sea, imaginary sea 5001/6250000 16/9375 1/1250
+information per gain lower 261872103168000000/111296180458363 integer floor 2352

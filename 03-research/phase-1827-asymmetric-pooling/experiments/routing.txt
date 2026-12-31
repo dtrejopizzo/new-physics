@@ -1,0 +1,15 @@
+flag range 47/50 24/25 partner range 0 1/2 leaves 1
+flag range 24/25 49/50 partner range 0 1/2 leaves 1
+flag range 49/50 1 partner range 0 1/2 leaves 4
+uncorrected edge Gram, reciprocal domination, off-grid checks OK
+triangle 1
+940 950 1
+950 960 1
+960 970 1
+970 980 4
+980 985 4
+985 990 4
+990 995 4
+995 999 1
+999 1000 1
+triangle and nine strips, off-grid values and example ranks OK

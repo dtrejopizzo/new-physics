@@ -1,0 +1,7 @@
+0 necessary width at least 201
+50000 necessary width at least 59
+90000 necessary width at least 11
+98000 necessary width at least 2
+99000 necessary width at least 1
+Last excluded qubit cut 98952
+One-cut upper in trillionths 17599996

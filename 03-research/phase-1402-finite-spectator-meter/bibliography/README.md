@@ -1,0 +1,2 @@
+# Coverage
+After design. 2026-12-29. Routes, project and context search for binomial pointer, collective spin pointer and Dicke register. Direct comparison RS1401 and CU1388. GS idx/2612 failed reauthentication. Web search for spin measurement backaction located [Reduced spin measurement back-action for a phase sensitivity ten times beyond the standard quantum limit](https://www.nature.com/articles/nphoton.2014.151), Nature Photonics (2014), abstract snippet on collective spin measurement. Different platform. Full texts, electronic synthesis and priority pending.

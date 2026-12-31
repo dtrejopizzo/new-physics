@@ -1,0 +1,2 @@
+# Screen
+Read before proof. Project and context searches path mixing and noncommuting pointer found 1368, 1522 and 1664. Route search points to 1664-3. GS idx/2612 failed reauthentication. Web search optimal quantum control dephasing qubit rotations Fisher information returned Admissible Optimal Control for Parameter Estimation in Quantum Systems, opening excerpt. Full priority comparison pending.

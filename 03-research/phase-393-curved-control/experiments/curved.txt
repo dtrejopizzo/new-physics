@@ -1,0 +1,2 @@
+depth parameter 9 rotation 1423830173/1953125000000000 scalar 81/1000000000 risk ceiling trillionths 656929653
+depth parameter 3 rotation 77/100000000 scalar 9/100000000 risk ceiling trillionths 656937984

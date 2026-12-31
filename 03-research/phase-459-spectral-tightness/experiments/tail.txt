@@ -1,0 +1,2 @@
+upper absolute remainder constant in millionths 1677938
+relative error below one tenth from 10000

@@ -1,0 +1,2 @@
+# Search
+Read before proof. Project and context partial readout and weak readout searches found 1374, 923 and 1666. Route search identified 1666-3. GS idx/2612 failed reauthentication. Web search sequential weak measurements feedback qubit Fisher information returned Fisher information rates in sequentially measured quantum systems, DOI 10.1088/1367-2630/ad345c excerpt. No full priority comparison. Priority OPEN.

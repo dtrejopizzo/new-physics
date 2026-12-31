@@ -1,0 +1,3 @@
+necessary pairs 99/100 161
+necessary pairs 499999999847/500000000000 161
+one-arm ceiling 3/4

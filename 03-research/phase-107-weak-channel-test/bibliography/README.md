@@ -1,0 +1,3 @@
+# Bibliography
+
+2026-12-26. GS quant-ph metadata search for channel steering, instrument assemblage and incompatible instruments. Marco Piani, Channel Steering (2014 preprint 1411.0397), GS idx/1411 shard 001, tex/1411/arXiv_src_1411_001.tex.tar.xz, full TeX SHA256 1ff64255d8566c043aac62a3c76967b9c04376b27edda6f2c853331c4f816d4c, revision unspecified. CITED lines 223–234 define channel assemblages and common instruments with classical postprocessing. That definition is prior work. 1504.03210, 1707.09237 and 2112.03717 are follow-up leads only. Priority on restricted preparations and finite testing unresolved.

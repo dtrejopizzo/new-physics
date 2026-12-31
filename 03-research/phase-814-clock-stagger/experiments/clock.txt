@@ -1,0 +1,2 @@
+electrons 100000 risk 32/125 reward 117/125
+surviving total-zero words [(-2, 1), (-1, 4), (0, 9), (1, 4), (2, 1)]

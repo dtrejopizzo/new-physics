@@ -1,0 +1,6 @@
+1 slope x1000, upper ceil and pair lower floor x1e9 22904 22964
+2 slope x1000, upper ceil and pair lower floor x1e9 22910 22964
+3 slope x1000, upper ceil and pair lower floor x1e9 22919 22964
+4 slope x1000, upper ceil and pair lower floor x1e9 22933 22964
+5 slope x1000, upper ceil and pair lower floor x1e9 22950 22964
+6 slope x1000, upper ceil and pair lower floor x1e9 22970 22964

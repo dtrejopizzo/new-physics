@@ -1,0 +1,2 @@
+# Screening
+2026-12-29. Start with 1519 and 1518. Local traced overlap and scattering overlap searches including context pointed to 1519. GS idx/2612 failed noninteractive reauthentication. No TeX inspected. Web search for collisional decoherence, scattering amplitudes and packet overlap surfaced [Decoherence of high-ℓ Rydberg wave packets](https://doi.org/10.1088/0953-4075/44/18/184002), abstract snippet only, different noise setting. No priority inference. Time-dependent scattering estimates and resonant gate literature remain to audit.

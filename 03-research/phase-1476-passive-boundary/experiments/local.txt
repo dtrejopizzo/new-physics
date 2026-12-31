@@ -1,0 +1,4 @@
+floor 1/2 second weight 141/373 constant 17531/105 paid risk 84149357/47628000000
+floor 3/5 second weight 107/368 constant 246100/1579 paid risk 3165391253/1914809088000
+floor 2/3 second weight 647/2735 constant 353909/2387 paid risk 4302745229/2734929120000
+floor 7/10 second weight 433/2057 constant 1309825/9067 paid risk 12095633989/7892206944000

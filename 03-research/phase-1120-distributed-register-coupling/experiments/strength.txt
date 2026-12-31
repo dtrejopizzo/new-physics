@@ -1,0 +1,5 @@
+4 equal squared strengths and inverse lower bound passed
+8 equal squared strengths and inverse lower bound passed
+16 equal squared strengths and inverse lower bound passed
+32 equal squared strengths and inverse lower bound passed
+64 equal squared strengths and inverse lower bound passed

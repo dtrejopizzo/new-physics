@@ -1,0 +1,2 @@
+boxes 127
+active upper < 25/36, all orientation penalties absorbed

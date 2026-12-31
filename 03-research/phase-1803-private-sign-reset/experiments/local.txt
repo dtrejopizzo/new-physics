@@ -1,0 +1,7 @@
+mode upper trillionths 274
+projection TV upper trillionths 87361361
+retention upper trillionths 400000018
+shift upper trillionths 10100201
+pattern TV upper trillionths 14471866138
+joint risk upper trillionths 8545903930
+separate risk lower trillionths 1059851753008

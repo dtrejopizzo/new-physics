@@ -1,0 +1,1 @@
+net lower bound per triggered first slot 3010741637/62500000000

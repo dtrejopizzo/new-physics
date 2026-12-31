@@ -1,0 +1,1 @@
+stress risk > .43; 20 intervals; all 22 exposure vectors uniform; switch bounds OK

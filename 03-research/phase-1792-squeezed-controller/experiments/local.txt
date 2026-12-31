@@ -1,0 +1,2 @@
+occupation upper ppm 49196378
+residual 1/12500 uniform error 233/25000

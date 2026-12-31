@@ -1,0 +1,2 @@
+# Screen
+2026-12-29. Compare 1541 D and 1540 C. Local search including context for endpoint compensation, geodesic deficit and spherical stability. GS idx/2612 failed noninteractive reauthentication. No TeX inspected. Web search on geodesic energy gaps and quantum control surfaced general stability results without a verified equivalent. Audit quaternion control, Fourier concentration and quantitative geodesic rigidity. Priority open.

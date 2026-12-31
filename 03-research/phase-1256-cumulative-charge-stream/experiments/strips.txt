@@ -1,0 +1,2 @@
+Fixed multiplicity sectors checked 1248
+Subset variance checks through sixteen slots

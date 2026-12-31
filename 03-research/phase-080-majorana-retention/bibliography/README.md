@@ -1,0 +1,3 @@
+# Bibliography
+
+Read after design. 26 December 2026. GS quant-ph index screened for discrimination and distinguishability with Majorana, Bogoliubov and fermionic Gaussian. Rechecked [MS1 antecedents](../../phase-079-paired-stability/bibliography/) and the GS source of Vishnu Iyer, Bryan O’Gorman, Ojas Parekh, Kevin Thompson and Andrew Zhao, Optimal testing of fermionic and bosonic Gaussian states (2026), preprint 2609.39113, cached TeX SHA256 12dac638766d400f94c2b1326bb5d44f886dad40704c982fbfc260fdc68fe56e, lines 1187–1212 and 1284–1298. That property-testing comparison addresses membership rather than a fixed pair of hypotheses. No priority clearance against Kähler geometry, superselection and symmetry reference literature.

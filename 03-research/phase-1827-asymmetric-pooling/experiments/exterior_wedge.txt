@@ -1,0 +1,5 @@
+local, projected single and raw double exterior rows 90
+saturating trace reduction 1/100 216763/4357640163
+saturating trace reduction 13/25 36632947/426272547
+saturating trace reduction 11/20 26228323/277443723
+saturating trace reduction 9/10 17557803/80471203

@@ -1,0 +1,2 @@
+penalty upper, disk risk upper, oracle lower, reduction lower in millionths
+427 43482 97880 555773

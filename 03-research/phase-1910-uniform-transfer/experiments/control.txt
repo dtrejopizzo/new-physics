@@ -1,0 +1,10 @@
+2 Fisher upper 1/180 entropy lower 1/13312 ratio lower 45/3328
+4 Fisher upper 1/2244 entropy lower 1/102400 ratio lower 561/25600
+8 Fisher upper 1/33540 entropy lower 1/802816 ratio lower 8385/200704
+16 Fisher upper 1/527364 entropy lower 1/6356992 ratio lower 131841/1589248
+32 Fisher upper 1/8400900 entropy lower 1/50593792 ratio lower 2100225/12648448
+64 Fisher upper 1/134266884 entropy lower 1/403701760 ratio lower 33566721/100925440
+128 Fisher upper 1/2147680260 entropy lower 1/3225419776 ratio lower 536920065/806354944
+256 Fisher upper 1/34360524804 entropy lower 1/25786580992 ratio lower 8590131201/6446645248
+512 Fisher upper 1/549758959620 entropy lower 1/206225539072 ratio lower 137439739905/51556384768
+1024 Fisher upper 1/8796105605124 entropy lower 1/1649535877120 ratio lower 2199026401281/412383969280

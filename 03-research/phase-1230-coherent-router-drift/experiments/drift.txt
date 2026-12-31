@@ -1,0 +1,2 @@
+Null mean at most 20151/100000 power mean at least 23337/100000
+Two tails each below 1/300. Total error below 1/150 per direction.

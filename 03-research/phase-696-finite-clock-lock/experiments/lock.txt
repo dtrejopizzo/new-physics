@@ -1,0 +1,2 @@
+curvature lower 19/128 used 1/8 risk constant 100
+emissions 100000 joint error upper 400/50001

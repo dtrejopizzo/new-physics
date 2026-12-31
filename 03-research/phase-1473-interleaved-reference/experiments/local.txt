@@ -1,0 +1,3 @@
+reference centered MSE bound 153308399/2864971350000
+disk upper 1583551/924440000 passive lower 64277/36185540
+parity MSE upper 1831/71625

@@ -1,0 +1,545 @@
+% Standalone pdfLaTeX manuscript. No external graphics, shell commands or bibliography processor.
+\documentclass[11pt,a4paper]{article}
+\newcommand{\DoNotLoadEpstopdf}{}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=27mm,top=25mm,bottom=26mm,headheight=15pt,headsep=12pt,footskip=26pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,xcolor,graphicx,tikz}
+\definecolor{ink}{HTML}{163856}
+\definecolor{accent}{HTML}{006F71}
+\definecolor{muted}{HTML}{526779}
+\usepackage[unicode,colorlinks,linkcolor=accent,citecolor=accent,urlcolor=accent,bookmarksnumbered]{hyperref}
+\hypersetup{pdftitle={Modular access and robust discrimination with two fermion counters},pdfauthor={}}
+\newcommand{\tr}{\operatorname{Tr}}
+\newcommand{\HS}{\mathrm{HS}}
+\newcommand{\id}{\mathbf 1}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\newcommand{\norm}[1]{\lVert#1\rVert}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\newcommand{\ran}{\operatorname{ran}}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\topic}[1]{\par\medskip\noindent{\color{accent}\sffamily\bfseries #1}\quad}
+\newcommand{\partpage}[1]{\clearpage\section{#1}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\makeatletter
+\def\ps@research{\def\@oddhead{\small\sffamily\color{muted}FERMIONIC MEASUREMENTS\hfill III\enspace / \enspace MODULAR ACCESS}\def\@oddfoot{\small\sffamily\color{muted}Research manuscript\quad December 2026\hfill\thepage}\let\@evenfoot\@oddfoot\let\@evenhead\@oddhead}
+\makeatother
+\pagestyle{research}
+\raggedbottom
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{3pt}
+\setlength{\emergencystretch}{2em}
+\linespread{1.10}\begin{document}
+\thispagestyle{empty}
+\noindent{\sffamily\bfseries\color{accent}PAPER 03\hfill INTERNAL RESEARCH DRAFT\quad / \quad 26 DEC 2026}
+\par\noindent{\color{accent}\rule{\linewidth}{1pt}}\par
+\vspace{6mm}
+{\sffamily\bfseries\color{ink}\fontsize{25}{29}\selectfont
+\noindent Modular access and robust\\discrimination with two\\fermion counters\par}
+\medskip
+{\large\sffamily\color{muted}\noindent What survives an unknown background, a finite aperture\\and the loss of Gaussian structure?\par}
+\bigskip
+\noindent{\sffamily\bfseries\color{accent}ABSTRACT}\par
+\noindent A binary signal can change a fermionic covariance on just two modes while its optimal readout uses other modes. We ask whether a single receiver can exploit those correlations without learning the background on each trial. For a faithful quasifree reference, exact retention on the signal plane is equivalent to invariance under its modular group. A weighted spectral integral quantifies the gain. For a conjugation-symmetric family the decisive quantity is the distance from zero to the closed convex hull of a column of correlations with the complementary modes. Positive distance guarantees that the optimal fixed pair exists and strictly outperforms every fixed receiver retaining an individually optimal mode. Zero distance rules out a uniform advantage.
+
+For one spectator mode we solve the game even with private random switching. At 80\% transmission an explicit fixed pair guarantees 76.088\% correct decisions over a continuous phase arc, compared with 75.988\% for the best retained-mode reader told the phase. These are model predictions. We derive the aperture limits at zero and positive temperature and construct counterexamples to universal claims based on midpoint flow or scalar relative spectra. The results concern access to binary information. They leave canonical preparation uncertainty intact.
+
+\bigskip
+\noindent{\color{ink}\rule{\linewidth}{.5pt}}\par
+\noindent\textbf{Reading guide.} Sections 1--5 develop the measurement law and its proof. Sections 6--8 give the sharp phase criterion, an experimental comparison and its interpretation. Appendices A--H cover the limits, calibration, spacetime interpretation, higher correlations and shared decisions. Earlier manuscripts are cited as I and II. All probabilities are unconditional unless indicated.
+
+\vfill
+\noindent{\small\color{muted}Version 1.0 \enspace / \enspace Theoretical analysis and reproducible predictions. Independent priority assessment, experimental validation and external peer review remain open.}
+
+\partpage{Which information is actually accessible?}
+Suppose two possible electron wave packets have identical time and energy densities. A draw from either density, with equal prior odds, gives no advantage in deciding which packet was sent. A coherent mode counter measures a different observable. It can respond to a phase that disappears in both densities. The question here is whether the surrounding filled modes help a receiver that does not know their precise state.
+
+We use a separable complex one-particle space $\mathcal H$ with inner product linear on the right. The canonical anticommutation relations (CAR) give $\{a(f),a^\dagger(g)\}=\ip f g\id$. For a unit mode $f$, the occupation $n_f=a^\dagger(f)a(f)$ is a projection. Orthogonal modes give commuting occupations. One trial uses one preparation and two such counters, with outcomes $00,01,10,11$. The no-click word counts. We allow a fixed classical decision on the outcome. We do not assume access to lost particles.
+
+A gauge-invariant quasifree state is determined by a contraction $0\le K\le\id$ with $K_{ij}=\langle a_j^\dagger a_i\rangle$. Joint occupation moments are determinants of the corresponding compressions. Independent vacuum attenuation with common transmission $0<\eta\le1$ replaces each measured compression by $\eta K$ on those modes. Here $P_y$ denotes an orbital projector, whereas $K$ is a covariance and need not have trace one. We assume a fixed contrast
+\begin{equation}
+ K_\pm=C\pm\tfrac d2 D,\qquad D=P_e-P_v,\quad
+ P=P_e+P_v,\quad Q=\id-P,\quad d>0,                         \label{pair}
+\end{equation}
+where $e,v$ are orthonormal, $P_y=|y\rangle\langle y|$ and both hypotheses are contractions. The same nuisance parameter specifies $C$ for either label. The midpoint of two covariances need not specify the mixture of the two many-body states.
+
+For a fixed plus decision effect $E$, define the signed advantage $V=\omega_+(E)-\omega_-(E)$. With equal priors the success probability is $(1+V)/2$. Optimizing the decision on a fixed record gives total variation (TV). When the background is unknown the decision is fixed \emph{before} taking the worst case. Maximizing separately for each background would supply free side information.
+
+\topic{What changes from earlier work?}
+Manuscript I \cite{one} identifies the exact two-mode sufficiency criterion. Manuscript II \cite{two} optimizes both modes for a specified covariance. Keeping the modes with maximal covariance difference is a natural benchmark in fermionic truncation \cite{zhang}. We study a common receiver across a family of covariances. General minimax detection \cite{eldar,nakahira} provides a comparison, but a mixture of two different mode planes need not act on a single plane. We keep this physical restriction explicit.
+
+\partpage{A modular criterion with a measurable lower bound}
+Let $A$ be the reference filling before losses, with $C-A=P(C-A)P$. Write $B=QAP=QCP$. Let $V_P$ allow every decision on the two signal modes and $V_{\rm full}$ every CAR effect after the common loss. Order the labels so that $\beta_0=C_{ee}-C_{vv}\ge0$.
+
+\begin{theorem}\label{known}
+There is a designed pair retaining one signal mode for which
+\begin{equation}
+ V_P=\eta d(1+\eta\beta_0),\qquad
+ \frac{\eta^3d}{4}\norm B_{\HS}^2
+ \le V_{\rm pair}-V_P\le V_{\rm full}-V_P\le4\eta\norm B_1 . \label{sandwich}
+\end{equation}
+If $A$ and $\id-A$ have zero kernel, equality $V_{\rm full}=V_P$ holds precisely when the signal CAR algebra is invariant under the entire reference modular group.
+\end{theorem}
+\begin{proof}
+For the occupations of $e,v$, the one-particle contrast is diagonal. The double-click difference is $-\eta^2d\beta_0$ and the other differences follow by subtraction. The two-mode density difference is diagonal by gauge invariance and the vanishing off-diagonal contrast. Its positive part gives $V_P$.
+
+For $y=e,v$ let $r_y=\norm{By}$ and, when nonzero, $w=By/r_y$, $c=\ip w{Cw}$. Retain the other mode. Rotate $y$ toward $w$ with sign plus for $e$, minus for $v$. The four-word determinant formula in Section 4 bounds the improvement divided by $\eta d$ from below by the top eigenvalue $\lambda$ of
+\[
+ \begin{pmatrix}\eta\beta_0&\eta r_y\\ \eta r_y&-u\end{pmatrix}
+ \quad\text{minus }\eta\beta_0,\qquad
+ u=\begin{cases}\eta c&y=v,\\1-\eta c&y=e.\end{cases}
+\]
+Indeed maximizing the quadratic form on $(\cos\theta,\sin\theta)$ chooses $2\theta=\operatorname{atan2}(2\eta r_y,\eta\beta_0+u)$. The form is at most one by the occupation bounds (I). Thus $\lambda-\eta\beta_0=\eta^2r_y^2/(\lambda+u)\ge\eta^2r_y^2/2$. Choose the larger column norm.
+
+For the upper bound append the common spectator marginal to each restricted state. On every finite extension the covariance change consists of the two off-diagonal blocks with trace norm at most $2\eta\norm B_1$. The mixed Gaussian trace-distance bound \cite{bittel} gives half state norm at most $2\eta\norm B_1$ per hypothesis (the Majorana trace norm is four times the complex change). Apply the triangle inequality and density of finite CAR algebras. At $B=0$ the extension is exact by determinant factorization. The modular identification follows below.
+\end{proof}
+
+\partpage{What the modular motion measures}
+For the faithful background define
+\[
+ h=\log((\id-A)/A),\quad f(x)=(1+e^x)^{-1},\quad U_u=e^{-\ii u h}.
+\]
+The self-adjoint spectral multiplier $h$ has domain $\{z:\int x^2\,\dd\ip z{E_h(x)z}<\infty\}$, dense by spectral cutoffs. In the Araki--Wyss representation \cite{der}, with $\gamma=A/(\id-A)$, the modular operator is the fermionic second quantization of $\gamma\oplus\overline{\gamma^{-1}}$. Under $\sigma_u(X)=\Delta^{\ii u}X\Delta^{-\ii u}$ a creation vector transforms by $U_u$. The second component acts on the conjugate space with annihilation antilinear. This fixes the sign. The parameter $u$ is dimensionless.
+
+The condition $B=0$ is reduction of $A$ by $P$, equivalent by spectral calculus to invariance of $\ran P$ under all $U_u$. Conversely both signs of $u$ give reduction of the group and hence its spectral projections. A creation vector outside the plane has nonzero anticommutator with a complementary annihilator, unlike any odd plane element. This proves the algebraic equivalence in Theorem~\ref{known}. No commutator of unbounded operators is needed.
+
+\topic{Quantitative content}
+Use the ordered matrix measure $\Sigma(\dd x)=P E_h(\dd x)P|_{\ran P}$ and $\mu(\dd x,\dd y)=\tr[\Sigma(\dd x)\Sigma(\dd y)]$. Its density relative to the product of trace measures is nonnegative by positivity of the matrix densities. Both marginals are $\tr\Sigma$. Subtracting the squared norm of the compressed column gives for bounded $g$
+\begin{equation}
+ \norm{Qg(h)P}_{\HS}^2=\tfrac12\iint |g(x)-g(y)|^2\,\dd\mu . \label{kernel}
+\end{equation}
+Put $L(u)=\norm{QU_uP}_{\HS}^2$, $\delta_R=\tr\Sigma(|x|>R)$ and $m_R=1/(4\cosh^2(R/2))$. On the central square $|f'|\ge m_R$. The squared phase difference is bounded by four on the complement, whose measure is at most $2\delta_R$. Equations \eqref{sandwich}--\eqref{kernel} give, for $u\ne0$,
+\[
+ V_{\rm pair}-V_P\ge \frac{\eta^3d\,m_R^2}{4u^2}[L(u)-4\delta_R]_+ .
+\]
+This is positive for some $R$ whenever $L(u)>0$. It requires spectral calibration. For example take $h=\operatorname{diag}(0,2\pi,0)+c\id$, $e=(1,1,0)/\sqrt2$, $v=(0,0,1)$, $C=f(h)+P/2$, $d=1/2$, $c\ge2$. These are physical contractions. The plane returns at $u=1$ and leaks by one at $1/2$, independently of $c$. Yet $\norm B_{\HS}=|f(c)-f(c+2\pi)|/2\to0$. Even the complete plane orbit misses the spectral origin.
+
+\partpage{A fixed receiver for an unknown background}
+Assume a nonempty family of midpoints in \eqref{pair} and a common conjugation $J$ exchanging $e,v$ with $JCJ=C$. This is an assumption on the whole midpoint, including any signal correction. The plane diagonals coincide. Write $r=QCv$, so $QCe=Jr$. Define
+\[
+ s=\operatorname{dist}\!\left(0,\overline{\operatorname{conv}}\{QCv:C\text{ admissible}\}\right).
+\]
+The weights are real. This distance is unchanged by simultaneous unitary transport. Let $f_0,f_2$ be the best worst-case signed advantages divided by $\eta d$ for fixed pairs retaining one individually optimal mode and for free pairs, respectively. The decoder is also fixed.
+\begin{theorem}\label{robust}
+Both optima are attained. If $s=0$ then $f_0=f_2=1$. Otherwise
+\[
+ 1+\eta s^2/(1+s^2)\le f_0<f_2\le1+\sqrt2\eta s.
+\]
+\end{theorem}
+
+\topic{Reduction to one word}
+Diagonalize the plane compression of $D$ with eigenvalues $t,-u$, $0\le t,u\le1$. For its eigenvectors $x,y$ set $j=\eta(t C_{yy}-u C_{xx})$. Expansion about the midpoint gives
+\[
+\begin{array}{c|rrrr}
+ \text{word}&11&10&01&00\\ \hline
+ (\Pr_+-\Pr_-)/(\eta d)&j&t-j&-u-j&j-t+u .
+\end{array}
+\]
+The one-particle block difference is diagonal in this basis independently of $C$. Every binary effect thus reduces to a randomized word decision. Since $-u\le j\le t$, include $10$ and exclude $01$ from the plus event. With probabilities $p,q$ on $11,00$ the score is $t-j+(p+q)j+q(u-t)$. At fixed sum choose the favorable endpoint of $q$, independently of $C$. This interpolates one of $t-j,u+j$ with a constant $t$ or $u$ at most one. Above one the branch alone suffices. Applying $J$ exchanges branches simultaneously across the family. Thus we optimize $F=t-j$ and guess plus exactly on $10$. When $tu=0$ no branch exceeds one.
+
+\topic{A graph over the signal}
+If $tu>0$ the projection onto the signal plane is invertible since any vector in its kernel would annihilate the compression of $D$. Write the graph basis as $e+h,v+k$ for $h,k\in Q\mathcal H$. Retaining $e$ or $v$ means $h=0$ or $k=0$. Counting uses the orthonormal eigenbasis above. Let $M$ be the Gram matrix of $h,k$, $H=M_{11},K=M_{22},Z=|M_{12}|^2$ and $L=\det(\id+M)$. Put
+\[
+ b=\sqrt{(2+H+K)^2-4Z},\qquad \ell=(2+H+K-b)/2.
+\]
+The generalized eigenvalue equation gives $tL=1+K-\ell$. The raw double-click determinant difference divides by $L$ upon orthonormalization.
+
+\partpage{Existence and strict improvement}
+Write $B_c=QCQ|_{Q\mathcal H}$. Substitution of the graph vectors gives, for $f\ge1$,
+\begin{align}
+ L(F-f)&=1-f+2\eta\Re\{\ip{Jr}h-\ip r k\}-p_f(M) \notag\\
+ &\quad-\ip h{(f\id-\eta B_c)h}-\ip k{((f-1)\id+\eta B_c)k},\label{graph}\\
+ p_f(M)&=f\det M+\ell,\qquad 0\le p_f(M)\le fHK .\notag
+\end{align}
+The bound uses $\ell=2Z/(2+H+K+b)$. The derivative of $p_f$ in the real trace pairing has diagonal $fK-\ell/b,fH-\ell/b$ and off-diagonal $-(f-1/b)M_{12}$. The diagonals are nonnegative since $\ell\le\min(H,K)$ and $b\ge2$. Its determinant is $f^2\det M+\ell[f(b+2)-1]/b\ge0$. Thus $p_f$ increases in positive matrix order.
+
+\begin{proof}[Proof of Theorem~\ref{robust}]
+Let $r_0$ be the nearest hull point. Projection gives $\Re\ip{r_0}r\ge s^2$. At $f=1$ take $h=0,k=-r_0$ for the lower bound. For the upper bound average over finite mixtures approaching $r_0$ and discard the nonnegative costs. With $x^2=H+K$ the excess is at most $2\sqrt2\eta sx/(1+x^2)$. This proves the weak bounds including equality at zero, where reading $e$ alone suffices.
+
+For $f>1$ maximize the infimum of \eqref{graph} over backgrounds. Both quadratic operators dominate $(f-1)\id$. Maximizing sequences are bounded. Take a weak subsequence with converging Gram matrices. The limiting matrix dominates the Gram matrix of the weak limit by lower semicontinuity applied to every column combination. Monotonicity of $p_f$ and weak lower semicontinuity of positive quadratic forms give upper semicontinuity for maximization, preserved under the infimum. This works also on the closed union of the two retained branches. On compact $f$ intervals above one coercivity is uniform. The optimized threshold is continuous and strictly decreasing since the slopes $-L$ are bounded on maximizing graphs and at most $-1$. It becomes negative for large $f$. For $s>0$ the explicit trial makes it positive just above one, so its unique zero gives an attained optimum.
+
+Suppose a retained maximizer has $h=0$, $\norm k^2=N$. At $f=f_0$ add $h=\epsilon Jr_0$. The increase in \eqref{graph} is at least $s^2[2\eta\epsilon-f_0(1+N)\epsilon^2]$ uniformly. For retained $v$ instead take $k=-\epsilon r_0$ and $N=\norm h^2$. Both quadratic operators are bounded above by $f_0\id$. With $\epsilon=\eta/[f_0(1+N)]$ we obtain
+\[
+ f_2-f_0\ge\frac{\eta^2s^2}{f_0(1+N)^2(1+\epsilon^2s^2)}>0 .
+\]
+This compares worst cases. It assumes no interchange of minimization and maximization.
+\end{proof}
+
+\clearpage
+\subsection*{Designing a retained reader without fitting each background}
+For the compact convex family in Appendix C assume the fixed contrast is admissible throughout and the full midpoint shares the conjugation. Retain $e$ and measure the second gate $(v-x)/\sqrt{1+\norm x^2}$ with $x\in Q\mathcal H$. Put $r_v=QCv$. For a plus decision on $10$ the normalized score is
+\[
+ 1+\eta\,\frac{2\Re\ip x{r_v}-\ip x{B_c x}}{1+\norm x^2}.
+\]
+In particular $x=r_0$ guarantees the lower bound of Theorem~\ref{robust} without using the value of the common efficiency to set the angle. If the goal is the best such setting, define
+\[
+ H_C(\gamma)=\ip{r_v}{(B_c+\gamma\id)^{-1}r_v}-\gamma,\qquad\gamma>0 .
+\]
+Assume $s>0$. The minimum over $C$ is continuous by norm compactness of the columns and compressions. It decreases at least at unit rate, is bounded below by $s^2/(1+\gamma)-\gamma$ and is negative for large $\gamma$. Let $\gamma_1$ be its unique zero, choose a minimizing $C_*$ at that value and put $x_*=(B_{c,*}+\gamma_1\id)^{-1}r_{v,*}$.
+
+For any fixed $C$, completing the square makes $H_C(\gamma)$ the maximum over $x$ of
+\[
+ J_C(x)=2\Re\ip x{r_v}-\ip x{(B_c+\gamma\id)x}-\gamma .
+\]
+At the root, differentiating $H$ along the segment from $C_*$ to any $C$ gives $J_C(x_*)-J_{C_*}(x_*)$ by the resolvent identity. Minimality makes this nonnegative, and $J_{C_*}(x_*)=0$. Conversely $J_{C_*}(x)\le0$ for every $x$, with equality only at $x_*$. Thus this gate and this background form a saddle for the specified word. The optimal gate is unique under the chosen phase convention even if the minimizing background is not.
+
+For the rule that guesses minus only on $01$, use $(v+x)/\sqrt{1+\norm x^2}$. Replace $r_v$ by $\eta r_v$ and $B_c$ by $\id-\eta B_c$ in the root problem and call its root $\gamma_2$. The decoder reduction gives $f_0=1+\max(\eta\gamma_1,\gamma_2)$. Choosing the winning branch can require knowing the efficiency.
+
+\topic{Why family information matters}
+In three modes let $C=\id/2\pm0.1(|e+v\rangle\langle w|+|w\rangle\langle e+v|)$ and $d=1/2$. Both pairs are strictly physical since $0.1\sqrt2+1/4<1/2$. Each reference moves the plane. The residuals are opposite, so no common gain survives. This is a loss of orientation information even with a perfectly stable apparatus.
+\partpage{One spectator and an uncertain phase}
+In the ordered basis $e,v,w$ take
+\begin{equation}
+ K_\pm=\begin{pmatrix}
+ 1/2\pm d/2&0&\bar z\\0&1/2\mp d/2&z\\z&\bar z&1/2
+ \end{pmatrix},\quad z\in\mathcal Z,\quad d^2/4+2|z|^2\le1/4 .\label{three}
+\end{equation}
+The eigenvalues are $1/2$ and $1/2\pm\sqrt{d^2/4+2|z|^2}$. Let $\mathcal Z$ be compact and nonempty, $z_0$ the nearest point to zero in its convex hull and $s=|z_0|$. For $a,b\ge0$ put
+\begin{align}
+ D_0&=1+a^2+b^2,\quad t=\frac{b^2-a^2+\sqrt{(b^2-a^2)^2+4D_0}}{2D_0},\notag\\
+ F_s(a,b)&=t+\frac{\eta}{D_0}\left[2s(a+b)+(a^2-b^2)/2\right]. \label{effective}
+\end{align}
+\begin{theorem}\label{saddle}
+The normalized robust optimum is $\max_{a,b\ge0}F_s(a,b)$ even allowing private random switching with the setting recorded.
+\end{theorem}
+\begin{proof}
+Every fixed binary decision has affine signed score in $z$ by determinant cancellation. Averaging couplings to $z_0$ gives an upper bound even for switching, provided the nuisance cannot depend on the private setting. For $s>0$ put $u=z_0/s$. At $z_0$ the graph $e+au w,v-b\bar u w$ aligns both cross terms optimally. The complement has dimension one, so $D_0$ and $t$ are phase independent. The result is \eqref{effective}. For actual $z$, replace $s$ by $\Re(\bar u z)\ge s$ in this same setting. Equality holds at supporting-line contacts. At zero read $e$ alone.
+\end{proof}
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[scale=.83]
+\foreach \x/\ang/\lab in {0/37/{Narrow arc},5.4/90/{Semicircle},10.8/120/{Wide arc}}{
+\begin{scope}[shift={(\x,0)}]
+\draw[gray!40] (0,0) circle(1.65);
+\fill[accent!12] (-\ang:1.65) arc (-\ang:\ang:1.65) -- cycle;
+\draw[gray!55,->] (-1.95,0)--(2,0);
+\draw[gray!55,->] (0,-1.88)--(0,1.92);
+\draw[accent,line width=1.5pt] (-\ang:1.65) arc (-\ang:\ang:1.65);
+\draw[accent,dashed] (-\ang:1.65)--(\ang:1.65);
+\fill[ink] (0,0) circle(2pt);
+\node[font=\small\sffamily\bfseries,ink] at (0,2.34){\lab};
+\end{scope}}
+\draw[ink,very thick,<->] (0,0)--(1.318,0) node[midway,above]{$s$};
+\end{tikzpicture}
+\caption{Admissible couplings and their convex hull. On a radius-$R$ arc of half-width $\alpha\in[0,\pi]$, $s=R[\cos\alpha]_+$. The endpoint average is nearest until the arc contains antipodes. For arbitrary compact phase sets strict gain requires and suffices for containment in an open semicircle by strict separation.}
+\end{figure}
+
+\partpage{An experimental comparison with a stronger rival}
+For a reader retaining $e$, the two extreme decoders yield improvements of the form $(2\eta R x-\lambda x^2)/(1+x^2)$ for aligned spectator amplitude $x\ge0$, with $\lambda=\eta/2$ or $1-\eta/2$. The smaller penalty wins. The larger eigenvalue of this two-dimensional quadratic form gives the normalized ceiling
+\[
+ g(R)=1+(\sqrt{(\eta/2)^2+4\eta^2 R^2}-\eta/2)/2 .
+\]
+This reader is told the phase. For the fixed retained reader replace $R$ by $s$, by averaging and alignment as above. The free robust reader beats $g(R)$ exactly for $s>s_c$, where
+\[
+ s_c=\min_{a,b\ge0,\ a+b>0}
+ \frac{D_0(g(R)-t)-\eta(a^2-b^2)/2}{2\eta(a+b)}.
+\]
+Indeed $\max F_s$ is continuous since slopes are bounded by $\sqrt2\eta$. It increases strictly for positive $s$ by testing the earlier optimizer. At zero it is one and at $R>0$ it exceeds $g(R)$ by Theorem~\ref{robust}. At the unique crossing a maximizing graph attains the rearranged minimum.
+
+\topic{Preselected test}
+Take $d=3/5,\eta=4/5,R=1/4,\alpha=\arccos(4/5)$. The endpoints are $z=1/5\pm3\ii/20$. Populate the eigenmodes of \eqref{three} independently at their eigenvalues. This is a mixed three-orbital preparation with mean number $3/2$. Choose the graph $e+w/5,v-3w/10$. Count in the ordered eigenbasis of its compressed $D$. The Gram determinant is $1.13$ and $t=(0.05+\sqrt{0.05^2+4(1.13)})/2.26$. The raw midpoint difference, second minus first, is $-0.175$ at each endpoint. Thus the worst success is $1/2+0.24(t+0.8(0.175)/1.13)$.
+\begin{center}
+\begin{tabular}{@{}lr@{}}
+\toprule
+Reader and information supplied & Correct decisions\\\midrule
+Signal plane & 74.000\%\\
+Retained mode, fixed & 75.347\%\\
+Retained mode, phase supplied & 75.988\%\\
+\textbf{Two free modes, fixed trial} & \textbf{76.088\%}\\\bottomrule
+\end{tabular}
+\end{center}
+The last row is attainable, not a numerical claim of global optimality. At either endpoint the probabilities of word $10$ are $0.6297164$ and $0.1079570$. Replacing the arc by opposite couplings at the same radius restores the robust optimum of $74\%$. This control leaves all one-body eigenvalues unchanged.
+
+\partpage{Validation and physical interpretation}
+\topic{How to reject the model}
+At each endpoint generate independent trials with an equiprobable random sign. The validation protocol knows the endpoint but the receiver only gets its two bits. The difference between the probabilities of $10$ predicts the signed advantage. Check both raw rates as well as overall success. In particular a drift correlated with the sign can imitate a gain and violates the design.
+
+For $n$ independent decisions at each endpoint the two empirical success rates have simultaneous error at most $\sqrt{\log(4/\epsilon)/(2n)}$ with probability at least $1-\epsilon$ by Hoeffding's inequality and the union bound. At $\epsilon=0.05$ and $n=250000$ per endpoint the radius is $0.002961$ rounded up. Add separately established bounds on source deviations, control error, unequal losses and departures from Wick factorization. Excluding the predicted value in either cell challenges the joint model. To certify superiority, both lower endpoints must exceed the relevant upper benchmark. At the nominal means this sample size resolves the fixed-reader comparison with small systematic errors. It does not resolve the $0.09974$ percentage point advantage over the informed reader. Extending the endpoint comparison to interior phases assumes the calibrated affine law.
+
+\topic{Independent computation}
+In a second evaluation, for each input diagonalize $K$ with eigenvalues $\lambda_i$ and draw an occupied set $I$ with weight $\prod_{i\in I}\lambda_i\prod_{i\notin I}(1-\lambda_i)$. Let $S$ be the overlap matrix between the output basis completed by a third orthogonal vector and the input eigenbasis. The probability of output set $J$ of the same size is $|\det S_{J,I}|^2$ conditional on $I$. Sum over both sets with the weight
+\[
+ \eta\,\id_{\{1\in J\}}(1-\eta\,\id_{\{2\in J\}}).
+\]
+This reproduces the determinant calculation of the raw event within $10^{-13}$ in binary64 for both signs, both endpoints and a reversed coupling. All example inputs are analytic. There are no fitted parameters or experimental data. The model permits arbitrary passive orbital rotations. It makes no claim about the bandwidth or dwell time needed to synthesize them.
+
+\topic{What is established}
+The decisive feature of an uncertain sea is whether its off-plane columns share a direction. Each background can have nonzero modular leakage even when their convex hull contains zero and the best common decision has no gain. The quantitative results concern a restricted statistical task. The following appendices show why neither a causal horizon nor a failure of canonical uncertainty follows, and identify what changes beyond quasifree inputs.
+
+\appendix
+\partpage{Preparation and the two aperture limits}
+For self-adjoint $X,P$ and a unit vector in both domains put $x=(X-\langle X\rangle)\psi$, $y=(P-\langle P\rangle)\psi$. Their Gram determinant gives
+\[
+ \norm x^2\norm y^2\ge(\Re\ip x y)^2+(\Im\ip x y)^2 .
+\]
+Equality means linear dependence. On a bounded interval take bounded coordinate multiplication and $-i\hbar\partial_t$ on periodic $H^1$, self-adjoint by the Fourier basis. On smooth interior compactly supported vectors both products exist and $\Im\ip x y=\hbar/2$. Equality would force a first-order homogeneous equation with a solution vanishing on an open set, hence the zero vector. A constant periodic vector is outside the commutator domain because coordinate multiplication breaks periodicity. This finite-domain control needs no infinite aperture. It does not construct a self-adjoint arrival time conjugate to a semibounded Hamiltonian.
+
+\topic{Sharp sea}
+Use the line Fourier convention $\exp(-\ii Et/\hbar)$ for synthesis. Add either normalized ray $f_\pm$ in a compact positive band to the filled negative-energy projection $A_\infty$. Assume distinct rays with identical time and energy densities. Set $d_\infty=\sqrt{1-|\ip{f_+}{f_-}|^2}$ and let $e,v$ diagonalize the difference. On the line the sea annihilates both. Equal norms imply equal signal midpoint diagonals by tracing its product with the difference. The full TV is $\eta d_\infty$.
+
+Let $W_T$ restrict to $(-T/2,T/2)$, with zero extension, and let $G_T$ be its compression to $e,v$. Restricted rays remain independent by entire continuation and have equal norm. The restricted contrast has trace zero and positive eigenvalue $d_\infty\sqrt{\det G_T}$ by congruence with $G_T^{1/2}$. Restriction commutes with attenuation, so
+\[
+ 0<V_2-V_P\le\eta d_\infty(1-\sqrt{\det G_T})
+ \le\eta d_\infty\min(1,\tr(\id-G_T)).
+\]
+Here $V_2$ optimizes two counters. Strictness follows from Appendix C. The last inequality uses $\det G_T\ge1-\tr(\id-G_T)$. For fixed signals the trace tail vanishes, bounded by four times the summed second time moments divided by $T^2$ when finite. The plane projections converge in norm by the column formula $Z(Z^*Z)^{-1}Z^*$ and the coupling tends to zero by strong convergence on these columns. Both scores approach the same nonzero limit.
+
+For $a=T/T_0$ dilate instead by $f(t)\mapsto a^{-1/2}f(t/a)$. This transports the aperture and preserves the sign of energy. The entire experiment, including the gain, is unitarily equivalent. Its energy scale shrinks as $1/a$. The fixed-pulse limit is not uniform.
+
+\partpage{Temperature changes the large-window experiment}
+Take $m_\beta(E)=(1+e^{\beta E})^{-1}$ for inverse thermal energy $\beta>0$. Add $qP_f$ to the line multiplier $A_\beta$. The sharp upper limit on $q$ follows by applying the inverse square root of $\id-A_\beta$ to the orbital,
+\[
+ q\le\left(1+\int e^{-\beta E}|\widehat f(E)|^2\,\dd E\right)^{-1}.
+\]
+Cauchy--Schwarz proves sufficiency and testing on $(\id-A_\beta)^{-1}f$ proves necessity. The relevant inverse is bounded on the compact positive band. A unit excess fails at finite temperature. Fix $0<q\le1/2$ for both temperatures. This is excess mean number.
+
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Limit of $V_2-V_P$ & Sharp sea & Fixed positive temperature\\\midrule
+Fixed incident orbitals & Zero & Strictly positive\\
+Joint dilation & Positive constant & Zero\\\bottomrule
+\end{tabular}
+\end{center}
+For fixed pulses the finite-window optimal scores converge to their line counterparts. The plane frames converge by the inverse Gram square root. Any fixed counter pair can likewise be truncated and orthonormalized, and probabilities converge by determinants. Nested windows give the opposite bound. A strictly decreasing multiplier has no eigenvectors since every level set has measure zero. No finite nonzero invariant plane exists, so Theorem~\ref{known} gives strict line gain. Bulk energy dependence suffices here.
+
+Under joint dilation the reference-coordinate multiplier $m_\beta(E/a)$ tends strongly to $1/2$. To control moving readers let $z$ run over an orthonormal reference signal basis, zero extended from $(l,r)$. Integration by parts gives $|\widehat z(E)|\le C_z/|E|$ with
+\[
+ C_z=\sqrt{\hbar/(2\pi)}\left(|z(l+)|+|z(r-)|+\int_l^r|z'|\,\dd t\right).
+\]
+Bound the multiplier deviation by $\min(1/2,\beta|E|/(4a))$. Splitting at $2a/\beta$ gives $\norm B_{\HS}^2\le\beta\sum_z C_z^2/(2a)$, hence by \eqref{sandwich}
+\[
+ V_2-V_P\le4\eta\sqrt{(\beta/a)\sum_z C_z^2}.
+\]
+Scaling $\beta$ to $a\beta$ instead restores exact equivalence. At fixed aperture the trace norm of the compressed thermal minus sharp filling is at most $T\log2/(\pi\hbar\beta)$ by integrating restricted plane-wave projectors against the absolute multiplier difference. Thus the determinant probabilities converge uniformly across counter pairs. Taking the cold limit first gives the positive sharp dilation gain. Reversing the limits gives zero.
+
+\partpage{Ordered fillings on bounded time sets}
+Let $I$ be any bounded measurable time set of positive measure. Write $X$ for time multiplication on $L^2(I)$ and $A$ for compression of a nonincreasing, essentially nonconstant occupation $m(E)\in[0,1]$. Both are bounded and self-adjoint. Let $\lambda=-\dd m$ be the finite positive measure of its drop. For the zero-extension transform $F_z(a)=(2\pi\hbar)^{-1/2}\int_I e^{\ii at/\hbar}z(t)\dd t$,
+\begin{equation}
+ \ip z{(\ii[A,X]/\hbar)z}=\int |F_z(a)|^2\,\dd\lambda(a). \label{positive}
+\end{equation}
+Indeed, modulating by $e^{-\ii\delta X/\hbar}$ shifts $F_z(E)$ to $F_z(E-\delta)$. Write $m$ as a constant plus a mixture of steps $E<a$. The derivative of each shifted expectation at zero is $-|F_z(a)|^2$. The uniform bound $|I|\norm z^2/(2\pi\hbar)$ justifies differentiation through the mixture. This compressed positive commutator differs from the full-line problem for two bounded functions of canonical operators \cite{froese}.
+
+\begin{proposition}
+$A$ has no eigenvectors, even for a single jump and disconnected $I$.
+\end{proposition}
+\begin{proof}
+On an eigenvector the commutator expectation vanishes. Positivity then makes the commutator annihilate the vector. Thus $Xz$ belongs to the same eigenspace. Repeat for every $X^nz$. At a common point of the countably many full $\lambda$-measure sets in \eqref{positive}, every derivative of $F_z$ vanishes. Bounded time support makes the transform entire, so $z=0$ by uniqueness. This argument survives a Fourier zero at the edge.
+\end{proof}
+
+Consequently every nonzero finite plane leaks at every nonzero modular time. The phase multiplier of $h$ has only countably many preimages per value. No sampled unitary has an eigenvector. This supplies the strictness in Appendix A.
+
+\topic{Uniformity}
+Normalize the limiting occupations to one and zero. Assume $\int |a|\dd\lambda(a)\le M$. For a fixed conjugate plane the map $a\mapsto QA_a v$ for a step at $a$ has norm at most one and Lipschitz constant $|I|/(2\pi\hbar)$ by the Fourier amplitude bound. The measures are tight by Markov's inequality and weakly closed by truncating the moment. Their image under integration is norm compact by uniform step approximation on bounded intervals and tight tails. It is convex and excludes zero by the proposition and conjugation. Thus $s>0$. Without the budget, edges escaping to negative infinity give strong convergence to zero and no common floor. This argument also separates the two-column blocks without conjugation, as detailed next.
+
+\partpage{How much background calibration suffices?}
+For the ordered class of Appendix C the blocks $QAP$ form a compact convex set in Hilbert--Schmidt norm by the same argument. If $B_0$ is nearest to zero, projection gives $\Re\tr(B_0^*B)\ge\norm{B_0}_{\HS}^2$. The span of the signal and $\ran B_0$ therefore needs at most four modes. Theorem~\ref{known} within it gives a positive guarantee after calibration. Rounding step positions inward on a mesh $h$ in $[-R,R]$ and sending exterior mass to zero perturbs the block by at most $\sqrt2|I|h/(2\pi\hbar)+2\sqrt2 M/R$. The margin can be approximated without guessing a smooth filling.
+
+\topic{Unordered seas}
+Let $R$ now denote any finite calibration projector containing $P$, and $b_R=\norm{(R-P)AP}_{\HS}$. Then $\norm B_{\HS}^2=b_R^2+\norm{(\id-R)AP}_{\HS}^2$. The lower bound in \eqref{sandwich} holds with $b_R$ inside $R$. On an interval include cell indicators of width $h$ in $R$. For the signal basis $e,v$,
+\[
+ \norm{(\id-R)AP}_{\HS}^2\le
+ \sum_{z=e,v}\int\min(4,(Eh/\hbar)^2)|\widehat z(E)|^2\,\dd E.
+\]
+The cell averaging error is the integrated squared difference within each cell divided by $2h$. Enlarge to all separations at most $h$, use Plancherel and $|m|\le1$. Dominated convergence makes the bound vanish uniformly over fillings.
+
+There is no comparable uniform result on the entire line for arbitrary fillings. On a bounded positive band containing the incident pair, perturb half filling by $c$ times a real sign annihilating every real and imaginary product of Fourier basis entries of $R$. Such a sign exists by Hobby--Rice \cite{hobby}. Outside the band use the sharp sea. Take $0<c<1/2$ and $q\le1/2-c$. All calibrated moments agree while the signed multiplier maps both signal vectors isometrically before multiplication by $c$ into the complement of $R$. The squared block norm changes from zero to $2c^2$. Even finite integrated excess does not replace order. For a finite interval take the flat reference on the whole line and perturb on the band. Each restricted output is still nonzero by entire continuation in frequency and then in time, though the magnitude need not be uniform.
+
+\topic{Noise}
+If the calibrated block estimate has error at most $\epsilon$ in Hilbert--Schmidt norm, use $(\widehat b_R-\epsilon)_+$ for the lower bound and $\widehat b_R+\epsilon$ for the visible part of the upper bound. A claim about the performance of an implemented rotation additionally needs a gate error budget.
+
+\clearpage
+\subsection*{A four-mode test on the line}
+When $m$ is nonincreasing a different four-mode construction works even on the entire line. In energy coordinates set $\nu(\dd E)=(|e(E)|^2+|v(E)|^2)\dd E/2$ and let $U$ multiply by its cumulative probability $u(E)$. This basis-independent rank is uniform under $\nu$. Put $D_u=QUP$. Applying \eqref{kernel} to the compressed energy spectral measure and polarizing gives
+\[
+ W=-\Re\tr(D_u^*B)
+ =\tfrac12\iint |m(x)-m(y)|\,|u(x)-u(y)|\,\dd\mu .
+\]
+Here $\mu$ has density bounded by four relative to $\nu\otimes\nu$, since the compressed matrix densities have trace two. Equal ranks therefore have zero measure. Monotonicity fixes the sign, so $W=0$ precisely when $B=0$. In particular a constant on the signal support suffices for equality. More generally retention is equivalent to a plane eigenbasis supported on level sets of $m$. Strictly decreasing thermal fillings always give $W>0$.
+
+The witness is the expectation trace of $-(D_u+D_u^*)/2$ against $A$. Diagonalizing this operator requires at most the four modes in $\ran P+\ran D_u$. Measure the occupations in two batches if only two counters are available. Real and imaginary matrix entries for a subsequent optimized rotation can be estimated with normalized pairwise sums at phases zero and $\pi/2$. These are calibration costs. The final signal decision still uses a single pair. By Cauchy--Schwarz the visible block norm is at least $W/\norm{D_u}_{\HS}$. The denominator is nonzero since a uniform rank variable has no atoms on the signal support.
+
+For a converse estimate split the squared-block integral at rank separation $t\in(0,1]$. The far contribution is at most $W/t$. For the near term bound the squared difference by its absolute value and integrate threshold indicators over levels of $m$. In uniform rank coordinates each level cuts the unit interval once. Opposite sides within separation $t$ have area at most $t^2$ counting both orders. The density bound gives
+\[
+ \norm B_{\HS}^2\le2t^2+W/t.
+\]
+Taking $t=(W/4)^{1/3}$ when $W>0$ and using rank at most two yields
+\[
+ \frac{\eta^3d W^2}{4\norm{D_u}_{\HS}^2}
+ \le V_2-V_P\le \min\{1,4\sqrt2\eta\sqrt6(W/4)^{1/3}\}.
+\]
+These conservative inequalities leave a range of possible gains. The zero test is exact with ideal moments. A noisy interval containing zero cannot certify exact sufficiency.
+
+\partpage{The thermal chart, clocks and locality}
+For $k=\pi/(\hbar\beta)$ the restricted thermal kernel is half the identity plus the principal value kernel $\ii k/[2\pi\sinh(k(t-s))]$. This follows by rescaling the single-interval Fourier convolution \cite{casini}. With $y(t)=e^{2kt}$,
+\[
+ \frac{k}{\sinh(k(t-s))}=\frac{\sqrt{y'(t)y'(s)}}{y(t)-y(s)} .
+\]
+The unitary profile change divides by $\sqrt{y'}$. The two transformed principal-value cutoffs have ratio tending to one, so the identity extends from interior tests by boundedness. On $(l,r)$ set $x=\log[(y-y(l))/(y(r)-y)]$, the thermal chart of Cardy and Tonni \cite{cardy}. At zero temperature use $y=t$. In weighted $x$ profiles, the negative-sign Fourier transform gives $A$ multiplier $(1+\tanh(\pi s))/2$. Thus $h=-2\pi s$ in frequency, equivalently $2\pi\ii\partial_x$ on $H^1(\R)$ pulled back by the unitary. The argument shifts by $+2\pi u$ and supports move oppositely. The argument velocity at zero modular time is
+\[
+ 2\pi/x'(t)=2\hbar\beta\,
+ \frac{\sinh(k(t-l))\sinh(k(r-t))}{\sinh(k(r-l))}.
+\]
+It tends to $\hbar\beta$ as both ends recede at fixed $t$, and to $2\pi(t-l)(r-t)/(r-l)$ at fixed ends as $k\to0$. Joint transport of local source corrections and gates preserves every determinant. Transport need not preserve a specified incident energy band.
+
+\topic{A calibrated clock breaks this equivalence}
+Use four real nonnegative normalized profiles in successive windows of width $w<D/2$ separated by center spacing $D$. Measure the pairs $12,34,13,24$ on independent background batches. With stable positive transmissions $\eta_i$, the negative connected count covariance is $C_{ij}=\eta_i\eta_j H_{ij}^2$ where
+\[
+ H_{ij}=(2\pi)^{-1}\iint z_i(t)z_j(s)k/\sinh(k(s-t))\,\dd t\,\dd s .
+\]
+The ratio $\sqrt{C_{12}C_{34}/(C_{13}C_{24})}$ cancels all efficiencies. Its log derivative is positive for $k>0$ because the log derivative of each integral averages $1/k-d\coth(kd)$ at separation $d$, and every far separation exceeds every near one. Indeed $d\coth(kd)$ increases since $\sinh(2kd)>2kd$. Continuity extends identification to zero. In the shrinking-window limit the ratio tends to $4\cosh^2(kD)$. Unknown clock scale still confounds $k$. This is model-dependent thermometry.
+
+\clearpage
+\subsection*{From a causal diamond to a single station}
+For a massless right-moving sector in $1+1$ dimensions write $u=t-x/c$, $v=t+x/c$. Assign to $I\times J$ the neutral part of the CAR algebra over $L^2(I,\dd u)$ with sharp negative-energy filling and vacuum closure. Integrating a spacetime test against the second coordinate yields its chiral smearing. Every interior smooth profile arises by a product with a normalized bump in $J$. Inclusion of regions preserves inclusion of algebras. Spacelike separation implies disjoint $u$ projections. Even polynomials on disjoint supports commute by the CAR, hence so do the neutral closures. Odd fields obey graded locality.
+
+In the cyclic representation of the interval the modular transformation above acts geometrically by a fractional linear transformation of $u$ \cite{rehren}. Gauge rotations preserve the vector and commute with the Tomita map on the field core. Gauge averaging projects onto the neutral cyclic subspace and gives a core there by averaging graph approximants. Thus the modular action restricts to the neutral algebra. At $x=0$, $u=t$. The temporal CAR model has the identical covariance, hence identical correlations and cyclic inner products. Matched states and instruments on this algebra give identical probabilities. Gauge averaging any effect leaves its statistics on gauge-invariant states unchanged. For normal effects this comparison uses the matched cyclic representations. A single station cannot establish that a relativistic horizon is present.
+
+\topic{Spatial control}
+For a known distance $L$, compare two dispersionless speeds with delay difference $\delta=L/c_2-L/c_1$. Add one orbital of constant spectral amplitude $1/\sqrt W$ across a positive band of width $W$. Center a normalized rectangular gate of duration $\tau$ at the first arrival and match its carrier to the band center. Fourier synthesis gives the source-on minus source-off mean
+\[
+ \frac{\eta W}{2\pi\hbar\tau}
+ \left|\int_{-\tau/2}^{\tau/2}\operatorname{sinc}
+ \left(\frac{W(t-\delta)}{2\hbar}\right)\dd t\right|^2 .
+\]
+Here $\operatorname{sinc} x=\sin x/x$ with value one at zero. For $W(|\delta|+\tau/2)<2\pi\hbar$ this is strictly smaller away from zero by monotonicity of sinc on the first positive lobe. A nonrelativistic model with matching delays gives the same result. The packet has noncompact tails.
+
+\topic{Uniform loss changes the representation}
+For orthonormal interval gates $g_j=T^{-1/2}e^{2\pi\ii jt/T}$ the occupied mass tends to one. Hence $n_j\Omega\to\Omega$ on the sea vector. Commutators with fixed fields vanish in norm by their overlaps with $g_j$, so cyclicity gives strong convergence $n_j\to\id$. Any fixed product of $k$ successive occupations does likewise. Every normal state in the original closure therefore predicts limiting probability one. Uniform loss gives at most $\eta^k$. Taking $k\to\infty$ separates the representations at full state distance for $\eta<1$. Finite rotations with empty ancillas still implement each finite test exactly. Their pointwise limit on CAR need not be normal in the undamped closure \cite{araki}.
+
+\partpage{Higher correlations and invisible parity}
+For gauge-invariant inputs without Wick factorization the contrast on a chosen plane still diagonalizes in a fixed basis. Let $b$ denote the input difference of double occupation, a basis-independent probability contrast. The output differences are
+\[
+ (j,\eta dt-j,-\eta du-j,j-\eta d(t-u)),\qquad j=\eta^2 b .
+\]
+Half the absolute sum is optimal by diagonality of the number blocks. If $b$ differs from its determinant prediction by $\epsilon$, TV changes by at most $2\eta^2|\epsilon|$. The two middle signs need not be fixed. The missing datum is one contrast per plane.
+
+\topic{Same midpoint, different optimal information}
+In three modes take $Z=\id-2n_w$ and
+\[
+ \rho_\pm=\id/8\pm(n_e-n_v)(d\id+cZ)/4,
+ \quad d>0,\quad c\ge0,\quad d+c<1/2 .
+\]
+These faithful diagonal densities share the tracial midpoint and its trivial modular flow. Summing over $w$ removes $c$, and the spectator mean contrast vanishes. All one-body data are unchanged as $c$ varies. After attenuation the signed entries with $e$ occupied and $v$ empty, in order of increasing $w$ occupation, are $\eta[d-\eta(d-c)/2]$ and $\eta^2(d-c)/2$. The reverse orientation gives their negatives. Counting $e,w$ keeps the entire absolute sum while the signal pair adds the entries before taking the absolute value. Thus
+\[
+ V_{\rm full}=V_2=\eta d+\eta^2(c-d)_+,\qquad V_P=\eta d .
+\]
+At $d=0.1,\eta=0.8$ the successes are $54\%$ and $57.2\%$ for $c=0,0.2$. Classical mixing of occupation words suffices. Conversely take $c=0,d=0.1$ and replace the midpoint by the quasifree density with covariance $\id/2+0.1(|e\rangle\langle w|+|w\rangle\langle e|)$. Its minimum eigenvalue is at least $0.4^3>0.025$, the perturbation norm. The contrast is unchanged despite failure of modular invariance.
+
+\topic{All proper mode algebras}
+For $n\ge2$ the common kernel on number-invariant Hermitian differences is the real span of parity $\Pi=(-1)^N$. Tracing out even one mode kills parity in every passive basis. Conversely the expectations of all normally ordered products of $k<n$ creators and their reversed adjoints vanish for an invisible difference, since their profiles span a proper subspace. Polarize in the $k$ complex columns and formal conjugates to recover every mixed monomial of that degree. At degree $n$ only one independent product remains. These products span the neutral algebra by expanding vacuum-projector matrix units. This proves the claim.
+
+\clearpage
+\subsection*{How much information can the omitted mode hide?}
+Independent losses send a parity difference $a\Pi$ to $a\Pi\prod_i\eta_i$, since the diagonal single-mode difference $(1,-1)$ scales by its transmission. The maximum hidden trace distance is $\prod_i\eta_i$, attained by normalized even and odd projectors. For positive product equality requires orthogonal input supports and hence these projectors by the Jordan decomposition.
+
+A less degenerate example retains the rank-two contrast. On $n\ge3$ modes take
+\[
+ \rho_\pm=2^{-n}[\id\pm(2d(n_e-n_v)+c\Pi)],\qquad
+ d>0,\quad c\ge0,\quad 2d+c<1 .
+\]
+Strict positivity follows entrywise. Every proper restriction is independent of $c$. At $c=0$ the two oriented signal words have opposite contrasts of magnitude $\eta d$ times the spectator product law with occupation $\eta/2$ per mode. Their sum cancels on losing the signal. The best proper score is $\eta d$, attained by $e,v$. With uniform loss the parity contribution on equal signal bits alone adds $c\eta^n/2$ to TV. On opposite signal orientations at fixed spectator word, parity adds the same offset to opposite contrasts. Their absolute sum cannot fall. Therefore
+\[
+ V_{\rm full}-V_{\rm proper}\ge c\eta^n/2 .
+\]
+For positive transmission equality holds exactly when $2^{1-n}c\eta^n\le\eta d(\eta/2)^{n-2}$, or $c\eta\le2d$, by examining the least probable spectator word. At unit transmission the full TV is $(c+\max(2d,c))/2$. All modes can be counted compatibly. This example separates the cost of accessing more modes from a failure of joint measurability.
+
+\topic{A single decision versus recovery}
+At prior $p$, write $Y=p\rho_+-(1-p)\rho_-$. An effect preserves the optimal decision precisely when it equals identity on the positive support and zero on the negative support, by positivity of the two terms in its deficit. In a commuting experiment this requires no sign change of the weighted likelihood difference within each recorded cell. Recovery for all priors is stronger \cite{jencova,petz}.
+
+For example, in the three-mode tracial construction take $d=1/10,c=1/20$ at unit efficiency. The signal plane retains the equal-prior optimum. At $p=(1-2d)/2$, the signed entries within signal word $10$ are $(2p-1)/8+(d\pm c)/4=\pm c/4$. Combining them loses information. Any common recovery channel would preserve every prior by pulling tests back. This also explains why the exact spectator extension in Theorem~\ref{known} needs its assumptions.
+
+\partpage{Relative spectra and the cost of counting modes}
+Let $P,Q$ here denote rank-$r$ projections in a $2r$-dimensional single-electron space. Set $\rho=b\id+(a-b)P$ and $\sigma=b\id+(a-b)Q$ with $a>b>0$ and $r(a+b)=1$. Write $x_i$ for the eigenvalues of $P(\id-Q)P$ on $\ran P$. Singular value decomposition of the overlap of the two frames gives two-dimensional blocks where $P$ selects the first axis and $Q$ selects $(\sqrt{1-x_i},\sqrt{x_i})$. The orthogonal complement completes blocks with zero residual.
+
+On Hilbert--Schmidt matrices the relative operator $X\mapsto\rho X\sigma^{-1}$ has eigenvectors given by outer products of the two eigenbases. Its scalar weights on $\sqrt\sigma$ are the denominator eigenvalues times squared overlaps \cite{androulakis}. With $S=\sum x_i$ the masses at $a/b,b/a,1$ are $bS,aS,(a+b)(r-S)$. The multiplicities are $r^2,r^2,2r^2$. All scalar spectral expectations therefore agree at fixed levels and $S$.
+
+The difference has eigenvalues $\pm(a-b)\sqrt{x_i}$ by block determinants. For $k$ orthogonal counters at efficiency $\eta$, the optimal TV is
+\[
+ V_k=\eta(a-b)\sum_{i=1}^{\min(k,r)}\sqrt{x_i^\downarrow}.
+\]
+The no-click contrast is minus the sum of click contrasts. Hence TV is the larger of the summed positive and absolute negative click contrasts. Each is bounded by the leading sum since a rank-$k$ projection has diagonal weights in $[0,1]$ summing to $k$. Count the leading positive directions for equality. With $m=\lfloor S\rfloor$,
+\[
+ m+\sqrt{S-m}\le V_r/[\eta(a-b)]\le\sqrt{rS}.
+\]
+Strict concavity minimizes the sum at all but at most one entry at endpoints. Cauchy--Schwarz gives the maximum at equal entries.
+
+For $r=2$, $a=0.4,b=0.1,\eta=0.8$, compare $(1/4,3/4)$ with $(1/2,1/2)$. The former wins with one counter ($60.392\%$ versus $58.485\%$), the latter with two ($66.971\%$ versus $66.392\%$). Both pairs are noncommuting. The scalar law misses the reversal.
+
+The entire ideal prior curve recovers the angles. With $t=2p-1\ge0$ the trace norm of $p\rho-(1-p)\sigma$ sums the larger of $t(a+b)$ and $(a-b)\sqrt{t^2+(1-t^2)x_i}$ in each block. Each positive $x_i$ gives an upward derivative jump at $t^2=(a-b)^2 x_i/[4ab+(a-b)^2x_i]$. Jump size gives multiplicity since equal jumps add. Remaining entries are zero. This requires a continuous ideal curve with known levels.
+
+\partpage{Local algebras and two questions on one record}
+For faithful normal states in standard form let $\xi_\rho,\xi_\sigma$ be their natural cone vectors. Close the relative Tomita map $S(x\xi_\sigma)=x^*\xi_\rho$ on the algebra core, and set $\Delta=S^*S$ \cite{witten}. Closability follows by testing a putative graph limit at zero against commutant translates of $\xi_\sigma$, dense by separation. The domain of $\Delta$ consists of vectors in the closed $S$ domain whose image is in the adjoint domain. The square-root domain is the closed $S$ domain. For any effect $E$ of the accessible von Neumann subalgebra put $z=\sqrt E\xi_\sigma$. Then
+\[
+ p\norm{\Delta^{1/2}z}^2-(1-p)\norm z^2=p\rho(E)-(1-p)\sigma(E).
+\]
+This rewrites the decision functional. The labels of accessible vectors carry essential information. The scalar spectrum alone failed in Appendix G.
+
+For each of two questions $i$ let $\varphi_i$ be the corresponding signed normal functional, with Jordan parts $\varphi_i^\pm$ supported on $P_i,Q_i$. The deficit in success of effect $E_i$ relative to full access is
+\[
+ \delta_i=\varphi_i^+(\id-E_i)+\varphi_i^-(E_i).
+\]
+Zero requires and suffices for $E_iP_i=P_i$ and $E_iQ_i=0$. One classical record before disclosure of the question means the effects are marginals of a four-outcome parent $G_{ab}$, indexed by the two decisions. Stochastic decoding can be combined by conditional products. Positive parents summing to identity form an ultraweakly compact set. Equality therefore requires compatible optimizers \cite{carmeli}. If $\omega_i=|\varphi_i|$ are faithful the unique optima are $P_i$. A common optimum exists exactly when both projections belong to the accessible algebra and commute, since multiplying a sharp marginal by the other yields the joint yes effect on either side.
+
+\topic{Quantitative obstruction}
+Under the same faithfulness assumption let $\xi_i$ represent $\omega_i$ without renormalizing. Use the isometry $V$ with components $\sqrt{G_{ab}}$ and the commuting answer projections $R_i$ on four copies. Put $D_i=R_iV-VP_i$. Then
+\[
+ D_i^*D_i=P_i(\id-E_i)P_i+(\id-P_i)E_i(\id-P_i)\le\id,
+ \qquad \norm{D_i\xi_i}^2=\delta_i .
+\]
+Each component intertwines commutant operators with their diagonal amplifications. Thus for any commutant operator $T$,
+\[
+ \norm{D_i y}\le\norm{y-T\xi_i}+\norm T\sqrt{\delta_i}.
+\]
+
+\clearpage
+\subsection*{A lower bound without a trace or spectral gap}
+For any unit vector $z$ choose $T_i,U_i$ in the commutant of the full algebra. Set
+\[
+ a=\sum_{i=1}^2(\norm{z-T_i\xi_i}+\norm{P_{3-i}z-U_i\xi_i}),
+ \qquad b_i=\norm{T_i}+\norm{U_i}.
+\]
+Expand $R_1R_2V$ and $R_2R_1V$ using $R_iV=VP_i+D_i$. Their equality bounds $\norm{[P_1,P_2]z}$ by the sum of $\norm{D_i z}$ and $\norm{D_iP_{3-i}z}$ over the two indices. For positive question weights $w_i$ summing to one, weighted Cauchy--Schwarz yields
+\[
+ \boxed{\displaystyle\sum_i w_i\delta_i\ge
+ \frac{[\norm{[P_1,P_2]z}-a]_+^2}{\sum_i b_i^2/w_i}}
+\]
+whenever the denominator is positive. If the commutator is nonzero choose $z$ with nonzero image. Each $\xi_i$ is cyclic for the commutant by faithfulness, hence finite choices give positive numerator. The norms can be large. The bound is state dependent. The operators in the commutant are proof devices and need no physical implementation.
+
+\topic{Two-mode check}
+For a single electron take $(\id\pm rZ)/2$ or $(\id\pm rX)/2$ with Pauli axes, $0<r<1$, equal signs and equal question weights. In Hilbert--Schmidt standard form $\xi_i=\sqrt{r/2}\,\id$. Choose $z=\id/\sqrt2$ and right multipliers by $\id/\sqrt r$ and $P_{3-i}/\sqrt r$. Then $a=0$, $b_i=2/\sqrt r$ and the commutator norm on $z$ is $1/2$. The bound gives $r/64$.
+
+The exact deficit in this example is $r(1-1/\sqrt2)/2$. Indeed shared success is $1/2+(r/8)\sum_{a,b=\pm1}\tr[G_{ab}(aZ+bX)]$. Each signed sum has top eigenvalue $\sqrt2$ and the parent traces sum to two. Measuring $(Z+X)/\sqrt2$ and reporting the same sign twice saturates the upper bound. Early disclosure yields $(1+r)/2$.
+
+\topic{Connection to preparation}
+For labelled preparation and fluctuation vectors the kernels $\ip{x}{G_{ab}y}$ are positive and sum to the Gram kernel. Conversely each positive partition on a dense span defines effects by domination by the Gram form. Requiring $K(Tx,y)=K(x,T^*y)$ for the accessible commutant places them in the accessible von Neumann algebra by the bicommutant theorem. Preparation positivity and shared decision constraints thus coexist in one description. Their common origin does not imply a universal numerical uncertainty constant for every decision task.
+
+\clearpage
+\phantomsection\addcontentsline{toc}{section}{References}
+\begin{thebibliography}{99}\small\raggedright
+\bibitem{one} Research series I. \emph{When do two modes retain all information for fermionic state discrimination?} Internal manuscript, 2026. Rank-two criterion and electronic modes.
+\bibitem{two} Research series II. \emph{Globally optimal mode selection for two electron counters}. Internal manuscript, 2026. Graph reduction and positive matrix penalty.
+\bibitem{zhang} J. Zhang and M. A. Rajabpour. Trace distance between fermionic Gaussian states from a truncation method. Phys. Rev. A 108, 022414 (2023). \arx{2210.11865}.
+\bibitem{eldar} N. Elron and Y. C. Eldar. Quantum detection with uncertain states. \href{https://doi.org/10.1103/PhysRevA.72.032338}{Phys. Rev. A 72, 032338 (2005)}.
+\bibitem{nakahira} K. Nakahira, K. Kato and T. S. Usuda. Generalized quantum state discrimination problems. Section III. \arx{1501.05744}.
+\bibitem{bittel} L. Bittel, A. A. Mele, J. Eisert and L. Leone. Optimal trace-distance bounds for free-fermionic states. Theorem 1, Eq. (9). \arx{2409.17953}.
+\bibitem{der} J. Derezi\'nski. Introduction to representations of the canonical commutation and anticommutation relations. Section 10, Eq. (86). \arx{math-ph/0511030}.
+\bibitem{casini} H. Casini and M. Huerta. Reduced density matrix and internal dynamics for multicomponent regions. Eqs. (30)--(36). \arx{0903.5284}.
+\bibitem{cardy} J. Cardy and E. Tonni. Entanglement Hamiltonians in two-dimensional conformal field theory. Eqs. (31)--(32). \arx{1608.01283}.
+\bibitem{froese} R. Froese and I. Herbst. The Howland--Kato commutator problem, II. Theorem 1.1. \arx{2305.16745}.
+\bibitem{hobby} O. Lazarev and E. H. Lieb. A smooth, complex generalization of the Hobby--Rice theorem. Classical real sign result, Eq. (1.1). \arx{1205.5059}.
+\bibitem{rehren} K.-H. Rehren and G. Tedesco. Multilocal fermionization. Section 4. \arx{1205.0324}.
+\bibitem{araki} H. Araki. On quasifree states of CAR and Bogoliubov automorphisms. Publ. RIMS Kyoto Univ. 6, 385--442 (1970/71).
+\bibitem{jencova} A. Jen\v cov\'a. Recoverability of quantum channels via hypothesis testing. Theorem 4. \arx{2303.11707}.
+\bibitem{petz} A. Jen\v cov\'a and D. Petz. Sufficiency in quantum statistical inference. Theorem 2. \arx{math-ph/0412093}.
+\bibitem{androulakis} G. Androulakis and T. C. John. Quantum $f$-divergences via Nussbaum--Szko\l a distributions and applications to $f$-divergence inequalities. Theorem 3.8. \arx{2308.02929}.
+\bibitem{witten} E. Witten. Notes on some entanglement properties of quantum field theory. Section 3.2. \arx{1803.04993}.
+\bibitem{carmeli} C. Carmeli, T. Heinosaari and A. Toigo. State discrimination with post-measurement information and incompatibility of quantum measurements. Theorem 1. \arx{1804.09693}.
+\end{thebibliography}
+\end{document}

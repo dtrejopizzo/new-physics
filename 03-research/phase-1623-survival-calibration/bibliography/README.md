@@ -1,0 +1,2 @@
+# Screen · 2026-12-30
+Read after design. Project and context keyword scan surfaced 003 and 1183. Direct technical overlaps are 1612, 1615 and 1622. GS idx/2612 failed noninteractive reauthentication. External search electron quantum optics single electron two particle tomography coherence current correlations electron tomography Nature had an irrelevant leading hit. No usable priority audit, full texts or citation checks. Priority OPEN.

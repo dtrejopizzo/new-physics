@@ -1,0 +1,5 @@
+cosine floor, risk bound 1 19088161/245000000
+cosine floor, risk bound 4/5 19088161/156800000
+cosine floor, risk bound 1/2 19088161/61250000
+cosine floor, risk bound 1/4 19088161/15312500
+balanced allocations and terminal harmonics through length eight OK

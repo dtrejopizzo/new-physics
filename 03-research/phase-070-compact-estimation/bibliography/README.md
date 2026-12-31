@@ -1,0 +1,3 @@
+# Bibliography
+
+Read after design. 2026-12-26 GS quant-ph search for quantum minimax, quantum statistical decision and quantum Bayes estimation located Fuyuhiko Tanaka, Quantum Minimax Theorem (2014), preprint 1410.3639 v1. Retrieved via gs://arxiv-kb-tex/idx/1410/arXiv_src_1410_007.jsonl and tex/1410/arXiv_src_1410_007.tex.tar.xz, full member 1410/1410.3639/main.tex SHA256 108afcd35b8501eb200777ee5d0edba6c23a255773c9362401eed0a971e45a64. CITED. Lines 652, 792, 1272–1279 and 1502–1509 give the Hilbert space setting, minimax equality and least favourable prior conclusion. These are prior art. Consulted source sections, no independent priority clearance of algebraic versions, older Bayesian duality or citing papers.

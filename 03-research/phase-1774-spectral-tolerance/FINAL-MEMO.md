@@ -1,0 +1,25 @@
+# CLOSED · A finite spectroscopy certificate for an infinite ladder
+## Record check
+[Screen](bibliography/). Reopen [1773](../phase-1773-chirped-analyzer/FINAL-MEMO.md) for model mismatch. Tolerance grid and perturbation class selected during analysis. Priority OPEN.
+
+## ST1774A · PROVED · Nonquadratic design
+Keep the preparation, quadratures, labeling and sorters of [1772](../phase-1772-selective-analyzer/FINAL-MEMO.md). In angular frequency units let χ>0 lower bound the increments of the first fourteen nominal transition frequencies χν_n, n=0,...,13. Require ν_0>0 and ν_{n+1}−ν_n≥1. Extend the nominal list by unit increments forever. The nominal drift has eigenvalues χ times the partial sums starting at zero, domain D(N²) by quadratic growth. Use the same complex nearest-neighbor drive with carrier χν_j, including the same substitution for the slew estimate. In dimensionless time replace n−j everywhere in the primitive and Stark shift by ν_n−ν_j. This preserves every bound of 1773 B since
+    |ν_n−ν_j|≥|n−j|,   |ν_n+ν_{n+1}−2ν_j|≥|2(n−j)+1|.
+Both summands in the second difference have the same weak sign. Without this ordering, distinct edges alone would not suffice for this argument. For example frequencies 1,3,2 make the pair of edges 0,1 resonant at carrier 2 although both are individually detuned. This defeats the second primitive, without implying failure of the instrument.
+
+## ST1774B · PROVED · Restricted-column stability
+In the nominal interaction frame assume an actual unitary propagator with generator fD+E(t), with the backward Schrödinger derivative valid on finite number vectors piecewise in time. Write P_m for levels 0 through m inclusive. After removing a common scalar phase require
+    ‖E(t)P_14‖ ≤ ε.
+This norm includes leakage out of the block. No smallness is required on columns above 14. For example arbitrary static diagonal energies above level 14 are allowed with the specified dipole drive. The diagonal operator is self-adjoint on its maximal weighted square-summability domain for real energies. In its own interaction frame the path series of 1772 B still converges in both directions since phases have modulus one. Differentiating the forward series on finite initial vectors gives the equation with continuous shift coefficients on such paths, and the backward endpoint derivative follows by composition with the short reverse pulse on a finite vector. Changing diagonal frames on that vector requires only its finitely many energies. No unrestricted domain claim for an arbitrary perturbation is needed.
+
+Apply the residual proof of 1773 B only on unit inputs in P_12. Effective evolution U preserves this space on every branch. The corrected vector (I−ifB)U has support through 13, and LU through 14 because L=f'B1+f²C1 shifts by at most two. The new direct residual costs ε(1+3f), and differentiating the actual backward evolution against LU costs an additional ε(3|f'|+6f²). All other integrals are unchanged by unitarity. Since ∫f≤1, ∫|f'|≤4/T and ∫f²≤3/(2T), telescoping with effective prefixes and actual suffixes gives
+    ‖(actual−effective)P_12‖ ≤ Δ = 12[351/T²+717/T³+ε(T+3+21/T)].
+Assume contiguous pulses and no extra unknown precession before mixing. Additional waits need separate budgets. The extended nominal tail is a proof device. Only frequencies through edge 13 enter the constrained drift columns, and the outgoing dipole from level 14 must also be controlled.
+
+## ST1774C · CONDITIONAL · Measurement transfer
+A global operator comparison of pulled-back pointers would exceed what B proves. Instead compare the neighbor equations of [1770 A](../phase-1770-orbital-parity/FINAL-MEMO.md) directly in the output space. For a correct label and n≤11, the incident vector and each required neighbor lie in P_12. Use the same noisy sorter isometry after either mixing. In Z e_n−r_n e_{n−1} and its upper-neighbor adjoint counterpart the change is ≤(5+r_n)Δ≤10Δ. Thus the bound of 1773 C holds with the restricted Δ, including .018 sorter slack, the full thermal tail and independent fault budgets. This comparison assumes the same incident states and quadratures even if the drift changes.
+
+## ST1774D · NUMERICAL · Spectroscopy target
+[Replay](experiments/local.txt) gives risk ≤.356485 at T=600 and ε=10⁻⁶, below .375. At twice that tolerance this certificate is inconclusive. Pure static transition errors ≤χ·10⁻⁶/14 suffice by partial sums anchored at level zero. Alternatively, with exact energies and normalized complex raising coefficient errors bounded by u on edges 0 through 14 and no other drive errors, the two shift norms give ε≤4u/T, allowing u=.00015. Combined errors must share the budget. These are sufficient tolerances relative to the minimum nominal spacing increment, not measured linewidths or necessary precision.
+
+OPEN — establish a physical basis matching the preparation and quadratures, transition spacings, outgoing dipole columns, sorter fidelity and coherence together. Spectroscopy of a two-level transition alone cannot certify these hypotheses. This is a control lemma for pillar IV, not a calibrated continuous reconstruction advantage.

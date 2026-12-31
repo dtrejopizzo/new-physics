@@ -1,0 +1,5 @@
+M d N 40 8 312
+tap upper in millionths 123
+ideal orbit error upper in millionths 9390
+peak times T upper in millionths 98057143
+slew times T squared upper in millionths 308179592

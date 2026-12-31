@@ -1,0 +1,3 @@
+local switch bracket in trillionths 416762293353 416762293354
+80 exact complex Gram checks passed
+achievable normalized score lower trillionths 1000054321991

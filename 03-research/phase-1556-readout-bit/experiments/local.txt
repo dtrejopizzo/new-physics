@@ -1,0 +1,1 @@
+mass upper, risk upper, oracle floor, reduction floor (millionths) 17720 128153 193728 338492

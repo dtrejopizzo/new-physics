@@ -1,0 +1,5 @@
+1001 paired leakage and angular identities; joint RMS upper 1789357603/200000000000
+TV 0 sufficient angle in units of 1/50000 radian 418
+TV 1/100 sufficient angle in units of 1/50000 radian 318
+TV 1/50 sufficient angle in units of 1/50000 radian 219
+TV 1/25 sufficient angle in units of 1/50000 radian 20

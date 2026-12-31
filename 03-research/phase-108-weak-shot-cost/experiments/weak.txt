@@ -1,0 +1,4 @@
+upper r,P,v 171984 558357 616036 lower c 619794 millionths
+KL upper millionths 3575460
+all signal POVMs KL upper millionths 4006592
+excluded shots 107000 sufficient shots 1000000000

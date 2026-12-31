@@ -1,0 +1,2 @@
+# Coverage
+Read after design. 2026-12-30. Project, context and route scan for translated bands and translated pair found 1686, 408 and 501. Compare 1674 and 1681. GS gs://arxiv-kb-tex/idx/2612/ failed token refresh. APS search randomized Fourier phase estimation quantum noisy random frequencies Ramsey estimation returned [PRX 14 011033](https://doi.org/10.1103/PhysRevX.14.011033), page 4 snippet on estimation only. No full priority clearance. Priority OPEN.

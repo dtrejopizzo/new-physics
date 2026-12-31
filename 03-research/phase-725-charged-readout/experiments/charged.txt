@@ -1,0 +1,3 @@
+lower in millionths 31725 31726
+numerator in millionths 29891 29892
+upper in millionths 30899 30900

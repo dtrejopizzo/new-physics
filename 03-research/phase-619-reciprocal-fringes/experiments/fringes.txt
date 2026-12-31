@@ -1,0 +1,2 @@
+test threshold 23/20 power margin 853988742439/17179869184000
+simultaneous failure < 1/5000, angle < 11/50

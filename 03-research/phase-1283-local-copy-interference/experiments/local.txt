@@ -1,0 +1,6 @@
+2 leakage supports and cycle OK
+3 leakage supports and cycle OK
+4 leakage supports and cycle OK
+5 leakage supports and cycle OK
+8000 tail exponent 32/5
+600 tail exponent 484/75

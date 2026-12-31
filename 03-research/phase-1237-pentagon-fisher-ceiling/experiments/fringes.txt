@@ -1,0 +1,2 @@
+Norm squared before normalization 10 FI 1/2
+Norm squared before normalization 20 FI 1/2

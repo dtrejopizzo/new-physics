@@ -1,0 +1,3 @@
+4 2 ties 1 exponent 1609
+8 4 ties 160 exponent 46098
+12 3 ties 1118 exponent 189567

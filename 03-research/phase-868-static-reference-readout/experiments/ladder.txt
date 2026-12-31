@@ -1,0 +1,3 @@
+500 scaled lower and upper in millionths 3945113 3958183
+501 scaled lower and upper in millionths 3929463 3942533
+502 scaled lower and upper in millionths 3913907 3926977

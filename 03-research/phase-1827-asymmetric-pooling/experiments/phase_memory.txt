@@ -1,0 +1,6 @@
+nominal survival 980 minimum visibility 990 (thousandths), n risk < 3967/1000
+nominal survival 970 minimum visibility 992 (thousandths), n risk < 197/50
+nominal survival 980 minimum visibility 991 (thousandths), n risk < 3897/1000
+pulse jump bound 495755033/125000000
+center trace pieces 1198/1875 12032/28125 asymptotic lower 44973750/8985599
+independent asymptotic upper < 4.14

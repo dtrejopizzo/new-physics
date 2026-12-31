@@ -1,0 +1,2 @@
+# Coverage
+Read after design. Local search for emission registers, emitter kernels and finite injectors surfaced 453, 454, 462, 465 and 1310. Direct dependencies are 1430 A (passive dynamics), 1445 B–D (dimension and tails), 1446 A–C (train and scoring). On 2026-12-29 GS arxiv-kb-tex/idx/2612 required reauthentication before listing. No TeX checked. Nature search for single electron source temporal wavefunction shaping emission time quantum dot returned an irrelevant photon result in the inspected excerpt. Priority OPEN.

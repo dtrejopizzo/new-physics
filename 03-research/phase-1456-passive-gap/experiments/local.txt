@@ -1,0 +1,8 @@
+2 deficit floor in 1e-12 units 1699
+3 deficit floor in 1e-12 units 5795
+4 deficit floor in 1e-12 units 10445
+5 deficit floor in 1e-12 units 11638
+6 deficit floor in 1e-12 units 8285
+7 deficit floor in 1e-12 units 3595
+8 deficit floor in 1e-12 units 871
+total floor in 1e-12 units 42333

@@ -1,0 +1,5 @@
+1 55000 upper millionths rounded up 452865
+99/100 160000 upper millionths rounded up 452905
+1 48000000000000 upper millionths rounded up 487979
+99/100 20000000000000000000 upper millionths rounded up 487994
+no gain at 453/1000

@@ -1,0 +1,3 @@
+visibility floor 1/4 known 16 two delays 256 one Gaussian delay 65536
+visibility floor 1/8 known 64 two delays 4096 one Gaussian delay 16777216
+visibility floor 1/16 known 256 two delays 65536 one Gaussian delay 4294967296

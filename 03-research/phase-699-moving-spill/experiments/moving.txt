@@ -1,0 +1,6 @@
+numerator upper 110161
+550 ppm ceilings 663 711 12012
+600 ppm ceilings 511 559 11478
+1500 ppm ceilings 33 81 10552
+2000 ppm ceilings 14 62 10539
+sea electrons lower per extreme ramp 37/100000

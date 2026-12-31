@@ -1,0 +1,1 @@
+geometric factor 3, root defect 1/16 positive-tail balance through site 64

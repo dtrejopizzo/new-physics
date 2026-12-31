@@ -1,0 +1,4 @@
+source, normalized moment contrast, disk 4/5 324/625 1/64
+source, normalized moment contrast, disk 1/10 81/10000 1
+two-point risk floor 3969/16384
+imbalanced original and partner 12 weights 7/20 21/80

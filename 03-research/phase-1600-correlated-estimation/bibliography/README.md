@@ -1,0 +1,2 @@
+# Priority screen
+2026-12-30. Read after design. Project and context searches for convex Gaussian, coherent loading and CHSH Fisher reached 091, 620, 621 and 1599. GS idx/2612 failed noninteractive reauthentication. Web query on fermionic convex Gaussian states surfaced [Classical simulation of fermionic linear optics augmented with noisy ancillas](https://doi.org/10.1103/PhysRevA.90.020302), abstract only. The CHSH game and Gaussian witness are prior tools. No independent priority clearance for the estimation comparison.

@@ -1,0 +1,3 @@
+minimum center mass 8281/781250 perturbed floor 2578/390625
+virtual coefficients 10140/15481 -2940/15481 normalized bound 3600/15481
+residual trace bound 11881/1935125 robust normalized bound 361/800

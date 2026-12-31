@@ -1,0 +1,2 @@
+# Screen · 2026-12-30
+Read after design. Project and context searches for Plucker, Slater effects and cycle constructions located 1624 A and 1631. GS idx/2612 reauthentication failed. Web query fermionic linear optics Slater determinant POVM separable measurements Plucker discrimination returned a search excerpt for Fermionic linear optics and single-mode measurements, section 1. No external text used. Full sources and priority OPEN.

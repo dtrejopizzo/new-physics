@@ -1,0 +1,34 @@
+# CLOSED · Compiling the half-power Bell score
+## Record check
+[Screen](bibliography/). Reopen [1694 C](../phase-1694-clock-coherence/FINAL-MEMO.md) at the native-generator assumption. The passive obstruction and serial design were chosen during analysis. Priority OPEN.
+
+## CS1695A · PROVED · Physical operator
+Use the one-electron Bell load of [1655 C](../phase-1655-bank-law/FINAL-MEMO.md), not a split Slater load. Denote the accessible output by S, retained Bell partner by E and memory by m. Each is a rail pair. E and m carry one electron each. S may have charge N=0,1,2. For a target T write X_T,Y_T,Z_T for the second quantizations of the Pauli matrices on that pair (Z_T=n_T0−n_T1). They vanish on empty and double occupation. Put P=(−1)^N. In the real mixer convention of [1657 A](../phase-1657-blind-mixer/FINAL-MEMO.md), the two central symmetric scores on the whole accessible support are
+    L_x = (4 X_S − 3 X_E − 2 P X_E)/5,
+    L_y = (4 Y_S + 3 Y_E + 2 P Y_E)/5.
+
+Indeed on the single sector identify a Bell basis vector with its receiver matrix σ_j acting on the first half of the normalized Bell vector. Receiver action is left multiplication and transposed partner action is right multiplication. In the identity and direction-i plane these coincide. In the complementary plane they are opposite by anticommutation. Thus (4σ_i on S minus transposed σ_i on E)/5 has coefficient 3/5 in the first plane and unit left action in the second, exactly the score from the Pauli weights (9,1,1,1)/16. On either flag the antisymmetric contraction sends the input (a,b) to (−b,a) up to a global sign, so the score is minus the transposed Pauli on E. This gives both formulas. The center has full rank on these eight states. The [check](experiments/local.txt) independently expands the two incident creation operators, traces the lost pair and verifies both anticommutators and energies 3/5. It uses S first, lost second, E last, with source mapping to (S+lost)/√2 and bath to (S−lost)/√2.
+
+## CS1695B · NO-GO · Why conditional passive mixing alone fails
+Suppose each fixed memory branch acts only by a number-preserving one-body unitary on S,E, no additional modes, preserving the entire support at exit. Its single-electron action maps the E plane onto itself by the empty-S flag, hence preserves S as well. On the sector with one electron on each side the resulting action factors, with the very same E rotation as on the empty-S flag. But for exp(−iθ L_x) the required partner rotations are exp(iθ X_E) and exp(iθ X_E/5) respectively. They cannot agree even up to a scalar unless 4θ/5 is a multiple of π. In particular this fails at every 0<|θ|≤π/8. This excludes passive dynamics separately in each path, not circuits using nontrivial intermediate memory mixing or ancillas.
+
+## CS1695C · PROVED · Exact serial construction
+Permit signed one-body rotations about X and Y within a pair and nonnegative two-occupation phases on individually addressed rails. For either sign σ=±1 use two contacts between m and T, parallel rail labels for + and crossed labels for −. The sum of their occupation products equals
+    (N_T + σ Z_m Z_T)/2
+on the one-electron memory. Equal positive areas 2|a| therefore give exp(−ia Z_m Z_T) times exp(−i|a|N_T) for σ=sign(a). The latter is scalar in each charge sector. Conjugate by U_T=exp(−iπY_T/4), applying U_T* first, to replace Z_T by X_T. Call this module C_T(a). No memory rotation is needed.
+
+Use the parity contact D=exp(−iπ N n_E1), implemented by two positive π phases from the two S rails to E1. It is self-inverse and D X_E D=P X_E by conjugating the hopping terms. Apply the product
+    C_S(4θ/5) C_E(−3θ/5) D C_E(−2θ/5) D.
+The three effective generators commute. The result is exp(−iθ Z_m L_x) up to the explicitly known factor exp(−i|4θ/5|N−i|θ|). It is identical on the two memory paths and invisible to the full charge-block instrument. The ideal input has no cross-charge coherences by conservation of total particle number and tracing the lost output. A phase on S could cancel the N term if coherent cross-charge action were required. Reversing the sign convention only exchanges contact pairings.
+
+For departing Y readout measure Y_S and Y_E by applying exp(−iπX_T/4) on each pair before occupation detection (U*ZU=Y for this rotation). Compute A's eigenvalue and the S charge from those occupations. Coarse-grain any degeneracies. Because departing modes are discarded, summing the refined outcomes contracts the joint state against the same spectral projector, including for off-diagonal memory entries. Thus this realizes the full [1664](../phase-1664-joint-ramsey/FINAL-MEMO.md) record and conditional memory operation, with no premeasurement of charge and no ancilla rail.
+
+## CS1695D · CONDITIONAL · Finite pulse cost
+Use the serial peak and slew envelope d of 1694 C, with d_c for density phases and d_r for one-body generators. Assume addressable contacts, stable rail phases, isolated ideal loads, no stray dynamics during pulses, and a separate budget τ₀ for preparation, readout other than the two basis rotations, bath rotation, loading and settling. Reserve the same π bath interaction per tick. For |θ|≤a₀ a sufficient clock period is
+    τ₀ + 5 d_c(π) + 8 d_r(π/4) + 2 Σ_{k=2,3,4} d_c(2ka₀/5).
+There are four parity contacts, six variable contacts and six basis rotations for the controlled operation, plus two basis rotations for detection and one bath contact. These are serial counts, not a lower bound over all syntheses. In particular constant parity pulse cost is paid even at small nonzero angles in this implementation. The logical model of 1694 is recovered for memory path damping in the stipulated interarrival intervals: every compiled gate commutes with Z_m and hence with its random sign conjugation. This does not account for finite preparation or readout errors, or for independent extra exposure of a fresh memory before its first interaction or after its last. Those require a separate timing model. No bandwidth or coherence claim is made for loading the electronic continuum.
+
+## CS1695E · NUMERICAL · Same synthetic design as 1694
+For both pulse families use Ω=π/20 per ps, S=π/200 per ps² and reserve τ₀=10 ps and a₀=π/8. Then d_c(π)=30 ps, and for area πx≤π/2 the time is √(800x) ps. [Integer enclosures](experiments/local.txt) give a sufficient serial budget rounded up to 338.233 ps (unrounded sum between 338.232744 and 338.232758 ps). The 50 ps illustration in 1694 assumed a direct score gate. It does not validate this compiled schedule. These are synthetic inputs, not measured capabilities.
+
+Next test whether the constant parity time can be reduced or avoided when the departing charge record is available, including the cost of extracting it. Independent priority, device implementation and all gates OPEN.

@@ -1,0 +1,2 @@
+4/5 lower floor, matched upper ceil x1e6 1067963 1066667
+999/1000 lower floor, matched upper ceil x1e6 1337224 1332000

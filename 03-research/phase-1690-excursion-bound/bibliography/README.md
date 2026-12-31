@@ -1,0 +1,2 @@
+# Coverage
+Read after design. 2026-12-30. Project, context and route scans for Zeno, selected gaps, interval Gram and quiet excursion found 1689 as the direct baseline. GS gs://arxiv-kb-tex/idx/2612/ failed token refresh. Search positive definite kernels products contractions unitary dilation Sz Nagy operator theory returned Delft functional analysis notes section 8.3 on dilation. Background only. The finite Gram construction is given directly. No independent full priority audit. Priority OPEN.

@@ -1,0 +1,3 @@
+pilot, Gaussian, local 17000 2600 80400
+Gaussian mean lower 63195243/357625000 Bell reciprocal contraction 2979740088993367762318389/30677719553105003319745750000
+union null rejection <= 1/50, miss below 22/1000, mean chord error below 83/1000

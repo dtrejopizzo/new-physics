@@ -1,0 +1,1 @@
+shared rails: taper loss < .000377; Gram trace error < 1e-24; added TV < 51e-9; risk < .004356

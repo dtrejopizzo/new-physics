@@ -1,0 +1,3 @@
+# Bibliography
+
+2026-12-26. GS quant-ph index cold Fermi gas and Fermi edge singularity search. F. Plastina, A. Sindona, J. Goold, N. Lo Gullo and S. Lorenzo, Decoherence in a fermion environment, Non-Markovianity and Orthogonality Catastrophe (2013 preprint arXiv 1311.1945). GS idx/1311 shard 004, tex/1311/arXiv_src_1311_004.tex.tar.xz, TeX SHA256 d0d9b94b957cc23af894c4463d859266f3f567f4a17c672524561d49836f30fc, revision unspecified. CITED lines 87–107 equation tev gives the conditional evolution overlap for qubit dephasing. Compare [098](../../phase-098-delayed-bath-record/bibliography/) on delayed records. No priority claim for phase correction, spectral concentration or the uniform bound. Forward citations and experimental audit pending.

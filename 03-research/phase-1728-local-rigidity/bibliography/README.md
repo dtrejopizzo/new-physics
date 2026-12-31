@@ -1,0 +1,2 @@
+# Screen
+2026-12-30. Searched local context, routes and research for participation ratio, bounded degree, light cone and passive locality. [1726](../../phase-1726-exposed-charge/FINAL-MEMO.md) uses a global exposed word. GS idx/2612 token refresh failed. Web query fermion linear optics collective SU(2) invariant two spin measurement singlet beam splitter excluding arxiv.org gave adjacent spin scattering results. No priority clearance.

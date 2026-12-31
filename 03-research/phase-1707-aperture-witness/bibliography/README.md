@@ -1,0 +1,2 @@
+# Coverage
+2026-12-30. Research and context searches convex Gaussian loss and aperture witness returned adjacent 291 and 606 plus 1706. GS idx/2612 failed reauthentication. APS publisher search found Oszmaniec et al., [Classical simulation of fermionic linear optics augmented with noisy ancillas](https://doi.org/10.1103/PhysRevA.90.020302), PRA 90 (2014), abstract describing an analytic four-mode convex-Gaussian characterization. Generic classification is prior art. Full comparison with its criterion, attenuation specializations and priority audit pending.

@@ -1,0 +1,31 @@
+# CLOSED · Finite aperture and a collective leakage budget
+## Record check
+[Screen](bibliography/). Replace the ideal sign imprint in [1787](../phase-1787-private-visibility/FINAL-MEMO.md) and permit a correlated side register. Numerical budgets selected after analysis. Priority OPEN.
+
+## DC1788A · PROVED · A positive-momentum implementation bound
+Work in angular frequency units on two rails tensored with L²(0,∞;dk), embedded by zero extension in the full Fourier line, with position transform exp(ikx)/√(2π). Let P be positive-momentum projection. The input envelope is normalized f(k) proportional to k⁵ exp(−ℓk), ℓ>0, independent of the joint rail and environment state σ of 1787. During 0≤t≤T take the exact model
+    H(t)=v k+κ(k−k₀)²/2 + |1〉〈1| ⊗ θ g(t) P w(x) P,
+    k₀=11/(2ℓ),  g(t)=(1−cos(2πt/T))/T,   −π≤θ≤π.
+Here v>0, κ≥0. The drift is self-adjoint on its maximal weighted multiplication domain, bounded below by zero. For the quadratic case require κ k₀<v for positive group velocity. The real mask w equals one on [−8ℓ,vT+8ℓ], decreases by raised cosine to zero over ℓ at either end and vanishes elsewhere. The compressed perturbation is bounded self-adjoint and norm C¹ in time, with peak ≤2π/T, slew ≤2π²/T² and uncompressed spatial gradient ≤π²/(ℓT). The interaction-picture bounded Dyson series supplies the unitary propagator. This is a projected one-electron model, not a strictly local full-line potential after compression, nor a derivation for a filled sea. Transient signed potential need not keep the instantaneous spectrum nonnegative. Free incident and outgoing momenta have positive support.
+
+Compare to the translating envelope f_t=exp(−ivkt)f with the ideal phase exp(−iθ∫g) on rail one (reverse θ convention if needed). The residual on this ideal solution costs at most
+    ε = κT √429/(8ℓ²) + π √[2/(11·8¹¹ Z)],    Z=63π/256.
+Indeed ℓk has gamma density of shape 11 and rate 2 with fourth central moment 429/16 by integration. Fourier integration gives position density (1+y²)⁻⁶/(ℓZ) with y=(x−vt)/ℓ and normalization by y=tan u. Outside the plateau |y|≥8, so integrate y⁻¹² on both tails. Projection cannot increase the mask residual. Integrating in the drift interaction picture proves the vector bound on arbitrary rail superpositions with spectators, using only the free domain on the comparison vector. Purification and contraction give trace norm deviation ≤2ε on every marginal. This does not multiply a one-electron norm bound by the number of trials.
+
+## DC1788B · PROVED · Transfer to actual orbit recovery
+For ideal family σ_θ tensored with the common translated output envelope, use V and the recovery map of 1787 A, appending that envelope. Let e_actual be the best uniform trace norm error from the actual rail marginal to the actual joint state including envelope and environment. Two triangle terms, one through the channel, give
+    e_actual ≤ 1−V+4ε.
+The two signs use θ=0,π. Even if the reader gets the outgoing packet as well as the rail, their actual half-distance D is at most V+2ε by the same comparison. Thus e_actual≤1−D+6ε. The bound certifies existence, not learning σ. The full continuous target here consists of the programmed gates on the indicated interval. The two endpoints need not agree exactly after distortion.
+
+## DC1788C · PROVED · Collective side information
+Given the private sign string x, suppose the joint reader state Ω_x on base and leakage register L has base marginal τ_x equal to the product of the actual reader states of B. A fixed independent ancillary marginal can be included in the base. Allow arbitrary correlations with L. Assume a common projection P_L of rank d with mean discarded probability ≤δ over signs. Write A for probability of passing the Hamming test of 1787. For q=(1−D)/2 and k<Nq,
+    √A ≤ d exp(−(Nq−k)²/(4Nq)) + √δ.
+For proof split a purification into projected and discarded parts before applying the passing effect square root, then use the triangle inequality in the direct sum over strings with prior weights. The discarded contribution is ≤√δ. In a basis of the retained leakage space the projected positive operator is bounded by d times its block diagonal by vector Cauchy (sum the d images under its square root). Each diagonal block is ≤τ_x. Thus the retained acceptance probability is at most d² times that with product input τ_x and independent P_L/d. Apply 1787 B. Only the base marginals need the conditional product property. Classical leakage diagonal in a fixed basis removes the first factor d in the probability comparison.
+
+For one bosonic leakage mode with mean occupation ≤50 over the entire batch, levels 0 through 65535 give δ≤50/65536 by Markov. This is not an energy bound for an uncontrolled number of modes. The number operator is diagonal on its usual square-summability domain with weights n². A side register that simply reports all relative signs x_i XOR x_1 has a distribution independent of each individual sign but gives the whole string up to complementation. A random global guess passes with probability one half even when V=0 and e=1 in the ideal balanced entangled example. Hence single-sign marginal tests alone cannot justify the collective budget.
+
+## DC1788D · CONDITIONAL · Prospective test
+Take T=10ℓ/v and κ/(vℓ)≤10⁻⁵. The mask has physical support length 28ℓ. Then ε<.00028. Use 100000 independent gate inputs with private signs and the same compulsory guessing on every loss as in 1787. Allow d=65536, δ≤.0009. Accept at ≤250 errors. If e_actual>.00968 then q>.004. The tail bound in C is monotone in q above k/N, and at .004 the retained amplitude is below .06. Hence false certification probability ≤(.06+.03)²=.0081. No lower bound on acceptance power or measured device parameters is assumed. Classical control lines carrying the phase choice must be isolated or included in the side budget.
+
+## DC1788E · NUMERICAL · Decision
+[Exact checks](experiments/local.txt) verify the moment, tail, dispersion and finite exponential inequalities using rational arithmetic. OPEN — derive the side budget for a multimode control line and test many-body leakage from a filled background. The numerical example is a sufficient normalized scale, not a device qualification.

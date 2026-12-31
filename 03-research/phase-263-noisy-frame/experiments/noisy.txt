@@ -1,0 +1,2 @@
+delta 0.70345; early L < 0.35712; noisy late L > 0.37950
+100000 trials, cutoff 0.1845, both tail exponents > 5

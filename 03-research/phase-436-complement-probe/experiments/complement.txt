@@ -1,0 +1,21 @@
+64 360738 212631
+96 363409 155816
+128 364699 132697
+160 365459 120367
+192 365960 112757
+256 366579 103903
+512 367495 91936
+1024 367947 86519
+R 128 difference per mille 0 risk upper millionths 132697
+R 128 difference per mille 1 risk upper millionths 146037
+R 128 difference per mille 2 risk upper millionths 160313
+R 128 difference per mille 3 risk upper millionths 175532
+R 192 difference per mille 0 risk upper millionths 112757
+R 192 difference per mille 1 risk upper millionths 124545
+R 192 difference per mille 2 risk upper millionths 137254
+R 192 difference per mille 3 risk upper millionths 150891
+R 256 difference per mille 0 risk upper millionths 103903
+R 256 difference per mille 1 risk upper millionths 114938
+R 256 difference per mille 2 risk upper millionths 126888
+R 256 difference per mille 3 risk upper millionths 139759
+conditional identities and rare intervention constants passed

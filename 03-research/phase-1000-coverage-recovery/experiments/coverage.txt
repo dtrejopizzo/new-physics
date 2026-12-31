@@ -1,0 +1,2 @@
+duration 23/10 TV squared upper 23414984599019/37721376000000
+duration 12 slope > 64/1000, risk < 79/1000

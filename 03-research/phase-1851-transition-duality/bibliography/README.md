@@ -1,0 +1,5 @@
+# Bibliography
+
+Read after design. Phase-local bibliography. Analytic work only, no experimental data or programs.
+
+2026-12-31. Searched the project including 01-context for off-diagonal, rectangular and parity duals and normal Fisher certificates. Compare [CE1](../../phase-070-compact-estimation/FINAL-MEMO.md), [EC1828M](../../phase-1828-entropy-curvature/DOMAIN.md) and [transition references](../../phase-1849-coherent-invariant/bibliography/). Searched the cached GS physics title audit for Nagaoka and conic estimation, then gs://arxiv-kb-tex/idx/2302 and tex/2302/arXiv_src_2302_104.tex.tar.xz. Retrieved Jun Suzuki, Bayesian Nagaoka-Hayashi Bound for Multiparameter Quantum-State Estimation Problem (2023 preprint, [2302.14223](https://doi.org/10.48550/arXiv.2302.14223)), main.tex SHA256 98bbb9c951c507dd0523709c90a1223d50b754d58208d5586500d88e8d57391d, lines 253–284 and 485–520. Bayesian risk and SDP bounds differ from maximizing the local Fisher trace. Targeted screen only. General decision duality, Fisher tradeoffs, citation chains and independent priority remain to audit.

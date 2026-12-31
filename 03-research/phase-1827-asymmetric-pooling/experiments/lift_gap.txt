@@ -1,0 +1,46 @@
+(Fraction(3, 4),) 0 10 10
+(Fraction(3, 4),) 1 9 9
+(Fraction(13, 16),) 0 10 10
+(Fraction(13, 16),) 1 9 9
+(Fraction(7, 8),) 0 10 10
+(Fraction(7, 8),) 1 9 9
+(Fraction(15, 16),) 0 10 10
+(Fraction(15, 16),) 1 9 9
+(Fraction(1, 1),) 0 10 10
+(Fraction(1, 1),) 1 9 9
+(Fraction(3, 4), Fraction(3, 4)) 0 1044 1044
+(Fraction(3, 4), Fraction(3, 4)) 1 1031 1031
+(Fraction(3, 4), Fraction(13, 16)) 0 1044 1044
+(Fraction(3, 4), Fraction(13, 16)) 1 1031 1031
+(Fraction(3, 4), Fraction(7, 8)) 0 1044 1044
+(Fraction(3, 4), Fraction(7, 8)) 1 1031 1031
+(Fraction(3, 4), Fraction(15, 16)) 0 1044 1044
+(Fraction(3, 4), Fraction(15, 16)) 1 1031 1031
+(Fraction(3, 4), Fraction(1, 1)) 0 1044 1044
+(Fraction(3, 4), Fraction(1, 1)) 1 1031 1031
+(Fraction(13, 16), Fraction(13, 16)) 0 1044 1044
+(Fraction(13, 16), Fraction(13, 16)) 1 1031 1031
+(Fraction(13, 16), Fraction(7, 8)) 0 1044 1044
+(Fraction(13, 16), Fraction(7, 8)) 1 1031 1031
+(Fraction(13, 16), Fraction(15, 16)) 0 1044 1044
+(Fraction(13, 16), Fraction(15, 16)) 1 1031 1031
+(Fraction(13, 16), Fraction(1, 1)) 0 1044 1044
+(Fraction(13, 16), Fraction(1, 1)) 1 1031 1031
+(Fraction(7, 8), Fraction(7, 8)) 0 1044 1044
+(Fraction(7, 8), Fraction(7, 8)) 1 1031 1031
+(Fraction(7, 8), Fraction(15, 16)) 0 1044 1044
+(Fraction(7, 8), Fraction(15, 16)) 1 1031 1031
+(Fraction(7, 8), Fraction(1, 1)) 0 1044 1044
+(Fraction(7, 8), Fraction(1, 1)) 1 1031 1031
+(Fraction(15, 16), Fraction(15, 16)) 0 1044 1044
+(Fraction(15, 16), Fraction(15, 16)) 1 1031 1031
+(Fraction(15, 16), Fraction(1, 1)) 0 1044 1044
+(Fraction(15, 16), Fraction(1, 1)) 1 1031 1031
+(Fraction(1, 1), Fraction(1, 1)) 0 1044 1044
+(Fraction(1, 1), Fraction(1, 1)) 1 1031 1031
+0 10 5 tenths, certified boxes 58
+10 13 5 tenths, certified boxes 4
+13 17 8 tenths, certified boxes 7
+17 20 10 tenths, certified boxes 12
+budget and radius 160000 3/327680000000000000
+budget and radius 7000 3/627200000000000

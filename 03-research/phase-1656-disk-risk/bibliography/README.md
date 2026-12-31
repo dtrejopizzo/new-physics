@@ -1,0 +1,2 @@
+# Coverage
+Read before proof. Project and context searches for van Trees and inverse square root gauge found prior risk arguments including 1652, no direct gauge match. GS idx/2612 reauthentication failed. Web search van Trees quantum tomography Gill Massar returned Gill quantum asymptotics p.17 excerpt on scalar van Trees. No full priority review. Method precedents in 1652 and 1655. Priority OPEN.

@@ -1,0 +1,6 @@
+w derivatives 3/2 29/4 191/8
+overlap numerator 308863/8
+informative weight upper 95396352769/262144000000000000
+risk lower 2526043647231/2621440000000
+necessary shots at risk 1/2 1373973
+stronger necessary shots at risk 1/2 1904731

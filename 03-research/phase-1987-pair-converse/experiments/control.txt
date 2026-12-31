@@ -1,0 +1,2 @@
+96 exact range distances passed
+62594081781 < 10^12 C < 62594081782

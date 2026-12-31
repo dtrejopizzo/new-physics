@@ -1,0 +1,1 @@
+joint upper 761/294400 single lower 169/51690 risk factor exceeds 4975360/3933609

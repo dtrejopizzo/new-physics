@@ -1,0 +1,4 @@
+distance 4/5 d 10/9 squared signal 9/50
+distance 12/13 d 26/25 squared signal 25/338
+distance 24/25 d 50/49 squared signal 49/1250
+distance 15/17 d 17/16 squared signal 32/289

@@ -1,0 +1,2 @@
+joint lower floor per million 868914
+individual < .708; success gap > .079 at pi/4; pair energy < 310

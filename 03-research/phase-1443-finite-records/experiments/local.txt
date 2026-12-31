@@ -1,0 +1,8 @@
+commutator ratio upper in millionths 8649
+1 5 4
+2 11 12
+3 29 36
+4 83 108
+5 245 324
+6 731 972
+7 2189 2916

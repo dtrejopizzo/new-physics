@@ -1,0 +1,6 @@
+excluded through 91916935176597/100000000000000 nodes and max depth (95, 24)
+28 signs work from 45958467588299/50000000000000 through 1
+6 floors in billionths 84060671 750186027
+8 floors in billionths 34621695 750665046
+12 floors in billionths 5894555 750694304
+20 floors in billionths 170905 750694497

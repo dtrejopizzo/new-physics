@@ -1,0 +1,2 @@
+400 word pairs; survival >= 391/400 passive mean coefficient 15/391
+clock 62290998/625 passive tail < 1e-14; fresh joint miss < 1e-10

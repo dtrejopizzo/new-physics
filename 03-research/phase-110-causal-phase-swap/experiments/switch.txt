@@ -1,0 +1,2 @@
+branch lower 120859757/126562500 null upper 223/1000 alternative lower 174578507/632812500
+minimum score gap 1/40 estimation upper 17161/100000000 discard lower 44999/34199280

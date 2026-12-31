@@ -1,0 +1,5 @@
+probe upper ppb 1689
+route upper ppb 286
+joint upper ppb 1975
+command and ramp allowance 400000000000000
+full schedule 1700000000000000

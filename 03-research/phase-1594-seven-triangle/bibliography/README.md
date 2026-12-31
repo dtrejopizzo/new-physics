@@ -1,0 +1,2 @@
+# Priority screen
+2026-12-30. Read after design. Project and context searches for six-setting, trine tilt and orbital reflection reached 1592, 1593 and 1588. GS idx/2612 failed noninteractive reauthentication. Web query on quadratic Veronese independence and projector frames returned a [projective geometry lead](https://sodwana.uni-ak.ac.at/geom/mitarbeiter/odehnal/publ/septic.pdf), snippet only, no direct comparison. No independent priority clearance.

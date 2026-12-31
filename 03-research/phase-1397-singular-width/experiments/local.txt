@@ -1,0 +1,1 @@
+35 filter identities through degree 128 and normalized spin trace 1/2

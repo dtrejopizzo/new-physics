@@ -1,0 +1,11 @@
+64 100025 199260
+iid upper millionths 103543
+96 88220 157109
+iid upper millionths 78689
+128 82518 138734
+iid upper millionths 68105
+192 76947 121998
+iid upper millionths 58659
+256 74209 114209
+iid upper millionths 54343
+81 dual frame identities passed

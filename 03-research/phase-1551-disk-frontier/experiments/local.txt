@@ -1,0 +1,2 @@
+curvature coefficients 384/37 1440/37
+score cost, risk upper millionths 8004352 35870

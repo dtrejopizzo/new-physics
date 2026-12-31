@@ -1,0 +1,2 @@
+# Bibliography
+2026-12-30. GS listados/physics/quant-ph/quant-ph-202[2-6].md title sample for error-transparent gates, photon loss gates, dispersive dephasing and loss tolerant bosonic codes returned 2412.08870, 2604.09002, 2608.05992. Leads only, no full-text equivalence or patent audit. Priority OPEN. Local search in research, routes and context located 781 (processor loss), 1745 (Gaussian quadrature loss), 1794 (post-gate counts).

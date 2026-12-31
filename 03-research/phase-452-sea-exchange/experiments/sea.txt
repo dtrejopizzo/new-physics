@@ -1,0 +1,4 @@
+total occupancy and post-read holes in trillionths 9933 19866
+register modes per side 299970
+post-read excess energy in millionths 352624
+303 spectral fixtures passed

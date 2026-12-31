@@ -1,0 +1,2 @@
+# Coverage
+2026-12-29. Read before proof. Routes and project including 01-context searched for statistical compression, random parity, parity sketch and unbiased parity. Phase 1568 concerns deterministic parity summaries. GS idx/2612 failed noninteractive reauthentication. APS randomized fermion correlation search surfaced [PRL 127 110504](https://doi.org/10.1103/PhysRevLett.127.110504), snippet on variance only. Full-text, randomized query complexity and priority review remain open.

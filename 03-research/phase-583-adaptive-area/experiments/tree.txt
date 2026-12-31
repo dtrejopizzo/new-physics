@@ -1,0 +1,2 @@
+radius in billionths 100 amplitude coefficient 431/100
+radius in billionths 90 amplitude coefficient 481/100

@@ -1,0 +1,3 @@
+six orientations, 16 bath columns, gain 189/13325
+25 charge patterns
+amplitude ratio 4/5 risk floor 81/625

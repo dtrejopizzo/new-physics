@@ -1,0 +1,5 @@
+low margin 1 89/3000
+low margin 201/100 19873/70302000
+high margin 201/100 3761/1214000
+high margin 4 115813/801000
+near plane 1211173/2234538 universal 713/1000

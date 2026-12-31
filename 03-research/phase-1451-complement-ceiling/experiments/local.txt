@@ -1,0 +1,4 @@
+mean residual occupation per rail < 961/250000000000
+signal fraction floor ppb 999954600
+assisted fraction ceiling ppb 999956269
+relative gain ceiling ppb 1669

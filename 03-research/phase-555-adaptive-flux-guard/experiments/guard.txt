@@ -1,0 +1,6 @@
+1/12500 0 491831 735681
+perfect sector central floor ppm 495199 radius 4407/400000
+1/12500 1/12500 494776 737154
+perfect sector central floor ppm 498164 radius 4439/400000
+9/1000 9/1000 494776 737154
+perfect sector central floor ppm 498164 radius 463/16000

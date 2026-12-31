@@ -1,0 +1,6 @@
+equal radius pair chord squared 64/25
+5 1 aliased pairs
+10 2 aliased pairs
+25 5 aliased pairs
+50 10 aliased pairs
+endpoint tangent control matched

@@ -1,0 +1,3 @@
+expected controls 10205/2 live penalty 7/475 miss penalty 3927/6175
+exponent above 6882 /1000
+sharp distinguishability threshold 1/20 false alarm <= 1/40, miss < 47/1000

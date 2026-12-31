@@ -1,0 +1,4 @@
+8 nine exact odds, determinant and exterior checks passed
+16 nine exact odds, determinant and exterior checks passed
+32 nine exact odds, determinant and exterior checks passed
+64 nine exact odds, determinant and exterior checks passed

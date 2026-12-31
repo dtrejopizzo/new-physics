@@ -1,0 +1,2 @@
+500 attempts 1/501 251/501
+thermal residual 1/20

@@ -1,0 +1,4 @@
+leak 0 wrong 0
+leak 1/131072 wrong 2490729/6871947673600
+leak 1/65536 wrong 19/26214400
+Bell > 2.30, phase error < 0.12, tail < 1/10000

@@ -1,0 +1,2 @@
+# Coverage
+2026-12-29. Project, context and route search for shrinkage and diameter prior including phases 1175 and 1408–09. GS idx/2612 failed reauthentication, no TeX read. Web search on Gill–Levit and Bayesian Cramér–Rao found the [MathWorld van Trees overview](https://mathworld.wolfram.com/vanTreesInequality.html), opening paragraph on bias. Secondary lead only. Use the independent integration proof in 1408. Priority OPEN.

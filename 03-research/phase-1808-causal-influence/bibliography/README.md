@@ -1,0 +1,2 @@
+# Bibliography
+2026-12-30. GS listados/physics/quant-ph/quant-ph-202[2-6].md sampled quantum linear systems, process tensors, memory and observability. Leads 2312.04624, 2405.06888, 2408.05828 and 2502.12157. Index only. Local context, research and routes screened for observability Gramians, causal compression, covariance interpolation and double commutators. Priority and full-text audit pending. Compare 1802 and 1807.

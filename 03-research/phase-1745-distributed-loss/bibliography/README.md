@@ -1,0 +1,2 @@
+# Search
+2026-12-30. Project, context and routes searched for distributed leakage, damped quadratures, Brownian gain, integrated toggling and suffix generators. [1744](../../phase-1744-loss-crossover/) is the pre-delivery case. GS idx/2612 refresh failed. Web excluding arxiv.org on BB1 time dependent amplitude noise and filter functions surfaced [PRA 90 012316](https://doi.org/10.1103/PhysRevA.90.012316), abstract screen only. Time-dependent control sensitivity is established prior work. No theorem imported. Priority OPEN.

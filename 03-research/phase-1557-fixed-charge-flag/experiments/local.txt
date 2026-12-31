@@ -1,0 +1,2 @@
+split, aligned, weighted, risk upper, oracle floor, reduction floor in millionths
+12113 805426 9042 43055 98307 562040

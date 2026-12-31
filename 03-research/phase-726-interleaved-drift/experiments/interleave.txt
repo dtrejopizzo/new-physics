@@ -1,0 +1,6 @@
+R 29695
+W 36478
+four 10126
+err 1434
+upper 31454
+shifted below 0.0315, adaptive resonance above 0.0317

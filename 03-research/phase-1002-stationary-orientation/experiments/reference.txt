@@ -1,0 +1,3 @@
+normalization 16384/15015 ideal contrast lower 311649/819200
+robust reference gap 6998649/20480000 orientation error below 1/2048
+science trials 99200 total absolute risk upper 1896097/23347200

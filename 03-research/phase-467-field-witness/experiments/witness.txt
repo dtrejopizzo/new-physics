@@ -1,0 +1,4 @@
+inverse power 10 necessary 1 sufficient 240
+inverse power 100 necessary 6 sufficient 2400
+inverse power 1000 necessary 51 sufficient 7000
+inverse power 10000 necessary 507 sufficient 70000

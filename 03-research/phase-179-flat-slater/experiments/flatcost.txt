@@ -1,0 +1,4 @@
+0 99/100 upper millionths 808
+5 199/200 upper millionths 798
+10 199/200 upper millionths 873
+15 999/1000 upper millionths 841

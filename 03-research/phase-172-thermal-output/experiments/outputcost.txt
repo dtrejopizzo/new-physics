@@ -1,0 +1,3 @@
+correlations upper in 1e-15 4
+product upper in 1e-15 82265080
+total upper in 1e-15 82265084

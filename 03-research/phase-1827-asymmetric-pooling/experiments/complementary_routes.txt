@@ -1,0 +1,7 @@
+boxes 100
+active mean < 6912/10000 + (3/25) mean squared secondary leakage
+angular upper millionths -16571 -23452 -1356
+active cap millionths 694136
+eight-site orthogonality, disjoint edges and half budget OK
+triangle rank and charge 1 1/2
+triangle rank and charge 2 -1/2

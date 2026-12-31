@@ -1,0 +1,2 @@
+sample (Fraction(427173828779, 3344050000000), Fraction(379, 10000))
+upper squared millionths 127859

@@ -1,0 +1,3 @@
+exposure 0 first length 45; threshold x100 between 47546 47547
+exposure 1/8 first length 45; threshold x100 between 65543 65544
+tail excluded n>=300

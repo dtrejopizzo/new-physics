@@ -1,0 +1,2 @@
+# Bibliography
+2026-12-30. Searched tree, context and routes for programmable phase, phase program and coherent handoff. GS quant-ph physics annual headings 2022–26 quantum learning, storage and retrieval, programmable measurement and quantum reference frame phase. First leads 2204.03029 and 2211.07079, titles only. No external theorem assumed. Priority OPEN especially probabilistic gate retrieval, noisy metrology and covariant estimation.

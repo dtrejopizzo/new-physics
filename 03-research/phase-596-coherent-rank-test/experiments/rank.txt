@@ -1,0 +1,2 @@
+bad ceiling ppm 1662 miss ppm 904
+triangle deficit above 0.007

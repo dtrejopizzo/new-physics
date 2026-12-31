@@ -1,0 +1,4 @@
+local deterministic vertices 16
+Bell score lower 207829280144/13468292316375
+reciprocal exponent lower 5219752188139264/764101117415675
+joint alternative success above 97199/100000

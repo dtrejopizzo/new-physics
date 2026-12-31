@@ -1,0 +1,2 @@
+100000 attempts, each error below 4/25
+200000 attempts, each error below 1/40

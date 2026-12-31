@@ -1,0 +1,2 @@
+4096 matrix units; exactly two off-diagonal survivors; seven charge sectors
+audit error < 1e-14; passive tail < 1e-26; fresh miss < 1e-24

@@ -1,0 +1,1 @@
+52 sign tests; 100 paired truncations with exact tail; atom excess 1/10

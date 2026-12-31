@@ -1,0 +1,1 @@
+12 oriented lossy response checks passed

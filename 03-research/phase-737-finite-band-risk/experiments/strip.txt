@@ -1,0 +1,6 @@
+-10 [2] floor in millionths 76512
+-5.5 [2, 3] floor in millionths 62027
+8.5 [0, 1, 2] floor in millionths 21061
+8.5 [0, 1] floor in millionths 23917
+slope ceiling millionths 8208
+nodes per strip 161, error < 1e-8

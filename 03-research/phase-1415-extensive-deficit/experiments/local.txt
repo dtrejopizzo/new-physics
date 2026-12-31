@@ -1,0 +1,2 @@
+flag lower, mass upper, gain lower 3554600625 305090349375 31118660074
+refined gain, upper Lipschitz, cut, trace deficit 40439994851 1028522719125 39314591793 2747061

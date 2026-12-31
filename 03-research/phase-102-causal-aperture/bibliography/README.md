@@ -1,0 +1,3 @@
+# Bibliography
+
+2026-12-26. GS quant-ph search for cross-phase, causal phase gate and Shapiro. Justin Dove, Christopher Chudzicki and Jeffrey H. Shapiro, Phase-noise limitations on single-photon cross-phase modulation with differing group velocities (2014 preprint arXiv 1410.0663). GS idx/1410 shard 002, tex/1410/arXiv_src_1410_002.tex.tar.xz, TeX SHA256 f0419a690c9619290b21912fb2e195ed27da90c1393ab0bb6a328082899bed68, revision unspecified. CITED lines 205–218 specify retarded optical response and quantum field constraints. The proof here concerns a different fermionic target channel. See [101](../../phase-101-leaky-capture/bibliography/) for capture precedents. No exhaustive priority or device review.

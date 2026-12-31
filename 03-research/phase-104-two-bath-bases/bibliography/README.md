@@ -1,0 +1,3 @@
+# Bibliography
+
+2026-12-26. GS quant-ph metadata query for steering inequality and two-setting steering. 1111.0760 indexed PDF-only. Devin H. Smith et al., Conclusive quantum steering with superconducting transition edge sensors (2011 preprint 1111.0829), GS idx/1111 shard 001, tex/1111/arXiv_src_1111_001.tex.tar.xz, TeX SHA256 f0ebc8699be6ab6a72ed05aafeaf823fc2a496ad6b0b75fc47edddb6c7074a4c, revision unspecified. CITED lines 54–56 and 74–79 motivate one trusted party and unconditioned accounting. Compare [103](../../phase-103-stored-interaction/FINAL-MEMO.md). Classification within this gate model only. Priority against steering ellipsoids, quantum erasure, and fermionic coherence witnesses remains open.

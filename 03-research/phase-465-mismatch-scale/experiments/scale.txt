@@ -1,0 +1,3 @@
+transfer 1/2 scaled action at 1000 between 1 and 1000000/999999
+transfer 9/10 scaled action at 1000 between 1 and 1000000/999999
+transfer 9999999999999999/10000000000000000 scaled action at 1000 between 1 and 1000000/999999

@@ -1,0 +1,2 @@
+# Bibliography
+2026-12-30. GS listados/physics/cond-mat.mes-hall/cond-mat.mes-hall-202[2-6].md title sample for determinantal processes, waiting times, electronic counts and electron quantum optics returned 2204.08305, 2311.16748, 2401.04233 and 2503.19436. Index leads only. No priority clearance. Local context, research and routes screened for conditional patterns, train parity and martingales. Use the 1799 pattern determinant and 1798 rail model.

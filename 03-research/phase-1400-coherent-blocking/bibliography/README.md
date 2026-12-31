@@ -1,0 +1,2 @@
+# Coverage
+After design. 2026-12-29. Routes, project and context searched for singly occupied inputs, flag Fisher and vacancy veto. LSM1, LGC1–2, CE1399 and TM1398 are direct comparisons. GS idx/2612 failed reauthentication. Nature search on Pauli exclusion and electron interference found [Quantum interference in electron collision](https://www.nature.com/articles/34611), abstract snippet only, generic interference rather than this train likelihood. Metadata, full texts and prior art on fermionic blocking, hidden Markov inference and memory pricing pending. Priority OPEN.

@@ -1,0 +1,4 @@
+thermal TV upper x1e20 19
+fixed raw decoder lower, empty upper x1e9 126357 101011
+one-copy coherent TV floor x1e12 4280619
+t=.10 fixed lower, empty upper x1e9 277822 202021

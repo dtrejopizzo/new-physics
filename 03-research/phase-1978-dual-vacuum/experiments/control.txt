@@ -1,0 +1,1 @@
+640 two-site components passed; reciprocal costs and signal tests passed

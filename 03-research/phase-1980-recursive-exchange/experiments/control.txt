@@ -1,0 +1,1 @@
+36 graded operators, 1000 schedules and exact power comparisons passed

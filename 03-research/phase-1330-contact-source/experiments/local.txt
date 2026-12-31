@@ -1,0 +1,1 @@
+500 unitary scattering checks; visibility > 1/36 at T=10^6; excess energy < 5

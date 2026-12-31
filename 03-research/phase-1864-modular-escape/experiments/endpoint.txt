@@ -1,0 +1,4 @@
+pair seed 1/8 1/40 upper entry 0
+log2(n) 1048576 levels 20 loss above 23997143 / 10000000
+log2(n) 1073741824 levels 30 loss above 23999997 / 10000000
+log2(n) 1099511627776 levels 40 loss above 23999999 / 10000000

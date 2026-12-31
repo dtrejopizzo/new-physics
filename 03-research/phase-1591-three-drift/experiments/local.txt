@@ -1,0 +1,1 @@
+determinant 27/32 slack grid 101 noise 2600 bias multiplier 992/3

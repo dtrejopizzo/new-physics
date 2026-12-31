@@ -1,0 +1,1 @@
+N 100000 TV upper 25/18144 half-distance squared 1/4800 expected L2 risk > 0.0144

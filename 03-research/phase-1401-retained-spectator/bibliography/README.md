@@ -1,0 +1,2 @@
+# Coverage
+After design. 2026-12-29. Routes, context and project search for spectator coherence, retained spectator and pair charge. Read LGC1, CE1399 and CB1400. GS idx/2612 failed reauthentication. Nature search for electron coherence tomography returned [Continuous-variable tomography of solitary electrons](https://doi.org/10.1038/s41467-019-13222-1), Nature Communications (2019), abstract on energy-time filtering. Adjacent platform only. Full texts, coherent addition, nuisance calibration and multiparameter collective comparisons pending. Priority OPEN.

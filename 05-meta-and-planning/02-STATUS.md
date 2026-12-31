@@ -1,4 +1,4465 @@
-# Assessment updated 2026-12-26
+# Assessment updated 2026-12-31
+
+**Current priority · Pillars II and III** · [Pillar I internal closure](../05-meta-and-planning/29-PILLAR-I-HANDOFF.md). Independent proof and priority review OPEN. [2016 paired fibres](../03-research/phase-2016-paired-fibres/LAW.md). Next derive calibrated finite-shot rates under explicit localization and converter observability bounds.
+
+**Pillar I development archive** [1828 curvature split](../03-research/phase-1828-entropy-curvature/CURVATURE.md). [Sharp classical recovery](../03-research/phase-1828-entropy-curvature/CLASSICAL-RECOVERY.md). [Hybrid identity](../03-research/phase-1828-entropy-curvature/HYBRID.md). [Least curvature and shared saturation](../03-research/phase-1828-entropy-curvature/DOMAIN.md). [Sharp preparation frontier](../03-research/phase-1828-entropy-curvature/PREPARATION.md). [Fixed shifts](../03-research/phase-1828-entropy-curvature/FIXED-SHIFT.md). [Separable controls](../03-research/phase-1828-entropy-curvature/SEPARABLE.md). [Recovery audit](../03-research/phase-1828-entropy-curvature/RECOVERY-AUDIT.md). Mean bound follows from Hollands. Labelled unit bound fails. [Sharp labelled coefficient](../03-research/phase-1828-entropy-curvature/SHARP-ROTATIONS.md) proved. [Shared classical coefficient](../03-research/phase-1828-entropy-curvature/CLASSICAL-LABEL.md) below 7/4. [Optimal full access](../03-research/phase-1828-entropy-curvature/FULL-ACCESS.md) solved for two-level fields. [Optimal factor law](../03-research/phase-1828-entropy-curvature/OPTIMAL-FACTOR.md) closes the general coefficient. [Two questions](../03-research/phase-1828-entropy-curvature/TWO-QUESTIONS.md) suffice. [State-weighted gap](../03-research/phase-1828-entropy-curvature/WEIGHTED-GAP.md) proved for finite-curvature Weyl shifts under an oscillator budget. [Inverse-energy order](../03-research/phase-1828-entropy-curvature/ENERGY-RATE.md) sharp. [Fixed deficit](../03-research/phase-1828-entropy-curvature/FIXED-DEFICIT.md) changes the exponent to 1/3. [Fractional constraints](../03-research/phase-1828-entropy-curvature/FRACTIONAL.md) separate the two losses. [1828 closed](../03-research/phase-1828-entropy-curvature/FINAL-MEMO.md). Pillar I OPEN. [1829 compact delayed estimation](../03-research/phase-1829-delayed-estimation/CERTIFICATE.md). [1829 closed](../03-research/phase-1829-delayed-estimation/AUDIT.md). [1830 uniform decision limit](../03-research/phase-1830-local-decisions/UNIFORM.md). [1830 closed](../03-research/phase-1830-local-decisions/CRITERION.md). [1831 hybrid equality](../03-research/phase-1831-hybrid-saturation/SATURATION.md). [Pillar I audit](27-PILLAR-I-AUDIT.md) OPEN. [1832 actual record recovery](../03-research/phase-1832-record-recovery/RECOVERY.md). [1833 correction audit](../03-research/phase-1833-correctable-scores/CORRECTION.md). [1834 weighted stability](../03-research/phase-1834-weighted-stability/STABILITY.md). [1835 rigidity](../03-research/phase-1835-recovery-rigidity/RIGIDITY.md). [1836 RMS gap](../03-research/phase-1836-rms-gap/GAP.md). [1837 free returns](../03-research/phase-1837-free-return/DRIFT.md). [1838 reference transfer](../03-research/phase-1838-reference-transfer/TRANSFER.md). [1839 infinite obstruction](../03-research/phase-1839-infinite-obstruction/INFINITE.md). [1840 target criterion](../03-research/phase-1840-modular-obstruction/MODULAR.md). [1841 tracial frontier](../03-research/phase-1841-tracial-frontier/FRONTIER.md). [1842 centralizer law](../03-research/phase-1842-centralizer-law/LAW.md). [1843 continuous bands](../03-research/phase-1843-modular-bands/BANDS.md). [1844 spectral criterion](../03-research/phase-1844-rare-population/POPULATION.md). [1845 shared record](../03-research/phase-1845-shared-spectrum/SHARED.md). [1846 shared excess](../03-research/phase-1846-filtered-record/FILTER.md). [1847 angle law](../03-research/phase-1847-angle-law/ANGLES.md). [1848 coherent branches](../03-research/phase-1848-coherent-branches/COHERENCE.md). [1849 transition invariant](../03-research/phase-1849-coherent-invariant/INVARIANT.md). [1850 finite frontier](../03-research/phase-1850-finite-frontier/FRONTIER.md). [1851 transition duality](../03-research/phase-1851-transition-duality/DUAL.md). [1852 entropy star](../03-research/phase-1852-entropy-star/STAR.md). [1853 modular support](../03-research/phase-1853-modular-support/SUPPORT.md). [1854 synchronized support](../03-research/phase-1854-synchronized-support/SYNC.md). [1855 score overlap](../03-research/phase-1855-score-overlap/OVERLAP.md). [1856 star allocation](../03-research/phase-1856-star-allocation/ALLOCATION.md). [1857 fixed budget](../03-research/phase-1857-fixed-budget/BUDGET.md). [1858 quantum gap](../03-research/phase-1858-quantum-gap/GAP.md). [1859 binary fidelity](../03-research/phase-1859-binary-fidelity/FIDELITY.md). [1860 tilted columns](../03-research/phase-1860-tilted-columns/TILT.md). [1861 reflected limit](../03-research/phase-1861-reflected-limit/LIMIT.md). [1862 purity gap](../03-research/phase-1862-purity-gap/PURITY.md). [1863 modular defect](../03-research/phase-1863-modular-defect/DEFECT.md). [1864 two-scale obstruction](../03-research/phase-1864-modular-escape/ESCAPE.md). [1864 logarithmic filter](../03-research/phase-1864-modular-escape/FILTER.md). [1864 weighted tests](../03-research/phase-1864-modular-escape/WEIGHTS.md). [1864 moving cuts](../03-research/phase-1864-modular-escape/CUTS.md). [1864 growing covers](../03-research/phase-1864-modular-escape/BANDS.md). [1864 transfer covers](../03-research/phase-1864-modular-escape/TRANSFERS.md). [1864 infinite transfer tails](../03-research/phase-1864-modular-escape/TAILS.md). [1864 sharp supremum 12/5](../03-research/phase-1864-modular-escape/ENDPOINT.md). No uniform loss gap. [1865 all binary budgets](../03-research/phase-1865-binary-envelope/LAW.md). Minimum displacement remains open in 1864. [1866 many-direction threshold](../03-research/phase-1866-many-threshold/LAW.md). [1867 sign obstruction](../03-research/phase-1867-core-sign/LAW.md). [1868 many-direction separation](../03-research/phase-1868-extra-directions/LAW.md). [1869 essential labels](../03-research/phase-1869-active-classifier/LAW.md). [1870 residual test](../03-research/phase-1870-residual-test/LAW.md). [1871 spectral gap](../03-research/phase-1871-spectral-bins/LAW.md). [1872 score spread](../03-research/phase-1872-score-spread/LAW.md). [1873 relative score](../03-research/phase-1873-relative-score/LAW.md). [1874 modular test](../03-research/phase-1874-modular-test/LAW.md). [1875 centered response](../03-research/phase-1875-centered-response/LAW.md). [1876 paired response](../03-research/phase-1876-paired-response/LAW.md). [1877 shifted range](../03-research/phase-1877-shifted-range/LAW.md). [1878 vector range](../03-research/phase-1878-vector-range/LAW.md). [1879 negative tail](../03-research/phase-1879-negative-tail/LAW.md). [1880 joint spectrum](../03-research/phase-1880-joint-spectrum/LAW.md). [1881 reverse flow](../03-research/phase-1881-reverse-flow/LAW.md). [1882 flow transport](../03-research/phase-1882-flow-transport/LAW.md). [1883 fixed resolution](../03-research/phase-1883-fixed-resolution/LAW.md). [1884 single model](../03-research/phase-1884-single-model/LAW.md). [1885 direct response](../03-research/phase-1885-direct-response/LAW.md). [1886 orbit duality](../03-research/phase-1886-orbit-duality/LAW.md). [1887 shift conflict](../03-research/phase-1887-shift-conflict/LAW.md). [1888 spectral response](../03-research/phase-1888-spectral-response/LAW.md). [1889 tilted chain](../03-research/phase-1889-tilted-chain/LAW.md). [1890 coherent chain](../03-research/phase-1890-coherent-chain/LAW.md). [1891 compressed spectrum](../03-research/phase-1891-compressed-spectrum/LAW.md). [1892 restricted doublet](../03-research/phase-1892-restricted-doublet/LAW.md). [1893 shared frequencies](../03-research/phase-1893-shared-frequencies/LAW.md). [1894 boundary record](../03-research/phase-1894-boundary-record/LAW.md). [1895 stable record](../03-research/phase-1895-stable-record/LAW.md). [1896 explicit record](../03-research/phase-1896-explicit-record/LAW.md). [1897 sequential record](../03-research/phase-1897-sequential-record/LAW.md). [1898 reverse record](../03-research/phase-1898-reverse-record/LAW.md). [1899 rare cube](../03-research/phase-1899-rare-cube/LAW.md). [1900 cube frontiers](../03-research/phase-1900-cube-frontiers/LAW.md). [1901 aperture recovery](../03-research/phase-1901-aperture-recovery/LAW.md). [1902 axis budget](../03-research/phase-1902-axis-budget/LAW.md). [1903 filled aperture](../03-research/phase-1903-filled-aperture/LAW.md). [1904 correlated pairing](../03-research/phase-1904-correlated-pairing/LAW.md). [1905 coherent pairing](../03-research/phase-1905-coherent-pairing/LAW.md). [1906 blind spectrum](../03-research/phase-1906-blind-spectrum/LAW.md). [1907 spectral saturation](../03-research/phase-1907-spectral-saturation/LAW.md). [1908 passive stability](../03-research/phase-1908-passive-stability/LAW.md). [1909 real compression](../03-research/phase-1909-real-compression/LAW.md). [1910 uniform transfer](../03-research/phase-1910-uniform-transfer/LAW.md). [1911 inclusion profile](../03-research/phase-1911-inclusion-profile/LAW.md). [1912 logarithmic sharpness](../03-research/phase-1912-logarithmic-sharpness/LAW.md). [1913 shared quadratures](../03-research/phase-1913-shared-quadratures/LAW.md). [1914 common optimum](../03-research/phase-1914-common-optimum/LAW.md). [1915 logarithmic tradeoff](../03-research/phase-1915-logarithmic-tradeoff/LAW.md). [1916 conditioned tradeoff](../03-research/phase-1916-conditioned-tradeoff/LAW.md). [1917 uniform crossover](../03-research/phase-1917-uniform-crossover/LAW.md). [1918 recovery profile](../03-research/phase-1918-recovery-profile/LAW.md). [1919 Petz allocation](../03-research/phase-1919-petz-allocation/LAW.md). [1920 Normal decoder](../03-research/phase-1920-normal-decoder/LAW.md). [1921 Faithful posteriors](../03-research/phase-1921-faithful-posteriors/LAW.md). [1922 Continuous posteriors](../03-research/phase-1922-continuous-posteriors/LAW.md). [1923 Score tail](../03-research/phase-1923-score-tail/LAW.md). [1924 Energy threshold](../03-research/phase-1924-energy-threshold/LAW.md). [1925 Window mass](../03-research/phase-1925-window-mass/LAW.md). [1926 Window spectrum](../03-research/phase-1926-window-spectrum/LAW.md). [1927 Prior radius](../03-research/phase-1927-prior-radius/LAW.md). [1928 Measurement threshold](../03-research/phase-1928-measurement-threshold/LAW.md). [1929 One copy](../03-research/phase-1929-one-copy/LAW.md). [1930 Finite window gain](../03-research/phase-1930-finite-window-gain/LAW.md). [1931 Sparse aperture](../03-research/phase-1931-sparse-aperture/LAW.md). [1932 Noisy window](../03-research/phase-1932-noisy-window/LAW.md). [1933 Selective loss](../03-research/phase-1933-selective-loss/LAW.md). [1934 Erasure envelope](../03-research/phase-1934-erasure-envelope/LAW.md). [1935 Merged miss](../03-research/phase-1935-merged-miss/LAW.md). [1936 Minimax deletion](../03-research/phase-1936-minimax-deletion/LAW.md). [1937 Minimax envelope](../03-research/phase-1937-minimax-envelope/LAW.md). [1938 Optimized modulus](../03-research/phase-1938-optimized-modulus/LAW.md). [1939 Frame separation](../03-research/phase-1939-frame-separation/LAW.md). [1940 Mixed ancilla](../03-research/phase-1940-mixed-ancilla/LAW.md). [1941 Frame criterion](../03-research/phase-1941-frame-criterion/LAW.md). [1942 Infinite refinement](../03-research/phase-1942-infinite-refinement/LAW.md). [1943 Factor protection](../03-research/phase-1943-factor-protection/LAW.md). [1944 Central envelope](../03-research/phase-1944-central-envelope/LAW.md). [1945 Simultaneous protection](../03-research/phase-1945-simultaneous-protection/LAW.md). [1946 Alphabet cost](../03-research/phase-1946-alphabet-cost/LAW.md). [1947 Protected observables](../03-research/phase-1947-protected-observables/LAW.md). [1948 Calibration price](../03-research/phase-1948-calibration-price/LAW.md). [1949 Reversal robustness](../03-research/phase-1949-reversal-robustness/LAW.md). [1950 Reference transition](../03-research/phase-1950-reference-transition/LAW.md). [1951 Angular threshold](../03-research/phase-1951-angular-threshold/LAW.md). [1952 History bit](../03-research/phase-1952-history-bit/LAW.md). [1953 Finite entropy](../03-research/phase-1953-finite-entropy/LAW.md). [1954 Testing profile](../03-research/phase-1954-testing-profile/LAW.md). [1955 Optimal record](../03-research/phase-1955-optimal-record/LAW.md). [1956 Robust amplitude](../03-research/phase-1956-robust-amplitude/LAW.md). [1957 Normal amplitude](../03-research/phase-1957-normal-amplitude/LAW.md). [1958 Record cost](../03-research/phase-1958-record-cost/LAW.md). [1959 Clifford cost](../03-research/phase-1959-clifford-cost/LAW.md). [1960 Factor memory](../03-research/phase-1960-factor-memory/LAW.md). [1961 Thermal score](../03-research/phase-1961-thermal-score/LAW.md). [1962 Thermal registers](../03-research/phase-1962-thermal-registers/LAW.md). [1963 Two thermal scores](../03-research/phase-1963-two-thermal-scores/LAW.md). [1964 Shannon algebra](../03-research/phase-1964-shannon-algebra/LAW.md). [1965 Modular inversion](../03-research/phase-1965-modular-inversion/LAW.md). [1966 Shannon price](../03-research/phase-1966-shannon-price/LAW.md). [1967 Thermal coding](../03-research/phase-1967-thermal-coding/LAW.md). [1968 Cutoff converse](../03-research/phase-1968-cutoff-converse/LAW.md). [1969 Orbit converse](../03-research/phase-1969-orbit-converse/LAW.md). [1970 Suffix tilt](../03-research/phase-1970-suffix-tilt/LAW.md). [1971 Coherent blocks](../03-research/phase-1971-coherent-blocks/LAW.md). [1972 Entangled bases](../03-research/phase-1972-entangled-bases/LAW.md). [1973 Lacunary converse](../03-research/phase-1973-lacunary-converse/LAW.md). [1974 Orbit barrier](../03-research/phase-1974-orbit-barrier/LAW.md). [1975 Thermal roof](../03-research/phase-1975-thermal-roof/LAW.md). [1976 Schmidt energy](../03-research/phase-1976-schmidt-energy/LAW.md). [1977 Local comparison](../03-research/phase-1977-local-comparison/LAW.md). [1978 Dual vacuum](../03-research/phase-1978-dual-vacuum/LAW.md). [1979 Exchange coding](../03-research/phase-1979-exchange-coding/LAW.md). [1980 Recursive exchange](../03-research/phase-1980-recursive-exchange/LAW.md). [1981 Compressed exchange](../03-research/phase-1981-compressed-exchange/LAW.md). [1982 Exchange curvature](../03-research/phase-1982-exchange-curvature/LAW.md). [1983 Collective coefficient](../03-research/phase-1983-collective-coefficient/LAW.md). [1984 Residual memory](../03-research/phase-1984-residual-memory/LAW.md). [1985 Graded correction](../03-research/phase-1985-graded-correction/LAW.md). [1986 Pair tangents](../03-research/phase-1986-pair-tangents/LAW.md). [1987 Pair converse](../03-research/phase-1987-pair-converse/LAW.md). [1988 Periodic weights](../03-research/phase-1988-periodic-weights/LAW.md). [1989 Matched recovery](../03-research/phase-1989-matched-recovery/LAW.md). [1990 Irreducible inclusion](../03-research/phase-1990-irreducible-inclusion/LAW.md). [1991 Conditional erasure](../03-research/phase-1991-conditional-erasure/LAW.md). [1992 Common midpoint](../03-research/phase-1992-common-midpoint/LAW.md). [1993 Flagless scores](../03-research/phase-1993-flagless-scores/LAW.md). [1994 Shift recovery](../03-research/phase-1994-shift-recovery/LAW.md). [1995 Entropy crossing](../03-research/phase-1995-entropy-crossing/LAW.md). [1996 Entropy inversion](../03-research/phase-1996-entropy-inversion/LAW.md). [1997 Safe bias](../03-research/phase-1997-safe-bias/LAW.md). [1998 Oriented scores](../03-research/phase-1998-oriented-scores/LAW.md). [1999 Attainable orientation](../03-research/phase-1999-attainable-orientation/LAW.md). [2000 Restriction equality](../03-research/phase-2000-restriction-equality/LAW.md). [2001 Common return](../03-research/phase-2001-common-return/LAW.md). [2002 Rare lists](../03-research/phase-2002-rare-lists/LAW.md). [2003 Multiscale decisions](../03-research/phase-2003-multiscale-decisions/LAW.md). [2004 Quantum actions](../03-research/phase-2004-quantum-actions/LAW.md). [2005 Binary side information](../03-research/phase-2005-binary-side/LAW.md). [2006 Coherent output](../03-research/phase-2006-coherent-output/LAW.md). [2007 Prefix frontier](../03-research/phase-2007-prefix-frontier/LAW.md). [2008 Clifford radius](../03-research/phase-2008-clifford-radius/LAW.md). [2009 Clifford rate](../03-research/phase-2009-clifford-rate/LAW.md). [2010 Fixed prior](../03-research/phase-2010-fixed-prior/LAW.md). [2011 Shared frontier](../03-research/phase-2011-shared-frontier/LAW.md). [2012 Directional frontier](../03-research/phase-2012-directional-frontier/LAW.md). [2013 Finite directions](../03-research/phase-2013-finite-directions/LAW.md). [2014 Thermal frontier](../03-research/phase-2014-thermal-frontier/LAW.md). [2015 Thermal subsets](../03-research/phase-2015-thermal-subsets/LAW.md). [2016 Paired fibres](../03-research/phase-2016-paired-fibres/LAW.md). Next derive calibrated finite-shot rates under explicit localization and converter observability bounds.
+
+## Pillar I first · [1828](../03-research/phase-1828-entropy-curvature/)
+
+Historical sequencing note superseded by the [handoff](29-PILLAR-I-HANDOFF.md).
+
+## Phase 1827 · OPEN (parked)
+
+**Deferred pooling task.** Resume the original asymmetric 5/9 comparison. Test the corrected full score on the unresolved contraction region. Detector branches are parked. No four-pillar closure follows from local trace gains.
+
+[Trace obstruction](../03-research/phase-1827-asymmetric-pooling/TRACE.md) · A gain requires some missed block of trace strictly between 1 and 29/8. Scalar tests alone fail. [Correction](../03-research/phase-1827-asymmetric-pooling/CONCENTRATION.md) · AP1827D–F retracted for a missing vacuum term. Two-axis partner pooling repaired, including a directional diagonal case. [Paired bounds](../03-research/phase-1827-asymmetric-pooling/PAIR-TRACES.md) exclude fully delocalized examples beyond the scalar cost. [Coupled blocks](../03-research/phase-1827-asymmetric-pooling/COUPLED-BLOCKS.md) exclude delocalized rotations approaching (1,0) beyond paired weights. [Uniform local optimality](../03-research/phase-1827-asymmetric-pooling/EQUALITY.md) excludes improving rotations within projector norm 1/400 of independent equality for every N divisible by three. [Wedge envelope](../03-research/phase-1827-asymmetric-pooling/WEDGE.md) enlarges the radius to 1/5. [Combined orders](../03-research/phase-1827-asymmetric-pooling/INTERFERENCE.md) exclude the ten-copy example but fail on a realizable sequence approaching (1,0). [Recipient constraints](../03-research/phase-1827-asymmetric-pooling/RECIPIENT.md) exclude that sequence for m≥200. [Mixed projections](../03-research/phase-1827-asymmetric-pooling/CROSS.md) allow heterogeneous diagonals and cross terms under explicit budgets. [Graph bound](../03-research/phase-1827-asymmetric-pooling/GRAPH.md) covers strictly interior local blocks without pure partner omissions. Diagonal graph blocks no longer require a concentration cap. [Two-axis repair](../03-research/phase-1827-asymmetric-pooling/TRACE-REPAIR.md) covers arbitrary subsequent mixing after first local weights within 0.00005 of one half. Individual directions remain excluded from this claim. [Lifted trace](../03-research/phase-1827-asymmetric-pooling/LIFTED-TRACE.md) removes the cap and diagonality for the mean under a lift budget, with a four-copy interior example. [Unequal plus contractions](../03-research/phase-1827-asymmetric-pooling/UNEQUAL.md) exclude two closed squares without lift costs. [Priced endpoint constraints](../03-research/phase-1827-asymmetric-pooling/REGULAR.md) cover the full homogeneous separated plus square. [Arbitrary routing](../03-research/phase-1827-asymmetric-pooling/ROUTING.md) removes global separation throughout the homogeneous plus square. [Traffic comparison](../03-research/phase-1827-asymmetric-pooling/TRAFFIC.md) allows heterogeneous weights within each of three strips. [Graded derivative](../03-research/phase-1827-asymmetric-pooling/GRADED.md) joins the strips. [Exact cost](../03-research/phase-1827-asymmetric-pooling/MODULAR-COST.md) proves unrestricted sharpness and a scalar obstruction on 607. [Mixed edges](../03-research/phase-1827-asymmetric-pooling/MIXED-EDGES.md) settles all matched plus weights. [Spectral donors](../03-research/phase-1827-asymmetric-pooling/SPECTRAL-DONORS.md) controls arbitrary orientation when the average transformed eigenvalue reaches 2/15. [Joint floor](../03-research/phase-1827-asymmetric-pooling/JOINT-FLOOR.md) extends the orientation-free window to 0.18–0.82. [Blind plane](../03-research/phase-1827-asymmetric-pooling/BLIND-PLANE.md) handles singular near-planes and proves a uniform 0.713 ceiling. [Principal angles](../03-research/phase-1827-asymmetric-pooling/ANGLES.md) improves the uniform ceiling to 13/20. [Inverse penalty averaging](../03-research/phase-1827-asymmetric-pooling/SPLIT-ANGLES.md) gives 61/100. [Complementary tests](../03-research/phase-1827-asymmetric-pooling/COMPLEMENT.md) give 3/5 and a retained-rank law. [Rank transfer](../03-research/phase-1827-asymmetric-pooling/RATE-TRANSFER.md) reduces strict efficiency gain at any rank to half budget and gives finite shared readout. [High-rate optimum](../03-research/phase-1827-asymmetric-pooling/HIGH-RATE.md) settles 3–4 modes per copy and bounds half budget by 7/12. [Angular cost](../03-research/phase-1827-asymmetric-pooling/ANGLE-COST.md) gives 72/125 and rules out closing with the same scalar trials. [Frame comparison](../03-research/phase-1827-asymmetric-pooling/FRAME.md) resolves BV and proves failure of the exact local relaxation at (1,0.3,0,0). [Partner transfers](../03-research/phase-1827-asymmetric-pooling/PARTNER-ODDS.md) handles arbitrary imbalance with preserved flags. [Mixed routing](../03-research/phase-1827-asymmetric-pooling/FLAG-ODDS.md) covers arbitrary imbalance at extra local trace ≤2/3. [All triples](../03-research/phase-1827-asymmetric-pooling/FULL-TRIPLES.md) removes the extra trace cap. [Hybrid bound](../03-research/phase-1827-asymmetric-pooling/HYBRID-SITES.md) requires a single offending site of missed norm in (.53,1) passing A. [Coupled mixed edges](../03-research/phase-1827-asymmetric-pooling/REVERSE-CUT.md) exclude balanced full sites and BX as the required offender. [Uniform lift](../03-research/phase-1827-asymmetric-pooling/UNIFORM-LIFT.md) covers nonaligned residual routing near balanced omissions with a small radius. [Weighted gap](../03-research/phase-1827-asymmetric-pooling/LIFT-GAP.md) covers independent ratios 3/4 through 1 and improves CJ. [Frame lift](../03-research/phase-1827-asymmetric-pooling/FRAME-LIFT.md) prices the actual donor list and gives a linear leakage penalty for split routing. [Connected cancellation](../03-research/phase-1827-asymmetric-pooling/OVERLAP.md) covers internal parity and zero moment, with separate random-design concentration. [Local flag parity](../03-research/phase-1827-asymmetric-pooling/LOCAL-PARITY.md) bounds optimized phases without computing their sign. [Recentered witnesses](../03-research/phase-1827-asymmetric-pooling/RECENTER.md) handle fixed points and prove conditional mean-square rigidity as D/N vanishes. [Two-sided stability](../03-research/phase-1827-asymmetric-pooling/RIGIDITY.md) controls distance by information shortfall and mixing and conversely bounds information loss. [Mixing window](../03-research/phase-1827-asymmetric-pooling/MIXING.md) excludes b at or above .59 and bounds any premium by 59/3000. [Incidence costs](../03-research/phase-1827-asymmetric-pooling/INCIDENCE.md) distinguish internal and cut edges. [DH](../03-research/phase-1827-asymmetric-pooling/MATCHING-CYCLE.md) excludes DG uniformly. [DI](../03-research/phase-1827-asymmetric-pooling/RECIPROCAL.md) includes arbitrary reciprocal tails outside each matched pair. [DJ](../03-research/phase-1827-asymmetric-pooling/DISTRIBUTED.md) bounds distributed lifts with secondary leakage. [DK-DL](../03-research/phase-1827-asymmetric-pooling/NEIGHBOR.md) allow arbitrary projection perturbations. [DM-DN](../03-research/phase-1827-asymmetric-pooling/SPECTRAL-LIFTS.md) give a local exclusion but identical blocks can hide different lift residuals. [DO-DR](../03-research/phase-1827-asymmetric-pooling/FLAG-COUNTER.md) separate designated-pair reconstruction risk at 100000 inputs. [DS-DU](../03-research/phase-1827-asymmetric-pooling/FREE-FLAGS.md) preserve a center trace advantage over the parity-balanced Fourier family with adaptive flags. [DV-DX](../03-research/phase-1827-asymmetric-pooling/TWO-OUTPUTS.md) prove flag simulation and a two-port separation. [DY-DZ](../03-research/phase-1827-asymmetric-pooling/PLANE-READOUT.md) eliminate the decoder for arbitrary two-mode planes. [EA-EB](../03-research/phase-1827-asymmetric-pooling/PLANE-BOUND.md) separate all conditional planes for designated flags. [EC](../03-research/phase-1827-asymmetric-pooling/ALL-SEPARATIONS.md) separates original A and B uniformly over adaptive flags and conditional planes. [ED-EG](../03-research/phase-1827-asymmetric-pooling/DISK-RISK.md) correct DP-EC trace units by 2/3 and supersede DQ/DU finite arithmetic. Full-disk asymptotic risk separates with common unknown transmission in [.7998,.8002]. [EH-EK](../03-research/phase-1827-asymmetric-pooling/FINITE-FRONTIER.md) separate risks at 100000 inputs under a center response constraint only. [EL-EN](../03-research/phase-1827-asymmetric-pooling/SCORE-ENVELOPE.md) bound original A center trace by .5904 and separate risks without response constraints at 28 million inputs. [EO-ER](../03-research/phase-1827-asymmetric-pooling/CURVATURE.md) separate unrestricted estimator risks at six million inputs. [ES-EU](../03-research/phase-1827-asymmetric-pooling/PORT-DUAL.md) give a sharp Fourier subclass optimum and rule out pointwise scalar trace comparison with unshrunk B at 100000 inputs. [EV](../03-research/phase-1827-asymmetric-pooling/DIRECTIONAL.md) separates ET-optimal arms at 100000 inputs. [EW](../03-research/phase-1827-asymmetric-pooling/DIRECTIONAL.md) separates all separate-arm planes with arbitrary POVMs from EI. [EX](../03-research/phase-1827-asymmetric-pooling/DIRECTIONAL.md) proves a strict local mixed-plane advantage over optimized separated arms. [EY](../03-research/phase-1827-asymmetric-pooling/DIRECTIONAL.md) proves local quadratic order. [EZ](../03-research/phase-1827-asymmetric-pooling/DIRECTIONAL.md) restricts global center optimization to adjacent graph charts. [FA–FB](../03-research/phase-1827-asymmetric-pooling/CHARGE-GAP.md) prove exact optimality with zero charge gradient. [FC](../03-research/phase-1827-asymmetric-pooling/CHARGE-GAP.md) resolves equal flags even with charge. [FD–FE](../03-research/phase-1827-asymmetric-pooling/CHARGE-GAP.md) resolve the full EC Fourier center optimum and known-loss asymptotic minimax constant. [FF–FG](../03-research/phase-1827-asymmetric-pooling/CHARGE-GAP.md) prove a global adjacent charge cost and asymptotic directional curvature. [FH–FI](../03-research/phase-1827-asymmetric-pooling/ALL-PARTNER-QUADRATIC.md) certify the ET half-disk curve and a quadratic readout ranking reversal. FG remains open for general planes. Both networks lie at least 19/549 below the pooling target even collectively. [FJ–FK](../03-research/phase-1827-asymmetric-pooling/COMPLEMENTARY-ROUTES.md) give a signed triangle rank identity and exclude unequal complementary routing with disjoint channel edges. [FL](../03-research/phase-1827-asymmetric-pooling/COMPLEMENTARY-ROUTES.md) covers shared edges for x≥300/301 and mean y≥1/2 in the stated band. [FM](../03-research/phase-1827-asymmetric-pooling/COMPLEMENTARY-ROUTES.md) compensates lower means through harmonic tail mass. [FN](../03-research/phase-1827-asymmetric-pooling/COMPLEMENTARY-ROUTES.md) resolves the Fourier control for balanced leading frames including arbitrary trailing orientations. CD already covers all exact omissions. [FO](../03-research/phase-1827-asymmetric-pooling/COMPLEMENTARY-ROUTES.md) transfers the mixed-edge proof to full sites at x≥350/351 with mean second odds ≤5/4. [FP](../03-research/phase-1827-asymmetric-pooling/COMPLEMENTARY-ROUTES.md) allows arbitrary second imbalance with branch orthogonality and sitewise y≥4/9. [FQ](../03-research/phase-1827-asymmetric-pooling/COMPLEMENTARY-ROUTES.md) covers all second orientations with balanced first modes at x≥35000/35001 and y≥4/9. [FR–FS](../03-research/phase-1827-asymmetric-pooling/HYBRID-STABILITY.md) exclude sustained gain for arbitrary first orientations when the mean leading deficit vanishes. The constant is asymptotic in utility. [FT–FU](../03-research/phase-1827-asymmetric-pooling/SPECTRAL-SPREAD.md) require D/N below 863/3726 for any premium and give the vanishing-mixing optimum at fixed spread. [FV](../03-research/phase-1827-asymmetric-pooling/SPECTRAL-SPREAD.md) excludes fixed-spread gain under the stated aggregate trace condition. [FW–FX](../03-research/phase-1827-asymmetric-pooling/EXTERIOR-WEDGE.md) absorb remote retained mass through .55 per remote site and exclude premiums in a .36 operator-norm neighborhood. [FY–FZ](../03-research/phase-1827-asymmetric-pooling/EXTERIOR-WEDGE.md) give the branch trace and determinant price for arbitrary compressions. [GA–GC](../03-research/phase-1827-asymmetric-pooling/POOLED-FIBRES.md) classify pooled disk identifiability and prove a radial minimax rate. [GD–GE](../03-research/phase-1827-asymmetric-pooling/VIRTUAL-SCORES.md) bound Fisher information by virtual source scores. [GF–GG](../03-research/phase-1827-asymmetric-pooling/COHERENT-LEAKAGE.md) remove the actual density floor for near-block coherent pooling. [GH–GJ](../03-research/phase-1827-asymmetric-pooling/FINITE-ANGLES.md) give finite-angle cut stability. [GK–GN](../03-research/phase-1827-asymmetric-pooling/MAJORITY.md) settle up to three retained modes for arbitrary source counts. [GO–GP](../03-research/phase-1827-asymmetric-pooling/TWO-MISSES.md) settle two discarded modes with rigidity. [GQ–GS](../03-research/phase-1827-asymmetric-pooling/REFERENCE-LOSS.md) constrain both remaining two-source ranks. [GT–GW](../03-research/phase-1827-asymmetric-pooling/SHARED-ROW.md) locate a five-output obstruction to endpoint simulation after counting and give a calibrated-loss-independent estimator. [GX–HA](../03-research/phase-1827-asymmetric-pooling/FIVE-RISK.md) exclude GU even with collective decoding at 50000 pools. [HB–HE](../03-research/phase-1827-asymmetric-pooling/DUAL-FLAGS.md) establish a fixed-pair local gain with both derivatives preserved, below flexible allocation. [HF–HI](../03-research/phase-1827-asymmetric-pooling/SWITCHED-COUNTS.md) separate finite disk risks without inter-pair quantum memory. [HJ–HL](../03-research/phase-1827-asymmetric-pooling/LATENCY.md) give a conditional latency window. [HM–HQ](../03-research/phase-1827-asymmetric-pooling/PHASE-MEMORY.md) show a finite advantage and asymptotic cost of hidden visibility. [HR–HU](../03-research/phase-1827-asymmetric-pooling/INTERNAL-PHASE.md) restore identification but expose a radial nuisance penalty away from zero. [HV–HX](../03-research/phase-1827-asymmetric-pooling/STORAGE-ECHO.md) separate irreversible pinching from coherent drift. [HY–IA](../03-research/phase-1827-asymmetric-pooling/MIXED-STORAGE.md) certify mixed noise risk below 3.93 versus idle worst case above 4.19. [IB–IC](../03-research/phase-1827-asymmetric-pooling/THERMAL-LOADER.md) give scaled risk below 3.94 with fresh continuum fields. [ID–IE](../03-research/phase-1827-asymmetric-pooling/SHARED-SEA.md) transfer the comparison to one thermal train at period 12. [IF–IH](../03-research/phase-1827-asymmetric-pooling/EDGE-TRAIN.md) separate the sharp sea at period 12 with seven moments and at 500000 with arbitrary temporal rows under local parity. [II–IK](../03-research/phase-1827-asymmetric-pooling/CAUSAL-DRAIN.md) give causal dot emission and an undrained upper bound. Arbitrary temporal rows separated at period 12 with stationary upstream drains. [IL–IM](../03-research/phase-1827-asymmetric-pooling/WARM-PORTS.md) exclude passive equilibrium conditioning and certify occupied auxiliary lines with a thermal gradient and static detuning. [IN–IO](../03-research/phase-1827-asymmetric-pooling/SEA-PAIR.md) exclude universal separability of the bare sea but bound fixed two-rail high-visibility acceptance. [IP–IQ](../03-research/phase-1827-asymmetric-pooling/PARITY-DIVERGENCE.md) certify the bare causal comparison at period 3200 by a full-record divergence bound. [IR–IS](../03-research/phase-1827-asymmetric-pooling/SCORE-TRANSFER.md) certify period 900 via directional posterior scores. [IT–IU](../03-research/phase-1827-asymmetric-pooling/LOCAL-SCORE.md) remove train length from the quadratic cross reward and certify period 500. [IV–IW](../03-research/phase-1827-asymmetric-pooling/FEEDBACK-PAIRS.md) show fixed reward cancellation fails at fourth order while prefix derivatives are connected. [IX–IY](../03-research/phase-1827-asymmetric-pooling/PATH-CONTROL.md) bound physical late scores at period 12 with matched rows and bounded effect ratios. [IZ–JC](../03-research/phase-1827-asymmetric-pooling/BATH-SIMULATION.md) remove the effect restriction at 12. [JD–JF](../03-research/phase-1827-asymmetric-pooling/FLAG-PRICE.md) price dense bath access at low flag transmission. [JG–JI](../03-research/phase-1827-asymmetric-pooling/SINGLE-BATH.md) combine a flag transmission penalty with shared-record incompatibility under a one-mode condition and revised source budget. [JJ–JK](../03-research/phase-1827-asymmetric-pooling/ONLINE-PAIR.md) separate two-mode sea assistance from separable ancillas for fixed signals at the center. [JL–JN](../03-research/phase-1827-asymmetric-pooling/HERALD-CEILING.md) exclude a macroscopic fixed-row two-line gain for spacing at least 12. [JO–JQ](../03-research/phase-1827-asymmetric-pooling/ADJACENT-GAIN.md) find a sharp adjacent JK supremum between 1.376 and 1.379 percent relative gain. [JR–JT](../03-research/phase-1827-asymmetric-pooling/PAIR-OPTIMUM.md) optimize both branches and cap charge-preserving local gains below 7.86 percent. [JU–JW](../03-research/phase-1827-asymmetric-pooling/PAIR-REFERENCE.md) bound normal parity gain below 15.71 percent and exclude the label-erasing even trigger for paired lines. [JX–JY](../03-research/phase-1827-asymmetric-pooling/BELL-BIAS.md) exclude even Bell initiation with full label retention. [JZ–KB](../03-research/phase-1827-asymmetric-pooling/FILTER-GAIN.md) reduce one-way advantage to a seed test and recover even gain on both sources. [KC–KD](../03-research/phase-1827-asymmetric-pooling/RESET-GAP.md) separate fixed thermal lines from stored pairs under a reset schedule. [KE–KH](../03-research/phase-1827-asymmetric-pooling/CONTACT.md) remove the thermal guard and simulate adaptive rows at high temperature. [KI–KK](../03-research/phase-1827-asymmetric-pooling/COLD-EDGE.md) bound filtered Bell gain below 0.9263 percent even at the sharp edge. [KL–KM](../03-research/phase-1827-asymmetric-pooling/WEAK-RECORD.md) give a sharp rare-delivery law. Cold bounded-control general instruments remain open and parked. Unrestricted period 500 remains certified. Priority OPEN.
+
+## Phase 1826 · CLOSED
+
+[Proof](../03-research/phase-1826-balanced-compressions/BALANCED-BOUND.md) · The balanced relaxation fails to certify the ceiling on a realizable six-copy plane. [Physical trace](../03-research/phase-1826-balanced-compressions/PHYSICAL-TRACE.md) · The six-copy common sums give J below 0.465965. [Reverse transitions](../03-research/phase-1826-balanced-compressions/REVERSE-TRANSITIONS.md) · One fractional plane per site cannot beat 5/9. [Closure](../03-research/phase-1826-balanced-compressions/FINAL-MEMO.md) · Balanced pooled planes retain at most 55.4 percent per axis on average, below the independent 5/9 benchmark. General pooling remains open. Priority and all gates OPEN.
+
+## Phase 1825 · CLOSED
+
+[Proof](../03-research/phase-1825-pooling-window/FINAL-MEMO.md) · Vanishing mixing and sufficiently spread missed planes cannot sustain a strict simultaneous trace gain. Priority and all gates OPEN.
+
+## Phase 1824 · CLOSED
+
+[Proof](../03-research/phase-1824-shared-rigidity/FINAL-MEMO.md) · Approaching optimal directional information forces perpendicular information per copy to vanish even under passive pooling. Priority and all gates OPEN.
+
+## Phase 1823 · CLOSED
+
+[Proof](../03-research/phase-1823-frequency-quotient/FINAL-MEMO.md) · A frequency residue leak preserves a quotient record with an exact disk identification threshold and a conditional finite advantage. Priority and all gates OPEN.
+
+## Phase 1822 · CLOSED
+
+[Proof](../03-research/phase-1822-bath-curvature/FINAL-MEMO.md) · Frequency storage preserves the conditional disk gap under smooth differential bath exposure during diagonal controls. Priority and all gates OPEN.
+
+## Phase 1821 · CLOSED
+
+[Proof](../03-research/phase-1821-noisy-register/FINAL-MEMO.md) · A reflected 12-qubit register retains the idealized disk advantage under bounded exogenous waiting drift and stringent pulse assumptions. Priority and all gates OPEN.
+
+## Phase 1820 · CLOSED
+
+[Proof](../03-research/phase-1820-streaming-disk/FINAL-MEMO.md) · A finite streaming register beats separate oracle risk uniformly under unknown transmission and bounded independent shift faults. Priority and all gates OPEN.
+
+## Phase 1819 · CLOSED
+
+[Proof](../03-research/phase-1819-shared-disk/FINAL-MEMO.md) · Joint decoding strictly improves disk minimax risk under independent planes at equal total rank. Priority and all gates OPEN.
+
+## Phase 1818 · CLOSED
+
+[Proof](../03-research/phase-1818-intact-score/FINAL-MEMO.md) · Independent counting is exactly optimal at half budget for every batch and transmission from 3/4 through 6/7. Priority and all gates OPEN.
+
+## Phase 1817 · CLOSED
+
+[Proof](../03-research/phase-1817-score-compatibility/FINAL-MEMO.md) · The half-budget pooled ceiling drops to 23/33 at 80 percent transmission, uniformly in batch size. Priority and all gates OPEN.
+
+## Phase 1816 · CLOSED
+
+[Proof](../03-research/phase-1816-allocation-frontier/FINAL-MEMO.md) · One omission needs no pooling. At half budget for two electrons and 80 percent transmission the pooling ratio cannot exceed 36/35. Priority and all gates OPEN.
+
+## Phase 1815 · CLOSED
+
+[Proof](../03-research/phase-1815-pooled-deficit/FINAL-MEMO.md) · Fixed proportional mode loss forces extensive Fisher loss. Whole-copy allocation is sharp at low transmission for full blocks. Priority and all gates OPEN.
+
+## Phase 1814 · CLOSED
+
+[Proof](../03-research/phase-1814-loss-flags/FINAL-MEMO.md) · Exact directional Fisher retention under vacuum loss requires all 2mN output occupations even after passive pooling. Priority and all gates OPEN.
+
+## Phase 1813 · CLOSED
+
+[Proof](../03-research/phase-1813-copy-threshold/FINAL-MEMO.md) · At m total counts one copy attains the sharp passive contrast for disjoint m-electron Slaters. Priority and all gates OPEN.
+
+## Phase 1812 · CLOSED
+
+[Proof](../03-research/phase-1812-passive-emulator/FINAL-MEMO.md) · One passive count exactly simulates the driven phase record at fixed local charge. Charge fluctuations expose a sharp obstruction. Priority and all gates OPEN.
+
+## Phase 1811 · CLOSED
+
+[Proof](../03-research/phase-1811-driven-parity/FINAL-MEMO.md) · Local motion alone admits flags while entangled inputs give a driven phase witness against two nulls. Priority and all gates OPEN.
+
+## Phase 1810 · CLOSED
+
+[Proof](../03-research/phase-1810-contour-influence/FINAL-MEMO.md) · Ordered contact cumulants bound dynamical changes and a two-body detector requires order 2k. Priority and all gates OPEN.
+
+## Phase 1809 · CLOSED
+
+[Proof](../03-research/phase-1809-graded-influence/FINAL-MEMO.md) · Contact cumulants bound output sensitivity at every even order and parity probes force all orders. Priority and all gates OPEN.
+
+## Phase 1808 · CLOSED
+
+[Proof](../03-research/phase-1808-causal-influence/FINAL-MEMO.md) · Passive contact rows give exact bath support and a two-time kernel bounds output sensitivity. Priority and all gates OPEN.
+
+## Phase 1807 · CLOSED
+
+[Proof](../03-research/phase-1807-thermal-compression/FINAL-MEMO.md) · Restricting the thermal comparison to used input modes certifies the intermittent train through 4/9. Priority and all gates OPEN.
+
+## Phase 1806 · CLOSED
+
+[Proof](../03-research/phase-1806-intermittent-memory/FINAL-MEMO.md) · A causal comparison tolerates 32 interleaved returns under a cold auxiliary supply. Priority and all gates OPEN.
+
+## Phase 1805 · CLOSED
+
+[Proof](../03-research/phase-1805-returning-contacts/FINAL-MEMO.md) · Four terminal contact recurrences preserve a calibrated continuous phase gap. Priority and all gates OPEN.
+
+## Phase 1804 · CLOSED
+
+[Proof](../03-research/phase-1804-clock-guard/FINAL-MEMO.md) · A larger spectral grid tolerates accumulated common drift but independent line errors can refocus the endpoint. Priority and all gates OPEN.
+
+## Phase 1803 · CLOSED
+
+[Proof](../03-research/phase-1803-private-sign-reset/FINAL-MEMO.md) · Private tunnel signs retain the phase advantage under bounded jitter and finite area errors. Priority and all gates OPEN.
+
+## Phase 1802 · CLOSED
+
+[Proof](../03-research/phase-1802-passive-reset/FINAL-MEMO.md) · Static chains deliver finite-window reset modes with a certified return budget. Priority and all gates OPEN.
+
+## Phase 1801 · CLOSED
+
+[Proof](../03-research/phase-1801-sublattice-reset/FINAL-MEMO.md) · Two finite-band hopping chains preserve conditional risk separation with explicit routing cost. Priority and all gates OPEN.
+
+## Phase 1800 · CLOSED
+
+[Proof](../03-research/phase-1800-short-train/FINAL-MEMO.md) · Conditional occupation bounds retain joint phase separation at eleven aperture lengths per slot. Priority and all gates OPEN.
+
+## Phase 1799 · CLOSED
+
+[Proof](../03-research/phase-1799-local-parity-train/FINAL-MEMO.md) · Finite-rate dots preserve conditional remote phase separation on a shared chiral line. Priority and all gates OPEN.
+
+## Phase 1798 · CLOSED
+
+[Proof](../03-research/phase-1798-remote-parity/FINAL-MEMO.md) · A disjoint thermal counter restores continuous phase under a selective occupation gate. Priority and all gates OPEN.
+
+## Phase 1797 · CLOSED
+
+[Proof](../03-research/phase-1797-offline-orbit/FINAL-MEMO.md) · Offline phase relabelling matches covariant feedback and high contrast caps calibrated Fisher gain. Priority and all gates OPEN.
+
+## Phase 1796 · CLOSED
+
+[Proof](../03-research/phase-1796-loss-feedback/FINAL-MEMO.md) · Minimax count feedback restores conditional recovery across unknown common loss profiles. Priority and all gates OPEN.
+
+## Phase 1795 · CLOSED
+
+[Proof](../03-research/phase-1795-intrapulse-residue/FINAL-MEMO.md) · Opposite dispersive shifts preserve conditional continuous recovery under uniform intrapulse leakage. Priority and all gates OPEN.
+
+## Phase 1794 · CLOSED
+
+[Proof](../03-research/phase-1794-residue-controller/FINAL-MEMO.md) · Fixed-number programs attain sharp threshold secrecy and conditional continuous recovery. Priority and all gates OPEN.
+
+## Phase 1793 · CLOSED
+
+[Proof](../03-research/phase-1793-controller-uncertainty/FINAL-MEMO.md) · Preparation uncertainty brackets phase-reversal occupation and Weyl incompatibility limits phase drift. Priority and all gates OPEN.
+
+## Phase 1792 · CLOSED
+
+[Proof](../03-research/phase-1792-squeezed-controller/FINAL-MEMO.md) · Squeezed quadrature control retains a conditional filled-loop certificate at one percent tap with higher coupling. Priority and all gates OPEN.
+
+## Phase 1791 · CLOSED
+
+[Proof](../03-research/phase-1791-quantized-drive/FINAL-MEMO.md) · A quantized drive links electronic coherence to field leakage and gives separate soundness and power budgets. Priority and all gates OPEN.
+
+## Phase 1790 · CLOSED
+
+[Proof](../03-research/phase-1790-filtered-line/FINAL-MEMO.md) · A slow finite gate and filtered gapless line admit a nonlinear filled-loop recovery bound. Priority and all gates OPEN.
+
+## Phase 1789 · CLOSED
+
+[Proof](../03-research/phase-1789-current-echo/FINAL-MEMO.md) · A timed density gate closes interacting sea displacements while resonance can fake the private test. Priority and all gates OPEN.
+
+## Phase 1788 · CLOSED
+
+[Proof](../03-research/phase-1788-dispersive-challenge/FINAL-MEMO.md) · A projected dispersive gate and bounded collective leakage retain a conditional uniform orbit certificate. Priority and all gates OPEN.
+
+## Phase 1787 · CLOSED
+
+[Proof](../03-research/phase-1787-private-visibility/FINAL-MEMO.md) · Private signs bound continuous orbit recovery even against a collective reader under trusted source isolation. Priority and all gates OPEN.
+
+## Phase 1786 · CLOSED
+
+[Proof](../03-research/phase-1786-visibility-probe/FINAL-MEMO.md) · A two-path Fisher probe accesses interior gains and yields a conditional finite electron recovery test. Priority and all gates OPEN.
+
+## Phase 1785 · CLOSED
+
+[Proof](../03-research/phase-1785-harmonic-recovery/FINAL-MEMO.md) · Endpoint gains miss ensemble loss while integrated harmonic deficits control one common recovery channel. Priority and all gates OPEN.
+
+## Phase 1784 · CLOSED
+
+[Proof](../03-research/phase-1784-modular-split/FINAL-MEMO.md) · A three-term orbital identity links restriction, modular ordering and shared readout to score preparation uncertainty. Priority and all gates OPEN.
+
+## Phase 1783 · CLOSED
+
+[Proof](../03-research/phase-1783-subnormal-score/FINAL-MEMO.md) · Subnormality characterizes lossless early conversion on von Neumann algebras and phase orientation changes joint gain. Priority and all gates OPEN.
+
+## Phase 1782 · CLOSED
+
+[Proof](../03-research/phase-1782-hybrid-score/FINAL-MEMO.md) · Normality decides lossless early conversion and a hybrid phase receiver strictly beats both restricted alternatives. Priority and all gates OPEN.
+
+## Phase 1781 · CLOSED
+
+[Proof](../03-research/phase-1781-phase-pooling/FINAL-MEMO.md) · Correlated drift retains a coherent gap while slow drift favors classical pooling over the fixed register. Priority and all gates OPEN.
+
+## Phase 1780 · CLOSED
+
+[Proof](../03-research/phase-1780-noisy-program/FINAL-MEMO.md) · A noisy five-level program separates the geometric mixture at radius five under a fresh phase. Priority and all gates OPEN.
+
+## Phase 1779 · CLOSED
+
+[Proof](../03-research/phase-1779-coherent-calibration/FINAL-MEMO.md) · A one-use coherent qubit program beats every classical handoff at matched finite query and report budgets. Priority and all gates OPEN.
+
+## Phase 1778 · CLOSED
+
+[Proof](../03-research/phase-1778-calibrated-erasure/FINAL-MEMO.md) · Paid phase pilots retain the orbital gap under stable transfer and rare flags incur inverse effective-sample regret. Priority and all gates OPEN.
+
+## Phase 1777 · CLOSED
+
+[Proof](../03-research/phase-1777-path-visibility/FINAL-MEMO.md) · The accessible path has a sharp capped law and a singular support limit for unrestricted reports. Priority and all gates OPEN.
+
+## Phase 1776 · CLOSED
+
+[Proof](../03-research/phase-1776-radial-erasure/FINAL-MEMO.md) · Coherent radial rescaling with 32 angular sectors passes the orbital test without selective Kerr pulses. Priority and all gates OPEN.
+
+## Phase 1775 · CLOSED
+
+[Proof](../03-research/phase-1775-local-obstruction/FINAL-MEMO.md) · Local second-order dynamics fail the instantaneous test but a quartic drive passes an accumulated test at extreme cost. Priority and all gates OPEN.
+
+## Phase 1774 · CLOSED
+
+[Proof](../03-research/phase-1774-spectral-tolerance/FINAL-MEMO.md) · Low-level spectral and coupling tolerances suffice without a calibrated infinite tail. Priority and all gates OPEN.
+
+## Phase 1773 · CLOSED
+
+[Proof](../03-research/phase-1773-chirped-analyzer/FINAL-MEMO.md) · Chirp compensation and quadratic slack reduce the sufficient selective pulse duration by a factor 500. Priority and all gates OPEN.
+
+## Phase 1772 · CLOSED
+
+[Proof](../03-research/phase-1772-selective-analyzer/FINAL-MEMO.md) · A finite-slew orbital analyzer certifies less than half the unassisted error under a demanding quadratic-drift control model. Priority and all gates OPEN.
+
+## Phase 1771 · CLOSED
+
+[Proof](../03-research/phase-1771-noisy-orbit/FINAL-MEMO.md) · Noisy binary orbital labels incur a sharp logarithmic penalty, while three symbols achieve linear excess. Priority and all gates OPEN.
+
+## Phase 1770 · CLOSED
+
+[Proof](../03-research/phase-1770-orbital-parity/FINAL-MEMO.md) · Transverse parity attains every capped optimum, while exact uncapped attainment on full support needs three symbols. Priority and all gates OPEN.
+
+## Phase 1769 · CLOSED
+
+[Proof](../03-research/phase-1769-gaussian-access/FINAL-MEMO.md) · Restricted Gaussian access gives a sharp canonical error law, while separable orbital labels can attain the pure lower endpoint. Priority and all gates OPEN.
+
+## Phase 1768 · CLOSED
+
+[Proof](../03-research/phase-1768-canonical-envelope/FINAL-MEMO.md) · Canonical preparations at equal isotropic covariance fill a sharp interval of simultaneous measurement errors. Priority and all gates OPEN.
+
+## Phase 1767 · CLOSED
+
+[Proof](../03-research/phase-1767-gram-distance/FINAL-MEMO.md) · A commutant Gram distance determines shared-record error with a dimension-free adjustable ratio and detects the Tiles obstruction. Priority and all gates OPEN.
+
+## Phase 1766 · CLOSED
+
+[Proof](../03-research/phase-1766-modular-stability/FINAL-MEMO.md) · A modular approximation gives uniform two-sided stability of the quantum-frame gain for bounded Bayesian scores. Priority and all gates OPEN.
+
+## Phase 1765 · CLOSED
+
+[Proof](../03-research/phase-1765-quantum-frame/FINAL-MEMO.md) · One quantum phase reference converts the aligned simultaneous estimation deficit into an exact joint measurement gain. Priority and all gates OPEN.
+
+## Phase 1764 · CLOSED
+
+[Proof](../03-research/phase-1764-orbit-risk/FINAL-MEMO.md) · A projection law gives the hidden-frame risk floor and the register retains a finite advantage under per-electron drift. Priority and all gates OPEN.
+
+## Phase 1763 · CLOSED
+
+[Proof](../03-research/phase-1763-frame-resets/FINAL-MEMO.md) · Paid calibration survives three arbitrary frame epochs with bounded unpaired block drift under strong register coherence. Priority and all gates OPEN.
+
+## Phase 1762 · CLOSED
+
+[Proof](../03-research/phase-1762-calibrated-register/FINAL-MEMO.md) · Three independently dephased bits beat ideal pairs in finite disk Bayes risk with paid continuous frame calibration. Priority and all gates OPEN.
+
+## Phase 1761 · CLOSED
+
+[Proof](../03-research/phase-1761-gaussian-memory/FINAL-MEMO.md) · Fixed phase memory reduces to Gaussian inference and eight levels beat ideal pairs at 80 percent capture. Priority and all gates OPEN.
+
+## Phase 1760 · CLOSED
+
+[Proof](../03-research/phase-1760-loss-clock/FINAL-MEMO.md) · A sharp loss ceiling distinguishes matched and ideal pairs with delayed electronic readout. Priority and all gates OPEN.
+
+## Phase 1759 · CLOSED
+
+[Proof](../03-research/phase-1759-axis-storage/FINAL-MEMO.md) · Terminal feedback alone fails, while switching the protected axis lowers the equal-angle lifetime threshold below 656 slots at one-eighth exposure. Priority and all gates OPEN.
+
+## Phase 1758 · CLOSED
+
+[Proof](../03-research/phase-1758-lifetime-threshold/FINAL-MEMO.md) · The ideal fixed-quadrature clock first beats pairs at length 45 as the Markov lifetime crosses 1910.361–1910.362 slots. Priority and all gates OPEN.
+
+## Phase 1757 · CLOSED
+
+[Proof](../03-research/phase-1757-capacitive-frontier/FINAL-MEMO.md) · A common capacitive pulse has a sharp worst-bath visibility frontier with irreversible drive-induced loss. Priority and all gates OPEN.
+
+## Phase 1756 · CLOSED
+
+[Proof](../03-research/phase-1756-bath-clock/FINAL-MEMO.md) · Signed susceptibility preserves a finite risk separation with a shared slow quantum bath. Priority and all gates OPEN.
+
+## Phase 1755 · CLOSED
+
+[Proof](../03-research/phase-1755-drift-risk/FINAL-MEMO.md) · A bounded-drift aperture clock beats ideal disjoint pairs in finite disk Bayes risk for specified priors. Priority and all gates OPEN.
+
+## Phase 1754 · CLOSED
+
+[Proof](../03-research/phase-1754-calibrated-aperture/FINAL-MEMO.md) · Paid stable calibration preserves a local efficient Fisher trace advantage under explicit long storage assumptions. Priority and all gates OPEN.
+
+## Phase 1753 · CLOSED
+
+[Proof](../03-research/phase-1753-aperture-clock/FINAL-MEMO.md) · A finite chiral aperture clock exceeds the ideal pair central trace under explicit coherence and capture assumptions. Priority and all gates OPEN.
+
+## Phase 1752 · CLOSED
+
+[Proof](../03-research/phase-1752-qubit-clock/FINAL-MEMO.md) · A single qubit with controlled rotations and complementary feedback has sharp asymptotic center information trace per copy 1+1/e. Priority and all gates OPEN.
+
+## Phase 1751 · CLOSED
+
+[Proof](../03-research/phase-1751-triple-frontier/FINAL-MEMO.md) · Exact disk minimax constants through six-copy classical-output batches limit the scope of the exchange comparison. Priority and all gates OPEN.
+
+## Phase 1750 · CLOSED
+
+[Proof](../03-research/phase-1750-disk-frontier/FINAL-MEMO.md) · An exact asymptotic disk minimax law links joint reconstruction to coherent excitation across a single-copy interface. Priority and all gates OPEN.
+
+## Phase 1749 · CLOSED
+
+[Proof](../03-research/phase-1749-audited-reset/FINAL-MEMO.md) · Sharp bypass fidelity and disk sensitivity bounds enable an audited lossy exchange memory test within 100000 trials. Priority and all gates OPEN.
+
+## Phase 1748 · CLOSED
+
+[Proof](../03-research/phase-1748-exchange-memory/FINAL-MEMO.md) · A classical instrument reproduces fixed-axis polarization, while a four-pulse reset test separates measure-and-prepare memory under isolation. Priority and all gates OPEN.
+
+## Phase 1747 · CLOSED
+
+[Proof](../03-research/phase-1747-exchange-geometry/FINAL-MEMO.md) · An unequal-loss exchange covariance splits gate error and gives a finite two-pulse obstruction to random unitary simulation. Priority and all gates OPEN.
+
+## Phase 1746 · CLOSED
+
+[Proof](../03-research/phase-1746-exchange-drive/FINAL-MEMO.md) · Fixed-number exchange removes absolute drive phase under symmetric loss and admits a sharp single-axis energy law. Priority and all gates OPEN.
+
+## Phase 1745 · CLOSED
+
+[Proof](../03-research/phase-1745-distributed-loss/FINAL-MEMO.md) · Distributed vacuum loss forces a positive leading gate error under bounded drive and duration, with a conditional finite disk certificate. Priority and all gates OPEN.
+
+## Phase 1744 · CLOSED
+
+[Proof](../03-research/phase-1744-loss-crossover/FINAL-MEMO.md) · Fixed vacuum loss changes optimal fresh quadrature infidelity from inverse square to inverse energy with a sharp crossover. Priority and all gates OPEN.
+
+## Phase 1743 · CLOSED
+
+[Proof](../03-research/phase-1743-drive-energy/FINAL-MEMO.md) · A sharp fresh quadrature rotation law and a block-reused finite-energy drive certificate hold under phase locking. Priority and all gates OPEN.
+
+## Phase 1742 · CLOSED
+
+[Proof](../03-research/phase-1742-matched-rails/FINAL-MEMO.md) · Matched rails cancel common drift through pulses and preserve the disk risk gap under bounded differential bath action with memory. Priority and all gates OPEN.
+
+## Phase 1741 · CLOSED
+
+[Proof](../03-research/phase-1741-fourier-echo/FINAL-MEMO.md) · Fourier storage cuts driven windows over twelvefold and retains the disk margin under paired detuning control. Priority and all gates OPEN.
+
+## Phase 1740 · CLOSED
+
+[Proof](../03-research/phase-1740-meter-pulses/FINAL-MEMO.md) · Finite composite pulses preserve the disk risk separation under common gain and stringent residual action bounds. Priority and all gates OPEN.
+
+## Phase 1739 · CLOSED
+
+[Proof](../03-research/phase-1739-reflected-meter/FINAL-MEMO.md) · Random reflections preserve the single-release disk risk separation under bounded exogenous storage drift and independent shift inversions. Priority and all gates OPEN.
+
+## Phase 1738 · CLOSED
+
+[Proof](../03-research/phase-1738-flag-calibration/FINAL-MEMO.md) · With ideal logical gates the thermal charge code beats adaptive single-release passive encoding in uniform disk risk at 100000 trials. Priority and all gates OPEN.
+
+## Phase 1737 · CLOSED
+
+[Proof](../03-research/phase-1737-random-mixers/FINAL-MEMO.md) · Known independent Haar mixers attain the linear Fisher limit per input at every fixed nonideal transmission in probability. Priority and all gates OPEN.
+
+## Phase 1736 · CLOSED
+
+[Proof](../03-research/phase-1736-paired-tail/FINAL-MEMO.md) · Under sufficient detector contraction, unrestricted full-word information per input converges to the linear benchmark. Priority and all gates OPEN.
+
+## Phase 1735 · CLOSED
+
+[Proof](../03-research/phase-1735-count-degree/FINAL-MEMO.md) · Under fixed interior count noise, joint polynomial score readout of fixed degree gives only bounded extra energy. Priority and all gates OPEN.
+
+## Phase 1734 · CLOSED
+
+[Proof](../03-research/phase-1734-fourier-holes/FINAL-MEMO.md) · Two resolved Fourier arms strictly outperform the one-arm score projections from six inputs onward at ideal capture. Priority and all gates OPEN.
+
+## Phase 1733 · CLOSED
+
+[Proof](../03-research/phase-1733-folded-signs/FINAL-MEMO.md) · Nonlinear axis-specific processing with one detailed arm stays below 1.601562 per input. Priority and all gates OPEN.
+
+## Phase 1732 · CLOSED
+
+[Proof](../03-research/phase-1732-coincidence-limit/FINAL-MEMO.md) · Weighted minus doubles add asymptotically 4/27 per axis per bank under ideal aligned readout. Priority and all gates OPEN.
+
+## Phase 1731 · CLOSED
+
+[Proof](../03-research/phase-1731-resolved-words/FINAL-MEMO.md) · Resolved Fourier coincidences strictly improve on arm totals at every even size from four inputs under ideal capture. Priority and all gates OPEN.
+
+## Phase 1730 · CLOSED
+
+[Proof](../03-research/phase-1730-aligned-bank/FINAL-MEMO.md) · Fully dispersed passive optics can retain extensive two-axis sensitivity on a single sign direction. Priority and all gates OPEN.
+
+## Phase 1729 · CLOSED
+
+[Proof](../03-research/phase-1729-sign-entropy/FINAL-MEMO.md) · Half-bit charge entropy caps typical passive sign recovery at all depths. Exceptional optimized signs remain open. Priority and all gates OPEN.
+
+## Phase 1728 · CLOSED
+
+[Proof](../03-research/phase-1728-local-rigidity/FINAL-MEMO.md) · Lossless passive saturation requires vanishing mean maximum input weight per slot under full phase pinching. Priority and all gates OPEN.
+
+## Phase 1727 · CLOSED
+
+[Proof](../03-research/phase-1727-vacancy-gap/FINAL-MEMO.md) · Fixed unflagged vacuum attenuation forces an extensive extra passive deficit under full slot pinching. Priority and all gates OPEN.
+
+## Phase 1726 · CLOSED
+
+[Proof](../03-research/phase-1726-exposed-charge/FINAL-MEMO.md) · Full slot charges force strict two-axis loss at every finite passive size, with coherent fibres allowed. Priority and all gates OPEN.
+
+## Phase 1725 · CLOSED
+
+[Proof](../03-research/phase-1725-spin-envelope/FINAL-MEMO.md) · Under total-slot phase noise, classical charge outputs in passive groups of up to twenty inputs fall below the interacting benchmark. Priority and all gates OPEN.
+
+## Phase 1724 · CLOSED
+
+[Proof](../03-research/phase-1724-signal-comparison/FINAL-MEMO.md) · Signal-only interleaving beats the adjacent Fourier ceiling at matched capture. Retire that receiver optimization for this comparison. Priority and all gates OPEN.
+
+## Phase 1723 · CLOSED
+
+[Proof](../03-research/phase-1723-diagonal-refresh/FINAL-MEMO.md) · Destructive transfer tolerates independent phase jumps during diagonal correction contacts under explicit endpoint assumptions. Priority and all gates OPEN.
+
+## Phase 1722 · CLOSED
+
+[Proof](../03-research/phase-1722-syndrome-history/FINAL-MEMO.md) · Noisy parity reports suffice for protected streaming under effective phase faults, but basis changes can create invisible logical flips. Priority and all gates OPEN.
+
+## Phase 1721 · CLOSED
+
+[Proof](../03-research/phase-1721-charge-compiler/FINAL-MEMO.md) · A 21-layer electronic circuit implements the streaming scores with ideal addressable density and hopping controls. Priority and all gates OPEN.
+
+## Phase 1720 · CLOSED
+
+[Proof](../03-research/phase-1720-meter-frontier/FINAL-MEMO.md) · Six persistent qubits suffice under explicit pulse and unflagged phase damping budgets. Priority and all gates OPEN.
+
+## Phase 1719 · CLOSED
+
+[Proof](../03-research/phase-1719-streaming-reflection/FINAL-MEMO.md) · A 13-qubit streaming register beats separate banks at 100000 inputs under explicit noise assumptions. Priority and all gates OPEN.
+
+## Phase 1718 · CLOSED
+
+[Proof](../03-research/phase-1718-collective-balance/FINAL-MEMO.md) · Zero imaginary score Gram characterizes collective saturation and mirrored passive banks attain the directional sum asymptotically. Priority and all gates OPEN.
+
+## Phase 1717 · CLOSED
+
+[Proof](../03-research/phase-1717-shared-score/FINAL-MEMO.md) · A commutant matrix bounds shared Fisher information and is sharp for any number of Clifford axes. Priority and all gates OPEN.
+
+## Phase 1716 · CLOSED
+
+[Proof](../03-research/phase-1716-commutant-balance/FINAL-MEMO.md) · A real projection identity balances restricted Fisher information, conjugate commutant information and a blind component. Priority and all gates OPEN.
+
+## Phase 1715 · CLOSED
+
+[Proof](../03-research/phase-1715-charge-deficit/FINAL-MEMO.md) · An exact joint-charge deficit bounds dense Fourier encoders and detects complete loss of one tangent for half-period pairs. Priority and all gates OPEN.
+
+## Phase 1714 · CLOSED
+
+[Proof](../03-research/phase-1714-isolated-charges/FINAL-MEMO.md) · An isolation bound covers arbitrary passive banks but loses its separating power under dense mixing. Priority and all gates OPEN.
+
+## Phase 1713 · CLOSED
+
+[Proof](../03-research/phase-1713-passive-interleaving/FINAL-MEMO.md) · Passive interleaving beats 1.66 ideally but its matched loaded class stays below 1.56. Priority and all gates OPEN.
+
+## Phase 1712 · CLOSED
+
+[Proof](../03-research/phase-1712-charge-rigidity/FINAL-MEMO.md) · Global passive encoders at deterministic slot charge retain the 1.5 ceiling, with a penalty for packing two inputs. Priority and all gates OPEN.
+
+## Phase 1711 · CLOSED
+
+[Proof](../03-research/phase-1711-joint-charge-code/FINAL-MEMO.md) · Joint charge encoding beats a per-use passive Fisher ceiling with thermal capture and ideal collective readout. Priority and all gates OPEN.
+
+## Phase 1710 · CLOSED
+
+[Proof](../03-research/phase-1710-pair-disk/FINAL-MEMO.md) · Counts recover a continuous pair coherence invisible to one-body data, while direct encoding wins the local trace test. Priority and all gates OPEN.
+
+## Phase 1709 · CLOSED
+
+[Proof](../03-research/phase-1709-band-redesign/FINAL-MEMO.md) · Redesigned in-band modes certify a single-line non-Gaussian test in 30000 trials under explicit thermal and slew bounds. Priority and all gates OPEN.
+
+## Phase 1708 · CLOSED
+
+[Proof](../03-research/phase-1708-aperture-cost/FINAL-MEMO.md) · A single original line needs more than 1.2 million trials for one percent errors and has sixth-power sample growth. Priority and all gates OPEN.
+
+## Phase 1707 · CLOSED
+
+[Proof](../03-research/phase-1707-aperture-witness/FINAL-MEMO.md) · Convex Gaussian separation survives a single-line aperture above a sharp asymmetric loss threshold. Priority and all gates OPEN.
+
+## Phase 1706 · CLOSED
+
+[Proof](../03-research/phase-1706-interaction-lock/FINAL-MEMO.md) · A positive mode-selective interaction holds the pair state. Three trusted count settings exclude convex Gaussian mixtures. Priority and all gates OPEN.
+
+## Phase 1705 · CLOSED
+
+[Proof](../03-research/phase-1705-stationary-obstruction/FINAL-MEMO.md) · Free stationarity forbids enhanced flat charge in the symmetric band geometry. Priority and all gates OPEN.
+
+## Phase 1704 · CLOSED
+
+[Proof](../03-research/phase-1704-common-pair/FINAL-MEMO.md) · A common pair state saturates the dispersive floor and a restricted charge test forces pair coherence. Priority and all gates OPEN.
+
+## Phase 1703 · CLOSED
+
+[Proof](../03-research/phase-1703-dispersive-pilots/FINAL-MEMO.md) · Bounded spectral phase preserves a two-length advantage. Unrestricted profiles can erase it at every length. Priority and all gates OPEN.
+
+## Phase 1702 · CLOSED
+
+[Proof](../03-research/phase-1702-linked-moments/FINAL-MEMO.md) · A common fluctuating pilot channel gives an exact Chebyshev minimax floor for every finite pass limit. Priority and all gates OPEN.
+
+## Phase 1701 · CLOSED
+
+[Proof](../03-research/phase-1701-pilot-envelope/FINAL-MEMO.md) · Independent pilot uncertainties impose a sharp reconstruction floor even with adaptive control menus. Priority and all gates OPEN.
+
+## Phase 1700 · CLOSED
+
+[Proof](../03-research/phase-1700-drift-radius/FINAL-MEMO.md) · Bounded blank drift gives an exact asymptotic minimax risk floor. A matched polarized pilot removes it. Priority and all gates OPEN.
+
+## Phase 1699 · CLOSED
+
+[Proof](../03-research/phase-1699-sea-calibration/FINAL-MEMO.md) · Charge identifies capture in a product sea. Correlated occupations can hide it until stable blank trials are added. Priority and all gates OPEN.
+
+## Phase 1698 · CLOSED
+
+[Proof](../03-research/phase-1698-source-capture/FINAL-MEMO.md) · Charge self-calibrates scalar capture but cannot restore heralded directional information. Priority and all gates OPEN.
+
+## Phase 1697 · CLOSED
+
+[Proof](../03-research/phase-1697-terminal-parity/FINAL-MEMO.md) · Final charge replaces parity uncomputation without changing the adaptive instrument. Priority and all gates OPEN.
+
+## Phase 1696 · CLOSED
+
+[Proof](../03-research/phase-1696-parity-feedback/FINAL-MEMO.md) · A paid parity meter trades feedback latency against pulse time with an exact local sensitivity law. Priority and all gates OPEN.
+
+## Phase 1695 · CLOSED
+
+[Proof](../03-research/phase-1695-capacitive-score/FINAL-MEMO.md) · Repulsive contacts and rail rotations compile the Bell score via charge parity. Priority and all gates OPEN.
+
+## Phase 1694 · CLOSED
+
+[Proof](../03-research/phase-1694-clock-coherence/FINAL-MEMO.md) · Independent memory damping adds a linear loss term and sets a conditional slew-limited clock requirement. Priority and all gates OPEN.
+
+## Phase 1693 · CLOSED
+
+[Proof](../03-research/phase-1693-monitoring-crossover/FINAL-MEMO.md) · The critical adaptive reading order is matched uniformly over monitoring strength at maximal contrast. Priority and all gates OPEN.
+
+## Phase 1692 · CLOSED
+
+[Proof](../03-research/phase-1692-weak-switch-echo/FINAL-MEMO.md) · Weak monitoring restores logarithmic reading order at critical switching. Priority and all gates OPEN.
+
+## Phase 1691 · CLOSED
+
+[Proof](../03-research/phase-1691-monitored-excursions/FINAL-MEMO.md) · The critical adaptive order survives any monitoring probability bounded away from zero. Priority and all gates OPEN.
+
+## Phase 1690 · CLOSED
+
+[Proof](../03-research/phase-1690-excursion-bound/FINAL-MEMO.md) · Excursion comparison matches the critical reading order for arbitrary rotations and partial instruments. Priority and all gates OPEN.
+
+## Phase 1689 · CLOSED
+
+[Proof](../03-research/phase-1689-critical-search/FINAL-MEMO.md) · Sequential screening matches the critical reading order for reset Ramsey probes at maximal contrast. Priority and all gates OPEN.
+
+## Phase 1688 · CLOSED
+
+[Proof](../03-research/phase-1688-rare-residence/FINAL-MEMO.md) · The no-switch probability determines the subcritical residence penalty at fixed high rate. Priority and all gates OPEN.
+
+## Phase 1687 · CLOSED
+
+[Proof](../03-research/phase-1687-asymmetric-dwell/FINAL-MEMO.md) · Hidden quiet visits reduce optimal reading cost under full monitoring when enough switches occur. Priority and all gates OPEN.
+
+## Phase 1686 · CLOSED
+
+[Proof](../03-research/phase-1686-reflection-equivalence/FINAL-MEMO.md) · Reflected switches equal extra monitoring and two short probes classify identifiable noise parameters for known rotation pairs. Priority and all gates OPEN.
+
+## Phase 1685 · CLOSED
+
+[Proof](../03-research/phase-1685-switch-frame/FINAL-MEMO.md) · A pathwise frame gives the sharp joint cost of hidden switches and partial monitoring. Priority and all gates OPEN.
+
+## Phase 1684 · CLOSED
+
+[Proof](../03-research/phase-1684-geometric-switching/FINAL-MEMO.md) · Hidden geometric band switches and within-band errors have additive reading cost under full monitoring. Priority and all gates OPEN.
+
+## Phase 1683 · CLOSED
+
+[Proof](../03-research/phase-1683-sector-refresh/FINAL-MEMO.md) · Cycle refresh gives a mean commutator law but faster refresh can change logarithmic cost to linear. Priority and all gates OPEN.
+
+## Phase 1682 · CLOSED
+
+[Proof](../03-research/phase-1682-spectral-monitor/FINAL-MEMO.md) · A bath commutator determines the sharp minimax reading order for conserved continuous rotation sectors. Priority and all gates OPEN.
+
+## Phase 1681 · CLOSED
+
+[Proof](../03-research/phase-1681-tangent-contraction/FINAL-MEMO.md) · Conditional tangent contraction proves the sharp adaptive order log n plus nδ. Priority and all gates OPEN.
+
+## Phase 1680 · CLOSED
+
+[Proof](../03-research/phase-1680-virtual-cuts/FINAL-MEMO.md) · Virtual cuts determine the weak-monitoring reading exponent up to logarithms. Priority and all gates OPEN.
+
+## Phase 1679 · CLOSED
+
+[Proof](../03-research/phase-1679-adaptive-bath/FINAL-MEMO.md) · Fixed positive monitoring forces linear readings even with adaptive active sensing. Priority and all gates OPEN.
+
+## Phase 1678 · CLOSED
+
+[Proof](../03-research/phase-1678-partial-monitor/FINAL-MEMO.md) · The optimal four-gap fidelity is attained by an echo with a sharp monitoring threshold for its repeated use. Priority and all gates OPEN.
+
+## Phase 1677 · CLOSED
+
+[Proof](../03-research/phase-1677-coherent-echo/FINAL-MEMO.md) · Coherent return permits logarithmic readings despite matched monitored Markov histories. Priority and all gates OPEN.
+
+## Phase 1676 · CLOSED
+
+[Proof](../03-research/phase-1676-markov-memory/FINAL-MEMO.md) · Hidden Markov phase switches cost order log n plus np binary readings. Priority and all gates OPEN.
+
+## Phase 1675 · CLOSED
+
+[Proof](../03-research/phase-1675-unital-lifetime/FINAL-MEMO.md) · The second singular value governs independent unital gaps, while a static phase defeats marginal prediction. Priority and all gates OPEN.
+
+## Phase 1674 · CLOSED
+
+[Proof](../03-research/phase-1674-coherence-law/FINAL-MEMO.md) · Independent depolarization gives a sharp order for binary readout count including the coherence lifetime. Priority and all gates OPEN.
+
+## Phase 1673 · CLOSED
+
+[Proof](../03-research/phase-1673-recycled-rate/FINAL-MEMO.md) · Logarithmically many binary qubit readings suffice and are necessary in order for calibrated inverse-sample risk. Priority and all gates OPEN.
+
+## Phase 1672 · CLOSED
+
+[Proof](../03-research/phase-1672-calibrated-register/FINAL-MEMO.md) · A calibrated finite register beats the corrected four-label floor with a single terminal read. Priority and all gates OPEN.
+
+## Phase 1671 · CLOSED
+
+[Proof](../03-research/phase-1671-two-scales/FINAL-MEMO.md) · Two scales beat one terminal qubit. The four-label comparison was retracted in 1672. Priority and all gates OPEN.
+
+## Phase 1670 · CLOSED
+
+[Proof](../03-research/phase-1670-risk-reversal/FINAL-MEMO.md) · The midpoint wins narrow-square risk but loses on a broad square through phase wrapping. Priority and all gates OPEN.
+
+## Phase 1669 · CLOSED
+
+[Proof](../03-research/phase-1669-uncapped-reset/FINAL-MEMO.md) · A partial midpoint beats up to four adaptive full readings without an angle cap at 50000 uses. Priority and all gates OPEN.
+
+## Phase 1668 · CLOSED
+
+[Proof](../03-research/phase-1668-midpoint-optimum/FINAL-MEMO.md) · An optimized partial midpoint beats adaptive full resets at 50000 uses under a common pulse cap. Priority and all gates OPEN.
+
+## Phase 1667 · CLOSED
+
+[Proof](../03-research/phase-1667-partial-meter/FINAL-MEMO.md) · One partial qubit measurement exceeds the sparse full-reset rate asymptotically. Priority and all gates OPEN.
+
+## Phase 1666 · CLOSED
+
+[Proof](../03-research/phase-1666-strong-control/FINAL-MEMO.md) · Arbitrary pulse strengths preserve the sharp long-block qubit rate under unitary feedback. Priority and all gates OPEN.
+
+## Phase 1665 · CLOSED
+
+[Proof](../03-research/phase-1665-controlled-memory/FINAL-MEMO.md) · Adaptive qubit rotations have a sharp weak score rate below the qutrit certificate. Priority and all gates OPEN.
+
+## Phase 1664 · CLOSED
+
+[Proof](../03-research/phase-1664-joint-ramsey/FINAL-MEMO.md) · Full joint decoding cannot cross the pair certificate for repeated symmetric binary Ramsey scores. Priority and all gates OPEN.
+
+## Phase 1663 · CLOSED
+
+[Proof](../03-research/phase-1663-ramsey-memory/FINAL-MEMO.md) · A three-level pointer beats disjoint pairs locally while binary marginal extraction has a ceiling. Priority and all gates OPEN.
+
+## Phase 1662 · CLOSED
+
+[Proof](../03-research/phase-1662-pair-dual/FINAL-MEMO.md) · Adaptive disjoint Bell pairs lose to a collective Gaussian partner on a continuous square. Priority and all gates OPEN.
+
+## Phase 1661 · CLOSED
+
+[Proof](../03-research/phase-1661-one-qubit/FINAL-MEMO.md) · One qubit for one interval suffices to beat separable readout in each of two distinct experiments. Priority and all gates OPEN.
+
+## Phase 1660 · CLOSED
+
+[Proof](../03-research/phase-1660-separable-ceiling/FINAL-MEMO.md) · A sharp separable Fisher ceiling implies finite coherent risk gains even against direct separable source access. Priority and all gates OPEN.
+
+## Phase 1659 · CLOSED
+
+[Proof](../03-research/phase-1659-noisy-carry/FINAL-MEMO.md) · Five streaming blocks tolerate bounded Gaussian phase diffusion under trusted controls. Priority and all gates OPEN.
+
+## Phase 1658 · CLOSED
+
+[Proof](../03-research/phase-1658-streaming-bell/FINAL-MEMO.md) · A finite streaming carry tolerates independent Bell infidelity and a mid-run reset. Priority and all gates OPEN.
+
+## Phase 1657 · CLOSED
+
+[Proof](../03-research/phase-1657-blind-mixer/FINAL-MEMO.md) · One fixed meter separates square risks with unknown stable transmission and capture. Priority and all gates OPEN.
+
+## Phase 1656 · CLOSED
+
+[Proof](../03-research/phase-1656-disk-risk/FINAL-MEMO.md) · Bell loading separates finite square risks against fixed Gaussian banks under ideal controls. Priority and all gates OPEN.
+
+## Phase 1655 · CLOSED
+
+[Proof](../03-research/phase-1655-bank-law/FINAL-MEMO.md) · A sharp central mixer ceiling holds at any memory length and fixed-charge Bell loading exceeds a Gaussian bank bound. Priority and all gates OPEN.
+
+## Phase 1654 · CLOSED
+
+[Proof](../03-research/phase-1654-passive-pairs/FINAL-MEMO.md) · A central coherent information gap survives arbitrary passive bath programming within disjoint pairs. Priority and all gates OPEN.
+
+## Phase 1653 · CLOSED
+
+[Proof](../03-research/phase-1653-correlated-program/FINAL-MEMO.md) · A passive two-use bath violates the fresh score bound while a specified bank still admits a finite risk separation. Priority and all gates OPEN.
+
+## Phase 1652 · CLOSED
+
+[Proof](../03-research/phase-1652-coherent-partner/FINAL-MEMO.md) · Coherent collective access separates two-coordinate risks against independent programmable bath inputs. Priority and all gates OPEN.
+
+## Phase 1651 · CLOSED
+
+[Proof](../03-research/phase-1651-programmable-interface/FINAL-MEMO.md) · Programmable bath inputs simulate separate spectator counts and invalidate a fixed-interface extrapolation. Priority and all gates OPEN.
+
+## Phase 1650 · CLOSED
+
+[Proof](../03-research/phase-1650-edge-pair/FINAL-MEMO.md) · A correlated edge partner reduces continuous coherence minimax risk against collective fixed-output signal-plane POVMs. Priority and all gates OPEN.
+
+## Phase 1649 · CLOSED
+
+[Proof](../03-research/phase-1649-spectator-ceiling/FINAL-MEMO.md) · A sharp product simulation radius excludes large extra bounded-risk gains from source-free spectators at high carrier. Priority and all gates OPEN.
+
+## Phase 1648 · CLOSED
+
+[Proof](../03-research/phase-1648-persistent-drift/FINAL-MEMO.md) · Persistent passive coincidences retain a finite recovery guarantee under blind losses and phase curvature. Priority and all gates OPEN.
+
+## Phase 1647 · CLOSED
+
+[Proof](../03-research/phase-1647-persistent-source/FINAL-MEMO.md) · Joint amplitude and affine-phase persistence permits passive recovery above the independent-quartet ceiling. Priority and all gates OPEN.
+
+## Phase 1646 · CLOSED
+
+[Proof](../03-research/phase-1646-storage-envelope/FINAL-MEMO.md) · Common storage attenuates recovery exponentially and the present prior limits even perfect collective readout. Priority and all gates OPEN.
+
+## Phase 1645 · CLOSED
+
+[Proof](../03-research/phase-1645-open-loop/FINAL-MEMO.md) · Three phase settings remove intermediate feedback and yield a finite dephasing and latency certificate. Priority and all gates OPEN.
+
+## Phase 1644 · CLOSED
+
+[Proof](../03-research/phase-1644-quartet-readout/FINAL-MEMO.md) · A charge-preserving quartet decoder tolerates bounded randomized phase faults under explicit control assumptions. Priority and all gates OPEN.
+
+## Phase 1643 · CLOSED
+
+[Proof](../03-research/phase-1643-blind-drift/FINAL-MEMO.md) · Unknown loss admits a worst-path unequal-rail separation and a pointwise balanced-pair separation. Priority and all gates OPEN.
+
+## Phase 1642 · CLOSED
+
+[Proof](../03-research/phase-1642-matched-risk/FINAL-MEMO.md) · Matched continuous Bayes risks separate at 100000 windows with known calibration and ideal joint readout. Priority and all gates OPEN.
+
+## Phase 1641 · CLOSED
+
+[Proof](../03-research/phase-1641-state-metric/FINAL-MEMO.md) · An interior radial Fisher metric retains the network gap while integrated curvature limits the risk certificate. Priority and all gates OPEN.
+
+## Phase 1640 · CLOSED
+
+[Proof](../03-research/phase-1640-network-overlap/FINAL-MEMO.md) · Common network rows force a balance-overlap tradeoff and expose a uniform prior barrier. Priority and all gates OPEN.
+
+## Phase 1639 · CLOSED
+
+[Proof](../03-research/phase-1639-cycle-effects/FINAL-MEMO.md) · Complete Slater effects can reproduce the ideal quartet record outside the fixed passive circuit class. Priority and all gates OPEN.
+
+## Phase 1638 · CLOSED
+
+[Proof](../03-research/phase-1638-global-risk/FINAL-MEMO.md) · Full-body arbitrary-bias risk separates at fixed carrier far beyond the experimental budget. Priority and all gates OPEN.
+
+## Phase 1637 · CLOSED
+
+[Proof](../03-research/phase-1637-local-minimax/FINAL-MEMO.md) · Arbitrary bias preserves a strict equal-storage minimax separation on a physical nine-dimensional ball. Priority and all gates OPEN.
+
+## Phase 1636 · CLOSED
+
+[Proof](../03-research/phase-1636-raw-stream/FINAL-MEMO.md) · Raw shared thermal records separate joint and fixed passive unbiased risks without auxiliary compensation. Priority and all gates OPEN.
+
+## Phase 1635 · CLOSED
+
+[Proof](../03-research/phase-1635-approximate-memory/FINAL-MEMO.md) · The optimal auxiliary channel error scales as coupling power to the number of memory orbitals plus one at fixed cut rank above the budget. Priority and all gates OPEN.
+
+## Phase 1634 · CLOSED
+
+[Proof](../03-research/phase-1634-compensation-memory/FINAL-MEMO.md) · Exact fixed-carrier compensation by independent auxiliary dot preparation requires linear coherent charge capacity. Priority and all gates OPEN.
+
+## Phase 1633 · CLOSED
+
+[Proof](../03-research/phase-1633-thermal-nulling/FINAL-MEMO.md) · Deterministic waveform redesign makes the retained thermal modes independent at high control cost. Priority and all gates OPEN.
+
+## Phase 1632 · CLOSED
+
+[Proof](../03-research/phase-1632-shared-flags/FINAL-MEMO.md) · Shared thermal lines preserve unbiased separation under a common randomized interface at high transmission. Priority and all gates OPEN.
+
+## Phase 1631 · CLOSED
+
+[Proof](../03-research/phase-1631-recycled-storage/FINAL-MEMO.md) · Unlimited Slater recycling leaves a uniform information gap and independent thermal ports preserve unbiased separation. Priority and all gates OPEN.
+
+## Phase 1630 · CLOSED
+
+[Proof](../03-research/phase-1630-adaptive-storage/FINAL-MEMO.md) · Fixed occupied supply leaves a strict vacuum information gap uniform in destructive adaptive count depth. Priority and all gates OPEN.
+
+## Phase 1629 · CLOSED
+
+[Proof](../03-research/phase-1629-storage-information/FINAL-MEMO.md) · Equal storage separates unbiased minimax and local Bayes risks for fixed passive counting networks at high transmission. Priority and all gates OPEN.
+
+## Phase 1628 · CLOSED
+
+[Proof](../03-research/phase-1628-passive-storage/FINAL-MEMO.md) · Equal passive storage reads one complement but cannot exactly simulate the full vacuum record. Priority and all gates OPEN.
+
+## Phase 1627 · CLOSED
+
+[Proof](../03-research/phase-1627-stored-quartets/FINAL-MEMO.md) · Stored quartets separate from chronological passive readout at high transmission with arbitrary estimator bias. Priority and all gates OPEN.
+
+## Phase 1626 · CLOSED
+
+[Proof](../03-research/phase-1626-train-risk/FINAL-MEMO.md) · At 95 percent transmission the joint full-ensemble risk separates from passive unbiased risk over 12500 eight-slot trains. Priority and all gates OPEN.
+
+## Phase 1625 · CLOSED
+
+[Proof](../03-research/phase-1625-invariant-frame/FINAL-MEMO.md) · Joint readout separates least Fisher information for the fourth ensemble moment under affine phase averaging. Priority and all gates OPEN.
+
+## Phase 1624 · CLOSED
+
+[Proof](../03-research/phase-1624-passive-coincidences/FINAL-MEMO.md) · Passive coincidences attain three quarters of central Fisher trace and certify risk 0.462964 in the first box. Priority and all gates OPEN.
+
+## Phase 1623 · CLOSED
+
+[Proof](../03-research/phase-1623-survival-calibration/FINAL-MEMO.md) · At 100000 shots box-only risk is at most 0.424394 against marginal risk two for powers 0.105 to 0.110. Priority and all gates OPEN.
+
+## Phase 1622 · CLOSED
+
+[Proof](../03-research/phase-1622-loss-variation/FINAL-MEMO.md) · Unequal loss variation adds a sharp fourth-power risk term without requiring its budget. Priority and all gates OPEN.
+
+## Phase 1621 · CLOSED
+
+[Proof](../03-research/phase-1621-neutral-pilots/FINAL-MEMO.md) · Invariant pilots calibrate arbitrary unequal losses exactly for balanced differential phase generators. Priority and all gates OPEN.
+
+## Phase 1620 · CLOSED
+
+[Proof](../03-research/phase-1620-thermal-pooling/FINAL-MEMO.md) · Paid slot calibration attains smooth drift rates on correlated baths for common rail losses. Priority and all gates OPEN.
+
+## Phase 1619 · CLOSED
+
+[Proof](../03-research/phase-1619-dyadic-drift/FINAL-MEMO.md) · Collective risk matches lag pooling for every fixed sublinear power of reciprocal curvature. Priority and all gates OPEN.
+
+## Phase 1618 · CLOSED
+
+[Proof](../03-research/phase-1618-smooth-mixture/FINAL-MEMO.md) · Collective readout matches the lag product risk order when reciprocal curvature cubed is at most N times its logarithmic factor. Priority and all gates OPEN.
+
+## Phase 1617 · CLOSED
+
+[Proof](../03-research/phase-1617-lag-products/FINAL-MEMO.md) · Unequal lags improve the smooth drift guarantee and attain sharp fourth-order sensitivity. Priority and all gates OPEN.
+
+## Phase 1616 · CLOSED
+
+[Proof](../03-research/phase-1616-hidden-resets/FINAL-MEMO.md) · Hidden affine resets have sharp risk order 1/N plus (J/N) squared. Intermediate curvature remains open. Priority and all gates OPEN.
+
+## Phase 1615 · CLOSED
+
+[Proof](../03-research/phase-1615-affine-span/FINAL-MEMO.md) · The affine reconstruction rate is of order 1/N plus 1/(b sqrt N). Long spans restore finite performance. Priority and all gates OPEN.
+
+## Phase 1614 · CLOSED
+
+[Proof](../03-research/phase-1614-drift-relations/FINAL-MEMO.md) · Signed phase relations determine the reconstruction rate. Four-slot affine resets nearly erase finite performance. Priority and all gates OPEN.
+
+## Phase 1613 · CLOSED
+
+[Proof](../03-research/phase-1613-relative-pairs/FINAL-MEMO.md) · Paired signals identify the common-phase quotient and separate bounded worst-ray scores without pilots. Priority and all gates OPEN.
+
+## Phase 1612 · CLOSED
+
+[Proof](../03-research/phase-1612-causal-standard/FINAL-MEMO.md) · A matched causal cascade preserves the conditional comparison on continuous thermal lines with bounded loop offset. Priority and all gates OPEN.
+
+## Phase 1611 · CLOSED
+
+[Proof](../03-research/phase-1611-coherent-standard/FINAL-MEMO.md) · A coherent packet-dot standard separates imperfect Bell devices from calibrated separable controls at two transmissions. Priority and all gates OPEN.
+
+## Phase 1610 · CLOSED
+
+[Proof](../03-research/phase-1610-joint-score/FINAL-MEMO.md) · A joint score separates paid Bell reconstruction from adaptive separable allocations in 100000 uses at nominal transmission .080. Priority and all gates OPEN.
+
+## Phase 1609 · CLOSED
+
+[Proof](../03-research/phase-1609-shared-standard/FINAL-MEMO.md) · Single-pass shared calibration retains an asymptotic advantage over oracle separable loading. Priority and all gates OPEN.
+
+## Phase 1608 · CLOSED
+
+[Proof](../03-research/phase-1608-loss-frontier/FINAL-MEMO.md) · Sharp phase constants separate serial and unrestricted probes. Bit retries cap calibration at 8000 slots. Priority and all gates OPEN.
+
+## Phase 1607 · CLOSED
+
+[Proof](../03-research/phase-1607-repeated-clocks/FINAL-MEMO.md) · Five independent binary words attain quadratic dephasing order using one live reference qubit. Priority and all gates OPEN.
+
+## Phase 1606 · CLOSED
+
+[Proof](../03-research/phase-1606-binary-dephasing/FINAL-MEMO.md) · Binary interrogation has logarithmic dephasing cost. Two live qubits retain a conditional finite gap. Priority and all gates OPEN.
+
+## Phase 1605 · CLOSED
+
+[Proof](../03-research/phase-1605-phase-clock/FINAL-MEMO.md) · A capped coherent phase clock preserves a finite gap under symmetric Bell label errors. Priority and all gates OPEN.
+
+## Phase 1604 · CLOSED
+
+[Proof](../03-research/phase-1604-finite-bell-risk/FINAL-MEMO.md) · A paid sign standard and Bell readout separate finite risks against biased adaptive separable controls. Priority and all gates OPEN.
+
+## Phase 1603 · CLOSED
+
+[Proof](../03-research/phase-1603-coherent-loading/FINAL-MEMO.md) · Coherent Bell loading beats the separable information ceiling on the common two-disk source. Priority and all gates OPEN.
+
+## Phase 1602 · CLOSED
+
+[Proof](../03-research/phase-1602-pooled-loading/FINAL-MEMO.md) · Balanced local parity attains the pooled information optimum and beats fixed Bell loading with paid calibration. Priority and all gates OPEN.
+
+## Phase 1601 · CLOSED
+
+[Proof](../03-research/phase-1601-loading-calibration/FINAL-MEMO.md) · Common geometry admits classical dominance. A task-specific source table retains a calibrated minimax gap. Priority and all gates OPEN.
+
+## Phase 1600 · CLOSED
+
+[Proof](../03-research/phase-1600-correlated-estimation/FINAL-MEMO.md) · At fixed recovery cost a trusted Bell-loading protocol separates four independent estimation tasks from local loading at 100000 shots. Priority and all gates OPEN.
+
+## Phase 1599 · CLOSED
+
+[Proof](../03-research/phase-1599-common-recovery/FINAL-MEMO.md) · A common two-sector experiment separates exact quantum recovery from shared-record estimation at fixed one-body density. Priority and all gates OPEN.
+
+## Phase 1598 · CLOSED
+
+[Proof](../03-research/phase-1598-six-ceiling/FINAL-MEMO.md) · No fixed six-list guarantees recovery above π/4 under exogenous nuisance. This does not establish erasure by a common independent bath. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1597 · CLOSED
+
+[Proof](../03-research/phase-1597-explicit-skew/FINAL-MEMO.md) · The six-setting endpoint inverse is certified for opposite responses and every common known cosine of magnitude at most one millionth. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1596 · CLOSED
+
+[Proof](../03-research/phase-1596-skew-cycle/FINAL-MEMO.md) · Six oblique controls suffice at π/4 for sufficiently small positive phase cosine, attaining the unrestricted fixed-list minimum. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1595 · CLOSED
+
+[Proof](../03-research/phase-1595-moving-lines/FINAL-MEMO.md) · Any viable six-setting list needs a moving projector relation on a conic and no three preparations may share one plane at π/4. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1594 · CLOSED
+
+[Proof](../03-research/phase-1594-seven-triangle/FINAL-MEMO.md) · Exactly seven settings suffice and are necessary at π/4 on the three coordinate planes, leaving six or seven unrestricted. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1593 · CLOSED
+
+[Proof](../03-research/phase-1593-plane-erasure/FINAL-MEMO.md) · Two source planes lose the disk sign at π/4 while nine settings across three planes certify consistency through π/4+1/16000 radians. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1592 · CLOSED
+
+[Proof](../03-research/phase-1592-six-controls/FINAL-MEMO.md) · Exactly six fixed passive preparations are necessary and sufficient for uniform disk consistency at positive pair drift below π/4. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1591 · CLOSED
+
+[Proof](../03-research/phase-1591-three-drift/FINAL-MEMO.md) · Every fixed triple fails uniform consistency at positive pair drift and the trine has minimax order min(1,1/B+α⁴). Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1590 · CLOSED
+
+[Proof](../03-research/phase-1590-drift-character/FINAL-MEMO.md) · Private orbital averaging gives the sharp exogenous pair drift threshold arccos(1/√6) and matching minimax rate up to constants. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1589 · CLOSED
+
+[Proof](../03-research/phase-1589-drift-trine/FINAL-MEMO.md) · Three source frames identify the disk across exogenous mixer resets with two common shots for consistency and risk below .30 for 90 blocks of 1080. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1588 · CLOSED
+
+[Proof](../03-research/phase-1588-preset-reciprocity/FINAL-MEMO.md) · Preset probes with adaptive capture retain the finite information guarantees and three fixed source rotations are necessary and sufficient for global disk identification. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1587 · CLOSED
+
+[Proof](../03-research/phase-1587-capture-converse/FINAL-MEMO.md) · Lossy feedback beats all preassigned passive two-mode captures in worst KL and ideal local information even against noiseless fixed designs. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1586 · CLOSED
+
+[Proof](../03-research/phase-1586-filled-parity/FINAL-MEMO.md) · A filled finite-slew two-counter model separates feedback from fixed orbital designs by factors above 1.61 in robust KL and 1.88 in ideal local information. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1585 · CLOSED
+
+[Proof](../03-research/phase-1585-feedback-divergence/FINAL-MEMO.md) · Paid feedback at 100000 shots separates robust disk-center divergence by over 1.28 and ideal local information by over 1.59 against fixed blind designs. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1584 · CLOSED
+
+[Proof](../03-research/phase-1584-alignment-law/FINAL-MEMO.md) · Adaptive blind recovery matches the aligned first-order minimax constant below 394 while every fixed blind schedule costs at least 1080. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1583 · CLOSED
+
+[Proof](../03-research/phase-1583-blind-frame/FINAL-MEMO.md) · A blind oriented frame gives disk risk below .124 in 99360 shots with unknown coincidence plane and stationary .001 errors. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1582 · CLOSED
+
+[Proof](../03-research/phase-1582-orbital-width/FINAL-MEMO.md) · An exact orbital ambiguity diameter accompanies six-setting disk risk below .0154 at 100000 trials with aligned plane and .001 probability errors. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1581 · CLOSED
+
+[Proof](../03-research/phase-1581-orbital-visibility/FINAL-MEMO.md) · Blind orbital disk recovery is equivalent to nonzero symmetric traceless response and for passive full counting to transfer rank at least two. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1580 · CLOSED
+
+[Proof](../03-research/phase-1580-coherent-pilot/FINAL-MEMO.md) · A rotated internal reference recovers the continuous disk under reactive diagonal baths with finite slew and risk below .103 at 100000 trials. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1579 · CLOSED
+
+[Proof](../03-research/phase-1579-randomized-port/FINAL-MEMO.md) · 1300 private bypass trials suffice for below 1 percent branch error under exogenous pair drift. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1578 · CLOSED
+
+[Proof](../03-research/phase-1578-port-fibers/FINAL-MEMO.md) · A complete source-bath exchange criterion identifies exact collisions and a single rail permutation separates the branches. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1577 · CLOSED
+
+[Proof](../03-research/phase-1577-finite-split/FINAL-MEMO.md) · A 338000-probe cap on 100000 split slots gives disk risk at most .109188 under exogenous split-word drift. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1576 · CLOSED
+
+[Proof](../03-research/phase-1576-disk-efficiency/FINAL-MEMO.md) · With unknown efficiency the sharp full-record first-order disk risk costs 3.318732165872 mean bit probes. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1575 · CLOSED
+
+[Proof](../03-research/phase-1575-interleaved-sufficiency/FINAL-MEMO.md) · Interleaved bit feedback preserves the shrinking regimes and fixed-interval vanishing-error cost equals the worst interior identification cost. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1574 · CLOSED
+
+[Proof](../03-research/phase-1574-rare-sufficiency/FINAL-MEMO.md) · Rare calibration records yield a sharp intermediate cost for vanishing-error joint recovery on shrinking intervals. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1573 · CLOSED
+
+[Proof](../03-research/phase-1573-loss-sufficiency/FINAL-MEMO.md) · Unknown common efficiency forces exact joint sufficiency to cost over 7.55 probes even near perfect detection. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1572 · CLOSED
+
+[Proof](../03-research/phase-1572-adaptive-frontier/FINAL-MEMO.md) · The adaptive disk Fisher frontier saturates at 3.15845 ideal bit probes with exact statistical equivalence. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1571 · CLOSED
+
+[Proof](../03-research/phase-1571-physical-inspection/FINAL-MEMO.md) · Physical inspection minimizes pass mass while center Fisher information favors time sharing in the ternary family. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1570 · CLOSED
+
+[Proof](../03-research/phase-1570-statistical-score/FINAL-MEMO.md) · Bounded unbiased scores use two dimensions and n queries but minimum-query parity loses the disk risk gap. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1569 · CLOSED
+
+[Proof](../03-research/phase-1569-reversible-score/FINAL-MEMO.md) · Exact reversible streaming costs 2n+1 dimensions and 4n−1 rank-one queries, with a conditional two-bank risk gap. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1568 · CLOSED
+
+[Proof](../03-research/phase-1568-parity-record/FINAL-MEMO.md) · Five linear parities suffice and a conditional six-bank implementation beats the passive oracle with 72 exchanges. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1567 · CLOSED
+
+[Proof](../03-research/phase-1567-burst-storage/FINAL-MEMO.md) · Sequential recording survives bounded correlated outages and finite pure-loss storage under an explicit gate budget. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1566 · CLOSED
+
+[Proof](../03-research/phase-1566-counter-redundancy/FINAL-MEMO.md) · Controlled occupation recording beats passive decoding at matched charge under independent terminal losses. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1565 · CLOSED
+
+[Proof](../03-research/phase-1565-differential-loss/FINAL-MEMO.md) · A sharp ideal differential-phase floor coexists with a finite lossy relational risk gap. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1564 · CLOSED
+
+[Proof](../03-research/phase-1564-relational-counter/FINAL-MEMO.md) · Two simultaneous reference electrons suffice for arbitrary shared phase resets with a conditional disk risk gap. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1563 · CLOSED
+
+[Proof](../03-research/phase-1563-randomized-drift/FINAL-MEMO.md) · Randomized interleaving tolerates local drift while independent phase resets erase the ideal disk. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1562 · CLOSED
+
+[Proof](../03-research/phase-1562-phase-pilots/FINAL-MEMO.md) · An unknown rotation masks the disk. Charged pilots restore a conditional gap with bounded delay. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1561 · CLOSED
+
+[Proof](../03-research/phase-1561-dispersive-link/FINAL-MEMO.md) · A passive dispersive link retains an all-slot risk gap at finite half-power bandwidth under matched timing. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1560 · CLOSED
+
+[Proof](../03-research/phase-1560-thermal-cascade/FINAL-MEMO.md) · Causal thermal emission retains a conditional all-slot gap with a priced net charge and spectral tails. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1559 · CLOSED
+
+[Proof](../03-research/phase-1559-common-sea/FINAL-MEMO.md) · A translated positive-band train retains the conditional gap on shared lines via a correlated CAR capture bound. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1558 · CLOSED
+
+[Proof](../03-research/phase-1558-band-collection/FINAL-MEMO.md) · Positive-band packets retain a conditional risk gap with bounded Markov capture and scrambled unequal detectors. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1557 · CLOSED
+
+[Proof](../03-research/phase-1557-fixed-charge-flag/FINAL-MEMO.md) · A fixed-charge flag separates global disk risk with positive weights and unconditional injection. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1556 · CLOSED
+
+[Proof](../03-research/phase-1556-readout-bit/FINAL-MEMO.md) · One post-measurement bit separates disk risk with fixed settings under double admission. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1555 · CLOSED
+
+[Proof](../03-research/phase-1555-destructive-reference/FINAL-MEMO.md) · Destructive reference counts replace the charge herald with a calibrated double-admission gap and an all-slot local Fisher separation. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1554 · CLOSED
+
+[Proof](../03-research/phase-1554-heralded-port/FINAL-MEMO.md) · A chiral heralded port separates calibrated disk risk with failed preparations and bounded decoder errors included. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1553 · CLOSED
+
+[Proof](../03-research/phase-1553-bath-pattern/FINAL-MEMO.md) · A resolved fixed-charge bath reference separates continuous disk risk from the complete signal algebra with detected totals. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1552 · CLOSED
+
+[Proof](../03-research/phase-1552-charge-benchmark/FINAL-MEMO.md) · Charge-conditioned parity separates unflagged orbital pairs at 100000 shots but is exactly simulated with a total-charge flag. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1551 · CLOSED
+
+[Proof](../03-research/phase-1551-disk-frontier/FINAL-MEMO.md) · At the vector budget all mixed spectra admit scalar disk simulation with vanishing fixed-shot loss and quadratic score overhead. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1550 · CLOSED
+
+[Proof](../03-research/phase-1550-fast-motion/FINAL-MEMO.md) · Fast transverse controls have a sharp cubic displacement bound and lose persistent fractional gains in target average. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1549 · CLOSED
+
+[Proof](../03-research/phase-1549-moving-contacts/FINAL-MEMO.md) · Any nonzero transverse competitor must cross a growing normalized derivative threshold, even at arbitrarily small amplitude. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1548 · CLOSED
+
+[Proof](../03-research/phase-1548-contact-dual/FINAL-MEMO.md) · Exact scalar competitors cannot have compact normalized transverse shapes in C1 at growing bandwidth. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1547 · CLOSED
+
+[Proof](../03-research/phase-1547-turning-layer/FINAL-MEMO.md) · Turning-layer estimates bound the logarithmic price ratio and give a sharp L2 shape scale in the near-optimal window. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1546 · CLOSED
+
+[Proof](../03-research/phase-1546-band-exponent/FINAL-MEMO.md) · Fixed finite caps give the same large-band exponent for scalar and vector pulses and force a central limiting envelope. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1545 · CLOSED
+
+[Proof](../03-research/phase-1545-transverse-gap/FINAL-MEMO.md) · A zero-mean gap excludes all noncommuting savings through BT=13.5 with explicit actuator headroom. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1544 · CLOSED
+
+[Proof](../03-research/phase-1544-rotating-tail/FINAL-MEMO.md) · The raised-cosine one-turn family loses to a feasible fixed axis at every Fourier cutoff. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1543 · CLOSED
+
+[Proof](../03-research/phase-1543-sharp-geometry/FINAL-MEMO.md) · The exact energy law at fixed mean drive gives a sharp geometric penalty and a quadratic-price transition. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1542 · CLOSED
+
+[Proof](../03-research/phase-1542-endpoint-gap/FINAL-MEMO.md) · The endpoint penalty protects fixed-axis optimality beyond the full-period spectral obstruction. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1541 · CLOSED
+
+[Proof](../03-research/phase-1541-commutator/FINAL-MEMO.md) · The coordinate commutator proves fixed-axis optimality through BT=2π and a sharp boundary for the all-profile comparison. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1540 · CLOSED
+
+[Proof](../03-research/phase-1540-signed-kernel/FINAL-MEMO.md) · Weighted spectral rigidity extends fixed-axis optimality to BT at most five, including switching slack. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1539 · CLOSED
+
+[Proof](../03-research/phase-1539-spectral-price/FINAL-MEMO.md) · A clipped scalar integral equation prices optimal protected switching for BT at most pi, with exact minimum-time price at every cutoff. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1538 · CLOSED
+
+[Proof](../03-research/phase-1538-switch-cap/FINAL-MEMO.md) · An adjustable preset attains optimal score cost at protected action arccos(−1/4)/2 under amplitude and slew caps. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1537 · CLOSED
+
+[Proof](../03-research/phase-1537-late-mixer/FINAL-MEMO.md) · One protected variable mixer restores disk consistency with four choices and doubles optimal linear score cost. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1536 · CLOSED
+
+[Proof](../03-research/phase-1536-role-leakage/FINAL-MEMO.md) · Role leakage permits a sharp radial ambiguity despite finite audit tolerance. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1535 · CLOSED
+
+[Proof](../03-research/phase-1535-private-audit/FINAL-MEMO.md) · Private in-run calibration controls false certification and gives risk below .05 under an RMS hopping cap. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1534 · CLOSED
+
+[Proof](../03-research/phase-1534-thermal-risk/FINAL-MEMO.md) · Calibrated continuous disk risk has matching thermal rates under logarithmic contact exposure. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1533 · CLOSED
+
+[Proof](../03-research/phase-1533-thermal-clock/FINAL-MEMO.md) · Finite parallel contacts and a local majority circuit retain the thermal width law at logarithmic contact exposure in width. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1532 · CLOSED
+
+[Proof](../03-research/phase-1532-polarized-storage/FINAL-MEMO.md) · Polarized storage restores erasure above minimum action and full replacement has a sharp thermal width criterion. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1531 · CLOSED
+
+[Proof](../03-research/phase-1531-noisy-clock/FINAL-MEMO.md) · A protected classical axis changes the fixed-clock erasure threshold under unital storage noise. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1530 · CLOSED
+
+[Proof](../03-research/phase-1530-local-register/FINAL-MEMO.md) · Local reversible control retains both intermediate rates for two electrons at growing circuit depth. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1529 · CLOSED
+
+[Proof](../03-research/phase-1529-intermediate-rate/FINAL-MEMO.md) · Entropy production and ordered compression match at intermediate actions for disk erasure and uniform channel simulation. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1528 · CLOSED
+
+[Proof](../03-research/phase-1528-disk-memory/FINAL-MEMO.md) · The full two-electron disk needs three eighths of a memory bit per use for vanishing joint erasure error. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1527 · CLOSED
+
+[Proof](../03-research/phase-1527-compressed-erasure/FINAL-MEMO.md) · Vanishing-error simulation at minimum action costs half the exact register rate for the specified eraser. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1526 · CLOSED
+
+[Proof](../03-research/phase-1526-memory-reuse/FINAL-MEMO.md) · Exact minimum-action erasure requires exponential memory rank capacity and finite reuse permits consistent disk recovery. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1525 · CLOSED
+
+[Proof](../03-research/phase-1525-memory-spectrum/FINAL-MEMO.md) · The ordered memory spectrum fixes sharp transfer curves and the minimum initial entropy deficit for erasure. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1524 · CLOSED
+
+[Proof](../03-research/phase-1524-transfer-budget/FINAL-MEMO.md) · Sharp transfer thresholds differ for passive scattering and occupation feedback with a free record. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1523 · CLOSED
+
+[Proof](../03-research/phase-1523-orbital-blocks/FINAL-MEMO.md) · Half-dimension threshold for complementary coherence under occupation controls, with a six-label recovery example. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1522 · CLOSED
+
+[Proof](../03-research/phase-1522-pulse-order/FINAL-MEMO.md) · Balanced pre-encoding bypasses occupation-controlled scattering and invalidates extension of the fixed-input timing floor. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1521 · CLOSED
+
+[Proof](../03-research/phase-1521-resonance-tolerance/FINAL-MEMO.md) · Private orientation and a shared parity path protect the disk advantage against bounded detuning and profile errors. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1520 · CLOSED
+
+[Proof](../03-research/phase-1520-traced-resonance/FINAL-MEMO.md) · Traced resonance bounds reduce certified flight time by more than 79-fold. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1519 · CLOSED
+
+[Proof](../03-research/phase-1519-resonant-packets/FINAL-MEMO.md) · Repulsive resonances separate finite packet risks at moderate momentum but require long coherence in this construction. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1518 · CLOSED
+
+[Proof](../03-research/phase-1518-local-accumulator/FINAL-MEMO.md) · One accumulating pointer and a parity port separate disk risks under finite-range scalar scattering at high momentum. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1517 · CLOSED
+
+[Proof](../03-research/phase-1517-quantum-pointer/FINAL-MEMO.md) · Finite phase pointers beat timing with an inverse-square uniform response cost. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1516 · CLOSED
+
+[Proof](../03-research/phase-1516-pilot-free/FINAL-MEMO.md) · Randomized phase correction removes pilot recycling and separates finite dead-time risks. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1515 · CLOSED
+
+[Proof](../03-research/phase-1515-record-resolution/FINAL-MEMO.md) · Partial phase marks beat perfect unmarked timing in robust disk risk with finite pilot bins. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1514 · CLOSED
+
+[Proof](../03-research/phase-1514-parity-envelope/FINAL-MEMO.md) · An invisible Poisson parity fixes the exact robust experiment at known total exposure. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1513 · CLOSED
+
+[Proof](../03-research/phase-1513-self-calibration/FINAL-MEMO.md) · Shared pilot calibration preserves the disk risk gap under bounded residual phase drift. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1512 · CLOSED
+
+[Proof](../03-research/phase-1512-poisson-access/FINAL-MEMO.md) · Finite Poisson marks restore identification but allow a continuous disk risk gap without silent guards. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1511 · CLOSED
+
+[Proof](../03-research/phase-1511-interval-access/FINAL-MEMO.md) · A parity field needs n separated static windows and permits sharp switched contrast. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1510 · CLOSED
+
+[Proof](../03-research/phase-1510-shared-collisions/FINAL-MEMO.md) · Common collisions separate phase risks against adjustable prefixes. Delayed entry recovers the constructive guarantee. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1509 · CLOSED
+
+[Proof](../03-research/phase-1509-first-event/FINAL-MEMO.md) · First-event simulation excludes macroscopic disk risk gains from independent storage noise with ideal terminal processing. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1508 · CLOSED
+
+[Proof](../03-research/phase-1508-switched-pinching/FINAL-MEMO.md) · Switched storage separates continuous exposure risks at fixed duration, with survival estimated simultaneously. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1507 · CLOSED
+
+[Proof](../03-research/phase-1507-pinched-spectrum/FINAL-MEMO.md) · Static encoding preserves the full experiment. Spectral labels identify survival and pinching together without extra pilots. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1506 · CLOSED
+
+[Proof](../03-research/phase-1506-reference-echo/FINAL-MEMO.md) · Smooth echoes protect bounded interacting storage conditionally. Poisson pinching has a sharp passive exchange-mean ceiling. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1505 · CLOSED
+
+[Proof](../03-research/phase-1505-coherent-budget/FINAL-MEMO.md) · Private masks protect the exchange score quadratically and certify a conditional finite advantage at 90000 versus 100000 uses. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1504 · CLOSED
+
+[Proof](../03-research/phase-1504-polar-readout/FINAL-MEMO.md) · One reusable meter electron implements deterministic preparation and two-angle spectral readout under finite slew assumptions. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1503 · CLOSED
+
+[Proof](../03-research/phase-1503-robust-allocation/FINAL-MEMO.md) · A vacuum setting is strictly necessary for optimal common-phase calibration. The scaled risk lies between 3.397408394078 and 3.397408394081. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1502 · CLOSED
+
+[Proof](../03-research/phase-1502-common-experiment/FINAL-MEMO.md) · Unrestricted common phases reduce to five charge actions with exact variational price between 3.27 and 3.63. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1501 · CLOSED
+
+[Proof](../03-research/phase-1501-continuous-drift/FINAL-MEMO.md) · Separate continuous paths have a quarter regularity threshold. Synchronized drift beats the rough independent-path bound. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1500 · CLOSED
+
+[Proof](../03-research/phase-1500-phase-memory/FINAL-MEMO.md) · Zero marginal visibility permits strictly different calibration risks under shared and independent phase flips. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1499 · CLOSED
+
+[Proof](../03-research/phase-1499-block-charge/FINAL-MEMO.md) · With protected references global charge attains 3, while bounded fixed-parity joint blocks incur a strict asymptotic penalty. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1498 · CLOSED
+
+[Proof](../03-research/phase-1498-charge-slice/FINAL-MEMO.md) · Local charge two forces asymptotic cost above 3.27 with arbitrary memory. Globally balanced Slater cost is 5.25. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1497 · CLOSED
+
+[Proof](../03-research/phase-1497-occupation-price/FINAL-MEMO.md) · Fresh controlled probes attain sharp asymptotic price 21/4 and strictly lose to protected references at 100000 uses. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1496 · CLOSED
+
+[Proof](../03-research/phase-1496-reference-channel/FINAL-MEMO.md) · Protected references yield exact binomial minimax calibration and asymptotic constant 3 versus 154.5 for fixed preparation. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1495 · CLOSED
+
+[Proof](../03-research/phase-1495-scale-limit/FINAL-MEMO.md) · Complete words are minimax sufficient for absolute scale yet cannot halve midpoint risk in 4.5 million copies under unknown bath weights. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1494 · CLOSED
+
+[Proof](../03-research/phase-1494-selective-loss/FINAL-MEMO.md) · Selective loss permits a conditional disk advantage with unequal rail hazards and drifting acceptance. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1493 · CLOSED
+
+[Proof](../03-research/phase-1493-passive-pilots/FINAL-MEMO.md) · Passive disposal replaces both meter layers at high common survival and response, including uniform Markov loss. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1492 · CLOSED
+
+[Proof](../03-research/phase-1492-private-character/FINAL-MEMO.md) · Private logical pilots from the signal stream suffice for arbitrary common readout at high mean response with trusted meters. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1491 · CLOSED
+
+[Proof](../03-research/phase-1491-joint-reference/FINAL-MEMO.md) · Signal totals confound storage and bath. Upstream pilots retain a conditional advantage without a per-slot survival floor. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1490 · CLOSED
+
+[Proof](../03-research/phase-1490-capture-tolerance/FINAL-MEMO.md) · Finite capture and paired calibration retain a conditional disk risk advantage at 100000 slots. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1489 · CLOSED
+
+[Proof](../03-research/phase-1489-sign-polytope/FINAL-MEMO.md) · Paired graphs refute the single-graph envelope and attain the sparse optimum. General activation is exact, dense magnitude open. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1488 · CLOSED
+
+[Proof](../03-research/phase-1488-sign-leakage/FINAL-MEMO.md) · Activation requires sign leakage on the mixed code and full-area gain is excluded through s=315/547. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1487 · CLOSED
+
+[Proof](../03-research/phase-1487-asymmetric-triples/FINAL-MEMO.md) · At s=.4 a winning sign orientation forces at least 1.47 times its central trace gain in losses at each other orientation. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1486 · CLOSED
+
+[Proof](../03-research/phase-1486-sign-experiment/FINAL-MEMO.md) · A sharp four-letter comparison excludes leading gain for sign-covariant readout at every bypass area through s=(√13−1)/6. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1485 · CLOSED
+
+[Proof](../03-research/phase-1485-activation-ceiling/FINAL-MEMO.md) · At symmetric s=.4 vacuum bypass cannot cut minimax risk by ten percent at 100000 shots or by 4.8 percent asymptotically. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1484 · CLOSED
+
+[Proof](../03-research/phase-1484-six-mode-reduction/FINAL-MEMO.md) · Six active modes suffice and a realizable sequential strict-gain test uses at most 36 by 25 directions. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1483 · CLOSED
+
+[Proof](../03-research/phase-1483-bypass-budget/FINAL-MEMO.md) · Vacuum bypass has exact total measurement concurrence 4τt and a corresponding disk information ceiling. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1482 · CLOSED
+
+[Proof](../03-research/phase-1482-unpaired-bound/FINAL-MEMO.md) · The symmetric no-gain interval extends beyond 0.458272 with adaptive passive readout and fresh post-gate Slater ancillas. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1481 · CLOSED
+
+[Proof](../03-research/phase-1481-complement-bound/FINAL-MEMO.md) · Nonpassive symmetric channels can fail to improve leading disk risk under all four-orbital rotations and complete counting. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1480 · CLOSED
+
+[Proof](../03-research/phase-1480-global-readout/FINAL-MEMO.md) · Global passive output mixing alone cannot improve the symmetric leading limit but global input mixing beats it at 100000 shots. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1479 · CLOSED
+
+[Proof](../03-research/phase-1479-continuous-local/FINAL-MEMO.md) · Symmetric sign noise at two thirds admits no leading disk gain with continuous local rotations and separable readout. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1478 · CLOSED
+
+[Proof](../03-research/phase-1478-rotated-correlators/FINAL-MEMO.md) · Local rotations reverse the 1477 loss and give an exact Pauli-axis threshold. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1477 · CLOSED
+
+[Proof](../03-research/phase-1477-resource-frontier/FINAL-MEMO.md) · Equal passive channel distance permits opposite disk risk rankings at 100000 shots. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1476 · CLOSED
+
+[Proof](../03-research/phase-1476-passive-boundary/FINAL-MEMO.md) · Occupation pinching simulates density gates on a vertex cover and both target clicks retain a calibrated disk advantage. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1475 · CLOSED
+
+[Proof](../03-research/phase-1475-phase-order/FINAL-MEMO.md) · Pair calibration misses complementary storage phases but summing both targets restores identifiability during exact decoding with nonzero control coherence. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1474 · CLOSED
+
+[Proof](../03-research/phase-1474-odd-reference/FINAL-MEMO.md) · Odd charges calibrate the disk analyzer under shared dephasing with a finite parity flag error. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1473 · CLOSED
+
+[Proof](../03-research/phase-1473-interleaved-reference/FINAL-MEMO.md) · Interleaving 4500 reference trials preserves disk separation under common drift with bounded transfer mismatch. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1472 · CLOSED
+
+[Proof](../03-research/phase-1472-capacitive-readout/FINAL-MEMO.md) · Bounded capacitive errors preserve disk separation while unknown ten percent damping can hide radius. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1471 · CLOSED
+
+[Proof](../03-research/phase-1471-joint-disk/FINAL-MEMO.md) · The same 100000 shots estimate bath parity and recover the disk with a strict minimax advantage over oracle passive counting. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1470 · CLOSED
+
+[Proof](../03-research/phase-1470-parity-price/FINAL-MEMO.md) · Source randomization identifies bath charge and resolved counting more than halves the asymptotic parity risk constant. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1469 · CLOSED
+
+[Proof](../03-research/phase-1469-bath-rigidity/FINAL-MEMO.md) · Universal conditional matching forces isotropy and a two-root bath law allowing anticorrelation. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1468 · CLOSED
+
+[Proof](../03-research/phase-1468-fixed-readout/FINAL-MEMO.md) · Conditional odds give a fixed score readout beating oracle passive counting across two occupation intervals. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1467 · CLOSED
+
+[Proof](../03-research/phase-1467-continuum-margin/FINAL-MEMO.md) · A resonant continuum pulse certifies positive Fisher loss but empty-port calibration alone misses the chosen precision. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1466 · CLOSED
+
+[Proof](../03-research/phase-1466-original-phase/FINAL-MEMO.md) · Two remaining settings force a strict passive Fisher deficit for the original encoder with generic occupied ports. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1465 · CLOSED
+
+[Proof](../03-research/phase-1465-cyclic-frontier/FINAL-MEMO.md) · With one extra hidden sign the exact passive deficit is positive precisely when at least three cyclic settings remain possible. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1464 · CLOSED
+
+[Proof](../03-research/phase-1464-five-phases/FINAL-MEMO.md) · Five hidden settings attain the pure Slater boundary minimum and a public mixer sets the exact reference gain. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1463 · CLOSED
+
+[Proof](../03-research/phase-1463-late-exchange/FINAL-MEMO.md) · Late exchange encoding tolerates public loading but unrestricted late leakage is not identifiable from reports. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1462 · CLOSED
+
+[Proof](../03-research/phase-1462-mask-leakage/FINAL-MEMO.md) · A conditional leakage bound protects the test but one marginally independent bit can defeat it. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1461 · CLOSED
+
+[Proof](../03-research/phase-1461-private-loading/FINAL-MEMO.md) · Private encoding bounds passive scores for arbitrary loads and randomized audits price aggregate defects. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1460 · CLOSED
+
+[Proof](../03-research/phase-1460-occupied-exchange/FINAL-MEMO.md) · Occupied lines preserve the exchange separation with temporal memory and give an exact hierarchy on identical independent rails. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1459 · CLOSED
+
+[Proof](../03-research/phase-1459-exchange-test/FINAL-MEMO.md) · A changed continuous exchange probe gives an exact factor two over passive information with one charge pulse. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1458 · CLOSED
+
+[Proof](../03-research/phase-1458-balanced-gap/FINAL-MEMO.md) · Balanced sectors strengthen the passive floor and the exact decoder fits 19 parallel interaction windows. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1457 · CLOSED
+
+[Proof](../03-research/phase-1457-charge-decoder/FINAL-MEMO.md) · An ideal charge-conserving circuit attains full phase-free information with at most 238 pair phases. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1456 · CLOSED
+
+[Proof](../03-research/phase-1456-passive-gap/FINAL-MEMO.md) · Adaptive passive counting with Slater ancillas leaves a strictly positive uniform Fisher deficit. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1455 · CLOSED
+
+[Proof](../03-research/phase-1455-phase-free/FINAL-MEMO.md) · A fresh uniform common phase preserves over 2.39 times the independent Fisher optimum at 32 stored modes. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1454 · CLOSED
+
+[Proof](../03-research/phase-1454-blind-phase/FINAL-MEMO.md) · Paid phase and polarity calibration tolerates bounded drift but uniform phase redraw defeats the ternary protocol. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1453 · CLOSED
+
+[Proof](../03-research/phase-1453-fixed-charge/FINAL-MEMO.md) · At fixed rail charge 14 delayed modes with shared sign beat even 32 independent-sign modes by over 56 percent. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1452 · CLOSED
+
+[Proof](../03-research/phase-1452-hidden-reference/FINAL-MEMO.md) · A shared hidden bath sign enables over 2.20 times the optimal signal-only Fisher information. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1451 · CLOSED
+
+[Proof](../03-research/phase-1451-complement-ceiling/FINAL-MEMO.md) · Complementary field access adds at most 1.669 ppm relative Fisher information for the matched emitter. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1450 · CLOSED
+
+[Proof](../03-research/phase-1450-bin-order/FINAL-MEMO.md) · One bin order optimizes exponential visibility and restores the conditional delayed test. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1449 · CLOSED
+
+[Proof](../03-research/phase-1449-time-bin-energy/FINAL-MEMO.md) · Separated time bins preserve both marginals with line energy overhead below 0.64 percent. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1448 · CLOSED
+
+[Proof](../03-research/phase-1448-sea-energy/FINAL-MEMO.md) · Mean excitation energy adds exactly across separated gates on one sharp sea. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1447 · CLOSED
+
+[Proof](../03-research/phase-1447-finite-emitter/FINAL-MEMO.md) · Finite passive emission sustains the conditional delayed test on an occupied line. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1446 · CLOSED
+
+[Proof](../03-research/phase-1446-calibrated-train/FINAL-MEMO.md) · One positive-band electron train supports a calibrated conditional memory test within 100000 attempts. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1445 · CLOSED
+
+[Proof](../03-research/phase-1445-invisible-memory/FINAL-MEMO.md) · An invisible electron family has sharp delayed information fraction (qk−1)/(q²−1) and a conditional finite-shot comparison. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1444 · CLOSED
+
+[Proof](../03-research/phase-1444-delayed-fisher/FINAL-MEMO.md) · Two delayed scalar tests force positive information loss through any finite quantum encoder of the abstract record. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1443 · CLOSED
+
+[Proof](../03-research/phase-1443-finite-records/FINAL-MEMO.md) · Finite orbital models reproduce score moments arbitrarily well but finite memories have a positive round-trip error floor. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1442 · CLOSED
+
+[Proof](../03-research/phase-1442-interior-obstruction/FINAL-MEMO.md) · Four interior Fisher deficits can vanish with noncommuting directions and strictly positive common recovery error. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1441 · CLOSED
+
+[Proof](../03-research/phase-1441-jordan-gap/FINAL-MEMO.md) · A central-state criterion detects strict Hilbert–Schmidt gap and transience for a reciprocal Jordan cycle. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1440 · CLOSED
+
+[Proof](../03-research/phase-1440-stationary-obstruction/FINAL-MEMO.md) · Accessible reciprocal endpoint scores can coexist with positive pair recovery error on a normal inclusion. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1439 · CLOSED
+
+[Proof](../03-research/phase-1439-recurrent-recovery/FINAL-MEMO.md) · A recurrence criterion gives exact four-test recovery even for critical infinite second moments. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1438 · CLOSED
+
+[Proof](../03-research/phase-1438-unbounded-recovery/FINAL-MEMO.md) · Pointwise density bounds disappear under a second moment on the score algebra alone. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1437 · CLOSED
+
+[Proof](../03-research/phase-1437-diffuse-recovery/FINAL-MEMO.md) · Exact recovery extends to diffuse finite type I scores and bounded invertible densities on finite tracial systems. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1436 · CLOSED
+
+[Proof](../03-research/phase-1436-recovery-stability/FINAL-MEMO.md) · Four deficits control a common recovery error with an explicit finite score conditioning cost. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1435 · CLOSED
+
+[Proof](../03-research/phase-1435-reciprocal-scores/FINAL-MEMO.md) · Four exact score tests characterize disk recovery when each reciprocal pair generates a product of finite matrix algebras. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1434 · CLOSED
+
+[Proof](../03-research/phase-1434-flag-recovery/FINAL-MEMO.md) · Full center Fisher preservation and all pair distances coexist with a strictly positive sharp recovery cost. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1433 · CLOSED
+
+[Proof](../03-research/phase-1433-graded-information/FINAL-MEMO.md) · Two-corner phase symmetry gives an exact center Fisher region and a projection formula for restriction loss. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1432 · CLOSED
+
+[Proof](../03-research/phase-1432-bridge-information/FINAL-MEMO.md) · Conditioning on boundary occupations certifies all five matched gaps including 95 percent transmission. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1431 · CLOSED
+
+[Proof](../03-research/phase-1431-direct-loading/FINAL-MEMO.md) · Direct loss propagation certifies matched clock advantage at 1, 2 and 3 percent register loss. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1430 · CLOSED
+
+[Proof](../03-research/phase-1430-clock-loader/FINAL-MEMO.md) · Bounded one-port Markov loading preserves a strict gap at very small residual loss. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1429 · CLOSED
+
+[Proof](../03-research/phase-1429-gibbs-pilots/FINAL-MEMO.md) · Same-channel pilots preserve over 3 percent certified clock advantage with unknown stationary correlation. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1428 · CLOSED
+
+[Proof](../03-research/phase-1428-priced-reference/FINAL-MEMO.md) · A 2000-slot trusted reference leaves over 10 percent certified clock advantage within 100000 attempts. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1427 · CLOSED
+
+[Proof](../03-research/phase-1427-band-clock/FINAL-MEMO.md) · Fixed finite capture preserves over 8 percent clock advantage for positive-band trains under bounded phase drift. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1426 · CLOSED
+
+[Proof](../03-research/phase-1426-separable-frontier/FINAL-MEMO.md) · Under the clock model, disk risk beats every slot-separable receiver by at least 16 percent. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1425 · CLOSED
+
+[Proof](../03-research/phase-1425-outcome-value/FINAL-MEMO.md) · The erased-setting win record has a local measurement simulation but individual signs add strictly positive directional information. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1424 · CLOSED
+
+[Proof](../03-research/phase-1424-shared-herald/FINAL-MEMO.md) · Phase-tagged wins identify both transverse coordinates and retain high model Bell power on the same record. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1423 · CLOSED
+
+[Proof](../03-research/phase-1423-finite-herald/FINAL-MEMO.md) · A distance-two interaction certifies high conditional Bell test power in 100000 slots but the herald removes the transverse signal. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1422 · CLOSED
+
+[Proof](../03-research/phase-1422-interacting-link/FINAL-MEMO.md) · The control law survives a class of entangling neighbor interactions with an ideal conditional CHSH test. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1421 · CLOSED
+
+[Proof](../03-research/phase-1421-transcript-support/FINAL-MEMO.md) · Finite transcript support forces a delay penalty independently of late prediction and strengthens the twelve-slot converse. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1420 · CLOSED
+
+[Proof](../03-research/phase-1420-delay-penalty/FINAL-MEMO.md) · Every finite decision delay costs a strictly positive excess rate but the thresholds converge to the block rate. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1419 · CLOSED
+
+[Proof](../03-research/phase-1419-causal-link/FINAL-MEMO.md) · Immediate prescheduled control requires two thirds of a bit per slot asymptotically while twelve-slot delay permits five eighths. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1418 · CLOSED
+
+[Proof](../03-research/phase-1418-early-rate/FINAL-MEMO.md) · The exact block control rate is flag entropy rate minus two thirds of binary entropy at three quarters. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1417 · CLOSED
+
+[Proof](../03-research/phase-1417-fixed-interferometer/FINAL-MEMO.md) · Every fixed passive 2n-plane loses extensive directional Fisher trace even with late flags and collective decoding. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1416 · CLOSED
+
+[Proof](../03-research/phase-1416-flag-routing/FINAL-MEMO.md) · Pooling a two-mode budget using supplied capture flags permits asymptotically lossless routing of successful triples. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1415 · CLOSED
+
+[Proof](../03-research/phase-1415-extensive-deficit/FINAL-MEMO.md) · Collective decoding after arbitrary predetermined local complex pair selections loses a uniform positive directional Fisher trace per slot. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1414 · CLOSED
+
+[Proof](../03-research/phase-1414-rotated-pair/FINAL-MEMO.md) · Two rotated modes beat the original pair floors despite a single-slot obstruction to retaining both full directional optima. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1413 · CLOSED
+
+[Proof](../03-research/phase-1413-common-attenuation/FINAL-MEMO.md) · Joint disk separation survives common calibrated loss and dephasing versus the full pair algebra. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1412 · CLOSED
+
+[Proof](../03-research/phase-1412-spectator-access/FINAL-MEMO.md) · The joint gap covers the full pair algebra and a limited range of coherent spectator access for the reference. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1411 · CLOSED
+
+[Proof](../03-research/phase-1411-joint-disk/FINAL-MEMO.md) · One clock record separates both maximum coordinate and summed minimax risks from pair-first decoding on the radius 0.10 disk. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1410 · CLOSED
+
+[Proof](../03-research/phase-1410-bias-parity/FINAL-MEMO.md) · On the radius 0.10 disk the clock beats unrestricted pair-first X minimax risk under the device assumptions. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1409 · CLOSED
+
+[Proof](../03-research/phase-1409-clock-transfer/FINAL-MEMO.md) · Endpoint propagation bounds X risk below the locally unbiased pair-first floor with bias allowed on the clock. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1408 · CLOSED
+
+[Proof](../03-research/phase-1408-finite-clock-risk/FINAL-MEMO.md) · A fixed decoder gives finite disk risk bounds but no certified minimax separation. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1407 · CLOSED
+
+[Proof](../03-research/phase-1407-blind-clock/FINAL-MEMO.md) · The fixed clock retains a local efficient Fisher rate gain for unknown correlations from −0.91 to −0.89. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1406 · CLOSED
+
+[Proof](../03-research/phase-1406-triangular-meter/FINAL-MEMO.md) · A six-bit clock retains a conditional joint rate gain with finite readout costs. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1405 · CLOSED
+
+[Proof](../03-research/phase-1405-verified-parity/FINAL-MEMO.md) · Verified split conversion tolerates arbitrary fresh workspace values, but retuned binary storage already certifies a gain without it. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1404 · CLOSED
+
+[Proof](../03-research/phase-1404-parity-workspace/FINAL-MEMO.md) · One transient parity bit preserves a conditional finite gain under continuous phase jumps during conversion. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1403 · CLOSED
+
+[Proof](../03-research/phase-1403-meter-dephasing/FINAL-MEMO.md) · Split Gray storage lowers the sufficient coherence-time threshold under independent phase damping and ideal diagonal control. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1402 · CLOSED
+
+[Proof](../03-research/phase-1402-finite-spectator-meter/FINAL-MEMO.md) · An eight-qubit causal meter retains a conditional joint gain above twelve percent with resets and specified sign errors. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1401 · CLOSED
+
+[Proof](../03-research/phase-1401-retained-spectator/FINAL-MEMO.md) · Coherent spectator access beats both pair-charge-first directional ceilings in one ideal collective record. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1400 · CLOSED
+
+[Proof](../03-research/phase-1400-coherent-blocking/FINAL-MEMO.md) · Ordered blocking flags reveal both coherence quadratures after internal mixing despite blind marginals and preserve logarithmic memory order. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1399 · CLOSED
+
+[Proof](../03-research/phase-1399-correlated-electron-width/FINAL-MEMO.md) · Correlated vacancy gating preserves logarithmic width at positive density while coherent hopping changes the two-quadrature benchmark. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1398 · CLOSED
+
+[Proof](../03-research/phase-1398-two-metric-width/FINAL-MEMO.md) · Two score metrics close the trine gap at logarithmic average estimation width for independent nonorthogonal environment projectors. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1397 · CLOSED
+
+[Proof](../03-research/phase-1397-singular-width/FINAL-MEMO.md) · Independent environment projectors force at least log log n average estimation width even for singular trine noise. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1396 · CLOSED
+
+[Proof](../03-research/phase-1396-estimation-width/FINAL-MEMO.md) · Positive definite nonidentity Schur noise requires and admits order n log n expected uses for two-score estimation with adaptive parallel width. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1395 · CLOSED
+
+[Proof](../03-research/phase-1395-schur-correction/FINAL-MEMO.md) · Schur projector dependence decides exact protection, while any nonzero overlap allows optimal Fisher order with logarithmic parallel width. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1394 · CLOSED
+
+[Proof](../03-research/phase-1394-preserved-diagonal/FINAL-MEMO.md) · Comparable diagonal references give a Schur duration bound, while a four-level code defeats damping-only universality for growing carries. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1393 · CLOSED
+
+[Proof](../03-research/phase-1393-contracting-carry/FINAL-MEMO.md) · Fixed strict conditional Fisher contraction forces macroscopic gaps even for amplitude damping with no complete branch. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1392 · CLOSED
+
+[Proof](../03-research/phase-1392-imperfect-boundaries/FINAL-MEMO.md) · Random complete branches or sufficiently accurate classical approximations force long intervals without attempted resets. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1391 · CLOSED
+
+[Proof](../03-research/phase-1391-stopped-centralizer/FINAL-MEMO.md) · Arbitrary stopping forces long segments at optimal Fisher order for bounded noncommuting centralizer scores. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1390 · CLOSED
+
+[Proof](../03-research/phase-1390-adaptive-resets/FINAL-MEMO.md) · Complete clock-triggered classical resets retain the one-eighth leading qubit coefficient by a stopped incompatibility bound. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1389 · CLOSED
+
+[Proof](../03-research/phase-1389-clock-converse/FINAL-MEMO.md) · Adaptive timing retains the one-eighth leading qubit coefficient for paired clock probes with band overflow abort. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1388 · CLOSED
+
+[Proof](../03-research/phase-1388-clock-unwrapping/FINAL-MEMO.md) · Coarse classical phase tracking halves the blind leading protected qubit coefficient as an upper bound. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1387 · CLOSED
+
+[Proof](../03-research/phase-1387-streaming-pointer/FINAL-MEMO.md) · The leading protected qubit cost is one quarter log base two of n for histories blind to the Z string. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1386 · CLOSED
+
+[Proof](../03-research/phase-1386-pointer-transfer/FINAL-MEMO.md) · Local Gaussian transfer reaches the Fisher floor at leading strength n log n with logarithmic protected storage, while immediate local readout fails. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1385 · CLOSED
+
+[Proof](../03-research/phase-1385-probe-budget/FINAL-MEMO.md) · Full Fisher loss has matching budget orders for arbitrary fixed overlapping Gaussian probes through the dyadic crossover. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1384 · CLOSED
+
+[Proof](../03-research/phase-1384-flip-witness/FINAL-MEMO.md) · Full Fisher loss retains logarithmic overhead for the dyadic receiver even with joint pointer decoding. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1383 · CLOSED
+
+[Proof](../03-research/phase-1383-correlated-readout/FINAL-MEMO.md) · The logarithmic overhead survives optimal linear decoding of the full correlated Gaussian spin record in a fresh run. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1382 · CLOSED
+
+[Proof](../03-research/phase-1382-prefix-cost/FINAL-MEMO.md) · The additive checkpoint certificate has sharp logarithmic overhead even with biased linear decoding. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1381 · CLOSED
+
+[Proof](../03-research/phase-1381-unwarned-checkpoints/FINAL-MEMO.md) · Dyadic weak checkpoints improve the asymptotic loss order over terminal-only readout under unwarned destructive cuts at the tracial spin point. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1380 · CLOSED
+
+[Proof](../03-research/phase-1380-capture-crossover/FINAL-MEMO.md) · Finite capture and announced memory cuts give a matched loss order for equal slots in the vacuum model. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1379 · CLOSED
+
+[Proof](../03-research/phase-1379-streaming-calibration/FINAL-MEMO.md) · A logarithmic sequential carry and polynomial terminal record retain the calibrated order under a sufficient channel error budget. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1378 · CLOSED
+
+[Proof](../03-research/phase-1378-uniform-self-calibration/FINAL-MEMO.md) · A two-step collective meter removes the schedule logarithm through arbitrary orbit rank changes under uniform separation. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1377 · CLOSED
+
+[Proof](../03-research/phase-1377-singular-calibration/FINAL-MEMO.md) · A transverse disk defeats fixed polynomial probes yet nonlinear collective calibration attains the efficient depth order. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1376 · CLOSED
+
+[Proof](../03-research/phase-1376-polynomial-calibration/FINAL-MEMO.md) · Fixed probes on at most five copies remove the calibration logarithm at constant orbit rank or for scalar nuisance. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1375 · CLOSED
+
+[Proof](../03-research/phase-1375-calibration-transversality/FINAL-MEMO.md) · Tangent separation and constant signal means characterize vanishing efficient loss with extensive nuisance information under zero mean commutator. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1374 · CLOSED
+
+[Proof](../03-research/phase-1374-reusable-calibration/FINAL-MEMO.md) · Weak cross calibration retains efficient depth orders at linear budget under mean and commutator conditions without exact reversal. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1373 · CLOSED
+
+[Proof](../03-research/phase-1373-paid-orbit-learning/FINAL-MEMO.md) · Paid pilots retain orbit scaling with reversal symmetry, while co-directed drift caps efficient retention at one quarter. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1372 · CLOSED
+
+[Proof](../03-research/phase-1372-bending-orbits/FINAL-MEMO.md) · Largest orbit response and mean commutator give uniform loss orders even through orbit rank changes in finite-dimensional dominated families. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1371 · CLOSED
+
+[Proof](../03-research/phase-1371-centralizer-crossover/FINAL-MEMO.md) · Dominated state rays exhibit three uniform depth laws, including a fourth-power crossover and a linear floor. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1370 · CLOSED
+
+[Proof](../03-research/phase-1370-polarization-crossover/FINAL-MEMO.md) · The polarized spin loss crosses over uniformly at coherent depth of order inverse fourth power of polarization. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1369 · CLOSED
+
+[Proof](../03-research/phase-1369-orbit-meter/FINAL-MEMO.md) · Local orbit coordinates complete the pointwise depth exponent classification for two bounded scores at a faithful known null. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1368 · CLOSED
+
+[Proof](../03-research/phase-1368-centralizer-depth/FINAL-MEMO.md) · For noncommuting bounded scores the centralizer distinguishes quadratic from linear inverse-loss depth when it contains a score direction. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1367 · CLOSED
+
+[Proof](../03-research/phase-1367-spectral-meter/FINAL-MEMO.md) · A two-copy polynomial meter achieves uniform linear inverse-loss depth over the entire stationary complex endpoint disk. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1366 · CLOSED
+
+[Proof](../03-research/phase-1366-reversed-pointer/FINAL-MEMO.md) · Reversed readout with cross correction preserves linear inverse-loss depth at zero and for shrinking endpoint coherence. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1365 · CLOSED
+
+[Proof](../03-research/phase-1365-pointer-feedback/FINAL-MEMO.md) · Internal angle feedback proves linear inverse-loss depth with unrestricted total launches in the ideal local model. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1364 · CLOSED
+
+[Proof](../03-research/phase-1364-depth-witness/FINAL-MEMO.md) · Necessary coherent depth is at least linear in inverse relative loss and quadratic depth suffices with calibration. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1363 · CLOSED
+
+[Proof](../03-research/phase-1363-collective-scores/FINAL-MEMO.md) · Fixed coherent depth loses local information, while growing depth recovers both optima asymptotically with paid pilots. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1362 · CLOSED
+
+[Proof](../03-research/phase-1362-radial-information/FINAL-MEMO.md) · Absolute score strictly improves radial information over total excitation but no single-copy record saturates both local optima. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1361 · CLOSED
+
+[Proof](../03-research/phase-1361-shared-excitation/FINAL-MEMO.md) · A shared excitation and score record certifies risk below 0.045118 at 100000 launches. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1360 · CLOSED
+
+[Proof](../03-research/phase-1360-global-reconstruction/FINAL-MEMO.md) · A calibrated sign and magnitude receiver has full-range squared risk below 0.047596 at 100000 launches. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1359 · CLOSED
+
+[Proof](../03-research/phase-1359-magnitude-conditioning/FINAL-MEMO.md) · Magnitude conditioning extends finite separation to radius 0.014 and bounds global reference-first risk from below. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1358 · CLOSED
+
+[Proof](../03-research/phase-1358-sparse-reference/FINAL-MEMO.md) · The sharp local access ratio ranges from 1.5 to 2 and a finite cutoff retains separation through radius 0.007. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1357 · CLOSED
+
+[Proof](../03-research/phase-1357-finite-access-gap/FINAL-MEMO.md) · A paid coherent receiver strictly beats reference-first minimax risk on a narrow interval at 100000 launches. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1356 · CLOSED
+
+[Proof](../03-research/phase-1356-reference-access/FINAL-MEMO.md) · Joint coherent Fisher information exceeds the collective reference-first ceiling by a sharp factor of at least 3/2 at zero. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1355 · CLOSED
+
+[Proof](../03-research/phase-1355-direct-reconstruction/FINAL-MEMO.md) · A joint pilot response estimator bounds signed covariance parameter risk below 0.123 in 100000 launches. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1354 · CLOSED
+
+[Proof](../03-research/phase-1354-balanced-routing/FINAL-MEMO.md) · Five permutation segments cancel affine path phases and retain finite-aperture coverage under bounded curvature. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1353 · CLOSED
+
+[Proof](../03-research/phase-1353-aperture-exchange/FINAL-MEMO.md) · Finite capture retains a small collective confidence gain under explicit dispersion and leakage bounds. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1352 · CLOSED
+
+[Proof](../03-research/phase-1352-exchange-network/FINAL-MEMO.md) · A three-state charge meter implements collective exchange beyond passive level-preserving counting. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1351 · CLOSED
+
+[Proof](../03-research/phase-1351-collective-exchange/FINAL-MEMO.md) · Three copies per common diagonal twirl suffice for strict 99 percent midpoint improvement at equal electron budget. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1350 · CLOSED
+
+[Proof](../03-research/phase-1350-exchange-resolution/FINAL-MEMO.md) · Independent twirling precludes 99 percent midpoint improvement, but lossy product checks reduce model-specific mean squared risk. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1349 · CLOSED
+
+[Proof](../03-research/phase-1349-exchange-audit/FINAL-MEMO.md) · Hidden exchange probes bound record corruption under joint channel memory and test phase-only faults. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1348 · CLOSED
+
+[Proof](../03-research/phase-1348-shared-history/FINAL-MEMO.md) · Disjoint surviving same-site pairs determine scale risk under independent site errors. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1347 · CLOSED
+
+[Proof](../03-research/phase-1347-clock-composition/FINAL-MEMO.md) · Two delays identify reference scale under independent increments with a fourth-power visibility cost. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1346 · CLOSED
+
+[Proof](../03-research/phase-1346-exchange-budget/FINAL-MEMO.md) · Invariant exchange replaces scale pilots at a cost set by squared synchronization visibility. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1345 · CLOSED
+
+[Proof](../03-research/phase-1345-calibration-geometry/FINAL-MEMO.md) · Leading coherence geometry decides internal magnitude calibration and sets a tolerance threshold for linked pairs. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1344 · CLOSED
+
+[Proof](../03-research/phase-1344-pilot-threshold/FINAL-MEMO.md) · Unknown amplitude can raise optimal pilot cost from logarithmic to linear for one coherent pair. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1343 · CLOSED
+
+[Proof](../03-research/phase-1343-calibrated-coherence/FINAL-MEMO.md) · Population-weighted coherences determine uniform signed covariance rates with paid pilots. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1342 · CLOSED
+
+[Proof](../03-research/phase-1342-reference-order/FINAL-MEMO.md) · The lowest odd half-gap with reference coherence determines the signed covariance minimax exponent. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1341 · CLOSED
+
+[Proof](../03-research/phase-1341-diffusion-threshold/FINAL-MEMO.md) · Independent source diffusion gives a sharp consistency threshold and suppresses the lane gap uniformly in duration. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1340 · CLOSED
+
+[Proof](../03-research/phase-1340-fixed-strength/FINAL-MEMO.md) · Fixed peak repulsion needs and admits cubic duration in separation for a persistent lane risk gap. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1339 · CLOSED
+
+[Proof](../03-research/phase-1339-repulsive-lanes/FINAL-MEMO.md) · Finite Coulomb repulsion generates a calibrated two-lane risk gap at large scaled coupling. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1338 · CLOSED
+
+[Proof](../03-research/phase-1338-correlated-reference/FINAL-MEMO.md) · Common displacement cancellation beats collective signal covariance risk even at equal electron count. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1337 · CLOSED
+
+[Proof](../03-research/phase-1337-correlation-frontier/FINAL-MEMO.md) · Calibrated joint covariance risk beats adaptive single quadratures at 100000 shots in a Gaussian model. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1336 · CLOSED
+
+[Proof](../03-research/phase-1336-universal-flight/FINAL-MEMO.md) · Uniform rms noise for arbitrary shared records has a sharp flight bound and a quadratic realization. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1335 · CLOSED
+
+[Proof](../03-research/phase-1335-joint-flight-audit/FINAL-MEMO.md) · One finite-bin joint flight audit controls routing leakage and tolerates six alarms. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1334 · CLOSED
+
+[Proof](../03-research/phase-1334-unlabelled-routing/FINAL-MEMO.md) · Separate unlabelled position and momentum checks bound routing errors for separable inputs. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1333 · CLOSED
+
+[Proof](../03-research/phase-1333-spatial-audit/FINAL-MEMO.md) · A sampled routing audit bounds false acceptance with spatially separated nonselective analyzers. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1332 · CLOSED
+
+[Proof](../03-research/phase-1332-switched-readout/FINAL-MEMO.md) · Compact switched controls support a continuous phase estimate and a product-response witness on one record. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1331 · CLOSED
+
+[Proof](../03-research/phase-1331-finite-barrier/FINAL-MEMO.md) · A bounded compact two-body barrier retains linear-order visibility for independent incident electrons. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1330 · CLOSED
+
+[Proof](../03-research/phase-1330-contact-source/FINAL-MEMO.md) · Static resonant contact scattering generates linear-order visibility from independent incident electrons. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1329 · CLOSED
+
+[Proof](../03-research/phase-1329-joint-energy/FINAL-MEMO.md) · Charging total excitation energy under exact conservation gives a sharp linear cutoff order. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1328 · CLOSED
+
+[Proof](../03-research/phase-1328-spatial-energy/FINAL-MEMO.md) · Finite spatial tests at any positive mean input energy preserve the threshold under a projection hypothesis. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1327 · CLOSED
+
+[Proof](../03-research/phase-1327-continuum-comparison/FINAL-MEMO.md) · Finite comparisons characterize a common continuum Wick preparation under number or parity symmetry. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1326 · CLOSED
+
+[Proof](../03-research/phase-1326-commutant-comparison/FINAL-MEMO.md) · One complementary passive count characterizes universal commuting comparison and its white-noise cost. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1325 · CLOSED
+
+[Proof](../03-research/phase-1325-operator-score/FINAL-MEMO.md) · A local operator comparison removes the initial exchange while retaining collective score bounds. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1324 · CLOSED
+
+[Proof](../03-research/phase-1324-route-twirl/FINAL-MEMO.md) · Private phase layers tolerate additive offsets on positive routing swaps under explicit control assumptions. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1323 · CLOSED
+
+[Proof](../03-research/phase-1323-neighbor-encoder/FINAL-MEMO.md) · A signed nearest-neighbor source encoder fits the conditional test with persistent multiplicative swap errors. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1322 · CLOSED
+
+[Proof](../03-research/phase-1322-encoder-budget/FINAL-MEMO.md) · A paid private encoder tolerates bounded local errors and a finite classical leakage alphabet conditionally. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1321 · CLOSED
+
+[Proof](../03-research/phase-1321-source-twirl/FINAL-MEMO.md) · Private passive encoding protects the collective null against correlated sources and permits a sampled coherence audit. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1320 · CLOSED
+
+[Proof](../03-research/phase-1320-collective-tails/FINAL-MEMO.md) · Independent hidden keys give a collective passive tail bound without block resets. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1319 · CLOSED
+
+[Proof](../03-research/phase-1319-phase-prediction/FINAL-MEMO.md) · A finite phase score separates passive processing even with coherent pooling of independent messages. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1318 · CLOSED
+
+[Proof](../03-research/phase-1318-uniform-passive-gap/FINAL-MEMO.md) · A uniform single-copy Fisher gap survives unbounded growth of finite passive budgets. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1317 · CLOSED
+
+[Proof](../03-research/phase-1317-ancillary-obstruction/FINAL-MEMO.md) · Finite adaptive passive circuits cannot attain the Slater ceiling even with auxiliary Slaters and recycling. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1316 · CLOSED
+
+[Proof](../03-research/phase-1316-passive-attainment/FINAL-MEMO.md) · Direct adaptive counts cannot saturate the abstract Slater ceiling for L at least three. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1315 · CLOSED
+
+[Proof](../03-research/phase-1315-coherent-information/FINAL-MEMO.md) · Perfect two-mode memory retains at most 393/560 of the local Fisher trace ceiling for ten phases. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1314 · CLOSED
+
+[Proof](../03-research/phase-1314-persistent-dephasing/FINAL-MEMO.md) · Any positive retention separates an ideal binary record while weak persistent storage still misses the risk target. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1313 · CLOSED
+
+[Proof](../03-research/phase-1313-memory-cuts/FINAL-MEMO.md) · Sparse scheduled storage preserves the gap but two modes already defeat ideal classical record simulation. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1312 · CLOSED
+
+[Proof](../03-research/phase-1312-matched-admission/FINAL-MEMO.md) · Equal admission and ancillary electron budgets preserve the conditional passive risk separation. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1311 · CLOSED
+
+[Proof](../03-research/phase-1311-serial-emitter/FINAL-MEMO.md) · Ordered emission and capture retain the conditional risk gap if emission fits the common source time. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1310 · CLOSED
+
+[Proof](../03-research/phase-1310-shared-rails/FINAL-MEMO.md) · A shaped common continuum preserves the conditional risk gap for a preloaded train. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1309 · CLOSED
+
+[Proof](../03-research/phase-1309-finite-band-clock/FINAL-MEMO.md) · Finite positive-band loading and a continuous Gaussian noise trajectory retain the conditional risk gap. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1308 · CLOSED
+
+[Proof](../03-research/phase-1308-colored-capture/FINAL-MEMO.md) · A colored-noise certificate includes causal loading and readout under one serial deadline. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1307 · CLOSED
+
+[Proof](../03-research/phase-1307-boundary-noise/FINAL-MEMO.md) · Gaussian interpolation prices correlated boundary noise for direct and echo schedules. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1306 · CLOSED
+
+[Proof](../03-research/phase-1306-randomized-swap-echo/FINAL-MEMO.md) · Randomized finite swaps refocus static offsets to first order and fit a conditional clock budget. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1305 · CLOSED
+
+[Proof](../03-research/phase-1305-parity-echo/FINAL-MEMO.md) · Independent rail dephasing breaks the illustrative risk target. A twenty-interval echo cancels static dwell offsets. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1304 · CLOSED
+
+[Proof](../03-research/phase-1304-clocked-parity/FINAL-MEMO.md) · Parallel parity and Fourier readout retains a conditional risk gap with cross-talk and a shared deadline. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1303 · CLOSED
+
+[Proof](../03-research/phase-1303-drifting-phase-risk/FINAL-MEMO.md) · Two phase layers and interleaved standards preserve a finite risk gap under bounded exogenous drift. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1302 · CLOSED
+
+[Proof](../03-research/phase-1302-adaptive-phase-risk/FINAL-MEMO.md) · Paid calibration beats an adaptive single-copy Slater risk floor with five phase settings per mode. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1301 · CLOSED
+
+[Proof](../03-research/phase-1301-calibrated-phase-risk/FINAL-MEMO.md) · Paid Slater calibration retains a finite ten-phase risk advantage over nonadaptive passive counting. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1300 · CLOSED
+
+[Proof](../03-research/phase-1300-shared-phase-information/FINAL-MEMO.md) · Resolving complementary labels attains the joint minimax Fisher law and beats the Slater ceiling. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1299 · CLOSED
+
+[Proof](../03-research/phase-1299-fourier-multiport/FINAL-MEMO.md) · One randomized passive record recovers all complementary coherences at six and eight modes with pairwise minimax Fisher information. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1298 · CLOSED
+
+[Proof](../03-research/phase-1298-assisted-coherence/FINAL-MEMO.md) · An accessible functional norm gives a sharp assisted Gaussian ceiling and same-source witness. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1297 · CLOSED
+
+[Proof](../03-research/phase-1297-upstream-audit/FINAL-MEMO.md) · Upstream standards bound false non-Gaussian attribution through interacting capture under spectator control. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1296 · CLOSED
+
+[Proof](../03-research/phase-1296-pointer-audit/FINAL-MEMO.md) · Occupation audits bound false coherence and transfer the Gaussian null through linear capture. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1295 · CLOSED
+
+[Proof](../03-research/phase-1295-charge-pointer/FINAL-MEMO.md) · A seven-path pointer isolates extreme coherence under path-preserving quantum memory. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1294 · CLOSED
+
+[Proof](../03-research/phase-1294-private-routing/FINAL-MEMO.md) · Private routing controls predictable cross-run memory under bounded monitor mismatch. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1293 · CLOSED
+
+[Proof](../03-research/phase-1293-sequence-monitor/FINAL-MEMO.md) · Full-sequence monitoring bounds arbitrary within-run phase memory under matched transfer. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1292 · CLOSED
+
+[Proof](../03-research/phase-1292-monitored-storage/FINAL-MEMO.md) · Independent monitor trials and covariant storage fit the coherence test under memoryless actuation. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1291 · CLOSED
+
+[Proof](../03-research/phase-1291-private-phase-cascade/FINAL-MEMO.md) · Private phase sequences suppress command-local aliasing with a separate joint-error floor. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1290 · CLOSED
+
+[Proof](../03-research/phase-1290-drift-coherence/FINAL-MEMO.md) · Private interleaving certifies full-register coherence under predictable analyzer drift. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1289 · CLOSED
+
+[Proof](../03-research/phase-1289-slater-calibration/FINAL-MEMO.md) · Slater probes calibrate continuous logical tomography with a sharp exponential black-box penalty. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1288 · CLOSED
+
+[Proof](../03-research/phase-1288-detuning-cost/FINAL-MEMO.md) · An exact matrix criterion prices internal energy and tuning speed for simultaneous loading. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1287 · CLOSED
+
+[Proof](../03-research/phase-1287-fixed-source-criterion/FINAL-MEMO.md) · A causal inverse criterion characterizes asymptotically perfect fixed-source loading under peak and slew caps. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1286 · CLOSED
+
+[Proof](../03-research/phase-1286-full-slew-frontier/FINAL-MEMO.md) · Full complex slew bounds positive-band capture and admits a calibrated inverse pulse. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1285 · CLOSED
+
+[Proof](../03-research/phase-1285-random-mask-transfer/FINAL-MEMO.md) · Random masks certify coherent passive readout after trusted sign averaging under explicit capture caps. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1284 · CLOSED
+
+[Proof](../03-research/phase-1284-aperture-transfer/FINAL-MEMO.md) · Matched finite capture transfers arbitrary count laws through calibrated bit errors. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1283 · CLOSED
+
+[Proof](../03-research/phase-1283-local-copy-interference/FINAL-MEMO.md) · Local copy interference gives a leakage-priced Gaussian witness and an unpostselected Bell test. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1282 · CLOSED
+
+[Proof](../03-research/phase-1282-harmonic-connectivity/FINAL-MEMO.md) · Harmonic connectivity certifies recoverable coherence and two independent preparations reveal hidden contrast. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1281 · CLOSED
+
+[Proof](../03-research/phase-1281-operational-source-rigidity/FINAL-MEMO.md) · Weak charge calibration and optimal phase risk force the matched span cost, while separated runs hide coherence. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1280 · CLOSED
+
+[Proof](../03-research/phase-1280-robust-source-span/FINAL-MEMO.md) · Vanishing infidelity requires asymptotically twice the target span for a matched family, while subleading trimming preserves sensing. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1279 · CLOSED
+
+[Proof](../03-research/phase-1279-common-finite-standard/FINAL-MEMO.md) · A common finite source of span twice the target width suffices and is sharp for a matched separated family. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1278 · CLOSED
+
+[Proof](../03-research/phase-1278-local-reference-preparation/FINAL-MEMO.md) · Matched local pulse budgets preserve elevenfold asymptotic charge MSE separation under controlled preparation errors. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1277 · CLOSED
+
+[Proof](../03-research/phase-1277-matched-reference-separation/FINAL-MEMO.md) · Fully supported references matched in span, mean, variance and phase baseline separate by more than tenfold in leading charge MSE. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1276 · CLOSED
+
+[Proof](../03-research/phase-1276-gaussian-phase-frontier/FINAL-MEMO.md) · Suffix projection solves the Gaussian frontier and strictly brackets the sine model below threshold. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1275 · CLOSED
+
+[Proof](../03-research/phase-1275-charge-dual-certificates/FINAL-MEMO.md) · An exact test-function dual and a strict analytic lower bound certify the charge-phase frontier. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1274 · CLOSED
+
+[Proof](../03-research/phase-1274-general-charge-frontier/FINAL-MEMO.md) · The full leading stopped frontier equals a fixed-deadline convex Gaussian kernel problem. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1273 · CLOSED
+
+[Proof](../03-research/phase-1273-nonlinear-charge-response/FINAL-MEMO.md) · Nonlinear charge readout improves the affine mixture frontier at every interior budget. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1272 · CLOSED
+
+[Proof](../03-research/phase-1272-stopped-phase-cost/FINAL-MEMO.md) · Exact finite stopped charge-phase variational law, strict interior gains and sharp vanishing-error endpoint. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1271 · CLOSED
+
+[Proof](../03-research/phase-1271-stopped-charge-frontier/FINAL-MEMO.md) · A scalar Gaussian observation gives the sharp stopped charge error at ideal leading phase risk. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1270 · CLOSED
+
+[Proof](../03-research/phase-1270-meter-escape/FINAL-MEMO.md) · Bounded periodic meters encounter early hard exits, and exact early charge disclosure obstructs leading efficiency even with later decoding. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1269 · CLOSED
+
+[Proof](../03-research/phase-1269-recycled-phase-meter/FINAL-MEMO.md) · A recycled finite meter attains ideal leading risk slotwise with multiplicity O(log^(3/2+δ) n) for any fixed δ>0. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1268 · CLOSED
+
+[Proof](../03-research/phase-1268-composable-block-phase/FINAL-MEMO.md) · One protocol attains ideal leading risk with multiplicity one at every polylogarithmic block boundary. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1267 · CLOSED
+
+[Proof](../03-research/phase-1267-fractional-cut-recovery/FINAL-MEMO.md) · Multiplicity one attains the sharp leading charge span at any designated interior cut. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1266 · CLOSED
+
+[Proof](../03-research/phase-1266-dynamic-gram-rigidity/FINAL-MEMO.md) · Exact collective equality forces growing multiplicity even under dynamic feedback. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1265 · CLOSED
+
+[Proof](../03-research/phase-1265-prefix-rank-obstruction/FINAL-MEMO.md) · Ideal efficiency requires unbounded prefix response rank and excludes bounded initial codes queried only by cumulative charge. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1264 · CLOSED
+
+[Proof](../03-research/phase-1264-finite-stream-controls/FINAL-MEMO.md) · Finite readouts and one outgoing rail bit retain ideal leading risk with polylogarithmic neutral multiplicity. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1263 · CLOSED
+
+[Proof](../03-research/phase-1263-centered-phase-routing/FINAL-MEMO.md) · Polylogarithmic neutral multiplicity suffices with sharp shifts and continuous pointers at input-scale width. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1262 · CLOSED
+
+[Proof](../03-research/phase-1262-neutral-block-routing/FINAL-MEMO.md) · Polynomial neutral workspace attains ideal leading risk at asymptotically minimal input charge span. Minimal multiplicity, priority and all gates OPEN.
+
+## Phase 1261 · CLOSED
+
+[Proof](../03-research/phase-1261-prefix-translation/FINAL-MEMO.md) · Ideal phase risk forces conditional translation of every irreversible prefix statistic. Joint realization, priority and all gates OPEN.
+
+## Phase 1260 · CLOSED
+
+[Proof](../03-research/phase-1260-flat-reset-converse/FINAL-MEMO.md) · Adaptive monotone resets require diverging normalized width even with arbitrary plateaus. Wider controls, priority and all gates OPEN.
+
+## Phase 1259 · CLOSED
+
+[Proof](../03-research/phase-1259-adaptive-reset-leakage/FINAL-MEMO.md) · Discharge-history feedback with positive diffusive-scale slopes still requires diverging normalized width. Flat responses, priority and all gates OPEN.
+
+## Phase 1258 · CLOSED
+
+[Proof](../03-research/phase-1258-reset-width-converse/FINAL-MEMO.md) · Monotone irreversible pointer resets require diverging normalized width for exact leading precision. Unrestricted control, priority and all gates OPEN.
+
+## Phase 1257 · CLOSED
+
+[Proof](../03-research/phase-1257-single-ladder-efficiency/FINAL-MEMO.md) · One nondegenerate ladder achieves the ideal coefficient at arbitrarily slowly diverging normalized dimension. Fixed ratio, priority and all gates OPEN.
+
+## Phase 1256 · CLOSED
+
+[Proof](../03-research/phase-1256-cumulative-charge-stream/FINAL-MEMO.md) · Absolute charge filters preserve the collective coefficient with sublinear persistent quantum dimension. Optimal dimension, priority and all gates OPEN.
+
+## Phase 1255 · CLOSED
+
+[Proof](../03-research/phase-1255-timing-width-dichotomy/FINAL-MEMO.md) · Early access achieves the ideal coefficient with square-root width. Late access requires diverging normalized width. Neutral cost, priority and all gates OPEN.
+
+## Phase 1254 · CLOSED
+
+[Proof](../03-research/phase-1254-stationary-stream/FINAL-MEMO.md) · Stationary streaming achieves inverse-launch risk with square-root width and arbitrarily small excess coefficient. Exact saturation, priority and all gates OPEN.
+
+## Phase 1253 · CLOSED
+
+[Proof](../03-research/phase-1253-suffix-information/FINAL-MEMO.md) · Width one fails through launch 98952 even with unlimited neutral storage. A qubit passes at 99947 with a collective suffix. Uniform construction, priority and all gates OPEN.
+
+## Phase 1252 · CLOSED
+
+[Proof](../03-research/phase-1252-single-qubit-cut/FINAL-MEMO.md) · One charged qubit and 1392 classical outcomes suffice at launch 99948. Quantum dimension two is minimal. Repeated cuts, priority and all gates OPEN.
+
+## Phase 1251 · CLOSED
+
+[Proof](../03-research/phase-1251-charge-window-risk/FINAL-MEMO.md) · Exact bounded-span optimization. Two consecutive weights suffice and one fails at launch 99948. Internal dimension, priority and all gates OPEN.
+
+## Phase 1250 · CLOSED
+
+[Proof](../03-research/phase-1250-last-probe-span/FINAL-MEMO.md) · One unresolved erasure forces full charge span for exact optimality. Neutral stopping first passes at 99949 launches. Approximate span, priority and all gates OPEN.
+
+## Phase 1249 · CLOSED
+
+[Proof](../03-research/phase-1249-terminal-observable/FINAL-MEMO.md) · Terminal weighted shifts survive diagonal noise with a programmable decoder and one classical bit. Earlier updates, priority and all gates OPEN.
+
+## Phase 1248 · CLOSED
+
+[Proof](../03-research/phase-1248-charge-capped-recovery/FINAL-MEMO.md) · Fixed charged ladders suffice with 199 neutral levels. The specified full-sector moments require at least 100. Control errors, priority and all gates OPEN.
+
+## Phase 1247 · CLOSED
+
+[Proof](../03-research/phase-1247-differential-storage/FINAL-MEMO.md) · Passive timing has a correlation threshold. Controlled encoding achieves the common noise slope. Resource costs, priority and all gates OPEN.
+
+## Phase 1246 · CLOSED
+
+[Proof](../03-research/phase-1246-reference-timing/FINAL-MEMO.md) · Midpoint entry quarters the asymptotic optimal slope and separates finite risks under common diffusion. Differential noise, priority and all gates OPEN.
+
+## Phase 1245 · CLOSED
+
+[Proof](../03-research/phase-1245-storage-diffusion-law/FINAL-MEMO.md) · Optimal storage risk has linear initial sensitivity under common diffusion with a late reference. Early access, priority and all gates OPEN.
+
+## Phase 1244 · CLOSED
+
+[Proof](../03-research/phase-1244-recycled-stream/FINAL-MEMO.md) · Retaining both spin branches reduces memory sensitivity to linear order in launch count. Optimality, priority and all gates OPEN.
+
+## Phase 1243 · CLOSED
+
+[Proof](../03-research/phase-1243-diffusing-stream/FINAL-MEMO.md) · Monitored compression has quadratic memory sensitivity and linear reference sensitivity in the unrestricted window. Recycling, priority and all gates OPEN.
+
+## Phase 1242 · CLOSED
+
+[Proof](../03-research/phase-1242-streaming-reference/FINAL-MEMO.md) · One pass reaches the benchmark with 1921 memory levels and one 1391-level reference. Memory lifetime, priority and all gates OPEN.
+
+## Phase 1241 · CLOSED
+
+[Proof](../03-research/phase-1241-shared-reference-risk/FINAL-MEMO.md) · Restricted harmonic norm gives exact minimax risk. The shared ladder needs 1391 levels at the specified threshold. Sequential access, priority and all gates OPEN.
+
+## Phase 1240 · CLOSED
+
+[Proof](../03-research/phase-1240-direct-phase-control/FINAL-MEMO.md) · Direct interference beats cyclic counting in worst circular risk at 80% retention. Reference cost, priority and all gates OPEN.
+
+## Phase 1239 · CLOSED
+
+[Proof](../03-research/phase-1239-loss-fisher-crossover/FINAL-MEMO.md) · Independent loss crossover. Finite risk, priority and all gates OPEN.
+
+## Phase 1238 · CLOSED
+
+[Proof](../03-research/phase-1238-matched-fisher-gap/FINAL-MEMO.md) · Strict matched continuous Fisher gap. Experimental scale, priority and all gates OPEN.
+
+## Phase 1237 · CLOSED
+
+[Proof](../03-research/phase-1237-pentagon-fisher-ceiling/FINAL-MEMO.md) · Fisher equality with unmatched Gaussian control. Matched density, priority and all gates OPEN.
+
+## Phase 1236 · CLOSED
+
+[Proof](../03-research/phase-1236-charge-priced-pilots/FINAL-MEMO.md) · Pilot charge capped. Joint device feasibility, priority and all gates OPEN.
+
+## Phase 1235 · CLOSED
+
+[Proof](../03-research/phase-1235-aggregate-action-transfer/FINAL-MEMO.md) · Resource bounds require pilot coverage. Next compare charge-priced calibration to phase gain. Priority and all gates OPEN.
+
+## Phase 1234 · CLOSED
+
+[Proof](../03-research/phase-1234-bandlimited-rare-events/FINAL-MEMO.md) · Hard bandwidth and resolution. Aggregate resources, priority and all gates OPEN.
+
+## Phase 1233 · CLOSED
+
+[Proof](../03-research/phase-1233-causal-pilot-frontier/FINAL-MEMO.md) · Local propagation. Bandwidth, priority and all gates OPEN.
+
+## Phase 1232 · CLOSED
+
+[Proof](../03-research/phase-1232-majorana-pilot-bound/FINAL-MEMO.md) · Pairing and nonlinear obstruction. Locality, priority and all gates OPEN.
+
+## Phase 1231 · CLOSED
+
+[Proof](../03-research/phase-1231-open-router-calibration/FINAL-MEMO.md) · Open scattering. Device assumptions, priority and all gates OPEN.
+
+## Phase 1230 · CLOSED
+
+[Proof](../03-research/phase-1230-coherent-router-drift/FINAL-MEMO.md) · Paid drift tolerance. Hardware, global comparison, priority and all gates OPEN.
+
+## Phase 1229 · CLOSED
+
+[Proof](../03-research/phase-1229-paid-private-router/FINAL-MEMO.md) · Paid routing. Hardware stability, priority and all gates OPEN.
+
+## Phase 1228 · CLOSED
+
+[Proof](../03-research/phase-1228-untrusted-memory-readout/FINAL-MEMO.md) · Memory robustness. Control cost, network comparison, priority and all gates OPEN.
+
+## Phase 1227 · CLOSED
+
+[Proof](../03-research/phase-1227-quantum-axis-leakage/FINAL-MEMO.md) · Three-effect law. Shared memory, priority and all gates OPEN.
+
+## Phase 1226 · CLOSED
+
+[Proof](../03-research/phase-1226-axis-privacy-frontier/FINAL-MEMO.md) · Leakage frontier. Quantum side information, priority and all gates OPEN.
+
+## Phase 1225 · CLOSED
+
+[Proof](../03-research/phase-1225-optimal-pentagon-witness/FINAL-MEMO.md) · Optimal directional margin and affine certificate. Hardware, priority and all gates OPEN.
+
+## Phase 1224 · CLOSED
+
+[Proof](../03-research/phase-1224-sharp-distance-frontier/FINAL-MEMO.md) · Sharp single-score certificate. Control errors, competing networks, priority and all gates OPEN.
+
+## Phase 1223 · CLOSED
+
+[Proof](../03-research/phase-1223-late-probe-encoding/FINAL-MEMO.md) · Correlated probes. Privacy, network optimization, priority and all gates OPEN.
+
+## Phase 1222 · CLOSED
+
+[Proof](../03-research/phase-1222-occupied-port-twirl/FINAL-MEMO.md) · Occupied inputs. Probe independence, global comparison, priority and all gates OPEN.
+
+## Phase 1221 · CLOSED
+
+[Proof](../03-research/phase-1221-fluctuating-pentagon/FINAL-MEMO.md) · Unconditional witness. Extra ports, priority and all gates OPEN.
+
+## Phase 1220 · CLOSED
+
+[Proof](../03-research/phase-1220-pentagon-loss-audit/FINAL-MEMO.md) · Unknown deletion. Source mismatch, global comparison, priority and all gates OPEN.
+
+## Phase 1219 · CLOSED
+
+[Proof](../03-research/phase-1219-pentagon-phase-transfer/FINAL-MEMO.md) · Same-frame separation. Global comparison, calibration, priority and all gates OPEN.
+
+## Phase 1218 · CLOSED
+
+[Proof](../03-research/phase-1218-uniform-pair-frame/FINAL-MEMO.md) · Uniform receiver test. Global comparison, priority and all gates OPEN.
+
+## Phase 1217 · CLOSED
+
+[Proof](../03-research/phase-1217-singular-port-certificate/FINAL-MEMO.md) · Singular port test. Global comparison, priority and all gates OPEN.
+
+## Phase 1216 · CLOSED
+
+[Proof](../03-research/phase-1216-balanced-row-obstruction/FINAL-MEMO.md) · Balanced overlap coverage. General frames, priority and all gates OPEN.
+
+## Phase 1215 · CLOSED
+
+[Proof](../03-research/phase-1215-weighted-shared-orbital/FINAL-MEMO.md) · Weighted bound. General overlaps, priority and all gates OPEN.
+
+## Phase 1214 · CLOSED
+
+[Proof](../03-research/phase-1214-shared-minor-bound/FINAL-MEMO.md) · Relaxed saturators excluded. Unsaturated networks, priority and all gates OPEN.
+
+## Phase 1213 · CLOSED
+
+[Proof](../03-research/phase-1213-sector-rank-budget/FINAL-MEMO.md) · Seven-port bound. Balanced eight-port case, priority and all gates OPEN.
+
+## Phase 1212 · CLOSED
+
+[Proof](../03-research/phase-1212-matched-slater-reduction/FINAL-MEMO.md) · Unmatched threshold refuted. Matched spectral ceiling, priority and all gates OPEN.
+
+## Phase 1211 · CLOSED
+
+[Proof](../03-research/phase-1211-minor-saturation-obstruction/FINAL-MEMO.md) · Uniform strict gap. Magnitude, priority and all gates OPEN.
+
+## Phase 1210 · CLOSED
+
+[Proof](../03-research/phase-1210-vacuum-frame-reduction/FINAL-MEMO.md) · Vacuum reduction. Minor saturation, priority and all gates OPEN.
+
+## Phase 1209 · CLOSED
+
+[Proof](../03-research/phase-1209-blind-network-gap/FINAL-MEMO.md) · Six-port separation. Extra ports, priority and all gates OPEN.
+
+## Phase 1208 · CLOSED
+
+[Proof](../03-research/phase-1208-optimal-exchange-decoder/FINAL-MEMO.md) · Matched exchange ratios. General blind networks, priority and all gates OPEN.
+
+## Phase 1207 · CLOSED
+
+[Proof](../03-research/phase-1207-exchange-phase-transfer/FINAL-MEMO.md) · Fixed score and finite window. Decoder optimization, priority and all gates OPEN.
+
+## Phase 1206 · CLOSED
+
+[Proof](../03-research/phase-1206-correlated-blind-threshold/FINAL-MEMO.md) · Correlated blind threshold. Coherent advantage, priority and all gates OPEN.
+
+## Phase 1205 · CLOSED
+
+[Proof](../03-research/phase-1205-blind-triple-tomography/FINAL-MEMO.md) · Sharp blind counts. Conditioning, priority and all gates OPEN.
+
+## Phase 1204 · CLOSED
+
+[Proof](../03-research/phase-1204-yield-information-frontier/FINAL-MEMO.md) · Fixed yield and RMS frontier. Coincidences, priority and all gates OPEN.
+
+## Phase 1203 · CLOSED
+
+[Proof](../03-research/phase-1203-aperture-reference/FINAL-MEMO.md) · Aperture order and yield. Finite slew frontier, priority and all gates OPEN.
+
+## Phase 1202 · CLOSED
+
+[Proof](../03-research/phase-1202-commutant-preparation/FINAL-MEMO.md) · Nested preparation law. Physical embedding, priority and all gates OPEN.
+
+## Phase 1201 · CLOSED
+
+[Proof](../03-research/phase-1201-adaptive-information-ceiling/FINAL-MEMO.md) · Example stopping benefit bounded. Unrestricted value, priority and all gates OPEN.
+
+## Phase 1200 · CLOSED
+
+[Proof](../03-research/phase-1200-adaptive-calibration-separation/FINAL-MEMO.md) · Strict ideal adaptive advantage. Magnitude, unrestricted value, priority and all gates OPEN.
+
+## Phase 1199 · CLOSED
+
+[Proof](../03-research/phase-1199-nonlinear-reference-correction/FINAL-MEMO.md) · Fixed-information optimum. Adaptive stopping, priority and all gates OPEN.
+
+## Phase 1198 · CLOSED
+
+[Proof](../03-research/phase-1198-critical-pilot-threshold/FINAL-MEMO.md) · Exact onset and subcritical cost. Supercritical optimum, priority and all gates OPEN.
+
+## Phase 1197 · CLOSED
+
+[Proof](../03-research/phase-1197-contrast-hull-law/FINAL-MEMO.md) · Compact gain classification and calibration scale. Critical window, priority and all gates OPEN.
+
+## Phase 1196 · CLOSED
+
+[Proof](../03-research/phase-1196-causal-arc-optimum/FINAL-MEMO.md) · Exact ideal fixed-arc cost under flagged loss. Finite hardware, priority and all gates OPEN.
+
+## Phase 1195 · CLOSED
+
+[Proof](../03-research/phase-1195-paired-reference-normalization/FINAL-MEMO.md) · Ideal reset law and fixed-arc lower bound. Hardware, priority and all gates OPEN.
+
+## Phase 1194 · CLOSED
+
+[Proof](../03-research/phase-1194-adaptive-reference-law/FINAL-MEMO.md) · Finite three-bit result with pilot cap and sharp ideal adaptive law. Hardware, priority and all gates OPEN.
+
+## Phase 1193 · CLOSED
+
+[Proof](../03-research/phase-1193-early-prefix-reversal/FINAL-MEMO.md) · Two-bit robustness, four-bit oracle reversal. Equal calibration, priority and all gates OPEN.
+
+## Phase 1192 · CLOSED
+
+[Proof](../03-research/phase-1192-late-basis-bandwidth/FINAL-MEMO.md) · Timely alphabet theorem and conditional noisy link. Priority and all gates OPEN.
+
+## Phase 1191 · CLOSED
+
+[Proof](../03-research/phase-1191-full-source-memory-gap/FINAL-MEMO.md) · Full-source comparison under delayed disclosure. Hardware, priority and all gates OPEN.
+
+## Phase 1190 · CLOSED
+
+[Proof](../03-research/phase-1190-capture-channel-twirl/FINAL-MEMO.md) · Matched distorted register, conditional risk. Full collection, priority and all gates OPEN.
+
+## Phase 1189 · CLOSED
+
+[Proof](../03-research/phase-1189-randomized-bank-controls/FINAL-MEMO.md) · Conditional post-capture tolerance. Correlated bias, priority and all gates OPEN.
+
+## Phase 1188 · CLOSED
+
+[Proof](../03-research/phase-1188-six-mode-control-budget/FINAL-MEMO.md) · Conditional timing and thermal budget. Hardware, priority and all gates OPEN.
+
+## Phase 1187 · CLOSED
+
+[Proof](../03-research/phase-1187-interleaved-phase-reference/FINAL-MEMO.md) · Phase pilots charged under exogenous drift. Controls, priority and all gates OPEN.
+
+## Phase 1186 · CLOSED
+
+[Proof](../03-research/phase-1186-advance-information-law/FINAL-MEMO.md) · Sharp hint envelope, posterior counterexample and continuous risk. Trusted phase and timing. Priority and all gates OPEN.
+
+## Phase 1185 · CLOSED
+
+[Proof](../03-research/phase-1185-late-weyl-record/FINAL-MEMO.md) · Changed timing experiment. Exact dyadic memory law. Early disclosure removes the gap. Priority and all gates OPEN.
+
+## Phase 1184 · CLOSED
+
+[Proof](../03-research/phase-1184-block-collision-deficit/FINAL-MEMO.md) · Distributed supplies covered. Dense mixing, priority and all gates OPEN.
+
+## Phase 1183 · CLOSED
+
+[Proof](../03-research/phase-1183-hole-exposure-bound/FINAL-MEMO.md) · No filled cap at bounded vacuum mixing. All gates and priority OPEN.
+
+## Phase 1182 · CLOSED
+
+[Proof](../03-research/phase-1182-balanced-aperture-risk/FINAL-MEMO.md) · Balanced lossy aperture separates local and bounded global comparators from feedback. Priority and all gates OPEN.
+
+## Phase 1181 · CLOSED
+
+[Proof](../03-research/phase-1181-fixed-array-risk/FINAL-MEMO.md) · Lossless finite disk risk separation. All gates and priority OPEN.
+
+## Phase 1180 · CLOSED
+
+[Proof](../03-research/phase-1180-radial-dual-barrier/FINAL-MEMO.md) · Radial barrier through 210 and positive scaled cost above 259.21. Priority pending. All gates OPEN.
+
+## Phase 1179 · CLOSED
+
+[Proof](../03-research/phase-1179-critical-annulus/FINAL-MEMO.md) · Positive scaled cost above 342. Sharp transition and priority pending. All gates OPEN.
+
+## Phase 1178 · CLOSED
+
+[Proof](../03-research/phase-1178-recycled-orientation/FINAL-MEMO.md) · Recycled orientation. Necessity and priority pending. All gates OPEN.
+
+## Phase 1177 · CLOSED
+
+[Proof](../03-research/phase-1177-simultaneous-wide-limit/FINAL-MEMO.md) · Wide joint limit. Critical window and priority pending. All gates OPEN.
+
+## Phase 1176 · CLOSED
+
+[Proof](../03-research/phase-1176-joint-oracle-risk/FINAL-MEMO.md) · Matched oracle bounds. Crossover and priority pending. All gates OPEN.
+
+## Phase 1175 · CLOSED
+
+[Proof](../03-research/phase-1175-finite-shot-curvature/FINAL-MEMO.md) · Finite risk enclosure. Finite oracle comparison and priority pending. All gates OPEN.
+
+## Phase 1174 · CLOSED
+
+[Proof](../03-research/phase-1174-sharp-visibility-coefficient/FINAL-MEMO.md) · Sharp coefficient 1/6. Joint limits, hardware and priority pending. All gates OPEN.
+
+## Phase 1173 · CLOSED
+
+[Proof](../03-research/phase-1173-unit-visibility-rate/FINAL-MEMO.md) · Linear calibration cost. Sharp coefficient and priority pending. All gates OPEN.
+
+## Phase 1172 · CLOSED
+
+[Proof](../03-research/phase-1172-balanced-pilot-certificate/FINAL-MEMO.md) · Uniform calibration certificate. Sharp excess rate and priority pending. All gates OPEN.
+
+## Phase 1171 · CLOSED
+
+[Proof](../03-research/phase-1171-disk-design-constant/FINAL-MEMO.md) · Exact variational constant. Evaluation and priority pending. All gates OPEN.
+
+## Phase 1170 · CLOSED
+
+[Proof](../03-research/phase-1170-mixed-row-nuisance-gap/FINAL-MEMO.md) · General one-way threshold. Gap size and priority pending. All gates OPEN.
+
+## Phase 1169 · CLOSED
+
+[Proof](../03-research/phase-1169-radial-nuisance-law/FINAL-MEMO.md) · Full disk under separate axes. Mixed instruments and priority pending. All gates OPEN.
+
+## Phase 1168 · CLOSED
+
+[Proof](../03-research/phase-1168-internal-visibility-pilot/FINAL-MEMO.md) · Internal visibility calibration. Off-center risk and priority pending. All gates OPEN.
+
+## Phase 1167 · CLOSED
+
+[Proof](../03-research/phase-1167-full-dephasing-law/FINAL-MEMO.md) · Full visibility optimum. Calibration, hardware and priority pending. All gates OPEN.
+
+## Phase 1166 · CLOSED
+
+[Proof](../03-research/phase-1166-dephased-optimal-allocation/FINAL-MEMO.md) · High visibility optimum. Lower visibility and priority pending. All gates OPEN.
+
+## Phase 1165 · CLOSED
+
+[Proof](../03-research/phase-1165-slater-variance-latency/FINAL-MEMO.md) · Supply scaling and conditional delay windows. Timing data and priority pending. All gates OPEN.
+
+## Phase 1164 · CLOSED
+
+[Proof](../03-research/phase-1164-fixed-array-fisher-gap/FINAL-MEMO.md) · Strict fixed-array deficit. Uniformity, timing and priority pending. All gates OPEN.
+
+## Phase 1163 · CLOSED
+
+[Proof](../03-research/phase-1163-message-basis-law/FINAL-MEMO.md) · Local alphabet and mutually unbiased bases. Global mixing and priority pending. All gates OPEN.
+
+## Phase 1162 · CLOSED
+
+[Proof](../03-research/phase-1162-one-way-disk-optimum/FINAL-MEMO.md) · One-way saturation. Fixed networks, control and priority pending. All gates OPEN.
+
+## Phase 1161 · CLOSED
+
+[Proof](../03-research/phase-1161-crossed-passive-disk/FINAL-MEMO.md) · Fixed global readout suffices. Calibration and priority pending. All gates OPEN.
+
+## Phase 1160 · CLOSED
+
+[Proof](../03-research/phase-1160-traceless-disk-source/FINAL-MEMO.md) · Strong source and restricted comparator. Hardware and priority pending. All gates OPEN.
+
+## Phase 1159 · CLOSED
+
+[Proof](../03-research/phase-1159-disk-shot-ceiling/FINAL-MEMO.md) · Weak disk risk obstruction. Source redesign and priority pending. All gates OPEN.
+
+## Phase 1158 · CLOSED
+
+[Proof](../03-research/phase-1158-blind-count-correction/FINAL-MEMO.md) · Correlated blank calibration. Finite-shot performance and priority pending. All gates OPEN.
+
+## Phase 1157 · CLOSED
+
+[Proof](../03-research/phase-1157-fixed-aperture-calibration/FINAL-MEMO.md) · Fixed aperture with scalar noise. Blind shaping and priority pending. All gates OPEN.
+
+## Phase 1156 · CLOSED
+
+[Proof](../03-research/phase-1156-passive-branch-calibration/FINAL-MEMO.md) · Passive terminal calibration. Fixed aperture, hardware and priority pending. All gates OPEN.
+
+## Phase 1155 · CLOSED
+
+[Proof](../03-research/phase-1155-internal-reference-cost/FINAL-MEMO.md) · Internal pilots require a phase convention. Passive realization and priority pending. All gates OPEN.
+
+## Phase 1154 · CLOSED
+
+[Proof](../03-research/phase-1154-relative-disk-reference/FINAL-MEMO.md) · Relative reconstruction and absolute pilot floor. Hardware and priority pending. All gates OPEN.
+
+## Phase 1153 · CLOSED
+
+[Proof](../03-research/phase-1153-calibrated-disk-aperture/FINAL-MEMO.md) · Trusted calibration matches disk rate. Hardware and priority pending. All gates OPEN.
+
+## Phase 1152 · CLOSED
+
+[Proof](../03-research/phase-1152-continuous-coherence-budget/FINAL-MEMO.md) · Continuous coherence shot budget. Calibrated attainment and priority pending. All gates OPEN.
+
+## Phase 1151 · CLOSED
+
+[Proof](../03-research/phase-1151-diffuse-pair-price/FINAL-MEMO.md) · Diffuse pair noise beyond the quadratic boundary. Concentrated noise and priority pending. All gates OPEN.
+
+## Phase 1150 · CLOSED
+
+[Proof](../03-research/phase-1150-dyadic-incident-regret/FINAL-MEMO.md) · Quadratic noise budget. Second-order boundary and priority pending. All gates OPEN.
+
+## Phase 1149 · CLOSED
+
+[Proof](../03-research/phase-1149-quiet-column-absorption/FINAL-MEMO.md) · Dimension factor removed. Larger noise and priority pending. All gates OPEN.
+
+## Phase 1148 · CLOSED
+
+[Proof](../03-research/phase-1148-incident-score-cancellation/FINAL-MEMO.md) · Arbitrary mixing under corrected total noise budget. Concentrated exchange and priority pending. All gates OPEN.
+
+## Phase 1147 · CLOSED
+
+[Proof](../03-research/phase-1147-register-exchange-universality/FINAL-MEMO.md) · Leading law insensitive to register-tail exchange at fixed tail covariance. Head exchange and priority pending. All gates OPEN.
+
+## Phase 1146 · CLOSED
+
+[Proof](../03-research/phase-1146-fourth-direction-frontier/FINAL-MEMO.md) · Sharp block-noise frontier and general directional bound. Coupled penalty and priority pending. All gates OPEN.
+
+## Phase 1145 · CLOSED
+
+[Proof](../03-research/phase-1145-uniform-split-obstruction/FINAL-MEMO.md) · Uniform separated transfer excluded on extensively split ladders. Near-optimal transfer and priority pending. All gates OPEN.
+
+## Phase 1144 · CLOSED
+
+[Proof](../03-research/phase-1144-quantile-contact-transport/FINAL-MEMO.md) · Quantile condition and relative splitting. Extensive strong exchange and priority pending. All gates OPEN.
+
+## Phase 1143 · CLOSED
+
+[Proof](../03-research/phase-1143-unstable-cyclic-split/FINAL-MEMO.md) · Flat shared spectra under absolute coupling control. Relative mixing and priority pending. All gates OPEN.
+
+## Phase 1142 · CLOSED
+
+[Proof](../03-research/phase-1142-extensive-conditional-exchange/FINAL-MEMO.md) · Extensive shared inputs under spectral control. Flat conditional ladders and priority pending. All gates OPEN.
+
+## Phase 1141 · CLOSED
+
+[Proof](../03-research/phase-1141-occupation-pattern-dual/FINAL-MEMO.md) · Extensive noise on the reducing register with sublinear shared inputs. Extensive shared inputs and priority pending. All gates OPEN.
+
+## Phase 1140 · CLOSED
+
+[Proof](../03-research/phase-1140-mixed-bank-separation/FINAL-MEMO.md) · Full exchange under cyclic separation. Shared spectral channels and priority pending. All gates OPEN.
+
+## Phase 1139 · CLOSED
+
+[Proof](../03-research/phase-1139-flagged-dual-stability/FINAL-MEMO.md) · Sublinear exceptional register covered. Extensive exchange and priority pending. All gates OPEN.
+
+## Phase 1138 · CLOSED
+
+[Proof](../03-research/phase-1138-tetrahedral-dual-rigidity/FINAL-MEMO.md) · Arbitrary first-port mixing with reducing register. Exchange and priority pending. All gates OPEN.
+
+## Phase 1137 · CLOSED
+
+[Proof](../03-research/phase-1137-dual-radius-localization/FINAL-MEMO.md) · Independent rail necessity without radial saturation. Coupled rails and priority pending. All gates OPEN.
+
+## Phase 1136 · CLOSED
+
+[Proof](../03-research/phase-1136-radial-spectral-cone/FINAL-MEMO.md) · Spectral criterion and strict counterexample. Nonsaturating optimum and priority pending. All gates OPEN.
+
+## Phase 1135 · CLOSED
+
+[Proof](../03-research/phase-1135-radial-record-factorization/FINAL-MEMO.md) · Exact radial record for replicated rails. Unequal spectra and priority pending. All gates OPEN.
+
+## Phase 1134 · CLOSED
+
+[Proof](../03-research/phase-1134-centered-prefix-columns/FINAL-MEMO.md) · Dense spectra under a larger inverse budget. Flat overlaps and priority pending. All gates OPEN.
+
+## Phase 1133 · CLOSED
+
+[Proof](../03-research/phase-1133-centered-odds-filter/FINAL-MEMO.md) · Comparable occupations covered without invariant blocks. Dense spectra and priority pending. All gates OPEN.
+
+## Phase 1132 · CLOSED
+
+[Proof](../03-research/phase-1132-sparse-tilt-obstruction/FINAL-MEMO.md) · Aggregate obstruction and resolved-count fixed angle. Comparable noise and priority pending. All gates OPEN.
+
+## Phase 1131 · CLOSED
+
+[Proof](../03-research/phase-1131-tilted-record-penalty/FINAL-MEMO.md) · Directional tilt budget. Large angles and priority pending. All gates OPEN.
+
+## Phase 1130 · CLOSED
+
+[Proof](../03-research/phase-1130-affine-posterior-sector/FINAL-MEMO.md) · Shared affine record for split clusters. Tilted coherences and priority pending. All gates OPEN.
+
+## Phase 1129 · CLOSED
+
+[Proof](../03-research/phase-1129-weighted-factor-prefixes/FINAL-MEMO.md) · Weighted overlap alternative for dense spectra. Large inverse overlaps and priority pending. All gates OPEN.
+
+## Phase 1128 · CLOSED
+
+[Proof](../03-research/phase-1128-two-factor-trimming/FINAL-MEMO.md) · All orientations under an odds scale budget. Dense ladders and priority pending. All gates OPEN.
+
+## Phase 1127 · CLOSED
+
+[Proof](../03-research/phase-1127-exact-sector-filter/FINAL-MEMO.md) · Strong exchange covered for typical designs under a spectral scale budget. Adversarial alignment and priority pending. All gates OPEN.
+
+## Phase 1126 · CLOSED
+
+[Proof](../03-research/phase-1126-averaged-register-odds/FINAL-MEMO.md) · Reduced peak restriction. Strong exchange, non-scalar blocks and priority pending. All gates OPEN.
+
+## Phase 1125 · CLOSED
+
+[Proof](../03-research/phase-1125-relative-exterior-remainder/FINAL-MEMO.md) · Minimum occupation restriction removed. Peak dilution, non-scalar blocks and priority pending. All gates OPEN.
+
+## Phase 1124 · CLOSED
+
+[Proof](../03-research/phase-1124-inverse-exchange-lift/FINAL-MEMO.md) · Uniform orientation under stated noise hypotheses. Exact columns and priority pending. All gates OPEN.
+
+## Phase 1123 · CLOSED
+
+[Proof](../03-research/phase-1123-adverse-bin-boundary/FINAL-MEMO.md) · Adverse spectral test fails while direct bound survives. Extensive mixing and priority pending. All gates OPEN.
+
+## Phase 1122 · CLOSED
+
+[Proof](../03-research/phase-1122-broken-level-orientations/FINAL-MEMO.md) · Typical signs with broken levels. Adverse fixed orientation and priority pending. All gates OPEN.
+
+## Phase 1121 · CLOSED
+
+[Proof](../03-research/phase-1121-exchange-multiplicity/FINAL-MEMO.md) · Strong relative exchange with level symmetry. Broken symmetry and priority pending. All gates OPEN.
+
+## Phase 1120 · CLOSED
+
+[Proof](../03-research/phase-1120-distributed-register-coupling/FINAL-MEMO.md) · Distributed exchange under trace control. Strong exchange and priority pending. All gates OPEN.
+
+## Phase 1119 · CLOSED
+
+[Proof](../03-research/phase-1119-full-register-wedge/FINAL-MEMO.md) · Full rank on concentrated profiles. Broad profiles and priority pending. All gates OPEN.
+
+## Phase 1118 · CLOSED
+
+[Proof](../03-research/phase-1118-enlarged-exchange-filter/FINAL-MEMO.md) · Mixed geometric stress resolved. General spectra, full mixing and priority pending. All gates OPEN.
+
+## Phase 1117 · CLOSED
+
+[Proof](../03-research/phase-1117-matrix-unit-obstruction/FINAL-MEMO.md) · Trace obstruction with independent aperture necessity. Mixed head leakage and priority pending. All gates OPEN.
+
+## Phase 1116 · CLOSED
+
+[Proof](../03-research/phase-1116-weyl-row-filter/FINAL-MEMO.md) · Growing rank under row control. Matrix-unit orientation, slower dilution and priority pending. All gates OPEN.
+
+## Phase 1115 · CLOSED
+
+[Proof](../03-research/phase-1115-ordered-leakage-cancellation/FINAL-MEMO.md) · Common unit leakage resolved. Growing rank, weaker dilution and priority pending. All gates OPEN.
+
+## Phase 1114 · CLOSED
+
+[Proof](../03-research/phase-1114-relative-transverse-budget/FINAL-MEMO.md) · Dense scales under relative control. Common rank-one leakage and priority pending. All gates OPEN.
+
+## Phase 1113 · CLOSED
+
+[Proof](../03-research/phase-1113-multiscale-odds-filter/FINAL-MEMO.md) · Sparse scales with unbounded separation. Dense scales and priority pending. All gates OPEN.
+
+## Phase 1112 · CLOSED
+
+[Proof](../03-research/phase-1112-extensive-noise-filter/FINAL-MEMO.md) · Dense dilute mixing under spectral control. Large spectral spread and priority pending. All gates OPEN.
+
+## Phase 1111 · CLOSED
+
+[Proof](../03-research/phase-1111-correlated-head-cluster/FINAL-MEMO.md) · Dilute correlated head cluster. Extensive mixing and priority pending. All gates OPEN.
+
+## Phase 1110 · CLOSED
+
+[Proof](../03-research/phase-1110-correlated-side-ports/FINAL-MEMO.md) · Arbitrary finite side observations with split head. Head correlations and priority pending. All gates OPEN.
+
+## Phase 1109 · CLOSED
+
+[Proof](../03-research/phase-1109-false-tail-floor/FINAL-MEMO.md) · Fixed-band law for diagonal dilute residuals. Correlated ports, additional access and priority pending. All gates OPEN.
+
+## Phase 1108 · CLOSED
+
+[Proof](../03-research/phase-1108-shared-collector-separation/FINAL-MEMO.md) · Same-input adaptive advantage. Fixed carrier in slow growth, unrestricted supplies and priority pending. All gates OPEN.
+
+## Phase 1107 · CLOSED
+
+[Proof](../03-research/phase-1107-matched-aperture-contrast/FINAL-MEMO.md) · Matched coherence contrast. Slow-growth sea gap, unchanged-source benchmarks and priority pending. All gates OPEN.
+
+## Phase 1106 · CLOSED
+
+[Proof](../03-research/phase-1106-direct-capture-cost/FINAL-MEMO.md) · Leading direct aperture cost for the absolute benchmark. Matched local comparison and priority pending. All gates OPEN.
+
+## Phase 1105 · CLOSED
+
+[Proof](../03-research/phase-1105-adaptive-exchange-instrument/FINAL-MEMO.md) · One occupied mode suffices with causal choices of bases. Direct capture, unrestricted fixed supplies and priority pending. All gates OPEN.
+
+## Phase 1104 · CLOSED
+
+[Proof](../03-research/phase-1104-occupied-aperture-bound/FINAL-MEMO.md) · Necessary local access and occupied count. Extensive aperture with unrestricted supplies and priority pending. All gates OPEN.
+
+## Phase 1103 · CLOSED
+
+[Proof](../03-research/phase-1103-passive-exchange-bound/FINAL-MEMO.md) · Fixed passive vacuum arrays cannot recover linear gain on the FTS5 encoding. Occupied auxiliaries and priority pending. All gates OPEN.
+
+## Phase 1102 · CLOSED
+
+[Proof](../03-research/phase-1102-preparation-pinching/FINAL-MEMO.md) · Model-specific noise law. Passive realization and priority pending. All gates OPEN.
+
+## Phase 1101 · CLOSED
+
+[Proof](../03-research/phase-1101-sideband-bandwidth-frontier/FINAL-MEMO.md) · Log-time frontier. Preparation noise and priority pending. All gates OPEN.
+
+## Phase 1100 · CLOSED
+
+[Proof](../03-research/phase-1100-iterated-bandwidth-cuts/FINAL-MEMO.md) · Polynomial bandwidth resolved for independent links. Intermediate costs and priority pending. All gates OPEN.
+
+## Phase 1099 · CLOSED
+
+[Proof](../03-research/phase-1099-bandlimited-ladder-barrier/FINAL-MEMO.md) · Fixed-band barrier. Bandwidth growth and priority pending. All gates OPEN.
+
+## Phase 1098 · CLOSED
+
+[Proof](../03-research/phase-1098-uniform-order-control/FINAL-MEMO.md) · Quantitative time envelope. Bandwidth and priority pending. All gates OPEN.
+
+## Phase 1097 · CLOSED
+
+[Proof](../03-research/phase-1097-balanced-sign-compiler/FINAL-MEMO.md) · Arbitrary fixed order. Uniform order growth and priority pending. All gates OPEN.
+
+## Phase 1096 · CLOSED
+
+[Proof](../03-research/phase-1096-cubic-resonance-cancellation/FINAL-MEMO.md) · Cubic cancellation. Fourth order, bandwidth and priority pending. All gates OPEN.
+
+## Phase 1095 · CLOSED
+
+[Proof](../03-research/phase-1095-single-cosine-drive/FINAL-MEMO.md) · Local potential sufficient. Time gap, bandwidth and priority pending. All gates OPEN.
+
+## Phase 1094 · CLOSED
+
+[Proof](../03-research/phase-1094-slew-limited-clock-code/FINAL-MEMO.md) · Slew price. Local waveforms, fixed bandwidth and priority pending. All gates OPEN.
+
+## Phase 1093 · CLOSED
+
+[Proof](../03-research/phase-1093-mixed-clock-law/FINAL-MEMO.md) · Mixed threshold. Synthesis and priority pending. All gates OPEN.
+
+## Phase 1092 · CLOSED
+
+[Proof](../03-research/phase-1092-clock-energy-separation/FINAL-MEMO.md) · Peak and mean separated. Mixed noise and priority pending. All gates OPEN.
+
+## Phase 1091 · CLOSED
+
+[Proof](../03-research/phase-1091-common-clock-threshold/FINAL-MEMO.md) · Common timing order. Minimum energy and priority pending. All gates OPEN.
+
+## Phase 1090 · CLOSED
+
+[Proof](../03-research/phase-1090-spectral-dephasing-law/FINAL-MEMO.md) · Independent noise threshold. Common timing and priority pending. All gates OPEN.
+
+## Phase 1089 · CLOSED
+
+[Proof](../03-research/phase-1089-feedback-energy-price/FINAL-MEMO.md) · Mean storage energy. Noise kernel and priority pending. All gates OPEN.
+
+## Phase 1088 · CLOSED
+
+[Proof](../03-research/phase-1088-feedback-dephasing-threshold/FINAL-MEMO.md) · Waiting noise thresholds. Redundancy and priority pending. All gates OPEN.
+
+## Phase 1087 · CLOSED
+
+[Proof](../03-research/phase-1087-classical-feedback-cost/FINAL-MEMO.md) · Classical feedback and local memory. Timing and priority pending. All gates OPEN.
+
+## Phase 1086 · CLOSED
+
+[Proof](../03-research/phase-1086-reverse-quantum-message/FINAL-MEMO.md) · Exact reverse threshold. Feedback and priority pending. All gates OPEN.
+
+## Phase 1085 · CLOSED
+
+[Proof](../03-research/phase-1085-schmidt-register-law/FINAL-MEMO.md) · State and readout thresholds. Reverse order and priority pending. All gates OPEN.
+
+## Phase 1084 · CLOSED
+
+[Proof](../03-research/phase-1084-flat-tail-separation/FINAL-MEMO.md) · Sharp dimension threshold. Classical flags and priority pending. All gates OPEN.
+
+## Phase 1083 · CLOSED
+
+[Proof](../03-research/phase-1083-environment-floor-law/FINAL-MEMO.md) · Uniform floor law. Prescribed spectra and priority pending. All gates OPEN.
+
+## Phase 1082 · CLOSED
+
+[Proof](../03-research/phase-1082-coherent-purity-frontier/FINAL-MEMO.md) · Qubit purity rates. Growing environments and priority pending. All gates OPEN.
+
+## Phase 1081 · CLOSED
+
+[Proof](../03-research/phase-1081-noisy-record-margin/FINAL-MEMO.md) · Tracial noisy records. Environment floor and priority pending. All gates OPEN.
+
+## Phase 1080 · CLOSED
+
+[Proof](../03-research/phase-1080-sharp-record-margin/FINAL-MEMO.md) · Sharp margin quadratic law. Noisy optima and priority pending. All gates OPEN.
+
+## Phase 1079 · CLOSED
+
+[Proof](../03-research/phase-1079-linear-sharing-loss/FINAL-MEMO.md) · Sharp exponent at zero separate loss. Stable uniqueness, physical access and priority pending. All gates OPEN.
+
+## Phase 1078 · CLOSED
+
+[Proof](../03-research/phase-1078-shared-modular-transfer/FINAL-MEMO.md) · Shared record transfer. Sharp rate at zero separate loss and priority pending. All gates OPEN.
+
+## Phase 1077 · CLOSED
+
+[Proof](../03-research/phase-1077-modular-orbit-loss/FINAL-MEMO.md) · Pointwise bounded score transfer. Shared records, arbitrary contractions and priority pending. All gates OPEN.
+
+## Phase 1076 · CLOSED
+
+[Proof](../03-research/phase-1076-bounded-modular-access/FINAL-MEMO.md) · Sharp observable cost in CSA2. General bounded stability and priority pending. All gates OPEN.
+
+## Phase 1075 · CLOSED
+
+[Proof](../03-research/phase-1075-coherent-scale-obstruction/FINAL-MEMO.md) · Uniform normalized transfer fails. Bounded probes and priority pending. All gates OPEN.
+
+## Phase 1074 · CLOSED
+
+[Proof](../03-research/phase-1074-qubit-resolvent/FINAL-MEMO.md) · Finite reference reduction. Uniform multiscale stability and priority pending. All gates OPEN.
+
+## Phase 1073 · CLOSED
+
+[Proof](../03-research/phase-1073-modular-stability/FINAL-MEMO.md) · Spectral control suffices. General reference converse, charge reuse and priority pending. All gates OPEN.
+
+## Phase 1072 · CLOSED
+
+[Proof](../03-research/phase-1072-charge-cut-teleportation/FINAL-MEMO.md) · Counted teleportation. General bounded charge and priority pending. All gates OPEN.
+
+## Phase 1071 · CLOSED
+
+[Proof](../03-research/phase-1071-fermionic-gate-teleportation/FINAL-MEMO.md) · Growing resources. Bounded charge with perfect reuse and priority pending. All gates OPEN.
+
+## Phase 1070 · CLOSED
+
+[Proof](../03-research/phase-1070-passive-covariance-martingale/FINAL-MEMO.md) · Perfect reuse. Growing non-Gaussian support and priority pending. All gates OPEN.
+
+## Phase 1069 · CLOSED
+
+[Proof](../03-research/phase-1069-return-hazard-threshold/FINAL-MEMO.md) · Return hazards. Perfect reuse and priority pending. All gates OPEN.
+
+## Phase 1068 · CLOSED
+
+[Proof](../03-research/phase-1068-reuse-and-thermal-risk/FINAL-MEMO.md) · Metered returns. Unbounded recycling and priority pending. All gates OPEN.
+
+## Phase 1067 · CLOSED
+
+[Proof](../03-research/phase-1067-entangled-supply-stability/FINAL-MEMO.md) · Entangled supply modulus. Reuse and priority pending. All gates OPEN.
+
+## Phase 1066 · CLOSED
+
+[Proof](../03-research/phase-1066-finite-reservoir-stability/FINAL-MEMO.md) · Finite supply stability. Entangled inputs and priority pending. All gates OPEN.
+
+## Phase 1065 · CLOSED
+
+[Proof](../03-research/phase-1065-vacuum-click-ladder/FINAL-MEMO.md) · Vacuum depth modulus. Filled ports and priority pending. All gates OPEN.
+
+## Phase 1064 · CLOSED
+
+[Proof](../03-research/phase-1064-stable-passive-access/FINAL-MEMO.md) · Expected depth stability. Unbounded depth and priority pending. All gates OPEN.
+
+## Phase 1063 · CLOSED
+
+[Proof](../03-research/phase-1063-passive-access-rigidity/FINAL-MEMO.md) · Passive rigidity. Approximate saturation and priority pending. All gates OPEN.
+
+## Phase 1062 · CLOSED
+
+[Proof](../03-research/phase-1062-passive-readout-obstruction/FINAL-MEMO.md) · Passive obstruction. Alternative records and priority pending. All gates OPEN.
+
+## Phase 1061 · CLOSED
+
+[Proof](../03-research/phase-1061-joint-classical-phase-record/FINAL-MEMO.md) · Joint classical retention. Physical implementation and priority pending. All gates OPEN.
+
+## Phase 1060 · CLOSED
+
+[Proof](../03-research/phase-1060-shared-one-grant/FINAL-MEMO.md) · Shared access. Classical record and priority pending. All gates OPEN.
+
+## Phase 1059 · CLOSED
+
+[Proof](../03-research/phase-1059-plane-score-selection/FINAL-MEMO.md) · Selection rule. Shared phase options and priority pending. All gates OPEN.
+
+## Phase 1058 · CLOSED
+
+[Proof](../03-research/phase-1058-conditional-first-direction/FINAL-MEMO.md) · Conditional orientation. Preliminary effect converse and priority pending. All gates OPEN.
+
+## Phase 1057 · CLOSED
+
+[Proof](../03-research/phase-1057-plane-skip-frontier/FINAL-MEMO.md) · Plane frontier. Conditional directions and priority pending. All gates OPEN.
+
+## Phase 1056 · CLOSED
+
+[Proof](../03-research/phase-1056-plane-first-skips/FINAL-MEMO.md) · Plane-first compression. Optimal plane outcomes and priority pending. All gates OPEN.
+
+## Phase 1055 · CLOSED
+
+[Proof](../03-research/phase-1055-collective-hole-bound/FINAL-MEMO.md) · Adaptive hole inequality. Unrestricted threshold and priority pending. All gates OPEN.
+
+## Phase 1054 · CLOSED
+
+[Proof](../03-research/phase-1054-optimal-silent-skip/FINAL-MEMO.md) · Symmetric first access. Collective compression and priority pending. All gates OPEN.
+
+## Phase 1053 · CLOSED
+
+[Proof](../03-research/phase-1053-adaptive-pair-compression/FINAL-MEMO.md) · Adaptive separation. Optimal skip fraction and priority pending. All gates OPEN.
+
+## Phase 1052 · CLOSED
+
+[Proof](../03-research/phase-1052-mixed-bank-frontier/FINAL-MEMO.md) · Mixed frontier. Optimized stored access and priority pending. All gates OPEN.
+
+## Phase 1051 · CLOSED
+
+[Proof](../03-research/phase-1051-retrospective-charge-filter/FINAL-MEMO.md) · Local retrospective gain. Mixed labels and priority pending. All gates OPEN.
+
+## Phase 1050 · CLOSED
+
+[Proof](../03-research/phase-1050-adaptive-partner-access/FINAL-MEMO.md) · Adaptive access. Retrospective cross terms and priority pending. All gates OPEN.
+
+## Phase 1049 · CLOSED
+
+[Proof](../03-research/phase-1049-continuum-partner-rank/FINAL-MEMO.md) · Extensive preset rank. Adaptive selection and priority pending. All gates OPEN.
+
+## Phase 1048 · CLOSED
+
+[Proof](../03-research/phase-1048-angular-recovery/FINAL-MEMO.md) · Angular recovery obstruction. Larger algebras and priority pending. All gates OPEN.
+
+## Phase 1047 · CLOSED
+
+[Proof](../03-research/phase-1047-delayed-phase-feedback/FINAL-MEMO.md) · Delayed tracking. Recovery synthesis and priority pending. All gates OPEN.
+
+## Phase 1046 · CLOSED
+
+[Proof](../03-research/phase-1046-private-phase-tracking/FINAL-MEMO.md) · Private tracking. Feedback latency and priority pending. All gates OPEN.
+
+## Phase 1045 · CLOSED
+
+[Proof](../03-research/phase-1045-partner-error-envelope/FINAL-MEMO.md) · Robust matched gap. Private calibration and priority pending. All gates OPEN.
+
+## Phase 1044 · CLOSED
+
+[Proof](../03-research/phase-1044-common-filter-certificate/FINAL-MEMO.md) · Common filter caps. Physical tolerances and priority pending. All gates OPEN.
+
+## Phase 1043 · CLOSED
+
+[Proof](../03-research/phase-1043-thermal-partner-separation/FINAL-MEMO.md) · Matched-plane separation. Hardware pricing and priority pending. All gates OPEN.
+
+## Phase 1042 · CLOSED
+
+[Proof](../03-research/phase-1042-matched-readout-audit/FINAL-MEMO.md) · Matched simulation and robust readout. Extra thermal records and priority pending. All gates OPEN.
+
+## Phase 1041 · CLOSED
+
+[Proof](../03-research/phase-1041-finite-shared-readout/FINAL-MEMO.md) · Finite shared readout. Matched benchmarks, resource audit and priority pending. All gates OPEN.
+
+## Phase 1040 · CLOSED
+
+[Proof](../03-research/phase-1040-scaled-linewidth/FINAL-MEMO.md) · Scaled linewidth. Finite budgets and priority pending. All gates OPEN.
+
+## Phase 1039 · CLOSED
+
+[Proof](../03-research/phase-1039-shared-contact-budget/FINAL-MEMO.md) · Shared contact. Trial budget and priority pending. All gates OPEN.
+
+## Phase 1038 · CLOSED
+
+[Proof](../03-research/phase-1038-finite-cycle-switching/FINAL-MEMO.md) · Switching obstruction. Shared contact and priority pending. All gates OPEN.
+
+## Phase 1037 · CLOSED
+
+[Proof](../03-research/phase-1037-filtered-causal-transport/FINAL-MEMO.md) · Finite response. Cycle boundaries and priority pending. All gates OPEN.
+
+## Phase 1036 · CLOSED
+
+[Proof](../03-research/phase-1036-causal-transport/FINAL-MEMO.md) · Causal exchange. Response and priority pending. All gates OPEN.
+
+## Phase 1035 · CLOSED
+
+[Proof](../03-research/phase-1035-compact-source-leakage/FINAL-MEMO.md) · Compact leakage. Causal synthesis and priority pending. All gates OPEN.
+
+## Phase 1034 · CLOSED
+
+[Proof](../03-research/phase-1034-duration-transport-law/FINAL-MEMO.md) · RMS duration law. Compact source and priority pending. All gates OPEN.
+
+## Phase 1033 · CLOSED
+
+[Proof](../03-research/phase-1033-absolute-transport-frontier/FINAL-MEMO.md) · Transport frontier. Source duration and priority pending. All gates OPEN.
+
+## Phase 1032 · CLOSED
+
+[Proof](../03-research/phase-1032-hidden-redistribution/FINAL-MEMO.md) · Gross final transfer fails. Transport and priority pending. All gates OPEN.
+
+## Phase 1031 · CLOSED
+
+[Proof](../03-research/phase-1031-thermal-hole-budget/FINAL-MEMO.md) · Signed energy cancellation. Gross transfer and priority pending. All gates OPEN.
+
+## Phase 1030 · CLOSED
+
+[Proof](../03-research/phase-1030-passive-redistribution-cost/FINAL-MEMO.md) · Positive redistribution. Hole access and priority pending. All gates OPEN.
+
+## Phase 1029 · CLOSED
+
+[Proof](../03-research/phase-1029-positive-source-optimum/FINAL-MEMO.md) · Positive packet optimum. General redistribution and priority pending. All gates OPEN.
+
+## Phase 1028 · CLOSED
+
+[Proof](../03-research/phase-1028-thermal-source-rotation/FINAL-MEMO.md) · Two cooling scales. Source optimality, mixed coefficient and priority pending. All gates OPEN.
+
+## Phase 1027 · CLOSED
+
+[Proof](../03-research/phase-1027-thermal-vacancy-crossover/FINAL-MEMO.md) · Thermal crossover. Mixed coefficient and priority pending. All gates OPEN.
+
+## Phase 1026 · CLOSED
+
+[Proof](../03-research/phase-1026-loss-reservoir-frontier/FINAL-MEMO.md) · Loss reservoir comparison. Temperature and priority pending. All gates OPEN.
+
+## Phase 1025 · CLOSED
+
+[Proof](../03-research/phase-1025-rms-aperture-frontier/FINAL-MEMO.md) · Sharp RMS frontier. Loss and priority pending. All gates OPEN.
+
+## Phase 1024 · CLOSED
+
+[Proof](../03-research/phase-1024-complex-aperture-information/FINAL-MEMO.md) · Full aperture leading risk. Bandwidth and priority pending. All gates OPEN.
+
+## Phase 1023 · CLOSED
+
+[Proof](../03-research/phase-1023-calibrated-soft-phase/FINAL-MEMO.md) · Continuous relative phase with paid pilots. Complex capture and priority pending. All gates OPEN.
+
+## Phase 1022 · CLOSED
+
+[Proof](../03-research/phase-1022-filled-memory-response/FINAL-MEMO.md) · Charged memory. Continuous recovery and priority pending. All gates OPEN.
+
+## Phase 1021 · CLOSED
+
+[Proof](../03-research/phase-1021-memory-assisted-aperture/FINAL-MEMO.md) · Memory-assisted diameter. Filled sea and priority pending. All gates OPEN.
+
+## Phase 1020 · CLOSED
+
+[Proof](../03-research/phase-1020-interleaved-route-test/FINAL-MEMO.md) · Conditional audit law. Physical concealment and priority pending. All gates OPEN.
+
+## Phase 1019 · CLOSED
+
+[Proof](../03-research/phase-1019-isolation-audit-cost/FINAL-MEMO.md) · Isolation audit and monitored alternative. Transfer and priority pending. All gates OPEN.
+
+## Phase 1018 · CLOSED
+
+[Proof](../03-research/phase-1018-bounded-setting-leakage/FINAL-MEMO.md) · Two-link ceiling. Isolation calibration and priority pending. All gates OPEN.
+
+## Phase 1017 · CLOSED
+
+[Proof](../03-research/phase-1017-drifting-pair-test/FINAL-MEMO.md) · Drift and unequal efficiency. Switching, isolation and priority pending. All gates OPEN.
+
+## Phase 1016 · CLOSED
+
+[Proof](../03-research/phase-1016-unknown-phase-loss-test/FINAL-MEMO.md) · Unequal weights and continuous phase. Hardware and priority pending. All gates OPEN.
+
+## Phase 1015 · CLOSED
+
+[Proof](../03-research/phase-1015-loss-record-frontier/FINAL-MEMO.md) · Loss simulation and joint test. Hardware and priority pending. All gates OPEN.
+
+## Phase 1014 · CLOSED
+
+[Proof](../03-research/phase-1014-continuous-pair-witness/FINAL-MEMO.md) · Multiple-setting witness. Physical calibration and priority pending. All gates OPEN.
+
+## Phase 1013 · CLOSED
+
+[Proof](../03-research/phase-1013-interacting-remix-law/FINAL-MEMO.md) · Full interval theorem and correlated source control. Witness and priority pending. All gates OPEN.
+
+## Phase 1012 · CLOSED
+
+[Proof](../03-research/phase-1012-coherent-remix-gap/FINAL-MEMO.md) · Local minimax separation. Cumulant stress and priority pending. All gates OPEN.
+
+## Phase 1011 · CLOSED
+
+[Proof](../03-research/phase-1011-blind-family-ceiling/FINAL-MEMO.md) · Finite risk obstruction. General profiles and priority pending. All gates OPEN.
+
+## Phase 1010 · CLOSED
+
+[Proof](../03-research/phase-1010-blind-plane-separation/FINAL-MEMO.md) · Blind plane separation. Precision and priority pending. All gates OPEN.
+
+## Phase 1009 · CLOSED
+
+[Proof](../03-research/phase-1009-occupied-plane-order/FINAL-MEMO.md) · Strict risk separation. Two-counter comparison and priority pending. All gates OPEN.
+
+## Phase 1008 · CLOSED
+
+[Proof](../03-research/phase-1008-matched-plane-order/FINAL-MEMO.md) · Uniform superiority fails. Nonvacuum controls and priority pending. All gates OPEN.
+
+## Phase 1007 · CLOSED
+
+[Proof](../03-research/phase-1007-fixed-bin-monitor/FINAL-MEMO.md) · Fixed-bin test. Matched controls and priority pending. All gates OPEN.
+
+## Phase 1006 · CLOSED
+
+[Proof](../03-research/phase-1006-operational-monitor/FINAL-MEMO.md) · Monitor projections. Realization and priority pending. All gates OPEN.
+
+## Phase 1005 · CLOSED
+
+[Proof](../03-research/phase-1005-time-monitor-budget/FINAL-MEMO.md) · Paid monitor model. Hardware assumptions and priority pending. All gates OPEN.
+
+## Phase 1004 · CLOSED
+
+[Proof](../03-research/phase-1004-sampled-transfer-certificate/FINAL-MEMO.md) · Harmonic certificate and delay obstruction. Calibration cost and priority pending. All gates OPEN.
+
+## Phase 1003 · CLOSED
+
+[Proof](../03-research/phase-1003-physical-transfer-envelope/FINAL-MEMO.md) · Joint actuator tolerances. Finite-band certification and priority pending. All gates OPEN.
+
+## Phase 1002 · CLOSED
+
+[Proof](../03-research/phase-1002-stationary-orientation/FINAL-MEMO.md) · Energy-edge calibration. Physical tolerances and priority pending. All gates OPEN.
+
+## Phase 1001 · CLOSED
+
+[Proof](../03-research/phase-1001-blank-calibrated-coherence/FINAL-MEMO.md) · No injected pilots. Orientation, ratio uncertainty and priority pending. All gates OPEN.
+
+## Phase 1000 · CLOSED
+
+[Proof](../03-research/phase-1000-coverage-recovery/FINAL-MEMO.md) · Duration bracket with paid pilots. Hardware and priority pending. All gates OPEN.
+
+## Phase 999 · CLOSED
+
+[Proof](../03-research/phase-999-aperture-phase-ceiling/FINAL-MEMO.md) · Uniform gain fails. Favorable sources and extended coverage remain open. All gates OPEN.
+
+## Phase 998 · CLOSED
+
+[Proof](../03-research/phase-998-observable-stability/FINAL-MEMO.md) · Slow recovery versus nonidentifiability. Finite-budget conditioning and priority pending. All gates OPEN.
+
+## Phase 997 · CLOSED
+
+[Proof](../03-research/phase-997-individual-jet-criterion/FINAL-MEMO.md) · Target classification. Stability and priority pending. All gates OPEN.
+
+## Phase 996 · CLOSED
+
+[Proof](../03-research/phase-996-report-ideal-criterion/FINAL-MEMO.md) · Universal local criterion. Exceptional targets and priority pending. All gates OPEN.
+
+## Phase 995 · CLOSED
+
+[Proof](../03-research/phase-995-anchored-menu-criterion/FINAL-MEMO.md) · Anchored menus and equal spectra. General menus and priority pending. All gates OPEN.
+
+## Phase 994 · CLOSED
+
+[Proof](../03-research/phase-994-posterior-spectrum-law/FINAL-MEMO.md) · Posterior spectrum law. Geometry and priority pending. All gates OPEN.
+
+## Phase 993 · CLOSED
+
+[Proof](../03-research/phase-993-asymmetric-record-geometry/FINAL-MEMO.md) · Equal scalar information, unequal recovery. General contrasts and priority pending. All gates OPEN.
+
+## Phase 992 · CLOSED
+
+[Proof](../03-research/phase-992-blind-report-calibration/FINAL-MEMO.md) · Paid noisy-record calibration. Asymmetric reports and priority pending. All gates OPEN.
+
+## Phase 991 · CLOSED
+
+[Proof](../03-research/phase-991-noisy-pole-record/FINAL-MEMO.md) · Noisy report law. Unknown channels and priority pending. All gates OPEN.
+
+## Phase 990 · CLOSED
+
+[Proof](../03-research/phase-990-calibrated-gap-law/FINAL-MEMO.md) · Paid static calibration. Jitter and priority pending. All gates OPEN.
+
+## Phase 989 · CLOSED
+
+[Proof](../03-research/phase-989-transient-null-rows/FINAL-MEMO.md) · Mode transient removed. Readback gap and priority pending. All gates OPEN.
+
+## Phase 988 · CLOSED
+
+[Proof](../03-research/phase-988-pole-span-rate/FINAL-MEMO.md) · Span law. Readback, settling and priority pending. All gates OPEN.
+
+## Phase 987 · CLOSED
+
+[Proof](../03-research/phase-987-detuning-pilot-frontier/FINAL-MEMO.md) · Detuning and selectable poles. Switching and priority pending. All gates OPEN.
+
+## Phase 986 · CLOSED
+
+[Proof](../03-research/phase-986-observable-transfer-criterion/FINAL-MEMO.md) · Three regimes. Stability near cancellation and priority pending. All gates OPEN.
+
+## Phase 985 · CLOSED
+
+[Proof](../03-research/phase-985-equal-gain-dispersion/FINAL-MEMO.md) · Equal-gain separation. Target cancellation and priority pending. All gates OPEN.
+
+## Phase 984 · CLOSED
+
+[Proof](../03-research/phase-984-clock-gain-pilot-law/FINAL-MEMO.md) · Calibrated clock and gain. Dispersion and priority pending. All gates OPEN.
+
+## Phase 983 · CLOSED
+
+[Proof](../03-research/phase-983-rare-coincidence-exponent/FINAL-MEMO.md) · Matched spectral exponent and profile calibration. Transfer and independent audit pending. All gates OPEN.
+
+## Phase 982 · CLOSED
+
+[Proof](../03-research/phase-982-spectral-tail-transition/FINAL-MEMO.md) · Depth threshold. Intermediate exponents and priority pending. All gates OPEN.
+
+## Phase 981 · CLOSED
+
+[Proof](../03-research/phase-981-finite-sea-rate/FINAL-MEMO.md) · Finite-depth rate. Crossover and priority pending. All gates OPEN.
+
+## Phase 980 · CLOSED
+
+[Proof](../03-research/phase-980-one-line-sea-reference/FINAL-MEMO.md) · One-line exponent. Spectral roll-off, logarithmic loss and priority pending. All gates OPEN.
+
+## Phase 979 · CLOSED
+
+[Proof](../03-research/phase-979-real-counter-exchange/FINAL-MEMO.md) · Real pair score. Multiple planes and priority pending. All gates OPEN.
+
+## Phase 978 · CLOSED
+
+[Proof](../03-research/phase-978-coherence-information-floor/FINAL-MEMO.md) · Local information separation. Finite radius and priority pending. All gates OPEN.
+
+## Phase 977 · CLOSED
+
+[Proof](../03-research/phase-977-shrinking-phase-budget/FINAL-MEMO.md) · Finite design. Real-only comparison and priority pending. All gates OPEN.
+
+## Phase 976 · CLOSED
+
+[Proof](../03-research/phase-976-local-coherence-rank/FINAL-MEMO.md) · Local coherence rate separation. Quantitative controls and priority pending. All gates OPEN.
+
+## Phase 975 · CLOSED
+
+[Proof](../03-research/phase-975-concentrated-slew-tomography/FINAL-MEMO.md) · Strict capture and drift. Transfer and priority pending. All gates OPEN.
+
+## Phase 974 · CLOSED
+
+[Proof](../03-research/phase-974-aperture-minimax/FINAL-MEMO.md) · Matched continuum rates. Finite control, drift and priority pending. All gates OPEN.
+
+## Phase 973 · CLOSED
+
+[Proof](../03-research/phase-973-hidden-memory-drift/FINAL-MEMO.md) · Hidden drift penalty. Observable targets and priority pending. All gates OPEN.
+
+## Phase 972 · CLOSED
+
+[Proof](../03-research/phase-972-longitudinal-anchor/FINAL-MEMO.md) · Full narrow cone law. Variable elevations, calibration and priority pending. All gates OPEN.
+
+## Phase 971 · CLOSED
+
+[Proof](../03-research/phase-971-narrow-cone-limit/FINAL-MEMO.md) · Uniform shrinking-cone limit. Finite aperture and priority pending. All gates OPEN.
+
+## Phase 970 · CLOSED
+
+[Proof](../03-research/phase-970-trine-bisector-rigidity/FINAL-MEMO.md) · Shared-state improvement. Sharp coefficient and priority pending. All gates OPEN.
+
+## Phase 969 · CLOSED
+
+[Proof](../03-research/phase-969-pair-transport-recovery/FINAL-MEMO.md) · Transport certificate. Simultaneous trine constraints and priority pending. All gates OPEN.
+
+## Phase 968 · CLOSED
+
+[Proof](../03-research/phase-968-cyclic-asymmetric-memory/FINAL-MEMO.md) · Asymmetric irreducible family. General lower bound and priority pending. All gates OPEN.
+
+## Phase 967 · CLOSED
+
+[Proof](../03-research/phase-967-reflection-recovery/FINAL-MEMO.md) · Reflection and triangle tests. Asymmetric memories and priority pending. All gates OPEN.
+
+## Phase 966 · CLOSED
+
+[Proof](../03-research/phase-966-irreducible-spin-memory/FINAL-MEMO.md) · Compression obstruction. General recovery and priority pending. All gates OPEN.
+
+## Phase 965 · CLOSED
+
+[Proof](../03-research/phase-965-optimal-scalar-cones/FINAL-MEMO.md) · Rare deterministic answers. General high-score triples and priority pending. All gates OPEN.
+
+## Phase 964 · CLOSED
+
+[Proof](../03-research/phase-964-polarized-flag-recovery/FINAL-MEMO.md) · Polarized trines. Light subsets, larger memories and priority pending. All gates OPEN.
+
+## Phase 963 · CLOSED
+
+[Proof](../03-research/phase-963-visible-spin-spectrum/FINAL-MEMO.md) · Visible spectrum solved. Biased flags and priority pending. All gates OPEN.
+
+## Phase 962 · CLOSED
+
+[Proof](../03-research/phase-962-centered-cone-recovery/FINAL-MEMO.md) · Centered cone junction. High branch and priority pending. All gates OPEN.
+
+## Phase 961 · CLOSED
+
+[Proof](../03-research/phase-961-paired-cone-frontier/FINAL-MEMO.md) · Full paired cone law. General clipping and priority pending. All gates OPEN.
+
+## Phase 960 · CLOSED
+
+[Proof](../03-research/phase-960-clipping-certificate/FINAL-MEMO.md) · Clipping bracket. Higher-dimensional sharpness and priority pending. All gates OPEN.
+
+## Phase 959 · CLOSED
+
+[Proof](../03-research/phase-959-finite-bias-volume-law/FINAL-MEMO.md) · Finite bias equality. Clipping and priority pending. All gates OPEN.
+
+## Phase 958 · CLOSED
+
+[Proof](../03-research/phase-958-cyclic-cubic-frontier/FINAL-MEMO.md) · Cubic coefficient. Finite bias and priority pending. All gates OPEN.
+
+## Phase 957 · CLOSED
+
+[Proof](../03-research/phase-957-matched-frame-skewness/FINAL-MEMO.md) · Cubic separation. Higher-memory optima and priority pending. All gates OPEN.
+
+## Phase 956 · CLOSED
+
+[Proof](../03-research/phase-956-anisotropic-recovery-curvature/FINAL-MEMO.md) · Anisotropic coefficient. Higher orders and priority pending. All gates OPEN.
+
+## Phase 955 · CLOSED
+
+[Proof](../03-research/phase-955-isotropic-query-recovery/FINAL-MEMO.md) · Isotropic queries. Anisotropic sharpness and priority pending. All gates OPEN.
+
+## Phase 954 · CLOSED
+
+[Proof](../03-research/phase-954-weighted-recovery-frontier/FINAL-MEMO.md) · Weighted two-axis recovery. More queries and priority pending. All gates OPEN.
+
+## Phase 953 · CLOSED
+
+[Proof](../03-research/phase-953-general-modular-recovery/FINAL-MEMO.md) · General balanced recovery. Independent proof audit, general axes and priority pending. All gates OPEN.
+
+## Phase 952 · CLOSED
+
+[Proof](../03-research/phase-952-biased-modular-recovery/FINAL-MEMO.md) · Finite visible memory solved for balanced queries. General visible algebra and priority pending. All gates OPEN.
+
+## Phase 951 · CLOSED
+
+[Proof](../03-research/phase-951-modular-secant-recovery/FINAL-MEMO.md) · Arbitrary coherent extensions at tracial visible marginal. Biased visible case and priority pending. All gates OPEN.
+
+## Phase 950 · CLOSED
+
+[Proof](../03-research/phase-950-encoded-slot-recovery/FINAL-MEMO.md) · Orthogonal encodings. Cross terms and priority pending. All gates OPEN.
+
+## Phase 949 · CLOSED
+
+[Proof](../03-research/phase-949-separable-extension-floor/FINAL-MEMO.md) · Reduction certificate. Coherent violations and priority pending. All gates OPEN.
+
+## Phase 948 · CLOSED
+
+[Proof](../03-research/phase-948-coherent-filter-recovery/FINAL-MEMO.md) · Exact orbit optimum. Unrestricted frontier and priority pending. All gates OPEN.
+
+## Phase 947 · CLOSED
+
+[Proof](../03-research/phase-947-modular-lift-angle/FINAL-MEMO.md) · Arbitrary inclusions with angle correction. Positive defect sharpness and priority pending. All gates OPEN.
+
+## Phase 946 · CLOSED
+
+[Proof](../03-research/phase-946-modular-fidelity/FINAL-MEMO.md) · Centralizer removed. Arbitrary inclusions and priority pending. All gates OPEN.
+
+## Phase 945 · CLOSED
+
+[Proof](../03-research/phase-945-centralizer-fidelity/FINAL-MEMO.md) · Sharp conditional frontier. General case and priority pending. All gates OPEN.
+
+## Phase 944 · CLOSED
+
+[Proof](../03-research/phase-944-fixed-memory-entropy/FINAL-MEMO.md) · Sharp entropy loss. Intermediate common fidelity and priority pending. All gates OPEN.
+
+## Phase 943 · CLOSED
+
+[Proof](../03-research/phase-943-extension-recovery/FINAL-MEMO.md) · Known extensions versus unknown labels. Common recovery with fixed memory marginal and priority pending. All gates OPEN.
+
+## Phase 942 · CLOSED
+
+[Proof](../03-research/phase-942-two-axis-recovery-frontier/FINAL-MEMO.md) · Bell recovery. Entropy and priority pending. All gates OPEN.
+
+## Phase 941 · CLOSED
+
+[Proof](../03-research/phase-941-hidden-spin-parity/FINAL-MEMO.md) · Spin parity and calibration power. Protected labels and priority pending. All gates OPEN.
+
+## Phase 940 · CLOSED
+
+[Proof](../03-research/phase-940-spin-assisted-rail-reset/FINAL-MEMO.md) · Spin reset. Initialization and priority pending. All gates OPEN.
+
+## Phase 939 · CLOSED
+
+[Proof](../03-research/phase-939-same-orbital-calibration/FINAL-MEMO.md) · Same-environment probes. Physical reset and priority pending. All gates OPEN.
+
+## Phase 938 · CLOSED
+
+[Proof](../03-research/phase-938-spatial-rotation-audit/FINAL-MEMO.md) · Spatial audit. Control frame and priority pending. All gates OPEN.
+
+## Phase 937 · CLOSED
+
+[Proof](../03-research/phase-937-blind-axis-audit/FINAL-MEMO.md) · Unknown detector. Trusted rotation errors and priority pending. All gates OPEN.
+
+## Phase 936 · CLOSED
+
+[Proof](../03-research/phase-936-orbital-side-information/FINAL-MEMO.md) · Orbital audit. Axis calibration and priority pending. All gates OPEN.
+
+## Phase 935 · CLOSED
+
+[Proof](../03-research/phase-935-localized-monitor-echo/FINAL-MEMO.md) · Midpoint audit. Orbital and hardware checks pending. All gates OPEN.
+
+## Phase 934 · CLOSED
+
+[Proof](../03-research/phase-934-interaction-readout/FINAL-MEMO.md) · Interaction readout. Localized controls and priority pending. All gates OPEN.
+
+## Phase 933 · CLOSED
+
+[Proof](../03-research/phase-933-quadratic-rail-collision/FINAL-MEMO.md) · Local collision and product control. Readout and priority pending. All gates OPEN.
+
+## Phase 932 · CLOSED
+
+[Proof](../03-research/phase-932-correlated-monitor-contrast/FINAL-MEMO.md) · Correlated monitors. Carrier and validation costs pending. All gates OPEN.
+
+## Phase 931 · CLOSED
+
+[Proof](../03-research/phase-931-causal-monitor-lags/FINAL-MEMO.md) · Causal sampling. Monitor correlations and priority pending. All gates OPEN.
+
+## Phase 930 · CLOSED
+
+[Proof](../03-research/phase-930-noisy-environment-monitor/FINAL-MEMO.md) · Synchronized monitor. Delay and priority pending. All gates OPEN.
+
+## Phase 929 · CLOSED
+
+[Proof](../03-research/phase-929-blind-bypass-orbits/FINAL-MEMO.md) · Unknown laws. Side information and priority pending. All gates OPEN.
+
+## Phase 928 · CLOSED
+
+[Proof](../03-research/phase-928-bypass-harmonic-identifiability/FINAL-MEMO.md) · Harmonic criterion. Unknown laws and priority pending. All gates OPEN.
+
+## Phase 927 · CLOSED
+
+[Proof](../03-research/phase-927-paid-transfer-tomography/FINAL-MEMO.md) · Paid pilots. Bypass drift and priority pending. All gates OPEN.
+
+## Phase 926 · CLOSED
+
+[Proof](../03-research/phase-926-slew-aperture-loader/FINAL-MEMO.md) · Causal capture. Calibration and priority pending. All gates OPEN.
+
+## Phase 925 · CLOSED
+
+[Proof](../03-research/phase-925-local-charge-compiler/FINAL-MEMO.md) · Local controls after capture. Transfer and priority pending. All gates OPEN.
+
+## Phase 924 · CLOSED
+
+[Proof](../03-research/phase-924-harmonic-charge-paths/FINAL-MEMO.md) · Sharp charge span at prescribed rate. Interaction cost and priority pending. All gates OPEN.
+
+## Phase 923 · CLOSED
+
+[Proof](../03-research/phase-923-charge-block-calibration/FINAL-MEMO.md) · Coherent buffer upper bound. Sharp span and priority pending. All gates OPEN.
+
+## Phase 922 · CLOSED
+
+[Proof](../03-research/phase-922-bounded-pair-recycling/FINAL-MEMO.md) · Paid centering. Optimal span and priority pending. All gates OPEN.
+
+## Phase 921 · CLOSED
+
+[Proof](../03-research/phase-921-shared-pair-reference/FINAL-MEMO.md) · Initial charge priced. Storage and priority pending. All gates OPEN.
+
+## Phase 920 · CLOSED
+
+[Proof](../03-research/phase-920-uncapped-parity-tomography/FINAL-MEMO.md) · Unbounded sectors. Calibration and priority pending. All gates OPEN.
+
+## Phase 919 · CLOSED
+
+[Proof](../03-research/phase-919-many-electron-aperture-rate/FINAL-MEMO.md) · Passive order threshold. Unbounded sectors and priority pending. All gates OPEN.
+
+## Phase 918 · CLOSED
+
+[Proof](../03-research/phase-918-aperture-state-resolution/FINAL-MEMO.md) · Local and source resolution. Timing constraints and priority pending. All gates OPEN.
+
+## Phase 917 · CLOSED
+
+[Proof](../03-research/phase-917-energy-counter-resolution/FINAL-MEMO.md) · Spectral resolution. Aperture and priority pending. All gates OPEN.
+
+## Phase 916 · CLOSED
+
+[Proof](../03-research/phase-916-passive-count-criterion/FINAL-MEMO.md) · Passive calibration. Uniform energy rates and priority pending. All gates OPEN.
+
+## Phase 915 · CLOSED
+
+[Proof](../03-research/phase-915-bayes-gram-restriction/FINAL-MEMO.md) · Universal determinant criterion. Physical probe coverage and priority pending. All gates OPEN.
+
+## Phase 914 · CLOSED
+
+[Proof](../03-research/phase-914-recycled-tracking-memory/FINAL-MEMO.md) · Recycled memory. Sharp span and priority pending. All gates OPEN.
+
+## Phase 913 · CLOSED
+
+[Proof](../03-research/phase-913-minimax-drift-tracking/FINAL-MEMO.md) · Matched minimax drift exponent. Memory limits and priority pending. All gates OPEN.
+
+## Phase 912 · CLOSED
+
+[Proof](../03-research/phase-912-pilot-pair-extrapolation/FINAL-MEMO.md) · Pilot pairing. Nonconstant drift and priority pending. All gates OPEN.
+
+## Phase 911 · CLOSED
+
+[Proof](../03-research/phase-911-pilot-budget-converse/FINAL-MEMO.md) · Fixed pilot bracket. Adaptive calibration and priority pending. All gates OPEN.
+
+## Phase 910 · CLOSED
+
+[Proof](../03-research/phase-910-paid-phase-tracking/FINAL-MEMO.md) · Paid tracking. Resource lower bounds and priority pending. All gates OPEN.
+
+## Phase 909 · CLOSED
+
+[Proof](../03-research/phase-909-shared-drifting-burst-clock/FINAL-MEMO.md) · Drift law and buffer. Pilot costs and priority pending. All gates OPEN.
+
+## Phase 908 · CLOSED
+
+[Proof](../03-research/phase-908-public-phase-routing/FINAL-MEMO.md) · Visible routing. Shared clocks and priority pending. All gates OPEN.
+
+## Phase 907 · CLOSED
+
+[Proof](../03-research/phase-907-burst-phase-broadcast/FINAL-MEMO.md) · Phase-only latency. Routing-aware loss, reuse and priority pending. All gates OPEN.
+
+## Phase 906 · CLOSED
+
+[Proof](../03-research/phase-906-burst-clock-links/FINAL-MEMO.md) · Burst threshold. Phase-only recovery and priority pending. All gates OPEN.
+
+## Phase 905 · CLOSED
+
+[Proof](../03-research/phase-905-covariant-link-repair/FINAL-MEMO.md) · Local repair and charge leakage. Correlated faults and priority pending. All gates OPEN.
+
+## Phase 904 · CLOSED
+
+[Proof](../03-research/phase-904-retimed-clock-path/FINAL-MEMO.md) · Parallel schedule. Charge diffusion and priority pending. All gates OPEN.
+
+## Phase 903 · CLOSED
+
+[Proof](../03-research/phase-903-swept-clock-interface/FINAL-MEMO.md) · Coherent routing and lifetime cost. Transport loss and priority pending. All gates OPEN.
+
+## Phase 902 · CLOSED
+
+[Proof](../03-research/phase-902-local-pointer-erasure/FINAL-MEMO.md) · Meter communication and leakage. Routing, drift and priority pending. All gates OPEN.
+
+## Phase 901 · CLOSED
+
+[Proof](../03-research/phase-901-homogeneous-clock-learning/FINAL-MEMO.md) · Homogeneous loading. Locality, drift and priority pending. All gates OPEN.
+
+## Phase 900 · CLOSED
+
+[Proof](../03-research/phase-900-single-chain-clock/FINAL-MEMO.md) · Single-chain protocol and end-control obstruction. Spatial implementation and priority pending. All gates OPEN.
+
+## Phase 899 · CLOSED
+
+[Proof](../03-research/phase-899-feedback-clock-loading/FINAL-MEMO.md) · Adaptive loading. Latency, routing and priority pending. All gates OPEN.
+
+## Phase 898 · CLOSED
+
+[Proof](../03-research/phase-898-collective-clock-coupling/FINAL-MEMO.md) · Collective loading and conversion. Physical control and priority pending. All gates OPEN.
+
+## Phase 897 · CLOSED
+
+[Proof](../03-research/phase-897-slew-limited-clock-gates/FINAL-MEMO.md) · Transfer time and in-gate noise. Parallel addressing and priority pending. All gates OPEN.
+
+## Phase 896 · CLOSED
+
+[Proof](../03-research/phase-896-mixed-token-clock/FINAL-MEMO.md) · Mixed token compression. Control costs and priority pending. All gates OPEN.
+
+## Phase 895 · CLOSED
+
+[Proof](../03-research/phase-895-causal-filter-completion/FINAL-MEMO.md) · Causal transfer completion. Hardware cost and priority pending. All gates OPEN.
+
+## Phase 894 · CLOSED
+
+[Proof](../03-research/phase-894-finite-response-harvest/FINAL-MEMO.md) · Finite success response and diffusion. Causal completion, physical lifetime and priority pending. All gates OPEN.
+
+## Phase 893 · CLOSED
+
+[Proof](../03-research/phase-893-causal-clock-harvest/FINAL-MEMO.md) · Sequential finite memory. Dephasing, routing and priority pending. All gates OPEN.
+
+## Phase 892 · CLOSED
+
+[Proof](../03-research/phase-892-shared-clock-correlation/FINAL-MEMO.md) · Block activation and covariance floor. Causal reuse and priority pending. All gates OPEN.
+
+## Phase 891 · CLOSED
+
+[Proof](../03-research/phase-891-finite-clock-band-cost/FINAL-MEMO.md) · Six levels for one synchronized attempt. Reuse, drift and priority pending. All gates OPEN.
+
+## Phase 890 · CLOSED
+
+[Proof](../03-research/phase-890-positive-band-emission/FINAL-MEMO.md) · Positive reservoir and signal control obstruction. Reference costs, local capture and priority pending. All gates OPEN.
+
+## Phase 889 · CLOSED
+
+[Proof](../03-research/phase-889-causal-port-calibration/FINAL-MEMO.md) · Causal Markov calibration. Positive energies, hardware and priority pending. All gates OPEN.
+
+## Phase 888 · CLOSED
+
+[Proof](../03-research/phase-888-finite-passive-aperture/FINAL-MEMO.md) · Finite port separation and timestamp loophole. Causal dynamics and priority pending. All gates OPEN.
+
+## Phase 887 · CLOSED
+
+[Proof](../03-research/phase-887-duration-contrast-threshold/FINAL-MEMO.md) · RMS duration costs separated. Causal capture and priority pending. All gates OPEN.
+
+## Phase 886 · CLOSED
+
+[Proof](../03-research/phase-886-finite-clock-support/FINAL-MEMO.md) · Finite support obstruction. Preparation, calibration and priority pending. All gates OPEN.
+
+## Phase 885 · CLOSED
+
+[Proof](../03-research/phase-885-overlapping-clock-limit/FINAL-MEMO.md) · Overlap resolved to leading order. Finite observations, hardware and priority pending. All gates OPEN.
+
+## Phase 884 · CLOSED
+
+[Proof](../03-research/phase-884-aliased-phase-matching/FINAL-MEMO.md) · Sharp matching contrast. Overlap, hardware and priority pending. All gates OPEN.
+
+## Phase 883 · CLOSED
+
+[Proof](../03-research/phase-883-multiphase-energy-frontier/FINAL-MEMO.md) · Multiphase frontier. Scalar aliasing, finite detection and priority pending. All gates OPEN.
+
+## Phase 882 · CLOSED
+
+[Proof](../03-research/phase-882-three-rail-variational/FINAL-MEMO.md) · Three-rail optimum. Higher dimensions, finite readout and priority pending. All gates OPEN.
+
+## Phase 881 · CLOSED
+
+[Proof](../03-research/phase-881-two-rail-transition/FINAL-MEMO.md) · Two-rail transition resolved. Larger systems, locality and priority pending. All gates OPEN.
+
+## Phase 880 · CLOSED
+
+[Proof](../03-research/phase-880-kinetic-clock-conversion/FINAL-MEMO.md) · Pure token threshold. Operational gap and priority pending. All gates OPEN.
+
+## Phase 879 · CLOSED
+
+[Proof](../03-research/phase-879-kinetic-reference-activation/FINAL-MEMO.md) · Kinetic reference regimes. Preparation, transition and priority pending. All gates OPEN.
+
+## Phase 878 · CLOSED
+
+[Proof](../03-research/phase-878-approximate-independent-errors/FINAL-MEMO.md) · Full-record tolerance law. Physical cost and priority pending. All gates OPEN.
+
+## Phase 877 · CLOSED
+
+[Proof](../03-research/phase-877-joint-error-resources/FINAL-MEMO.md) · Joint error costs separated. Approximate independence, live memory and priority pending. All gates OPEN.
+
+## Phase 876 · CLOSED
+
+[Proof](../03-research/phase-876-branching-phase-memory/FINAL-MEMO.md) · Persistent quantum multiplicity breaks the scalar span converse. Resource pricing and priority pending. All gates OPEN.
+
+## Phase 875 · CLOSED
+
+[Proof](../03-research/phase-875-delayed-quantum-blocks/FINAL-MEMO.md) · Bounded mean delay covered. Persistent multiplicity and priority pending. All gates OPEN.
+
+## Phase 874 · CLOSED
+
+[Proof](../03-research/phase-874-adaptive-charge-instruments/FINAL-MEMO.md) · Adaptive instruments covered on scalar charge ladders. Degeneracy, delay and priority pending. All gates OPEN.
+
+## Phase 873 · CLOSED
+
+[Proof](../03-research/phase-873-coherence-contraction/FINAL-MEMO.md) · Matching memory exponent for Fourier sum receivers. General instruments, kinetic coherence and priority pending. All gates OPEN.
+
+## Phase 872 · CLOSED
+
+[Proof](../03-research/phase-872-stationary-ladder/FINAL-MEMO.md) · Stationary recycling. Actual decay, kinetic resources and priority pending. All gates OPEN.
+
+## Phase 871 · CLOSED
+
+[Proof](../03-research/phase-871-soft-ladder-reset/FINAL-MEMO.md) · Sublinear capacity upper bound. Converse, work and priority pending. All gates OPEN.
+
+## Phase 870 · CLOSED
+
+[Proof](../03-research/phase-870-sequential-reference-cost/FINAL-MEMO.md) · Exact reuse requires growing charge memory. Approximate reuse and priority pending. All gates OPEN.
+
+## Phase 869 · CLOSED
+
+[Proof](../03-research/phase-869-confidence-square-bound/FINAL-MEMO.md) · Ladder minimum resolved. Reuse, counting time and priority pending. All gates OPEN.
+
+## Phase 868 · CLOSED
+
+[Proof](../03-research/phase-868-static-reference-readout/FINAL-MEMO.md) · Static ladder detector. Confidence, reference noise and finite duration pending. All gates OPEN.
+
+## Phase 867 · CLOSED
+
+[Proof](../03-research/phase-867-local-sideband-converter/FINAL-MEMO.md) · Positive local converter. Downstream detection and priority pending. All gates OPEN.
+
+## Phase 866 · CLOSED
+
+[Proof](../03-research/phase-866-gated-timing-noise/FINAL-MEMO.md) · Finite gate certified. Local positive scattering and priority pending. All gates OPEN.
+
+## Phase 865 · CLOSED
+
+[Proof](../03-research/phase-865-arrival-phase-record/FINAL-MEMO.md) · Timing record law. Finite gating, local positive energy and priority pending. All gates OPEN.
+
+## Phase 864 · CLOSED
+
+[Proof](../03-research/phase-864-finite-exposure-transport/FINAL-MEMO.md) · Sharp temporal mismatch under commuting control. Local capture, timing and priority pending. All gates OPEN.
+
+## Phase 863 · CLOSED
+
+[Proof](../03-research/phase-863-differential-clock-link/FINAL-MEMO.md) · Differential age priced. Capture duration, source correlations and priority pending. All gates OPEN.
+
+## Phase 862 · CLOSED
+
+[Proof](../03-research/phase-862-finite-phase-controls/FINAL-MEMO.md) · Finite settings and fixed differential drift. Calibration, latency and priority pending. All gates OPEN.
+
+## Phase 861 · CLOSED
+
+[Proof](../03-research/phase-861-local-phase-feedback/FINAL-MEMO.md) · Local pilot feedback with 32 slots. Timing, faults and priority pending. All gates OPEN.
+
+## Phase 860 · CLOSED
+
+[Proof](../03-research/phase-860-product-phase-pilots/FINAL-MEMO.md) · Product pilots suffice with joint readout. Local detection, calibration and priority pending. All gates OPEN.
+
+## Phase 859 · CLOSED
+
+[Proof](../03-research/phase-859-shared-phase-budget/FINAL-MEMO.md) · Absolute alignment priced. Reference preparation, fault calibration and priority pending. All gates OPEN.
+
+## Phase 858 · CLOSED
+
+[Proof](../03-research/phase-858-primary-record-guard/FINAL-MEMO.md) · Secondary corruption controlled under explicit rates. Calibration and priority pending. All gates OPEN.
+
+## Phase 857 · CLOSED
+
+[Proof](../03-research/phase-857-silent-record-loss/FINAL-MEMO.md) · Silent reset obstruction. Partial backups and priority pending. All gates OPEN.
+
+## Phase 856 · CLOSED
+
+[Proof](../03-research/phase-856-weight-syndrome/FINAL-MEMO.md) · Directed jumps corrected. Burst tails, protected controls and priority pending. All gates OPEN.
+
+## Phase 855 · CLOSED
+
+[Proof](../03-research/phase-855-diagonal-spin-pooling/FINAL-MEMO.md) · Axial dephasing tolerated. Directional drift and priority pending. All gates OPEN.
+
+## Phase 854 · CLOSED
+
+[Proof](../03-research/phase-854-balanced-reference-pooling/FINAL-MEMO.md) · Balanced pooling. Coherence cost and priority pending. All gates OPEN.
+
+## Phase 853 · CLOSED
+
+[Proof](../03-research/phase-853-relational-terminal/FINAL-MEMO.md) · Common rotation removed. Relative alignment and priority pending. All gates OPEN.
+
+## Phase 852 · CLOSED
+
+[Proof](../03-research/phase-852-spin-sum-audit/FINAL-MEMO.md) · Compressed audit. Basis control and priority pending. All gates OPEN.
+
+## Phase 851 · CLOSED
+
+[Proof](../03-research/phase-851-delayed-signal-audit/FINAL-MEMO.md) · Signal-prefix audit. Storage, readout and priority pending. All gates OPEN.
+
+## Phase 850 · CLOSED
+
+[Proof](../03-research/phase-850-audited-collective-gap/FINAL-MEMO.md) · Noise envelope test. Common law, hardware and priority pending. All gates OPEN.
+
+## Phase 849 · CLOSED
+
+[Proof](../03-research/phase-849-pointer-phase-noise/FINAL-MEMO.md) · Conditional collective gap. Empirical certification and priority pending. All gates OPEN.
+
+## Phase 848 · CLOSED
+
+[Proof](../03-research/phase-848-collective-disk-limit/FINAL-MEMO.md) · Collective disk advantage. Calibration cost and priority pending. All gates OPEN.
+
+## Phase 847 · CLOSED
+
+[Proof](../03-research/phase-847-disk-information-ceiling/FINAL-MEMO.md) · Calibrated benchmark. Collective access and priority pending. All gates OPEN.
+
+## Phase 846 · CLOSED
+
+[Proof](../03-research/phase-846-flag-decoupling/FINAL-MEMO.md) · Flag isolation. Physical controls and priority pending. All gates OPEN.
+
+## Phase 845 · CLOSED
+
+[Proof](../03-research/phase-845-qubit-disk-pilot/FINAL-MEMO.md) · Minimal qubit. Drift and priority pending. All gates OPEN.
+
+## Phase 844 · CLOSED
+
+[Proof](../03-research/phase-844-blind-disk-calibration/FINAL-MEMO.md) · Hidden pilot. Isolation and priority pending. All gates OPEN.
+
+## Phase 843 · CLOSED
+
+[Proof](../03-research/phase-843-intrinsic-disk-pilot/FINAL-MEMO.md) · Internal pilot. Marginal control and priority pending. All gates OPEN.
+
+## Phase 842 · CLOSED
+
+[Proof](../03-research/phase-842-private-source-release/FINAL-MEMO.md) · Stored source release. Role isolation and priority pending. All gates OPEN.
+
+## Phase 841 · CLOSED
+
+[Proof](../03-research/phase-841-private-disk-certificate/FINAL-MEMO.md) · Private rotation rule. Source trust and independent priority pending. All gates OPEN.
+
+## Phase 840 · CLOSED
+
+[Proof](../03-research/phase-840-drifting-contact/FINAL-MEMO.md) · Predictable drift tolerated. Independent validation and priority pending. All gates OPEN.
+
+## Phase 839 · CLOSED
+
+[Proof](../03-research/phase-839-finite-band-terminal/FINAL-MEMO.md) · Single contact model. Waveform uncertainty and priority pending. All gates OPEN.
+
+## Phase 838 · CLOSED
+
+[Proof](../03-research/phase-838-sea-trine-swap/FINAL-MEMO.md) · Extended contacts restore readout. Point coupling and priority pending. All gates OPEN.
+
+## Phase 837 · CLOSED
+
+[Proof](../03-research/phase-837-sea-grating-collapse/FINAL-MEMO.md) · Long grating fails on common sea. Short controls and priority pending. All gates OPEN.
+
+## Phase 836 · CLOSED
+
+[Proof](../03-research/phase-836-edge-grating/FINAL-MEMO.md) · Threshold disk. Sea, hardware and priority pending. All gates OPEN.
+
+## Phase 835 · CLOSED
+
+[Proof](../03-research/phase-835-travelling-aperture/FINAL-MEMO.md) · Peak reduced at high spatial cost. Marginal comparison, hardware and priority pending. All gates OPEN.
+
+## Phase 834 · CLOSED
+
+[Proof](../03-research/phase-834-calibrated-pulse-pair/FINAL-MEMO.md) · Calibrated phase risk. Peak cost, leakage and priority pending. All gates OPEN.
+
+## Phase 833 · CLOSED
+
+[Proof](../03-research/phase-833-aperture-phase-risk/FINAL-MEMO.md) · Adaptive risk floor. Two quadratures and priority pending. All gates OPEN.
+
+## Phase 832 · CLOSED
+
+[Proof](../03-research/phase-832-local-aperture/FINAL-MEMO.md) · Uniform prefix simulation excluded. Prior risk and priority pending. All gates OPEN.
+
+## Phase 831 · CLOSED
+
+[Proof](../03-research/phase-831-transition-band/FINAL-MEMO.md) · Spatial synthesis unpriced. Local aperture and independent priority pending. All gates OPEN.
+
+## Phase 830 · CLOSED
+
+[Proof](../03-research/phase-830-energy-factor-access/FINAL-MEMO.md) · Energy tails insufficient. Control cost and independent priority pending. All gates OPEN.
+
+## Phase 829 · CLOSED
+
+[Proof](../03-research/phase-829-arbitrary-depth/FINAL-MEMO.md) · All positive powers excluded. Resource bounds and priority pending. All gates OPEN.
+
+## Phase 828 · CLOSED
+
+[Proof](../03-research/phase-828-motzkin-obstruction/FINAL-MEMO.md) · Square-root transfer fails. Longer hierarchies and priority pending. All gates OPEN.
+
+## Phase 827 · CLOSED
+
+[Proof](../03-research/phase-827-entangled-restriction/FINAL-MEMO.md) · Linear transfer fails without additional assumptions. Square-root upper bound and priority pending. All gates OPEN.
+
+## Phase 826 · CLOSED
+
+[Proof](../03-research/phase-826-expectation-transfer/FINAL-MEMO.md) · Sharp for three under preservation. General case and priority pending. All gates OPEN.
+
+## Phase 825 · CLOSED
+
+[Proof](../03-research/phase-825-uniform-bayes-stability/FINAL-MEMO.md) · Uniform stability. Sharp rate and priority pending. All gates OPEN.
+
+## Phase 824 · CLOSED
+
+[Proof](../03-research/phase-824-bayes-restriction/FINAL-MEMO.md) · Quadratic costs separated. Stability and priority pending. All gates OPEN.
+
+## Phase 823 · CLOSED
+
+[Proof](../03-research/phase-823-shared-bath/FINAL-MEMO.md) · Joint port test. Power, hardware and priority pending. All gates OPEN.
+
+## Phase 822 · CLOSED
+
+[Proof](../03-research/phase-822-distributed-actuation/FINAL-MEMO.md) · Conditional actuator. Common bath, hardware and priority pending. All gates OPEN.
+
+## Phase 821 · CLOSED
+
+[Proof](../03-research/phase-821-same-source/FINAL-MEMO.md) · Same-source calibration. Actuator, hardware and priority pending. All gates OPEN.
+
+## Phase 820 · CLOSED
+
+[Proof](../03-research/phase-820-calibration-transfer/FINAL-MEMO.md) · Transfer bound. Independent nuisance audit, device and priority pending. All gates OPEN.
+
+## Phase 819 · CLOSED
+
+[Proof](../03-research/phase-819-blind-field-calibration/FINAL-MEMO.md) · Selective guarantee. Transfer mismatch, device and priority pending. All gates OPEN.
+
+## Phase 818 · CLOSED
+
+[Proof](../03-research/phase-818-staggered-field/FINAL-MEMO.md) · Conditional field separation. Calibration, broader controls and priority pending. All gates OPEN.
+
+## Phase 817 · CLOSED
+
+[Proof](../03-research/phase-817-finite-clock-design/FINAL-MEMO.md) · Constructive margin. Experimentally useful costs, device and priority pending. All gates OPEN.
+
+## Phase 816 · CLOSED
+
+[Proof](../03-research/phase-816-clock-rigidity/FINAL-MEMO.md) · Strict field extension proved. Explicit margin, hardware and priority pending. All gates OPEN.
+
+## Phase 815 · CLOSED
+
+[Proof](../03-research/phase-815-private-timing/FINAL-MEMO.md) · Single point threshold and no-guard comparison. Synchronized optimum, device and priority pending. All gates OPEN.
+
+## Phase 814 · CLOSED
+
+[Proof](../03-research/phase-814-clock-stagger/FINAL-MEMO.md) · Shared clock priced. Device response, guards and priority pending. All gates OPEN.
+
+## Phase 813 · CLOSED
+
+[Proof](../03-research/phase-813-triple-obstruction/FINAL-MEMO.md) · Triple barriers proved. Numerical optimizer, physical timing and priority open. All gates OPEN.
+
+## Phase 812 · CLOSED
+
+[Proof](../03-research/phase-812-differential-skew/FINAL-MEMO.md) · Exact paired cap. Triple optimum, hardware and priority pending. All gates OPEN.
+
+## Phase 811 · CLOSED
+
+[Proof](../03-research/phase-811-harmonic-drift/FINAL-MEMO.md) · Synchronization, hardware and priority pending. All gates OPEN.
+
+## Phase 810 · CLOSED
+
+[Proof](../03-research/phase-810-quantum-threshold/FINAL-MEMO.md) · Quantum threshold converse. Higher harmonics, hardware and priority pending. All gates OPEN.
+
+## Phase 809 · CLOSED
+
+[Proof](../03-research/phase-809-threshold-filter/FINAL-MEMO.md) · Uniform threshold resolved. Quantum storage, priority and hardware pending. All gates OPEN.
+
+## Phase 808 · CLOSED
+
+[Proof](../03-research/phase-808-long-reference/FINAL-MEMO.md) · Long-block bound uniform away from threshold. Joint limit, hardware and priority pending. All gates OPEN.
+
+## Phase 807 · CLOSED
+
+[Proof](../03-research/phase-807-moving-reference/FINAL-MEMO.md) · Fixed-length and bounded-motion results. Long-block converse, device and priority pending. All gates OPEN.
+
+## Phase 806 · CLOSED
+
+[Proof](../03-research/phase-806-block-phase-drift/FINAL-MEMO.md) · Reset cost matched. Within-block drift, device and priority pending. All gates OPEN.
+
+## Phase 805 · CLOSED
+
+[Proof](../03-research/phase-805-collective-phase-frontier/FINAL-MEMO.md) · Collective optimum with vacuum ports. Drift, hardware and priority pending. All gates OPEN.
+
+## Phase 804 · CLOSED
+
+[Proof](../03-research/phase-804-paid-phase-transfer/FINAL-MEMO.md) · Collective readout, device calibration and priority pending. All gates OPEN.
+
+## Phase 803 · CLOSED
+
+[Proof](../03-research/phase-803-quantum-record-recovery/FINAL-MEMO.md) · Two interior probes with tags. Untagged test, paid terminal transfer and priority pending. All gates OPEN.
+
+## Phase 802 · CLOSED
+
+[Proof](../03-research/phase-802-two-point-recovery/FINAL-MEMO.md) · Classical recovery criterion. Quantum outputs, priority and paid transfer pending. All gates OPEN.
+
+## Phase 801 · CLOSED
+
+[Proof](../03-research/phase-801-residual-coherence/FINAL-MEMO.md) · Matched crossover order. Terminal transfer open. All gates OPEN.
+
+## Phase 800 · CLOSED
+
+[Proof](../03-research/phase-800-conversion-order/FINAL-MEMO.md) · First-event bound and matched parity comparison. Residual coherence open. All gates OPEN.
+
+## Phase 799 · CLOSED
+
+[Proof](../03-research/phase-799-conversion-dephasing/FINAL-MEMO.md) · Input visibility and exposed gate noise priced. Concurrent control remains open. All gates OPEN.
+
+## Phase 798 · CLOSED
+
+[Proof](../03-research/phase-798-phase-randomized-memory/FINAL-MEMO.md) · Memory kicks and terminal dephasing priced. Exposed phase noise open. All gates OPEN.
+
+## Phase 797 · CLOSED
+
+[Proof](../03-research/phase-797-finite-storage-life/FINAL-MEMO.md) · Finite lifetime priced under vacuum loss. Independent storage dephasing remains open. All gates OPEN.
+
+## Phase 796 · CLOSED
+
+[Proof](../03-research/phase-796-matched-memory/FINAL-MEMO.md) · Equal memory and coupling budgets give a finite separation. Storage lifetime remains ideal. All gates OPEN.
+
+## Phase 795 · CLOSED
+
+[Proof](../03-research/phase-795-protected-capture/FINAL-MEMO.md) · Small protected coupling preserves the comparison. Fast storage reverses the fixed estimator ranking. All gates OPEN.
+
+## Phase 794 · CLOSED
+
+[Proof](../03-research/phase-794-finite-survivor-risk/FINAL-MEMO.md) · Two-program finite separation with distributed attenuation. Device realism and early access open. All gates OPEN.
+
+## Phase 793 · CLOSED
+
+[Proof](../03-research/phase-793-sequential-scales/FINAL-MEMO.md) · Nonbranching design fits the shot allocation. End-to-end finite precision remains open. All gates OPEN.
+
+## Phase 792 · CLOSED
+
+[Proof](../03-research/phase-792-mixture-calibration/FINAL-MEMO.md) · Statistical order uniform over reset mixtures. Factorial calibration bound impractical. All gates OPEN.
+
+## Phase 791 · CLOSED
+
+[Proof](../03-research/phase-791-ordered-reset/FINAL-MEMO.md) · Unknown common reset, clock and masks handled in order. Distinct slot strengths open. All gates OPEN.
+
+## Phase 790 · CLOSED
+
+[Proof](../03-research/phase-790-clock-transfer/FINAL-MEMO.md) · Unknown clocks and arbitrary masks with a visible slot. Reset uncertainty remains open. All gates OPEN.
+
+## Phase 789 · CLOSED
+
+[Proof](../03-research/phase-789-finite-control-synthesis/FINAL-MEMO.md) · Explicit finite control library with prohibitive worst-case size. Mask pilots transfer for known dynamics. All gates OPEN.
+
+## Phase 788 · CLOSED
+
+[Proof](../03-research/phase-788-adaptive-harmonic-readout/FINAL-MEMO.md) · Downstream bases can be learned at fixed dimension. Continuous upstream synthesis remains open. All gates OPEN.
+
+## Phase 787 · CLOSED
+
+[Proof](../03-research/phase-787-harmonic-information/FINAL-MEMO.md) · First-harmonic score connects subalgebra loss and finite-output continuum risk. Uniform synthesis open. All gates OPEN.
+
+## Phase 786 · CLOSED
+
+[Proof](../03-research/phase-786-mask-information/FINAL-MEMO.md) · General mask law under fixed spectral floor. Singular regime open. All gates OPEN.
+
+## Phase 785 · CLOSED
+
+[Proof](../03-research/phase-785-common-burst/FINAL-MEMO.md) · Hidden bursts can promote three-hit readout. General pattern laws open. All gates OPEN.
+
+## Phase 784 · CLOSED
+
+[Proof](../03-research/phase-784-false-occupancy/FINAL-MEMO.md) · Independent false fills change the effective survival and parity floor. Correlated backgrounds open. All gates OPEN.
+
+## Phase 783 · CLOSED
+
+[Proof](../03-research/phase-783-noisy-survivor-frontier/FINAL-MEMO.md) · Oracle rate with paid pilots under stationary independent rail resets. False occupancy flags open. All gates OPEN.
+
+## Phase 782 · CLOSED
+
+[Proof](../03-research/phase-782-survivor-frontier/FINAL-MEMO.md) · Three regimes under known attenuation and ideal counting. Background errors and calibration remain open. All gates OPEN.
+
+## Phase 781 · CLOSED
+
+[Proof](../03-research/phase-781-loss-during-control/FINAL-MEMO.md) · Distributed attenuation and finite slew still allow a separation in the ideal slot model. Full count frontier open. All gates OPEN.
+
+## Phase 780 · CLOSED
+
+[Proof](../03-research/phase-780-before-attenuation/FINAL-MEMO.md) · Linear survival requires coherent processing before loss in this construction. Hardware and distributed loss remain open. All gates OPEN.
+
+## Phase 779 · CLOSED
+
+[Proof](../03-research/phase-779-local-pair-minimax/FINAL-MEMO.md) · Matching minimax rates for the pair code. Access before loss remains open. All gates OPEN.
+
+## Phase 778 · CLOSED
+
+[Proof](../03-research/phase-778-drift-quotient/FINAL-MEMO.md) · Sharp invariant local information and passive pair saturation. Uniform continuum recovery requires additional structure. All gates OPEN.
+
+## Phase 777 · CLOSED
+
+[Proof](../03-research/phase-777-adaptive-phase-reference/FINAL-MEMO.md) · Uniform joint power assumes a stable external phase origin. Relative inference under drift remains open. All gates OPEN.
+
+## Phase 776 · CLOSED
+
+[Proof](../03-research/phase-776-shared-phase-record/FINAL-MEMO.md) · Labelled records resolve the circle under exact geometry. Joint power only near the target. All gates OPEN.
+
+## Phase 775 · CLOSED
+
+[Proof](../03-research/phase-775-paid-switch-audit/FINAL-MEMO.md) · 20000 pilots and 80000 witness shots exhaust the budget. Continuous inference from the same data remains open. All gates OPEN.
+
+## Phase 774 · CLOSED
+
+[Proof](../03-research/phase-774-symmetrized-analyzers/FINAL-MEMO.md) · Robust controlled test. Phase 775 pays for activity pilots. Phase 776 recovers a continuous phase from labelled records. Phase 777 gives uniform adaptive joint power. Phase 778 identifies the drift quotient and a continuum stability obstruction. Phase 779 matches continuum rates for local pairs. Phase 780 proves a pre-loss interaction advantage. Phase 781 prices distributed loss and slew. Phase 782 matches the joint speed and survival frontier. Phase 783 prices unknown rail resets and attenuation. Phase 784 prices independent false fills. Phase 785 separates common bursts from independent fills. Phase 786 treats arbitrary masks with a spectral floor. Phase 787 gives a rank-uniform harmonic information law. Phase 788 learns downstream bases uniformly in rank. Phase 789 bounds finite synthesis and mask calibration. Phase 790 transfers clock calibration uniformly. Phase 791 adapts to an unknown common reset. Phase 792 removes the common reset restriction. Phase 793 removes factorial calibration branching. Phase 794 certifies a finite model gap. Phase 795 prices protected capture. Phase 796 matches storage resources. Phase 797 prices storage decay. Phase 798 prices memory dephasing. Phase 799 prices pre-access and exposed gate dephasing. Phase 800 bounds first-event information and compares schedules. Phase 801 matches residual and converted information orders. Phase 802 tests classical recovery with four Fisher deficits. Phase 803 gives a folded quantum recovery certificate. Phase 804 prices noisy terminal transfer. Local passive readout priced. Phase 805 solves the passive count frontier with fixed offset calibration. Phase 806 prices block resets for continuous recovery. Phase 807 proves the quarter-turn drift threshold. Phase 808 matches long moving reference rates away from the threshold. Phase 809 resolves uniform threshold scaling. Phase 810 bounds protected quantum records near threshold. Phase 811 resolves synchronized harmonic thresholds. Phase 812 resolves paired skew thresholds. Phase 813 proves strict three-step barriers. Phase 814 resolves a staggered shared-clock schedule. Phase 815 resolves private point sampling and removes long guards. Phase 816 proves strict synchronized field extension beyond π. Phase 817 certifies a finite but impractical schedule. Phase 818 prices a staggered whole-field estimator. Phase 819 prices blind standards and excess noise. Phase 820 tolerates bounded transfer errors. Phase 821 removes the separate standard source. Phase 822 prices a tapped phase actuator. Phase 1827 proves uniform local optimality of the independent equality planes. The global passive comparison remains open. Device feasibility remains open. Priority pending. All gates OPEN.
+
+## Phase 773 · CLOSED
+
+[Proof](../03-research/phase-773-loss-witness/FINAL-MEMO.md) · Trusted witness and low-efficiency loophole. Phase 774 tolerates analyzer mismatch. Next price switch and false-click controls. All gates OPEN.
+
+## Phase 772 · CLOSED
+
+[Proof](../03-research/phase-772-noisy-exchange/FINAL-MEMO.md) · Narrow conditional gap after paid calibration. Phase 773 tests Gaussian support and a local control. Next price analyzer errors. All gates OPEN.
+
+## Phase 771 · CLOSED
+
+[Proof](../03-research/phase-771-exchange-storage/FINAL-MEMO.md) · Long coherent wait reveals two-body disk. Phase 772 prices noisy exchange and calibration. Next test support leakage. All gates OPEN.
+
+## Phase 770 · CLOSED
+
+[Proof](../03-research/phase-770-resonant-orbital-exchange/FINAL-MEMO.md) · Resonant exchange survives centering but is weak. Phase 771 prices exchange storage for a two-body disk. Next test mismatch and dephasing. All gates OPEN.
+
+## Phase 769 · CLOSED
+
+[Proof](../03-research/phase-769-axial-capacitance/FINAL-MEMO.md) · Centered rigid array with explicit limits. Next test orbital dependence. All gates OPEN.
+
+## Phase 768 · CLOSED
+
+[Proof](../03-research/phase-768-energy-shift-frontier/FINAL-MEMO.md) · Energy-priced shifts and control window. Phase 769 tests a centered capacitance layout. Phase 770 identifies resonant exchange. Next price microscopic coherences. All gates OPEN.
+
+## Phase 767 · CLOSED
+
+[Proof](../03-research/phase-767-smooth-contact/FINAL-MEMO.md) · Shorter sufficient duration at higher peak. Phase 768 prices linear shifts by kinetic energy. Next test geometry and switching. All gates OPEN.
+
+## Phase 766 · CLOSED
+
+[Proof](../03-research/phase-766-multimode-loss-stability/FINAL-MEMO.md) · Long-pulse multimode comparison. Phase 767 reduces pulse duration at higher peak control. Next price extensive shifts. All gates OPEN.
+
+## Phase 765 · CLOSED
+
+[Proof](../03-research/phase-765-detuning-reversal/FINAL-MEMO.md) · Static shifts permit a conditional ground-input gap. Phase 766 admits longitudinal mixing at a high pulse cost. Next test extensive shifts. All gates OPEN.
+
+## Phase 764 · CLOSED
+
+[Proof](../03-research/phase-764-resonant-local-contact/FINAL-MEMO.md) · Local transfer with commuting charging phases. Phase 765 prices charge-dependent readout on ground inputs. Next test multimode control. All gates OPEN.
+
+## Phase 763 · CLOSED
+
+[Proof](../03-research/phase-763-matched-orbital-ports/FINAL-MEMO.md) · Common finite orbital ports retain a conditional gap. Phase 764 certifies a finite contact under total-charge interactions. Next test unequal charging. All gates OPEN.
+
+## Phase 762 · CLOSED
+
+[Proof](../03-research/phase-762-exceptional-modes/FINAL-MEMO.md) · Collective rank bound. Match apertures next. All gates OPEN.
+
+## Phase 761 · CLOSED
+
+[Proof](../03-research/phase-761-moment-envelope/FINAL-MEMO.md) · Conditional population gap and low finite audit power. Phase 762 charges rare channels by signal rank. Phase 763 matches orbital ports. Next test local tunnel extraction. All gates OPEN.
+
+## Phase 760 · CLOSED
+
+[Proof](../03-research/phase-760-accepted-pilot-audit/FINAL-MEMO.md) · Selective audit only. Six-particle records do not identify peak transmission. Next seek a moment-based passive benchmark. All gates OPEN.
+
+## Phase 759 · CLOSED
+
+[Proof](../03-research/phase-759-fading-access/FINAL-MEMO.md) · Small conditional gap under capped fading. Common erasure permits direct simulation. Next price nuisance validation. All gates OPEN.
+
+## Phase 758 · CLOSED
+
+[Proof](../03-research/phase-758-unmasked-disk-risk/FINAL-MEMO.md) · Conditional unmasked disk risk separation. Next stress nuisance and early readout. All gates OPEN.
+
+## Phase 757 · CLOSED
+
+[Proof](../03-research/phase-757-spectator-array/FINAL-MEMO.md) · Fixed all-pair conditional gain. Long hops and masked labels remain. Phase 758 compares unmasked disk risk with passive collective readout. Phase 759 tests fading, detuning and early access. Phase 760 separates selective calibration from unidentifiable loss support. Phase 761 bounds collective mixing by observable moments. Next price rare slots by capacity. All gates OPEN.
+
+## Phase 756 · CLOSED
+
+[Proof](../03-research/phase-756-confined-collisions/FINAL-MEMO.md) · Conditional confined gain with paid calibration. Classical simulation survives. Phase 757 prices all Coulomb spectators in a confined model. Next constrain hopping and direct access. All gates OPEN.
+
+## Phase 755 · CLOSED
+
+[Proof](../03-research/phase-755-collision-frontier/FINAL-MEMO.md) · Exact fixed-number frontier. Ideal chiral embedding only. Phase 756 prices confined repulsive controls and calibration. Next constrain spectator couplings. All gates OPEN.
+
+## Phase 754 · CLOSED
+
+[Proof](../03-research/phase-754-interacting-loss-budget/FINAL-MEMO.md) · Arbitrary independent backgrounds obey quadratic order. Phase 755 prices signal-dependent interactions. Next test constrained positive-energy control. All gates OPEN.
+
+## Phase 753 · CLOSED
+
+[Proof](../03-research/phase-753-quadratic-sea-law/FINAL-MEMO.md) · Quadratic order for free seas. Corrects SLO1 normalization. Phase 754 proves quadratic order for arbitrary independent backgrounds. Next test signal-background scattering. All gates OPEN.
+
+## Phase 752 · CLOSED
+
+[Proof](../03-research/phase-752-sea-loss-order/FINAL-MEMO.md) · Growing free seas cannot recover linear information. Next resolve the exponent. All gates OPEN.
+
+## Phase 751 · CLOSED
+
+[Proof](../03-research/phase-751-background-budget/FINAL-MEMO.md) · Bounded accessible occupation forces quadratic loss. Four ports improve contrast. Next test growing occupation. All gates OPEN.
+
+## Phase 750 · CLOSED
+
+[Proof](../03-research/phase-750-exchange-ceiling/FINAL-MEMO.md) · Sharp relaxed slope and quadratic loss for marginally blind pairs. Phase 751 prices accessible occupation for arbitrary passive banks. Phase 752 excludes linear information for blind banks with unbounded quasifree occupation. Phase 753 proves quadratic order uniformly in free sea size. Next test coherent many-body backgrounds. All gates OPEN.
+
+## Phase 749 · CLOSED
+
+[Proof](../03-research/phase-749-dephased-counts/FINAL-MEMO.md) · Joint counts survive memory phase drift but fixed-plane risk is high. Phase 750 bounds arbitrary marginally blind passive pairs. Next test many counters. All gates OPEN.
+
+## Phase 748 · CLOSED
+
+[Proof](../03-research/phase-748-complex-sea-reference/FINAL-MEMO.md) · A shared unknown phase permits global disk reconstruction. The local paid comparison requires a tighter phase range. Next test drift with priced interleaving. All gates OPEN.
+
+## Phase 747 · CLOSED
+
+[Proof](../03-research/phase-747-signed-memory-algebra/FINAL-MEMO.md) · Signed sea calibration survives unknown downstream channels with nonzero response. Pre-control phase can mix the two disk coordinates. Next price quadrature access. All gates OPEN.
+
+## Phase 746 · CLOSED
+
+[Proof](../03-research/phase-746-sea-calibrated-buffer/FINAL-MEMO.md) · A known filled sea removes the prepared reference under specified finite actuator constraints. Phase 747 separates post-write calibration from pre-control phase ambiguity. Phase 748 restores the full disk at a common unknown phase, with a local comparison for small offsets. Phase 749 identifies the disk after memory dephasing but finds high finite-budget risk. Next optimize exchange readout. All four gates OPEN.
+
+## Phase 745 · CLOSED
+
+[Proof](../03-research/phase-745-buffer-calibration/FINAL-MEMO.md) · Four write settings and 8000 independent references preserve a local advantage under a signed population transfer condition. No observed pilot data. Next test reference and actuator errors. All four gates OPEN.
+
+## Phase 744 · CLOSED
+
+[Proof](../03-research/phase-744-coherent-mode-buffer/FINAL-MEMO.md) · Under the specified extra memory controls the paid local Fisher ratio exceeds 1.48 against instantaneous routing. Next price independently calibrated memory transfer and finite actuator response. All four gates OPEN.
+
+## Phase 743 · CLOSED
+
+[Proof](../03-research/phase-743-temporal-routing/FINAL-MEMO.md) · Instantaneous vacuum routing at arbitrary speed preserves the local information ceiling. Next price coherent delays. All four gates OPEN.
+
+## Phase 742 · CLOSED
+
+[Proof](../03-research/phase-742-vacuum-split-information/FINAL-MEMO.md) · Constant vacuum splitting cannot close the local gap with two simultaneous counters. Next price causal temporal routing. All four gates OPEN.
+
+## Phase 741 · CLOSED
+
+[Proof](../03-research/phase-741-adaptive-information/FINAL-MEMO.md) · Local efficient information and finite simulation separate ideal quadrature access from adaptive one-bit physical controls. Next price a second counter. All four gates OPEN.
+
+## Phase 740 · CLOSED
+
+[Proof](../03-research/phase-740-trine-response/FINAL-MEMO.md) · Single-bit response simulation fails. Physical imaginary slope supremum between .016871 and .016874. Next test calibrated estimation over all controls. All four gates OPEN.
+
+## Phase 739 · CLOSED
+
+[Proof](../03-research/phase-739-trine-synthesis/FINAL-MEMO.md) · Filter startup limits mean tight-frame overlap below .837. Compare click rows before claiming a risk cost. All four gates OPEN.
+
+## Phase 738 · CLOSED
+
+[Proof](../03-research/phase-738-matched-plane-risk/FINAL-MEMO.md) · Ideal trine upper .00554 versus every decoder of the paid schedule above .00603. Price the physical cost of approximating these directions next. All four gates OPEN.
+
+## Phase 737 · CLOSED
+
+[Proof](../03-research/phase-737-finite-band-risk/FINAL-MEMO.md) · FBR44–45 settle the entire band. Switched upper below .017054 with 60 slots per change versus fixed-lottery lower above .017061. Next compare matched signal-subspace access under priced calibration. All four gates remain open.
+
+### Historical interim assessments
+
+[Proof](../03-research/phase-737-finite-band-risk/CROSS.md) · Retuned strip risk exceeds .01713 outside (−2.48,−.80) for arbitrary pulse feedback. Full-band lotteries remain open.
+
+[Proof](../03-research/phase-737-finite-band-risk/STREAMS.md) · At 8.75 any nonlinear feedback receiver confined to rows 0 and 2 with at most 51000 draws each loses under the strip law. FBR43 removes the caps with a different law.
+
+[Proof](../03-research/phase-737-finite-band-risk/STRIP.md) · Four fixed affine screens passed. The continuous strip law admits a 322-point surrogate within 1e-8 uniformly over disk-valued feedback policies. Unrestricted full-band risk remains open.
+
+[Proof](../03-research/phase-737-finite-band-risk/HORIZON.md) · At 8.5 an optimized 100000-shot feedback tree still requires the correction. The prior has tiny spread, so the strict gap does not supply the required minimax scale.
+
+### Impasse audit for full-band separation
+
+The repeated bottleneck is a single law hard at every frequency before private selection. Interval-specific minima, pair reweighting, constant first scores and local derivative equality cannot be substituted for that law. More tiny-gap examples will not certify a .017022 floor. Screen candidate signal-dependent calibration laws against the policies in FBR18, FBR21, FBR29 and FBR33 before investing in a uniform lower certificate. Advance on evidence of a surviving law plus a policy-uniform bound, an improved mixed upper certificate, or a competitive fixed-frequency lottery on the entire disk. Preserve the matched signal-space and physical gates separately.
+
+[Proof](../03-research/phase-737-finite-band-risk/POLICY.md) · Count reduction and the all-prior equality criterion apply at arbitrary finite horizons. The optimal tree at 8.5 for a three-shot witness still loses information under local relaxation. The full-band long-horizon comparison is open.
+
+[Proof](../03-research/phase-737-finite-band-risk/RECORD.md) · Fixed counts saturate the full local formula at 8.5. A legal feedback tree has a positive correction at any horizon from three trials onward. Strongly opposed centered calibration laws fail the witness test.
+
+[Proof](../03-research/phase-737-finite-band-risk/SMOOTH.md) · Unrestricted estimator risk exceeds .017263 on [−10,6] and .009107 on the full band. The fixed-matrix product-prior score ceiling is below .01695 at 8.25. [Proof](../03-research/phase-737-finite-band-risk/FIELD.md) · The field optimum equals a bias and sensitivity minimum. A physical policy at 8.5 defeats the smooth law even beyond score methods.
+
+[Proof](../03-research/phase-737-finite-band-risk/DUAL.md) · A common prior excludes arbitrary initial detuning lotteries with adaptive pulses if the reported conditional mean has degree at most two in each normalized coordinate. The unrestricted game still requires a nonlinear bound.
+
+[Proof](../03-research/phase-737-finite-band-risk/FOUR.md) · At 100000 trials mixed risk <.017663 versus >.01779 on any preset .02 interval. [Proof](../03-research/phase-737-finite-band-risk/MIXTURE.md) · Switching survives 200 lost slots per change against the two-window lottery. A common prior for the full band remains open. [Proof](../03-research/phase-737-finite-band-risk/EDGES.md) · Cross-pairing rescues frequency 2 but the matrix allocation dual excludes the matrix-allocated affinity method on this support at 1.25. [Proof](../03-research/phase-737-finite-band-risk/POSTERIOR.md) · The full virtual posterior clears this obstacle throughout [1.25,3], including 100 slots lost per change. [Proof](../03-research/phase-737-finite-band-risk/CHORD.md) · A fixed row at −10 defeats that prior on its entire convex hull. Any common witness above .017022 must exceed .00023 RMS distance from every feasible segment in the FBR16 response metric. [Proof](../03-research/phase-737-finite-band-risk/CHAIN.md) · Four boxes work across two separated bands even with within-band feedback. Two pulses at −5.5 defeat this support for the full-band problem. This only compares four available pulse shapes with known transfer.
+
+## Alignment review after 736
+
+**OPEN** · All [four gates](25-GRAND-GOAL.md). [736](../03-research/phase-736-fixed-detuning-band/FINAL-MEMO.md) advances III and IV by testing continuous disk reconstruction with unknown gain and intercept. Switching wins at large horizons within four controls. The decisive comparison at 100000 trials remains open, as do switching costs and matched signal-space access. Prioritize that budget over tighter asymptotic constants. No inference here settles I (joint preparation and recovery law) or II (paired and interacting continuum witness). Priority awaits full-source review.
+
+## Alignment review after 709
+
+**OPEN** · [Four gates](25-GRAND-GOAL.md). The older current-test headings below refer to their own phases.
+
+- I. [694](../03-research/phase-694-restricted-phase-access/FINAL-MEMO.md) separates decision visibility and continuous Fisher information. A common preparation, restriction and recovery theorem for this experiment remains open.
+- II. [700](../03-research/phase-700-filled-rail-score/FINAL-MEMO.md) computes exchange noise for a quasifree sea. Its law does not demonstrate an interacting or paired advantage.
+- III. [695](../03-research/phase-695-band-phase-slope/FINAL-MEMO.md) leaves an invisible envelope phase. [707](../03-research/phase-707-randomized-drift/FINAL-MEMO.md) estimates a restricted moving shift under matching assumptions.
+- IV. Finite control and shot bounds alone cannot certify an advantage. The present receiver uses driven ramps and a reference.
+
+**Access comparison** · [708](../03-research/phase-708-matched-access-test/FINAL-MEMO.md) separates the joint risk from marginal and fixed two-mode records. Unrestricted input POVMs can simulate known detector channels. [709](../03-research/phase-709-phase-relocation/FINAL-MEMO.md) gives a matched 48-mode programmable loader simulation under the stated caps and nuisance assumptions. Upstream sea excitation is unnecessary for this record. Both receivers still access occupied modes.
+
+**Next decision** · Test a fixed bank with post-capture processing or a nonmultiplicative interaction outside the simulation. Require a risk separation or an explicit simulation. Preserve the frozen comparison and avoid inferring a many-body advantage from the marginal gap. Priority and physical validation remain open.
+
+
+**Beyond Wick** [091](../03-research/phase-091-paired-mixture-witness/FINAL-MEMO.md) and [092](../03-research/phase-092-local-record-test/FINAL-MEMO.md) give separate convex Gaussian and local table tests for a different source. [093](../03-research/phase-093-chiral-interaction/FINAL-MEMO.md) bounds their joint power with effective scattering, a frozen sea and ideal controls. [094](../03-research/phase-094-correlated-counts/FINAL-MEMO.md) treats independent bath counting. [095](../03-research/phase-095-resolved-sea/FINAL-MEMO.md) proves strict loss and asymptotic recovery for a separate dynamic sea coupled to the CD1 disk. [096](../03-research/phase-096-bath-bandwidth/FINAL-MEMO.md) proves the fixed-count tracial RMS edge rate. [097](../03-research/phase-097-lost-bath/FINAL-MEMO.md) bounds spectator recovery loss linearly in inefficiency even on the sharp sea. [098](../03-research/phase-098-delayed-bath-record/FINAL-MEMO.md) removes the signal wait for randomized parity and prices gain calibration. [099](../03-research/phase-099-thermal-delay/FINAL-MEMO.md) separates warm spectator risks at 100000 shots. [100](../03-research/phase-100-single-bath-counter/FINAL-MEMO.md) covers every centered temperature with one auxiliary bit. [101](../03-research/phase-101-leaky-capture/FINAL-MEMO.md) includes leaky capture and a conditional signal converter. [102](../03-research/phase-102-causal-aperture/FINAL-MEMO.md) obstructs early output and approximates terminal records. [103](../03-research/phase-103-stored-interaction/FINAL-MEMO.md) prices a projected causal coupling but admits a classical phase simulation. [104](../03-research/phase-104-two-bath-bases/FINAL-MEMO.md) excludes a common disk for coherent cold modes on the unit standard. [105](../03-research/phase-105-steering-receipt/FINAL-MEMO.md) prices a separate trusted test. [106](../03-research/phase-106-mixed-disk-threshold/FINAL-MEMO.md) simulates every weak reconstruction target across all bath bases. [107](../03-research/phase-107-weak-channel-test/FINAL-MEMO.md) excludes a common instrument on weak antipodes in exact data. [108](../03-research/phase-108-weak-shot-cost/FINAL-MEMO.md) excludes the required two-basis power within budget. [109](../03-research/phase-109-branch-channel-disk/FINAL-MEMO.md) gives a common-instrument disk. [110](../03-research/phase-110-causal-phase-swap/FINAL-MEMO.md) changes the interaction and basis. [111](../03-research/phase-111-weak-gain-calibration/FINAL-MEMO.md) prices a conditional weak calibration within 100000 shots. [112](../03-research/phase-112-restricted-recovery/FINAL-MEMO.md) excludes gains over unrestricted intact decisions and gives exact controlled recovery. [113](../03-research/phase-113-feedback-alphabet/FINAL-MEMO.md) gives the sharp finite-message fraction. [114](../03-research/phase-114-switch-response/FINAL-MEMO.md) gives sufficient response floors for a specified register. [115](../03-research/phase-115-thermal-rate-floor/FINAL-MEMO.md) separates thermal mode cost from generator bandwidth. [116](../03-research/phase-116-uncertain-register/FINAL-MEMO.md) tolerates unknown matrix capture damping. [117](../03-research/phase-117-rotating-capture/FINAL-MEMO.md) solves fixed-row peak optimization. [118](../03-research/phase-118-pole-certificate/FINAL-MEMO.md) certifies pole limits. [119](../03-research/phase-119-sampled-register/FINAL-MEMO.md) certifies 160 holds. [120](../03-research/phase-120-digital-drive/FINAL-MEMO.md) supplies finite words with nominal reset. [121](../03-research/phase-121-detuned-windows/FINAL-MEMO.md) trades speed for detuning with four held cells. [122](../03-research/phase-122-reference-compression/FINAL-MEMO.md) removes secret auxiliary randomization but admits a small quantum simulator. [123](../03-research/phase-123-reference-entropy/FINAL-MEMO.md) prices branch contrast relative to invariant references and exhibits an equilibrium-loaded rival. [124](../03-research/phase-124-thermal-loading/FINAL-MEMO.md) prices quadratic loading. [125](../03-research/phase-125-quartic-loading/FINAL-MEMO.md) extends the minimum work face. [126](../03-research/phase-126-continuum-loading/FINAL-MEMO.md) retains a contrast gap above 0.042 on four thermal packets. [127](../03-research/phase-127-causal-loading/FINAL-MEMO.md) gives causal transfer. [128](../03-research/phase-128-switching-work/FINAL-MEMO.md) bounds bare work but wider tuning beats the quartic protocol. [129](../03-research/phase-129-interface-spectrum/FINAL-MEMO.md) prices phase modulation. [130](../03-research/phase-130-feedback-sorting/FINAL-MEMO.md) shows a reset-priced feedback rival. [131](../03-research/phase-131-thermal-charge-flag/FINAL-MEMO.md) isolates a four-rail disk. [132](../03-research/phase-132-unflagged-disk/FINAL-MEMO.md) bounds risk below 0.000070 with trusted phases. [133](../03-research/phase-133-paired-rail-invariants/FINAL-MEMO.md) identifies the invariant radius. [134](../03-research/phase-134-relative-disk/FINAL-MEMO.md) estimates relative overlap under shared drift. [135](../03-research/phase-135-port-calibration/FINAL-MEMO.md) calibrates fixed port phase. [136](../03-research/phase-136-block-phase-rate/FINAL-MEMO.md) matches minimax rates under block resets. [137](../03-research/phase-137-sequential-disk/FINAL-MEMO.md) gives sharp sequential information regions. [138](../03-research/phase-138-finite-memory-gap/FINAL-MEMO.md) separates finite risks with known coherence. [139](../03-research/phase-139-priced-memory-standard/FINAL-MEMO.md) prices stationary real memory noise with trusted pilots. [140](../03-research/phase-140-internal-memory-probe/FINAL-MEMO.md) supplies conditional probes. [141](../03-research/phase-141-complex-memory/FINAL-MEMO.md) prices arbitrary fixed phase alignment. [142](../03-research/phase-142-predictable-memory/FINAL-MEMO.md) controls predictable drift under concealed assignment. [143](../03-research/phase-143-protected-memory-axis/FINAL-MEMO.md) gives a sharp central bound for unitary encoders. [144](../03-research/phase-144-filtered-memory/FINAL-MEMO.md) extends the central law to general instruments. [145](../03-research/phase-145-protected-drift/FINAL-MEMO.md) bounds protected risk at mean real coherence 0.84. [146](../03-research/phase-146-passive-rail-code/FINAL-MEMO.md) spreads one noisy orbital. [147](../03-research/phase-147-destructive-probe/FINAL-MEMO.md) prices a destructive tap. [148](../03-research/phase-148-hidden-rail-probe/FINAL-MEMO.md) conceals assignment but finds a classical pilot simulator. [149](../03-research/phase-149-complement-witness/FINAL-MEMO.md) gives a sharp channel witness. [150](../03-research/phase-150-joint-transfer-test/FINAL-MEMO.md) combines a classical test with a conditional finite risk bound. [151](../03-research/phase-151-observed-transfer/FINAL-MEMO.md) gives a count certificate and selection attack. [152](../03-research/phase-152-priced-abstention/FINAL-MEMO.md) prices abstention. [153](../03-research/phase-153-source-tags/FINAL-MEMO.md) replaces flags with source labels. [154](../03-research/phase-154-destructive-certificate/FINAL-MEMO.md) bounds all-run risk under a 0.96 effective-gain floor. [155](../03-research/phase-155-unequal-capture/FINAL-MEMO.md) bounds unequal capture. [156](../03-research/phase-156-early-mixing/FINAL-MEMO.md) restores exact calibration by early mixing. [157](../03-research/phase-157-phase-tolerant-tags/FINAL-MEMO.md) prices residual phase errors. [158](../03-research/phase-158-common-phase-tags/FINAL-MEMO.md) cancels arbitrary shared phases. [159](../03-research/phase-159-bypass-calibration/FINAL-MEMO.md) removes double-failure bias. [160](../03-research/phase-160-differential-characters/FINAL-MEMO.md) separates erasure from cancellation. [161](../03-research/phase-161-phase-spread-law/FINAL-MEMO.md) bounds sensitivity. [162](../03-research/phase-162-phase-demodulation/FINAL-MEMO.md) resolves cancelling modes. [163](../03-research/phase-163-adaptive-masks/FINAL-MEMO.md) prices adaptive compensation. [164](../03-research/phase-164-drifting-masks/FINAL-MEMO.md) handles exogenous drift with aligned aggregate directions. [165](../03-research/phase-165-jump-guard/FINAL-MEMO.md) handles a persistent sign inversion. [166](../03-research/phase-166-adjacent-transfer/FINAL-MEMO.md) gives matching asymptotic rates for multiple sign changes. [167](../03-research/phase-167-heralded-sign/FINAL-MEMO.md) heralds a known-rail sign. [168](../03-research/phase-168-bracketed-retries/FINAL-MEMO.md) prices retries at finite jump budgets. [169](../03-research/phase-169-smooth-heralds/FINAL-MEMO.md) bounds fresh-lead leakage. [170](../03-research/phase-170-repeated-stream/FINAL-MEMO.md) bounds repeated leads. [171](../03-research/phase-171-thermal-stream/FINAL-MEMO.md) allows thermal receivers. [172](../03-research/phase-172-thermal-output/FINAL-MEMO.md) bounds guarded output noise. [173](../03-research/phase-173-touching-windows/FINAL-MEMO.md) eliminates thermal guards. [174](../03-research/phase-174-dephased-anchors/FINAL-MEMO.md) prices storage dephasing. [175](../03-research/phase-175-spectator-calibration/FINAL-MEMO.md) calibrates equal visibility. [176](../03-research/phase-176-paired-routing/FINAL-MEMO.md) permits unequal visibility. [177](../03-research/phase-177-joint-parity/FINAL-MEMO.md) treats correlated signs. [178](../03-research/phase-178-complement-noise/FINAL-MEMO.md) treats quantum dephasing. [179](../03-research/phase-179-flat-slater/FINAL-MEMO.md) allows population transfer. [180](../03-research/phase-180-algebra-certificate/FINAL-MEMO.md) certifies the signed complement algebra. [181](../03-research/phase-181-unsigned-memory/FINAL-MEMO.md) prices sign ambiguity. [182](../03-research/phase-182-relational-minimax/FINAL-MEMO.md) solves product sign histories. [183](../03-research/phase-183-correlated-memory/FINAL-MEMO.md) treats joint memory at high contrast. [184](../03-research/phase-184-error-cosets/FINAL-MEMO.md) solves arbitrary contrast by a linear program. [185](../03-research/phase-185-contrast-shells/FINAL-MEMO.md) evaluates stable signs. [186](../03-research/phase-186-contrast-scaling/FINAL-MEMO.md) resolves scaling. [187](../03-research/phase-187-redundant-storage/FINAL-MEMO.md) resolves reduced load under private coding. [188](../03-research/phase-188-correlated-certification/FINAL-MEMO.md) separates accepted error from marginal inference. [189](../03-research/phase-189-optimal-rejection/FINAL-MEMO.md) gives sharp rejection overhead. [190](../03-research/phase-190-acceptance-frontier/FINAL-MEMO.md) prices universal throughput. [191](../03-research/phase-191-trajectory-calibration/FINAL-MEMO.md) prices external phases. [192](../03-research/phase-192-colored-storage/FINAL-MEMO.md) prices colored storage noise. [193](../03-research/phase-193-smooth-rail-echo/FINAL-MEMO.md) controls slow offsets. [194](../03-research/phase-194-interacting-chain/FINAL-MEMO.md) handles diagonal interactions on a chain. [195](../03-research/phase-195-signed-chain/FINAL-MEMO.md) controls coherent hopping. [196](../03-research/phase-196-persistent-bath/FINAL-MEMO.md) permits persistent storage baths. [197](../03-research/phase-197-live-fermi-bath/FINAL-MEMO.md) embeds a continuum storage sea. [198](../03-research/phase-198-compact-sea-witness/FINAL-MEMO.md) excludes convex Gaussian mixtures. [199](../03-research/phase-199-sea-correlation-test/FINAL-MEMO.md) prices a dedicated test. [200](../03-research/phase-200-occupied-line-loader/FINAL-MEMO.md) realizes causal extraction. [201](../03-research/phase-201-single-sea-test/FINAL-MEMO.md) permits line reuse and a local gate. [202](../03-research/phase-202-finite-slew-test/FINAL-MEMO.md) prices coherent imperfections. [203](../03-research/phase-203-thermal-device-audit/FINAL-MEMO.md) audits generator scales. [204](../03-research/phase-204-thermal-peak-limit/FINAL-MEMO.md) bounds the required peak. [205](../03-research/phase-205-braked-loading/FINAL-MEMO.md) prices control tolerances. [206](../03-research/phase-206-overlapping-couplers/FINAL-MEMO.md) allows smooth leakage within pairs. [207](../03-research/phase-207-continuous-handoff/FINAL-MEMO.md) prices register handoff. [208](../03-research/phase-208-source-attribution/FINAL-MEMO.md) separates reference classes. [209](../03-research/phase-209-reflection-memory/FINAL-MEMO.md) gives exact memory bounds. [210](../03-research/phase-210-approximate-reference/FINAL-MEMO.md) bounds approximate substitution. [211](../03-research/phase-211-logarithmic-apertures/FINAL-MEMO.md) gives a robust dimension bound. [212](../03-research/phase-212-resolution-converse/FINAL-MEMO.md) proves the resolution converse. [213](../03-research/phase-213-peak-memory-law/FINAL-MEMO.md) prices passive controls. [214](../03-research/phase-214-adaptive-memory/FINAL-MEMO.md) controls adaptive trees. [215](../03-research/phase-215-smooth-stream/FINAL-MEMO.md) removes depth and width dependence. [216](../03-research/phase-216-scattered-stream/FINAL-MEMO.md) covers side-local quartic scattering. [217](../03-research/phase-217-causal-impurity/FINAL-MEMO.md) covers continuous internal impurity interactions. [218](../03-research/phase-218-calibrated-phase/FINAL-MEMO.md) prices calibrated phase recovery. [219](../03-research/phase-219-sea-assisted-phase/FINAL-MEMO.md) supplies common-stream assistance at extreme resolution. [220](../03-research/phase-220-coded-sea/FINAL-MEMO.md) gives polynomial sufficiency below exponent four. [221](../03-research/phase-221-sea-peak-converse/FINAL-MEMO.md) proves polynomial necessity for fixed passive references. [222](../03-research/phase-222-finite-phase-test/FINAL-MEMO.md) gives a conditional finite-loss test. [223](../03-research/phase-223-mirror-peak/FINAL-MEMO.md) prices matched coherence. [224](../03-research/phase-224-joint-flag-decoding/INTERIM.md) recovers one mismatch. [Block analysis](../03-research/phase-224-joint-flag-decoding/BLOCK-OBSTRUCTION.md) excludes saturation. [Dual constraint](../03-research/phase-224-joint-flag-decoding/DUAL-LOCALITY.md) requires a late-local term. [Polar cost](../03-research/phase-224-joint-flag-decoding/POLAR-COST.md) settles the optimal switch and all scores above bypass. [225](../03-research/phase-225-coherent-encoder/FINAL-MEMO.md) lowers the switch by coherent encoding. Forced use at t>0.31 in 224, the general scalar threshold, hardware validation and priority remain OPEN. [226](../03-research/phase-226-channel-polar/FINAL-MEMO.md) gives a variational law and an improved achievable threshold.
+
+**Current test** [081](../03-research/phase-081-four-rail-correlation/FINAL-MEMO.md) compares two simultaneous output occupations with between-shot adaptation. The calibrated advantage needs stable visibility, known endpoint standards and an ideal source family. [082](../03-research/phase-082-adaptive-rails/FINAL-MEMO.md) extends the bound to within-shot feedback for two resolved occupations. [083](../03-research/phase-083-correlation-disk/FINAL-MEMO.md) identifies two continuous quadratures with fixed phase. [084](../03-research/phase-084-cross-calibration/FINAL-MEMO.md) handles calibrated cross-talk on the smaller square and demonstrates a drift obstruction. [085](../03-research/phase-085-capture-action/FINAL-MEMO.md) bounds action and [086](../03-research/phase-086-smooth-converter/FINAL-MEMO.md) provides sufficient model speeds. [087](../03-research/phase-087-blind-interleaving/FINAL-MEMO.md) permits time variation independent of blinded preparation scheduling under average promises. [088](../03-research/phase-088-matched-attenuation/FINAL-MEMO.md), [089](../03-research/phase-089-phase-cycled-risk/FINAL-MEMO.md) and [090](../03-research/phase-090-drifting-complex-gain/FINAL-MEMO.md) establish a separate matched-loss comparison at 80 percent with conditional mean gain at least 0.60. This is not an advantage over an ideal passive receiver or a witness against Slater mixtures. Device validation, source realization, optimal bandwidth and general reconstruction remain OPEN.
+
+**Current evidence** [074](../03-research/phase-074-coherent-angle/FINAL-MEMO.md) and [075](../03-research/phase-075-band-coherence/FINAL-MEMO.md) prove strict delayed-decision gains over orbital dephasing. The second requires ideal local charge-conserving channels, a cap-dependent aperture and unrestricted pre-disclosure processing. [076](../03-research/phase-076-passive-storage/FINAL-MEMO.md) supplies passive linear processing under a small sea occupation cap. [077](../03-research/phase-077-occupied-filter/FINAL-MEMO.md) shows a filled port can improve the dephased benchmark for balanced gains. [078](../03-research/phase-078-environment-stability/FINAL-MEMO.md) removes the exponential mode-count penalty from one aperture bound. General occupied auxiliaries, priority, size at realistic budgets and extension to continuous reconstruction are OPEN.
+
+**Grand Goal · OPEN** [Four gates and dependencies](25-GRAND-GOAL.md). Phase 069 proves exact finite-action normal duality. Phase 070 extends it to compact estimation under a common statistical model. Phase 071 bounds restricted decision loss via recovery and rules out a uniform entropy converse. Phase 072 gives the hybrid memory threshold. Phase 073 prices finite labels for a continuum of axes. Phase 074 proves an ambient coherence gain in tracial CAR. Phase 075 transfers a strict gain to a finite window above a sharp sea with charge conservation. Phase 076 proves a passive separation at low sea occupation. Phase 077 identifies a filled-port exception for reweighted sources. Phase 078 gives linear stability with independent gauge-invariant quasifree environments. Phase 079 extends stability to pairing. Phase 080 solves simple Majorana contrast retention and its passive one-counter price. Phase 081 separates paired and passive two-counter estimation on a continuous fixed-charge family. Phase 082 covers two-step feedback and locates a third-count boundary. Phase 083 identifies a disk of correlations and exposes an angular nuisance. Phase 084 bounds calibrated risk under cross-talk and exposes drift. Phase 085 prices integrated capture action. Phase 086 supplies sufficient finite control budgets. Phase 087 protects against exogenous drift. Phase 088 distinguishes common and unmatched attenuation. Phase 089 proves a conditional matched 80 percent comparison. Phase 090 prices exogenous drift. Phase 091 gives a trusted convex Gaussian witness. Phase 092 tests local records. Phase 093 controls a projected chiral interaction. Phase 094 derives the pair hierarchy. Phase 095 resolves a dynamic spectator sea. Phase 096 prices tracial readout. Phase 097 bounds lossy recovery. Phase 098 removes signal waiting and prices calibration. Phase 099 covers a warm spectator. Phase 100 covers the sharp edge with one bath counter. Phase 101 prices leaky capture. Phase 102 separates streaming from terminal synthesis. Phase 103 prices a stored interaction and finds a classical simulation. Phase 104 classifies hidden disks. Phase 105 prices a conditional steering test. Phase 106 simulates weak targets. Phase 107 distinguishes common instruments. Phase 108 excludes the weak two-basis budget. Phase 109 gives a branch and phase disk. Phase 110 gives a conditional switchable receiver. Phase 111 prices weak calibration. Phase 112 bounds intact and recovered decisions. Phase 113 prices the feedback alphabet. Phase 114 gives sufficient component bounds. Phase 115 bounds thermal mode cost. Phase 116 covers unknown matrix leakage. Phase 117 solves fixed-row control. Phase 118 certifies pole limits. Phase 119 prices a sampled register. Phase 120 supplies the sampled table. Phase 121 trades capture updates for stationary detuning. Phase 122 bounds public readout and compresses quantum references. Phase 123 prices gate-invariant reference entropy. Phase 124 prices passive loading. Phase 125 extends the minimum work segment. Phase 126 preserves the gap in a thermal continuum. Phase 127 bounds causal delivery. Phase 128 bounds switching work and defeats a budget-only advantage. Phase 129 prices sidebands. Phase 130 breaks the extension to feedback. Phase 131 isolates four-rail information. Phase 132 bounds destructive reconstruction risk. Phase 133 identifies the invariant radius. Phase 134 reconstructs relative overlap. Phase 135 cancels fixed port phase. Phase 136 prices phase stability. Phase 137 gives exact sequential Fisher regions. Phase 138 separates finite risks. Phase 139 prices logical pilot calibration. Phase 140 supplies internal probes. Phase 141 aligns unknown stationary phase. Phase 142 prices predictable drift. Phase 143 prices phase uncertainty by a convex hull. Phase 144 rules out filtering gains. Phase 145 bounds protected risk at 0.84. Phase 146 protects a passive receiver. Phase 147 prices destructive calibration. Phase 148 distinguishes concealment from certification. Phase 149 certifies complement transfer. Phase 150 combines certification and estimation. Phase 151 certifies observed transfer. Phase 152 prices abstention. Phase 153 replaces charge flags with source labels. Phase 154 bounds destructive certification and risk. Phase 155 bounds unequal capture. Phase 156 restores gain matching by early mixing. Phase 157 prices loss and phase mismatch. Phase 158 cancels common phases. Phase 159 prices unbiased bypass calibration. Phase 160 resolves differential characters. Phase 161 prices phase spread. Phase 162 resolves scalar cancellation. Phase 163 prices adaptive masks. Phase 164 prices aggregate drift. Phase 165 handles one sign step. Phase 166 proves a sign-schedule minimax rate. Phase 167 heralds a known-rail sign. Phase 168 prices sign retries. Phase 169 bounds smooth-window leakage. Phase 170 prices correlated streams. Phase 171 prices thermal noise. Phase 172 bounds thermal output. Phase 173 removes thermal guards. Phase 174 prices dephasing. Phase 175 reuses spectator counts. Phase 176 handles unequal storage. Phase 177 handles correlated signs. Phase 178 treats quantum dephasing. Phase 179 permits population transfer. Phase 180 certifies the complement algebra. Phase 181 prices sign ambiguity. Phase 182 solves product sign histories. Phase 183 prices correlated memory. Phase 184 solves all contrasts by linear programming. Phase 185 counts contrast shells. Phase 186 solves full-load scaling. Phase 187 gives a coded rate criterion. Phase 188 separates calibration from accepted error. Phase 189 solves rejection overhead. Phase 190 prices universal delivery. Phase 191 calibrates external phase trajectories. Phase 192 prices Gaussian storage. Phase 193 prices smooth echo control. Phase 194 handles a sparse interacting chain. Phase 195 controls coherent hopping. Phase 196 prices persistent memory. Phase 197 embeds a live Fermi bath. Phase 198 gives a compact witness. Phase 199 prices a common correlation test. Phase 200 realizes occupied-line capture. Phase 201 permits line reuse. Phase 202 prices thermal and coherent imperfections. Phase 203 audits hardware scales. Phase 204 bounds required peak rate. Phase 205 prices braking. Phase 206 permits overlapping couplers. Phase 207 prices finite handoff. Phase 208 separates reference classes. Phase 209 gives exact cut rank. Phase 210 prices approximate substitution. Phase 211 certifies robust memory at extreme resolution. Phase 212 gives a resolution converse. Phase 213 bounds memory by peak coupling. Phase 214 controls adaptive trees. Phase 215 eliminates depth and width costs. Phase 216 prices local scattering. Phase 217 prices a causal impurity. Phase 218 prices delayed calibration. Phase 219 supplies entanglement from a common stream. Phase 220 gives polynomial peak sufficiency. Phase 221 proves polynomial necessity for separate passive references. Phase 222 gives a conditional finite test. Phase 223 prices matched coherence sharply. Phase 224 solves orthogonal Bell decoding. The off-diagonal case is settled. Phase 224 also settles zero late-local polar terms. The exact advantage threshold is now proved. Forced use below the useful regime remains open. Phase 225 lowers the switch by coherent control. Phase 226 reduces general channels and lowers the achievable switch. Phase 227 excludes an entangled interval. Phase 228 prices the common decoder. Phase 229 prices both mismatches. Phase 230 rules out isotropic saturation. Phase 231 proves uniform relative rigidity. Phase 232 lowers the achievable boundary through a correlated center. Phase 233 proves the exact family switch and quadratic onset. Phase 234 lowers the achievable boundary by independent rotations. Phase 235 excludes free-phase gains through 0.348521. Phase 236 raises the exclusion to 0.392023. Phase 237 characterizes simultaneous saturation. Phase 238 proves the exact off-diagonal optimum. Phase 239 bounds failed-flag tilt for traceless passing unitaries. Phase 240 proves strict separation above the tilted exclusion root. Phase 241 proves a sharp fixed-sender polar price. Phase 242 proves a fixed-sender crossing. Phase 243 proves optimized three-symbol separation. Phase 244 proves memory rigidity at ideal coherence. Phase 245 proves a classical plateau and sharp slope. Phase 246 brackets the coherence transition. Phase 247 lowers the threshold upper bound to 0.568730. Phase 248 excludes all paired gains through 0.2986239. Phase 249 proves a plateau beyond 32 percent. Phase 250 proves the rare-effect law. Phase 251 excludes earlier crossings for the reflection family. Phase 252 gives the exact encoder response. Phase 253 extends the covariance law to normal local encoders. Phase 254 proves the spectator support law. Phase 255 proves the signal-only disturbance frontier. Phase 256 prices sea loading. Phase 257 prices finite band and thermal loading. Phase 258 constructs causal emission and capture. Phase 259 prices dispersive propagation and output depolarization. Phase 260 proves frame-dependent unequal-rail disturbance. Phase 261 proves a positive-transfer frame gap. Phase 262 proves delayed-erasure advantage. Phase 263 certifies a gap at two percent control-bit error. Phase 264 prices vacuum calibration. Phase 265 bounds both calibrated errors below 3.3 percent at the CAT2 design. Phase 266 brackets the calibration collision. Phase 267 proves a strict axis-record gain. Phase 268 proves coherent separation and unassisted completeness. Phase 269 proves a strict entangled setting advantage. Phase 270 proves local two-phase Fisher trace advantage. Phase 271 separates finite calibrated risks for balanced channels. Phase 272 separates unequal contrast risks with common drift. Phase 273 prices the two-rail envelope. Phase 274 bounds packet capture cost. Phase 275 prices joint decoding. Phase 276 excludes separable readout. Phase 277 bounds weak mixing and port cost. Phase 278 proves strong exchange gain at equal contrasts. Phase 279 proves unequal passive exchange gain. Phase 280 proves a finite passive Bayes gain. Phase 281 removes narrow contrast calibration. Phase 282 prices local preparation. Phase 283 prices packet emission and routing. Phase 284 compresses the router to three paths. Phase 285 bounds lossy routing. Phase 286 balances replicated loss. Phase 287 handles tied losses in vacuum. Phase 288 covers occupied packet fields. Phase 289 derives the correlated count generator. Phase 290 proves a sharp incident rank for a hidden pair witness. Phase 291 proves a loss-induced rank transition. Phase 292 certifies a rank-one score above budget. Phase 293 reaches 40000 signal shots with assumed calibration. Phase 294 prices mask extinction in a changed receiver. Phase 295 prices passive cross-talk in 99999 trials. Phase 296 bounds interacting analyzer errors with private pilots. Phase 297 bounds leakage with soft pilot penalties. Phase 298 prices an independent side monitor. Phase 299 prices finite monitor response. Phase 300 derives the high-pass threshold and cost onset. Phase 301 proves a common stationary onset coefficient. Phase 302 derives the boundary quotient. Phase 303 resolves merging windows and an unstable inverse. Phase 304 proves a stationary minimax rate. Phase 305 brackets stationary finite risk. Phase 306 controls predictable drift. Phase 307 separates joint and single-port slope risk. Phase 308 proves a private memory separation. Phase 309 bounds noisy binary effects. Phase 310 reverses the gap with active duplication. Phase 311 separates passive strategies by memory. Phase 312 classifies classical score memory. Phase 313 removes the qubit spectral floor. Phase 314 proves finite-dimensional equivalence. Phase 315 bounds the electronic memory dimension. Phase 316 narrows the electronic memory range to 13–19. Phase 317 narrows the range to 15–19. Phase 318 proves the 16–19 bracket. Phase 319 proves local lifting and bounded full-node return. Phase 320 proves five private bits are necessary and sufficient (dimension 17–19). Phase 321 bounds four-bit loss at 100000 shots. Phase 322 prices common readout calibration. Phase 323 separates randomized and fixed wiring. Phase 324 prices finite switch response. Phase 325 bounds continuum switching leakage. Phase 326 removes the phase drive under monotone settling. Phase 327 prices passive transfer and finds an upstream ambiguity. Phase 328 identifies the stationary scale fiber and prices upstream standards. Phase 329 gives blind Wick tests and a continuum ambiguity. Phase 330 tests convex Gaussian and local mixtures with joint electronics. Phase 331 prices setting leakage and imperfect charge phase. Phase 332 replaces joint leakage calibration with a post-response audit. Phase 333 caps trusted retrieval at 1800 pairs. Phase 334 strengthens the local simulation bound. Phase 335 prices sparse one-bit retrieval. Phase 336 removes the extra reply and target symbols. Phase 337 prices conditional setting bias. Phase 338 separates known bias from hidden dependence. Phase 339 distinguishes trusted completion from local certification. Phase 340 proves a twelve-pair minimum with local validity. Phase 341 transfers the audit to eight sparse designs. Phase 342 separates hit and full simulation costs under sparse audits. Phase 343 prices two-sided retrieval and proves a mismatch-only separation. Phase 344 separates audit channels and rejects block-average leakage. Phase 345 prices monitored bursts and exposes unobserved bypasses. Phase 346 handles uncertain monitor response and exposes continuum blind directions. Phase 347 prices causal residual leakage. Phase 348 prices the pointwise drive envelope. Phase 349 separates energy observation from fresh setting leakage. Phase 350 certifies the exposure window. Phase 351 bounds decision leakage. Phase 352 separates information and decision optimizers. Phase 353 prices a triangular signal set. Phase 354 establishes global attainment and a unique crossing. Phase 355 enforces paired local decisions. Phase 356 prices joint table exclusions. Phase 357 proves a sharp worst-case measurement count. Phase 358 proves necessary saturation and a strict split. Phase 359 eliminates all saturation exceptions. Phase 360 gives singular conditions and finite-switch approximation. Phase 361 excludes common switch accumulation. Phase 362 constrains individual terminal switches. Phase 363 handles free terminal rails. Phase 364 excludes terminal accumulation. Phase 365 excludes accumulation without recurrent rail contact. Phase 366 proves finite switching. Phase 367 bounds correlation-assisted gain. Phase 368 bounds passive information. Phase 369 isolates common drift cancellation. Phase 370 separates continuous differential coherences. Phase 371 lifts the family above a sharp sea. Phase 372 separates aperture recovery from incident information. Phase 373 gives finite two-channel recovery. Phase 374 prices hybrid access and exposes a waveform bandwidth barrier. Phase 375 lowers waveform costs with one temporal port per channel. Phase 376 prices differential calibration. Phase 377 models causal release. Phase 378 prices emitter phase freedom. Phase 379 separates pooled release from integrated coupling. Phase 380 reverses the weak estimator comparison under shared drive caps. Phase 381 optimizes ideal pooled information. Phase 382 prices uniform vacuum loss. Phase 383 prices common loss calibration. Phase 384 prices radial side records. Phase 385 overturns the fixed estimator with coherent batches. Phase 386 separates ideal collective storage. Phase 387 bounds coherent carry size. Phase 388 prices common-phase field records. Phase 389 prices commuting phase faults. Phase 390 halves controlled phases. Phase 391 tolerates stable common offsets. Phase 392 prices affine drift and serial throughput. Phase 393 handles Lipschitz drift and bounded control. Phase 394 removes count feedback. Phase 395 prices shared pilot and field misses. Phase 396 proves population identifiability. Phase 397 bounds finite joint calibration. Phase 398 separates reconstruction from nuisance testing. Phase 399 gives an asymptotic radius law. Phase 400 prices finite rotation risk. Phase 401 links tagged estimation to entropy loss and recovery. Phase 402 characterizes exact tag compatibility. Phase 403 gives uniform excess stability. Phase 404 identifies the entropy sharing cost. Phase 405 constructs common finite recovery. Phase 406 solves scalar alphabet cost. Phase 407 proves arbitrary-dependence compression. Phase 408 gives intrinsic chart rates. Phase 409 resolves ideal band tomography. Phase 410 supplies causal delay and timing bounds. Phase 411 prices common response matching. Phase 412 separates pilot and reference errors. Phase 413 identifies the phase-block threshold. [Phase 737](../03-research/phase-737-finite-band-risk/FINAL-MEMO.md) proves a full-band minimax separation at 100000 slots with three paid switches. Phase 738 shows ideal matched-weight signal access beats every decoder of the specific paid schedule. Phase 739 bounds matched tight-frame overlap under filter startup. Phase 740 excludes trine simulation even with arbitrary physical phase and binary postprocessing. Phase 741 separates calibrated local information and finite record simulation. Phase 742 excludes constant vacuum splitting even with both count records. Phase 743 extends the ceiling to arbitrary time-local routing. Phase 744 proves a conditional-model information advantage with two extra coherent memory modes. Phase 745 charges independent reference shots and controls unknown storage mixing. Phase 746 replaces the prepared calibration state with the filled sea under known actuator poles. Next test uncertain write transfer. See [227](../03-research/phase-227-entangled-exclusion/FINAL-MEMO.md) for the entangled exclusion and [228](../03-research/phase-228-decoder-deficit/FINAL-MEMO.md) for the common receiver bound. [229](../03-research/phase-229-joint-deficit/FINAL-MEMO.md) prices both mismatch losses simultaneously. [230](../03-research/phase-230-saturation-rigidity/FINAL-MEMO.md) excludes isotropic saturation and strengthens the joint bound. [231](../03-research/phase-231-uniform-rigidity/FINAL-MEMO.md) proves a uniform relative gap with a negligible numerical constant. [232](../03-research/phase-232-central-spectrum/FINAL-MEMO.md) lowers the achievable switch to at most 0.416762293354. [233](../03-research/phase-233-global-switch/FINAL-MEMO.md) proves sharpness within the ACP2 receiver family. [234](../03-research/phase-234-second-rotation/FINAL-MEMO.md) lowers the sufficient threshold to 0.401121631462. [238](../03-research/phase-238-outer-envelope/FINAL-MEMO.md) proves the IBR2 switch exact for all common-basis off-diagonal polar settings. All four gates remain open.
+
+**Route A · bounded conclusion** [Result](24-MODULAR-RESULT.md) · [Audit](23-MODULAR-AUDIT.md) · [Objective](22-GOAL.md). Phases 052–068 establish a conditional access law and limits on its interpretation. Priority and device validation remain open. Phase 039 is independent.
+
+[068](../03-research/phase-068-phase-hull/FINAL-MEMO.md) One fixed pair attains the randomized guarantee for three modes and the coupling hull gives the exact phase threshold.
+
+[067](../03-research/phase-067-robust-test/FINAL-MEMO.md) A fixed pair exceeds even the informed retained-mode ceiling in a matched three-orbital test.
+
+[066](../03-research/phase-066-loss-normality/FINAL-MEMO.md) Uniform loss on the infinite sea has no normal output in the original vacuum closure although finite gate statistics agree.
+
+[065](../03-research/phase-065-chiral-locality/FINAL-MEMO.md) A neutral chiral interval and its matched time trace are indistinguishable at one station while a spatial baseline can test propagation.
+
+[064](../03-research/phase-064-local-decisions/FINAL-MEMO.md) A shared local record requires compatible optimal effects and a commutator bound quantifies failure without a trace.
+
+[063](../03-research/phase-063-relative-spectrum/FINAL-MEMO.md) Identical weighted relative spectra allow opposite reader rankings while the full ideal testing curve recovers the angles in a two-level family.
+
+[062](../03-research/phase-062-parity-access/FINAL-MEMO.md) Total parity spans the invisible kernel of all proper mode algebras and can hide a strict gain at fixed rank-two contrast.
+
+[061](../03-research/phase-061-higher-correlations/FINAL-MEMO.md) Identical midpoint modular flow and one-body data allow distinct optimal scores when coincidence contrasts differ.
+
+[060](../03-research/phase-060-robust-planes/FINAL-MEMO.md) Both robust optima are attained and releasing both modes strictly improves the guarantee exactly when the residual hull excludes zero.
+
+[059](../03-research/phase-059-fixed-reader/FINAL-MEMO.md) A fixed pair and decoder beat the calibrated signal plane uniformly for conjugate signals under an edge budget.
+
+[058](../03-research/phase-058-ordered-window/FINAL-MEMO.md) Every nonconstant ordered sea forces gain on bounded time sets and a moment budget gives a uniform four-mode span.
+
+[057](../03-research/phase-057-ordered-filling/FINAL-MEMO.md) Four fixed calibration modes suffice to detect every strict gain for ordered line fillings.
+
+[056](../03-research/phase-056-blind-calibration/FINAL-MEMO.md) Finite windows permit uniform coupling estimates while unrestricted stationary line fillings can hide a fixed gain.
+
+[055](../03-research/phase-055-thermal-chart/FINAL-MEMO.md) A calibrated four-mode count ratio distinguishes thermally equivalent modular charts despite stable mode losses.
+
+[054](../03-research/phase-054-thermal-crossover/FINAL-MEMO.md) Positive temperature preserves fixed-pulse excess on the line but suppresses it under joint dilation.
+
+[053](../03-research/phase-053-aperture-limit/FINAL-MEMO.md) Fixed-pulse excess gain vanishes with the tails while joint dilation preserves it exactly.
+
+[052](../03-research/phase-052-modular-access/FINAL-MEMO.md) Modular invariance characterizes binary retention and spectral tails calibrate a two-counter gain.
+
 
 **26 December 2026** · [Operational result and limits](21-FOUNDATIONAL-RESULT.md) · [Objective](20-GOAL.md). The common measurement constraint is established within standard quantum mechanics. Priority for a separate foundational law is unestablished. Calibration remains open.
 
@@ -7,9 +4468,9 @@
 
 **Program status** OPEN
 
-**Latest phase** [051](../03-research/phase-051-access-kernel/README.md) CLOSED
+**Latest phase** [2016](../03-research/phase-2016-paired-fibres/README.md) CLOSED
 
-**Active phase** 039. Tighten the calibration launch-count interval.
+**Active phase** 1864 (displacement open), 1827 (parked), 224 and independent 039.
 
 PROVED · [PA1](../03-research/phase-040-publication-audit/RECOVERY.md) gives a recovery certificate. The internal challenge ruled out a unit prefactor for the fixed extension. OPEN · optimal constants and independent priority for recovery.
 

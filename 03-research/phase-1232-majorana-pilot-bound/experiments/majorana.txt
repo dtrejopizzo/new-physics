@@ -1,0 +1,2 @@
+Null 237/1250 alternative 5277/25000
+Exact controlled angles through eight controls, two failing strings per width

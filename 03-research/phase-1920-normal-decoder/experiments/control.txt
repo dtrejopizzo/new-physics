@@ -1,0 +1,5 @@
+1/5 Petz 12/25 corrected 1494/3125 best 2/5 disk 1/2
+1/2 Petz 3/8 corrected 189/512 best 1/4 disk 1/2
+3/4 Petz 7/32 corrected 3521/16384 best 1/8 disk 1/2
+99/100 Petz 199/20000 corrected 1590049601/160000000000 best 1/200 disk 1/2
+1 Petz 0 corrected 0 best 0 disk 1/2

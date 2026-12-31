@@ -1,0 +1,2 @@
+# Search · 2026-12-30
+Read after design. Project and context screen for first click, random occupied and random particle located 1630, with 1636 B closest for centered counts. GS idx/2612 failed reauthentication. Web query linear optics discrimination first photon detection necessary conditions returned [Simple criteria for the implementation of projective measurements with linear optics](https://doi.org/10.1103/PhysRevA.69.012302), abstract on exact projective implementation. No theorem imported. Full text, fermionic analogues and priority pending.

@@ -1,0 +1,2 @@
+# Search
+2026-12-30. Project, routes and context searched for fixed carry, binary pointer, three-copy disk and spin 3/2. [1713](../../phase-1713-passive-interleaving/) covers pair counting. [1725](../../phase-1725-spin-envelope/) supplies spin chains. GS idx/2612 refresh failed. Web excluding arxiv.org on collective qubit SIC measurements and two-copy Fisher bounds surfaced [photonic collective measurements](https://doi.org/10.1038/s41467-018-03849-x), search extract only. No imported quantitative claim. Priority OPEN.

@@ -1,0 +1,1 @@
+alias bound 102063/78125000 coverage > .994, conditional power > .99, pulses 495000

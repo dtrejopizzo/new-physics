@@ -1,0 +1,2 @@
+# Screening
+2026-12-29. Read 1527 and 1528. Local transfer entropy and no-transfer branch search including context returned these immediate predecessors. GS idx/2612 failed noninteractive reauthentication. No TeX reviewed. Web query on entropy change under pinching surfaced Hayashi's quantum information textbook in a secondary index, snippet only. No priority inference. Audit entropy exchange, unitary cosine-sine decomposition, relative entropy of coherence, source coding and repeatable channels independently.

@@ -1,0 +1,8 @@
+1024 prefix decompositions
+pulse 7 leaf 512 variance 475 loss ppm ceiling 34009
+pulse 8 leaf 512 variance 445 loss ppm ceiling 31993
+pulse 9 leaf 512 variance 420 loss ppm ceiling 31900
+pulse 10 leaf 512 variance 400 loss ppm ceiling 32740
+pulse 11 leaf 512 variance 380 loss ppm ceiling 34027
+pulse 12 leaf 512 variance 365 loss ppm ceiling 35523
+pulse 14 leaf 512 variance 335 loss ppm ceiling 38734

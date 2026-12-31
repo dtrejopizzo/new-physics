@@ -1,0 +1,3 @@
+# Bibliography
+
+2026-12-27. GS quant-ph metadata query for electron quantum optics, electronic Mach-Zehnder and flying electrons. J. Dressel, Y. Choi and A. N. Jordan, Measuring Which-Path Information with Coupled Electronic Mach-Zehnder Interferometers (2011 preprint 1105.2587). GS idx/1105 shard 003, tex/1105/arXiv_src_1105_003.tex.tar.xz, TeX SHA256 007e4a1ea2dd6a72bb14f58cf17aadd95fa810aa54fe7d2ebe17399068da2576, revision unspecified. CITED lines 56–64 and 374–378 describe Coulomb-induced phase and tunable path readout. Neither controlled electronic phase nor basis switching is claimed as original. Remaining priority checks include fermionic memory gates, channel certification and patents.

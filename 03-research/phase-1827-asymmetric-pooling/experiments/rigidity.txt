@@ -1,0 +1,11 @@
+zero intercept 7/90
+zero slope 17/45
+one tilt 11/90
+one eigenvalue 124/225
+one tail 17/45
+large mixing 47/11250
+two at projection 1151/28980
+two endpoint 425981/141139845
+three 49/5625
+four 1457/9900
+rotation 12725/432

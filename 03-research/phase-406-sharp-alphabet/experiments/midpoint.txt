@@ -1,0 +1,6 @@
+1 exact scalar half distance 1/8
+2 exact scalar half distance 1/32
+3 exact scalar half distance 1/72
+8 exact scalar half distance 1/512
+16 exact scalar half distance 1/2048
+32 exact scalar half distance 1/8192

@@ -1,0 +1,4 @@
+monitor scalar readings 15360000 science and blanks 79200
+tail norm bound 9/327680 safe science risk upper 365293/4669440
+false acceptance below 1/20000, false rejection near nominal below 1/5000
+fixed schedule necessary trials per command at least 261

@@ -1,0 +1,4 @@
+1/50000 port floor ppm 5113 timed floor ppm 5294
+1/100000 port floor ppm 4517 timed floor ppm 5294
+1/200000 port floor ppm 4219 timed floor ppm 5294
+finite floor ppm 5137

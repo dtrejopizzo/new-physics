@@ -1,0 +1,1 @@
+parity counts above 2.1 [3, 2]

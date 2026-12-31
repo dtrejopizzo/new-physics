@@ -1,0 +1,9 @@
+no pilots upper millionths 3771
+angle 0 floor, shared upper, pilot-only drift upper (millionths) 0 3771 6444
+angle 1/20 floor, shared upper, pilot-only drift upper (millionths) 4983 17455 21046
+angle 1/10 floor, shared upper, pilot-only drift upper (millionths) 19734 41139 52902
+angle 1/5 floor, shared upper, pilot-only drift upper (millionths) 75790 118506 171775
+angle 2/5 floor, shared upper, pilot-only drift upper (millionths) 255374 393242 636057
+segment 2/5 upper millionths 4445
+segment 1 upper millionths 12917
+segment 7/5 upper millionths 131068

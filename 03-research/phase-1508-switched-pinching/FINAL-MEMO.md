@@ -1,0 +1,24 @@
+# CLOSED · Selective exposure separates continuous experiments
+## Record check
+[Coverage](bibliography/). DERIVED. Reopen 1507-4. Use 1507 A's fixed complementary source, t in [.398,.4], independent identical baths, fixed storage duration D and homogeneous independent unobserved Poisson events of mean Γ per reference. Each event dephases the complete occupation word. Pulses, fractions, estimator and general derivative bound are post-design. No interventions on the environment.
+
+## SW1508A · PROVED · Static minimax obstruction
+For one fixed basis the channel is the identity with probability exp(−Γ), otherwise full pinching by idempotence. Grant the simulator these independent labels. With all other parameters held fixed even adaptive basis choices between apertures and collective final measurements follow by parameter-independent processing. Thus endpoint record TV is at most N exp(−20) by coupling. On the common mass of the endpoint laws the average squared error for log Γ is at least (log 2)²/4 by completing the square. Hence worst risk exceeds .118 at N=100000. This assumes the full duration on each use, no intermediate access, no event flags and no register bypass with tunable exposure.
+
+## SW1508B · PROVED · Two simultaneous contrasts
+Write Z_ij for the difference of occupation numbers i and j. Measure all output b and reference d occupations and report X=−Z12(b)Z12(d), Y=−Z34(b)Z34(d), both bounded by one in modulus. Initially the reference word is uniform over six pairs and the signal is its complement. Conditional on the word, the line output occupation mean is t times the input bit plus a bath term independent of that word (mixed field terms vanish by gauge invariance). The bath term cancels against the centered reference contrast. Four of six words split each pair. Thus before storage both means are m=2t/3.
+
+In the toggling frame rotate modes 1,2 by a real π/4 mixing for the final plateau of fraction α=1/32, returning to identity. In the ideal zero-duration pulse limit the rotated pinching annihilates Z12 since the rotated difference is entirely off-diagonal. The initial basis fixes it. Both bases fix Z34. Backward propagation therefore gives means mv,m with v=exp(−αΓ). For actual pulses of duration βD each, β=1/100000, use initial fraction 1−α−2β and the same plateau. Ramp angle as π(1−cos(πu))/8 in normalized pulse time u and reverse for return. Peak angular speed and acceleration bounds are π²/(8βD) and π³/(8β²D²) almost everywhere. Y is unchanged exactly. Conditional on no pulse jump, plateau and initial jumps retain their original laws by independent increments. Consequently |EX−mv|≤4βΓ≤.0016. These are finite control requirements, potentially severe.
+
+## SW1508C · PROVED · Continuous risk separation
+Estimate t by 1.5 times sample mean Y with RMS at most 1.5/√N. Project mean X divided by max(.26,mean Y) onto the feasible v interval. Since m>.26, clipping and the triangle inequality give RMS error at most (2/√N+.0016)/.26 for v. Invert to log Γ. The absolute slope of v against log Γ is x exp(−x), x=αΓ, minimized at an endpoint by differentiation and above .33 throughout. Thus log risk is below .0086, uniformly including the bath nuisance. This excludes simulation by any static experiment under A. The t guarantee is only an upper bound and gives no superiority for estimating survival or electronic phase. Shorter adjustable static durations would remove the specific saturation argument.
+
+## SW1508D · PROVED · General dissipative sensitivity
+On Hilbert–Schmidt space let K(b,a) propagate the toggling-frame generator −Γ Q(s) on normalized time, Q the orthogonal complement of any piecewise continuous orthogonal pinching projection independent of Γ. Include idle ancillas by tensor identity. Bounded generators give a norm-convergent time-ordered series dominated by exp(Γ), differentiable termwise on compact intervals by the differentiated exponential majorant. With K=K(1,0), insertion of one derivative yields
+
+    |<u, Γ K' v>| ≤ ½ sqrt[(||u||²−||K* u||²)(||v||²−||K v||²)].
+
+Indeed integrate −Γ times the inner product of Q K(1,s)*u and Q K(s,0)v. The forward squared norm derivative is −2Γ times the squared projected norm and the backward derivative has opposite sign. Integral Cauchy–Schwarz proves the bound with equality exactly for linearly dependent projected paths in L² (including a zero path). This controls Hilbert–Schmidt response, without a dimension-free trace or Fisher conclusion. It applies also on a separable continuum one-particle space with such bounded projections, without establishing a physical continuum implementation.
+
+## Decision
+The accessible experiment depends on when the basis changes. This is calibration information. Next demand a direct comparison for continuous electronic phase risk with identical nuisance and control budgets, allowing a variable-duration static control. Priority and hardware feasibility remain OPEN.

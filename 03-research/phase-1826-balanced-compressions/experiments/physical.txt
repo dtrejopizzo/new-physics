@@ -1,0 +1,26 @@
+sites 1 entries 21 den 25
+axis 1 size 8 nonzero 24
+axis 2 size 8 nonzero 24
+information floor in 1e-9 640000000 640000000
+per retained mode floor in 1e-9 250000000
+sites 2 entries 273 den 625
+axis 1 size 47 nonzero 135
+axis 2 size 88 nonzero 296
+information floor in 1e-9 1003984761 933354028
+per retained mode floor in 1e-9 252257654
+sites 3 entries 2097 den 140625
+axis 1 size 145 nonzero 481
+axis 2 size 324 nonzero 1412
+information floor in 1e-9 1416748421 1112906079
+per retained mode floor in 1e-9 247036572
+sites 4 entries 13633 den 390625
+axis 1 size 323 nonzero 1217
+axis 2 size 880 nonzero 4592
+information floor in 1e-9 1844060690 1224130478
+per retained mode floor in 1e-9 239702435
+sites 5 entries 80449 den 244140625
+axis 1 size 641 nonzero 2657
+axis 2 size 1996 nonzero 11884
+information floor in 1e-9 2277437803 1301168255
+per retained mode floor in 1e-9 232982165
+six-copy normalized floor in 1e-9 465964330

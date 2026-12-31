@@ -1,0 +1,2 @@
+# Screening
+2026-12-29. Start with 1531 and 1525. Local nonunital storage and polarized bath searches including context gave the immediate predecessor. GS idx/2612 failed noninteractive reauthentication. No TeX inspected. Journal web query on thermal reset returned [Physical Limits of Heat-Bath Algorithmic Cooling](https://doi.org/10.1103/PhysRevLett.94.120501), PRL 94 (2005), abstract screening only. No priority claimed for population sorting. Audit Kraus spans, tensor transitivity, cooling and finite-depth memory independently.

@@ -1,0 +1,11 @@
+action 0 information floor in trillionths 7358550135912
+action 1 information floor in trillionths 6982444188899
+action 2 information floor in trillionths 7358550135912
+action 3 information floor in trillionths 6933980620864
+action 4 information floor in trillionths 5600402834884
+slack True 70303960627448
+slack True 30980722730122
+slack True 2051095967017
+slack True 281
+slack True 280
+price and allocation bounds passed

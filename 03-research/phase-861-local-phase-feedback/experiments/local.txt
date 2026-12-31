@@ -1,0 +1,6 @@
+midpoint pilots 2 scaled loss lower 13139 in thousandths
+midpoint pilots 4 scaled loss lower 6574 in thousandths
+midpoint pilots 8 scaled loss lower 3287 in thousandths
+midpoint pilots 16 scaled loss lower 1643 in thousandths
+scaled orientation upper millionths 270946
+scaled total upper millionths 3937543

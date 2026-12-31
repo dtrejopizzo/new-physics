@@ -1,0 +1,8 @@
+Bernstein 4 191/50 79/25 53/25 24/25
+Bernstein 2448/125 9488/375 164132/5625 57214/1875 164132/5625 9488/375 2448/125
+L T optimum fixed flexible 7/10 188/375 901/1125 34/45 8/9
+finite lower 1569377/2007000
+fixed flag longitudinal 36/25
+balanced direct charge enumeration OK
+flexible finite lower 396639487/450000000
+two-partner subtraction OK

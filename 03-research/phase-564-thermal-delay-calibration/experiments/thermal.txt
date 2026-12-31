@@ -1,0 +1,4 @@
+calibration exponent milli floor 20876
+calibration exponent milli floor 9625
+direct exponent milli floor 5523
+direct exponent milli floor 12687

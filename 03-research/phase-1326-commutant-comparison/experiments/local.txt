@@ -1,0 +1,2 @@
+36 sectors; passive normalization and identity crossing
+third-root decomposition dimensions 2 through 7

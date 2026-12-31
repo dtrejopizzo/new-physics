@@ -1,0 +1,7 @@
+swap phases and Toffoli exponents exact
+2 1 selected transpositions
+3 6 selected transpositions
+4 27 selected transpositions
+5 110 selected transpositions
+6 430 selected transpositions
+7 1652 selected transpositions

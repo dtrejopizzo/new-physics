@@ -1,0 +1,2 @@
+pencil margin lower bound 128729/3600000
+36 exact canonical, energy and pointer controls passed

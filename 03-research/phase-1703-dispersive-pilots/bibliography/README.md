@@ -1,0 +1,2 @@
+# Coverage
+2026-12-30. Research and context searches for dispersive pilots, dispersion moments and pilot dispersion found 581 (slew) and 1335 (flight audit), with 1702 as direct baseline. GS idx/2612 failed token refresh. Publisher search electron quantum optics wavepacket dispersion returned [Sub-phonon-period compression of electron pulses for atomic diffraction](https://doi.org/10.1038/ncomms9723), Nature Communications (2015), snippet on temporal broadening only. No imported theorem. Full text, phase moment extremizers, spectroscopy and priority audit pending.

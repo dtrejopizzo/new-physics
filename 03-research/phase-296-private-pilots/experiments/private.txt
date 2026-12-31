@@ -1,0 +1,2 @@
+Signal probability 19/25 pilot probability per word-setting 1/200
+Null < 0.046, miss < 0.05 at summed error <= 1/150000

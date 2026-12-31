@@ -1,0 +1,8 @@
+-9/10 adjacent phase 1/40 three-site gain 1/800
+-1/3 adjacent phase 1/6 three-site gain 1/18
+0 adjacent phase 1/4 three-site gain 1/8
+1/3 adjacent phase 1/3 three-site gain 2/9
+9/10 adjacent phase 19/40 three-site gain 361/800
+4 diagonal residual l1 5/54
+16 diagonal residual l1 672605/28697814
+64 diagonal residual l1 13412827423017626893194723005/2289122546861674989771899392854

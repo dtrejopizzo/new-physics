@@ -1,0 +1,2 @@
+second moments 19/324 7/324 1/324
+gain ppm floor 983258 exponent floor 4616

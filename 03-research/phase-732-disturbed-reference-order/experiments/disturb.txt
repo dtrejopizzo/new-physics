@@ -1,0 +1,2 @@
+gain correction cost below 1193977/1960000
+root saving 153/2000

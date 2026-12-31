@@ -1,0 +1,2 @@
+# Coverage
+2026-12-29. Read before proof. Routes and project including 01-context searched for differential mismatch, lossy parity, phase ambiguity and bounded phase error. Phase 505 concerns another endpoint model. GS idx/2612 failed noninteractive reauthentication. APS parity and loss search returned [PRA 95 053837](https://doi.org/10.1103/PhysRevA.95.053837) on optical estimation, snippet only. No full-text, robust statistics or priority clearance.

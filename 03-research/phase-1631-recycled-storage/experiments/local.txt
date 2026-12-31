@@ -1,0 +1,10 @@
+343 local block and rank-one identities
+9/10 0 upper millionths 178411
+9/10 1/2 upper millionths 186497
+9/10 1 upper millionths 178411
+19/20 0 upper millionths 115764
+19/20 1/2 upper millionths 116988
+19/20 1 upper millionths 115764
+49/50 0 upper millionths 90272
+49/50 1/2 upper millionths 90420
+49/50 1 upper millionths 90272

@@ -1,0 +1,5 @@
+survival [961,963]/1000: n risk < 3.975 and radial term < 0
+independent n risk < 4.1
+survival <= 918/1000: n risk > 4.11
+loss exponent bracket 1937/50000 31/800
+loss exponent bracket 1711/20000 2139/25000

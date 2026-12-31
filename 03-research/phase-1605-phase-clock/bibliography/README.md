@@ -1,0 +1,2 @@
+# Priority screen
+2026-12-30. Read after design. Local phase pilot and phase standard search including context reached 532, 910 and 1187. GS idx/2612 failed noninteractive reauthentication. Web search sine state optimal multipass phase estimation led to Berry and Wiseman (2000), Optimal states and almost optimal adaptive measurements for quantum interferometry, preprint quant-ph/0009117, abstract only. Sine probes are prior tools. No independent priority clearance.

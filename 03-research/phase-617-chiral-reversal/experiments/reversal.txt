@@ -1,0 +1,4 @@
+signal fraction 1/2 shared 1/2 unmatched 1/4
+signal fraction 24/25 shared 24/25 unmatched 24/625
+signal fraction 1 shared 1 unmatched 0
+tail upper 195/16777216 four-arm error 12/25

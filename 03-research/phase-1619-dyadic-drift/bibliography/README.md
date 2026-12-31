@@ -1,0 +1,2 @@
+# Priority screen · 2026-12-30
+Read after design. No exact phrase hits from the project and context query in design. GS idx/2612 failed noninteractive reauthentication. External search for chirplet path pursuit detection smooth chirps lower bound unknown frequency drift minimax surfaced Detecting Highly Oscillatory Signals by Chirplet Path Pursuit (gr-qc/0604017, search abstract only). Graph search lead, no theorem imported. Full text, versions, historical priors, quantum lower bounds and citation checks remain OPEN.

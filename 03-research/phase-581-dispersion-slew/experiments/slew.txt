@@ -1,0 +1,3 @@
+triangles 48 trapezoids 10
+duration strictly below 921554502345
+nominal threshold 1/500000000

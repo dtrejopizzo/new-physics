@@ -1,0 +1,3 @@
+clean ceiling ppb 438
+maximum interaction plus overhead 921902079643
+mid-band amplitude error ppm 60919

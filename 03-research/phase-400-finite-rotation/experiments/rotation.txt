@@ -1,0 +1,2 @@
+small angle 3/500 upper ceiling and lower floor in trillionths 657707834 657862075
+large angle 3/1250 upper ceiling and lower floor in trillionths 657110182 657141072

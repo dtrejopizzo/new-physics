@@ -1,0 +1,1 @@
+Pauli characters, 804 spectral bounds, 101 sharp mixtures and audit margins passed

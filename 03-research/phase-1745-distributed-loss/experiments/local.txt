@@ -1,0 +1,6 @@
+relative variance 100099/10295010019799901
+innovation TV trillionths 30463
+block mean photons 260000000 run 19500000000 drive TV trillionths 39696
+windows 484565 TV ceiling trillionths 4070158
+risk ceiling trillionths 25719758
+unit rectangle and triangle coefficients 1/3 23/60

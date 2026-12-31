@@ -1,0 +1,2 @@
+# Coverage
+2026-12-30. Research and context search for sine/cosine aperture and Dirichlet gates followed by Gramian and backward propagator found 1287 B and 1288 on passive synthesis. GS idx/2612 failed reauthentication. Publisher search for passive quantum memory returned Yamamoto and James, [Zero-dynamics principle for perfect quantum memory in linear networks](https://doi.org/10.1088/1367-2630/16/7/073032), NJP 16 (2014), publisher excerpt on passive systems. Methodological precedent only. Full text, fermionic implementations and priority audit pending.

@@ -1,0 +1,2 @@
+frames 360 Gram entries 1200 trials 99360
+risk 4733399516825987/38415556800000000 upper thousandths 124

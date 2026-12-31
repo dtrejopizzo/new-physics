@@ -1,0 +1,5 @@
+commuting half distance 1/8
+dimension 1 alphabet 32 entropy lower 1/98304 upper 3/2048
+dimension 2 alphabet 1024 entropy lower 1/196608 upper 3/2048
+dimension 4 alphabet 1048576 entropy lower 1/393216 upper 3/2048
+dimension 8 alphabet 1099511627776 entropy lower 1/786432 upper 3/2048

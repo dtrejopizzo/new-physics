@@ -1,0 +1,2 @@
+# Coverage
+2026-12-29. Start with 1507 D, then 1506 D. Local switched/dynamic/two pinching phrase search including context found no exact earlier heading. GS idx/2612 listing failed at token refresh, no TeX reviewed. Journal search for controlled dephasing noise estimation and optimal interaction time surfaced [PRA 106 022425](https://doi.org/10.1103/PhysRevA.106.022425), abstract only on control noise spectroscopy. Screening lead only. Equivalent duration designs, channel estimation, historical and citation searches pending. No priority claim.

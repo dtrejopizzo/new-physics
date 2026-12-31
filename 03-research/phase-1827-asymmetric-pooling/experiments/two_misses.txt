@@ -1,0 +1,3 @@
+convex segment endpoint slack 1147493/98482800
+closed intervals 13 maximum depth 5 least margin 63631/246396480
+uniform excess coefficient 23/57600

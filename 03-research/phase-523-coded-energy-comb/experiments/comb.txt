@@ -1,0 +1,5 @@
+pairs 32640
+upper 227107 ppm rounded down
+transfer 694678 ppm rounded down
+lossy 446005 ppm rounded down
+gap 218898 ppm rounded down

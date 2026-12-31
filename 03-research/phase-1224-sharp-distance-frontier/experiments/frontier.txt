@@ -1,0 +1,2 @@
+First clipping distance strictly between 21/100 and 23/100
+Two-sided error below 1/20

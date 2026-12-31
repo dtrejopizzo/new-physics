@@ -1,0 +1,5 @@
+relative denominator 10 support 4 sufficient qubits 2
+relative denominator 100 support 8 sufficient qubits 4
+relative denominator 1000 support 11 sufficient qubits 6
+relative denominator 10000 support 14 sufficient qubits 7
+offset and limiting threshold OK

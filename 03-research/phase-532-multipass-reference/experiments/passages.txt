@@ -1,0 +1,4 @@
+floor 93896 ppm floored
+radius 36271 ppm floored
+failure 4952 ppm floored
+shots 60000 uses 90000 radians 7/640

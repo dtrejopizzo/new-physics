@@ -1,0 +1,2 @@
+# Coverage
+Read after design. On 2026-12-29 searched the record including context for conditional minors and coherent spectators. Direct sources are [1456](../../phase-1456-passive-gap/FINAL-MEMO.md) and [1457](../../phase-1457-charge-decoder/FINAL-MEMO.md). GS arxiv-kb-tex/idx/2612 failed reauthentication before listing. No TeX inspected. APS search for fermionic linear optics and Slater rank returned no usable match in the excerpt inspected. Priority OPEN including adaptive linear optics and constrained quantum estimation.

@@ -1,0 +1,2 @@
+# Bibliography
+2026-12-30. Searched tree, context and routes for operator posterior, posterior operator and quantum posterior mean. GS physics quant-ph annual 2023–26 headings on Bayesian quantum estimation, decision theory and Bayesian multiparameter estimation. Title leads 2310.12762, 2401.14900, 2412.05245 and especially 2511.16645. No claim of priority. Full comparison to Bayesian joint estimation and quantum statistical decisions OPEN.

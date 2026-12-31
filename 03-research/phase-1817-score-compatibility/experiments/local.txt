@@ -1,0 +1,3 @@
+V vs V 4096 OK
+C vs V 4096 OK
+slack 33/625 ceiling 23/33 ratio 276/275

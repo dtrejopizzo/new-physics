@@ -1,0 +1,10 @@
+witness bias upper millionths 41258
+length 100 groups 1000 fixed schedule upper millionths 97100
+length 200 groups 500 fixed schedule upper millionths 74375
+length 500 groups 200 fixed schedule upper millionths 53735
+length 1000 groups 100 fixed schedule upper millionths 43015
+length 2000 groups 50 fixed schedule upper millionths 35218
+length 5000 groups 20 fixed schedule upper millionths 28065
+length 10000 groups 10 fixed schedule upper millionths 24337
+length 20000 groups 5 fixed schedule upper millionths 21630
+length 100000 groups 1 fixed schedule upper millionths 17893

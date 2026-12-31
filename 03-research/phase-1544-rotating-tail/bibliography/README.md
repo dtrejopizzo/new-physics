@@ -1,0 +1,2 @@
+# Screening
+2026-12-29. Read 1543 D and 1539. Local searches for modulated tails, rotating spectra and sinc shifts including context. GS idx/2612 failed noninteractive reauthentication. No TeX read. Web search on Hann windows, frequency modulation and Bessel sidelobes returned general Fourier notes without a verified equivalent result. Audit phase modulation, spectral leakage and pulse design independently. Priority open.

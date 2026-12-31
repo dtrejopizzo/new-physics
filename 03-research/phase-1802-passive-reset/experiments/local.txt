@@ -1,0 +1,6 @@
+sites both chains 6399940 contact pulses 200000
+single upper trillionths 1
+mode upper trillionths 11
+per pulse upper trillionths 553
+train TV upper trillionths 110421455
+joint upper ppb 8226898 separate lower ppb 1050099951

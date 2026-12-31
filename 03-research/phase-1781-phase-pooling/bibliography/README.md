@@ -1,0 +1,2 @@
+# Bibliography
+2026-12-30. Routes, project and context searched for phase pooling, phase reuse and phase diffusion. Phase 1500 estimates survival under signs, not this task. GS physics quant-ph 2023–26 headings phase tracking, phase diffusion and tracking phase. Hits include 2403.04722 and 2512.22558 on joint estimation and 2612.01825 on a binary receiver. Titles only. No external result used. Priority OPEN including compressed shifts and circular filtering.

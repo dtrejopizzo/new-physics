@@ -1,0 +1,2 @@
+# Coverage
+2026-12-29. Read 193 A, 1306 A, 1499 A–B, 1504 E and 1505 A–D. Local context, record and routes searched for Eulerian cycle, dynamical decoupling and Eulerian decoupling. GS arxiv-kb-tex/idx/2612 listing failed reauthentication. Web search on Viola and Knill bounded controls located [Robust dynamical decoupling of quantum systems with bounded controls](https://doi.org/10.1103/PhysRevLett.90.037901), 2003, via PubMed metadata. Eulerian averaging is prior technique. No external theorem used. Full texts, optimal control and dephasing priority searches incomplete.

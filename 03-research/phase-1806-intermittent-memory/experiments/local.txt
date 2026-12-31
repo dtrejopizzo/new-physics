@@ -1,0 +1,8 @@
+calls grid returns elapsed pitches 100000 99968 32 199936
+D upper trillionths 91785119
+Q upper trillionths 14328636382
+conditional bias upper trillionths 5779772285
+return shift upper trillionths 30490783671
+cosine upper trillionths 353845033474
+joint risk upper trillionths 8971910722
+separate risk lower trillionths 1234628247050

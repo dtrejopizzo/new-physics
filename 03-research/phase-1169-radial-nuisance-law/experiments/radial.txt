@@ -1,0 +1,1 @@
+1001 exact allocations and narrow interval risk OK

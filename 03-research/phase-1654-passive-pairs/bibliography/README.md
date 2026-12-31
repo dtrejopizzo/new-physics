@@ -1,0 +1,2 @@
+# Screen · 2026-12-30
+Read after design. Project and context search for principal angles and cosine-sine decomposition found 1068, 1131 and 1458. GS idx/2612 failed reauthentication. Web query Slater determinant bipartite entanglement modes cosine sine decomposition returned general composite-state material only. No external result imported. Full prior-art audit on mode decompositions and information bounds pending.

@@ -1,0 +1,2 @@
+all 12 deletions: free 174, forced 138 or 156
+gain margins above 1 in integer units

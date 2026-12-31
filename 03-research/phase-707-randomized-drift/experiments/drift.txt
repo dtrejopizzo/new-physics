@@ -1,0 +1,7 @@
+curvature 33/100
+mismatch 0 N 25000 base MSE ppm ceiling 15589
+mismatch 0 N 50000 base MSE ppm ceiling 8820
+mismatch 0 N 100000 base MSE ppm ceiling 5436
+mismatch 1/1000 N 25000 base MSE ppm ceiling 16303
+mismatch 1/1000 N 50000 base MSE ppm ceiling 9535
+mismatch 1/1000 N 100000 base MSE ppm ceiling 6150

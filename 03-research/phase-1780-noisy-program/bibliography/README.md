@@ -1,0 +1,2 @@
+# Bibliography
+2026-12-30. Project, routes and context searched for noisy handoff, phase program and coherent calibration. GS physics quant-ph 2023–26 headings quantum program, noisy quantum memory, phase reference and finite quantum reference. First five results dominated by programming, including 2302.09401 and 2302.14369, irrelevant by title. No novelty inference. Priority OPEN, especially finite phase standards and covariant phase readout.

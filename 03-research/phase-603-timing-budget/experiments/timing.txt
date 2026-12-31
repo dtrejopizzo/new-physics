@@ -1,0 +1,2 @@
+100 fixed real effects, rms 4: risk above 0.019 for all sample sizes
+inverse multiplier tail exponent check passed

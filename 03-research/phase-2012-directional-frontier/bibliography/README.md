@@ -1,0 +1,2 @@
+# Search record
+2026-12-31. Read [2011](../../phase-2011-shared-frontier/LAW.md). Routes, context and research searched for directional contrast, zonoids and cosine transforms. The cosine hits in 033 and 1902 concern Fourier integrals. GS arxiv-kb-tex/idx/1701 token renewal failed. Local /tmp/1829-earlier.md identifies arXiv:1308.3154 on rank-one joint measurability. Metadata only. Check convex geometry of zonoids, steering thresholds for noisy qubit measurements, Fisher designs and measure-and-prepare channels before any priority claim. No fresh full text verification.

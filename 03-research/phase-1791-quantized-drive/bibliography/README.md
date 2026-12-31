@@ -1,0 +1,2 @@
+# Bibliography
+2026-12-30. Project, routes and context searches for conditional displacement, spin-boson and reciprocal line. GS physics quant-ph 2022–26 annual headings on quantum controllers, energy of quantum control, coherent fields and quantized drives. First leads include 2210.16129 and 2604.05693 by title. No device parameters imported. Priority OPEN including programmable gates and coherent probe back-action.

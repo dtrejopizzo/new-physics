@@ -1,0 +1,2 @@
+24 E amplitudes, both memory branches, double-angle checks OK
+late, odd, even, crossover (249948474, 249948486) (222800140, 222800150) (184852810, 184852816) (27148324, 27148346)

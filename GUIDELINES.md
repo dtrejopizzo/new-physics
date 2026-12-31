@@ -67,3 +67,7 @@ Maintain the independent [claim ledger](05-meta-and-planning/CLAIMS.md). Use KNO
 
 - [ ] Central claims are PROVED or CITED, with priority search complete. Follow [editorial section 7](04-papers/guidelines.md#7-prepublication-verification).
 - [ ] Include main.tex, PDF and README with results, provenance, page count and review status. Update both indices, phases and reciprocal links on every revision. No filler and no release by default.
+
+## Physics literature access
+
+Each round, search the project's GS arXiv Physics index first, including relevant adjacent categories. Use the GS source archive for arXiv texts, without visiting arxiv.org. Read the full relevant TeX including inputs and appendices when checking a result. Record versions, coverage, cached versus live access and any missing sources. Metadata matches alone cannot settle priority.

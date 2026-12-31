@@ -1,0 +1,1 @@
+Disk: static > .18, switched < .021. Annular angle: static > .249, switched < .195 rad^2.

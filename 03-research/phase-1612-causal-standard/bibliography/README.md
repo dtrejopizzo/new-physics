@@ -1,0 +1,2 @@
+# Coverage
+2026-12-30. Read after design. Local project and context search causal emission, thermal guards and release reached 171, 172, 258, 377, 889. GS idx/2612 failed noninteractive reauthentication. Web search thermal coherence chiral finite temperature returned [Finite frequency noise in a chiral Luttinger liquid coupled to phonons](https://doi.org/10.1103/PhysRevB.100.155422), page 4 excerpt only, different model. No priority or hardware validation.

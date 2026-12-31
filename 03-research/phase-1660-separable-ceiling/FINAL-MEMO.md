@@ -1,0 +1,35 @@
+# CLOSED · Exact separable information and a finite coherence gap
+## Record check
+[Search](bibliography/). Reopen [1659 C](../phase-1659-noisy-carry/FINAL-MEMO.md) for the zero quantum carry limit. An attempted off-center saturator failed during analysis. Priority OPEN.
+
+## SC1660A · PROVED · Sharp central optimum and strict off-center obstruction
+Use the independent perfect Bell program of [1655 C](../phase-1655-bank-law/FINAL-MEMO.md), common real mixer power 0<t<1, u=1−t, incident dual-rail qubit (I+xX+yY)/2 with r=(x,y), |r|<1. Allow all output POVMs including the retained partner, excluding the lost port. An upper bound on classical Fisher trace per copy is
+    J(t)/(1−|r|²),    J(t)=t/(u+t²).
+The direct source optimum has the same form with J=1. The Bell bound is sharp at zero only.
+
+Proof. Refine by output charge without changing the coarsened probabilities. Refinement can only increase Fisher trace by conditional Jensen. The two corrected flags of total weight tu are exact qubit copies. The remaining block has mass P=u+t². By the Bell expansion in [1657 A](../phase-1657-blind-mixer/FINAL-MEMO.md) its conditional density is
+    D^(1/2)(I+xA+yB)D^(1/2),
+where D=diag(u+d,d,d,d)/P in order I,X,Y,Z and d=t²/4. The entries of A are tr(σ_i X σ_j)/2 and similarly for B with Y, i.e. right multiplication by the corresponding Pauli in the normalized matrix basis. Both are anticommuting Hermitian involutions switching the two sectors (I,Z) and (X,Y). Hence both anticommute with the sector sign Z₀, positive on (I,Z). This grading is internal to the block and is distinct from electron number parity.
+
+A POVM gives an ensemble of D by sandwiching each effect with D^(1/2), taking its trace as weight and normalizing. Conversely every such ensemble gives a POVM by inverse sandwiching. Write s for the pair of expectations of A,B and z for that of Z₀ in each ensemble member. Anticommutation gives |s|²+z²≤1 by squaring any real linear combination. Under the ensemble weights E s=0 and E z=u/P=:q. Outcome likelihood ratios to center are 1+r·s. Thus the conditional Fisher trace F satisfies
+    F=E |s|²/(1+r·s) ≤ E 1/(1+r·s) − q²
+      =1+E (r·s)²/(1+r·s) − q² ≤ 1+|r|²F−q².
+The first inequality uses weighted Cauchy. The same argument without z applies to direct qubits and flags, attained by radial spin measurement.
+
+For sharpness rotate the transverse axes so r=(ρ,0). This is a change of Pauli basis preserving D. Choose the two roots w of
+    w²+q²(1+ρw)²=1
+with probabilities giving mean zero. They straddle zero and lie in [−1,1] by evaluation at 0 and ±1. Put z=q(1+ρw). Independently draw e from I,Z with probabilities proportional to the corresponding D entries. Use the unit vector
+    sqrt((1+z)/2)e + sign(w) sqrt((1−z)/2) A e.
+Its expectations are (w,0,z) by the Clifford relations. The cross terms average to zero. The upper sector has exactly the desired diagonal. The lower sector generally has unequal weights, because A maps I,Z to X,Y up to phases. This prevents the radial construction from giving D directly.
+
+At zero mix this construction equally with its quarter-turn (replace A by B). The lower weights swap, giving the required scalar lower block, and the conditional Fisher trace is 1−q² with balanced coordinates. Adding flags gives tu+P(1−q²)=t/P. Away from zero equality is impossible: it requires transverse scores parallel to r, z=q(1+ρw) and saturation of the sphere. Refine ensemble states to pure states, retaining equality if present. Saturation forces each vector into the +1 eigenspace of wA+zZ₀ by its expectation, so it has the displayed form with arbitrary upper unit vector e. The cross block being zero forces the two root-conditioned upper density matrices to coincide, since their weighted difference with coefficients proportional to w vanishes and A maps sectors unitarily. Thus the normalized lower density must be unitarily equivalent to the normalized upper one, impossible for u>0. The maximum exists by compactness of probability measures on pure states with fixed barycenter and continuity for |r|<1. The exact off-center optimum remains open.
+
+## SC1660B · PROVED · Arbitrary separable readout
+For N independent copies, allow any measurement with effects separable across uses, including classical adaptation. Refine to positive product effects. For continuous outcomes use finite partitions first: their Fisher traces increase to the full supremum over partitions by simple-function approximation of the score in L² (bounded here by N/(1−|r|) per coordinate). Each finite separable effect is a finite positive product sum by finite dimensional convexity. At a product outcome the score is a sum of local log derivatives, dropping zero factors on the common support. All cross terms vanish after averaging: each is the trace of the differentiated product on two distinct slots against the sum of effects I, hence has two trace-zero factors. For each diagonal term absorb all other local probabilities into that slot's effects. These form a POVM by contracting completeness against the other normalized states at the evaluation point, holding the weights fixed in taking the local score. Apply A and sum. The trace bound is therefore N times the single-copy bound and is attained at zero by independent optimal measurements.
+
+This also bounds any independent-source experiment inducing separable effects directly on the input qubits with J=1, even if local processing bypasses the mixer. A classical transcript with fresh independent ancillas and no coherent links gives such product effects on each fine history by multiplication of conditional probabilities. Pre-shared entangled resources can invalidate the premise even without live storage. The channel-specific J requires the fixed Bell product experiment.
+
+## SC1660C · CONDITIONAL · Finite minimax consequences
+For N=50000, R=.17, squared Euclidean error on the square, use [1656 A](../phase-1656-disk-risk/FINAL-MEMO.md)'s product cosine prior and integration by parts. Replace G by J in L, since B holds pointwise. This includes biased estimators and grants the separable receiver known t=.5. Compare to [1659 row 995 5 5 20](../phase-1659-noisy-carry/experiments/local.txt) under all [its assumptions](../phase-1659-noisy-carry/FINAL-MEMO.md), including 100000 windows, 17 protected register qubits subject to the specified phase noise, independent Bell infidelity ≤.001 and ideal control operations. The perfect Bell receiver is a valid subexperiment of the uncertainty box. For the direct comparator no efficiency uncertainty is necessary.
+
+[Exact arithmetic](experiments/local.txt) gives N-scaled minimax lower bounds 3.915048 for separable source access and 5.833543 for separable ideal Bell outputs versus coherent upper 3.384332. Thus relative worst-risk savings are at least 13.5558% and 41.9849% respectively. These comparisons isolate measurement coherence. They do not enlarge the advantage over collectively measured Gaussian banks, certify a device or force a specific memory dimension. Next bound the coherent block length needed to escape separable performance. All gates OPEN.

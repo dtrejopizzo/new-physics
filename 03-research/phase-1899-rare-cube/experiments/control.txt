@@ -1,0 +1,2 @@
+small cube edges 1024
+n=2048: deficit < 10^(-37), calibrated support >= 2

@@ -1,0 +1,3 @@
+gain floor 15227/15360 upper 158322931931875/41026377479788 conservative bracket -281695625/1079641512626
+pass at 19/3840 between 49366 and 49367 millionths
+pass at 1/3500 between 968625 and 968626 millionths

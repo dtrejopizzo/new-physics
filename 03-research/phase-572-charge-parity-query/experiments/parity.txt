@@ -1,0 +1,2 @@
+six exterior basis columns orthonormal; four code columns give negative swap
+pulse count 580 round norm charge ppb 800

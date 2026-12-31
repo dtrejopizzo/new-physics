@@ -1,0 +1,1 @@
+four frame vertices, 324 tangent tests, curvature 4/3

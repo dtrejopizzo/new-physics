@@ -1,0 +1,7 @@
+2 TV 16/25 pooled relative amplitude 337/625
+3 TV 64/125 pooled relative amplitude 193/625
+4 TV 256/625 pooled relative amplitude 72097/390625
+5 TV 1024/3125 pooled relative amplitude 8861/78125
+6 TV 4096/15625 pooled relative amplitude 17308657/244140625
+7 TV 16384/78125 pooled relative amplitude 10928737/244140625
+8 TV 65536/390625 pooled relative amplitude 4338014017/152587890625

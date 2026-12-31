@@ -1,0 +1,1 @@
+mean bound 86 tail exponent 1056/65 risk below 77535481/95481000000

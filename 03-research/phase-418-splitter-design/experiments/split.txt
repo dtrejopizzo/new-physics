@@ -1,0 +1,16 @@
+fractions 1/6 1/6 1/6 column ceilings 223 163 15
+resets 6 anchors 34 length 2941 upper millionths 167056
+resets 7 anchors 40 length 2500 upper millionths 193417
+resets 8 anchors 45 length 2222 upper millionths 219730
+resets 9 anchors 50 length 2000 upper millionths 246028
+fractions 1/3 1/3 1/3 column ceilings 115 126 72
+resets 6 anchors 34 length 2941 upper millionths 95856
+resets 7 anchors 40 length 2500 upper millionths 110816
+resets 8 anchors 45 length 2222 upper millionths 125741
+resets 9 anchors 50 length 2000 upper millionths 140650
+fractions 31/100 9/25 73/200 column ceilings 113 114 109
+resets 6 anchors 34 length 2941 upper millionths 86894
+resets 7 anchors 40 length 2500 upper millionths 100425
+resets 8 anchors 45 length 2222 upper millionths 113922
+resets 9 anchors 50 length 2000 upper millionths 127403
+lower 112 excluded, feasible below 114

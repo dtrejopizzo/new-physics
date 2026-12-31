@@ -1,0 +1,2 @@
+# Search record
+2026-12-31. Read [alignment](../../../05-meta-and-planning/26-ALIGNMENT.md), [093](../../phase-093-chiral-interaction/FINAL-MEMO.md) and [1809](../../phase-1809-graded-influence/). Routes and record searched for paired tomography, Andreev recovery, Nambu reconstruction and source-off covariance. GS arxiv-kb-tex/idx/1701 token refresh failed. No complete external review. Compare BdG electron optics, mode tomography, blind phase synchronization and time-band concentration before any priority claim.

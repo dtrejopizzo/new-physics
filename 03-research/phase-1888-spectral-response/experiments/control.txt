@@ -1,0 +1,3 @@
+strict multiplier cap 11/10
+limsup normalized success below 61/100
+liminf normalized loss above 19/100

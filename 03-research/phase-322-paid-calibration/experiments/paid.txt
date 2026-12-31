@@ -1,0 +1,28 @@
+slope MSE upper millionths 1986
+tuned and flat loss ppm 16495 26796
+original loss upper ppm 161305
+slope loss ppm 50
+1 -1 0 1049 17
+1039
+1026
+1015
+1004
+990
+972
+961
+951
+944
+934
+926
+918
+907
+901
+896
+893
+892
+891
+890
+889
+889
+7 7
+root present True

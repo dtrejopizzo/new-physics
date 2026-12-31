@@ -1,0 +1,10 @@
+(0, 2, 4, 6, 5, 7, 1, 3) [28, 0, 18, 0, 10, 0, 4, 0, 0, 0, 0] [0, 0, 0, 0, 4, 8, 12, 12, 12, 8, 4]
+935746 70811
+817349 50605
+hinge maxima (28, 56, 102, 148, 204, 260, 320)
+first above null per 10000 -1 9302
+first above null per 10000 1 9236
+first above null per 10000 -1 9772
+first above null per 10000 1 9751
+false positive ppm ceiling 5363
+false negative ppm ceiling 706

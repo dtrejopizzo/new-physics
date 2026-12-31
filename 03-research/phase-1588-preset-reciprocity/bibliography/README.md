@@ -1,0 +1,2 @@
+# Priority screen
+2026-12-29. Read after design. Project and context queries for downstream feedback, preset probes, preassigned upstream and orbital gauge reached 1587 and 1552. GS idx/2612 failed noninteractive reauthentication. Web search for principal angles and singular values found [Björck and Golub, 1973](https://rainbow.ldeo.columbia.edu/~alexeyk/BjoerckGolub1973.pdf), snippet only. Principal angles are background. No independent priority clearance for the three-setting inverse or feedback comparison.

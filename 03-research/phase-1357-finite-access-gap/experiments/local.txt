@@ -1,0 +1,4 @@
+joint reduction coefficient floor 346604
+reference-first reduction coefficient ceiling 343194
+gap in units of 1e-15 exceeds 213
+informed coherent fractional risk reduction ceiling ppm 129

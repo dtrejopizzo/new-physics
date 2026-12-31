@@ -1,0 +1,2 @@
+# Coverage
+2026-12-30. Read after design. Local and context search phase quotient, common gauge, Hopf map and loop phase reached 554, 595, 799, 821. GS idx/2612 failed noninteractive reauthentication. Web query quantum reference frames U(1) relative phase two copies found Bartlett, Rudolph and Spekkens, Reference frames, superselection rules, and quantum information, preprint quant-ph/0610030, abstract only. Symmetry averaging is background. No priority clearance.

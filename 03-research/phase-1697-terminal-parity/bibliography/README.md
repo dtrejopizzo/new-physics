@@ -1,0 +1,2 @@
+# Search
+2026-12-30. Local late charge and parity pulses search in research and context led to 1695–96. GS idx/2612 failed token refresh. Web search randomized compiling noise tailoring returned J. J. Wallman and J. Emerson, [Noise tailoring for scalable quantum computation via randomized compiling](https://doi.org/10.1103/PhysRevA.94.052325), PRA 94 (2016), abstract opening proposal, general randomization precedent only. Abstract screen only, full text, Pauli frames, adverse results and citation audit pending. Priority OPEN.

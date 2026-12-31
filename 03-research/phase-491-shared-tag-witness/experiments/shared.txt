@@ -1,0 +1,7 @@
+norm upper millionths 1060990
+leaves 4
+leaves 4
+leaves 4
+leaves 4
+phase score lower millionths 428892
+sign and combined upper millionths 93137 99325

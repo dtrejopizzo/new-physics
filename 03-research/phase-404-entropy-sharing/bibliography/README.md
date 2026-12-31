@@ -1,0 +1,5 @@
+# Bibliography
+
+2026-12-27 GS cached quant-ph index search for measured relative entropy and relative entropy measurement. Direct lead Mario Berta, Omar Fawzi and Marco Tomamichel, On Variational Expressions for Quantum Relative Entropies, preprint 1512.02615 v2 (2017). Also 1507.00303 on strengthened monotonicity. Distinguish known measured entropy theory from the tagged risk identity. No imported theorem from these records. Priority OPEN.
+
+CITED · Berta, Fawzi and Tomamichel, above. Retrieved complete measured.tex from gs://arxiv-kb-tex/tex/1512/arXiv_src_1512_006.tex.tar.xz after locating the member via idx/1512/arXiv_src_1512_006.jsonl. Member 1512/1512.02615/measured.tex SHA256 0dffaae22e51507a88e44a1727637da78d6bfa7e38c30d4fbebcd5c96967f43d. Inspected theorem th:general_rel (lines 159–161) on equality of projective and POVM suprema and proposition prop:petz (345–350) on equality with ordinary entropy for commuting positive definite matrices. These are prior results. No claim of first general-algebra equality criterion or first operational interpretation. Independent literature audit still required.

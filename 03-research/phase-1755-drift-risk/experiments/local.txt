@@ -1,0 +1,7 @@
+20 upper ceil, lower floor x 1e9 28117 28097
+50 upper ceil, lower floor x 1e9 25879 25935
+100 upper ceil, lower floor x 1e9 22900 22964
+offset upper ceil, single lower floor x 1e9 22912 28401
+200 upper ceil, lower floor x 1e9 18629 18677
+400 upper ceil, lower floor x 1e9 13571 13598
+800 upper ceil, lower floor x 1e9 8796 8807

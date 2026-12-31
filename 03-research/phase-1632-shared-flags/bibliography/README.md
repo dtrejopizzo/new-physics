@@ -1,0 +1,2 @@
+# Research screen · 2026-12-30
+Read after design. No direct match in project or context phrase search. Nearby dephasing arguments in 1613 and 1625. GS idx/2612 failed noninteractive reauthentication. External search fermion counting statistics trace formula determinant joint occupations surfaced [Counting Statistics of a Driven Many-Body System](https://boulderschool.yale.edu/sites/default/files/files/boulder_levitov.pdf), lecture PDF, search excerpt on determinants. No imported result. Full texts, versions, conditional information literature and priority remain OPEN.

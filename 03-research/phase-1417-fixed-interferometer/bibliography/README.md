@@ -1,0 +1,2 @@
+# Coverage
+2026-12-29. Routes, project and context search for fixed nonlocal, passive subspace and discarded modes. Direct precursors 1415–16. GS idx/2612 failed reauthentication. Web abstract lead Lu, Yu and Oh (2015), [Robust quantum metrological schemes based on protection of quantum Fisher information](https://www.nature.com/articles/ncomms8282), metrological protection context only. No full TeX or priority audit. Read before proof.

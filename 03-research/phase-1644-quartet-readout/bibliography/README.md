@@ -1,0 +1,2 @@
+# Screen · 2026-12-30
+Read after design. Project and context search for GHZ basis, fanout and controlled hopping found related charge controls in 673 and 757. GS idx/2612 failed reauthentication. Web query semiconductor charge qubits conditional rotation located [Conditional rotation of two strongly coupled semiconductor charge qubits](https://doi.org/10.1038/ncomms8681), Nature Communications (2015), abstract on a pair of capacitively coupled dots. No device parameters imported. Full text, circuit priority and physical validation pending.

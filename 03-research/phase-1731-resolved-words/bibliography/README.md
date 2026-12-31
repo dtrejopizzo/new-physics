@@ -1,0 +1,2 @@
+# Screen
+2026-12-30. Searched project routes and context for resolved words and arm counts. [1730](../../phase-1730-aligned-bank/FINAL-MEMO.md) is the baseline. GS idx/2612 token renewal failed. Web query excluding arxiv.org on fermionic Fourier multiport output probabilities occupation correlations Fisher information quantum estimation spin resolved gave adjacent Gaussian entropy material. No priority clearance.

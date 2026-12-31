@@ -1,0 +1,2 @@
+pulse TV < .0015; absolute mean power integral < 32
+96000 trials: product and nominal tails < 1e-50; robust chord risk 22313/750000

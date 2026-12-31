@@ -1,0 +1,2 @@
+# Coverage
+Read after design. 2026-12-30. Project, context and route scan for score synthesis, controlled score, parity and capacitive operations. Direct comparisons 1472, 1600, 1655, 1657, 1664 and 1694. GS gs://arxiv-kb-tex/idx/2612/ failed token refresh. APS search double quantum dot capacitive controlled phase two qubit tunneling charge qubit gate returned [PRB 100 081412](https://doi.org/10.1103/PhysRevB.100.081412), cavity-mediated proposal snippet only. No hardware parameters imported or independent priority clearance.

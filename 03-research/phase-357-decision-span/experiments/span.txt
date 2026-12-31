@@ -1,0 +1,2 @@
+vertices 12 edges 18 connected 12
+full score 174 least split advantage 14

@@ -1,0 +1,7 @@
+482183 ppm floored
+53619 ppm floored
+637 ppm floored
+815674 ppm floored
+713642 ppm floored
+failure ppm floored 2910
+attempts banks layers 260 390 99450

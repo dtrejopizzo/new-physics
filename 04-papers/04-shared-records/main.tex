@@ -1,0 +1,334 @@
+\documentclass[11pt]{article}
+\usepackage[margin=29mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\M}{\mathcal M}
+\newcommand{\N}{\mathcal N}
+\newcommand{\A}{\mathcal A}
+\newcommand{\R}{\mathbb R}
+\newcommand{\tr}{\operatorname{Tr}}
+\newcommand{\re}{\operatorname{Re}}
+\newcommand{\im}{\operatorname{Im}}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\norm}[1]{\left\lVert #1\right\rVert}
+\setlength{\emergencystretch}{3em}
+\title{What survives a shared quantum record?\\[5pt]\large Restriction, modular curvature and memory in electron phase reconstruction}
+\author{dtrejopizzo}
+\date{Research synthesis 04 \quad 31 December 2026\\\small Working manuscript, independent review pending}
+\begin{document}
+\maketitle
+\begin{abstract}
+An electron is measured before the experimenter knows which feature of its state will be requested. What must the apparatus retain? We separate loss of access to an algebra, a mismatch between entropy curvature and symmetric score variance, and the price of answering different questions from one stored record. For finitely many finite-curvature directions at a faithful normal state we give a normal variational certificate and characterize exact saturation by common recovery and a matrix dimension condition inside the accessible centralizer. The input may be type III. Two Pauli tasks illustrate why success probability and Fisher information require different constants. We connect this analysis to occupation correlations, continuous packet identification and control constraints. A fixed one-body density admits distinct phase sensitivities, and a calibrated aperture can identify a ray while having arbitrarily poor uniform stability. We distinguish these conclusions from a universal uncertainty law and from an experimental demonstration.
+\end{abstract}
+\tableofcontents
+\clearpage
+\section{An experiment with a question asked late}
+Consider a source carrying either a small shift in one of several directions or a finite message. An aperture limits what is accessible. A device processes the accessible system once. It stores a classical label and perhaps a quantum system. Only then does the operator name the direction or ask for a component of the message. With classical storage all answers can be sampled conditionally on that label. With quantum storage the operator can select one of several incompatible final measurements. The two experiments have different feasible regions even if the label has unlimited precision.
+
+This order of events separates four problems. Pillar I asks for the best delayed answer under a specified restriction and memory. Pillar II asks which state and counting law is actually presented to that device when pairing and interactions matter. Pillar III asks which continuously varying packets can be distinguished in the presence of unknown calibration. Pillar IV charges time, response, loss and repetitions. A result about the first experiment is usable in the fourth only if the same operations are physically available. In particular a costless classical label is a substantive resource.
+
+\subsection{The lesson from the two-mode receiver}
+In the rank-two gauge-invariant quasifree discrimination setting of Paper 01, write $P$ for the projection onto the changed covariance range and $C$ for the mean covariance. Reduction to that range preserves the full binary distance precisely under the reducing condition $[P,C]=0$ in the theorem's hypotheses. The singular values of the mutual covariance commutator alone do not decide this test. A finite time aperture can couple the range to the filled background. This supplies a measurement opportunity even when the time and energy densities separately agree. The promise concerns a pair of states. A successful guess does not assign a joint sharp time and energy to that electron.
+
+Paper 02 optimizes a two-plane under the stated symmetry and coupling hypotheses. Its strict gain over keeping one individually optimal mode makes the order of optimization consequential. For the worked pair at efficiency $0.8$ the rounded success probabilities are
+\[
+\begin{array}{lr}
+\text{separate density data under the promise}&0.50000\\
+\text{signal plane}&0.65120\\
+\text{first alternative receiver}&0.65262\\
+\text{best plane keeping one optimal mode}&0.66487\\
+\text{optimized two-plane}&0.66873 .
+\end{array}
+\]
+The last increment is about $0.386$ percentage points. The gap to chance answers a different question. These model calculations are inherited from the first two papers, with their normalization and prior. Paper 03 then requires the same reader across uncertain phases. Mixing admissible contrasts can put zero in the convex hull even when each calibrated contrast is large. For a convex compact randomized test class and a compact convex hull of contrasts, continuous bilinearity interchanges max and min. If zero belongs to the hull, every test has worst contrast at most zero and a constant answer attains zero. Optimizing after the phase is supplied would erase precisely this obstruction.
+
+\section{Finite decisions on an accessible algebra}
+Let $\N\subseteq\M$ be a unital inclusion of von Neumann algebras. Use normal states, and normal channels in the Heisenberg direction. For finite questions $i$ of weights $w_i$, hidden labels $h$ of conditional probabilities $p_{ih}$, bounded rewards $u_i$ and states $\rho_{ih}$, set
+\[
+ f_j=\sum_{i,h}w_i p_{ih}u_i(h,j_i)\rho_{ih}|_\N
+\]
+for each possible answer tuple $j$. Conditional independent randomization of the answers given a classical record preserves every requested marginal. Thus tuple POVMs suffice even when a decoder originally used extra randomness.
+
+\begin{theorem}[Normal envelope, phase 069]
+The optimal classical value and its dual are
+\[
+ V=\max_{G_j\ge0,\ \sum G_j=1}\sum_j f_j(G_j)
+ =\min_{y\in\N_*^{sa},\ y\ge f_j\ \forall j} y(1).
+\]
+A feasible pair is optimal exactly when $G_j$ annihilates the support of $y-f_j$ for every $j$.
+\end{theorem}
+\begin{proof}
+The primal feasible set is ultraweakly compact and the objective continuous. At a maximizer define $y(X)=\sum_j f_j((XG_j+G_jX)/2)$. For $X\ge0$ replace all effects by their compressions with $(1-tX)^{1/2}$ and add $tX$ at index $k$. Differentiation in operator norm at zero gives $f_k(X)-y(X)\le0$. This $y$ is normal and costs $V$. Every feasible dual dominates the primal by summation. Each slack is positive, and a positive normal functional vanishes on a positive effect exactly when their supports are orthogonal.
+\end{proof}
+
+\subsection{A sharp calibration of the units}
+Choose $X,Z$ equally often and give equiprobable signs with qubit states $(1\pm r\sigma_i)/2$, $0\le r\le1$. If the axis is known early the success probability is $(1+r)/2$. Write each nonzero effect as $a_j(1+b_j\cdot\sigma)$ with $\sum a_j=1$ and $|b_j|\le1$. Optimally guessing each sign gives
+\[
+ P_{\rm late}=\tfrac12+\tfrac r4\sum_j a_j(|b_{jx}|+|b_{jz}|)
+ \le \tfrac12+\tfrac{r}{2\sqrt2}.
+\]
+For $r>0$ equality requires every contributing Bloch vector to be unit, planar and balanced in absolute components, with optimal sign decoding. A projective diagonal measurement suffices. At $r=0$ all strategies tie. The deficit is $r(1-1/\sqrt2)/2$. Slicing any joint effect by a fixed independent spectator state yields qubit effects with identical probabilities. This includes an unchanged type III spectator. It does not turn a finite benchmark into a proof for general inclusions.
+
+\section{Compact estimation with a hybrid memory}
+Let $T,Q,A$ be compact metric parameter, question and answer spaces. Assume predual continuous $\rho_{tq}$, continuous real reward $u(t,q,a)$ and a faithful normal reference on $\N$. A normal instrument stores a standard Borel label and $d$ coherent levels. A jointly Borel decoder chooses a POVM after learning $q$. For a branch $H:M_d\to\N$ completely positive and a continuous decoder family $b_q$, write $b_q(f)=\int f\,db_q$.
+\begin{theorem}[Delayed minimax, phase 1829]
+For expected reward $R$,
+\[
+ \max_{\rm strategies}\inf_{t,q} R(t,q)=\min_{\pi,y} y(1),\qquad
+ y(H(1))\ge\int \rho_{tq}(H(b_q(u_{tq})))\,d\pi(t,q)
+\]
+for all branches and continuous decoder families. Here $\pi$ is a probability on $T\times Q$ and $y$ is normal Hermitian. Equality of the strategy floor, prior average and dual cost certifies optimality. In particular floor equality is required almost everywhere for the minimizing prior.
+\end{theorem}
+\begin{proof}
+For a finite question net use the compact product $D$ of matrix POVM spaces with weak convergence on continuous tests. A unital completely positive map $L:C(D,M_d)\to\N$ codes the strategy by integrating the decoder coordinates. Conversely its matrix entries give operator measures by scalar Riesz representation against normal functionals. Complete positivity on Borel sets follows by positive approximation and matrix testing. A faithful reference applied to the unit measure dominates the null sets, giving normal integration on the resulting measurable matrix field. This also works for countably many questions.
+
+For a finite net the maps form a compact convex set in pointwise ultraweak topology. Continuous affine minimax against priors gives the value. At a maximizing map the Jordan derivative used in Section 2, now integrated against the prior, yields a normal price. Inserting $tH$ evaluated at any decoder tuple proves the branch constraints. Conversely partitioning decoder space by a continuous partition of unity approximates its coordinate tests by finitely many branches whose units sum to one.
+
+Take increasing finite nets dense in $Q$. A continuous decoder family restricts to each net and any finite tuple extends by convex interpolation. The game values decrease. Extract a limiting strategy on the countable union by compactness, extending each finite strategy arbitrarily off its net. All net questions retain the limiting floor. To extend to $q$, choose Borel nearest net points tending to $q$. With the storage fixed, take a cluster point of the resulting decoders in the compact metrizable weak-star space of positive unital maps from $C(A)$ to the bounded measurable matrix field. Metrizability follows from separability of the label predual and $C(A)$. A Borel choice follows by successively taking the first nested closed balls of vanishing diameter visited infinitely often. Joint representatives follow by conditional averages on increasing finite generating label partitions for a countable dense test system, taking pointwise limits and a fixed fallback on defective fibres. Norm continuity of the input and reward preserves the floor for each $t$. This argument requires no continuity of the limiting strategy.
+
+Take subnet limits of priors and prices. Prices are bounded since a constant decoder gives a common lower normal bound for each prior, of norm at most $\sup|u|$, and the costs are bounded. The continuous tests pass to the limit. For a fixed prior, continuous decoder families approximate Borel ones in prior mean by Lusin approximation and convex interpolation. Branchwise approximation for a general instrument follows by first approximating joint decoder coordinates by simple rectangles in the label and question variables under the joint outcome law, then approximating the question partitions in marginal measure. Uniform approximation of $u$ by finite sums of continuous separated functions justifies this reduction. Thus feasible prices bound all strategies. The normal-part argument of Section~\ref{sec:price} removes any singular component, which is positive by the lower bound. This proves attainment on both sides.
+\end{proof}
+
+\section{How much information enters the apparatus?}
+\subsection{Preparation as a Gram constraint}
+Use inner products linear in the second entry. In the cyclic representation of a faithful normal state $s$ write $\Omega$ for the state vector. For bounded self-adjoint $A_j$ let $x_j=(A_j-s(A_j))\Omega$. Then
+\[
+ G_{ij}=\langle x_i,x_j\rangle,\qquad
+ G=\Gamma+iC^{\rm com}/2\ge0,\qquad C^{\rm com}_{ij}=-i s([A_i,A_j]).
+\]
+Indeed the quadratic form is the squared norm of a linear combination. The determinant of a two-column minor gives
+$\Gamma_{11}\Gamma_{22}\ge\Gamma_{12}^2+(C^{\rm com}_{12})^2/4$,
+with equality exactly for complex linear dependence, including a zero column. Dropping covariance also requires $\Gamma_{12}=0$ for equality. For unbounded observables this proof uses vectors in the intersection of the operator domains. Only when both products exist on the vector may the imaginary form automatically be written as the operator commutator. For example on $L^2(\R)$ take multiplication by $x$ on $\{f:xf\in L^2\}$ and $-i\hbar\partial_x$ on $H^1(\R)$, with the commutation calculation on Schwartz vectors. No infinite observation time or empty background is needed for this argument.
+
+\subsection{The least cost of a velocity}
+For $\A=\M,\N$ use its own cyclic space, reference restriction and modular operator $\Delta$. The Tomita closure $S$ of $Y\Omega\mapsto Y^*\Omega$ has $S=J\sqrt\Delta$. The real closed self-adjoint column space $H_0$ is its fixed space by graph approximation and symmetrization. For a centered Hermitian normal velocity $\ell$, define its symmetric score $c\in H_0$ by
+\[
+ \ell(X)=\re\langle c,X\Omega\rangle\quad(X=X^*\in\A).
+\]
+Existence is a condition. The norm squared $W_\A(\ell)$ is infinite if the functional is unbounded in this column norm. The sum of finite $W$ values is the trace of the real Gram matrix of these preparations in score coordinates. Scores need not be laboratory positions or momenta.
+
+Use Araki relative entropy in nats. Define $K_\A(\ell)$ as the infimum of $\liminf_{u\to0}2D(r_u\Vert s)/u^2$ over faithful paths with $(r_u-s)/u\to\ell$ in predual norm on both sides. This removes curvature due solely to a bad path.
+\begin{theorem}[Domain, phase 1828]
+With the extended form convention,
+\[
+ K_\A(\ell)=\norm{\sqrt{w(\Delta)}c}^2,\qquad
+ w(\lambda)=\frac{(1+\lambda)\log\lambda}{2(\lambda-1)},\quad w(1)=1.
+\]
+Missing scores have infinite cost. Every finite cost is attained as an ordinary limit. $K_\A\ge W_\A$ with finite equality precisely for a modular fixed column.
+\end{theorem}
+\begin{proof}
+We detail the reduction to the entropy resolvent formula used in phases 064 and 1828. The scalar negative-log integral applied to the relative modular operator gives the Jensen difference of resolvents against the reference vector of the varying state. Completing the resolvent square on the Tomita core gives the integrand
+\[
+ \sup_X\{2\re r_u(X)-s(XX^*)-t r_u(X^*X)\}-(1+t)^{-1}.
+\]
+The constant choice $X=1/(1+t)$ makes this nonnegative. Put $X=(1+uY)/(1+t)$ and use Fatou at each fixed test followed by the pointwise supremum inside the integral. The lower bound becomes
+\[
+ 2\int_0^\infty\frac{q_t}{(1+t)^2}\,dt,\quad
+ q_t=\sup_Y\{2\re\ell(Y)-s(YY^*)-t s(Y^*Y)\}.
+\]
+Finiteness for one $t$ gives the Riesz representative by scaling self-adjoint tests. On the form core $z=Y\Omega$, twice the real linear term $\re\ell(Y)$ equals
+$\re(\langle c,z\rangle+\langle\sqrt\Delta c,\sqrt\Delta z\rangle)$ by $Sc=c$. Completing the square gives
+$q_t=\int (1+\lambda)^2/[4(\lambda+t)]\,d\mu_c$ for the spectral measure of $\Delta$ on $c$. Use
+$\int g(1/\lambda)d\mu_c=\int\lambda g(\lambda)d\mu_c$
+from $Sc=c$. Averaging reciprocal terms in the integral, or integrating the scalar fractions directly and then reflecting, gives $\int w\,d\mu_c$.
+
+If $-bs\le\ell\le bs$, the affine path replaces the quadratic penalty in the supremum by one between $1\pm |u|b$ times its limiting value. Scaling the test gives reciprocal bounds and the asserted limit. In general cut $c$ to $[1/n,n]$ in modular spectrum, preserving centering and $S$-fixity. For the cut vector $v$, $(1+\Delta)v/2$ is fixed by $S^*$. Approximate it in that graph by centered self-adjoint commutant columns $H\Omega$. They induce dominated velocities $Y\mapsto\langle\Omega,YH\Omega\rangle$ with scores $2(1+\Delta)^{-1}H\Omega$, as follows by the same core pairing. The bound $4w(\lambda)/(1+\lambda)^2\le1+\lambda^{-1}$ gives weighted convergence. Diagonalize and use the $n$th affine path on $a_{n+1}<|u|\le a_n$ with $a_n\downarrow0$ and $a_n b_n<1/(n+1)$. This gives the required derivative and limit. Finally $w(e^{2x})=x\coth x\ge1$, strictly away from zero in $x$, by differentiating $x-\tanh x$ for $x>0$ and using symmetry.
+\end{proof}
+
+\section{Restriction and one recovery channel}
+Let $\Phi:\mathcal B\to\A$ be normal unital completely positive, $s$ faithful and $\sigma=s\Phi$ faithful on the output after support reduction. For an inclusion this is automatic. For general output compress by its support and use the compressed channel, since a support corner need not be a unital subalgebra with the original unit. Put $m=\ell\Phi$.
+
+\begin{theorem}[Common return, phases 1828 and 1832]
+There is a normal unital completely positive $R:\A\to\mathcal B$ depending only on $s,\Phi$, with $\sigma R=s$, such that
+\[
+ \norm{\ell-mR}_*^2\le W_\A(\ell-mR)\le K_\A(\ell)-K_{\mathcal B}(m).
+\]
+Thus equality of finite curvatures for a list is equivalent to simultaneous exact return of the reference and all velocities. Both constants are attained by erasure of a fair classical sign with unit sign score.
+\end{theorem}
+\begin{proof}
+Write $D,L$ for the input and output modular operators, $VY\Omega_\sigma=\Phi(Y)\Omega_s$. Schwarz gives contractions in norm and in the square-root form seminorm. For dominated directions take the commutant columns $\xi,\eta=V^*\xi$ representing $\ell,m$. Set
+\[
+ x_t=(D+t)^{-1}\xi,\quad y_t=(L+t)^{-1}\eta,\quad
+ e_t=(D+t)^{1/2}(x_t-Vy_t).
+\]
+With $d_t=\norm{(L+t)^{1/2}y_t}^2-\norm{(D+t)^{1/2}Vy_t}^2\ge0$, expansion and the preceding spectral reflection give
+\[
+ K_\A-K_{\mathcal B}=\int_0^\infty(\norm{e_t}^2+d_t)\frac{dt}{1+t}.
+\]
+The real map $(Uz)_t=(1+t)D(D+t)^{-3/2}z$ on $H_0$ is isometric for this field measure since the scalar integral is $(1+\lambda)/2$ and $\norm{\sqrt D z}=\norm z$.
+
+For $V_a=D^{ia}VL^{-ia}$ use the reference adjoint
+$R_a(X)\Omega_\sigma=J_{\mathcal B}V_a^*J_\A X\Omega_s$.
+Indeed for $X\ge0$ the functional of $Y$ given by the expectation of the modularly conjugated channel on $Y$ times $J_\A XJ_\A$ is between zero and $\norm X\sigma$. Its commutant representative gives this column formula. Matrix amplification gives complete positivity. Preservation of the faithful reference gives normality. Average $R_a$ with density $\pi/(2\cosh^2(\pi a))$ to get $R$.
+
+For clarity, the identity $U^*e=c(\ell-mR)$ follows by testing on self-adjoint columns. The $x_t$ term integrates $D(D+t)^{-2}$ to one. In the other term insert $\eta=\sqrt L J_{\mathcal B}\eta$ and $\sqrt D z=J_\A z$. The cross integral pairs the transforms $\sqrt Q(Q+t)^{-1}$ for $Q=D,L$ through $V$. In log time $t=e^b$ the unitary change of measure gives the scalar kernel $1/[2\cosh((b-\log\lambda)/2)]$. Its unitary Fourier transform is $\sqrt{\pi/2}\,\mathrm{sech}(\pi a)\lambda^{-ia}$ by the beta integral. Plancherel therefore gives exactly the stated average. The transforms are isometries since $\int_0^\infty\lambda(\lambda+t)^{-2}dt=1$. Spectral cutoff justifies the calculation without a gap. Projection proves the second inequality, leaving squared orthogonal residual and integrated $d_t$. Testing contractions gives the first.
+
+The dominated core from the preceding theorem is dense in curvature norm. The inequality for differences, including curvature contraction, passes to the limit by completeness and predual convergence. Conversely an exact return gives the reverse inequality by contraction. Erasing a fair sign leaves zero output score while input curvature, variance and squared predual norm all equal one.
+\end{proof}
+
+\section{The shared record theorem}
+Take finitely many centered Hermitian normal velocities $\ell_i$ of finite total input curvature. Positive weights are absorbed as square roots in the velocities. From here $K,W$ denote sums over the list and $c_i$ the restricted score columns. On one common instrument as in Section 3, decode question $i$ by a POVM with effective effects $E_i$ in $\N$. Write $p_i=sE_i$, $z_i=d(\ell_i E_i)/dp_i$. Faithfulness ensures absolute continuity. Define
+\[
+ F_d=\sup_{\rm common\ storage}\sum_i\int z_i^2\,dp_i ,
+\]
+where the choice of final decoder is included. This is a sum over alternative uses, not a jointly observed vector of quantum outcomes. A von Neumann algebra has degree at most $d$ if it is a direct sum of matrix algebras of sizes at most $d$ over abelian centers. Equivalently it has no nonzero system of $(d+1)$-square matrix units on a corner.
+
+\begin{theorem}[Three losses and equality, phase 1831]\label{main}
+The optimum is attained and
+\begin{equation}\label{loss}
+ K_\M-F_d=\underbrace{K_\M-K_\N}_{\text{restriction}}
+ +\underbrace{K_\N-W_\N}_{\text{modular mismatch}}
+ +\underbrace{W_\N-F_d}_{\text{shared storage}} .
+\end{equation}
+Each term is nonnegative. The sum vanishes exactly under both conditions below.
+\begin{enumerate}
+\item A single normal recovery channel restores $s$ and every $\ell_i$ from their restrictions.
+\item A unital von Neumann subalgebra of degree at most $d$ in the centralizer $\N_s$ contains all $c_i$ in its real self-adjoint column closure.
+\end{enumerate}
+Here $\N_s$ consists of fixed points of the modular automorphisms for $s|_\N$. For $d=1$ the algebra is abelian.
+\end{theorem}
+\begin{proof}
+For a bounded real report $a$, Schwarz gives the identity
+\begin{align*}
+ W_\N(\ell_i)-[2\ell_i(E_i(a))-s(E_i(a^2))]
+ &=\norm{c_i-E_i(a)\Omega}^2\\
+ &\quad+s(E_i(a^2)-E_i(a)^2).
+\end{align*}
+The supremum of the bracket is the posterior squared norm by scalar completion of the square. This proves the last sign in \eqref{loss}. Sections 4 and 5 give the other signs.
+
+\paragraph{Compactness without a report bound.}
+Approximating $c_i$ by columns $X\Omega$ of bounded self-adjoints gives posterior errors at most the column error in $L^2(p_i)$ by the same identity. For uniform tails use instead a dominated approximation from Section 4. Its posterior is bounded by the domination constant $b$, uniformly in the POVM. On $|z_i|>2b$ the original absolute posterior is at most twice the approximation error there. Thus clipping at $R$ loses at most $\epsilon_R\to0$ uniformly for the finite sum. Push the posterior itself into the decoder outcome, compactifying the line by its endpoints. Use the compact map space of Section 3 on the finite product of decoder spaces. In a maximizing subnet each fixed continuous clipped reward passes to the limit and is at least $F_d-\epsilon_R$. Recomputing optimal posteriors gives attainment even if the limiting labels include endpoints.
+
+\paragraph{Necessity.}
+Equality gives recovery and modular fixed columns. Average the attaining map over the output modular flow on $[-T,T]$ and take a pointwise ultraweak cluster subnet. Translation changes an average by a vanishing boundary fraction. The range therefore lies in $\N_s$, and all relevant scalar pairings are unchanged by invariance. Extend the map to the measurable matrix field as in Section 3. On the centralizer $s$ is a finite faithful trace $\tau$. Modular fixed columns can be approximated there by bounded self-adjoints, by averaging approximating columns and using the mean ergodic projection.
+
+For each question take such $X_n\Omega\to c_i$. Equality and expansion give
+\[
+ \int\tau(E_i(da)(X_n-z_i(a))^2)\longrightarrow0.
+\]
+Clipping both arguments at $R$ decreases this integral by scalar spectral calculus for each $a$. Clipped $X_n$ converge in tracial $L^2$ to a bounded $Z_{iR}$, since the trace pairing of two spectral resolutions gives the same Lipschitz contraction for differences. With $a_R$ the clipped posterior, completion of the square and faithfulness give
+$E_i(a_R)=Z_{iR}$ and $E_i(a_R^2)=Z_{iR}^2$.
+If $B_{iR}$ is the first decoder moment in the matrix field and $L$ the common storage map, then
+\[
+ Z_{iR}^2\le L(B_{iR}^2)\le E_i(a_R^2)=Z_{iR}^2.
+\]
+Thus every bounded $B_{iR}$ is in the same multiplicative domain by equality in Schwarz. One can see this by applying the positive Schwarz defect to $B_{iR}+tY$ for complex $t$ and setting its linear part to zero. The alternating standard polynomial of degree $2d$ vanishes in the matrix field by Amitsur--Levitzki, hence on this image and by separate ultraweak continuity on the algebra generated by it. A corner of size $d+1$ violates the identity by testing the ordered chain $e_{11},e_{12},e_{22},e_{23},\ldots,e_{dd},e_{d,d+1}$, whose only nonzero ordered product follows the chain. The algebra has the required degree. Integer clips suffice by the first displayed identity of the proof. No multiplicative-domain claim is made for unbounded scores.
+
+\paragraph{Sufficiency.}
+Approximate all columns simultaneously by bounded self-adjoints in the indicated algebra. In each homogeneous summand partition the center by finite norm nets for the finite tuple of bounded matrix fields. This approximates the tuple by constant matrices on each cell, in operator norm. Store the cell and its matrix state, padding smaller blocks to $d$ levels. The Heisenberg implementation compresses each decoder matrix to the occupied block and inserts it on the corresponding central cell. After disclosure measure the appropriate spectral resolution. The noise term is zero and the column errors tend to zero. Thus $F_d=W_\N$. Centralizer membership and recovery remove the remaining losses.
+\end{proof}
+
+\subsection{A normal dual price}\label{sec:price}
+For each completely positive branch $H:M_d\to\N$ take arbitrary matrix POVMs with bounded real reports and first and second moments $B_i,D_i$. There is no common bound across tests. Then
+\[
+ F_d=\min_{y\in\N_*^{sa}} y(1),\qquad
+ y(H(1))\ge\sum_i\{2\ell_i(H(B_i))-s(H(D_i))\}.
+\]
+Indeed, for a common radius $R$ the compact proof in Section 3 applies to this finite linear objective. At its optimizer replace each effective moment $E$ by $(XE+EX)/2$ in the objective to obtain $y_R(X)$. Branch insertion proves feasibility. Zero reports imply positivity and $y_R(1)\le W_\N$. A weak-star cluster point in $\N^*$ satisfies every bounded test and costs $F_d$. Normality does not follow merely by taking this limit.
+
+Let $p$ be the central projection of $\N^{**}$ corresponding to the normal quotient onto $\N$. By Kaplansky density choose positive contractions $e_j$ tending strongly to $p$ in the universal representation. Test the inequality with $e_j H(\cdot)e_j$. The normal functionals on the right see the original branch in the limit, while the left sees its normal part alone. This remains true for an integrated right side in Section 3 by norm approximation of the continuous input family by finite sums and finite matrix coordinates. Thus the normal part is feasible. Its cost cannot drop below the primal and the singular positive mass is zero. For a fixed optimal price, a strategy is optimal exactly when its slack with clipped posterior reports tends to zero.
+
+\subsection{A diffuse control}
+On $L^\infty(0,1)\,\overline\otimes\,M_2$ with integrated normalized trace and no restriction take scores $t^{-1/4}X,t^{-1/4}Z$. They have squared norms two each and the modular operator is identity. Thus $K=W=4$. Retaining the coordinate and qubit attains four. With only classical storage grant the coordinate for free, which can only increase Fisher information by conditional Jensen. In each fibre the squared Bloch components of a normalized effect sum to at most one. Integrating gives $F_1\le\int_0^1t^{-1/2}dt=2$, attained by keeping $t$ and measuring $X$. Both mean commutators vanish in trace. The sharing cost is strictly positive nonetheless. A fixed type III spectator changes neither value by slicing. The example has a diffuse center. The general proof above did not use this decomposition of the input.
+
+\section{What the local theorem predicts and what it misses}
+\subsection{From bounded rewards to information}
+For a fair sign $S=\pm1$ use reward $2Sa-a^2$, $|a|\le1$. For states $r_\pm(u)$ set $m_u=(r_++r_-)/2$, $h_u=(r_+-r_-)/(2u)$ tending in norm to $s,\ell$. The optimal report is the posterior mean $u z_u$, where $z_u=d(h_u E)/d(m_u E)$. The gain divided by $u^2$ is $\int z_u^2\,d(m_u E)$. For fixed clipping radius the variational reward converges uniformly over POVMs, with error at most $2R\norm{h_u-\ell}_*+R^2\norm{m_u-s}_*$. Uniformly negligible squared tails in the successive limits $u\to0$, $R\to\infty$ therefore transfer Theorem~\ref{main} to the optimized small-signal game. For dominated affine signals the posterior is uniformly bounded. Predual differentiation alone permits rare events of probability $u^2$ specific to one sign, invisible to the derivative yet contributing at the target scale. Phase 1830 gives the full tail criterion.
+
+\subsection{Finite displacements and complete decision profiles}
+For $-s\le h\le s$ and $0<u<1$, let $G(u)$ be the drop under a fixed channel of the mean of $D(s\pm uh\Vert s)$. Write $P(f)=\sup_{0\le e\le1} f(e)$ and $L(z)$ for the input minus output value of $P(h-zs)+P(-h-zs)$. Pullback of effects gives $L\ge0$. The binary integral representation of relative entropy \cite{frenkel}, extended by finite algebra approximation in phase 1954 using \cite{hjx}, gives
+\[
+ G(u)/u^2=\int_0^1\frac{L(z)}{1-u^2z^2}\,dz,\qquad
+ g=K_{\rm in}-K_{\rm out}=2\int_0^1 L(z)\,dz .
+\]
+The second equality follows at zero by dominated convergence. Consequently
+$u^2g/2\le G(u)\le u^2g/[2(1-u^2)]$.
+For positive $g$ both inequalities are strict for a fixed procedure, since the endpoints have zero measure. The same bounds survive taking infima over procedures. This statement prices entropy loss, not raw probability of a sign error.
+
+Phase 2001 gives a useful global distinction. For a normal state $\rho$ let $\delta(p)$ be the loss of success against the reference $s$ with prior $p$ on $\rho$. With $m=(\rho+s)/2$, $h=(\rho-s)/2$, the two profile losses above are $\delta((1\mp z)/2)$, using $P(-f)=P(f)-f(1)$. The curvature drop at $m$ is $4\int_0^1\delta(p)\,dp$. Zero implies a return for the pair. To get the same return for a family, first treat $\rho\le Cs$. Scaling the direction $\rho-s$ to be dominated by $s$ converts its positive tests to prior tests against $s$ by homogeneity, with the opposite sign handled by complementation. Thus the fixed reference return in Section 5 suffices. For general $\rho$, let $T$ be the composite of the pair return and readout on $\M$, preserving $s,\rho$. Approximate a unit representative of $\rho$ by normalized commutant columns on $\Omega_s$. Their states $\tau_n$ converge in norm and satisfy $\tau_n\le D_n s$ for finite $D_n$. For each $n$ take a weak-star cluster point of the Cesaro averages of $\tau_n T^j$. It remains dominated by $D_n s$, hence normal. Telescoping gives invariance under $T$ and its distance to $\rho$ is at most $\norm{\tau_n-\rho}_*$. These invariant states admit the pair return, hence preserve all prior tests. The dominated argument now returns them by the same fixed reference map. Norm convergence returns $\rho$. Thus rational priors suffice by continuity in $p$, for arbitrary families with the same reference. The converse follows by pulling effects back.
+
+\subsection{Why an optimal estimate need not recover the state}
+Consider $\rho_t=(1+bZ+tX)/2$, $0<b<1$ and $b^2+t^2<1$, restricted to the algebra of $X$. At zero the symmetric score is $X$. Measuring it gives variance one and derivative one, optimal by Cauchy--Schwarz. The same lower bound divided by $n$ follows on $n$ copies from the sum score, attained by the sample mean. Equal-prior testing of $\rho_t$ versus $\rho_{-t}$ is also preserved. Yet for priors $(1\pm\delta)/2$ with $0<\delta<t$, the signed difference is $(\delta I+\delta b Z+tX)/2$. The success loss is
+\[
+ \frac{\sqrt{t^2+\delta^2 b^2}-t}{2}>0.
+\]
+Writing $f(x)$ for binary entropy of $(1+x)/2$, the divergence loss against $\rho_0$ is
+$f(b)-f(\sqrt{b^2+t^2})-f(0)+f(t)$.
+Its derivative in positive $t$ is positive since $\operatorname{atanh}(x)/x$ increases. This is a finite counterexample to inferring recoverability from perfect retention of a precision statistic.
+
+\subsection{The collective criterion has a different feasible set}
+For pointwise locally unbiased estimation in identity weight coordinates, phases 1999--2000 use the closure $\mathcal C_\A$ of tuples $x_j=T_j\Omega$ of centered bounded self-adjoints with $\ell_i(T_j)=\delta_{ij}$. Feasibility on $\N$ is assumed. In the collective criterion put $Z_{ij}=\langle x_i,x_j\rangle$ and
+\[
+ \Psi(x)=\tr\re Z+\norm{\im Z}_1
+ =\max_{K^\top=-K,\ \norm K\le1}
+ \left(\sum_j\norm{x_j}^2+\sum_{ij}K_{ij}\im Z_{ij}\right)
+\]
+for real $K$. The last equality follows from skew block reduction. Every quadratic form in parentheses is positive definite on the real column space. A zero on a paired block requires either both columns zero or $x_i=\pm i x_j$, impossible for a nonzero pair fixed by the antilinear Tomita involution. Each form is weakly lower semicontinuous. The maximum is coercive and strictly convex by using an active form at the midpoint. Thus there is a unique completed minimizer. Since $\mathcal C_\N\subseteq\mathcal C_\M$, equality of these minima holds precisely when the full minimizer lies in the smaller completed set. This comparison uses neither shared classical decoding nor a claim of uniform finite-sample attainability. A completed column may require approximants of increasing operator norm.
+
+\section{Pillar II. What carries phase in a many-body input?}
+\subsection{Counting, pairing and the limits of a witness}
+For orthogonal modes set $n_j=a_j^\dagger a_j$. The operators commute and are projections. For any outcome string the exact probability is the expectation of the product of $n_j$ on occupied indices and $1-n_j$ elsewhere. Expanding gives inclusion--exclusion on joint occupations. In an even quasifree state the moments are Pfaffians of ordered two-point contractions. For two distinct modes this reduces to
+\[
+ \operatorname{Cov}(n_1,n_2)=
+ -|\langle a_1^\dagger a_2\rangle|^2+
+ |\langle a_1a_2\rangle|^2+\kappa_4,
+\]
+where the residual defines the ordered connected correction and is zero under Wick factorization. Thus positive covariance alone cannot distinguish anomalous pairing from interaction. For more counters the moment expansion contains higher connected blocks. Calibration of the two-point functions is necessary before calling a residual a Wick violation.
+
+A single commuting count distribution always admits a classical mixture of independent deterministic bits. Put mass $p(x)$ at the product distribution with success probabilities $x_j\in\{0,1\}$. This reproduces every probability exactly. Negative covariance excludes models constrained to nonnegative pair correlations, but unrestricted mixtures survive. A contextuality claim requires linked settings with shared model restrictions. Projected scattering tests in phases 091--093 are relevant only with their source, locality and error assumptions. Neither a violated free model nor a better classifier identifies an elementary constituent of an electron.
+
+\subsection{An interaction law with a classical control}
+Phase 607 embeds translated disjoint smooth pulses $e_j$ into a chiral $L^2$ envelope with vacuum complement. The zero-field occupation interaction is $U\sum_j(n_j-1/2)(n_{j+1}-1/2)$ on finite chains with free endpoints. In spins $s_j=2n_j-1$ the transition law is $(1+r s_j s_{j+1})/2$ with $r=-\tanh(\beta U/4)$, by equal row sums. Endpoint consistency defines the infinite train. The one-body density on the train is $I/2$ for every $r$, since the mixture is diagonal and spin means vanish. Iterating the conditional mean gives $\mathbb E s_i s_j=r^{|i-j|}$.
+
+Attempt addition of $(e_i+e^{i\theta}e_j)/\sqrt2$ with a failure flag for blocking. Both holes occur with probability $q_d=(1+r^d)/4$ at separation $d$. In that branch the output pair is a pure phase qubit. One hole gives a phase-independent filled pair on success and no holes block addition. Total pair count separates the phase-carrying branch. On that branch the squared derivative orthogonal to the state is $1/4$, hence every POVM has Fisher information at most one by effectwise Cauchy--Schwarz. Balanced counting at local quadrature attains it. Consequently the optimal local information per attempt is
+\[
+ \mathcal F_{\max}(d)=q_d.
+\]
+For $r=-0.9$ the ratios to independent occupation are $0.10,1.81,0.271$ at separations one to three. These ratios concern information per attempt, not success percentages. The calculation explains why unchanged one-body data need not fix phase sensitivity. It uses a classically simulable correlated preparation and compact temporal pulses. Strict positive energy and coherent interacting propagation require separate arguments.
+
+\section{Pillar III. An unknown packet rather than a promised sign}
+Let $B$ be a compact detuning interval of positive length. On two paired rails take measurable $u,v$ with $|u|^2+|v|^2=1$ and
+\[
+ b_1(\xi)=u(\xi)a(\xi)+v(\xi)c^\dagger(-\xi),\qquad
+ b_2(-\xi)=u(\xi)c(-\xi)-v(\xi)a^\dagger(\xi).
+\]
+Fields are smeared with square-integrable functions. The doubled matrix has rows $(u,v),(-\bar v,\bar u)$, hence preserves CAR. The anomalous vacuum contraction is $-uv$. This describes an algebraic transformation, with no global Fock implementation assumed.
+
+Take the signal band empty on off runs, and inject either a normalized unknown $f$ or a known normalized pilot $p$ nonzero almost everywhere. Other modes have a common even product background relative to the signal band. Let $W$ be Fourier transformation with kernel $e^{-i\xi t}/\sqrt{2\pi}$ restricted to an open bounded time interval. Put $Jg(-\xi)=\overline{g(\xi)}$ and $V(-\xi)=v(\xi)$. For each normalized temporal gate $h$ the two count changes from off are
+\[
+ \eta_1|\langle h,W(ug)\rangle|^2,\qquad
+ -\eta_2|\langle h,W(VJg)\rangle|^2,\qquad g=f,p .
+\]
+The sign follows from the negative transpose change in hole covariance. The efficiencies are positive, stable per rail and common to all settings. There is no interference between the two output rails. The pilot and pairing reference are resources.
+
+\begin{theorem}[Calibrated equivalence classes, phase 2016]
+With all complex gates and exact probabilities, the packet is identified on $U=\{|u|>0\}$ and $V_0=\{|v|>0\}$ up to one phase on each nonzero piece. These phases lock if $\int_{U\cap V_0}|f|^2>0$. If both pieces carry mass and the overlap carries none, an arbitrary relative phase remains. A sole nonzero piece already determines the ray.
+\end{theorem}
+\begin{proof}
+Polarization of each quadratic form determines its rank-one kernel, hence an aperture vector up to phase and gain. Compact band support implies integrability and entire time extension. Vanishing almost everywhere on the aperture implies vanishing everywhere by continuity and analytic uniqueness. Thus inversion is unique on the range. Undo the second reflection and divide each signal representative by its pilot representative on its active set, multiplying by $p$. The unknown gain and mask cancel. Equality on a positive-mass overlap fixes the relative phase. With zero overlap changing either phase leaves all the measured forms invariant, proving necessity.
+\end{proof}
+This result uses repeated preparations. A single count cannot determine a continuum of probabilities. Even with a fixed balanced converter, two orthogonal band packets multiplied by the same large linear spectral phase translate out of the aperture. The excess probabilities approach zero uniformly in unit gates by Cauchy--Schwarz. For any fixed $N$, choose translation so the largest per-trial difference is below $\epsilon/N$. Coupling successive conditional Bernoulli laws bounds total variation by $\epsilon$ even for adaptive choices. The two rays are still unit distance apart in half trace norm. The triangle inequality on the coupled equal records forces maximal expected error at least $(1-\epsilon)/2$. Exact identification therefore gives no uniform vanishing risk on the unrestricted band sphere.
+
+\section{Pillar IV. The missing physical comparison}
+The optimizing aperture modes in Paper 02 can have an edge factor
+$\exp(i\sigma\log((1+y)/(1-y)))$ in normalized time $y=2t/T$. Its instantaneous angular speed is $4|\sigma|/[T(1-y^2)]$. For a control directly tracking this phase at nonzero amplitude under a hard cap $\Omega_{\max}$, the retained central fraction can be at most
+$\sqrt{1-4|\sigma|/(T\Omega_{\max})}$ when the radicand is positive. At or below threshold there is no interval of positive length for nonzero $\sigma$. This is a necessary condition for literal tracking only. A complex-amplitude slew constraint permits tapering and is a different optimization.
+
+One concrete comparison fixes the same source family, nuisance set, temperature and detector efficiency for every strategy. For example impose $\sum_j\int_I|\dot g_j|^2dt\le B^2$ on normalized orthogonal $H^1_0(I)$ gates. This is a mean-square bandwidth budget. It differs from a strict Fourier cutoff, which is incompatible with a nonzero compact time support by analytic uniqueness. Price every off, pilot, training and signal use in $N\le10^5$. Compare the worst expected loss for the resulting strategy class against optimized marginal and signal-plane procedures with the same constraints. For local parameters with nonsingular nuisance Fisher block the effective matrix is $I_{ff}-I_{f\nu}I_{\nu\nu}^{-1}I_{\nu f}$ by orthogonal projection of scores. Blind nuisance directions and nonregular packet classes require a separate risk analysis. Neither the unbounded translation example nor a favorable two-mode probability determines this frontier.
+
+\section{Conclusions and audit boundary}
+The clearest conclusion is operational. A single apparatus may lose information even when restriction is reversible, and retaining optimal precision for one family may still destroy other decisions. Equation~\eqref{loss} identifies the extra hypotheses required for equality. It supplies no universal constant relating a canonical variance product to every measurement risk. In particular the ordinary Gram inequality already holds at finite aperture whenever its domain conditions hold.
+
+The phase record spans 001--2016. This article organizes the results by logical dependence. The companion register points to the proofs, unsuccessful routes, calibration studies and numerical controls. Individual antecedents include minimax theory \cite{tanaka}, instrument simulation \cite{ioannou}, metrological filtering \cite{salvati}, recovery inequalities \cite{hollands} and entropy integral formulas \cite{frenkel}. Independent verification of the synthesis and comparison with sufficient subalgebras and compression theory remain open. Internal completion of the specified first pillar does not certify priority. The interacting and paired models have yet to meet one common experimental calibration, continuous minimax and bandwidth test. No claim of experimental validation follows.
+
+\begin{thebibliography}{9}
+\bibitem{tanaka} F. Tanaka, Quantum Minimax Theorem, preprint 1410.3639 (2014), minimax and least favorable priors.
+\bibitem{ioannou} M. Ioannou et al., Simulability of high-dimensional quantum measurements, preprint 2202.12980 (2022), instrument simulation and continuous settings.
+\bibitem{salvati} F. Salvati et al., Compression of metrological quantum information in the presence of noise, preprint 2307.08648 (2023), probability-weighted filtering.
+\bibitem{hollands} S. Hollands, Trace- and improved data processing inequalities for von Neumann algebras, preprint 2102.07479 (2021).
+\bibitem{frenkel} P. E. Frenkel, Integral formula for quantum relative entropy implies data processing inequality, preprint 2208.12194 (2022).
+\bibitem{hjx} U. Haagerup, M. Junge and Q. Xu, A reduction method for noncommutative $L_p$-spaces and applications, preprint 0806.3635 (2008), Theorem 2.1.
+\end{thebibliography}
+\end{document}

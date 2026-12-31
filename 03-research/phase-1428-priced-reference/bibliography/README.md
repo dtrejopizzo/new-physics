@@ -1,0 +1,2 @@
+# Search · 2026-12-29
+Project and context search for sine pilots and azimuth pilots located [861](../../phase-861-local-phase-feedback/), a different feedback model. Read [1427](../../phase-1427-band-clock/) for the alias. GS idx/2612 inaccessible due to reauthentication. No TeX read. Search for Hoeffding and U-statistics located [historical background](https://nap.nationalacademies.org/resource/biomems/whoeffding.pdf#page=8), snippet only. Unbiased products are standard. No independent priority or hardware review. DERIVED.

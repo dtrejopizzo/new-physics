@@ -1,0 +1,1 @@
+grid 9261 threshold cosine squared 1/6 floor 11/576 RMS coefficient 10400

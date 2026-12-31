@@ -1,0 +1,2 @@
+289 polynomial jets including singular minors
+33 two-copy response checks

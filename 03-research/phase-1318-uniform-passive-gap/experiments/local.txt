@@ -1,0 +1,3 @@
+L 3 quadratic minor identity: 24 ordered cases
+L 4 quadratic minor identity: 24 ordered cases
+L 5 quadratic minor identity: 24 ordered cases

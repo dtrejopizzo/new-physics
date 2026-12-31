@@ -1,0 +1,4 @@
+period 12 score transfer sufficient False
+period 800 score transfer sufficient False
+period 900 score transfer sufficient True
+at 900: scaled independent risk > 3.94

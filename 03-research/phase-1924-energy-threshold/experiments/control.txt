@@ -1,0 +1,4 @@
+1 40000 lower 4799/10000 limiting 3/5
+2 90000 lower 4799/10000 limiting 3/5
+8 810000 lower 4799/10000 limiting 3/5
+32 10890000 lower 4799/10000 limiting 3/5

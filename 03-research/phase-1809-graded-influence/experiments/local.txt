@@ -1,0 +1,10 @@
+formal exterior translation: 128 even masks
+order 2 transfer 9/25
+order 4 transfer 81/625
+order 6 transfer 729/15625
+order 8 transfer 6561/390625
+order 10 transfer 59049/9765625
+order 12 transfer 531441/244140625
+order 14 transfer 4782969/6103515625
+order 16 transfer 43046721/152587890625
+joint upper ppb 9990969 separate lower ppb 1233609189

@@ -1,0 +1,4 @@
+signs 33000 minimum positive count 24003
+signs 49500 minimum positive count 28447
+per million upper bounds 43453 46368
+disjoint at 0.00490, overlap at 0.00492

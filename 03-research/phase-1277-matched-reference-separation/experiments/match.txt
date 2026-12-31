@@ -1,0 +1,4 @@
+Variance brackets and both energy signs passed
+A upper in millionths: 512
+B lower in millionths: 5803
+Ratio lower in hundredths: 1135

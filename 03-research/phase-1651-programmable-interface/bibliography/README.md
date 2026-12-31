@@ -1,0 +1,2 @@
+# Search · 2026-12-30
+Read after design. Project and context search for erasure simulation, environment assistance and complementary channels located 112, 1553 and 1650. GS idx/2612 reauthentication failed. Web query fermion channel environment assisted sensing attenuation quantum Fisher ancilla erasure returned a general Fisher information tutorial snippet only. No external result imported. Conditional fermionic Gaussian preparation, steering and priority require further review.

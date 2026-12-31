@@ -1,0 +1,4 @@
+ordered boxes 1606
+rank boxes 54160
+four signed pairs and ordinary majorant OK
+half budget 7/12 high rate 5/6

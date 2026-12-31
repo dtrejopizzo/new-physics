@@ -1,0 +1,2 @@
+commuting example: 5/8 exceeds the best zero-phase score at x=y=0
+necessary coherence root in (0.348521, 0.348522)

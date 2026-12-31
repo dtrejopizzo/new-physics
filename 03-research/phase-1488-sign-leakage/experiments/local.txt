@@ -1,0 +1,3 @@
+cap and symmetric endpoint 373/547 315/547
+TV coefficient 2871/20150
+ten asymmetric outcomes, four identical calibration laws

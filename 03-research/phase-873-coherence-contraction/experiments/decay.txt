@@ -1,0 +1,5 @@
+502 scaled risk lower millionths 5737288
+600 scaled risk lower millionths 3817570
+650 scaled risk lower millionths 3310991
+680 scaled risk lower millionths 3089091
+700 scaled risk lower millionths 2966200

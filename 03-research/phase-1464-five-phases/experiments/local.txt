@@ -1,0 +1,9 @@
+modulus 2 valid pairs 0
+modulus 3 valid pairs 0
+modulus 4 valid pairs 0
+modulus 5 valid pairs 8
+minor share 1/2 passive tail ceiling ppm 37
+minor share 9/20 passive tail ceiling ppm 2887
+minor share 43/100 passive tail ceiling ppm 18015
+reveal probability 1/20 passive tail ceiling ppm 870
+reveal probability 1/10 passive tail ceiling ppm 20573

@@ -1,0 +1,2 @@
+# Coverage
+2026-12-29. Read before proof. Searched routes, project and 01-context for aligned contamination, port identifiability and source-bath exchange. Phase 1577 fixes the port. GS idx/2612 failed noninteractive reauthentication. Nature search for self-calibrating tomography and gauge ambiguity surfaced [Nature Physics self-testing](https://doi.org/10.1038/s41567-026-03181-y), snippet only. Blind source separation, fermionic tomography and priority remain unaudited.

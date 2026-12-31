@@ -1,0 +1,2 @@
+# Bibliography
+2026-12-30. Searched project, routes and context for rare flag, rare support and support discontinuity. GS quant-ph physics annual 2023–26 headings minimax phase, phase estimation with loss or dephasing, quantum detector tomography. First leads include 2312.01684, 2401.09734, 2404.02844 and 2505.24770, title screen only. No priority conclusion. Adaptive channel discrimination and weak identification need separate audit.

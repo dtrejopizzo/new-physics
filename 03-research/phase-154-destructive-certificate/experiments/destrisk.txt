@@ -1,0 +1,2 @@
+gain floor 947/1000 weighted risk below 32875020626607/51566517500000000 matched classical floor 3393/4000000
+always-answer risk below 1246198927/1989270000000

@@ -1,0 +1,4 @@
+static center trace 583671/634375 curvature 5467994811121271/5109109848937500
+bare n risk > 4.19
+mixed n risk < 3.93
+waiting pulses 96 duty 7/500 pulse width 7/48000

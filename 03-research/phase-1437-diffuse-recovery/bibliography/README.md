@@ -1,0 +1,2 @@
+# Search · 2026-12-29
+Read [1435](../../phase-1435-reciprocal-scores/) and [1436](../../phase-1436-recovery-stability/). Context and project search for diffuse scores and Jordan centralizers. GS idx/2612 failed reauthentication. No GS texts accessed. Web query on normal faithful stationary states and multiplicative domains found general infinite system background only. Fixed point and conditional expectation principles are standard. No claim of priority for their use here. DERIVED.

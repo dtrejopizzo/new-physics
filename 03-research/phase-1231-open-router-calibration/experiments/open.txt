@@ -1,0 +1,2 @@
+All 24 four-mode permutations and four bath strings verified
+Upper null 2321/12500 lower alternative 6483/31250 each combined tail below 1/50

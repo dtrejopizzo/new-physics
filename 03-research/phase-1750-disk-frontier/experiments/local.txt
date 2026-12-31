@@ -1,0 +1,7 @@
+block mean photons 1100000000 run 81400000000 drive TV trillionths 39696
+windows 484565 TV ceiling trillionths 4068494
+risk ceiling trillionths 26071614
+budget 0 lower trillionths 34829500 reduction permille 251
+budget 1/100 lower trillionths 33453026 reduction permille 220
+budget 1/20 lower trillionths 29106100 reduction permille 104
+pointer convolution and budget checks OK

@@ -1,0 +1,2 @@
+# Checks
+Run `python3 -I -S -B checks/local.py` after the memo. Local rational examples test the moving-frame and quadratic identities.

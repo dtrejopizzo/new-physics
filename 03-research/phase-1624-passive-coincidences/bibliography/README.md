@@ -1,0 +1,2 @@
+# Priority screen · 2026-12-30
+Read after design. Local hits include 1463 (single complementary amplitude), 1466 and 1456 (passive effects). GS idx/2612 failed noninteractive reauthentication. External search fermionic linear optics distinguishability Bell states returned On Bell measurements for teleportation (quant-ph/9809063, abstract on bosonic discrimination). No imported result. Full texts, fermionic tomography, optimal frame and citation searches pending. Priority OPEN.

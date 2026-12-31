@@ -1,0 +1,30 @@
+# CLOSED · An operational price of immediate decisions
+## Record check
+[Coverage](bibliography/). DERIVED. Same train, late word and passive plane budget as [ER1418](../phase-1418-early-rate/FINAL-MEMO.md). One flag reader, a noiseless link with at most one bit per slot on a prescheduled subset of times independent of the word, and an optical controller with no other observations before selection. No free timing or local validity signal at the controller. Grant independent shared coins. Embed failures as vacuum. The encoder may see flags through the current slot. A commitment at deadline i+D means at least the diagonal retained mass y_i=1−tr Q_ii/3 is determined by the received bits by then. This weak constraint allows more than the explicit routers below. Q is the eventual discarded projection. Require at most 2n retained modes for every transcript, counting blank positions. Count transmitted bits including the tail, allow transient inputs separately. Target o(n) directional trace loss.
+
+## CL1419A · PROVED · Immediate threshold
+ER1418A implies E Σ X_i(1−y_i)=o(n) where X_i is the success bit. For any slot whose deadline has no information about the current flag, y_i is determined by past flags and independent coins. Conditional success probability is at least 3/8 by the previous-spin formula of [FR1416A](../phase-1416-flag-routing/FINAL-MEMO.md). Hence the expected sum of 1−y_i on such slots is o(n). Strictly prior decisions on every slot are impossible since Σ(1−y_i)≥n/3.
+
+At D=0 let m be the number of scheduled uses. On scheduled slots the expected discarded mass can be at most m/2+o(n), by bounding the contribution of failures by their expected count and that of successes by the miss criterion. Thus liminf E m/n≥2/3. This uses schedule independence, not just a bound on message entropy.
+
+Conversely schedule the first m=ceil(2n/3+n^(2/3)) slots (cap at n). Send their flags immediately. Keep triples for scheduled successes and every unscheduled slot, up to floor(2n/3) triples. The number requested has mean n−m/2 and variance at most m/4 by FR1416A (differentiate the generating bound at equality at one, or sum the geometric covariances). The margin grows as n^(2/3)/2 up to rounding, so overflow probability tends to zero. On overflow discard excess triples. The word reveals overflow to the decoder and FR1416C bounds the loss by 2n times its probability. This proves the infimum 2/3 with ideal instantaneous current-bit delivery. It does not give a constant-latency physical gate.
+
+## CL1419B · PROVED · A five-bit list with twelve-slot delay
+Partition into eights. Use the [32 masks](checks/local.py) in M, earliest slot the least significant bit. Given the eight flags choose a containing mask of minimum weight, resolving ties by list order. The full mask ensures coverage. After inspecting a five-slot greedy list that missed its target, the eight-slot list was selected by greedy additions and coordinate replacements using nominal flag weights near r=−0.90. Only the final list is certified. Send its five-bit index during the first five slots of the following block. Release all eight decisions at the fifth bit, twelve slot intervals after the first input. At most thirteen transient triples await decision including the newest input, assuming simultaneous release. The final message uses five tail slots. Keep three modes for each mask one regardless of success, truncating at the global cap. All operations after the message are fixed permutations or discards. The actual decoder may compute the masks from the later word. For incomplete terminal blocks reserve three modes per remaining slot and send no message for them, costing bounded slack asymptotically.
+
+Let K be the positive kernel on boundary spins for one eight-slot block weighted by z^cost, z=27/25. The cost is the selected mask weight. In the constant/spin basis the two flag kernels are
+
+    A_h = [[1/2,h b],[h c,−t³/2]],    t=−r, h=2X_i−1,
+
+with b,c from FR1416A. Apply the product to the positive function H(s)=1+d s with d=−1/200. Summing over words backwards gives the pair p,q representing KH=p+q s. The check also evaluates the mean with terminal function one by forward enumeration at three points.
+
+Uniformity uses 100 cells with radius 1/10000. Couple each of the 24 successive spin flips at the center and a cell point with shared uniforms. Each differs with probability at most half the parameter displacement. If none differs, the same randomization generates identical flags and terminal spin. Thus KH differs by at most
+
+    (12/10000)[z^8(1−d)−(1+d)].
+
+This uses the full range of the weighted terminal function and covers both initial spins. The [output](experiments/local.txt) gives KH≤U H with U=7500519/5000000 and U³<z^16. Positivity in physical spin coordinates gives E z^(total cost)≤U^N/(1+d) for N blocks since the initial spin is fair. This argument keeps all block correlations.
+
+## CL1419C · CONDITIONAL · Finite comparison
+For n=100000, N=12500 and first overflow at 66667 triples, the upper probability is U^12500 z^(−66667)/(1+d) ≤ 1808·10^(−30). The replay rounds U^125/z^666 upward before taking power 100. Thus 62500 bits suffice for directional trace loss ≤3.616·10^(−22) and uniform recovered trace distance ≤1.808·10^(−27). No claim that 2/3 is a finite-n lower bound. The strict comparison is asymptotic: five eighths suffices by exponential decay and is below two thirds. At twelve slots the block rate of 1418 remains a lower bound by concatenating the transcript. The exact twelve-slot threshold remains open.
+
+This counts only communication into the early controller. It assumes a flag reader that can observe the entire input word progressively, parallel writes, noiseless storage through release, a separate late record and unrestricted collective decoding. An adaptive schedule could convey information by timing and is outside the converse. Next test whether a nonzero delay penalty relative to the block threshold can be proved for every fixed delay. All gates OPEN.

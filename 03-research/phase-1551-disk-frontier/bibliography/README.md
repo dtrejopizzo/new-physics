@@ -1,0 +1,2 @@
+# Screening
+2026-12-29. Compare 1550, 1547, 1538 and 1537. Local searches for scalar modulus, price sensitivity and spectral dilation including context. GS idx/2612 failed noninteractive reauthentication. No TeX inspected. Web search on band-limited extrapolation and Markov inequalities surfaced general Fourier uncertainty material without an equivalent result verified. Audit optimal design, statistical experiment comparison and waveform-constrained quantum controls independently. Priority open.

@@ -1,0 +1,2 @@
+row error 21/2500 defect upper ppm 13942
+miss upper billionths 40196

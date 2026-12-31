@@ -1,0 +1,2 @@
+# Coverage
+Read after design. On 2026-12-29 searched project and context for time-bin and inter-bin dephasing, interleaving and delayed dephasing. Related controls include phases 950 and 1305. Direct inputs are 1445 B–C, 1447 C and 1449. GS arxiv-kb-tex/idx/2612 failed reauthentication. No TeX read. Nature phase coherence search surfaced [electronic interferometry](https://doi.org/10.1038/nature01503) as a lead only. Priority OPEN including graph arrangements and convex distance costs.

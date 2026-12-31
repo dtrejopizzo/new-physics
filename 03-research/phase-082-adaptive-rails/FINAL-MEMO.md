@@ -1,0 +1,29 @@
+# CLOSED · A simulated second count and the cost of a third
+
+## Record check
+
+[Design](DESIGN.md), [prior screen](bibliography/), [FR1–4](../phase-081-four-rail-correlation/FINAL-MEMO.md). The cap applies to the number of individually resolved occupations including no-click outcomes, not the number of detector housings.
+
+## AR1 · PROVED · Whole-experiment simulation
+
+Let E be the two-particle sector of four complex signal rails. Use rho_t=(I_E+t H_E)/6 with H the ordered product of the four real Majoranas from FR1 and -1<=t<=1. The exterior is in any independent fixed even state, possibly correlated across exterior modes. Allow private randomness and passive mode unitaries. Resolve occupation of one output and destroy or irreversibly remove that mode. On each outcome b select a second normalized mode among the remaining modes. No other signal-dependent record is available. Discards, vacuum loss ports and unused mixed exterior modes are allowed. Deferred modes can include later portions of a time aperture. Condition on the random seed. Pulling each second mode back through its branch unitary gives an orthogonal pair x,y_b with the first pulled-back mode x. The branch probability is their ordinary joint probability since these occupation projections commute. Fresh fixed ports can be included at the start.
+
+For each b separately span the two signal projections by a complex two-plane S_b, completing it arbitrarily if necessary. As in FR2 its density is diagonal with weights
+
+    (1+t h_b, 2-t h_b, 2-t h_b, 1+t h_b)/6
+
+in order 00,01,10,11, where h_b is the expectation of H_E in the normalized occupied pair. In particular |h_b|<=1. This formula follows by joint occupancy and one-particle density I/2, which also makes the off-diagonal one-particle element zero. The orthogonal signal complement never enters the two fields. Consequently their joint passive measurement is a fixed classical kernel on these four words, by applying the experiment to each word tensored with the same exterior state.
+
+Group words by parity. The even group has probability (1+t h_b)/3. Within either parity group the two words are equiprobable and the one-particle density on S_b is I/2. Thus **the first outcome has identical probability in both groups**, since its mean uses only the one-particle density and the fixed exterior. This probability p_b is independent of t and the arbitrary completion. It is also independent of the second setting. For a group of probability zero use its normalized two-word mixture to define the kernel. Drop a branch with p_b=0.
+
+An exact simulator now draws b with probabilities p_b before seeing the parameter. For the selected b draw h=±1 with mean h_b. Run the corresponding fixed extremizing two-mode setting of FR2 and retain only parity. This supplies an even event with probability (1+t h_b)/3 after forgetting h. Draw the second count from the kernel conditioned on the chosen parity and first outcome b, dividing by p_b within that group. This final kernel is parameter independent. The joint distribution, including b and the original random seed, is exact. No simultaneous physical realization of both S_b is required. The simulating settings can require full-line access, so this is an upper comparison for finite windows.
+
+It follows that the pointwise Fisher ceiling 1/[(1-|t|)(2+|t|)] and the FR4 passive minimax lower bound apply unchanged to these two-step strategies. Between shots one can iterate the simulator conditioned on the past. In particular the comparison includes biased estimation. Conversely the fixed settings attain the pointwise ceiling on the full line. This result does not require a common maximizing setting for all t.
+
+## AR2 · PROVED · Third-count control
+
+A different ceiling holds if the first measured mode x lies wholly in the signal and later measurements are unrestricted. In the branch containing x, the compression of H_E to x wedge x-perpendicular is a traceless Hermitian three-by-three matrix of norm at most one. Tracelessness follows from the zero one-body contrast. Its kernel is nontrivial. If x and its conjugate are independent, the vector x wedge conjugate(x) is carried by H_E to the complementary plane of the conjugated occupied space, orthogonal to all vectors containing x. If they are dependent then H_E maps every plane containing x into x-perpendicular. Here conjugation is in the original real rail basis. The complement rule follows from H a_j* H = -a_j and the filled image of the vacuum. The other branch has opposite spectrum because H_E is a traceless involution with two equal block sizes. Explicitly the H_E projections of weight plus one and the first-occupation projection both have rank three. The squared singular values of projecting a plus-space basis on the two branches are complementary, since the two Gram matrices sum to identity. Subtracting identity from twice the compressed plus projection gives the assertion.
+
+Thus each equally likely branch has conditional eigenvalues (1+t l,1,1-t l)/3 with 0<=l<=1. Its eigenbasis is fixed, so any later record is a postprocessing and has Fisher information at most 2/[3(1-t²)]. Sharpness follows by counting the orthonormal basis x,conjugate(x),y,conjugate(y), with x=(e_1+i e_2)/sqrt(2) and y=(e_3+i e_4)/sqrt(2). Only three counts are needed by total charge. There are four mixed pairs with H diagonal entries ±1, twice each, and two conjugate pairs with entry zero. This gives exactly the upper information. At zero it exceeds 1/2 but remains below the paired value one.
+
+This extra control does not bound a first projection diluted into an exterior mode followed by unlimited later counts. It prevents extrapolating the two-count theorem to arbitrary passive budgets. Next ask whether multiple independent correlation coordinates can be reconstructed at the paired advantage and how a joint setting trades their precisions.

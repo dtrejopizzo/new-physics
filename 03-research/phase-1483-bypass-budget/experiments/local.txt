@@ -1,0 +1,3 @@
+area 1 budgets ['2/5', '0']
+area 3/13 budgets ['6/65', '0']
+area 0 budgets ['0', '0']

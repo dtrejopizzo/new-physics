@@ -1,0 +1,2 @@
+tails below 1e-4 and 1e-11 checked below
+slots 100000 risk below 0.00082 verified below

@@ -1,0 +1,2 @@
+# Coverage
+After design. 2026-12-29. Routes, project and context search for majority readout and wrong parity. RS1401 through PW1404 are the local comparisons. GS idx/2612 failed reauthentication. Nature search on repetitive measurements found [Quantum non-demolition readout of an electron spin in silicon](https://doi.org/10.1038/s41467-020-14818-8), Nature Communications (2020), abstract on measurement repeatability. No independent-error, charge-bit or timing specifications imported. Full device and priority comparisons pending.

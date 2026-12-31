@@ -1,0 +1,4 @@
+8 59 rank 8 B trace 4
+16 243 rank 16 B trace 4
+32 995 rank 32 B trace 4
+64 4035 rank 64 B trace 4

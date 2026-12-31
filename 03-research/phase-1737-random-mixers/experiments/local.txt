@@ -1,0 +1,6 @@
+1 16 sectors OK
+2 81 sectors OK
+3 256 sectors OK
+4 625 sectors OK
+5 1296 sectors OK
+typical limit, identity 188/153 9259/7500

@@ -1,0 +1,3 @@
+# Bibliography
+
+2026-12-27. GS quant-ph index path distinguishability, visibility and which-way duality search. Noam Erez, Daniel Jacobs and Gershon Kurizki, Operational path-phase complementarity in single-photon interferometry (2009 preprint 0903.1921), GS idx/0903 shard 002, tex/0903/arXiv_src_0903_002.tex.tar.xz, TeX SHA256 6d1aa47779990ccbf09ca04853638d750b2ab036191c3e1f81c44cd3781da09b, revision unspecified. CITED lines 68–75 display ordinary distinguishability and fringe visibility complementarity. [107](../../phase-107-weak-channel-test/bibliography/) records Piani on instruments. The operational meaning of the scores below differs. Priority on complementary channel tests and steering remains open.

@@ -1,0 +1,2 @@
+availability ppm floored 65898
+center floor ppm 494776

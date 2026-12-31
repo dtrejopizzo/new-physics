@@ -1,0 +1,2 @@
+determinant margin, response floor 5/14 5/56
+density pi gates 432

@@ -1,0 +1,3 @@
+# Design
+## Record check
+Reopen 1950-4 with zero setting leakage and angle of order N to the minus one half. Use the 1950 policy class. Specify full delayed disclosure of past choices and outcomes, with the current bit and preparation still private. Compare fixed angular offset with a predictable drift that uses a first-block estimate. Seek a smooth or Lipschitz nuisance submodel reducing the directional Fisher information, checking reference-only avoidance. Challenge the strict penalty with the smaller sampling variance away from the origin. Count all trials and distinguish asymptotic from finite bounds.

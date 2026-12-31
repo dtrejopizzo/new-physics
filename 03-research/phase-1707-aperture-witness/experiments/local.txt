@@ -1,0 +1,2 @@
+amplitude lower in millionths 747591
+400 tests; extended gap 5377/27000

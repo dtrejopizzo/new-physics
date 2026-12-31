@@ -1,0 +1,4 @@
+fresh relative floor ppm 735485
+90000 .004 upper ppm 733475
+95000 .005 upper ppm 730555
+100000 .006 upper ppm 730552

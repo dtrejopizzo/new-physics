@@ -1,0 +1,1 @@
+87380 frequency tests passed, n=1..8, scalar floor 12 > 25/6

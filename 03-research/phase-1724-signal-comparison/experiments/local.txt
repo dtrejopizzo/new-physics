@@ -1,0 +1,6 @@
+t 925698 millionths rounded down
+a 108 millionths rounded down
+intact 871700 millionths rounded down
+pair 602033 millionths rounded down
+total 1473734 millionths rounded down
+with damping 1467491 millionths rounded down

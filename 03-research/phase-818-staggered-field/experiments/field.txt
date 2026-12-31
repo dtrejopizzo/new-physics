@@ -1,0 +1,4 @@
+gain range 6561/12500 27/20
+bias norm cap 1645933/20316160 variance cap 729/312500
+risk upper 11474844195119549/1289832366080000000 synchronized lower 319/15360
+fractional reduction exceeds 56 percent

@@ -1,0 +1,2 @@
+# Priority screen
+2026-12-29. Read after design. Project and context search for randomized port and permutation contrast found 323 (wiring) and 597 (rank audit). Here the intervention changes the diagonal of the source upstream. GS idx/2612 failed noninteractive reauthentication. Web search for randomized experiments, martingales and sequential treatment design surfaced [biased coin allocation, 1984](https://doi.org/10.1111/j.2517-6161.1984.tb01323.x), title/abstract lead only. No full-text matching or priority clearance.

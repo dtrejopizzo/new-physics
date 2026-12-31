@@ -1,0 +1,5 @@
+local displacement below 7, photons below 294
+trace distance cap 3/8192 aggregate error 3/2048
+dimensionless peak and slew 54/25 648/25
+visibility floor 3544431687213801019/3906250000000000000
+convolution identities 24

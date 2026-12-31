@@ -1,0 +1,2 @@
+# Coverage
+Read after design. 2026-12-30. Project, context and routes screened for sector exchange, spectral transport and spectral sectors. Related terms at 452, 530 and 1279. Direct baselines 1675 and 1681–82. GS gs://arxiv-kb-tex/idx/2612/ failed token refresh. APS search quantum memory channels correlated dephasing noise dynamical decoupling temporal correlations returned [PRL 123 110503](https://doi.org/10.1103/PhysRevLett.123.110503), accepted version p. 2 snippet on suppression of correlated noise. Background only. No full-text priority clearance. Priority OPEN.

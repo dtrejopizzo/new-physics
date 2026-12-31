@@ -1,0 +1,4 @@
+partition means 5/7 22/35 1/2 average loss 3/28
+L 2 q 22 error 21/22 gap cap 3/2
+L 10 q 30 error 29/30 gap cap 3/10
+L 100 q 120 error 119/120 gap cap 3/100

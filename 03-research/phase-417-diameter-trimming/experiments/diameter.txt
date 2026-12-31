@@ -1,0 +1,8 @@
+resets 1 anchors 6 length 16666 upper millionths 34566
+resets 2 anchors 12 length 8333 upper millionths 62786
+resets 3 anchors 17 length 5882 upper millionths 90512
+resets 4 anchors 23 length 4347 upper millionths 118097
+resets 5 anchors 28 length 3571 upper millionths 145564
+resets 6 anchors 34 length 2941 upper millionths 172886
+resets 7 anchors 40 length 2500 upper millionths 200182
+synthetic surviving indices [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]

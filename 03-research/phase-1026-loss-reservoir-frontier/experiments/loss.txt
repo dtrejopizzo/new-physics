@@ -1,0 +1,2 @@
+12000 rational channel and sector checks
+vacuum coefficient at 80 percent lies in (1.6094379, 1.6094380)

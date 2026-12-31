@@ -1,0 +1,2 @@
+8575783/23042500000 1603/7500000
+six prime partitions and commutation checks OK

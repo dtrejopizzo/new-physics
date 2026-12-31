@@ -1,0 +1,3 @@
+onset in (0.401121631461, 0.401121631462)
+b=.41 x=.99 y=.85 perpendicular: normalized score in (1.000470779659, 1.000470779660)
+GSW1 below onset at same b

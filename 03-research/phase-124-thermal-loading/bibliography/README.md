@@ -1,0 +1,3 @@
+# Bibliography
+
+2026-12-27. GS quant-ph metadata query for measurement cost, reset, finite-time Landauer and quantum estimation. Patryk Lipka-Bartosik and Rafał Demkowicz-Dobrzański, Thermodynamic work cost of quantum estimation protocols (2018 preprint 1805.01477), GS idx/1805 shard 005, tex/1805/arXiv_src_1805_005.tex.tar.xz, TeX SHA256 bf9c58b879182a349d6fd33054ffe0bf05f0980ba1065f0993e38532821fe291, revision unspecified. CITED lines 56–58 and 68–78 distinguish stages and mean versus deterministic work. Our cycle uses mean work and explicit disposal. Finite-bath passivity and algorithmic cooling priority remain open.

@@ -1,0 +1,3 @@
+# Design
+## Record check
+Reopen 1933-3 with optimized shared decisions and explicit miss output. Test universal proportional gain against posterior-dependent deletion. Fix the Bayes mixture, bounded payoffs, one classical label, worst randomized deletion conditional only on that label, and a separate visible erasure symbol. Try threshold duality then normal optimization. Require equality in both directions including mixed miss decisions. Challenge with biased classical hypotheses and symmetric incompatible questions. Compare compact estimation by uniform approximation. Distinguish per-input calibration and unflagged misses.

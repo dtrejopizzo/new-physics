@@ -1,0 +1,4 @@
+shortage upper trillionths 60946
+0 110 upper millionths 860
+50 200 upper millionths 853
+100 500 upper millionths 862

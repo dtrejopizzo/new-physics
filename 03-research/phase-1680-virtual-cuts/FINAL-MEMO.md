@@ -1,0 +1,34 @@
+# CLOSED · Virtual cuts at weak monitoring
+## Record check
+[Screen](bibliography/). Reopen [1679 C](../phase-1679-adaptive-bath/FINAL-MEMO.md) with δ tending to zero. The parity split and the tangent control below were selected during analysis. Priority OPEN.
+
+Keep exactly the active adaptive experiment of 1679 with 0<δ≤1 possibly depending on n. Fix unit gain, y=0 and |x|≤.09 for necessity. A block ends at one of M binary instruments. Include terminal readout, pad with empty blocks, discard unused quantum output. Within a block the entire departing history up to the instrument can be sampled first conditional on the previous transcript, independently of x and of the joint input, by the scalar effects in 1679. It therefore selects a fixed channel. Classical histories below are direct sums with the sum trace norm (integrals for random seeds). No additional coherent memory.
+
+## VC1680A · PROVED · Contraction and local information
+Pull the three partial dephasings of each complete triple to the same location as in 1679 A by linearity. Their product acts on Pauli words by (1−δ)^w, where w counts anticommutations with IZ, IX, ZZ. Only ZI survives with w=0 among traceless words. Hence on that space the second singular value is ≤1−δ even after contracting prefix and suffix. This improves the analytic disk of 1679 B to r=√δ/1000 because its only use of h in the complex contraction proof is the lower bound on the second squared loss. All products thus have Hilbert–Schmidt norm as maps ≤2 on those disks about |x|≤.18, including the identity component and at most four ungrouped signal factors of norm ≤1+r.
+
+Two consequences, uniform over length and controls:
+1. Cauchy and trace versus Hilbert–Schmidt norm in dimension four give induced Hermitian trace norm of the channel derivative ≤4/r.
+2. For any fixed joint input the output has scalar symmetric score information ≤C/δ for an absolute C. Indeed probabilities of any one effect have complex modulus ≤4 by Hilbert–Schmidt Cauchy. Hence |p''|≤8/r² on the real interval. Stepping r√p against the derivative as in 1679 B gives |p'|≤5√p/r. Apply to the at most four spectral outcomes of the local symmetric score, frozen at the evaluation point. Their Fisher information equals the score information by the score equation, including at deficient rank as in 1674 A.
+
+For a block with k triples the second singular value on traceless inputs is ≤(1−δ)^(k/2). Indeed the norm on the second exterior power is the product of the first two singular values by singular decomposition and is submultiplicative. At a fixed x dephase the block output in a rank-one eigenbasis of a leading traceless Hermitian left singular vector. This preserves the identity and that vector exactly. The discarded channel part has induced Hermitian trace norm ≤2 exp(−δk/2) by orthogonal projection and dimension four. The inserted dephasing is a measurement followed by preparation.
+
+## VC1680B · NO-GO · Freezing every output basis
+Nominal preservation alone cannot justify differentiating a cut. A qubit measure-and-prepare channel measuring Z and encoding the two signs on the axis (2t,0,1−t²)/(1+t²) has rank one on traceless inputs. At zero a frozen Z dephasing leaves it unchanged yet kills the entire X derivative of magnitude two on the positive eigenstate. This is a control example, not an electronic realization.
+
+## VC1680C · PROVED · Transcript bound
+Set K=ceil(16 log(2+M)/δ). Call blocks with at least K complete triples long. For each fixed x split the derivative of the output probability law into three parts by the product rule along each classical branch. Differentiate only short blocks, only odd-numbered long blocks, or only even-numbered long blocks, numbering long blocks in order of encounter. Equivalently each part varies just that class in a local experiment with all other channels frozen at x. Class selection uses only the past and the independent departing history. Never differentiate the controls.
+
+For short blocks the total number of varying signals on any branch is ≤M(3K+4). Adding their independent mixture labels as in 1674 A bounds Fisher information by M(3K+4)/(1−.09²), even with intervening frozen channels. Thus the derivative has ℓ¹ norm ≤C₁√(MK) by Cauchy.
+
+For one long parity insert A's frozen dephasings just before the binary instruments of the opposite long parity. No differentiated channel is modified. The derivative changes in ℓ¹ norm by at most
+    M² (4/r) · 2 exp(−δK/2).
+Indeed telescope each product-rule term over the changed blocks. Each term has one derivative and at most one difference, with their uniform induced bounds from A. All remaining operations contract Hermitian trace norm including the full instrument with outcome, by positive and negative parts. This argument uses controlled maps on the direct sum, so branch count does not multiply the bound. At a given position derivative or difference is zero on branches outside the designated class.
+
+Reveal the virtual projective outcomes for this modified experiment. Between successive revealed cuts there is at most one varying long block. The entry state given the history is fixed because the cut prepares a fixed eigenvector (also at the initial boundary by fixed initialization). Before the varying block all operations in this segment are frozen. At its arrival A bounds the resulting information by C/δ. Subsequent frozen processing through the next revealed cut cannot increase it. Equivalently use the instrument inequality along the tree, dropping conditional quantum information to zero at each revealed preparation. The total classical information is ≤MC/δ and forgetting the extra outcomes contracts the derivative norm. Thus each long parity costs O(√(M/δ)) in ℓ¹ including the telescoping error. The inserted bases may differ at each evaluation point because this bounds the original derivative pointwise.
+
+Combining gives ‖P'_x‖₁ ≤ C₂√(M log(2+M)/δ). Integrate along a real segment. If uniform squared risk is ≤B/n for fixed B>0, choose x=±4√(B/n) for sufficiently large n. The sign test errs at most 1/16 on each by Markov, requiring total variation at least 7/8. Therefore
+    M log(2+M) = Ω(nδ).
+Together with the silent-line bound this requires Ω(log n + nδ/log(2+nδ)) readings (split at M=nδ). The echo uses O(log n+nδ). Retain also the stronger fixed-strength bound of 1679. For δ=n^(−α), 0<α<1, the reading exponent is exactly 1−α, with logarithmic factors unresolved. In particular logarithmic readings require nδ=O(log n log log n), and suffice for nδ=O(log n).
+
+[Exact controls](experiments/local.txt) check Pauli weights and the tangent example only. Next test whether the short-block cost can be amortized without the logarithm. This is an asymptotic restriction of the specified sensor, not a continuum hardware verdict. All gates OPEN.

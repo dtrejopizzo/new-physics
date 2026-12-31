@@ -1,0 +1,2 @@
+2 ports: 4 odd Boolean rules, 4 signed axes
+3 ports: 16 odd Boolean rules, 6 signed axes

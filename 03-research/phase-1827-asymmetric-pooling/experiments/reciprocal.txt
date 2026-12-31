@@ -1,0 +1,2 @@
+boxes 127
+reciprocal active upper < 69438/100000, all orientation penalties absorbed

@@ -1,0 +1,2 @@
+# Coverage
+2026-12-30. Research and context searches for stationary pair coherence and stationary orbital occupation returned 1338 and 1530 among adjacent records. GS idx/2612 failed reauthentication. Web searches for Werner state sharability, Johnson Viola and swap extensions returned no verified primary proof in the publisher snippets consulted. Treat swap monogamy as background, derive it below. Full texts, pairing, CAR stationarity and priority audit pending.

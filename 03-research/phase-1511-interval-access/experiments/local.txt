@@ -1,0 +1,8 @@
+2 slots: signed moment requires 2 runs
+3 slots: signed moment requires 3 runs
+4 slots: signed moment requires 4 runs
+5 slots: signed moment requires 5 runs
+6 slots: signed moment requires 6 runs
+7 slots: signed moment requires 7 runs
+8 slots: signed moment requires 8 runs
+risk arithmetic OK

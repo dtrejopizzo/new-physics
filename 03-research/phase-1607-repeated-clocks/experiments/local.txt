@@ -1,0 +1,5 @@
+5 conditional chord upper billionths 456377
+failure billionths 155
+unconditional digital upper billionths 457024
+total disk upper billionths 11233380
+one word floor millionths 12277

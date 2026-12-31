@@ -1,0 +1,2 @@
+# Coverage
+2026-12-29. Read before proof. Routes and project including 01-context searched for redundant readout, occupation copying, counter redundancy and controlled exchange. Phases 852 and 1557 are local leads. GS idx/2612 failed noninteractive reauthentication. APS search for inefficient detectors and nondemolition amplification returned [Phys Rev Applied 21 024008](https://doi.org/10.1103/PhysRevApplied.21.024008), inconclusive snippet. Priority requires full-text review including linear-optics loss commutation, preamplification, fermionic pointers and patents.

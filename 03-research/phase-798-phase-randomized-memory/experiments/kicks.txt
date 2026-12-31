@@ -1,0 +1,6 @@
+pathwise passive survival upper ppm 45331 risk lower ppm 666594
+kick rate 0 survival floor ppm 28466 risk upper ppm 485321
+kick rate 1/200 survival floor ppm 27625 risk upper ppm 513544
+kick rate 1/100 survival floor ppm 26808 risk upper ppm 545570
+kick rate 3/200 survival floor ppm 26016 risk upper ppm 582116
+kick rate 1/50 survival floor ppm 25247 risk upper ppm 623908

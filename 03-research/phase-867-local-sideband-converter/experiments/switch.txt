@@ -1,0 +1,2 @@
+T 40000 duration 80002 state norm error < 1e-12
+scaled risk perturbation < 1/2500000

@@ -1,0 +1,4 @@
+null exponent lower in millionths 5973136
+alternative exponent lower in millionths 5340679
+score bounds in millionths 355560 403109
+both one-sided errors < 1/200

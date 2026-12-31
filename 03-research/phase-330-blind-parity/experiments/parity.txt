@@ -1,0 +1,3 @@
+local extremum 1/2
+power mean floor ppm 561076
+false positive and miss ceilings per billion 16 5

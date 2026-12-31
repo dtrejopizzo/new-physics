@@ -1,0 +1,7 @@
+batches per round 16 attempts per batch 97 195 390 781
+total batches 64 total attempts 23408
+simultaneous empirical root radius 97 57/200
+simultaneous empirical root radius 195 201/1000
+simultaneous empirical root radius 390 71/500
+simultaneous empirical root radius 781 101/1000
+schedule and 5043 scale comparisons OK

@@ -1,0 +1,4 @@
+t 1/4 tag risk loss 128/2475
+t 1 tag risk loss 1/30
+t 4 tag risk loss 2/525
+entropy drop lower and upper millionths 128670 142671

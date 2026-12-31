@@ -1,0 +1,13 @@
+constant letter 0 cuts 0
+constant letter 1 cuts 33
+constant letter 2 cuts 33
+constant letter 3 cuts 33
+constant letter 4 cuts 33
+constant letter 5 cuts 33
+constant letter 6 cuts 34
+constant letter 7 cuts 34
+constant letter 8 cuts 34
+constant letter 9 cuts 34
+histogram [1509, 50, 23, 93, 164, 137, 82, 82, 82, 0] index 14 cuts 0
+squared error upper billionths 24171
+risk upper millionths 122770

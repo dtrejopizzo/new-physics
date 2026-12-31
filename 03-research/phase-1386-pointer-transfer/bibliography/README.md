@@ -1,0 +1,2 @@
+# Coverage
+After design. 2026-12-29. Routes, project and context search for complementary Pauli channels, spin transfer and protected pointers. Read PB1385 and FW1384. GS idx/2612 failed reauthentication. Web search for one-bit teleportation returned Zhou, Leung and Chuang, [Methodology for quantum logic gate construction](https://doi.org/10.1103/PhysRevA.62.052316), PRA 62 (2000), abstract only. Adjacent transfer mechanism, no reliance on priority or theorem equivalence. Full texts on indirect measurements and complementary channels pending.

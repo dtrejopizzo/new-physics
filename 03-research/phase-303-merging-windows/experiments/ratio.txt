@@ -1,0 +1,5 @@
+Central gap slope between 1.010 and 1.011
+alpha 1/4 relative coefficient in millionths 568866 568963
+alpha 1/2 relative coefficient in millionths 664339 664428
+alpha 1 relative coefficient in millionths 1000000 1000000
+alpha 2 relative coefficient in millionths 1000000 1000000

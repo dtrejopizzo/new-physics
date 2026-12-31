@@ -1,0 +1,3 @@
+remaining guard turns 1611474801/262144000000000
+extra ppb 197999736/2734375
+equal drift witness gap above 37 percent

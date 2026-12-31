@@ -1,0 +1,4 @@
+two-sided flight duration 200000000000000
+joint error upper 1/1562500
+admission lower ppb floored 709996251
+conditional distance upper ppb rounded up 1689

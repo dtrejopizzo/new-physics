@@ -1,0 +1,17 @@
+import math as t
+for exp in (1,1.5,2):
+ p=[t.sin((i+1)*t.pi/194)**exp for i in range(193)]
+ z=sum(x*x for x in p)
+ a=[sum(x*y for x,y in zip(p,p[i:]))/z for i in range(193)]
+ for j in range(5):
+  b=a+[0.]*16000
+  for l in range(80-2**j if j>=3 else 0):
+   def step(k):
+    d=t.atan2((b[k-1]-b[k+1])/2,b[1])
+    return (b[1]/t.cos(d),k,d)
+   y,k,d=max(step(i) for i in range(1,193))
+   b=[b[i]*t.cos(i*d)+(b[abs(i-k)]-b[i+k])/2*t.sin(i*d) for i in range(min(len(b)-192,2+192*(79-2**j-l)))]
+   if l+1+2**j in [16,32,48,64,80]: print(exp,2**j,l+1+2**j,round(1e5*(1-y*y),5),flush=True)
+  if j==4: break
+  n=len(a)-1
+  a=[a[i//2]**2 if i%2==0 else 4/t.pi*t.fsum((1 if k%2==0 else -1)*a[abs(i//2-k)]*a[i//2+1+k]/(2*k+1) for k in range(n-i//2)) for i in range(2*n+1)]
