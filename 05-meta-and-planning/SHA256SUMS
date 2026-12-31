@@ -4232,3 +4232,9 @@ bb6fa4307e9b91b85546f4140c4ac4afbef00d3bf661a0742089f82789d4b8ad  03-research/ph
 cac3099ebc92fdc62232a2f543fc1681ad89f205334bcf8514be2c0da514c833  03-research/phase-2058-score-disks/experiments/control.txt
 188bc0e2360a8202e1480044a18a523c1e343f4e85f87d08acf8028d16f1cbb2  03-research/phase-2059-trine-cost/checks/control.py
 11070d01c92a0573b9bfd29a4d9697877c8fcfc11a449996857a4e5b290c32be  03-research/phase-2059-trine-cost/experiments/control.txt
+684d447227289978b4f93f50f77078aa9fad9b7eefd5c8643bf6a0bc7486ec7d  03-research/phase-2060-weak-port/checks/control.py
+56a403d9bb0ec7113e12917819b49fe2fd8957de8c84528ff248c339c6dc069e  03-research/phase-2060-weak-port/experiments/control.txt
+8d75bfc9c8d3afee30c1d060f4b2f88ebc47bdbe30a2ea33a08bd6bc8d8e1de6  03-research/phase-2061-delay-lift/checks/control.py
+f95551d2cc510f3f3bfb7bca25b7c989adc32fa9a19c46957f540226d7a95494  03-research/phase-2061-delay-lift/experiments/control.txt
+1b906a8afd6be756bd03e4ab2caffd085751244727c3217ba2e18ba1e5002c84  03-research/phase-2062-clock-cluster/checks/control.py
+ae536c242109b8c682206345a01b355c71ae42212992eb0443d8bc9a2163f4d3  03-research/phase-2062-clock-cluster/experiments/control.txt

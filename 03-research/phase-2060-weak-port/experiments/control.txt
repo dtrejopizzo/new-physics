@@ -1,0 +1,17 @@
+transverse percent 5 mass per 10000 10000
+transverse percent 10 mass per 10000 8067
+transverse percent 15 mass per 10000 4716
+transverse percent 20 mass per 10000 3051
+transverse percent 25 mass per 10000 2137
+transverse percent 30 mass per 10000 1578
+transverse percent 40 mass per 10000 943
+transverse percent 50 mass per 10000 598
+transverse percent 60 mass per 10000 375
+transverse percent 70 mass per 10000 214
+transverse percent 80 mass per 10000 113
+transverse percent 90 mass per 10000 46
+transverse percent 95 mass per 10000 21
+transverse percent 99 mass per 10000 3
+linear coefficient per 10000 565
+three conditional and reallocation identities exact
+two-bit tail identity and strict comparison exact

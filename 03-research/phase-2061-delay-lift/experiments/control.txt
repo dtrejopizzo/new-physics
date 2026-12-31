@@ -1,0 +1,3 @@
+middle contrast lower 267/640 saving per omitted mass 23/100
+mass per 10000 150 cost ratio upper ppm 986556
+mass per 10000 800 cost ratio upper ppm 846615

@@ -9479,3 +9479,27 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | TC2059F | Branch bounds remain safe without auxiliary positivity. | PROVED | DERIVED | [Proof](../03-research/phase-2059-trine-cost/LAW.md) |
 | TC2059G | 579 intervals cover the symmetry sector. | PROVED | DERIVED | [Proof](../03-research/phase-2059-trine-cost/LAW.md) |
 | TC2059H | Trine upper billionths 1161982 and 1338806. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2059-trine-cost/LAW.md) |
+| WP2060A | A quadratic bound controls all omitted bits. | PROVED | DERIVED | [Proof](../03-research/phase-2060-weak-port/LAW.md) |
+| WP2060B | Inequality (1) suffices. | PROVED | DERIVED | [Proof](../03-research/phase-2060-weak-port/LAW.md) |
+| WP2060C | Eleven atoms suffice to minimize response cost. | PROVED | DERIVED | [Proof](../03-research/phase-2060-weak-port/LAW.md) |
+| WP2060D | The one-row saving is m times one minus r. | PROVED | DERIVED | [Proof](../03-research/phase-2060-weak-port/LAW.md) |
+| WP2060E | K bounds absolute slope per unit mass. | PROVED | DERIVED | [Proof](../03-research/phase-2060-weak-port/LAW.md) |
+| WP2060F | Reallocation excludes a region of unequal tilted triangles and gives a sufficient continuum tail test against the best pair. | NO-GO | DERIVED | [Proof](../03-research/phase-2060-weak-port/LAW.md) |
+| WP2060G | The matched converse extends under the test and zero slope alone fails. | PROVED | DERIVED | [Proof](../03-research/phase-2060-weak-port/LAW.md) |
+| WP2060H | Rational mass cutoffs and score identities verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2060-weak-port/LAW.md) |
+| DL2061A | Nonzero overlap gives a simple top direction. | PROVED | DERIVED | [Proof](../03-research/phase-2061-delay-lift/LAW.md) |
+| DL2061B | Common bounded interpolation on active rows is necessary and sufficient for no saving. | PROVED | DERIVED | [Proof](../03-research/phase-2061-delay-lift/LAW.md) |
+| DL2061C | Two active components imply strict saving with an explicit bound. | PROVED | DERIVED | [Proof](../03-research/phase-2061-delay-lift/LAW.md) |
+| DL2061D | There is no uniform positive saving over all distinct clocks. | NO-GO | DERIVED | [Proof](../03-research/phase-2061-delay-lift/LAW.md) |
+| DL2061E | Every member has zero original saving. | PROVED | DERIVED | [Proof](../03-research/phase-2061-delay-lift/LAW.md) |
+| DL2061F | At least .23 times omitted mass is saved. | PROVED | DERIVED | [Proof](../03-research/phase-2061-delay-lift/LAW.md) |
+| DL2061G | Distinct regular clocks with both active components admit strict third-delay savings. A certified equatorial family loses to two counters. | NO-GO | DERIVED | [Proof](../03-research/phase-2061-delay-lift/LAW.md) |
+| DL2061H | Two sufficient-test ratios below unity. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2061-delay-lift/LAW.md) |
+| CL2062A | The retuned pair beats even the captured quantum information of arbitrary parallel networks with clock diameter at most .012 on the clean path. | PROVED | DERIVED | [Proof](../03-research/phase-2062-clock-cluster/LAW.md) |
+| CL2062B | The midpoint Gram is real with nonnegative cross term. | PROVED | DERIVED | [Proof](../03-research/phase-2062-clock-cluster/LAW.md) |
+| CL2062C | Frobenius error at most .026 independent of output count. | PROVED | DERIVED | [Proof](../03-research/phase-2062-clock-cluster/LAW.md) |
+| CL2062D | Two columns suffice to evaluate the quantum information. | PROVED | DERIVED | [Proof](../03-research/phase-2062-clock-cluster/LAW.md) |
+| CL2062E | The relaxed trace bound is convex. | PROVED | DERIVED | [Proof](../03-research/phase-2062-clock-cluster/LAW.md) |
+| CL2062F | Fixed-mass saving has quadratic order. | PROVED | DERIVED | [Proof](../03-research/phase-2062-clock-cluster/LAW.md) |
+| CL2062G | Near coincidence response-preserving amplification can lose. | NO-GO | DERIVED | [Proof](../03-research/phase-2062-clock-cluster/LAW.md) |
+| CL2062H | Normalized upper bounds 3.734991 and 4.274527. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2062-clock-cluster/LAW.md) |

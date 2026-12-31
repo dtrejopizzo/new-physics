@@ -59130,3 +59130,195 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Model only.
 - **Reopens if** Different parameters.
 - **Where** [Proof](../03-research/phase-2059-trine-cost/LAW.md)
+
+### 2060-1 — Tail
+- **Target** Tail cost?
+- **Idea** Condition on retained bits. Average the tail score.
+- **Outcome** PROVED. A quadratic bound controls all omitted bits.
+- **Why it stops** Stationary background.
+- **Reopens if** Variable background.
+- **Where** [Proof](../03-research/phase-2060-weak-port/LAW.md)
+
+### 2060-2 — Gain
+- **Target** Pair comparison?
+- **Idea** Scale both retained rows. Compare conditional loss to gain.
+- **Outcome** PROVED. Inequality (1) suffices.
+- **Why it stops** Feasible redesign required.
+- **Reopens if** Sharper gain.
+- **Where** [Proof](../03-research/phase-2060-weak-port/LAW.md)
+
+### 2060-3 — Lift
+- **Target** Continuum price?
+- **Idea** Lift two rows. Compress the moment hull.
+- **Outcome** PROVED. Eleven atoms suffice to minimize response cost.
+- **Why it stops** Fixed coefficients.
+- **Reopens if** Equivalent intensity laws.
+- **Where** [Proof](../03-research/phase-2060-weak-port/LAW.md)
+
+### 2060-4 — Saving
+- **Target** Two delays?
+- **Idea** Cancel the missing transverse vector. Minimize completion trace.
+- **Outcome** PROVED. The one-row saving is m times one minus r.
+- **Why it stops** Fixed columns.
+- **Reopens if** Other lifts.
+- **Where** [Proof](../03-research/phase-2060-weak-port/LAW.md)
+
+### 2060-5 — Slope
+- **Target** Uniform slopes?
+- **Idea** Separate the real cross derivative. Bound the remaining corners.
+- **Outcome** PROVED. K bounds absolute slope per unit mass.
+- **Why it stops** Clean path.
+- **Reopens if** Other packets.
+- **Where** [Proof](../03-research/phase-2060-weak-port/LAW.md)
+
+### 2060-6 — Exclusion
+- **Target** Excluded triangles?
+- **Idea** Use concavity in T. Price the deleted row.
+- **Outcome** NO-GO. Reallocation excludes a region of unequal tilted triangles and gives a sufficient continuum tail test against the best pair.
+- **Why it stops** Sufficient test.
+- **Reopens if** Outside the cutoffs.
+- **Where** [Proof](../03-research/phase-2060-weak-port/LAW.md)
+
+### 2060-7 — Risk
+- **Target** Risk transfer?
+- **Idea** Apply conditional additivity. Test zero slope.
+- **Outcome** PROVED. The matched converse extends under the test and zero slope alone fails.
+- **Why it stops** Clean path.
+- **Reopens if** Other nuisances.
+- **Where** [Proof](../03-research/phase-2060-weak-port/LAW.md)
+
+### 2060-8 — Replay
+- **Target** Arithmetic?
+- **Idea** Check endpoint inequalities. Enumerate conditional cells.
+- **Outcome** NUMERICAL. Rational mass cutoffs and score identities verified.
+- **Why it stops** Model only.
+- **Reopens if** Other parameters.
+- **Where** [Proof](../03-research/phase-2060-weak-port/LAW.md)
+
+### 2061-1 — Active
+- **Target** Which normalization?
+- **Idea** Complete the two columns. Identify the active singular direction.
+- **Outcome** PROVED. Nonzero overlap gives a simple top direction.
+- **Why it stops** Regular responses.
+- **Reopens if** Zero overlap.
+- **Where** [Proof](../03-research/phase-2061-delay-lift/LAW.md)
+
+### 2061-2 — Test
+- **Target** Exact cost obstruction?
+- **Idea** Test a common scalar response. Perturb with an extra delay.
+- **Outcome** PROVED. Common bounded interpolation on active rows is necessary and sufficient for no saving.
+- **Why it stops** Fixed amplitude targets.
+- **Reopens if** Equivalent intensity laws.
+- **Where** [Proof](../03-research/phase-2061-delay-lift/LAW.md)
+
+### 2061-3 — Clocks
+- **Target** Distinct clocks?
+- **Idea** Compose reflections. Bound the finite Gram slack.
+- **Outcome** PROVED. Two active components imply strict saving with an explicit bound.
+- **Why it stops** Regular clocks.
+- **Reopens if** Singular clocks.
+- **Where** [Proof](../03-research/phase-2061-delay-lift/LAW.md)
+
+### 2061-4 — Limit
+- **Target** Uniform improvement?
+- **Idea** Take a common clock. Pass to its limit.
+- **Outcome** NO-GO. There is no uniform positive saving over all distinct clocks.
+- **Why it stops** Amplitude cost only.
+- **Reopens if** Clock separation.
+- **Where** [Proof](../03-research/phase-2061-delay-lift/LAW.md)
+
+### 2061-5 — Family
+- **Target** Equatorial obstruction?
+- **Idea** Construct conjugate rows. Complete by a real row.
+- **Outcome** PROVED. Every member has zero original saving.
+- **Why it stops** Two original delays.
+- **Reopens if** Additional delay.
+- **Where** [Proof](../03-research/phase-2061-delay-lift/LAW.md)
+
+### 2061-6 — Midpoint
+- **Target** Constructive price?
+- **Idea** Add a midpoint arm. Check both Gram eigenvalues.
+- **Outcome** PROVED. At least .23 times omitted mass is saved.
+- **Why it stops** Specific family.
+- **Reopens if** Other phases of rows.
+- **Where** [Proof](../03-research/phase-2061-delay-lift/LAW.md)
+
+### 2061-7 — Fisher
+- **Target** Can three win?
+- **Idea** Price conditional loss. Apply the pair envelope.
+- **Outcome** NO-GO. Distinct regular clocks with both active components admit strict third-delay savings. A certified equatorial family loses to two counters.
+- **Why it stops** Mass and clock cutoffs.
+- **Reopens if** Larger omitted mass.
+- **Where** [Proof](../03-research/phase-2061-delay-lift/LAW.md)
+
+### 2061-8 — Replay
+- **Target** Certificate?
+- **Idea** Bound both eigenvalues. Check cost ratios.
+- **Outcome** NUMERICAL. Two sufficient-test ratios below unity.
+- **Why it stops** Exact packet model.
+- **Reopens if** Different packet.
+- **Where** [Proof](../03-research/phase-2061-delay-lift/LAW.md)
+
+### 2062-1 — Cluster
+- **Target** Can clustered clocks win?
+- **Idea** Keep every output. Compare to the endpoint pair.
+- **Outcome** PROVED. The retuned pair beats even the captured quantum information of arbitrary parallel networks with clock diameter at most .012 on the clean path.
+- **Why it stops** Pointwise.
+- **Reopens if** Larger diameter.
+- **Where** [Proof](../03-research/phase-2062-clock-cluster/LAW.md)
+
+### 2062-2 — Gram
+- **Target** Common Gram?
+- **Idea** Complete the output rows. Average the interpolation coordinates.
+- **Outcome** PROVED. The midpoint Gram is real with nonnegative cross term.
+- **Why it stops** Passive network.
+- **Reopens if** Different packet.
+- **Where** [Proof](../03-research/phase-2062-clock-cluster/LAW.md)
+
+### 2062-3 — Taylor
+- **Target** Size dependence?
+- **Idea** Expand each clock. Apply contraction before summation.
+- **Outcome** PROVED. Frobenius error at most .026 independent of output count.
+- **Why it stops** Diameter .012.
+- **Reopens if** Weighted clocks.
+- **Where** [Proof](../03-research/phase-2062-clock-cluster/LAW.md)
+
+### 2062-4 — Quantum
+- **Target** Quantum score?
+- **Idea** Factor the wedge determinant. Use the captured covariance.
+- **Outcome** PROVED. Two columns suffice to evaluate the quantum information.
+- **Why it stops** Rank one excess.
+- **Reopens if** Other states.
+- **Where** [Proof](../03-research/phase-2062-clock-cluster/LAW.md)
+
+### 2062-5 — Trace
+- **Target** Trace search?
+- **Idea** Use two perspectives. Check both boundaries.
+- **Outcome** PROVED. The relaxed trace bound is convex.
+- **Why it stops** Upper bound.
+- **Reopens if** Sharper Gram set.
+- **Where** [Proof](../03-research/phase-2062-clock-cluster/LAW.md)
+
+### 2062-6 — Saving
+- **Target** Lift saving?
+- **Idea** Differentiate moving reflection. Integrate interpolation slack.
+- **Outcome** PROVED. Fixed-mass saving has quadratic order.
+- **Why it stops** Fixed positive m.
+- **Reopens if** Joint small mass limit.
+- **Where** [Proof](../03-research/phase-2062-clock-cluster/LAW.md)
+
+### 2062-7 — Loss
+- **Target** Does lifting always suffice?
+- **Idea** Retain conditional loss. Compare to the quadratic saving.
+- **Outcome** NO-GO. Near coincidence response-preserving amplification can lose.
+- **Why it stops** Fixed retained responses.
+- **Reopens if** Reoptimization.
+- **Where** [Proof](../03-research/phase-2062-clock-cluster/LAW.md)
+
+### 2062-8 — Replay
+- **Target** Enclosure?
+- **Idea** Cover diagonal imbalance. Verify denominators.
+- **Outcome** NUMERICAL. Normalized upper bounds 3.734991 and 4.274527.
+- **Why it stops** Certified radii.
+- **Reopens if** Other radii.
+- **Where** [Proof](../03-research/phase-2062-clock-cluster/LAW.md)

@@ -104,3 +104,9 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2058](../03-research/phase-2058-score-disks/LAW.md) Disk intersection gives an exact Fisher test. A three-label gain must exceed an idle-bit penalty in the geometric comparison. Priority open.
 
 [2059](../03-research/phase-2059-trine-cost/LAW.md) At every clean path phase a retuned staggered pair beats every balanced equatorial trine by over five percent in Fisher information. Priority open.
+
+[2060](../03-research/phase-2060-weak-port/LAW.md) Reallocation excludes a region of unequal tilted triangles and gives a sufficient continuum tail test against the best pair. Priority open.
+
+[2061](../03-research/phase-2061-delay-lift/LAW.md) Distinct regular clocks with both active components admit strict third-delay savings. A certified equatorial family loses to two counters. Priority open.
+
+[2062](../03-research/phase-2062-clock-cluster/LAW.md) The retuned pair beats even the captured quantum information of arbitrary parallel networks with clock diameter at most .012 on the clean path. Priority open.
