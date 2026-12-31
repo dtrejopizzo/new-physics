@@ -1,0 +1,2 @@
+capture 9/10 relative residual ppm 55269 55270 interior False
+capture 1 relative residual ppm 44139 44140 interior True

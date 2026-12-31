@@ -232,3 +232,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2122](../03-research/phase-2122-dark-record/LAW.md) A commuting charge-two tag supplies simultaneous calibration on every arrival while preserving both conditional separations at 99600 preparations. Priority open.
 
 [2123](../03-research/phase-2123-tag-covariance/LAW.md) Ordered reuse tightens RMS ceilings to .01396772 and .01306104. Orientation predicts central noise but shifts response. Priority open.
+
+[2124](../03-research/phase-2124-response-price/LAW.md) Unknown gain prevents exact orientation compensation. A fixed-product first-pointer test prices the residual. Priority open.

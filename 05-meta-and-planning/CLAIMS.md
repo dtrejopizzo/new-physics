@@ -9991,3 +9991,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | TC2123F | RMS bounds .01396772 and .01306104 tighten both certificates. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2123-tag-covariance/LAW.md) |
 | TC2123G | Paired drift transfers with unchanged hardware. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2123-tag-covariance/LAW.md) |
 | TC2123H | Uniform orientation advantage unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2123-tag-covariance/LAW.md) |
+| RP2124A | Removed slope is λh/3. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2124-response-price/LAW.md) |
+| RP2124B | No finite tag-weighted linear refit restores response uniformly. | NO-GO | DERIVED | [Proof](../03-research/phase-2124-response-price/LAW.md) |
+| RP2124C | Zero-mean decoupled corrections also fail. | PROVED | DERIVED | [Proof](../03-research/phase-2124-response-price/LAW.md) |
+| RP2124D | The isotropic slope factors as k c t. | PROVED | DERIVED | [Proof](../03-research/phase-2124-response-price/LAW.md) |
+| RP2124E | Sharp relative residual is (H−L)/(H+L). | PROVED | DERIVED | [Proof](../03-research/phase-2124-response-price/LAW.md) |
+| RP2124F | Relative residual exceeds four percent at both captures. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2124-response-price/LAW.md) |
+| RP2124G | A proportional unbiased coefficient has a sharp binomial variance floor. | PROVED | DERIVED | [Proof](../03-research/phase-2124-response-price/LAW.md) |
+| RP2124H | Biased subtraction remains unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2124-response-price/LAW.md) |

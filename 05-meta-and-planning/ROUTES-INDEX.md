@@ -63226,3 +63226,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Unknown bath.
 - **Reopens if** Refitted gain certificate.
 - **Where** [Proof](../03-research/phase-2123-tag-covariance/LAW.md)
+
+### 2124-1 — Record
+- **Target** Which response?
+- **Idea** Subtract orientation. Test the raw Jacobian.
+- **Outcome** CONDITIONAL. Removed slope is λh/3.
+- **Why it stops** Balanced record.
+- **Reopens if** Other loaders.
+- **Where** [Proof](../03-research/phase-2124-response-price/LAW.md)
+
+### 2124-2 — Obstruction
+- **Target** Exact restoration?
+- **Idea** Continue in gain. Test zero coupling.
+- **Outcome** NO-GO. No finite tag-weighted linear refit restores response uniformly.
+- **Why it stops** Unknown gain.
+- **Reopens if** Independent gain readout.
+- **Where** [Proof](../03-research/phase-2124-response-price/LAW.md)
+
+### 2124-3 — Extension
+- **Target** Nonlinear refit?
+- **Idea** Expand finite rotations. Check decoupling.
+- **Outcome** PROVED. Zero-mean decoupled corrections also fail.
+- **Why it stops** Finite analytic circuit.
+- **Reopens if** Other controls.
+- **Where** [Proof](../03-research/phase-2124-response-price/LAW.md)
+
+### 2124-4 — Slope
+- **Target** Quantitative test?
+- **Idea** Isolate first report. Average frames.
+- **Outcome** PROVED. The isotropic slope factors as k c t.
+- **Why it stops** Independent training.
+- **Reopens if** Same-site controls.
+- **Where** [Proof](../03-research/phase-2124-response-price/LAW.md)
+
+### 2124-5 — Price
+- **Target** Minimax error?
+- **Idea** Compare endpoints. Equalize signed errors.
+- **Outcome** PROVED. Sharp relative residual is (H−L)/(H+L).
+- **Why it stops** Fixed fiber.
+- **Reopens if** Multiple reports.
+- **Where** [Proof](../03-research/phase-2124-response-price/LAW.md)
+
+### 2124-6 — Numbers
+- **Target** Product two?
+- **Idea** Interpolate the response. Enclose the extremum.
+- **Outcome** NUMERICAL. Relative residual exceeds four percent at both captures.
+- **Why it stops** First pointer only.
+- **Reopens if** Independent audit.
+- **Where** [Proof](../03-research/phase-2124-response-price/LAW.md)
+
+### 2124-7 — Training
+- **Target** Calibration cost?
+- **Idea** Condition on count. Use polynomial uniqueness.
+- **Outcome** PROVED. A proportional unbiased coefficient has a sharp binomial variance floor.
+- **Why it stops** Interval unbiasedness.
+- **Reopens if** Biased rule.
+- **Where** [Proof](../03-research/phase-2124-response-price/LAW.md)
+
+### 2124-8 — Risk
+- **Target** Uniform risk?
+- **Idea** Relax exact restoration. Include cross moments.
+- **Outcome** OPEN. Biased subtraction remains unresolved.
+- **Why it stops** Response test only.
+- **Reopens if** Full risk law.
+- **Where** [Proof](../03-research/phase-2124-response-price/LAW.md)
