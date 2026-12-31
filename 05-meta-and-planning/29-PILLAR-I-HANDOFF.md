@@ -220,3 +220,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2116](../03-research/phase-2116-common-gain/LAW.md) Common score amplitude errors within 0.3 percent preserve both conditional risk gaps with retuned intercepts. Priority open.
 
 [2117](../03-research/phase-2117-split-gains/LAW.md) Independent pilot and data gains preserve the conditional separation, and direct pilots can omit all earlier-angle rotations. Priority open.
+
+[2118](../03-research/phase-2118-charge-harmonic/LAW.md) With three frames the charge-tagged first harmonic identifies both bath parameters off center, but only their product at zero. Priority open.

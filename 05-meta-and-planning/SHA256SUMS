@@ -4348,3 +4348,5 @@ f5de5cec20d516d24127c217ed66f42394387ccbf7a23dc0795b17f2eaa0cee5  03-research/ph
 053af2a33adfe80e8e5c8879509902b20fa2e4268926c5517f39b679b0b6c180  03-research/phase-2116-common-gain/experiments/control.txt
 f14af768a8297b99fe1d06f58f2e15af78d2a293531dda68fe96cb8f5d35e731  03-research/phase-2117-split-gains/checks/control.py
 56aa684a5f1d5ff3fef615e039e864c5c2ec8553f5107f511b239bab133f5cab  03-research/phase-2117-split-gains/experiments/control.txt
+4308724bc0c85efc442dc3db215122a4a7434129e6786e4cea20e5cccca7f08b  03-research/phase-2118-charge-harmonic/checks/control.py
+1e7f849eb983f3036defed98cf251eb8af493ce41237a8f41baa6d2f1a20cd5b  03-research/phase-2118-charge-harmonic/experiments/control.txt

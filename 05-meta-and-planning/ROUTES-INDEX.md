@@ -62842,3 +62842,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Bath dependence is off diagonal in this model.
 - **Reopens if** Joint charge and pointer data.
 - **Where** [Proof](../03-research/phase-2117-split-gains/LAW.md)
+
+### 2118-1 — Classes
+- **Target** Classes?
+- **Idea** Cycle frames. Keep charge tags.
+- **Outcome** CONDITIONAL. With three frames the charge-tagged first harmonic identifies both bath parameters off center, but only their product at zero.
+- **Why it stops** Exact channel.
+- **Reopens if** Unknown drift.
+- **Where** [Proof](../03-research/phase-2118-charge-harmonic/LAW.md)
+
+### 2118-2 — Isolation
+- **Target** Site isolation?
+- **Idea** Take one harmonic. Divide by the vacuum tag.
+- **Outcome** PROVED. A tagged ratio removes all other sites.
+- **Why it stops** Known pointer convention.
+- **Reopens if** Unlabelled settings.
+- **Where** [Proof](../03-research/phase-2118-charge-harmonic/LAW.md)
+
+### 2118-3 — Product
+- **Target** Gain and product?
+- **Idea** Read sector phases. Invert longitudinal mixing.
+- **Outcome** PROVED. Charges and one harmonic identify signal, gain and bath product.
+- **Why it stops** Real bath.
+- **Reopens if** Complex phase.
+- **Where** [Proof](../03-research/phase-2118-charge-harmonic/LAW.md)
+
+### 2118-4 — Separation
+- **Target** Separation?
+- **Idea** Use both transverse sectors. Invert their response matrix.
+- **Outcome** PROVED. Nonzero polarization resolves the product fiber.
+- **Why it stops** Three outer frames.
+- **Reopens if** Fixed orientation.
+- **Where** [Proof](../03-research/phase-2118-charge-harmonic/LAW.md)
+
+### 2118-5 — Upper
+- **Target** Upper rate?
+- **Idea** Fit bounded moments. Control inverse sensitivity.
+- **Outcome** PROVED. Shell RMS scales at most as capped inverse polarization times inverse root sample size.
+- **Why it stops** Fixed batches.
+- **Reopens if** Finite constants.
+- **Where** [Proof](../03-research/phase-2118-charge-harmonic/LAW.md)
+
+### 2118-6 — Lower
+- **Target** Lower rate?
+- **Idea** Compare equal-product outputs. Tensor their chi factors.
+- **Outcome** PROVED. Matching lower rate and .0049 response obstruction at weak signal.
+- **Why it stops** Fixed outputs.
+- **Reopens if** Different inputs.
+- **Where** [Proof](../03-research/phase-2118-charge-harmonic/LAW.md)
+
+### 2118-7 — Risk
+- **Target** Incident risk?
+- **Idea** Separate calibration loss. Test adaptation.
+- **Outcome** OPEN. Finite pilot-free incident separation remains open.
+- **Why it stops** No sharp constants.
+- **Reopens if** Adaptive risk analysis.
+- **Where** [Proof](../03-research/phase-2118-charge-harmonic/LAW.md)
+
+### 2118-8 — Receipts
+- **Target** Receipts?
+- **Idea** Check determinants. Evaluate transverse chi.
+- **Outcome** NUMERICAL. Both response gaps exceed .017 and central chi coefficients are below .118.
+- **Why it stops** Specified filters.
+- **Reopens if** Independent review.
+- **Where** [Proof](../03-research/phase-2118-charge-harmonic/LAW.md)

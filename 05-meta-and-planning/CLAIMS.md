@@ -9943,3 +9943,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | SG2117F | No fixed scalar beats the thresholds for the raw design. | NO-GO | DERIVED | [Proof](../03-research/phase-2117-split-gains/LAW.md) |
 | SG2117G | 59 pilot primitives remain sufficient. | PROVED | DERIVED | [Proof](../03-research/phase-2117-split-gains/LAW.md) |
 | SG2117H | Total charge alone cannot identify the direct pilot response. | NO-GO | DERIVED | [Proof](../03-research/phase-2117-split-gains/LAW.md) |
+| CH2118A | With three frames the charge-tagged first harmonic identifies both bath parameters off center, but only their product at zero. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2118-charge-harmonic/LAW.md) |
+| CH2118B | A tagged ratio removes all other sites. | PROVED | DERIVED | [Proof](../03-research/phase-2118-charge-harmonic/LAW.md) |
+| CH2118C | Charges and one harmonic identify signal, gain and bath product. | PROVED | DERIVED | [Proof](../03-research/phase-2118-charge-harmonic/LAW.md) |
+| CH2118D | Nonzero polarization resolves the product fiber. | PROVED | DERIVED | [Proof](../03-research/phase-2118-charge-harmonic/LAW.md) |
+| CH2118E | Shell RMS scales at most as capped inverse polarization times inverse root sample size. | PROVED | DERIVED | [Proof](../03-research/phase-2118-charge-harmonic/LAW.md) |
+| CH2118F | Matching lower rate and .0049 response obstruction at weak signal. | PROVED | DERIVED | [Proof](../03-research/phase-2118-charge-harmonic/LAW.md) |
+| CH2118G | Finite pilot-free incident separation remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2118-charge-harmonic/LAW.md) |
+| CH2118H | Both response gaps exceed .017 and central chi coefficients are below .118. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2118-charge-harmonic/LAW.md) |
