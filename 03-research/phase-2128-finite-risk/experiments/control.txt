@@ -1,0 +1,11 @@
+transfer upper 1e-14, carry sum thousandths upper 2134
+a b millionths, variance and range upper 48991 11175 292 86
+dimension 2 outward trillionths 194152251 194154911 max control (0, 0, 2)
+dimension 3 outward trillionths 194089602 194092027 max control (0, 0, 2)
+saving lower trillionths 60225
+paired cost upper, robust upper, saving lower in trillionths 48946 194149972 2280
+a b millionths, variance and range upper 60328 13797 234 69
+dimension 2 outward trillionths 169636439 169638071 max control (0, 0, 2)
+dimension 3 outward trillionths 169579461 169580956 max control (0, 0, 2)
+saving lower trillionths 55484
+paired cost upper, robust upper, saving lower in trillionths 40449 169630405 6035

@@ -63482,3 +63482,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Unbounded coefficients.
 - **Reopens if** Moment transfer.
 - **Where** [Proof](../03-research/phase-2127-unknown-bath/LAW.md)
+
+### 2128-1 — Record
+- **Target** Which experiment?
+- **Idea** Fix signed Fourier words. Specify offsets.
+- **Outcome** CONDITIONAL. The receiver uses 30 persistent logical pointer qubits.
+- **Why it stops** Ideal controls plus priced errors.
+- **Reopens if** Hardware model.
+- **Where** [Proof](../03-research/phase-2128-finite-risk/LAW.md)
+
+### 2128-2 — Tails
+- **Target** Unbounded gains?
+- **Idea** Homogenize squared loss. Bound discarded tails.
+- **Outcome** PROVED. Central transfer covers arbitrary coefficients by scaling.
+- **Why it stops** Line tails.
+- **Reopens if** Changed preparation.
+- **Where** [Proof](../03-research/phase-2128-finite-risk/LAW.md)
+
+### 2128-3 — Offsets
+- **Target** Offsets?
+- **Idea** Use midpoint quadrature. Bound conjugated derivatives.
+- **Outcome** PROVED. Combined matrix perturbation is below 10⁻¹⁴.
+- **Why it stops** 30 offset bits.
+- **Reopens if** Coarser offsets.
+- **Where** [Proof](../03-research/phase-2128-finite-risk/LAW.md)
+
+### 2128-4 — Carries
+- **Target** Phase masks?
+- **Idea** Read the first harmonic. Count adjacent carries.
+- **Outcome** PROVED. Weighted adjacent Hamming cost is below 2.14.
+- **Why it stops** Gaussian populations.
+- **Reopens if** Other spectra.
+- **Where** [Proof](../03-research/phase-2128-finite-risk/LAW.md)
+
+### 2128-5 — Displacement
+- **Target** Displacement?
+- **Idea** Weight by flip events. Compare sine moments.
+- **Outcome** PROVED. Normalized displacement second moment is below .31²q.
+- **Why it stops** Paired drift model.
+- **Reopens if** Different correlations.
+- **Where** [Proof](../03-research/phase-2128-finite-risk/LAW.md)
+
+### 2128-6 — Risk
+- **Target** Joint error?
+- **Idea** Separate diagonal and cross terms. Retain leave-out gains.
+- **Outcome** PROVED. A paired-error upper bound applies to both joint witnesses.
+- **Why it stops** Specific timing.
+- **Reopens if** Other channels.
+- **Where** [Proof](../03-research/phase-2128-finite-risk/LAW.md)
+
+### 2128-7 — Gap
+- **Target** Strict gap?
+- **Idea** Transfer both matrices. Price additional faults.
+- **Outcome** NUMERICAL. Robust raw savings exceed two billionths at both captures under the tightened contract.
+- **Why it stops** Residual variation 10⁻¹¹.
+- **Reopens if** Independent audit.
+- **Where** [Proof](../03-research/phase-2128-finite-risk/LAW.md)
+
+### 2128-8 — Replacement
+- **Target** Larger residuals?
+- **Idea** Attack both families. Compare robust risks.
+- **Outcome** OPEN. Original variation budget unresolved.
+- **Why it stops** Witness-only charge.
+- **Reopens if** Matched adversarial analysis.
+- **Where** [Proof](../03-research/phase-2128-finite-risk/LAW.md)

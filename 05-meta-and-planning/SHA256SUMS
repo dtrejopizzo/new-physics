@@ -4368,3 +4368,5 @@ f9b19d528068258a9e2b513cd171703be5027c4a71b761860aaf8664505d637c  03-research/ph
 db30747908ab2e173a121fcc5d771a01694dd3aa83d5786b17bef0605dccc130  03-research/phase-2126-joint-minimax/experiments/control.txt
 63bb8c29b3d1607c1245349a1de03e3573b89642e8f79ccf8e54ca8fc203e7e5  03-research/phase-2127-unknown-bath/checks/control.py
 3dc76f0a9915dfb99b2407b4a6c236a5c8ee16db08b6cb5db407c72ea1440a1f  03-research/phase-2127-unknown-bath/experiments/control.txt
+f9e2adb51c0b467f6bf5aebec05d5a0e8139c507a07f375aeda9581268d61df0  03-research/phase-2128-finite-risk/checks/control.py
+52e34cdbc1d278720f1024f457f8534a61575639a9afef471a95db6c86c47825  03-research/phase-2128-finite-risk/experiments/control.txt

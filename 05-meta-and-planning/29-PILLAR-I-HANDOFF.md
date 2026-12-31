@@ -240,3 +240,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2126](../03-research/phase-2126-joint-minimax/LAW.md) A gradient mixture decides joint minimax improvement. Matched orientation refits strictly improve both fixed-corner radial risks. Priority open.
 
 [2127](../03-research/phase-2127-unknown-bath/LAW.md) A single orientation fit per capture strictly improves worst raw risk across the unknown stationary bath and gain box. Priority open.
+
+[2128](../03-research/phase-2128-finite-risk/LAW.md) Thirty logical pointer qubits preserve the strict raw gap under paired phase noise and a tightened residual budget. Priority open.

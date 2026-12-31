@@ -10023,3 +10023,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | UB2127F | Three configurations supply candidate priors. | ARGUED | DERIVED | [Proof](../03-research/phase-2127-unknown-bath/LAW.md) |
 | UB2127G | Full-box savings exceed 55 billionths at both captures. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2127-unknown-bath/LAW.md) |
 | UB2127H | Finite-memory strict comparison remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2127-unknown-bath/LAW.md) |
+| FR2128A | The receiver uses 30 persistent logical pointer qubits. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2128-finite-risk/LAW.md) |
+| FR2128B | Central transfer covers arbitrary coefficients by scaling. | PROVED | DERIVED | [Proof](../03-research/phase-2128-finite-risk/LAW.md) |
+| FR2128C | Combined matrix perturbation is below 10⁻¹⁴. | PROVED | DERIVED | [Proof](../03-research/phase-2128-finite-risk/LAW.md) |
+| FR2128D | Weighted adjacent Hamming cost is below 2.14. | PROVED | DERIVED | [Proof](../03-research/phase-2128-finite-risk/LAW.md) |
+| FR2128E | Normalized displacement second moment is below .31²q. | PROVED | DERIVED | [Proof](../03-research/phase-2128-finite-risk/LAW.md) |
+| FR2128F | A paired-error upper bound applies to both joint witnesses. | PROVED | DERIVED | [Proof](../03-research/phase-2128-finite-risk/LAW.md) |
+| FR2128G | Robust raw savings exceed two billionths at both captures under the tightened contract. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2128-finite-risk/LAW.md) |
+| FR2128H | Original variation budget unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2128-finite-risk/LAW.md) |
