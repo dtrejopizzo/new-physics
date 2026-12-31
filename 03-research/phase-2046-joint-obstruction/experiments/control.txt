@@ -1,0 +1,4 @@
+half-contrast lower approximation in millionths 9524
+ref and additional cosine times 1e6 126237 34825
+lower denominator in millionths 150167475 critical slab 183
+floor upper billionths 6659232

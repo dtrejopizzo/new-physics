@@ -1,0 +1,2 @@
+# GS index screen
+2026-12-31 arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md. Dephasing.*estimat, channel.*certification and Pauli.*discrimination with initial case variants returned unitary certification and spin-squeezed joint phase/dephasing estimation. Neither title identifies this finite sign-specific budget. No external proof used. Full TeX, testing literature and citation audit pending. Read before [law](../LAW.md).

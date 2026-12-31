@@ -72,3 +72,29 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2042](../03-research/phase-2042-sharp-support/LAW.md) Seven active delays can be necessary for a linear slope and eight for coherent response matching, even with two fixed clocks and a tailored compact-band packet. Priority open.
 
 [2043](../03-research/phase-2043-channel-obstruction/LAW.md) A tailored eight-delay measurement resists randomized seven-delay simulation with arbitrary pair POVMs, although direct counts match. Priority open.
+
+[2044](../03-research/phase-2044-bandwidth-compression/LAW.md) At unit spectral radius seven active delays simulate parallel networks within 0.000027342 TV in 100000 fresh captures under CC2027 nuisance bounds. Priority open.
+
+[2045](../03-research/phase-2045-signed-risk/LAW.md) Direct risk exceeds 0.006379 but no prior lifts this signed envelope floor to 0.006504. Physical ordering remains open. Priority open.
+
+[2046](../03-research/phase-2046-joint-obstruction/LAW.md) Even all simultaneous CS2040E cuts and all Dirichlet priors cannot certify the priced separation via SR2045C. Priority open.
+
+[2047](../03-research/phase-2047-shared-quadrature/LAW.md) A sharp continuum support excludes nine duplicated score pairs throughout a .025 radian neighborhood on the positive side. Priority open.
+
+[2048](../03-research/phase-2048-global-support/LAW.md) Two endpoint delays attain exact equal-score supports throughout the phase range. Unequal slopes can require rebalancing. Priority open.
+
+[2049](../03-research/phase-2049-integrated-support/LAW.md) At 100000 shots stored risk below .006669 beats adaptive parallel direct risk above .006691 at .996 survival with a unique lifetime crossing. Priority open.
+
+[2050](../03-research/phase-2050-memory-drift/LAW.md) Stored risk stays below .006667 at .996 survival and .04 radian rms drift per sign without pilot shots. Priority open.
+
+[2051](../03-research/phase-2051-paid-coherence/LAW.md) At 95 percent clean power and one percent false certification, dedicated pilots preclude the .006691 clean risk target for sign-specific drift. Priority open.
+
+[2052](../03-research/phase-2052-shared-monitor/LAW.md) Concurrent reference-only certification needs exactly 14109 probes per sign at ten percent gain mismatch and .996 survival. Priority open.
+
+[2053](../03-research/phase-2053-matched-budget/LAW.md) Storage wins the matched 100000-preparation certification task for fixed allocations and for adaptive spending under independent sign noise. Priority open.
+
+[2054](../03-research/phase-2054-port-extension/LAW.md) Two extra central clocks preserve the .017 linear support and receive zero signal at equality. Four-bit risk remains open. Priority open.
+
+[2055](../03-research/phase-2055-clock-compression/LAW.md) Matched risk separation survives arbitrary synchronized direct outputs and asynchronous background-preserving transmissions summing to at most two. Priority open.
+
+[2056](../03-research/phase-2056-local-bases/LAW.md) Two local bases lose Fisher information on a symmetric continuum split. A synchronized redesign recovers the coherent value. Priority open.

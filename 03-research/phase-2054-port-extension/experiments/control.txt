@@ -1,0 +1,7 @@
+scaled shape bounds 536877 549770 13046
+scaled shape bounds 556150 569669 13681
+half-contrast lower approximation in millionths 9524
+ref and additional cosine times 1e6 126237 34825
+r 0 1362
+r 250 1629
+both signs, .017, 1600 slabs

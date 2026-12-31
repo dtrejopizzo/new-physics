@@ -1,0 +1,4 @@
+half-contrast lower approximation in millionths 9524
+ref and additional cosine times 1e6 126237 34825
+clock products <= 2.7 times total defect
+25 slabs, 225 exclusions, minimum ratio lower at scale 10000000000 10000770984

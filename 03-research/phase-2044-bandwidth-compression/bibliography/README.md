@@ -1,0 +1,2 @@
+# Index screen
+2026-12-31. GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md, first five title hits for Gauss.*quadrature, moment matching, Chebyshev.*simulation or Krylov.*quantum. Reservoir observability, SSH dynamics, shadow tomography, non-Gaussian quadrature and chemistry diagonalization. No direct title match to passive delay compression among these. No external theorem imported or TeX reviewed. Optical synthesis, approximation theory and citation audit pending. Read before [proof](../LAW.md).

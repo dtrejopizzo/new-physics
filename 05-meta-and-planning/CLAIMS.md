@@ -9352,3 +9352,107 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | CO2043F | A tailored eight-delay measurement resists randomized seven-delay simulation with arbitrary pair POVMs, although direct counts match. | PROVED | DERIVED | [Proof](../03-research/phase-2043-channel-obstruction/LAW.md) |
 | CO2043G | No finite shot guarantee yet. | OPEN | DERIVED | [Proof](../03-research/phase-2043-channel-obstruction/LAW.md) |
 | CO2043H | The determinant ratio is 13221/13225. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2043-channel-obstruction/LAW.md) |
+| BC2044A | n nodes match through degree 2n−1. | PROVED | DERIVED | [Proof](../03-research/phase-2044-bandwidth-compression/LAW.md) |
+| BC2044B | Two empty arms suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2044-bandwidth-compression/LAW.md) |
+| BC2044C | Amplitude error ≤√γ 4(B/4)ⁿ/n!. | PROVED | DERIVED | [Proof](../03-research/phase-2044-bandwidth-compression/LAW.md) |
+| BC2044D | Lift constant squared is gγ/(1−b−gγ). | PROVED | DERIVED | [Proof](../03-research/phase-2044-bandwidth-compression/LAW.md) |
+| BC2044E | TV ≤ √N κ ε. | PROVED | DERIVED | [Proof](../03-research/phase-2044-bandwidth-compression/LAW.md) |
+| BC2044F | At unit spectral radius seven active delays simulate parallel networks within 0.000027342 TV in 100000 fresh captures under CC2027 nuisance bounds. | NO-GO | DERIVED | [Proof](../03-research/phase-2044-bandwidth-compression/LAW.md) |
+| BC2044G | Ten points require B>3 at the stated budget. | PROVED | DERIVED | [Proof](../03-research/phase-2044-bandwidth-compression/LAW.md) |
+| BC2044H | Eight uniform nodes first disagree at degree fourteen for n=7. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2044-bandwidth-compression/LAW.md) |
+| SR2045A | PR2035A gives a subexperiment. | PROVED | DERIVED | [Proof](../03-research/phase-2045-signed-risk/LAW.md) |
+| SR2045B | Signed polygons enclose direct scores. | PROVED | DERIVED | [Proof](../03-research/phase-2045-signed-risk/LAW.md) |
+| SR2045C | D bounds joint information. | PROVED | DERIVED | [Proof](../03-research/phase-2045-signed-risk/LAW.md) |
+| SR2045D | Worst risk exceeds .006379. | PROVED | DERIVED | [Proof](../03-research/phase-2045-signed-risk/LAW.md) |
+| SR2045E | Positive test functions lower bound D. | PROVED | DERIVED | [Proof](../03-research/phase-2045-signed-risk/LAW.md) |
+| SR2045F | Every such floor is below .006504. | NO-GO | DERIVED | [Proof](../03-research/phase-2045-signed-risk/LAW.md) |
+| SR2045G | Ordering unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2045-signed-risk/LAW.md) |
+| SR2045H | Denominator exceeds 153.754. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2045-signed-risk/LAW.md) |
+| JO2046A | The pointwise relaxation includes physical pairs. | PROVED | DERIVED | [Proof](../03-research/phase-2046-joint-obstruction/LAW.md) |
+| JO2046B | Each scaled row is physical separately. | PROVED | DERIVED | [Proof](../03-research/phase-2046-joint-obstruction/LAW.md) |
+| JO2046C | Angular inequality holds through .11. | PROVED | DERIVED | [Proof](../03-research/phase-2046-joint-obstruction/LAW.md) |
+| JO2046D | One duplicate passes all CS2040E slopes. | PROVED | DERIVED | [Proof](../03-research/phase-2046-joint-obstruction/LAW.md) |
+| JO2046E | Duplicated scores lower bound V. | PROVED | DERIVED | [Proof](../03-research/phase-2046-joint-obstruction/LAW.md) |
+| JO2046F | All these floors are below .006659232. | NO-GO | DERIVED | [Proof](../03-research/phase-2046-joint-obstruction/LAW.md) |
+| JO2046G | Ordering unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2046-joint-obstruction/LAW.md) |
+| JO2046H | Denominator at least 150.167475. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2046-joint-obstruction/LAW.md) |
+| SQ2047A | The maximum is λ in SQ2047A. | PROVED | DERIVED | [Proof](../03-research/phase-2047-shared-quadrature/LAW.md) |
+| SQ2047B | Two delays attain λ. | PROVED | DERIVED | [Proof](../03-research/phase-2047-shared-quadrature/LAW.md) |
+| SQ2047C | Interior sum ≤.01355. | PROVED | DERIVED | [Proof](../03-research/phase-2047-shared-quadrature/LAW.md) |
+| SQ2047D | Wrong endpoint overlap ≤2.7D. | PROVED | DERIVED | [Proof](../03-research/phase-2047-shared-quadrature/LAW.md) |
+| SQ2047E | Support strictly below λ. | PROVED | DERIVED | [Proof](../03-research/phase-2047-shared-quadrature/LAW.md) |
+| SQ2047F | Support at most λ. | PROVED | DERIVED | [Proof](../03-research/phase-2047-shared-quadrature/LAW.md) |
+| SQ2047G | All nine violate the support by a ratio above 1.00007. | PROVED | DERIVED | [Proof](../03-research/phase-2047-shared-quadrature/LAW.md) |
+| SQ2047H | 225 slab tests pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2047-shared-quadrature/LAW.md) |
+| GS2048A | Two slope bands admit exact support. | PROVED | DERIVED | [Proof](../03-research/phase-2048-global-support/LAW.md) |
+| GS2048B | Three rectangles suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2048-global-support/LAW.md) |
+| GS2048C | One correlation per gap bin suffices at tested edges. | PROVED | DERIVED | [Proof](../03-research/phase-2048-global-support/LAW.md) |
+| GS2048D | All interiors covered. | PROVED | DERIVED | [Proof](../03-research/phase-2048-global-support/LAW.md) |
+| GS2048E | Finite tests suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2048-global-support/LAW.md) |
+| GS2048F | Strict gain for negative orientation and distinct slopes over the balanced construction. | PROVED | DERIVED | [Proof](../03-research/phase-2048-global-support/LAW.md) |
+| GS2048G | GS2048G encloses unequal support. | PROVED | DERIVED | [Proof](../03-research/phase-2048-global-support/LAW.md) |
+| GS2048H | All 32000 phase-slope boxes pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2048-global-support/LAW.md) |
+| IS2049A | The two-port comparison includes the previous direct class. | PROVED | DERIVED | [Proof](../03-research/phase-2049-integrated-support/LAW.md) |
+| IS2049B | Three additional rectangles pass. | PROVED | DERIVED | [Proof](../03-research/phase-2049-integrated-support/LAW.md) |
+| IS2049C | Unequal outputs obey the same joint inequality. | PROVED | DERIVED | [Proof](../03-research/phase-2049-integrated-support/LAW.md) |
+| IS2049D | The step bound applies to all adaptive settings. | PROVED | DERIVED | [Proof](../03-research/phase-2049-integrated-support/LAW.md) |
+| IS2049E | Risk reduction exceeds .32 percent at .996 survival. | PROVED | DERIVED | [Proof](../03-research/phase-2049-integrated-support/LAW.md) |
+| IS2049F | One crossing for all parallel direct paths. | PROVED | DERIVED | [Proof](../03-research/phase-2049-integrated-support/LAW.md) |
+| IS2049G | Macroscopic advantage remains unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2049-integrated-support/LAW.md) |
+| IS2049H | Direct lower bound exceeds .006691 at coefficient .04. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2049-integrated-support/LAW.md) |
+| MD2050A | The certificate covers twenty full flips per sign. | PROVED | DERIVED | [Proof](../03-research/phase-2050-memory-drift/LAW.md) |
+| MD2050B | The law is a trial-dependent swap. | PROVED | DERIVED | [Proof](../03-research/phase-2050-memory-drift/LAW.md) |
+| MD2050C | Ratio center shift below .002771. | PROVED | DERIVED | [Proof](../03-research/phase-2050-memory-drift/LAW.md) |
+| MD2050D | Pair variance obeys H. | PROVED | DERIVED | [Proof](../03-research/phase-2050-memory-drift/LAW.md) |
+| MD2050E | Exceptional mass below 1e−11. | PROVED | DERIVED | [Proof](../03-research/phase-2050-memory-drift/LAW.md) |
+| MD2050F | Stored risk stays below .006667 at .996 survival and .04 radian rms drift per sign without pilot shots. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2050-memory-drift/LAW.md) |
+| MD2050G | Full dephasing defeats strict advantage. | NO-GO | DERIVED | [Proof](../03-research/phase-2050-memory-drift/LAW.md) |
+| MD2050H | Observable certification remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2050-memory-drift/LAW.md) |
+| PC2051A | A flag simulates a dedicated channel use. | PROVED | DERIVED | [Proof](../03-research/phase-2051-paid-coherence/LAW.md) |
+| PC2051B | Passive TV below .076. | PROVED | DERIVED | [Proof](../03-research/phase-2051-paid-coherence/LAW.md) |
+| PC2051C | Expected pilot inequality PC2051C holds. | PROVED | DERIVED | [Proof](../03-research/phase-2051-paid-coherence/LAW.md) |
+| PC2051D | Over 21274.3 expected clean pilots at one percent. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2051-paid-coherence/LAW.md) |
+| PC2051E | At 95 percent clean power and one percent false certification, dedicated pilots preclude the .006691 clean risk target for sign-specific drift. | NO-GO | DERIVED | [Proof](../03-research/phase-2051-paid-coherence/LAW.md) |
+| PC2051F | Expected lossy cost within 3.1 percent of the pilot lower bound. | PROVED | DERIVED | [Proof](../03-research/phase-2051-paid-coherence/LAW.md) |
+| PC2051G | Without coupling constraints pilots may be uninformative. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2051-paid-coherence/LAW.md) |
+| PC2051H | Simultaneous reference frontier unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2051-paid-coherence/LAW.md) |
+| SM2052A | The signal marginal is unchanged under the stated product assumptions. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2052-shared-monitor/LAW.md) |
+| SM2052B | Mean dark probability on survival is at least F of mean error. | PROVED | DERIVED | [Proof](../03-research/phase-2052-shared-monitor/LAW.md) |
+| SM2052C | The variational upper bound holds pathwise. | PROVED | DERIVED | [Proof](../03-research/phase-2052-shared-monitor/LAW.md) |
+| SM2052D | The variational upper bound is exact. | PROVED | DERIVED | [Proof](../03-research/phase-2052-shared-monitor/LAW.md) |
+| SM2052E | Concurrent reference-only certification needs exactly 14109 probes per sign at ten percent gain mismatch and .996 survival. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2052-shared-monitor/LAW.md) |
+| SM2052F | The good-path risk guarantee survives acceptance. | PROVED | DERIVED | [Proof](../03-research/phase-2052-shared-monitor/LAW.md) |
+| SM2052G | Unlinked reference-only tests cannot certify. | NO-GO | DERIVED | [Proof](../03-research/phase-2052-shared-monitor/LAW.md) |
+| SM2052H | Matched-resource comparison remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2052-shared-monitor/LAW.md) |
+| MB2053A | Both classes have the same reference budget rules. | PROVED | DERIVED | [Proof](../03-research/phase-2053-matched-budget/LAW.md) |
+| MB2053B | Fixed allocation separates by over .8 percent. | PROVED | DERIVED | [Proof](../03-research/phase-2053-matched-budget/LAW.md) |
+| MB2053C | Expected use cap suffices on the clean path. | PROVED | DERIVED | [Proof](../03-research/phase-2053-matched-budget/LAW.md) |
+| MB2053D | Uniform moment caps hold at 71776 signals. | PROVED | DERIVED | [Proof](../03-research/phase-2053-matched-budget/LAW.md) |
+| MB2053E | Four explicit terms bound ratio moment errors. | PROVED | DERIVED | [Proof](../03-research/phase-2053-matched-budget/LAW.md) |
+| MB2053F | Stored risk below .0088795. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2053-matched-budget/LAW.md) |
+| MB2053G | Direct risk above .00880499 for the adaptive joint task. | PROVED | DERIVED | [Proof](../03-research/phase-2053-matched-budget/LAW.md) |
+| MB2053H | Storage wins the matched 100000-preparation certification task for fixed allocations and for adaptive spending under independent sign noise. | PROVED | DERIVED | [Proof](../03-research/phase-2053-matched-budget/LAW.md) |
+| PE2054A | The .017 support is unchanged. | PROVED | DERIVED | [Proof](../03-research/phase-2054-port-extension/LAW.md) |
+| PE2054B | A common feature norm controls every row. | PROVED | DERIVED | [Proof](../03-research/phase-2054-port-extension/LAW.md) |
+| PE2054C | Two residuals fit within the available slack under E. | PROVED | DERIVED | [Proof](../03-research/phase-2054-port-extension/LAW.md) |
+| PE2054D | Shape derivatives below .002. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2054-port-extension/LAW.md) |
+| PE2054E | All boxes pass for central centers. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2054-port-extension/LAW.md) |
+| PE2054F | Equal endpoint weights and no intermediate signal are necessary. | PROVED | DERIVED | [Proof](../03-research/phase-2054-port-extension/LAW.md) |
+| PE2054G | Equal linear scores can have unequal Fisher information. | PROVED | DERIVED | [Proof](../03-research/phase-2054-port-extension/LAW.md) |
+| PE2054H | Four-bit risk is unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2054-port-extension/LAW.md) |
+| CC2055A | The law is affine in port excesses. | PROVED | DERIVED | [Proof](../03-research/phase-2055-clock-compression/LAW.md) |
+| CC2055B | Two direct ports dominate local Fisher information. | PROVED | DERIVED | [Proof](../03-research/phase-2055-clock-compression/LAW.md) |
+| CC2055C | Total group tangent rank two suffices. | PROVED | DERIVED | [Proof](../03-research/phase-2055-clock-compression/LAW.md) |
+| CC2055D | Transmission sum at most two permits pair simulation. | PROVED | DERIVED | [Proof](../03-research/phase-2055-clock-compression/LAW.md) |
+| CC2055E | Matched risk separation survives arbitrary synchronized direct outputs and asynchronous background-preserving transmissions summing to at most two. | PROVED | DERIVED | [Proof](../03-research/phase-2055-clock-compression/LAW.md) |
+| CC2055F | At fixed front end two-row simulations fail above √3/2 transmission for a trine. | NO-GO | DERIVED | [Proof](../03-research/phase-2055-clock-compression/LAW.md) |
+| CC2055G | All 16 probabilities and derivatives match at half transmission. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2055-clock-compression/LAW.md) |
+| CC2055H | Unrestricted asynchronous risk remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2055-clock-compression/LAW.md) |
+| LB2056A | Real rotations suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2056-local-bases/LAW.md) |
+| LB2056B | LB2056B gives the averaged quantum information. | PROVED | DERIVED | [Proof](../03-research/phase-2056-local-bases/LAW.md) |
+| LB2056C | Two nonzero cross tangents force a strict deficit. | PROVED | DERIVED | [Proof](../03-research/phase-2056-local-bases/LAW.md) |
+| LB2056D | Balanced local axes attain the exact maximum. | PROVED | DERIVED | [Proof](../03-research/phase-2056-local-bases/LAW.md) |
+| LB2056E | Two local bases lose Fisher information on a symmetric continuum split. A synchronized redesign recovers the coherent value. | PROVED | DERIVED | [Proof](../03-research/phase-2056-local-bases/LAW.md) |
+| LB2056F | The matched converse extends to group costs summing to at most one. | PROVED | DERIVED | [Proof](../03-research/phase-2056-local-bases/LAW.md) |
+| LB2056G | Two shared arms can have group cost sum two. | NO-GO | DERIVED | [Proof](../03-research/phase-2056-local-bases/LAW.md) |
+| LB2056H | Coherent to local ratio lies between 1.346039 and 1.346639. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2056-local-bases/LAW.md) |

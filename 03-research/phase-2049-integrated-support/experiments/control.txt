@@ -1,0 +1,36 @@
+half-contrast lower approximation in millionths 9524
+ref and additional cosine times 1e6 126237 34825
+certified -300 140 0
+certified -300 -80 420
+certified -80 30 420
+certified 30 85 420
+certified 85 140 420
+certified -300 160 0
+certified -300 -70 400
+certified -70 45 400
+certified 45 102 400
+certified 102 131 400
+certified 131 160 400
+certified -300 180 0
+certified -300 -60 340
+certified -60 180 340
+certified -300 0 0
+certified -300 0 450
+certified -300 230 0
+certified -300 -35 280
+certified -35 97 280
+certified 97 230 280
+certified -300 240 0
+certified -300 -30 180
+certified -30 240 180
+c thousandths 0 J upper billionths 1342885 risk lower millionths 6679
+c thousandths 10 J upper billionths 1341689 risk lower millionths 6684
+c thousandths 20 J upper billionths 1340509 risk lower millionths 6687
+c thousandths 30 J upper billionths 1339345 risk lower millionths 6690
+c thousandths 40 J upper billionths 1338196 risk lower millionths 6691
+c thousandths 50 J upper billionths 1337065 risk lower millionths 6691
+c thousandths 60 J upper billionths 1335952 risk lower millionths 6690
+c thousandths 70 J upper billionths 1334856 risk lower millionths 6688
+c thousandths 80 J upper billionths 1333780 risk lower millionths 6685
+c thousandths 90 J upper billionths 1332723 risk lower millionths 6680
+c thousandths 100 J upper billionths 1331686 risk lower millionths 6675

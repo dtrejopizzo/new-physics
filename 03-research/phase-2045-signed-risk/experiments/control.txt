@@ -1,0 +1,14 @@
+half-contrast lower approximation in millionths 9524
+ref and additional cosine times 1e6 126237 34825
+c thousandths 0 J upper billionths 1419659 risk lower millionths 6353
+c thousandths 10 J upper billionths 1417816 risk lower millionths 6360
+c thousandths 20 J upper billionths 1415996 risk lower millionths 6366
+c thousandths 30 J upper billionths 1414200 risk lower millionths 6371
+c thousandths 40 J upper billionths 1412430 risk lower millionths 6375
+c thousandths 50 J upper billionths 1410686 risk lower millionths 6377
+c thousandths 60 J upper billionths 1408970 risk lower millionths 6379
+c thousandths 70 J upper billionths 1407281 risk lower millionths 6379
+c thousandths 80 J upper billionths 1405622 risk lower millionths 6378
+c thousandths 90 J upper billionths 1403994 risk lower millionths 6377
+c thousandths 100 J upper billionths 1402396 risk lower millionths 6374
+uniform denominator lower thousandths 153754 best possible floor upper millionths 6504

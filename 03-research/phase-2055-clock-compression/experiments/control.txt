@@ -1,0 +1,5 @@
+raw Fisher 10880495468440725/2378441754074009308 quantum Fisher 10350975/1661348341
+rotated Fisher 200/35071
+six-pair simulation, 16 masses and derivatives exact
+direct lower billionths 8954367 relative reduction lower ppm 8361
+direct lower billionths 8804990 relative reduction lower ppm 4101

@@ -1,0 +1,2 @@
+# GS title screen
+2026-12-31 arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md. Local.*Fisher information, Fisher information.*local and distributed.*metrology patterns with initial case variants returned blinking-source localization and optimal distributed quantum metrology. No full TeX or external theorem used. Priority in local quantum estimation remains open. Read before [law](../LAW.md).

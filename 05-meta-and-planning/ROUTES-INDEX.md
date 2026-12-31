@@ -58114,3 +58114,835 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Conditional on saturation.
 - **Reopens if** Other contacts.
 - **Where** [Proof](../03-research/phase-2043-channel-obstruction/LAW.md)
+
+### 2044-1 — Nodes
+- **Target** Compress delay probabilities?
+- **Idea** Orthogonalize a monomial. Integrate cardinal squares.
+- **Outcome** PROVED. n nodes match through degree 2n−1.
+- **Why it stops** Scalar measure.
+- **Reopens if** Multiple inputs.
+- **Where** [Proof](../03-research/phase-2044-bandwidth-compression/LAW.md)
+
+### 2044-2 — Rows
+- **Target** Preserve passive rows?
+- **Idea** Transfer polynomial Gram vectors. Complete the contraction.
+- **Outcome** PROVED. Two empty arms suffice.
+- **Why it stops** Stationary background.
+- **Reopens if** Unequal baths.
+- **Where** [Proof](../03-research/phase-2044-bandwidth-compression/LAW.md)
+
+### 2044-3 — Error
+- **Target** Uniform packet error?
+- **Idea** Interpolate complex phases. Project onto both gates.
+- **Outcome** PROVED. Amplitude error ≤√γ 4(B/4)ⁿ/n!.
+- **Why it stops** Band support.
+- **Reopens if** Spectral tails.
+- **Where** [Proof](../03-research/phase-2044-bandwidth-compression/LAW.md)
+
+### 2044-4 — Lift
+- **Target** Control noisy states?
+- **Idea** Embed a bright vector. Fill sectors conditionally.
+- **Outcome** PROVED. Lift constant squared is gγ/(1−b−gγ).
+- **Why it stops** Requires slack.
+- **Reopens if** Saturation.
+- **Where** [Proof](../03-research/phase-2044-bandwidth-compression/LAW.md)
+
+### 2044-5 — Records
+- **Target** Accumulate adaptively?
+- **Idea** Purify records. Telescope overlaps.
+- **Outcome** PROVED. TV ≤ √N κ ε.
+- **Why it stops** Fresh captures.
+- **Reopens if** Correlated inputs.
+- **Where** [Proof](../03-research/phase-2044-bandwidth-compression/LAW.md)
+
+### 2044-6 — Payoff
+- **Target** Ten points above seven?
+- **Idea** Simulate every setting. Compare bounded utilities.
+- **Outcome** NO-GO. At unit spectral radius seven active delays simulate parallel networks within 0.000027342 TV in 100000 fresh captures under CC2027 nuisance bounds.
+- **Why it stops** Parallel model.
+- **Reopens if** Larger bandwidth.
+- **Where** [Proof](../03-research/phase-2044-bandwidth-compression/LAW.md)
+
+### 2044-7 — Resources
+- **Target** Necessary bandwidth?
+- **Idea** Invert the upper bound. Check radius three.
+- **Outcome** PROVED. Ten points require B>3 at the stated budget.
+- **Why it stops** Necessary only.
+- **Reopens if** Matching construction.
+- **Where** [Proof](../03-research/phase-2044-bandwidth-compression/LAW.md)
+
+### 2044-8 — Checks
+- **Target** Does moment control stop?
+- **Idea** Project multiplication. Compare rational powers.
+- **Outcome** NUMERICAL. Eight uniform nodes first disagree at degree fourteen for n=7.
+- **Why it stops** One instance.
+- **Reopens if** Different nodes.
+- **Where** [Proof](../03-research/phase-2044-bandwidth-compression/LAW.md)
+
+### 2045-1 — Path
+- **Target** Which nuisance?
+- **Idea** Restrict the box. Keep feedback.
+- **Outcome** PROVED. PR2035A gives a subexperiment.
+- **Why it stops** Stationary.
+- **Reopens if** Drift.
+- **Where** [Proof](../03-research/phase-2045-signed-risk/LAW.md)
+
+### 2045-2 — Signs
+- **Target** Can signs be retained?
+- **Idea** Split derivative branches. Exchange both roofs.
+- **Outcome** PROVED. Signed polygons enclose direct scores.
+- **Why it stops** Single cuts.
+- **Reopens if** Joint cuts.
+- **Where** [Proof](../03-research/phase-2045-signed-risk/LAW.md)
+
+### 2045-3 — Cost
+- **Target** What does calibration cost?
+- **Idea** Integrate by parts. Sum conditional scores.
+- **Outcome** PROVED. D bounds joint information.
+- **Why it stops** Fixed path.
+- **Reopens if** New path.
+- **Where** [Proof](../03-research/phase-2045-signed-risk/LAW.md)
+
+### 2045-4 — Prior
+- **Target** Improve the floor?
+- **Idea** Add harmonic three. Price derivatives.
+- **Outcome** PROVED. Worst risk exceeds .006379.
+- **Why it stops** Direct only.
+- **Reopens if** Sharper envelope.
+- **Where** [Proof](../03-research/phase-2045-signed-risk/LAW.md)
+
+### 2045-5 — Identity
+- **Target** Bound every prior?
+- **Idea** Expand a square. Extend by density.
+- **Outcome** PROVED. Positive test functions lower bound D.
+- **Why it stops** Dirichlet amplitudes.
+- **Reopens if** Boundary terms.
+- **Where** [Proof](../03-research/phase-2045-signed-risk/LAW.md)
+
+### 2045-6 — Ceiling
+- **Target** Reach stored certificate?
+- **Idea** Enclose curvature. Compare reciprocals.
+- **Outcome** NO-GO. Every such floor is below .006504.
+- **Why it stops** Fixed envelope.
+- **Reopens if** Different envelope.
+- **Where** [Proof](../03-research/phase-2045-signed-risk/LAW.md)
+
+### 2045-7 — Ordering
+- **Target** Does storage win?
+- **Idea** Compare risk intervals. Check overlap.
+- **Outcome** OPEN. Ordering unresolved.
+- **Why it stops** Overlapping bounds.
+- **Reopens if** Separated certificates.
+- **Where** [Proof](../03-research/phase-2045-signed-risk/LAW.md)
+
+### 2045-8 — Checks
+- **Target** Arithmetic?
+- **Idea** Integrate cosine weights. Bound curvature by slab.
+- **Outcome** NUMERICAL. Denominator exceeds 153.754.
+- **Why it stops** Current cuts.
+- **Reopens if** Changed supports.
+- **Where** [Proof](../03-research/phase-2045-signed-risk/LAW.md)
+
+### 2046-1 — Scope
+- **Target** Which supports?
+- **Idea** Separate ports. Intersect all common caps.
+- **Outcome** PROVED. The pointwise relaxation includes physical pairs.
+- **Why it stops** No shared Gram.
+- **Reopens if** Shared measure.
+- **Where** [Proof](../03-research/phase-2046-joint-obstruction/LAW.md)
+
+### 2046-2 — Rows
+- **Target** Are rows admissible alone?
+- **Idea** Split at endpoints. Complete a row.
+- **Outcome** PROVED. Each scaled row is physical separately.
+- **Why it stops** Separate splitters.
+- **Reopens if** Joint realization.
+- **Where** [Proof](../03-research/phase-2046-joint-obstruction/LAW.md)
+
+### 2046-3 — Angles
+- **Target** Control every angle?
+- **Idea** Maximize a sinusoid. Factor the residual.
+- **Outcome** PROVED. Angular inequality holds through .11.
+- **Why it stops** Multiplier cap.
+- **Reopens if** Larger multipliers.
+- **Where** [Proof](../03-research/phase-2046-joint-obstruction/LAW.md)
+
+### 2046-4 — Cuts
+- **Target** Survive simultaneous cuts?
+- **Idea** Evaluate the majorizers. Sum the two bounds.
+- **Outcome** PROVED. One duplicate passes all CS2040E slopes.
+- **Why it stops** Equal diagonal caps.
+- **Reopens if** Other factors.
+- **Where** [Proof](../03-research/phase-2046-joint-obstruction/LAW.md)
+
+### 2046-5 — Cells
+- **Target** Lower bound relaxed information?
+- **Idea** Evaluate four cells. Reflect phases.
+- **Outcome** PROVED. Duplicated scores lower bound V.
+- **Why it stops** Pointwise.
+- **Reopens if** Linked phases.
+- **Where** [Proof](../03-research/phase-2046-joint-obstruction/LAW.md)
+
+### 2046-6 — Priors
+- **Target** Any prior succeeds?
+- **Idea** Use four harmonics. Complete the square.
+- **Outcome** NO-GO. All these floors are below .006659232.
+- **Why it stops** Current method.
+- **Reopens if** Different envelope.
+- **Where** [Proof](../03-research/phase-2046-joint-obstruction/LAW.md)
+
+### 2046-7 — Ordering
+- **Target** Storage ordering?
+- **Idea** Compare intervals. Check witness status.
+- **Outcome** OPEN. Ordering unresolved.
+- **Why it stops** Relaxed rows only.
+- **Reopens if** Physical certificate.
+- **Where** [Proof](../03-research/phase-2046-joint-obstruction/LAW.md)
+
+### 2046-8 — Checks
+- **Target** Arithmetic?
+- **Idea** Enclose nine rows per slab. Price curvature.
+- **Outcome** NUMERICAL. Denominator at least 150.167475.
+- **Why it stops** Current model.
+- **Reopens if** Changed supports.
+- **Where** [Proof](../03-research/phase-2046-joint-obstruction/LAW.md)
+
+### 2047-1 — Support
+- **Target** Exact joint support?
+- **Idea** Remove the real cross term. Match the top eigenvalue.
+- **Outcome** PROVED. The maximum is λ in SQ2047A.
+- **Why it stops** One direction.
+- **Reopens if** Other slopes.
+- **Where** [Proof](../03-research/phase-2047-shared-quadrature/LAW.md)
+
+### 2047-2 — Attainment
+- **Target** Attainability?
+- **Idea** Swap the endpoint eigenvector. Split equally.
+- **Outcome** PROVED. Two delays attain λ.
+- **Why it stops** Pointwise.
+- **Reopens if** Unknown phase policy.
+- **Where** [Proof](../03-research/phase-2047-shared-quadrature/LAW.md)
+
+### 2047-3 — Interior
+- **Target** Interior clocks?
+- **Idea** Weight the second coordinate. Bound the polynomial.
+- **Outcome** PROVED. Interior sum ≤.01355.
+- **Why it stops** Fixed gates.
+- **Reopens if** Other gates.
+- **Where** [Proof](../03-research/phase-2047-shared-quadrature/LAW.md)
+
+### 2047-4 — Geometry
+- **Target** Clock geometry?
+- **Idea** Order both distances. Bound products.
+- **Outcome** PROVED. Wrong endpoint overlap ≤2.7D.
+- **Why it stops** Extreme clocks.
+- **Reopens if** Different split.
+- **Where** [Proof](../03-research/phase-2047-shared-quadrature/LAW.md)
+
+### 2047-5 — Close
+- **Target** Close clocks?
+- **Idea** Use common factors. Correlate positively.
+- **Outcome** PROVED. Support strictly below λ.
+- **Why it stops** Close clocks.
+- **Reopens if** Other coefficients.
+- **Where** [Proof](../03-research/phase-2047-shared-quadrature/LAW.md)
+
+### 2047-6 — Distant
+- **Target** Distant clocks?
+- **Idea** Tilt the top eigenvector. Average the common dual.
+- **Outcome** PROVED. Support at most λ.
+- **Why it stops** Small phases.
+- **Reopens if** Wider range.
+- **Where** [Proof](../03-research/phase-2047-shared-quadrature/LAW.md)
+
+### 2047-7 — Duplicates
+- **Target** Exclude duplicates?
+- **Idea** Evaluate nine rows. Compare to λ.
+- **Outcome** PROVED. All nine violate the support by a ratio above 1.00007.
+- **Why it stops** Local only.
+- **Reopens if** Other rows.
+- **Where** [Proof](../03-research/phase-2047-shared-quadrature/LAW.md)
+
+### 2047-8 — Checks
+- **Target** Arithmetic?
+- **Idea** Check distance cells. Enclose score ratios.
+- **Outcome** NUMERICAL. 225 slab tests pass.
+- **Why it stops** Current constants.
+- **Reopens if** Changed coefficients.
+- **Where** [Proof](../03-research/phase-2047-shared-quadrature/LAW.md)
+
+### 2048-1 — Support
+- **Target** Full phase support?
+- **Idea** Enclose the matrix path. Match λ.
+- **Outcome** PROVED. Two slope bands admit exact support.
+- **Why it stops** Pointwise.
+- **Reopens if** Wider bands.
+- **Where** [Proof](../03-research/phase-2048-global-support/LAW.md)
+
+### 2048-2 — Region
+- **Target** Which matrices?
+- **Idea** Normalize the real cross term. Factor the majorizer.
+- **Outcome** PROVED. Three rectangles suffice.
+- **Why it stops** Nonpositive trace.
+- **Reopens if** Other matrices.
+- **Where** [Proof](../03-research/phase-2048-global-support/LAW.md)
+
+### 2048-3 — Correlation
+- **Target** Shared correlations?
+- **Idea** Fix the gap. Average the common dual.
+- **Outcome** PROVED. One correlation per gap bin suffices at tested edges.
+- **Why it stops** Two ports.
+- **Reopens if** More ports.
+- **Where** [Proof](../03-research/phase-2048-global-support/LAW.md)
+
+### 2048-4 — Interpolation
+- **Target** Interpolate?
+- **Idea** Share c across d. Interpolate primal objectives in r.
+- **Outcome** PROVED. All interiors covered.
+- **Why it stops** Certified rectangles.
+- **Reopens if** Changed endpoints.
+- **Where** [Proof](../03-research/phase-2048-global-support/LAW.md)
+
+### 2048-5 — Geometry
+- **Target** Cover continuous clocks?
+- **Idea** Enclose distance responses. Test product corners.
+- **Outcome** PROVED. Finite tests suffice.
+- **Why it stops** PA2039 coordinates.
+- **Reopens if** Other gates.
+- **Where** [Proof](../03-research/phase-2048-global-support/LAW.md)
+
+### 2048-6 — Rebalancing
+- **Target** Unequal lower?
+- **Idea** Change splitter probabilities. Optimize on a semicircle.
+- **Outcome** PROVED. Strict gain for negative orientation and distinct slopes over the balanced construction.
+- **Why it stops** Fixed rows.
+- **Reopens if** Joint optimization.
+- **Where** [Proof](../03-research/phase-2048-global-support/LAW.md)
+
+### 2048-7 — Upper
+- **Target** Unequal upper?
+- **Idea** Compare common slopes. Bound residuals.
+- **Outcome** PROVED. GS2048G encloses unequal support.
+- **Why it stops** Slack remains.
+- **Reopens if** Coupled unequal dual.
+- **Where** [Proof](../03-research/phase-2048-global-support/LAW.md)
+
+### 2048-8 — Checks
+- **Target** Verification?
+- **Idea** Intersect integer intervals. Check phase boxes.
+- **Outcome** NUMERICAL. All 32000 phase-slope boxes pass.
+- **Why it stops** Fixed model.
+- **Reopens if** Other paths.
+- **Where** [Proof](../03-research/phase-2048-global-support/LAW.md)
+
+### 2049-1 — Experiment
+- **Target** Which comparison?
+- **Idea** Embed the stationary box. Allow all parallel controls.
+- **Outcome** PROVED. The two-port comparison includes the previous direct class.
+- **Why it stops** Fixed gates.
+- **Reopens if** Other gates.
+- **Where** [Proof](../03-research/phase-2049-integrated-support/LAW.md)
+
+### 2049-2 — Region
+- **Target** Reach steeper slopes?
+- **Idea** Certify shared correlations. Interpolate supports.
+- **Outcome** PROVED. Three additional rectangles pass.
+- **Why it stops** Matrix region.
+- **Reopens if** Other slopes.
+- **Where** [Proof](../03-research/phase-2049-integrated-support/LAW.md)
+
+### 2049-3 — Cells
+- **Target** Bound unequal rows?
+- **Idea** Split by sign. Cut only equal signs.
+- **Outcome** PROVED. Unequal outputs obey the same joint inequality.
+- **Why it stops** Mixed signs relaxed.
+- **Reopens if** Mixed dual.
+- **Where** [Proof](../03-research/phase-2049-integrated-support/LAW.md)
+
+### 2049-4 — Feedback
+- **Target** Adaptive records?
+- **Idea** Check edge crossings. Sum conditional information.
+- **Outcome** PROVED. The step bound applies to all adaptive settings.
+- **Why it stops** Fresh trials.
+- **Reopens if** Memory between shots.
+- **Where** [Proof](../03-research/phase-2049-integrated-support/LAW.md)
+
+### 2049-5 — Separation
+- **Target** Does storage beat direct?
+- **Idea** Integrate the prior. Apply the stored estimator.
+- **Outcome** PROVED. Risk reduction exceeds .32 percent at .996 survival.
+- **Why it stops** Known phase.
+- **Reopens if** Phase drift.
+- **Where** [Proof](../03-research/phase-2049-integrated-support/LAW.md)
+
+### 2049-6 — Lifetime
+- **Target** Unique threshold?
+- **Idea** Compare both ends. Use strict lifetime monotonicity.
+- **Outcome** PROVED. One crossing for all parallel direct paths.
+- **Why it stops** Mandatory storage.
+- **Reopens if** Bypass.
+- **Where** [Proof](../03-research/phase-2049-integrated-support/LAW.md)
+
+### 2049-7 — Scope
+- **Target** Macroscopic verdict?
+- **Idea** Check scope. Compare benchmark requirements.
+- **Outcome** OPEN. Macroscopic advantage remains unresolved.
+- **Why it stops** Restricted controls.
+- **Reopens if** Broader model.
+- **Where** [Proof](../03-research/phase-2049-integrated-support/LAW.md)
+
+### 2049-8 — Checks
+- **Target** Resolution check?
+- **Idea** Repeat integration. Compare two priors.
+- **Outcome** NUMERICAL. Direct lower bound exceeds .006691 at coefficient .04.
+- **Why it stops** Model constants.
+- **Reopens if** Different budget.
+- **Where** [Proof](../03-research/phase-2049-integrated-support/LAW.md)
+
+### 2050-1 — Noise
+- **Target** Which noise?
+- **Idea** Condition on the sequence. Bound each sign average.
+- **Outcome** PROVED. The certificate covers twenty full flips per sign.
+- **Why it stops** Exogenous paths.
+- **Reopens if** Feedback errors.
+- **Where** [Proof](../03-research/phase-2050-memory-drift/LAW.md)
+
+### 2050-2 — Swaps
+- **Target** How do phases enter?
+- **Idea** Rotate the means. Preserve doubles.
+- **Outcome** PROVED. The law is a trial-dependent swap.
+- **Why it stops** Before mixing.
+- **Reopens if** Noise during mixing.
+- **Where** [Proof](../03-research/phase-2050-memory-drift/LAW.md)
+
+### 2050-3 — Bias
+- **Target** Bound sign bias?
+- **Idea** Expand the ratio. Bound mean differences.
+- **Outcome** PROVED. Ratio center shift below .002771.
+- **Why it stops** Group caps.
+- **Reopens if** Other caps.
+- **Where** [Proof](../03-research/phase-2050-memory-drift/LAW.md)
+
+### 2050-4 — Pairs
+- **Target** Handle dependence?
+- **Idea** Center entire pairs. Enclose covariance perturbations.
+- **Outcome** PROVED. Pair variance obeys H.
+- **Why it stops** Fresh trials.
+- **Reopens if** Quantum memory between trials.
+- **Where** [Proof](../03-research/phase-2050-memory-drift/LAW.md)
+
+### 2050-5 — Ratio
+- **Target** Control unstable ratios?
+- **Idea** Expand inverse powers. Bound signed tails.
+- **Outcome** PROVED. Exceptional mass below 1e−11.
+- **Why it stops** Given caps.
+- **Reopens if** Other budget.
+- **Where** [Proof](../03-research/phase-2050-memory-drift/LAW.md)
+
+### 2050-6 — Risk
+- **Target** Beat direct?
+- **Idea** Enclose the quintic loss. Compare IS2049.
+- **Outcome** NUMERICAL. Stored risk stays below .006667 at .996 survival and .04 radian rms drift per sign without pilot shots.
+- **Why it stops** Fixed converter.
+- **Reopens if** Different gates.
+- **Where** [Proof](../03-research/phase-2050-memory-drift/LAW.md)
+
+### 2050-7 — Dephasing
+- **Target** Unrestricted drift?
+- **Idea** Average opposite phases. Simulate diagonal records.
+- **Outcome** NO-GO. Full dephasing defeats strict advantage.
+- **Why it stops** No reference.
+- **Reopens if** Independent phase probe.
+- **Where** [Proof](../03-research/phase-2050-memory-drift/LAW.md)
+
+### 2050-8 — Calibration
+- **Target** Certify noise in situ?
+- **Idea** Separate assumption from verification. Identify the missing cost.
+- **Outcome** OPEN. Observable certification remains open.
+- **Why it stops** No pilot model.
+- **Reopens if** Paid calibration.
+- **Where** [Proof](../03-research/phase-2050-memory-drift/LAW.md)
+
+### 2051-1 — Test
+- **Target** Which test?
+- **Idea** Use symmetric independent phase errors. Grant a perfect flag.
+- **Outcome** PROVED. A flag simulates a dedicated channel use.
+- **Why it stops** Classical sign settings.
+- **Reopens if** Coherent sign access.
+- **Where** [Proof](../03-research/phase-2051-paid-coherence/LAW.md)
+
+### 2051-2 — Signals
+- **Target** Can signals certify?
+- **Idea** Compare swapped singles. Multiply conditional moments.
+- **Outcome** PROVED. Passive TV below .076.
+- **Why it stops** IR2032B path.
+- **Reopens if** Different inputs.
+- **Where** [Proof](../03-research/phase-2051-paid-coherence/LAW.md)
+
+### 2051-3 — Reuse
+- **Target** Can adaptive reuse save pilots?
+- **Idea** Condition on zero flags. Apply reverse likelihood control.
+- **Outcome** PROVED. Expected pilot inequality PC2051C holds.
+- **Why it stops** Dedicated references.
+- **Reopens if** Simultaneous observations.
+- **Where** [Proof](../03-research/phase-2051-paid-coherence/LAW.md)
+
+### 2051-4 — Cost
+- **Target** How many uses?
+- **Idea** Bisect exact rational powers. Add both signs.
+- **Outcome** NUMERICAL. Over 21274.3 expected clean pilots at one percent.
+- **Why it stops** Specified power.
+- **Reopens if** Other error budget.
+- **Where** [Proof](../03-research/phase-2051-paid-coherence/LAW.md)
+
+### 2051-5 — Risk
+- **Target** Joint risk target?
+- **Idea** Integrate remaining scores. Apply the cosine prior.
+- **Outcome** NO-GO. At 95 percent clean power and one percent false certification, dedicated pilots preclude the .006691 clean risk target for sign-specific drift.
+- **Why it stops** Unconditional risk.
+- **Reopens if** Other resource model.
+- **Where** [Proof](../03-research/phase-2051-paid-coherence/LAW.md)
+
+### 2051-6 — Control
+- **Target** Achievable test cost?
+- **Idea** Inject a balanced electron. Randomize certification.
+- **Outcome** PROVED. Expected lossy cost within 3.1 percent of the pilot lower bound.
+- **Why it stops** Trusted reference.
+- **Reopens if** False dark clicks.
+- **Where** [Proof](../03-research/phase-2051-paid-coherence/LAW.md)
+
+### 2051-7 — Mismatch
+- **Target** Unmatched reference?
+- **Idea** Allow noiseless pilots. Compare only signals.
+- **Outcome** CONDITIONAL. Without coupling constraints pilots may be uninformative.
+- **Why it stops** Independent channels.
+- **Reopens if** Matched coupling.
+- **Where** [Proof](../03-research/phase-2051-paid-coherence/LAW.md)
+
+### 2051-8 — Monitor
+- **Target** Avoid displacement?
+- **Idea** Consider concurrent monitoring. Count extra resources.
+- **Outcome** OPEN. Simultaneous reference frontier unresolved.
+- **Why it stops** No monitor model yet.
+- **Reopens if** Common phase dynamics.
+- **Where** [Proof](../03-research/phase-2051-paid-coherence/LAW.md)
+
+### 2052-1 — Pulse
+- **Target** Does monitoring disturb the signal?
+- **Idea** Factor commuting number pulses. Assume independent losses.
+- **Outcome** CONDITIONAL. The signal marginal is unchanged under the stated product assumptions.
+- **Why it stops** Disjoint modes.
+- **Reopens if** Backaction.
+- **Where** [Proof](../03-research/phase-2052-shared-monitor/LAW.md)
+
+### 2052-2 — Mismatch
+- **Target** Worst gain?
+- **Idea** Compare reflected angles. Prove convexity.
+- **Outcome** PROVED. Mean dark probability on survival is at least F of mean error.
+- **Why it stops** Principal angles.
+- **Reopens if** Phase wrapping.
+- **Where** [Proof](../03-research/phase-2052-shared-monitor/LAW.md)
+
+### 2052-3 — Sampling
+- **Target** Handle arbitrary bursts?
+- **Idea** Sample privately. Sort by loss-conditioned cost.
+- **Outcome** PROVED. The variational upper bound holds pathwise.
+- **Why it stops** Fixed paths.
+- **Reopens if** Reactive errors.
+- **Where** [Proof](../03-research/phase-2052-shared-monitor/LAW.md)
+
+### 2052-4 — Converse
+- **Target** Can adaptive probes improve?
+- **Idea** Randomize phase signs. Give surviving error flags.
+- **Outcome** PROVED. The variational upper bound is exact.
+- **Why it stops** Reference only.
+- **Reopens if** Joint signal access.
+- **Where** [Proof](../03-research/phase-2052-shared-monitor/LAW.md)
+
+### 2052-5 — Threshold
+- **Target** Minimum cap?
+- **Idea** Bracket Chebyshev values. Certify primal and dual costs.
+- **Outcome** NUMERICAL. Concurrent reference-only certification needs exactly 14109 probes per sign at ten percent gain mismatch and .996 survival.
+- **Why it stops** Symmetric caps.
+- **Reopens if** Changed loss.
+- **Where** [Proof](../03-research/phase-2052-shared-monitor/LAW.md)
+
+### 2052-6 — Signal
+- **Target** Keep signal performance?
+- **Idea** Condition on a good trajectory. Factor measurement records.
+- **Outcome** PROVED. The good-path risk guarantee survives acceptance.
+- **Why it stops** Extra resources.
+- **Reopens if** Shared preparation budget.
+- **Where** [Proof](../03-research/phase-2052-shared-monitor/LAW.md)
+
+### 2052-7 — Blindness
+- **Target** No coupling?
+- **Idea** Hide errors from the monitor. Compare clean data.
+- **Outcome** NO-GO. Unlinked reference-only tests cannot certify.
+- **Why it stops** Zero coupling allowed.
+- **Reopens if** Positive coupling floor.
+- **Where** [Proof](../03-research/phase-2052-shared-monitor/LAW.md)
+
+### 2052-8 — Resources
+- **Target** Fair advantage?
+- **Idea** Count probes and modes. Require equal resources.
+- **Outcome** OPEN. Matched-resource comparison remains open.
+- **Why it stops** No shared benchmark yet.
+- **Reopens if** Joint protocol.
+- **Where** [Proof](../03-research/phase-2052-shared-monitor/LAW.md)
+
+### 2053-1 — Resources
+- **Target** Which resources?
+- **Idea** Cap total preparations. Require joint testing.
+- **Outcome** PROVED. Both classes have the same reference budget rules.
+- **Why it stops** Dedicated ports.
+- **Reopens if** Port exchange.
+- **Where** [Proof](../03-research/phase-2053-matched-budget/LAW.md)
+
+### 2053-2 — Fixed
+- **Target** Fixed allocation?
+- **Idea** Sample concurrent slots. Compare finite risks.
+- **Outcome** PROVED. Fixed allocation separates by over .8 percent.
+- **Why it stops** Exogenous paths.
+- **Reopens if** Adaptive drift.
+- **Where** [Proof](../03-research/phase-2053-matched-budget/LAW.md)
+
+### 2053-3 — Stopping
+- **Target** Stopping?
+- **Idea** Pad with null records. Integrate conditional information.
+- **Outcome** PROVED. Expected use cap suffices on the clean path.
+- **Why it stops** Classical feedback.
+- **Reopens if** Coherent queries.
+- **Where** [Proof](../03-research/phase-2053-matched-budget/LAW.md)
+
+### 2053-4 — Estimator
+- **Target** Smaller sample?
+- **Idea** Change shrinkage. Retain ratio clipping.
+- **Outcome** PROVED. Uniform moment caps hold at 71776 signals.
+- **Why it stops** Stationary nuisance.
+- **Reopens if** Other budget.
+- **Where** [Proof](../03-research/phase-2053-matched-budget/LAW.md)
+
+### 2053-5 — Moments
+- **Target** Signed moments?
+- **Idea** Separate pair partitions. Bound collisions.
+- **Outcome** PROVED. Four explicit terms bound ratio moment errors.
+- **Why it stops** Independent pairs.
+- **Reopens if** Temporal dependence.
+- **Where** [Proof](../03-research/phase-2053-matched-budget/LAW.md)
+
+### 2053-6 — Risk
+- **Target** Uniform risk?
+- **Idea** Enclose the polynomial. Bound Bernstein coefficients.
+- **Outcome** NUMERICAL. Stored risk below .0088795.
+- **Why it stops** Fixed estimator.
+- **Reopens if** Improved estimator.
+- **Where** [Proof](../03-research/phase-2053-matched-budget/LAW.md)
+
+### 2053-7 — Direct
+- **Target** Adaptive direct?
+- **Idea** Follow the clean history. Count expected survivors.
+- **Outcome** PROVED. Direct risk above .00880499 for the adaptive joint task.
+- **Why it stops** Independent phase draws allowed.
+- **Reopens if** Signal mixing.
+- **Where** [Proof](../03-research/phase-2053-matched-budget/LAW.md)
+
+### 2053-8 — Adaptive
+- **Target** Adaptive storage?
+- **Idea** Randomize spending. Report every estimate.
+- **Outcome** PROVED. Storage wins the matched 100000-preparation certification task for fixed allocations and for adaptive spending under independent sign noise.
+- **Why it stops** No port exchange.
+- **Reopens if** Redeploy reference ports.
+- **Where** [Proof](../03-research/phase-2053-matched-budget/LAW.md)
+
+### 2054-1 — Support
+- **Target** Can central ports raise support?
+- **Idea** Retain the endpoints. Add two free central clocks.
+- **Outcome** PROVED. The .017 support is unchanged.
+- **Why it stops** Central half.
+- **Reopens if** Other clocks.
+- **Where** [Proof](../03-research/phase-2054-port-extension/LAW.md)
+
+### 2054-2 — Features
+- **Target** Common delay bound?
+- **Idea** Factor majorizers. Use Bessel before integration.
+- **Outcome** PROVED. A common feature norm controls every row.
+- **Why it stops** Linear scores.
+- **Reopens if** Nonlinear objectives.
+- **Where** [Proof](../03-research/phase-2054-port-extension/LAW.md)
+
+### 2054-3 — Residuals
+- **Target** Extend endpoint factors?
+- **Idea** Interpolate the endpoint values. Allocate residual coordinates.
+- **Outcome** PROVED. Two residuals fit within the available slack under E.
+- **Why it stops** Two extra centers.
+- **Reopens if** More centers.
+- **Where** [Proof](../03-research/phase-2054-port-extension/LAW.md)
+
+### 2054-4 — Kernel
+- **Target** Pulse derivative bounds?
+- **Idea** Factor chord errors. Sum factorial tails.
+- **Outcome** NUMERICAL. Shape derivatives below .002.
+- **Why it stops** Cosine gates.
+- **Reopens if** Different kernel.
+- **Where** [Proof](../03-research/phase-2054-port-extension/LAW.md)
+
+### 2054-5 — Slack
+- **Target** Verify strict slack?
+- **Idea** Divide out endpoint zeros. Bisect distance and clock boxes.
+- **Outcome** NUMERICAL. All boxes pass for central centers.
+- **Why it stops** Chosen factor fails near .10.
+- **Reopens if** Modified factor.
+- **Where** [Proof](../03-research/phase-2054-port-extension/LAW.md)
+
+### 2054-6 — Equality
+- **Target** When equality?
+- **Idea** Force endpoint mass. Match the diagonal Gram budget.
+- **Outcome** PROVED. Equal endpoint weights and no intermediate signal are necessary.
+- **Why it stops** One support.
+- **Reopens if** Other directions.
+- **Where** [Proof](../03-research/phase-2054-port-extension/LAW.md)
+
+### 2054-7 — Counts
+- **Target** Does information follow?
+- **Idea** Permute bright labels. Compute conditional score loss.
+- **Outcome** PROVED. Equal linear scores can have unequal Fisher information.
+- **Why it stops** Interior means.
+- **Reopens if** Other records.
+- **Where** [Proof](../03-research/phase-2054-port-extension/LAW.md)
+
+### 2054-8 — Risk
+- **Target** Full risk ordering?
+- **Idea** Identify missing cells. Compare with MB2053.
+- **Outcome** OPEN. Four-bit risk is unresolved.
+- **Why it stops** Off-face designs.
+- **Reopens if** Cell information converse.
+- **Where** [Proof](../03-research/phase-2054-port-extension/LAW.md)
+
+### 2055-1 — Cells
+- **Target** Complete count law?
+- **Idea** Expand principal minors. Invert occupancy moments.
+- **Outcome** PROVED. The law is affine in port excesses.
+- **Why it stops** Rank one.
+- **Reopens if** Higher rank.
+- **Where** [Proof](../03-research/phase-2055-clock-compression/LAW.md)
+
+### 2055-2 — Score
+- **Target** Common clock?
+- **Idea** Rotate the tangent span. Diagonalize the score.
+- **Outcome** PROVED. Two direct ports dominate local Fisher information.
+- **Why it stops** Common waveform.
+- **Reopens if** Independent clocks.
+- **Where** [Proof](../03-research/phase-2055-clock-compression/LAW.md)
+
+### 2055-3 — Groups
+- **Target** Two clocks?
+- **Idea** Concentrate each rank-one group. Simulate labels.
+- **Outcome** PROVED. Total group tangent rank two suffices.
+- **Why it stops** Rank condition.
+- **Reopens if** Rank four.
+- **Where** [Proof](../03-research/phase-2055-clock-compression/LAW.md)
+
+### 2055-4 — Thinning
+- **Target** Asynchronous loss?
+- **Idea** Sample a subset. Fill idle ports.
+- **Outcome** PROVED. Transmission sum at most two permits pair simulation.
+- **Why it stops** Background preserved.
+- **Reopens if** Larger transmission.
+- **Where** [Proof](../03-research/phase-2055-clock-compression/LAW.md)
+
+### 2055-5 — Risk
+- **Target** Risk transfer?
+- **Idea** Use the pointwise envelope. Retain pilot charges.
+- **Outcome** PROVED. Matched risk separation survives arbitrary synchronized direct outputs and asynchronous background-preserving transmissions summing to at most two.
+- **Why it stops** Restricted actions.
+- **Reopens if** Additional clocks.
+- **Where** [Proof](../03-research/phase-2055-clock-compression/LAW.md)
+
+### 2055-6 — Trine
+- **Target** Global simulation?
+- **Idea** Route singleton events. Test a trine witness.
+- **Outcome** NO-GO. At fixed front end two-row simulations fail above √3/2 transmission for a trine.
+- **Why it stops** Fixed front end.
+- **Reopens if** Changing input arms.
+- **Where** [Proof](../03-research/phase-2055-clock-compression/LAW.md)
+
+### 2055-7 — Controls
+- **Target** Check formulas?
+- **Idea** Enumerate cells. Compare analytic bounds.
+- **Outcome** NUMERICAL. All 16 probabilities and derivatives match at half transmission.
+- **Why it stops** One rational control.
+- **Reopens if** Different covariance.
+- **Where** [Proof](../03-research/phase-2055-clock-compression/LAW.md)
+
+### 2055-8 — Frontier
+- **Target** Full comparison?
+- **Idea** Identify the group-rank obstruction. Inspect unsupported policies.
+- **Outcome** OPEN. Unrestricted asynchronous risk remains open.
+- **Why it stops** Clock grouping.
+- **Reopens if** Two-group Fisher converse.
+- **Where** [Proof](../03-research/phase-2055-clock-compression/LAW.md)
+
+### 2056-1 — Axes
+- **Target** Which local bases?
+- **Idea** Parametrize the two axes. Maximize a convex numerator.
+- **Outcome** PROVED. Real rotations suffice.
+- **Why it stops** Two pairs.
+- **Reopens if** More ports.
+- **Where** [Proof](../03-research/phase-2056-local-bases/LAW.md)
+
+### 2056-2 — Averaging
+- **Target** Upper experiment?
+- **Idea** Average local number phases. Solve the score equations.
+- **Outcome** PROVED. LB2056B gives the averaged quantum information.
+- **Why it stops** Unrestricted readout after averaging.
+- **Reopens if** Other symmetry.
+- **Where** [Proof](../03-research/phase-2056-local-bases/LAW.md)
+
+### 2056-3 — Obstruction
+- **Target** Can local counts saturate?
+- **Idea** Test the two-single sector. Bound singular residuals.
+- **Outcome** PROVED. Two nonzero cross tangents force a strict deficit.
+- **Why it stops** Full rank.
+- **Reopens if** Singular states.
+- **Where** [Proof](../03-research/phase-2056-local-bases/LAW.md)
+
+### 2056-4 — Optimum
+- **Target** Symmetric optimum?
+- **Idea** Pair opposite outcomes. Bound the denominators.
+- **Outcome** PROVED. Balanced local axes attain the exact maximum.
+- **Why it stops** Symmetric tangents.
+- **Reopens if** Unequal groups.
+- **Where** [Proof](../03-research/phase-2056-local-bases/LAW.md)
+
+### 2056-5 — Redesign
+- **Target** Physical relevance?
+- **Idea** Split the compact band packet. Compare a synchronized redesign.
+- **Outcome** PROVED. Two local bases lose Fisher information on a symmetric continuum split. A synchronized redesign recovers the coherent value.
+- **Why it stops** Pointwise only.
+- **Reopens if** Fixed unknown axis.
+- **Where** [Proof](../03-research/phase-2056-local-bases/LAW.md)
+
+### 2056-6 — Budget
+- **Target** Matched risk?
+- **Idea** Price each group by a Gram measure. Reveal the mixture label.
+- **Outcome** PROVED. The matched converse extends to group costs summing to at most one.
+- **Why it stops** Separate-bank budget.
+- **Reopens if** Shared arms.
+- **Where** [Proof](../03-research/phase-2056-local-bases/LAW.md)
+
+### 2056-7 — Sharing
+- **Target** Does the budget always hold?
+- **Idea** Test complex quadrature vectors. Match with endpoint atoms.
+- **Outcome** NO-GO. Two shared arms can have group cost sum two.
+- **Why it stops** Obstruction to this method.
+- **Reopens if** Other simulation.
+- **Where** [Proof](../03-research/phase-2056-local-bases/LAW.md)
+
+### 2056-8 — Checks
+- **Target** Arithmetic?
+- **Idea** Enumerate 16 cells. Enclose coefficients.
+- **Outcome** NUMERICAL. Coherent to local ratio lies between 1.346039 and 1.346639.
+- **Why it stops** Fixed split only.
+- **Reopens if** Other packets.
+- **Where** [Proof](../03-research/phase-2056-local-bases/LAW.md)

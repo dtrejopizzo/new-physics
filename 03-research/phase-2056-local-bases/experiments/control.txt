@@ -1,0 +1,6 @@
+scaled Fisher billionths 0 794609 794785
+scaled Fisher billionths 1 802341 802519
+scaled Fisher billionths 2 1069811 1070052
+ratio millionths 1 0 1009508 1009954
+ratio millionths 2 1 1333067 1333661
+ratio millionths 2 0 1346039 1346639

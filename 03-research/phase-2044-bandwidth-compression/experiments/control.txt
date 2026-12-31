@@ -1,0 +1,6 @@
+moments 0..13 exact, degree 14 gap 2700/1979304069743
+4 1/1536 TV below 367469090 / 10^9 shots for TV 1/2 at least 185140
+5 1/30720 TV below 18373455 / 10^9 shots for TV 1/2 at least 74055680
+6 1/737280 TV below 765561 / 10^9 shots for TV 1/2 at least 42656071680
+7 1/20643840 TV below 27342 / 10^9 shots for TV 1/2 at least 33442360197120
+8 1/660602880 TV below 855 / 10^9 shots for TV 1/2 at least 34244976841850880

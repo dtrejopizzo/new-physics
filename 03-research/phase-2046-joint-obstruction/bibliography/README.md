@@ -1,0 +1,2 @@
+# Literature screen
+2026-12-31 GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md. Fisher information and quantum metrology title screen, first four hits on critical metrology, sequential measurements, multiphoton interference and entanglement monotones. No direct method match identified. No TeX used. Convex relaxation literature and independent priority pending. Read before [proof](../LAW.md).
