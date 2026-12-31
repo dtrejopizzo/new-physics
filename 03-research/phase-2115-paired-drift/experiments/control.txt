@@ -1,0 +1,4 @@
+160 axis q 441/4000000000 extra billionths 182 RMS millionths 14408 14410
+count 60888320 dephasing upper per pair 147/4000000000000
+250 axis q 441/6250000000 extra billionths 182 RMS millionths 13637 13640
+count 63631250 dephasing upper per pair 147/4000000000000

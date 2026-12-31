@@ -9919,3 +9919,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | LR2114F | Full gate counts below 58 million preserve the two thresholds under budget. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2114-local-readout/LAW.md) |
 | LR2114G | A sufficient per-primitive allocation is 1e-13 half diamond distance. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2114-local-readout/LAW.md) |
 | LR2114H | Practical local fault tolerance remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2114-local-readout/LAW.md) |
+| PD2115A | Paired reversals cancel static storage offsets and preserve both separations with seven-microradian paired drift and RMS kicks. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2115-paired-drift/LAW.md) |
+| PD2115B | Flip probability per pair is bounded by three quarters delta squared. | PROVED | DERIVED | [Proof](../03-research/phase-2115-paired-drift/LAW.md) |
+| PD2115C | Only the variance perturbation gains a batch divisor. | PROVED | DERIVED | [Proof](../03-research/phase-2115-paired-drift/LAW.md) |
+| PD2115D | RMS ceilings .014408 and .013637 preserve both comparisons. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2115-paired-drift/LAW.md) |
+| PD2115E | Sixty extra operations per slot suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2115-paired-drift/LAW.md) |
+| PD2115F | Static bit offsets can drive the estimate to the boundary. | NO-GO | DERIVED | [Proof](../03-research/phase-2115-paired-drift/LAW.md) |
+| PD2115G | Unrestricted sign-dependent offsets defeat cancellation. | NO-GO | DERIVED | [Proof](../03-research/phase-2115-paired-drift/LAW.md) |
+| PD2115H | Common overrotation remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2115-paired-drift/LAW.md) |

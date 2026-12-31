@@ -62650,3 +62650,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** No channel-specific calculation.
 - **Reopens if** Direct risk bounds.
 - **Where** [Proof](../03-research/phase-2114-local-readout/LAW.md)
+
+### 2115-1 — Storage
+- **Target** Storage channel?
+- **Idea** Condition on drift. Fix exposure windows.
+- **Outcome** CONDITIONAL. Paired reversals cancel static storage offsets and preserve both separations with seven-microradian paired drift and RMS kicks.
+- **Why it stops** Exogenous storage noise.
+- **Reopens if** Control crosstalk.
+- **Where** [Proof](../03-research/phase-2115-paired-drift/LAW.md)
+
+### 2115-2 — Echo
+- **Target** Echo?
+- **Idea** Reverse one interval. Average private signs.
+- **Outcome** PROVED. Flip probability per pair is bounded by three quarters delta squared.
+- **Why it stops** Bit phases.
+- **Reopens if** Noncommuting errors.
+- **Where** [Proof](../03-research/phase-2115-paired-drift/LAW.md)
+
+### 2115-3 — Loss
+- **Target** Batch loss?
+- **Idea** Separate bias and variance. Average conditional moments.
+- **Outcome** PROVED. Only the variance perturbation gains a batch divisor.
+- **Why it stops** Conditional independence.
+- **Reopens if** Memory between batches.
+- **Where** [Proof](../03-research/phase-2115-paired-drift/LAW.md)
+
+### 2115-4 — Thresholds
+- **Target** Thresholds?
+- **Idea** Enclose pilot moments. Charge extra risk.
+- **Outcome** NUMERICAL. RMS ceilings .014408 and .013637 preserve both comparisons.
+- **Why it stops** Declared channel.
+- **Reopens if** Other tolerances.
+- **Where** [Proof](../03-research/phase-2115-paired-drift/LAW.md)
+
+### 2115-5 — Cost
+- **Target** Control cost?
+- **Idea** Count rail exchanges. Bound detuning integrals.
+- **Outcome** PROVED. Sixty extra operations per slot suffice.
+- **Why it stops** Matched windows.
+- **Reopens if** Unequal exposure.
+- **Where** [Proof](../03-research/phase-2115-paired-drift/LAW.md)
+
+### 2115-6 — Unprotected
+- **Target** Unprotected?
+- **Idea** Impose a phase ramp. Test the center.
+- **Outcome** NO-GO. Static bit offsets can drive the estimate to the boundary.
+- **Why it stops** Specified estimator.
+- **Reopens if** Offset estimation.
+- **Where** [Proof](../03-research/phase-2115-paired-drift/LAW.md)
+
+### 2115-7 — Leakage
+- **Target** Leaked signs?
+- **Idea** Track the controls. Restore adverse displacement.
+- **Outcome** NO-GO. Unrestricted sign-dependent offsets defeat cancellation.
+- **Why it stops** Outside contract.
+- **Reopens if** Bounded crosstalk.
+- **Where** [Proof](../03-research/phase-2115-paired-drift/LAW.md)
+
+### 2115-8 — Gates
+- **Target** Gate errors?
+- **Idea** Identify signal dependence. Retain calibration budget.
+- **Outcome** OPEN. Common overrotation remains open.
+- **Why it stops** No response enclosure.
+- **Reopens if** Joint pilot and data bounds.
+- **Where** [Proof](../03-research/phase-2115-paired-drift/LAW.md)

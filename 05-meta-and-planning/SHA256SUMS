@@ -4342,3 +4342,5 @@ aaefd58403fa485f77a112a1eb578eb688d471cbaa9e873c5d6d9394f469b575  03-research/ph
 f5de5cec20d516d24127c217ed66f42394387ccbf7a23dc0795b17f2eaa0cee5  03-research/phase-2113-charge-switch/experiments/control.txt
 7a32008b77c5e275b8545cf450cdeaecab7803679a04acaa251bdca994231690  03-research/phase-2114-local-readout/checks/control.py
 753dd6aff37bb6b8abca7adf2a5e0ff7db6a35d7cec7ec1c81a6863a454f5948  03-research/phase-2114-local-readout/experiments/control.txt
+4ebd9af8c61b9a0f9977a627e20b5eaab114710f1ea14e2df8e6beb315278628  03-research/phase-2115-paired-drift/checks/control.py
+69f46cf12902fa1a5fc99dd55b6face5609bfe42b17a6a6d4491d2b23a3b0a06  03-research/phase-2115-paired-drift/experiments/control.txt
