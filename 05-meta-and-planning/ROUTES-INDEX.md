@@ -66554,3 +66554,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Bounds overlap.
 - **Reopens if** Joint estimation.
 - **Where** [Proof](../03-research/phase-2176-polar-contrast/LAW.md)
+
+### 2177-1 — Scope
+- **Target** Scope?
+- **Idea** Fix the menu. Match losses.
+- **Outcome** CONDITIONAL. Whole-ball experiment.
+- **Why it stops** Trusted loading.
+- **Reopens if** Different menu.
+- **Where** [Proof](../03-research/phase-2177-loss-converse/LAW.md)
+
+### 2177-2 — Prefixes
+- **Target** Prefixes?
+- **Idea** Center product vectors. Polarize along the top axis.
+- **Outcome** PROVED. Stronger ordered floors.
+- **Why it stops** Fixed tensor.
+- **Reopens if** Variable tensor.
+- **Where** [Proof](../03-research/phase-2177-loss-converse/LAW.md)
+
+### 2177-3 — Loss
+- **Target** Loss?
+- **Idea** Condition on clicks. Average rotations.
+- **Outcome** PROVED. Four score rows.
+- **Why it stops** Known lower submodel.
+- **Reopens if** Other submodel.
+- **Where** [Proof](../03-research/phase-2177-loss-converse/LAW.md)
+
+### 2177-4 — Optimization
+- **Target** Optimization?
+- **Idea** Minimize over linear representations. Separate the upward hull.
+- **Outcome** PROVED. Permutation reduction.
+- **Why it stops** Relaxed lists.
+- **Reopens if** Coupled lists.
+- **Where** [Proof](../03-research/phase-2177-loss-converse/LAW.md)
+
+### 2177-5 — Calibration
+- **Target** Calibration?
+- **Idea** Swap halves. Price the half angle.
+- **Outcome** PROVED. Fitted radial gain.
+- **Why it stops** Stable tensor.
+- **Reopens if** Drifting source.
+- **Where** [Proof](../03-research/phase-2177-loss-converse/LAW.md)
+
+### 2177-6 — Variance
+- **Target** Variance?
+- **Idea** Keep singlet covariance. Center products.
+- **Outcome** PROVED. Finite variance envelope.
+- **Why it stops** Independent pairs.
+- **Reopens if** Correlated loading.
+- **Where** [Proof](../03-research/phase-2177-loss-converse/LAW.md)
+
+### 2177-7 — Gap
+- **Target** Gap?
+- **Idea** Round information up. Enclose the bias.
+- **Outcome** NUMERICAL. Over one percent certified separation.
+- **Why it stops** Fixed axes.
+- **Reopens if** Other axes.
+- **Where** [Proof](../03-research/phase-2177-loss-converse/LAW.md)
+
+### 2177-8 — Adaptation
+- **Target** Adaptation?
+- **Idea** Rotate the cube. Track conditional information.
+- **Outcome** OPEN. Adaptive basis comparison unresolved.
+- **Why it stops** Axes fixed here.
+- **Reopens if** Allow controls.
+- **Where** [Proof](../03-research/phase-2177-loss-converse/LAW.md)

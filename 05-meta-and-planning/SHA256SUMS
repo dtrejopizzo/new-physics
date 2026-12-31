@@ -4466,3 +4466,5 @@ e842b24ba47da7fe9cd5c082314c2f84d07433993bbf619a3146c4c85eb507db  03-research/ph
 1aac484b9737117628cb3ab0ffdcb648801301196b0f5b7d4439edad971e38c8  03-research/phase-2175-phase-cost/experiments/control.txt
 61d9c43a9130c76577f61021315adf3b9a6a3a150a5316e9efb2166dd416f67c  03-research/phase-2176-polar-contrast/checks/control.py
 cd8c05f0f5681dc50f8aa332822776945bdaff94e7675dee084e9c73d2f630b0  03-research/phase-2176-polar-contrast/experiments/control.txt
+175c13fae76d9b17bfd7c09c30896faeafca7d82a02c7546e7e3b350a148d58e  03-research/phase-2177-loss-converse/checks/control.py
+8a59c1bc5b705c93741fffce36704de63ce15cfbc64cb42f1cd28724727fdd71  03-research/phase-2177-loss-converse/experiments/control.txt

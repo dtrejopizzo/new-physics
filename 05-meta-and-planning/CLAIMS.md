@@ -10407,3 +10407,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | PA2176F | Gap above .72 percent for both efficiencies at least .98. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2176-polar-contrast/LAW.md) |
 | PA2176G | Fixed radial divisor has unavoidable error. | PROVED | DERIVED | [Proof](../03-research/phase-2176-polar-contrast/LAW.md) |
 | PA2176H | Full .95 interval gap open. | OPEN | DERIVED | [Proof](../03-research/phase-2176-polar-contrast/LAW.md) |
+| LC2177A | Whole-ball experiment. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2177-loss-converse/LAW.md) |
+| LC2177B | Stronger ordered floors. | PROVED | DERIVED | [Proof](../03-research/phase-2177-loss-converse/LAW.md) |
+| LC2177C | Four score rows. | PROVED | DERIVED | [Proof](../03-research/phase-2177-loss-converse/LAW.md) |
+| LC2177D | Permutation reduction. | PROVED | DERIVED | [Proof](../03-research/phase-2177-loss-converse/LAW.md) |
+| LC2177E | Fitted radial gain. | PROVED | DERIVED | [Proof](../03-research/phase-2177-loss-converse/LAW.md) |
+| LC2177F | Finite variance envelope. | PROVED | DERIVED | [Proof](../03-research/phase-2177-loss-converse/LAW.md) |
+| LC2177G | Over one percent certified separation. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2177-loss-converse/LAW.md) |
+| LC2177H | Adaptive basis comparison unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2177-loss-converse/LAW.md) |

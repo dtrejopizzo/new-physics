@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2177-loss-converse/checks/control.py": ("175c13fae76d9b17bfd7c09c30896faeafca7d82a02c7546e7e3b350a148d58e", "03-research/phase-2177-loss-converse/experiments/control.txt"),
     "03-research/phase-2176-polar-contrast/checks/control.py": ("61d9c43a9130c76577f61021315adf3b9a6a3a150a5316e9efb2166dd416f67c", "03-research/phase-2176-polar-contrast/experiments/control.txt"),
     "03-research/phase-2175-phase-cost/checks/control.py": ("12744160a1089f62f3fcdf93171983f8a2d13775695f192d558a1388f9526ccb", "03-research/phase-2175-phase-cost/experiments/control.txt"),
     "03-research/phase-2174-coincidence-inverse/checks/control.py": ("eb2fd9161c2089aa0fd5b0954b438f9783e24bd548cc77cb406b9301f73f158b", "03-research/phase-2174-coincidence-inverse/experiments/control.txt"),
