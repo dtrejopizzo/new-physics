@@ -304,3 +304,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2158](../03-research/phase-2158-positive-loops/LAW.md) Positive loops tolerate independent command gains up to half a percent with over ten percent savings under specified storage noise. Priority open.
 
 [2159](../03-research/phase-2159-paid-gain/LAW.md) Charging 768 pilots against 40000 uses retains over seven percent savings under two-bank drift and bounded command mismatch. Priority open.
+
+[2160](../03-research/phase-2160-direct-banks/LAW.md) Direct multi-length calibration resolves the earlier alias and retains over two percent savings under stronger storage assumptions. Priority open.

@@ -10271,3 +10271,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | PG2159F | 79232 electrons suffice in the model. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2159-paid-gain/LAW.md) |
 | PG2159G | At least 7.7917 percent at ten ppm. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2159-paid-gain/LAW.md) |
 | PG2159H | One pilot length aliases baselines separated by 1/24. | NO-GO | DERIVED | [Proof](../03-research/phase-2159-paid-gain/LAW.md) |
+| DB2160A | Four stable banks suffice in this model. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2160-direct-banks/LAW.md) |
+| DB2160B | Successful intervals distinguish opposite 1/48 gains. | PROVED | DERIVED | [Proof](../03-research/phase-2160-direct-banks/LAW.md) |
+| DB2160C | Adaptive bound across 36 stages. | PROVED | DERIVED | [Proof](../03-research/phase-2160-direct-banks/LAW.md) |
+| DB2160D | Mean length 37/12 and maximum five. | PROVED | DERIVED | [Proof](../03-research/phase-2160-direct-banks/LAW.md) |
+| DB2160E | Unconditional paid certificate. | PROVED | DERIVED | [Proof](../03-research/phase-2160-direct-banks/LAW.md) |
+| DB2160F | 270 unitary slots per pair suffice conditionally. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2160-direct-banks/LAW.md) |
+| DB2160G | At least 2.8386 percent at 20 mrad. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2160-direct-banks/LAW.md) |
+| DB2160H | Data-time stability open. | OPEN | DERIVED | [Proof](../03-research/phase-2160-direct-banks/LAW.md) |

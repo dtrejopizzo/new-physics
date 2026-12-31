@@ -65466,3 +65466,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Fixed repetition.
 - **Reopens if** Multiple lengths.
 - **Where** [Proof](../03-research/phase-2159-paid-gain/LAW.md)
+
+### 2160-1 — Alphabet
+- **Target** Alphabet?
+- **Idea** Choose two quarter turns. Separate registers.
+- **Outcome** CONDITIONAL. Four stable banks suffice in this model.
+- **Why it stops** Stable epoch.
+- **Reopens if** Time drift.
+- **Where** [Proof](../03-research/phase-2160-direct-banks/LAW.md)
+
+### 2160-2 — Alias
+- **Target** Alias?
+- **Idea** Change repetition count. Contract intervals.
+- **Outcome** PROVED. Successful intervals distinguish opposite 1/48 gains.
+- **Why it stops** Finite range.
+- **Reopens if** Wider baselines.
+- **Where** [Proof](../03-research/phase-2160-direct-banks/LAW.md)
+
+### 2160-3 — Failure
+- **Target** Failure?
+- **Idea** Tilt bounded readings. Sum first failures.
+- **Outcome** PROVED. Adaptive bound across 36 stages.
+- **Why it stops** Conditional independence.
+- **Reopens if** Correlated pilots.
+- **Where** [Proof](../03-research/phase-2160-direct-banks/LAW.md)
+
+### 2160-4 — Compile
+- **Target** Compile?
+- **Idea** Enumerate cube. Average length.
+- **Outcome** PROVED. Mean length 37/12 and maximum five.
+- **Why it stops** Uniform frames.
+- **Reopens if** Different gates.
+- **Where** [Proof](../03-research/phase-2160-direct-banks/LAW.md)
+
+### 2160-5 — Price
+- **Target** Price?
+- **Idea** Charge all pilots. Bound projection loss.
+- **Outcome** PROVED. Unconditional paid certificate.
+- **Why it stops** Known contrast floor.
+- **Reopens if** Contrast uncertainty.
+- **Where** [Proof](../03-research/phase-2160-direct-banks/LAW.md)
+
+### 2160-6 — Timing
+- **Target** Timing?
+- **Idea** Count pulses. Bound exposure.
+- **Outcome** CONDITIONAL. 270 unitary slots per pair suffice conditionally.
+- **Why it stops** Faster coherence required.
+- **Reopens if** Hardware evidence.
+- **Where** [Proof](../03-research/phase-2160-direct-banks/LAW.md)
+
+### 2160-7 — Margin
+- **Target** Margin?
+- **Idea** Compute exact bounds. Floor savings.
+- **Outcome** NUMERICAL. At least 2.8386 percent at 20 mrad.
+- **Why it stops** Specified model.
+- **Reopens if** Other shot schedules.
+- **Where** [Proof](../03-research/phase-2160-direct-banks/LAW.md)
+
+### 2160-8 — Exposure
+- **Target** Exposure?
+- **Idea** Shift only after pilots. Compare pilot laws.
+- **Outcome** OPEN. Data-time stability open.
+- **Why it stops** Fixed pilot schedule.
+- **Reopens if** Interleaved controls.
+- **Where** [Proof](../03-research/phase-2160-direct-banks/LAW.md)
