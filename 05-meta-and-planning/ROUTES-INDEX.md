@@ -62970,3 +62970,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** No biased converse.
 - **Reopens if** Multi-state test.
 - **Where** [Proof](../03-research/phase-2119-blind-tangent/LAW.md)
+
+### 2120-1 — Advantage
+- **Target** Pilot-free advantage?
+- **Idea** Combine longitudinal and transverse records. Compare one-copy minimax risk.
+- **Outcome** CONDITIONAL. Nonlinear collective fusion strictly improves shrinking-ball asymptotic squared risk without known pilots, including zero polarization.
+- **Why it stops** Ideal collective model.
+- **Reopens if** Finite budgets.
+- **Where** [Proof](../03-research/phase-2120-blind-fusion/LAW.md)
+
+### 2120-2 — Products
+- **Target** Transverse products?
+- **Idea** Select disjoint sector edges. Normalize by central occupation.
+- **Outcome** PROVED. Two real streams recover separate bath-scaled signals.
+- **Why it stops** Alternate filter.
+- **Reopens if** Complex bath.
+- **Where** [Proof](../03-research/phase-2120-blind-fusion/LAW.md)
+
+### 2120-3 — Normalization
+- **Target** Normalization?
+- **Idea** Balance unknown inputs. Estimate only the product.
+- **Outcome** PROVED. Sublinear training suffices on shrinking balls.
+- **Why it stops** Stationary bath.
+- **Reopens if** Fixed radii.
+- **Where** [Proof](../03-research/phase-2120-blind-fusion/LAW.md)
+
+### 2120-4 — Singularity
+- **Target** Singularity?
+- **Idea** Clip a geometric mean by a cone. Bound the median.
+- **Outcome** PROVED. The inverse has global squared Lipschitz constant at most 5/8.
+- **Why it stops** Factor ratio in a compact interval.
+- **Reopens if** Other ratios.
+- **Where** [Proof](../03-research/phase-2120-blind-fusion/LAW.md)
+
+### 2120-5 — Limit
+- **Target** Joint limit?
+- **Idea** Factor Fourier maps. Control angle errors and moments.
+- **Outcome** PROVED. The longitudinal Gaussian noise is independent of the transverse pair.
+- **Why it stops** Real central blocks.
+- **Reopens if** Nonzero mean commutators.
+- **Where** [Proof](../03-research/phase-2120-blind-fusion/LAW.md)
+
+### 2120-6 — Fusion
+- **Target** Uniform gain?
+- **Idea** Extract Lipschitz limits. Cancel the cross risk.
+- **Outcome** PROVED. Fusion achieves upper constant AC/(A+C).
+- **Why it stops** No finite rate.
+- **Reopens if** Quantitative convergence.
+- **Where** [Proof](../03-research/phase-2120-blind-fusion/LAW.md)
+
+### 2120-7 — Constants
+- **Target** Constants?
+- **Idea** Compute sector weights. Round outward.
+- **Outcome** NUMERICAL. Squared-risk reductions exceed 3.75 percent at all three settings.
+- **Why it stops** Asymptotic only.
+- **Reopens if** Other filters.
+- **Where** [Proof](../03-research/phase-2120-blind-fusion/LAW.md)
+
+### 2120-8 — Finite
+- **Target** Finite verdict?
+- **Idea** Track pointer disturbance. Price finite training.
+- **Outcome** OPEN. Finite pilot-free advantage remains open.
+- **Why it stops** No finite cross bound.
+- **Reopens if** Moment estimates.
+- **Where** [Proof](../03-research/phase-2120-blind-fusion/LAW.md)

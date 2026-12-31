@@ -4352,3 +4352,5 @@ f14af768a8297b99fe1d06f58f2e15af78d2a293531dda68fe96cb8f5d35e731  03-research/ph
 1e7f849eb983f3036defed98cf251eb8af493ce41237a8f41baa6d2f1a20cd5b  03-research/phase-2118-charge-harmonic/experiments/control.txt
 fa43049c30507e13e8f5951f106f5039de78744f16efe162c8938f3124cb67a0  03-research/phase-2119-blind-tangent/checks/control.py
 184bee95c8fd8184bd17afb8559f038ea4765da9f775132718b58e922d2b173a  03-research/phase-2119-blind-tangent/experiments/control.txt
+3ac7373ac10a2980149251d5cdef679fbb1ec10cf84f399ef601d187176c2a4e  03-research/phase-2120-blind-fusion/checks/control.py
+03fefb5880415abeba0d1428da19ee7f14f1e183237c61fc6c694135635f8d12  03-research/phase-2120-blind-fusion/experiments/control.txt

@@ -1,0 +1,3 @@
+2/5 I K 12292 4353 single lower 68328990 collective upper 65760625 relative decrease ppm 37588
+9/10 I K 34921 28067 single lower 26663195 collective upper 24831600 relative decrease ppm 68693
+1 I K 40498 36999 single lower 23391216 collective upper 21650449 relative decrease ppm 74419

@@ -9959,3 +9959,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | BT2119F | A pilot-free finite risk guarantee survives unknown bath coherence. | PROVED | DERIVED | [Proof](../03-research/phase-2119-blind-tangent/LAW.md) |
 | BT2119G | Biased RMS ceilings .015682 and .014759 hold at .9 and 1. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2119-blind-tangent/LAW.md) |
 | BT2119H | Unrestricted pilot-free advantage remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2119-blind-tangent/LAW.md) |
+| BF2120A | Nonlinear collective fusion strictly improves shrinking-ball asymptotic squared risk without known pilots, including zero polarization. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2120-blind-fusion/LAW.md) |
+| BF2120B | Two real streams recover separate bath-scaled signals. | PROVED | DERIVED | [Proof](../03-research/phase-2120-blind-fusion/LAW.md) |
+| BF2120C | Sublinear training suffices on shrinking balls. | PROVED | DERIVED | [Proof](../03-research/phase-2120-blind-fusion/LAW.md) |
+| BF2120D | The inverse has global squared Lipschitz constant at most 5/8. | PROVED | DERIVED | [Proof](../03-research/phase-2120-blind-fusion/LAW.md) |
+| BF2120E | The longitudinal Gaussian noise is independent of the transverse pair. | PROVED | DERIVED | [Proof](../03-research/phase-2120-blind-fusion/LAW.md) |
+| BF2120F | Fusion achieves upper constant AC/(A+C). | PROVED | DERIVED | [Proof](../03-research/phase-2120-blind-fusion/LAW.md) |
+| BF2120G | Squared-risk reductions exceed 3.75 percent at all three settings. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2120-blind-fusion/LAW.md) |
+| BF2120H | Finite pilot-free advantage remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2120-blind-fusion/LAW.md) |
