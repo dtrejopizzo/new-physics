@@ -10247,3 +10247,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | RS2156F | Two pulse errors sum in norm. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2156-rotation-shield/LAW.md) |
 | RS2156G | Over eleven percent at thirty milliradians and .01 exposure. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2156-rotation-shield/LAW.md) |
 | RS2156H | Frame-aware coherent errors can give linear bias. | PROVED | DERIVED | [Proof](../03-research/phase-2156-rotation-shield/LAW.md) |
+| CT2157A | Command-specific gain model. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2157-complementary-turns/LAW.md) |
+| CT2157B | Quadratic error for matched gains only within this comparison. | PROVED | DERIVED | [Proof](../03-research/phase-2157-complementary-turns/LAW.md) |
+| CT2157C | Variation at most ten times radius times squared gain bound. | PROVED | DERIVED | [Proof](../03-research/phase-2157-complementary-turns/LAW.md) |
+| CT2157D | First-copy loss costs at most 4rw/9 in slope. | PROVED | DERIVED | [Proof](../03-research/phase-2157-complementary-turns/LAW.md) |
+| CT2157E | Finite certificate under joint faults. | PROVED | DERIVED | [Proof](../03-research/phase-2157-complementary-turns/LAW.md) |
+| CT2157F | One ns frame slots with headroom. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2157-complementary-turns/LAW.md) |
+| CT2157G | At least 11.6266 percent under stated envelopes. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2157-complementary-turns/LAW.md) |
+| CT2157H | Sign-specific calibration open. | OPEN | DERIVED | [Proof](../03-research/phase-2157-complementary-turns/LAW.md) |

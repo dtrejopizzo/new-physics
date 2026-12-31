@@ -4426,3 +4426,5 @@ e13745e61e6e98b725d67899f0917ab543861ea4298ff4d982aa24a52b2e779a  03-research/ph
 77c15758e10c766b8e61fd487d4beb40cddca7dd7a7d75ed3852e9f44ac604b2  03-research/phase-2155-terminal-tetrahedron/experiments/control.txt
 71e9addeb7b59be55ca1f887d434b9b83e37802a90943348d62e3523246e4b27  03-research/phase-2156-rotation-shield/checks/control.py
 4656c4e2c3ca48c4a8a51f34aaa530e30f06cd094b244432dab0fc2550927a7c  03-research/phase-2156-rotation-shield/experiments/control.txt
+c2baffbafe8fb73632ab652991819681965985cca8b6d272637f0399c6115dae  03-research/phase-2157-complementary-turns/checks/control.py
+0a9a02669d6c6fb0a83bc5dfb744a641252730f784eeedf402c7f949b8d63a02  03-research/phase-2157-complementary-turns/experiments/control.txt

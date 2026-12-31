@@ -65274,3 +65274,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Unrestricted frame dependence.
 - **Reopens if** Constrained controls.
 - **Where** [Proof](../03-research/phase-2156-rotation-shield/LAW.md)
+
+### 2157-1 — Control
+- **Target** Control?
+- **Idea** Allow frame dependence. Match equivalent branches.
+- **Outcome** CONDITIONAL. Command-specific gain model.
+- **Why it stops** Sign matching.
+- **Reopens if** Asymmetric gain.
+- **Where** [Proof](../03-research/phase-2157-complementary-turns/LAW.md)
+
+### 2157-2 — Cancellation
+- **Target** Cancellation?
+- **Idea** Randomize winding. Bound the remainder.
+- **Outcome** PROVED. Quadratic error for matched gains only within this comparison.
+- **Why it stops** Sign dependence can fail.
+- **Reopens if** Different pulse family.
+- **Where** [Proof](../03-research/phase-2157-complementary-turns/LAW.md)
+
+### 2157-3 — Variation
+- **Target** Variation?
+- **Idea** Condition on flags. Telescope rotations.
+- **Outcome** PROVED. Variation at most ten times radius times squared gain bound.
+- **Why it stops** Unital stages.
+- **Reopens if** Relaxation.
+- **Where** [Proof](../03-research/phase-2157-complementary-turns/LAW.md)
+
+### 2157-4 — Storage
+- **Target** Unequal storage?
+- **Idea** Split response. Bound individual traces.
+- **Outcome** PROVED. First-copy loss costs at most 4rw/9 in slope.
+- **Why it stops** Axial dephasing.
+- **Reopens if** Tilted noise.
+- **Where** [Proof](../03-research/phase-2157-complementary-turns/LAW.md)
+
+### 2157-5 — Risk
+- **Target** Risk?
+- **Idea** Center gain. Price variation.
+- **Outcome** PROVED. Finite certificate under joint faults.
+- **Why it stops** Independent pairs.
+- **Reopens if** Drift.
+- **Where** [Proof](../03-research/phase-2157-complementary-turns/LAW.md)
+
+### 2157-6 — Duration
+- **Target** Duration?
+- **Idea** Use signed generators. Price waiting.
+- **Outcome** CONDITIONAL. One ns frame slots with headroom.
+- **Why it stops** No laboratory data.
+- **Reopens if** Measured slew.
+- **Where** [Proof](../03-research/phase-2157-complementary-turns/LAW.md)
+
+### 2157-7 — Margin
+- **Target** Margin?
+- **Idea** Compare bounds. Floor savings.
+- **Outcome** NUMERICAL. At least 11.6266 percent under stated envelopes.
+- **Why it stops** Specified comparator.
+- **Reopens if** Changed hardware.
+- **Where** [Proof](../03-research/phase-2157-complementary-turns/LAW.md)
+
+### 2157-8 — Mismatch
+- **Target** Mismatch?
+- **Idea** Test asymmetric response. Seek control correction.
+- **Outcome** OPEN. Sign-specific calibration open.
+- **Why it stops** Unknown transfer.
+- **Reopens if** Asymmetric model.
+- **Where** [Proof](../03-research/phase-2157-complementary-turns/LAW.md)

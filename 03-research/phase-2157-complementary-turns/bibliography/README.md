@@ -1,0 +1,2 @@
+# Title screen before analysis
+2026-12-31 GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md. Over-rotation, randomized compiling, pulse length error and randomized synthesis title search found “Implementation and verification of coherent error suppression using randomized compiling for Grover's algorithm on a trapped-ion device”. No theorem imported. Other years, equivalent stochastic pulse synthesis, full texts and priority remain open.
