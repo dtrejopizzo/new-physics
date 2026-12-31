@@ -10101,3 +10101,10 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | RC2137D | Uniform absolute floor holds. | PROVED | DERIVED | [Proof](../03-research/phase-2137-responsive-curvature/LAW.md) |
 | RC2137E | Transverse coefficients at least .007674 and .009636. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2137-responsive-curvature/LAW.md) |
 | RC2137F | Upper construction open. | OPEN | DERIVED | [Proof](../03-research/phase-2137-responsive-curvature/LAW.md) |
+| OR2138A | Known bath with unknown input. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2138-orbit-readout/LAW.md) |
+| OR2138B | The orbit has a uniform small chart. | PROVED | DERIVED | [Proof](../03-research/phase-2138-orbit-readout/LAW.md) |
+| OR2138C | A single sum avoids measuring the controls. | PROVED | DERIVED | [Proof](../03-research/phase-2138-orbit-readout/LAW.md) |
+| OR2138D | Squared error is O(1+n t²). | PROVED | DERIVED | [Proof](../03-research/phase-2138-orbit-readout/LAW.md) |
+| OR2138E | Transverse order is sharp including the center. | PROVED | DERIVED | [Proof](../03-research/phase-2138-orbit-readout/LAW.md) |
+| OR2138F | Both local commutator means exceed .010 in magnitude. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2138-orbit-readout/LAW.md) |
+| OR2138G | Joint triple open. | OPEN | DERIVED | [Proof](../03-research/phase-2138-orbit-readout/LAW.md) |

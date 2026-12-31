@@ -260,3 +260,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2136](../03-research/phase-2136-shared-saturation/LAW.md) Balanced mean commutators vanish but a shared classical record loses information in every independent pair. Central hierarchy equality permits at most rank one. Priority open.
 
 [2137](../03-research/phase-2137-responsive-curvature/LAW.md) Fixed nonzero displacement forces extensive transverse Fisher loss. Every pair retains an absolute obstruction throughout the local ball. Priority open.
+
+[2138](../03-research/phase-2138-orbit-readout/LAW.md) A signal-independent joint readout matches the transverse Fisher deficit order 1+n t² and keeps central pair loss bounded. Priority open.

@@ -1,0 +1,2 @@
+# Screen
+2026-12-31, GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md titles for joint measurement, collective measurement and quantum local asymptotic. Leads include Symmetric quantum joint measurements on multiple qubits and Experimental demonstration of a multi-particle collective measurement for optimal quantum state estimation. No imported claims. Full priority including local asymptotic normality remains open.

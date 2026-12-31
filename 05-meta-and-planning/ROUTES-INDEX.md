@@ -64106,3 +64106,59 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Lower bounds only.
 - **Reopens if** Collective construction.
 - **Where** [Proof](../03-research/phase-2137-responsive-curvature/LAW.md)
+
+### 2138-1 — Model
+- **Target** Which model?
+- **Idea** Fix two directions. Preserve balanced cycles.
+- **Outcome** CONDITIONAL. Known bath with unknown input.
+- **Why it stops** Two scores.
+- **Reopens if** Third direction.
+- **Where** [Proof](../03-research/phase-2138-orbit-readout/LAW.md)
+
+### 2138-2 — Chart
+- **Target** Is back action identifiable?
+- **Idea** Average four coordinates. Bound the inverse.
+- **Outcome** PROVED. The orbit has a uniform small chart.
+- **Why it stops** Local.
+- **Reopens if** Wider radius.
+- **Where** [Proof](../03-research/phase-2138-orbit-readout/LAW.md)
+
+### 2138-3 — Control
+- **Target** Compatible control?
+- **Idea** Split cycles. Use opposite spectral controls.
+- **Outcome** PROVED. A single sum avoids measuring the controls.
+- **Why it stops** Coherent access.
+- **Reopens if** Physical constraints.
+- **Where** [Proof](../03-research/phase-2138-orbit-readout/LAW.md)
+
+### 2138-4 — Error
+- **Target** Residual?
+- **Idea** Condition one term at a time. Bound moments.
+- **Outcome** PROVED. Squared error is O(1+n t²).
+- **Why it stops** Large constants.
+- **Reopens if** Sharper certificate.
+- **Where** [Proof](../03-research/phase-2138-orbit-readout/LAW.md)
+
+### 2138-5 — Scaling
+- **Target** Fisher crossover?
+- **Idea** Couple a compact pointer. Project true scores.
+- **Outcome** PROVED. Transverse order is sharp including the center.
+- **Why it stops** Pair only.
+- **Reopens if** Leading coefficient.
+- **Where** [Proof](../03-research/phase-2138-orbit-readout/LAW.md)
+
+### 2138-6 — Numbers
+- **Target** Nonstationary?
+- **Idea** Solve central equations. Bound derivative errors.
+- **Outcome** NUMERICAL. Both local commutator means exceed .010 in magnitude.
+- **Why it stops** Fixed bath.
+- **Reopens if** Bath changes.
+- **Where** [Proof](../03-research/phase-2138-orbit-readout/LAW.md)
+
+### 2138-7 — Triple
+- **Target** Three scores?
+- **Idea** Add another rotation. Test the third mean.
+- **Outcome** OPEN. Joint triple open.
+- **Why it stops** Noncommuting rotations.
+- **Reopens if** Second control law.
+- **Where** [Proof](../03-research/phase-2138-orbit-readout/LAW.md)

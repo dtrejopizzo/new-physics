@@ -1,0 +1,3 @@
+9/10 central mean xy in millionths 10503
+1 central mean xy in millionths 10863
+coordinate radius 1/10000 inverse Lipschitz cap 300
