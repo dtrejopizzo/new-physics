@@ -4478,3 +4478,5 @@ a692f9c35230b0d1ba46cf99af907053327daa0164b7b7ba848ae1bb608207d0  03-research/ph
 4e0050f8f56cd43dbc4107154ac4d901177dcfa4ab9cbc4d6e5b90ae706ef710  03-research/phase-2181-lossy-audit/experiments/control.txt
 055c35adb49639080b6a7054fc931e35323c768dde516711c4f4555e47b5f49f  03-research/phase-2182-joint-audit/checks/control.py
 7b3309f4970bb960eb20c859565b9ccf0c926e3ace6d74631fff4e46575de5e2  03-research/phase-2182-joint-audit/experiments/control.txt
+166c2e5059d4e50d7a2a126e69e6cc865b7bbf243bf608e7e9b12afca4e64ce2  03-research/phase-2183-click-extrapolation/checks/control.py
+6a3f382092edc0619bfeaa1cced6efcef3238b6c7eb27082f1a7fe525d1344ed  03-research/phase-2183-click-extrapolation/experiments/control.txt

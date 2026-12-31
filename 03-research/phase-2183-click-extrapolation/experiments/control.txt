@@ -1,0 +1,10 @@
+scaled floor millionths 3326019
+686 3222339 75 0
+700 3102495 75 0
+side gap millionths 8127
+variance ceilings trillionths 45869679 44768812
+curvature ceilings trillionths 84266091 87020618
+size ceiling, count failure ceiling, power floor in billionths 49992640 338821 950678273
+conditional risk ceiling millionths 3263455
+restricted size ten-thousandths / power ceiling billionths 500 947072145
+restricted size ten-thousandths / power ceiling billionths 515 948618329

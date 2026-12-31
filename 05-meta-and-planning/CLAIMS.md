@@ -10455,3 +10455,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | JA2182F | Size .05 and power at least .950629. | PROVED | DERIVED | [Proof](../03-research/phase-2182-joint-audit/LAW.md) |
 | JA2182G | Selected endpoint ceiling 3.264115 and at least 89001 pairs for a double-click audit. | PROVED | DERIVED | [Proof](../03-research/phase-2182-joint-audit/LAW.md) |
 | JA2182H | Exact joint budget open between 25860 and 94500 pairs. | OPEN | DERIVED | [Proof](../03-research/phase-2182-joint-audit/LAW.md) |
+| CE2183A | Shared 88000-pair experiment. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2183-click-extrapolation/LAW.md) |
+| CE2183B | Exact singlet extrapolation identity. | PROVED | DERIVED | [Proof](../03-research/phase-2183-click-extrapolation/LAW.md) |
+| CE2183C | Uniform auxiliary gap at least .008127. | PROVED | DERIVED | [Proof](../03-research/phase-2183-click-extrapolation/LAW.md) |
+| CE2183D | Separate side variance ceilings. | PROVED | DERIVED | [Proof](../03-research/phase-2183-click-extrapolation/LAW.md) |
+| CE2183E | Finite binomial curvature envelope. | PROVED | DERIVED | [Proof](../03-research/phase-2183-click-extrapolation/LAW.md) |
+| CE2183F | Power above .950678 at size .05. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2183-click-extrapolation/LAW.md) |
+| CE2183G | No randomized double-click simulation within .0015 total variation. | PROVED | DERIVED | [Proof](../03-research/phase-2183-click-extrapolation/LAW.md) |
+| CE2183H | Joint ceiling 3.222339 against floor 3.326019 at 88000 pairs. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2183-click-extrapolation/LAW.md) |

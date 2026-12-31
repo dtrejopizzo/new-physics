@@ -66938,3 +66938,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Different experiments.
 - **Reopens if** Joint full-record test.
 - **Where** [Proof](../03-research/phase-2182-joint-audit/LAW.md)
+
+### 2183-1 — Scope
+- **Target** Scope?
+- **Idea** Keep the earlier acquisition. Reduce the budget.
+- **Outcome** CONDITIONAL. Shared 88000-pair experiment.
+- **Why it stops** Trusted controls.
+- **Reopens if** New controls.
+- **Where** [Proof](../03-research/phase-2183-click-extrapolation/LAW.md)
+
+### 2183-2 — Phase
+- **Target** Relative phase?
+- **Idea** Combine silent-site multipliers. Keep the imaginary product.
+- **Outcome** PROVED. Exact singlet extrapolation identity.
+- **Why it stops** Independent occupations.
+- **Reopens if** Correlated sites.
+- **Where** [Proof](../03-research/phase-2183-click-extrapolation/LAW.md)
+
+### 2183-3 — Mean
+- **Target** Mean gap?
+- **Idea** Fix the boundary correction. Use disjoint cells.
+- **Outcome** PROVED. Uniform auxiliary gap at least .008127.
+- **Why it stops** Endpoint alternative.
+- **Reopens if** Other alternatives.
+- **Where** [Proof](../03-research/phase-2183-click-extrapolation/LAW.md)
+
+### 2183-4 — Variance
+- **Target** Variance?
+- **Idea** Expand centered products. Retain quadratic noise.
+- **Outcome** PROVED. Separate side variance ceilings.
+- **Why it stops** Fixed cells.
+- **Reopens if** Adaptive counts.
+- **Where** [Proof](../03-research/phase-2183-click-extrapolation/LAW.md)
+
+### 2183-5 — Test
+- **Target** Test?
+- **Idea** Round a random threshold. Interpolate second differences.
+- **Outcome** PROVED. Finite binomial curvature envelope.
+- **Why it stops** Second moment bound.
+- **Reopens if** Higher moments.
+- **Where** [Proof](../03-research/phase-2183-click-extrapolation/LAW.md)
+
+### 2183-6 — Power
+- **Target** Power?
+- **Idea** Propagate rounded mass ratios. Price missing cells.
+- **Outcome** NUMERICAL. Power above .950678 at size .05.
+- **Why it stops** Stable channel.
+- **Reopens if** Drift.
+- **Where** [Proof](../03-research/phase-2183-click-extrapolation/LAW.md)
+
+### 2183-7 — Deletion
+- **Target** Deletion?
+- **Idea** Truncate the restricted experiment. Relax size for simulation.
+- **Outcome** PROVED. No randomized double-click simulation within .0015 total variation.
+- **Why it stops** Center pair.
+- **Reopens if** Vary the marginal.
+- **Where** [Proof](../03-research/phase-2183-click-extrapolation/LAW.md)
+
+### 2183-8 — Budget
+- **Target** Joint budget?
+- **Idea** Recompute the adaptive bound. Price conditioning.
+- **Outcome** NUMERICAL. Joint ceiling 3.222339 against floor 3.326019 at 88000 pairs.
+- **Why it stops** Minimum open.
+- **Reopens if** Other decision families.
+- **Where** [Proof](../03-research/phase-2183-click-extrapolation/LAW.md)
