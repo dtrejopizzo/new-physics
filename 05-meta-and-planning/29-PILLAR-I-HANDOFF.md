@@ -324,3 +324,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2168](../03-research/phase-2168-separable-gap/LAW.md) A finite risk gap separates the internal standard from fixed diagonal separable tensors under the matched measurement menu, with a trusted singlet test. Priority open.
 
 [2169](../03-research/phase-2169-free-tensors/LAW.md) Arbitrary fixed separable tensors have a strict risk gap at a common 6000-pair exchange allocation. Free allocation remains open. Priority open.
+
+[2170](../03-research/phase-2170-matrix-converse/LAW.md) Matrix information separates a stronger paired source from all fixed separable tensors with free allocation inside the two-instrument menu. Priority open.

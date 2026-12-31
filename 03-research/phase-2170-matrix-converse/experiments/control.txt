@@ -1,0 +1,2 @@
+matrix boxes 631
+lower strict 5.47, upper ceiling millionths 5378351 guaranteed reduction ppm floor 16754

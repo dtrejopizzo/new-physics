@@ -66106,3 +66106,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Independent lists.
 - **Reopens if** Joint optimization.
 - **Where** [Proof](../03-research/phase-2169-free-tensors/LAW.md)
+
+### 2170-1 — Scope
+- **Target** Scope?
+- **Idea** Grant true occupations. Permit all tetrahedral pairs.
+- **Outcome** CONDITIONAL. Free allocation within fixed menu and tensor family.
+- **Why it stops** No extra axes.
+- **Reopens if** Other instruments.
+- **Where** [Proof](../03-research/phase-2170-matrix-converse/LAW.md)
+
+### 2170-2 — Geometry
+- **Target** Geometry?
+- **Idea** Permute matched scores. Keep cross entries.
+- **Outcome** PROVED. Common matrix bound across matched patterns.
+- **Why it stops** Relaxed mixed contribution.
+- **Reopens if** Sharper joint constraints.
+- **Where** [Proof](../03-research/phase-2170-matrix-converse/LAW.md)
+
+### 2170-3 — Risk
+- **Target** Risk?
+- **Idea** Integrate matrix scores. Complete square.
+- **Outcome** PROVED. Scaled risk at least twice inverse trace of upper information matrix.
+- **Why it stops** Fixed tensor.
+- **Reopens if** State-dependent sources.
+- **Where** [Proof](../03-research/phase-2170-matrix-converse/LAW.md)
+
+### 2170-4 — Enclosure
+- **Target** Enclosure?
+- **Idea** Round positive coefficients. Evaluate Schur complement.
+- **Outcome** PROVED. Three pairings suffice.
+- **Why it stops** Fixed cube.
+- **Reopens if** Other frames.
+- **Where** [Proof](../03-research/phase-2170-matrix-converse/LAW.md)
+
+### 2170-5 — Floor
+- **Target** Floor?
+- **Idea** Subdivide continuous boxes. Test exact inequalities.
+- **Outcome** NUMERICAL. 631 boxes certify floor above 5.47.
+- **Why it stops** Relaxed tensor set.
+- **Reopens if** Tighter threshold.
+- **Where** [Proof](../03-research/phase-2170-matrix-converse/LAW.md)
+
+### 2170-6 — Upper
+- **Target** Upper?
+- **Idea** Clip strength. Reweight axial counts.
+- **Outcome** PROVED. Paid upper formula at 2500 calibration pairs.
+- **Why it stops** Narrow prior.
+- **Reopens if** Broader prior.
+- **Where** [Proof](../03-research/phase-2170-matrix-converse/LAW.md)
+
+### 2170-7 — Gap
+- **Target** Gap?
+- **Idea** Enclose roots. Compare bounds.
+- **Outcome** NUMERICAL. Over 1.6754 percent for specified stronger source.
+- **Why it stops** Restricted menu.
+- **Reopens if** Other resources.
+- **Where** [Proof](../03-research/phase-2170-matrix-converse/LAW.md)
+
+### 2170-8 — Next
+- **Target** Next?
+- **Idea** Relax strength prior. Test calibration cost.
+- **Outcome** OPEN. Original interval remains open.
+- **Why it stops** Prior information.
+- **Reopens if** Broader certificate.
+- **Where** [Proof](../03-research/phase-2170-matrix-converse/LAW.md)

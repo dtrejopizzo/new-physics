@@ -1,0 +1,2 @@
+# Prior screen
+2026-12-31 GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md searched titles for correlation tensor, quantum Fisher with separability and entanglement with Fisher. Leads “Exploring Entanglement and Parameter Sensitivity in QAOA through Quantum Fisher Information” and “Scalable Entanglement Detection in Quantum Systems via Fisher Linear Discriminant Analysis”. No theorem imported. Matrix integration by parts and subdivision are prior techniques. Full texts, equivalents and priority open.

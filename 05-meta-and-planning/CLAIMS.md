@@ -10351,3 +10351,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | FT2169F | Original source below 6.9459 against floor above 7.1446. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2169-free-tensors/LAW.md) |
 | FT2169G | Current inequalities do not settle free allocation. | ARGUED | DERIVED | [Proof](../03-research/phase-2169-free-tensors/LAW.md) |
 | FT2169H | Unrestricted separation open. | OPEN | DERIVED | [Proof](../03-research/phase-2169-free-tensors/LAW.md) |
+| MC2170A | Free allocation within fixed menu and tensor family. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2170-matrix-converse/LAW.md) |
+| MC2170B | Common matrix bound across matched patterns. | PROVED | DERIVED | [Proof](../03-research/phase-2170-matrix-converse/LAW.md) |
+| MC2170C | Scaled risk at least twice inverse trace of upper information matrix. | PROVED | DERIVED | [Proof](../03-research/phase-2170-matrix-converse/LAW.md) |
+| MC2170D | Three pairings suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2170-matrix-converse/LAW.md) |
+| MC2170E | 631 boxes certify floor above 5.47. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2170-matrix-converse/LAW.md) |
+| MC2170F | Paid upper formula at 2500 calibration pairs. | PROVED | DERIVED | [Proof](../03-research/phase-2170-matrix-converse/LAW.md) |
+| MC2170G | Over 1.6754 percent for specified stronger source. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2170-matrix-converse/LAW.md) |
+| MC2170H | Original interval remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2170-matrix-converse/LAW.md) |
