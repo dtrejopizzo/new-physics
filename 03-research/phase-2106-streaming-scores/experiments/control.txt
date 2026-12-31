@@ -1,0 +1,4 @@
+pilots data unused batch size count 11246 84240 4514 5616 15
+bits per register, total, outcomes per read 54 162 11752001
+TV, tail, mesh RMS upper 3159/1374389534720 45/590295810358705651712 7/2545920
+projected RMS difference < 9/1000000

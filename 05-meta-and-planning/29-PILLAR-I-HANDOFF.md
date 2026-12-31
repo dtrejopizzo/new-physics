@@ -196,3 +196,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2104](../03-research/phase-2104-output-mixing/LAW.md) At three efficiencies a fixed two-port mixer attains the single-copy minimax limit. Its information gain over optimized direct counting is below 1.7 percent. Priority open.
 
 [2105](../03-research/phase-2105-collective-scores/LAW.md) Ideal collective readout improves local asymptotic squared-risk ratios to 1.35–1.42 relative to adaptive one-copy detection with paid pilots. Priority open.
+
+[2106](../03-research/phase-2106-streaming-scores/LAW.md) Ordered collective scores stream through one live triple and three finite registers with controlled digitization error. Priority open.

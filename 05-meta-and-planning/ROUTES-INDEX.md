@@ -62074,3 +62074,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Inherited blocks.
 - **Reopens if** Independent verification.
 - **Where** [Proof](../03-research/phase-2105-collective-scores/LAW.md)
+
+### 2106-1 — Streaming
+- **Target** Batch storage?
+- **Idea** Delay reads. Swap disjoint gates.
+- **Outcome** PROVED. Ordered collective scores stream through one live triple and three finite registers with controlled digitization error.
+- **Why it stops** Independent outputs.
+- **Reopens if** Feedback within a batch.
+- **Where** [Proof](../03-research/phase-2106-streaming-scores/LAW.md)
+
+### 2106-2 — Memory
+- **Target** Exact memory?
+- **Idea** Count translates. Extend isometries.
+- **Outcome** PROVED. Finite memory preserves the joint law.
+- **Why it stops** Continuous reports.
+- **Reopens if** Restricted gates.
+- **Where** [Proof](../03-research/phase-2106-streaming-scores/LAW.md)
+
+### 2106-3 — Moments
+- **Target** Finite moments?
+- **Idea** Compress position. Double the register.
+- **Outcome** PROVED. Two moments suffice for affine risk.
+- **Why it stops** Nonlinear losses excluded.
+- **Reopens if** Higher moments.
+- **Where** [Proof](../03-research/phase-2106-streaming-scores/LAW.md)
+
+### 2106-4 — Lattice
+- **Target** Smaller registers?
+- **Idea** Bound scores. Round spectra.
+- **Outcome** PROVED. Each pointer needs at most 2m/h+1 dimensions.
+- **Why it stops** Rounded law.
+- **Reopens if** Other alphabets.
+- **Where** [Proof](../03-research/phase-2106-streaming-scores/LAW.md)
+
+### 2106-5 — Distance
+- **Target** Distance?
+- **Idea** Telescope gates. Preserve momentum.
+- **Outcome** PROVED. TV is at most 3bmh/(4√V).
+- **Why it stops** Ideal controls.
+- **Reopens if** Gate errors.
+- **Where** [Proof](../03-research/phase-2106-streaming-scores/LAW.md)
+
+### 2106-6 — Clipping
+- **Target** Clipping?
+- **Idea** Couple records. Bound tails.
+- **Outcome** PROVED. Projected RMS transfer is uniform.
+- **Why it stops** Known radius.
+- **Reopens if** Different loss.
+- **Where** [Proof](../03-research/phase-2106-streaming-scores/LAW.md)
+
+### 2106-7 — Risk
+- **Target** Finite risk?
+- **Idea** Condition on angles. Sum intrinsic variances.
+- **Outcome** PROVED. Shared-angle moments reduce raw risk to finite sums.
+- **Why it stops** No uniform evaluation.
+- **Reopens if** Pilot enclosure.
+- **Where** [Proof](../03-research/phase-2106-streaming-scores/LAW.md)
+
+### 2106-8 — Resources
+- **Target** Resources?
+- **Idea** Bound tails. Check integer powers.
+- **Outcome** NUMERICAL. 162 persistent qubits suffice with RMS change below .000009.
+- **Why it stops** Exact gates.
+- **Reopens if** Physical synthesis.
+- **Where** [Proof](../03-research/phase-2106-streaming-scores/LAW.md)

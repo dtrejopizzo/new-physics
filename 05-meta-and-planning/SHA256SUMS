@@ -4324,3 +4324,5 @@ edabfa04519a960b99a34e27df868a0c75a1451d5d726acb54606c07952e3139  03-research/ph
 367ce77bbfbecd2b98db2dbad3573de82a9e10e0269da05b783d21a2cd5b95be  03-research/phase-2104-output-mixing/experiments/control.txt
 aea344c3adba96077ceb705bf4f3d60d44387e762e4976ce03c41b40117d7caa  03-research/phase-2105-collective-scores/checks/control.py
 837155cd0303a72af5d47ab0a6bdc7846e51db0a33422c6a966dfb21b9fb9a89  03-research/phase-2105-collective-scores/experiments/control.txt
+62500f3228e8e918053c1d032f25cbd4085ef736f652fcc5ff0f50ebcbe4904b  03-research/phase-2106-streaming-scores/checks/control.py
+a1e498161a62b70f63edc9ac8984a35903e77d8f4739b31781070fb4988abd63  03-research/phase-2106-streaming-scores/experiments/control.txt

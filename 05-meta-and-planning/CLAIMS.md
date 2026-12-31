@@ -9847,3 +9847,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | CS2105F | Convex bounds cover the complete overlap disk. | PROVED | DERIVED | [Proof](../03-research/phase-2105-collective-scores/LAW.md) |
 | CS2105G | Squared-risk ratios exceed 1.35 at the three settings. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2105-collective-scores/LAW.md) |
 | CS2105H | All three filter enclosures passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2105-collective-scores/LAW.md) |
+| SS2106A | Ordered collective scores stream through one live triple and three finite registers with controlled digitization error. | PROVED | DERIVED | [Proof](../03-research/phase-2106-streaming-scores/LAW.md) |
+| SS2106B | Finite memory preserves the joint law. | PROVED | DERIVED | [Proof](../03-research/phase-2106-streaming-scores/LAW.md) |
+| SS2106C | Two moments suffice for affine risk. | PROVED | DERIVED | [Proof](../03-research/phase-2106-streaming-scores/LAW.md) |
+| SS2106D | Each pointer needs at most 2m/h+1 dimensions. | PROVED | DERIVED | [Proof](../03-research/phase-2106-streaming-scores/LAW.md) |
+| SS2106E | TV is at most 3bmh/(4√V). | PROVED | DERIVED | [Proof](../03-research/phase-2106-streaming-scores/LAW.md) |
+| SS2106F | Projected RMS transfer is uniform. | PROVED | DERIVED | [Proof](../03-research/phase-2106-streaming-scores/LAW.md) |
+| SS2106G | Shared-angle moments reduce raw risk to finite sums. | PROVED | DERIVED | [Proof](../03-research/phase-2106-streaming-scores/LAW.md) |
+| SS2106H | 162 persistent qubits suffice with RMS change below .000009. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2106-streaming-scores/LAW.md) |
