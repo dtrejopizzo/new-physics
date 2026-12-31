@@ -64546,3 +64546,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Single rotation.
 - **Reopens if** Larger class.
 - **Where** [Proof](../03-research/phase-2144-coherent-kick/LAW.md)
+
+### 2145-1 — Model
+- **Target** Benchmark?
+- **Idea** Project the lifted statistic. Apply the sphere posterior.
+- **Outcome** CONDITIONAL. Nine-output limiting minimax equals sphere risk at small radius.
+- **Why it stops** Specified record.
+- **Reopens if** New record.
+- **Where** [Proof](../03-research/phase-2145-radial-control/LAW.md)
+
+### 2145-2 — Dual
+- **Target** Best conjugate?
+- **Idea** Solve dual Jordan equation. Project onto orthogonal triples.
+- **Outcome** PROVED. Covariance and bracket obey an ellipse.
+- **Why it stops** Isotropic loading.
+- **Reopens if** More directions.
+- **Where** [Proof](../03-research/phase-2145-radial-control/LAW.md)
+
+### 2145-3 — Transfer
+- **Target** Transfer?
+- **Idea** Expand finite words. Test worst bath stability.
+- **Outcome** PROVED. Fixed controls transfer to base sphere.
+- **Why it stops** Small radius.
+- **Reopens if** Finite budget.
+- **Where** [Proof](../03-research/phase-2145-radial-control/LAW.md)
+
+### 2145-4 — Functional
+- **Target** Coefficient?
+- **Idea** Translate harmonics. Check quadratic cost.
+- **Outcome** PROVED. Gaussian gradient functional gives exact coefficient.
+- **Why it stops** One triple.
+- **Reopens if** Noncommuting words.
+- **Where** [Proof](../03-research/phase-2145-radial-control/LAW.md)
+
+### 2145-5 — Supremum
+- **Target** Optimum?
+- **Idea** Integrate Gaussian derivatives. Optimize the split.
+- **Outcome** PROVED. Supremum is a w²/810.
+- **Why it stops** Finite Fourier class.
+- **Reopens if** Larger controls.
+- **Where** [Proof](../03-research/phase-2145-radial-control/LAW.md)
+
+### 2145-6 — Finite
+- **Target** Attainability?
+- **Idea** Approximate radial polynomial. Bound gradient error.
+- **Outcome** PROVED. Finite control exceeds 99.6 percent of supremum.
+- **Why it stops** Unpriced amplitudes.
+- **Reopens if** Resource cap.
+- **Where** [Proof](../03-research/phase-2145-radial-control/LAW.md)
+
+### 2145-7 — Numbers
+- **Target** Constants?
+- **Idea** Solve twice. Bound radial moments.
+- **Outcome** NUMERICAL. Finite coefficients above 32498 and 44732 trillionths.
+- **Why it stops** Specified designs.
+- **Reopens if** Other settings.
+- **Where** [Proof](../03-research/phase-2145-radial-control/LAW.md)
+
+### 2145-8 — Comparison
+- **Target** Beyond one triple?
+- **Idea** Test noncommuting harmonics. Revisit the residual.
+- **Outcome** OPEN. Global coefficient open.
+- **Why it stops** Single class.
+- **Reopens if** Ordered metric.
+- **Where** [Proof](../03-research/phase-2145-radial-control/LAW.md)

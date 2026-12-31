@@ -1,0 +1,2 @@
+# Search
+2026-12-31 GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md titles for non-Gaussian measurement, Gaussian displacement, quantum estimation and Bayesian metrology. Leads include Tight tradeoff relation and optimal measurement for multiparameter quantum estimation and Quantum Estimation in QED Scattering. No results imported. Priority including Gaussian shift theory and coherent control open.

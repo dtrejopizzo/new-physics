@@ -10156,3 +10156,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | CK2144F | Strict eighth-order advantage. | PROVED | DERIVED | [Proof](../03-research/phase-2144-coherent-kick/LAW.md) |
 | CK2144G | Both coefficients exceed 10⁻¹⁵. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2144-coherent-kick/LAW.md) |
 | CK2144H | Sharp coefficient open. | OPEN | DERIVED | [Proof](../03-research/phase-2144-coherent-kick/LAW.md) |
+| RC2145A | Nine-output limiting minimax equals sphere risk at small radius. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2145-radial-control/LAW.md) |
+| RC2145B | Covariance and bracket obey an ellipse. | PROVED | DERIVED | [Proof](../03-research/phase-2145-radial-control/LAW.md) |
+| RC2145C | Fixed controls transfer to base sphere. | PROVED | DERIVED | [Proof](../03-research/phase-2145-radial-control/LAW.md) |
+| RC2145D | Gaussian gradient functional gives exact coefficient. | PROVED | DERIVED | [Proof](../03-research/phase-2145-radial-control/LAW.md) |
+| RC2145E | Supremum is a w²/810. | PROVED | DERIVED | [Proof](../03-research/phase-2145-radial-control/LAW.md) |
+| RC2145F | Finite control exceeds 99.6 percent of supremum. | PROVED | DERIVED | [Proof](../03-research/phase-2145-radial-control/LAW.md) |
+| RC2145G | Finite coefficients above 32498 and 44732 trillionths. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2145-radial-control/LAW.md) |
+| RC2145H | Global coefficient open. | OPEN | DERIVED | [Proof](../03-research/phase-2145-radial-control/LAW.md) |
