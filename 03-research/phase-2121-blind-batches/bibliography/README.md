@@ -1,0 +1,2 @@
+# Training screen
+2026-12-31. Project and context search for blind fusion and product calibration followed by [2104](../../phase-2104-output-mixing/LAW.md), [2112](../../phase-2112-short-batches/LAW.md), [2119](../../phase-2119-blind-tangent/LAW.md) and [2120](../../phase-2120-blind-fusion/LAW.md). GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md title search for blind tomography, self-calibration and calibration-free estimation returned no matches. Limited title screen only. Full texts and independent priority review pending.

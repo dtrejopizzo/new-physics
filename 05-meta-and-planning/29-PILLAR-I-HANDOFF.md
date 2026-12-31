@@ -226,3 +226,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2119](../03-research/phase-2119-blind-tangent/LAW.md) Pilot-free unit first-order response forces the sharp longitudinal risk constant even for collective receivers. Priority open.
 
 [2120](../03-research/phase-2120-blind-fusion/LAW.md) Nonlinear collective fusion strictly improves shrinking-ball asymptotic squared risk without known pilots, including zero polarization. Priority open.
+
+[2121](../03-research/phase-2121-blind-batches/LAW.md) Unknown-input training and 30 persistent qubits certify a finite collective advantage at 100000 preparations under the declared noise model. Priority open.

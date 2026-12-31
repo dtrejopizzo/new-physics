@@ -63034,3 +63034,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** No finite cross bound.
 - **Reopens if** Moment estimates.
 - **Where** [Proof](../03-research/phase-2120-blind-fusion/LAW.md)
+
+### 2121-1 — Comparison
+- **Target** Finite comparison?
+- **Idea** Price training from unknown copies. Compare with radial limits.
+- **Outcome** CONDITIONAL. Unknown-input training and 30 persistent qubits certify a finite collective advantage at 100000 preparations under the declared noise model.
+- **Why it stops** Local ball and prescribed controls.
+- **Reopens if** Other budgets.
+- **Where** [Proof](../03-research/phase-2121-blind-batches/LAW.md)
+
+### 2121-2 — Training
+- **Target** Training?
+- **Idea** Balance opposite settings. Weight the two hopping sectors.
+- **Outcome** PROVED. An optimal linear combination within the pair class measures the bath product.
+- **Why it stops** Two exchanges.
+- **Reopens if** Additional channels.
+- **Where** [Proof](../03-research/phase-2121-blind-batches/LAW.md)
+
+### 2121-3 — Gain
+- **Target** Gain?
+- **Idea** Average the measured scores. Bound the second moment.
+- **Outcome** PROVED. Gain RMS below 6.3 suffices without separating the two factors.
+- **Why it stops** Fixed box.
+- **Reopens if** Bath drift.
+- **Where** [Proof](../03-research/phase-2121-blind-batches/LAW.md)
+
+### 2121-4 — Risk
+- **Target** Risk?
+- **Idea** Separate independent samples. Group four corner draws.
+- **Outcome** PROVED. A polynomial bound includes training variance and disturbance.
+- **Why it stops** Affine scalar rule.
+- **Reopens if** Shared records.
+- **Where** [Proof](../03-research/phase-2121-blind-batches/LAW.md)
+
+### 2121-5 — Memory
+- **Target** Memory?
+- **Idea** Resize the circle. Bound coherent aliases.
+- **Outcome** PROVED. Both schedules fit three ten-qubit registers.
+- **Why it stops** Longer coherence for 1200.
+- **Reopens if** Other depths.
+- **Where** [Proof](../03-research/phase-2121-blind-batches/LAW.md)
+
+### 2121-6 — Noise
+- **Target** Noise?
+- **Idea** Charge diffusion and paired drift. Retain residual variation.
+- **Outcome** CONDITIONAL. Both schedules include the specified noise allowances.
+- **Why it stops** Idealized control model.
+- **Reopens if** Measured faults.
+- **Where** [Proof](../03-research/phase-2121-blind-batches/LAW.md)
+
+### 2121-7 — Numbers
+- **Target** Numbers?
+- **Idea** Check endpoints. Bound coefficients.
+- **Outcome** NUMERICAL. Long schedule RMS ceilings .01420531 and .01328627 beat both adaptive bounds.
+- **Why it stops** Small margins.
+- **Reopens if** Independent audit.
+- **Where** [Proof](../03-research/phase-2121-blind-batches/LAW.md)
+
+### 2121-8 — Shared
+- **Target** Shared calibration?
+- **Idea** Reuse signals. Track disturbance.
+- **Outcome** OPEN. Simultaneous training and estimation remains open.
+- **Why it stops** Independent split.
+- **Reopens if** Joint covariance bound.
+- **Where** [Proof](../03-research/phase-2121-blind-batches/LAW.md)

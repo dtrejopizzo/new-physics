@@ -9967,3 +9967,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | BF2120F | Fusion achieves upper constant AC/(A+C). | PROVED | DERIVED | [Proof](../03-research/phase-2120-blind-fusion/LAW.md) |
 | BF2120G | Squared-risk reductions exceed 3.75 percent at all three settings. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2120-blind-fusion/LAW.md) |
 | BF2120H | Finite pilot-free advantage remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2120-blind-fusion/LAW.md) |
+| BB2121A | Unknown-input training and 30 persistent qubits certify a finite collective advantage at 100000 preparations under the declared noise model. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2121-blind-batches/LAW.md) |
+| BB2121B | An optimal linear combination within the pair class measures the bath product. | PROVED | DERIVED | [Proof](../03-research/phase-2121-blind-batches/LAW.md) |
+| BB2121C | Gain RMS below 6.3 suffices without separating the two factors. | PROVED | DERIVED | [Proof](../03-research/phase-2121-blind-batches/LAW.md) |
+| BB2121D | A polynomial bound includes training variance and disturbance. | PROVED | DERIVED | [Proof](../03-research/phase-2121-blind-batches/LAW.md) |
+| BB2121E | Both schedules fit three ten-qubit registers. | PROVED | DERIVED | [Proof](../03-research/phase-2121-blind-batches/LAW.md) |
+| BB2121F | Both schedules include the specified noise allowances. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2121-blind-batches/LAW.md) |
+| BB2121G | Long schedule RMS ceilings .01420531 and .01328627 beat both adaptive bounds. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2121-blind-batches/LAW.md) |
+| BB2121H | Simultaneous training and estimation remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2121-blind-batches/LAW.md) |
