@@ -9903,3 +9903,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | SB2112F | Arrival window follows from duration and diffusion budgets. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2112-short-batches/LAW.md) |
 | SB2112G | Explicit control durations suffice for switchable score generators. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2112-short-batches/LAW.md) |
 | SB2112H | Electronic feasibility remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2112-short-batches/LAW.md) |
+| CS2113A | The largest squared Schmidt coefficient is below 5/8. | PROVED | DERIVED | [Proof](../03-research/phase-2113-charge-switch/LAW.md) |
+| CS2113B | Passive gate error is at least 3/8 on a Slater input. | NO-GO | DERIVED | [Proof](../03-research/phase-2113-charge-switch/LAW.md) |
+| CS2113C | Nine density links resolve charge while preserving orbitals. | PROVED | DERIVED | [Proof](../03-research/phase-2113-charge-switch/LAW.md) |
+| CS2113D | Three density layers suffice after charge resolution. | PROVED | DERIVED | [Proof](../03-research/phase-2113-charge-switch/LAW.md) |
+| CS2113E | A reusable unary bank implements both terminals. | PROVED | DERIVED | [Proof](../03-research/phase-2113-charge-switch/LAW.md) |
+| CS2113F | Upper counts are 14455200 and 17220000 pair phases. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2113-charge-switch/LAW.md) |
+| CS2113G | Site time admits an explicit layered schedule. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2113-charge-switch/LAW.md) |
+| CS2113H | Local terminal realization remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2113-charge-switch/LAW.md) |

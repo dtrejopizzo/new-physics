@@ -62522,3 +62522,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** No measured parameters.
 - **Reopens if** Synthesis theorem.
 - **Where** [Proof](../03-research/phase-2112-short-batches/LAW.md)
+
+### 2113-1 — Test
+- **Target** Test input?
+- **Idea** Choose sign rails. Pair opposite eigenvalues.
+- **Outcome** PROVED. The largest squared Schmidt coefficient is below 5/8.
+- **Why it stops** Specified update.
+- **Reopens if** Different angles.
+- **Where** [Proof](../03-research/phase-2113-charge-switch/LAW.md)
+
+### 2113-2 — Passive
+- **Target** Passive update?
+- **Idea** Test Slater mixtures. Contract wedges.
+- **Outcome** NO-GO. Passive gate error is at least 3/8 on a Slater input.
+- **Why it stops** Full domain only.
+- **Reopens if** Different measurement.
+- **Where** [Proof](../03-research/phase-2113-charge-switch/LAW.md)
+
+### 2113-3 — Charge
+- **Target** Charge?
+- **Idea** Encode a character. Measure the probe.
+- **Outcome** PROVED. Nine density links resolve charge while preserving orbitals.
+- **Why it stops** Probe access.
+- **Reopens if** No feedback.
+- **Where** [Proof](../03-research/phase-2113-charge-switch/LAW.md)
+
+### 2113-4 — Synthesis
+- **Target** Synthesis?
+- **Idea** Rotate particle or hole bases. Couple binary weights.
+- **Outcome** PROVED. Three density layers suffice after charge resolution.
+- **Why it stops** Addressable links.
+- **Reopens if** Local coupling.
+- **Where** [Proof](../03-research/phase-2113-charge-switch/LAW.md)
+
+### 2113-5 — Terminals
+- **Target** Terminals?
+- **Idea** Transfer word phases. Correct Walsh outcomes.
+- **Outcome** PROVED. A reusable unary bank implements both terminals.
+- **Why it stops** 2048 rails.
+- **Reopens if** Smaller bank.
+- **Where** [Proof](../03-research/phase-2113-charge-switch/LAW.md)
+
+### 2113-6 — Counts
+- **Target** Counts?
+- **Idea** Count links. Allocate residual error.
+- **Outcome** NUMERICAL. Upper counts are 14455200 and 17220000 pair phases.
+- **Why it stops** Ideal rotations.
+- **Reopens if** Alternative compilation.
+- **Where** [Proof](../03-research/phase-2113-charge-switch/LAW.md)
+
+### 2113-7 — Timing
+- **Target** Timing?
+- **Idea** Bound logarithms. Add feedforward.
+- **Outcome** CONDITIONAL. Site time admits an explicit layered schedule.
+- **Why it stops** Concurrent controls.
+- **Reopens if** Measured caps.
+- **Where** [Proof](../03-research/phase-2113-charge-switch/LAW.md)
+
+### 2113-8 — Locality
+- **Target** Local gates?
+- **Idea** Separate memory and endpoints. Price the bank.
+- **Outcome** OPEN. Local terminal realization remains open.
+- **Why it stops** No layout.
+- **Reopens if** Local synthesis.
+- **Where** [Proof](../03-research/phase-2113-charge-switch/LAW.md)

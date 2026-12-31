@@ -4338,3 +4338,5 @@ fe2c91eb1c36755967c8379892f5652f7e08adac120530b1d2e952d0d3bdcc21  03-research/ph
 5c1ce7b3c9f94c0cbe95ac938c6b588da26eed1a92799a781561811f1aac4ecb  03-research/phase-2111-fourier-registers/experiments/control.txt
 aaefd58403fa485f77a112a1eb578eb688d471cbaa9e873c5d6d9394f469b575  03-research/phase-2112-short-batches/checks/control.py
 17c91765ce3af954d2798126b833425a0859caf889c406ed6c129c2d3c1bf004  03-research/phase-2112-short-batches/experiments/control.txt
+128f907763d4bf95e84fff405e0827affb7c8e48f8587f7bae853e5c5724d8cc  03-research/phase-2113-charge-switch/checks/control.py
+f5de5cec20d516d24127c217ed66f42394387ccbf7a23dc0795b17f2eaa0cee5  03-research/phase-2113-charge-switch/experiments/control.txt

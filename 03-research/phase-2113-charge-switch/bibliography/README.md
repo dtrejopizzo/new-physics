@@ -1,0 +1,2 @@
+# Control screen
+2026-12-31. Project and context search for controlled hopping, density-density gate and quadratic synthesis. Read [1062](../../phase-1062-passive-readout-obstruction/FINAL-MEMO.md) on Slater tests and [1721](../../phase-1721-charge-compiler/FINAL-MEMO.md) on charge labels. GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md title search for fermionic linear optics, Gaussian operations and quantum computation found “Optimal Haar random fermionic linear optics circuits”. Title only. No outside theorem used. Broader priority and full texts pending.

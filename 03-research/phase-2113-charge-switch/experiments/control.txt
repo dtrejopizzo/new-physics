@@ -1,0 +1,6 @@
+9/10 316422
+1 330103
+density links per data site 9216 data total 884736000
+unary register rails 3072 peak rails including terminal extension 4096
+batches, dual rail links incl pilots, uniform link allowance in 1e-16 160 14455200 13835
+batches, dual rail links incl pilots, uniform link allowance in 1e-16 250 17220000 11614
