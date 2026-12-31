@@ -10007,3 +10007,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | OR2125F | Both switches lie between .050012 and .054600. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2125-orientation-risk/LAW.md) |
 | OR2125G | Only zero constant subtraction minimizes worst incremental loss. | NO-GO | DERIVED | [Proof](../03-research/phase-2125-orientation-risk/LAW.md) |
 | OR2125H | Joint minimax design remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2125-orientation-risk/LAW.md) |
+| JM2126A | Both classes use the same finite noisy tags. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2126-joint-minimax/LAW.md) |
+| JM2126B | Conditional score and tag covariance are diagonal linear responses. | PROVED | DERIVED | [Proof](../03-research/phase-2126-joint-minimax/LAW.md) |
+| JM2126C | Only one matrix entry can be quadratic in squared radius. | PROVED | DERIVED | [Proof](../03-research/phase-2126-joint-minimax/LAW.md) |
+| JM2126D | Strict improvement is equivalent to exclusion of zero by the residual interval. | PROVED | DERIVED | [Proof](../03-research/phase-2126-joint-minimax/LAW.md) |
+| JM2126E | At the test corner the matrix error is at most 10⁻¹² in operator norm. | PROVED | DERIVED | [Proof](../03-research/phase-2126-joint-minimax/LAW.md) |
+| JM2126F | Endpoint lower and global radial upper give matched enclosures. | PROVED | DERIVED | [Proof](../03-research/phase-2126-joint-minimax/LAW.md) |
+| JM2126G | Squared risk savings exceed 55 billionths for each capture at the corner. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2126-joint-minimax/LAW.md) |
+| JM2126H | Full-box numerical sign unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2126-joint-minimax/LAW.md) |

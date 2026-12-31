@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2126-joint-minimax/checks/control.py": ("9a95f79cd7d52e2ba20ac123d8c34ea94607926f3aa7d280e8189396710c2985", "03-research/phase-2126-joint-minimax/experiments/control.txt"),
     "03-research/phase-2125-orientation-risk/checks/control.py": ("f9b19d528068258a9e2b513cd171703be5027c4a71b761860aaf8664505d637c", "03-research/phase-2125-orientation-risk/experiments/control.txt"),
     "03-research/phase-2124-response-price/checks/control.py": ("a22c37bdc632fb4c35136172e5bfab390c7791f45378b4604e33a1a3b385aa7f", "03-research/phase-2124-response-price/experiments/control.txt"),
     "03-research/phase-2123-tag-covariance/checks/control.py": ("c53340305b34f27e1249add8a7e0d739ef7f1a2e2ea4057ebca6455ef4402b0e", "03-research/phase-2123-tag-covariance/experiments/control.txt"),

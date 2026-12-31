@@ -63354,3 +63354,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Incremental test.
 - **Reopens if** Matched absolute risk calculation.
 - **Where** [Proof](../03-research/phase-2125-orientation-risk/LAW.md)
+
+### 2126-1 — Record
+- **Target** Which fit?
+- **Idea** Fix raw loss. Refit both gains.
+- **Outcome** CONDITIONAL. Both classes use the same finite noisy tags.
+- **Why it stops** Gaussian line.
+- **Reopens if** Physical transfer.
+- **Where** [Proof](../03-research/phase-2126-joint-minimax/LAW.md)
+
+### 2126-2 — Directions
+- **Target** Directional terms?
+- **Idea** Average signs. Use real and imaginary types.
+- **Outcome** PROVED. Conditional score and tag covariance are diagonal linear responses.
+- **Why it stops** Balanced rotations.
+- **Reopens if** Other loaders.
+- **Where** [Proof](../03-research/phase-2126-joint-minimax/LAW.md)
+
+### 2126-3 — Matrix
+- **Target** Absolute risk?
+- **Idea** Combine ordered moments. Retain calibration.
+- **Outcome** PROVED. Only one matrix entry can be quadratic in squared radius.
+- **Why it stops** Affine gain.
+- **Reopens if** Nonlinear fits.
+- **Where** [Proof](../03-research/phase-2126-joint-minimax/LAW.md)
+
+### 2126-4 — Contacts
+- **Target** Strict improvement?
+- **Idea** Separate active gradients. Mix contacts.
+- **Outcome** PROVED. Strict improvement is equivalent to exclusion of zero by the residual interval.
+- **Why it stops** Requires active contacts.
+- **Reopens if** New classes.
+- **Where** [Proof](../03-research/phase-2126-joint-minimax/LAW.md)
+
+### 2126-5 — Error
+- **Target** Matrix error?
+- **Idea** Retain position means. Bound expansion tails.
+- **Outcome** PROVED. At the test corner the matrix error is at most 10⁻¹² in operator norm.
+- **Why it stops** Fixed corner.
+- **Reopens if** Other nuisance points.
+- **Where** [Proof](../03-research/phase-2126-joint-minimax/LAW.md)
+
+### 2126-6 — Brackets
+- **Target** Minimax brackets?
+- **Idea** Perturb the endpoint. Check radial controls.
+- **Outcome** PROVED. Endpoint lower and global radial upper give matched enclosures.
+- **Why it stops** Fixed nuisance.
+- **Reopens if** Bath variation.
+- **Where** [Proof](../03-research/phase-2126-joint-minimax/LAW.md)
+
+### 2126-7 — Saving
+- **Target** Strict at corner?
+- **Idea** Optimize both classes. Compare disjoint intervals.
+- **Outcome** NUMERICAL. Squared risk savings exceed 55 billionths for each capture at the corner.
+- **Why it stops** Known nuisance restriction.
+- **Reopens if** Independent audit.
+- **Where** [Proof](../03-research/phase-2126-joint-minimax/LAW.md)
+
+### 2126-8 — Nuisance
+- **Target** Full box?
+- **Idea** Convert to common coordinates. Test active mixtures.
+- **Outcome** OPEN. Full-box numerical sign unresolved.
+- **Why it stops** Separate lower bounds.
+- **Reopens if** Continuum upper and matched prior.
+- **Where** [Proof](../03-research/phase-2126-joint-minimax/LAW.md)

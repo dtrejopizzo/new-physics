@@ -1,0 +1,16 @@
+a b millionths, variance and range upper 48991 11175 292 86
+coefficients millionths [6086215, -6848379, 0]
+risk trillionths [180897150, 187488963, 194080775]
+minimax trillionths outward 194080689 194080861
+coefficients millionths [6051287, -7644400, -428892]
+risk trillionths [180858515, 187438723, 194018931]
+minimax trillionths outward 194018832 194019028
+saving trillionths lower 61661
+a b millionths, variance and range upper 60328 13797 234 69
+coefficients millionths [5325719, -4594049, 0]
+risk trillionths [159046522, 164301793, 169557064]
+minimax trillionths outward 169557013 169557116
+coefficients millionths [5293428, -5192468, -371104]
+risk trillionths [159014651, 164257823, 169500995]
+minimax trillionths outward 169500939 169501053
+saving trillionths lower 55961

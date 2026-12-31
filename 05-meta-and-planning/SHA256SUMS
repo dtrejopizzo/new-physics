@@ -4364,3 +4364,5 @@ a22c37bdc632fb4c35136172e5bfab390c7791f45378b4604e33a1a3b385aa7f  03-research/ph
 07a2496bbc8dd2b90e8f7a0966b56d8cc31c51a9d8f06b98b154f268e87d3179  03-research/phase-2124-response-price/experiments/control.txt
 f9b19d528068258a9e2b513cd171703be5027c4a71b761860aaf8664505d637c  03-research/phase-2125-orientation-risk/checks/control.py
 47de3ff8005857e43b2f6356f10bc68b5a1baa1ff7b693a41ef3134623533ec1  03-research/phase-2125-orientation-risk/experiments/control.txt
+9a95f79cd7d52e2ba20ac123d8c34ea94607926f3aa7d280e8189396710c2985  03-research/phase-2126-joint-minimax/checks/control.py
+db30747908ab2e173a121fcc5d771a01694dd3aa83d5786b17bef0605dccc130  03-research/phase-2126-joint-minimax/experiments/control.txt
