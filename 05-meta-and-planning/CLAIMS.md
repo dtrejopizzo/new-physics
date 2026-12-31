@@ -10071,3 +10071,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | TT2133F | A scalar quadratic minimum certifies a uniform credit. | PROVED | DERIVED | [Proof](../03-research/phase-2133-tail-tilt/LAW.md) |
 | TT2133G | The projected baseline beats the full raw joint class in worst risk. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2133-tail-tilt/LAW.md) |
 | TT2133H | Strict ordering within projected families remains unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2133-tail-tilt/LAW.md) |
+| RE2134A | A nominal subexperiment suffices for a lower bound. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2134-radial-equalizer/LAW.md) |
+| RE2134B | Balanced rotations cancel the mixed cubic. | PROVED | DERIVED | [Proof](../03-research/phase-2134-radial-equalizer/LAW.md) |
+| RE2134C | A scalar profile controls the relaxed converse. | PROVED | DERIVED | [Proof](../03-research/phase-2134-radial-equalizer/LAW.md) |
+| RE2134D | A finite polynomial crossing certifies a floor. | PROVED | DERIVED | [Proof](../03-research/phase-2134-radial-equalizer/LAW.md) |
+| RE2134E | A smooth profile bounds the relaxation above. | PROVED | DERIVED | [Proof](../03-research/phase-2134-radial-equalizer/LAW.md) |
+| RE2134F | Both families inherit the contaminated lower bound. | PROVED | DERIVED | [Proof](../03-research/phase-2134-radial-equalizer/LAW.md) |
+| RE2134G | Savings cannot exceed 14.93 and 14.24 percent respectively. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2134-radial-equalizer/LAW.md) |
+| RE2134H | Projected ordering remains open beyond this relaxation. | OPEN | DERIVED | [Proof](../03-research/phase-2134-radial-equalizer/LAW.md) |

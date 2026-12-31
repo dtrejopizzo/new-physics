@@ -252,3 +252,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2132](../03-research/phase-2132-boundary-exclusion/LAW.md) A directional fourth-moment bound excludes all four raw robust witnesses after projection at both captures. Priority open.
 
 [2133](../03-research/phase-2133-tail-tilt/LAW.md) A projected count-based fit beats every raw affine joint fit in worst risk at both captures, even under a larger fault budget. Priority open.
+
+[2134](../03-research/phase-2134-radial-equalizer/LAW.md) The radial converse caps projected relative savings at 14.93% and 14.24%. The first-derivative relaxation is bracketed within 0.08%. Priority open.

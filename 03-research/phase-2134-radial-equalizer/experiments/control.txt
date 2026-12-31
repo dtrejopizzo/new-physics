@@ -1,0 +1,6 @@
+capture 9/10 A upper scaled 1e9 49784581489 barrier intercept scaled 1e9 71654272 degree 512
+trial intercept scaled 1e9 71404260 relaxation outward trillionths 164227499 164356013
+robust floor trillionths 164287460 relative saving ceiling basis points 1493
+capture 1 A upper scaled 1e9 57422383166 barrier intercept scaled 1e9 64437472 degree 512
+trial intercept scaled 1e9 64187460 relaxation outward trillionths 144605788 144712526
+robust floor trillionths 144666142 relative saving ceiling basis points 1424

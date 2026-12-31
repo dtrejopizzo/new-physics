@@ -63866,3 +63866,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Upper certificates only.
 - **Reopens if** Projected converse.
 - **Where** [Proof](../03-research/phase-2133-tail-tilt/LAW.md)
+
+### 2134-1 — Record
+- **Target** Which converse?
+- **Idea** Fix the least-product bath. Allow bounded estimators.
+- **Outcome** CONDITIONAL. A nominal subexperiment suffices for a lower bound.
+- **Why it stops** Prescribed loaders.
+- **Reopens if** Other acquisitions.
+- **Where** [Proof](../03-research/phase-2134-radial-equalizer/LAW.md)
+
+### 2134-2 — Matrix
+- **Target** Full matrix?
+- **Idea** Contract product scores. Average trilinear terms.
+- **Outcome** PROVED. Balanced rotations cancel the mixed cubic.
+- **Why it stops** Fixed schedules.
+- **Reopens if** Adaptive loaders.
+- **Where** [Proof](../03-research/phase-2134-radial-equalizer/LAW.md)
+
+### 2134-3 — Radial
+- **Target** Radial reduction?
+- **Idea** Average rotated mean functions. Separate derivative directions.
+- **Outcome** PROVED. A scalar profile controls the relaxed converse.
+- **Why it stops** Convex averaging.
+- **Reopens if** Extra moment constraints.
+- **Where** [Proof](../03-research/phase-2134-radial-equalizer/LAW.md)
+
+### 2134-4 — Barrier
+- **Target** Lower bound?
+- **Idea** Round the series downward. Compare at the first zero.
+- **Outcome** PROVED. A finite polynomial crossing certifies a floor.
+- **Why it stops** First derivatives.
+- **Reopens if** Stronger constraints.
+- **Where** [Proof](../03-research/phase-2134-radial-equalizer/LAW.md)
+
+### 2134-5 — Profile
+- **Target** Relaxation slack?
+- **Idea** Test a second polynomial. Evaluate its endpoint.
+- **Outcome** PROVED. A smooth profile bounds the relaxation above.
+- **Why it stops** No physical realization.
+- **Reopens if** Realizability proof.
+- **Where** [Proof](../03-research/phase-2134-radial-equalizer/LAW.md)
+
+### 2134-6 — Attack
+- **Target** Record attack?
+- **Idea** Mix an antipodal report. Take a supremum.
+- **Outcome** PROVED. Both families inherit the contaminated lower bound.
+- **Why it stops** Full record.
+- **Reopens if** Protected auxiliaries.
+- **Where** [Proof](../03-research/phase-2134-radial-equalizer/LAW.md)
+
+### 2134-7 — Bounds
+- **Target** Scale?
+- **Idea** Compare the floor and feasible baseline. Round outward.
+- **Outcome** NUMERICAL. Savings cannot exceed 14.93 and 14.24 percent respectively.
+- **Why it stops** No strict positive floor on savings.
+- **Reopens if** Independent audit.
+- **Where** [Proof](../03-research/phase-2134-radial-equalizer/LAW.md)
+
+### 2134-8 — Realization
+- **Target** Next constraint?
+- **Idea** Limit overshoot. Use the central variance.
+- **Outcome** OPEN. Projected ordering remains open beyond this relaxation.
+- **Why it stops** Unconstrained mean profile.
+- **Reopens if** Interior distortion bound.
+- **Where** [Proof](../03-research/phase-2134-radial-equalizer/LAW.md)

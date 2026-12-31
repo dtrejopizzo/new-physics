@@ -1,0 +1,2 @@
+# Screen
+2026-12-31. GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md title search for biased estimation, Bayesian bounds, quantum minimax and quantum van Trees found Criteria for unbiased estimation: applications to noise-agnostic sensing and quantum channel estimation, Channel coding against quantum jammers via minimax, Unbiased observable estimation with approximate channels in fault-tolerant quantum computation and The debiased Keyl’s algorithm: a new unbiased estimator for full state tomography. No result imported. Independent priority pending.
