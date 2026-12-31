@@ -1,0 +1,2 @@
+# GS screen
+Read before the proof. On 2026-12-31 searched gs://arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md for postmeasurement information, simultaneous attainability and incompatibility.*Fisher information. The displayed snippet concerned phase encoding in quantum metrology. No source theorem imported or full TeX inspected. This is a limited screen. Priority in measurement compatibility, metrology with side information and feedback remains open.

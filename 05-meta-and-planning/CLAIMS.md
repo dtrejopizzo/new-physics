@@ -9503,3 +9503,27 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | CL2062F | Fixed-mass saving has quadratic order. | PROVED | DERIVED | [Proof](../03-research/phase-2062-clock-cluster/LAW.md) |
 | CL2062G | Near coincidence response-preserving amplification can lose. | NO-GO | DERIVED | [Proof](../03-research/phase-2062-clock-cluster/LAW.md) |
 | CL2062H | Normalized upper bounds 3.734991 and 4.274527. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2062-clock-cluster/LAW.md) |
+| DT2063A | Each remote record shifts the relative register density by a scalar. | PROVED | DERIVED | [Proof](../03-research/phase-2063-diffuse-tail/LAW.md) |
+| DT2063B | The residual identity is exact and conditionally attainable. | PROVED | DERIVED | [Proof](../03-research/phase-2063-diffuse-tail/LAW.md) |
+| DT2063C | The pair wins under the two squared-weight budgets. | PROVED | DERIVED | [Proof](../03-research/phase-2063-diffuse-tail/LAW.md) |
+| DT2063D | Information excess decays inversely in count when the leading coefficient is positive. | PROVED | DERIVED | [Proof](../03-research/phase-2063-diffuse-tail/LAW.md) |
+| DT2063E | A decreasing Poisson factor governs the crossover. | PROVED | DERIVED | [Proof](../03-research/phase-2063-diffuse-tail/LAW.md) |
+| DT2063F | The limiting excess can remain positive. | NO-GO | DERIVED | [Proof](../03-research/phase-2063-diffuse-tail/LAW.md) |
+| DT2063G | A finite-shot variation bound holds with background retained. | PROVED | DERIVED | [Proof](../03-research/phase-2063-diffuse-tail/LAW.md) |
+| DT2063H | Thresholds and finite residuals verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2063-diffuse-tail/LAW.md) |
+| SM2064A | Only the singles sector requires a choice. | PROVED | DERIVED | [Proof](../03-research/phase-2064-score-messages/LAW.md) |
+| SM2064B | Three atoms per message suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2064-score-messages/LAW.md) |
+| SM2064C | The alphabet equals the number of distinct ratios. | PROVED | DERIVED | [Proof](../03-research/phase-2064-score-messages/LAW.md) |
+| SM2064D | Equal splits require n+1 messages and dyadic weights require 2^n. | PROVED | DERIVED | [Proof](../03-research/phase-2064-score-messages/LAW.md) |
+| SM2064E | The leading loss is the stated coefficient times Gaussian distortion. | PROVED | DERIVED | [Proof](../03-research/phase-2064-score-messages/LAW.md) |
+| SM2064F | Conditional score axes determine the exact feedback alphabet. One bit saves 2/π of the leading no-feedback deficit for equal splits. | PROVED | DERIVED | [Proof](../03-research/phase-2064-score-messages/LAW.md) |
+| SM2064G | A common basis can suffice with several illuminated ports. | NO-GO | DERIVED | [Proof](../03-research/phase-2064-score-messages/LAW.md) |
+| SM2064H | Eight-port examples give nine and 256 axes. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2064-score-messages/LAW.md) |
+| FT2065A | Immediate POVMs retain full remote data at inference. | PROVED | DERIVED | [Proof](../03-research/phase-2065-feedback-time/LAW.md) |
+| FT2065B | The conditional score uses two thermal parameters. | PROVED | DERIVED | [Proof](../03-research/phase-2065-feedback-time/LAW.md) |
+| FT2065C | Corrections have half the score-axis angle. | PROVED | DERIVED | [Proof](../03-research/phase-2065-feedback-time/LAW.md) |
+| FT2065D | The scaled gain tends to 2B/π minus c K_loss. | PROVED | DERIVED | [Proof](../03-research/phase-2065-feedback-time/LAW.md) |
+| FT2065E | Waiting eventually loses. | NO-GO | DERIVED | [Proof](../03-research/phase-2065-feedback-time/LAW.md) |
+| FT2065F | One-bit feedback survives finite slew and vacuum loss at long lifetime on matched captured modes. Fixed lifetime loses under unlimited splitting. | PROVED | DERIVED | [Proof](../03-research/phase-2065-feedback-time/LAW.md) |
+| FT2065G | The crossover scale is about 93.4 n W under the assumed model. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2065-feedback-time/LAW.md) |
+| FT2065H | Long-lifetime margin at least 435 billionths. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2065-feedback-time/LAW.md) |

@@ -59322,3 +59322,195 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Certified radii.
 - **Reopens if** Other radii.
 - **Where** [Proof](../03-research/phase-2062-clock-cluster/LAW.md)
+
+### 2063-1 — Blocks
+- **Target** Hybrid blocks?
+- **Idea** Rotate to a bright mode. Dephase counted ports.
+- **Outcome** PROVED. Each remote record shifts the relative register density by a scalar.
+- **Why it stops** Rank one.
+- **Reopens if** Higher rank.
+- **Where** [Proof](../03-research/phase-2063-diffuse-tail/LAW.md)
+
+### 2063-2 — Residual
+- **Target** Information gain?
+- **Idea** Complete the score square. Diagonalize conditional singles.
+- **Outcome** PROVED. The residual identity is exact and conditionally attainable.
+- **Why it stops** Ideal retention.
+- **Reopens if** Priced storage.
+- **Where** [Proof](../03-research/phase-2063-diffuse-tail/LAW.md)
+
+### 2063-3 — Remote
+- **Target** Remote clocks?
+- **Idea** Bound the thermal mean score. Use endpoint response norms.
+- **Outcome** PROVED. The pair wins under the two squared-weight budgets.
+- **Why it stops** Diffuse response.
+- **Reopens if** Stronger banks.
+- **Where** [Proof](../03-research/phase-2063-diffuse-tail/LAW.md)
+
+### 2063-4 — Fixed
+- **Target** Fixed noise?
+- **Idea** Split a port equally. Control a reciprocal remainder.
+- **Outcome** PROVED. Information excess decays inversely in count when the leading coefficient is positive.
+- **Why it stops** Fixed background.
+- **Reopens if** Joint scaling.
+- **Where** [Proof](../03-research/phase-2063-diffuse-tail/LAW.md)
+
+### 2063-5 — Scaling
+- **Target** Joint scaling?
+- **Idea** Take binomial limits. Couple Poisson counts by thinning.
+- **Outcome** PROVED. A decreasing Poisson factor governs the crossover.
+- **Why it stops** Fixed signal.
+- **Reopens if** Nonuniform banks.
+- **Where** [Proof](../03-research/phase-2063-diffuse-tail/LAW.md)
+
+### 2063-6 — Boundary
+- **Target** Uniform dilution?
+- **Idea** Reduce background quadratically. Test the packet slope.
+- **Outcome** NO-GO. The limiting excess can remain positive.
+- **Why it stops** Effective covariance.
+- **Reopens if** Physical noise floor.
+- **Where** [Proof](../03-research/phase-2063-diffuse-tail/LAW.md)
+
+### 2063-7 — Adaptive
+- **Target** Adaptive histories?
+- **Idea** Compare commuting densities. Iterate likelihood ratios.
+- **Outcome** PROVED. A finite-shot variation bound holds with background retained.
+- **Why it stops** Classical feedback.
+- **Reopens if** Quantum feedback.
+- **Where** [Proof](../03-research/phase-2063-diffuse-tail/LAW.md)
+
+### 2063-8 — Checks
+- **Target** Certificate?
+- **Idea** Enclose thresholds. Evaluate binomial score sums.
+- **Outcome** NUMERICAL. Thresholds and finite residuals verified.
+- **Why it stops** Synthetic control.
+- **Reopens if** Other parameters.
+- **Where** [Proof](../03-research/phase-2063-diffuse-tail/LAW.md)
+
+### 2064-1 — Setting
+- **Target** Which information?
+- **Idea** Keep all records. Restrict the message before readout.
+- **Outcome** PROVED. Only the singles sector requires a choice.
+- **Why it stops** Pointwise.
+- **Reopens if** Unknown operating point.
+- **Where** [Proof](../03-research/phase-2064-score-messages/LAW.md)
+
+### 2064-2 — Effects
+- **Target** Optimal common measurement?
+- **Idea** Refine real effects. Minimize the weighted score residual.
+- **Outcome** PROVED. Three atoms per message suffice.
+- **Why it stops** One register.
+- **Reopens if** Other models.
+- **Where** [Proof](../03-research/phase-2064-score-messages/LAW.md)
+
+### 2064-3 — Axes
+- **Target** Exact feedback?
+- **Idea** Match axes. Test mixed differences.
+- **Outcome** PROVED. The alphabet equals the number of distinct ratios.
+- **Why it stops** Full rank and nonzero transverse tangent.
+- **Reopens if** Singular background.
+- **Where** [Proof](../03-research/phase-2064-score-messages/LAW.md)
+
+### 2064-4 — Packet
+- **Target** Continuum example?
+- **Idea** Split the packet. Count subset sums.
+- **Outcome** PROVED. Equal splits require n+1 messages and dyadic weights require 2^n.
+- **Why it stops** Exact local saturation.
+- **Reopens if** Finite precision.
+- **Where** [Proof](../03-research/phase-2064-score-messages/LAW.md)
+
+### 2064-5 — Quantizer
+- **Target** Fixed k?
+- **Idea** Scale the local axes. Pass to a Gaussian quantizer.
+- **Outcome** PROVED. The leading loss is the stated coefficient times Gaussian distortion.
+- **Why it stops** Fixed positive background.
+- **Reopens if** Joint scaling.
+- **Where** [Proof](../03-research/phase-2064-score-messages/LAW.md)
+
+### 2064-6 — Bit
+- **Target** One bit?
+- **Idea** Optimize a normal threshold. Symmetrize the reciprocal.
+- **Outcome** PROVED. Conditional score axes determine the exact feedback alphabet. One bit saves 2/π of the leading no-feedback deficit for equal splits.
+- **Why it stops** Leading loss only.
+- **Reopens if** Finite n.
+- **Where** [Proof](../03-research/phase-2064-score-messages/LAW.md)
+
+### 2064-7 — Control
+- **Target** Port count sufficient?
+- **Idea** Use real combinations. Set phase zero.
+- **Outcome** NO-GO. A common basis can suffice with several illuminated ports.
+- **Why it stops** Zero slopes.
+- **Reopens if** Other operating points.
+- **Where** [Proof](../03-research/phase-2064-score-messages/LAW.md)
+
+### 2064-8 — Replay
+- **Target** Arithmetic?
+- **Idea** Check score residuals. Evaluate finite strategies.
+- **Outcome** NUMERICAL. Eight-port examples give nine and 256 axes.
+- **Why it stops** Synthetic comparison.
+- **Reopens if** Hardware costs.
+- **Where** [Proof](../03-research/phase-2064-score-messages/LAW.md)
+
+### 2065-1 — Match
+- **Target** What is matched?
+- **Idea** Freeze captures. Price the late count.
+- **Outcome** PROVED. Immediate POVMs retain full remote data at inference.
+- **Why it stops** Known operating point.
+- **Reopens if** Nuisance learning.
+- **Where** [Proof](../03-research/phase-2065-feedback-time/LAW.md)
+
+### 2065-2 — Loss
+- **Target** Exact loss?
+- **Idea** Attenuate the register. Retain remote probabilities.
+- **Outcome** PROVED. The conditional score uses two thermal parameters.
+- **Why it stops** Vacuum.
+- **Reopens if** Thermal injection.
+- **Where** [Proof](../03-research/phase-2065-feedback-time/LAW.md)
+
+### 2065-3 — Pulse
+- **Target** Pulse time?
+- **Idea** Rotate from the static X basis. Apply slew limits.
+- **Outcome** PROVED. Corrections have half the score-axis angle.
+- **Why it stops** Passive pulses.
+- **Reopens if** Different controls.
+- **Where** [Proof](../03-research/phase-2065-feedback-time/LAW.md)
+
+### 2065-4 — Frontier
+- **Target** Lifetime frontier?
+- **Idea** Expand the register information. Charge the Gaussian bit.
+- **Outcome** PROVED. The scaled gain tends to 2B/π minus c K_loss.
+- **Why it stops** Fixed positive wait.
+- **Reopens if** Critical equality.
+- **Where** [Proof](../03-research/phase-2065-feedback-time/LAW.md)
+
+### 2065-5 — Limit
+- **Target** Fixed lifetime?
+- **Idea** Compare register limits. Use attenuation monotonicity.
+- **Outcome** NO-GO. Waiting eventually loses.
+- **Why it stops** Mandatory storage.
+- **Reopens if** Bypass.
+- **Where** [Proof](../03-research/phase-2065-feedback-time/LAW.md)
+
+### 2065-6 — Packet
+- **Target** Finite packet?
+- **Idea** Use rounded slopes. Bound all immediate POVMs.
+- **Outcome** PROVED. One-bit feedback survives finite slew and vacuum loss at long lifetime on matched captured modes. Fixed lifetime loses under unlimited splitting.
+- **Why it stops** Specified split.
+- **Reopens if** Other geometries.
+- **Where** [Proof](../03-research/phase-2065-feedback-time/LAW.md)
+
+### 2065-7 — Scale
+- **Target** Hardware relevance?
+- **Idea** Normalize the lifetime. Inspect omitted costs.
+- **Outcome** CONDITIONAL. The crossover scale is about 93.4 n W under the assumed model.
+- **Why it stops** Asymptotic only.
+- **Reopens if** Measured lifetimes.
+- **Where** [Proof](../03-research/phase-2065-feedback-time/LAW.md)
+
+### 2065-8 — Replay
+- **Target** Arithmetic?
+- **Idea** Propagate intervals. Check both regimes.
+- **Outcome** NUMERICAL. Long-lifetime margin at least 435 billionths.
+- **Why it stops** Local certificate.
+- **Reopens if** Other parameters.
+- **Where** [Proof](../03-research/phase-2065-feedback-time/LAW.md)

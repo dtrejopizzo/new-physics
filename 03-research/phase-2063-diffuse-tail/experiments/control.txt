@@ -1,0 +1,7 @@
+coefficient upper thousandths 209180 total upper millionths 4341622
+coefficient upper thousandths 228141 total upper millionths 4348006
+n and excess floor billionths 1 237293 136858 145326
+n and excess floor billionths 4 108588 47623 128655
+n and excess floor billionths 16 33683 31445 198113
+n and excess floor billionths 64 8893 27365 265752
+n and excess floor billionths 128 4486 26846 283575

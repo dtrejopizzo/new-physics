@@ -4238,3 +4238,9 @@ cac3099ebc92fdc62232a2f543fc1681ad89f205334bcf8514be2c0da514c833  03-research/ph
 f95551d2cc510f3f3bfb7bca25b7c989adc32fa9a19c46957f540226d7a95494  03-research/phase-2061-delay-lift/experiments/control.txt
 1b906a8afd6be756bd03e4ab2caffd085751244727c3217ba2e18ba1e5002c84  03-research/phase-2062-clock-cluster/checks/control.py
 ae536c242109b8c682206345a01b355c71ae42212992eb0443d8bc9a2163f4d3  03-research/phase-2062-clock-cluster/experiments/control.txt
+b48f1a2f9d3c24d6e2171121326b4b852bd011654426bbb458fc1cc477a6776a  03-research/phase-2063-diffuse-tail/checks/control.py
+f64f8e62dc4d388c70bec2cd91bfd0f36be7ca96eb672ca3a1f329df594f4874  03-research/phase-2063-diffuse-tail/experiments/control.txt
+faf95a21ac72b8a83e23bab31bcb5e5eb0208cca4fd1f6c27c763b7a54c8a1d7  03-research/phase-2064-score-messages/checks/control.py
+0831cafbcf3609f190ecfca6d3aa1f959215fca9068fc84fc8fab402ba0ca343  03-research/phase-2064-score-messages/experiments/control.txt
+7330258235997f24c822388dd4bcdab16baed900ec867473d45018d4ff961241  03-research/phase-2065-feedback-time/checks/control.py
+591e565184eb5e83499d0ccee35ee8a0cbf749b39791ff30ea64bfe5a686adcd  03-research/phase-2065-feedback-time/experiments/control.txt

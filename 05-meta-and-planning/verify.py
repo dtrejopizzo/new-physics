@@ -17,6 +17,9 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2065-feedback-time/checks/control.py": ("7330258235997f24c822388dd4bcdab16baed900ec867473d45018d4ff961241", "03-research/phase-2065-feedback-time/experiments/control.txt"),
+    "03-research/phase-2064-score-messages/checks/control.py": ("faf95a21ac72b8a83e23bab31bcb5e5eb0208cca4fd1f6c27c763b7a54c8a1d7", "03-research/phase-2064-score-messages/experiments/control.txt"),
+    "03-research/phase-2063-diffuse-tail/checks/control.py": ("b48f1a2f9d3c24d6e2171121326b4b852bd011654426bbb458fc1cc477a6776a", "03-research/phase-2063-diffuse-tail/experiments/control.txt"),
     "03-research/phase-2062-clock-cluster/checks/control.py": ("1b906a8afd6be756bd03e4ab2caffd085751244727c3217ba2e18ba1e5002c84", "03-research/phase-2062-clock-cluster/experiments/control.txt"),
     "03-research/phase-2061-delay-lift/checks/control.py": ("8d75bfc9c8d3afee30c1d060f4b2f88ebc47bdbe30a2ea33a08bd6bc8d8e1de6", "03-research/phase-2061-delay-lift/experiments/control.txt"),
     "03-research/phase-2060-weak-port/checks/control.py": ("684d447227289978b4f93f50f77078aa9fad9b7eefd5c8643bf6a0bc7486ec7d", "03-research/phase-2060-weak-port/experiments/control.txt"),

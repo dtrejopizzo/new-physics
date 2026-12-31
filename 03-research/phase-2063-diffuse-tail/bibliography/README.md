@@ -1,0 +1,2 @@
+# GS screen
+Read before the law. On 2026-12-31 searched gs://arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md for distributed.*Fisher information, multiplexed.*photon count and Fisher information.*multiplex. First three snippets included quantum communication, computing and engineered loss. No source theorem imported or full source consulted. Priority in photon counting, electron optics and statistical experiments is open.

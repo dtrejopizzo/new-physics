@@ -1,0 +1,5 @@
+eight ports: equal 9, dyadic 256
+n and lower n times losses in trillionths 8 21915973 1932449
+n and lower n times losses in trillionths 32 26829542 8141882
+n and lower n times losses in trillionths 128 28085215 9935509
+n and lower n times losses in trillionths 512 28393580 10213683

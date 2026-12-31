@@ -1,0 +1,5 @@
+immediate X 597855 598025
+immediate ceiling 598526 598697
+paid high 599132 599301
+wait ceiling low 596958 597126
+critical scaled delay 10702365 10709397

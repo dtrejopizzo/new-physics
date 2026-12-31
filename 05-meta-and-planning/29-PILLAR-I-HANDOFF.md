@@ -110,3 +110,9 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2061](../03-research/phase-2061-delay-lift/LAW.md) Distinct regular clocks with both active components admit strict third-delay savings. A certified equatorial family loses to two counters. Priority open.
 
 [2062](../03-research/phase-2062-clock-cluster/LAW.md) The retuned pair beats even the captured quantum information of arbitrary parallel networks with clock diameter at most .012 on the clean path. Priority open.
+
+[2063](../03-research/phase-2063-diffuse-tail/LAW.md) An exact hybrid score bounds widely separated diffuse counts. Equal splitting exhibits a background-dependent Poisson crossover. Priority open.
+
+[2064](../03-research/phase-2064-score-messages/LAW.md) Conditional score axes determine the exact feedback alphabet. One bit saves 2/π of the leading no-feedback deficit for equal splits. Priority open.
+
+[2065](../03-research/phase-2065-feedback-time/LAW.md) One-bit feedback survives finite slew and vacuum loss at long lifetime on matched captured modes. Fixed lifetime loses under unlimited splitting. Priority open.
