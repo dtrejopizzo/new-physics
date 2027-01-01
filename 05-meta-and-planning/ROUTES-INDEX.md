@@ -72586,3 +72586,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Preparation assumptions.
 - **Reopens if** Device audit.
 - **Where** [Proof](../03-research/phase-2270-heralded-tag-bell/LAW.md)
+
+### 2271-1 — Loss
+- **Target** Which losses?
+- **Idea** Keep every round. Define shared defaults.
+- **Outcome** CONDITIONAL. The power model has independent-of-state flags.
+- **Why it stops** Fixed preparation.
+- **Reopens if** Biased readout.
+- **Where** [Proof](../03-research/phase-2271-lossy-tag-bell/LAW.md)
+
+### 2271-2 — Score
+- **Target** What score?
+- **Idea** Separate erasure patterns. Charge single misses.
+- **Outcome** PROVED. B gives the exact fallback conversion.
+- **Why it stops** Specified rule.
+- **Reopens if** Other defaults.
+- **Where** [Proof](../03-research/phase-2271-lossy-tag-bell/LAW.md)
+
+### 2271-3 — Optimum
+- **Target** Can optimization help?
+- **Idea** Take extreme binary tests. Bound trace norms.
+- **Outcome** PROVED. C is the aligned optimum over local binary measurements.
+- **Why it stops** Fixed filtered state.
+- **Reopens if** Other filters.
+- **Where** [Proof](../03-research/phase-2271-lossy-tag-bell/LAW.md)
+
+### 2271-4 — Contrast
+- **Target** How robust?
+- **Idea** Use wedge projections. Bound contact terms.
+- **Outcome** PROVED. Pre-tag contrast is at least .885064 on good pilots.
+- **Why it stops** Coherent lobes.
+- **Reopens if** Lobe noise.
+- **Where** [Proof](../03-research/phase-2271-lossy-tag-bell/LAW.md)
+
+### 2271-5 — Wait
+- **Target** How long can tags wait?
+- **Idea** Price depolarization. Compare station times.
+- **Outcome** PROVED. E gives conditional hold and geometry limits.
+- **Why it stops** Specified layout.
+- **Reopens if** Measured delays.
+- **Where** [Proof](../03-research/phase-2271-lossy-tag-bell/LAW.md)
+
+### 2271-6 — Power
+- **Target** How much power?
+- **Idea** Bound binomial tails. Include all failures.
+- **Outcome** NUMERICAL. At independent .98 readout and .01 extra normalized wait the 100000-attempt heralded Bell design bounds false rejection by .002282 and miss by .006245.
+- **Why it stops** Conditional.
+- **Reopens if** Measured hardware.
+- **Where** [Proof](../03-research/phase-2271-lossy-tag-bell/LAW.md)
+
+### 2271-7 — Threshold
+- **Target** Can low efficiency work?
+- **Idea** Apply the optimum. Test .92.
+- **Outcome** NO-GO. The aligned benchmark fails at .92 efficiency.
+- **Why it stops** Binary CHSH.
+- **Reopens if** Alternate state.
+- **Where** [Proof](../03-research/phase-2271-lossy-tag-bell/LAW.md)
+
+### 2271-8 — Audit
+- **Target** What is missing?
+- **Idea** Audit costs. Identify the coherent filter.
+- **Outcome** OPEN. The device feasibility test remains open.
+- **Why it stops** No apparatus.
+- **Reopens if** Filter-free design.
+- **Where** [Proof](../03-research/phase-2271-lossy-tag-bell/LAW.md)

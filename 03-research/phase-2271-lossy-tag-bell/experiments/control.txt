@@ -1,0 +1,8 @@
+pilot failure upper ppm 2822 base lower ppm 885064
+efficiency 19/20 win lower ppm 749454 miss upper ppm 1000000
+efficiency 97/100 win lower ppm 759641 miss upper ppm 401052
+efficiency 49/50 win lower ppm 764893 miss upper ppm 6245
+efficiency 99/100 win lower ppm 770249 miss upper ppm 2823
+efficiency 1 win lower ppm 775711 miss upper ppm 2822
+null upper ppm 2282
+aligned zero extra wait threshold strictly between .92 and .93

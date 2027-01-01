@@ -526,3 +526,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2269](../03-research/phase-2269-equal-clock-tag/LAW.md) Tag access saves over 49 percent in worst integrated risk against collective post-contact signal readers at .010 radian tolerance and the specified timing box. Priority open.
 
 [2270](../03-research/phase-2270-heralded-tag-bell/LAW.md) A coherent tag CHSH protocol predicts at least .771178 win probability on aligned heralds under the specified model, with 100000 total preparations. Priority open.
+
+[2271](../03-research/phase-2271-lossy-tag-bell/LAW.md) At independent .98 readout and .01 extra normalized wait the 100000-attempt heralded Bell design bounds false rejection by .002282 and miss by .006245. Priority open.

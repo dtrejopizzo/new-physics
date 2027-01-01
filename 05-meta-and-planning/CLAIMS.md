@@ -11161,3 +11161,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | HB2270F | A coherent tag CHSH protocol predicts at least .771178 win probability on aligned heralds under the specified model, with 100000 total preparations. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2270-heralded-tag-bell/LAW.md) |
 | HB2270G | Identical diagonal records admit a separable realization. | NO-GO | DERIVED | [Proof](../03-research/phase-2270-heralded-tag-bell/LAW.md) |
 | HB2270H | Hardware and attribution remain open. | OPEN | DERIVED | [Proof](../03-research/phase-2270-heralded-tag-bell/LAW.md) |
+| LT2271A | The power model has independent-of-state flags. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2271-lossy-tag-bell/LAW.md) |
+| LT2271B | B gives the exact fallback conversion. | PROVED | DERIVED | [Proof](../03-research/phase-2271-lossy-tag-bell/LAW.md) |
+| LT2271C | C is the aligned optimum over local binary measurements. | PROVED | DERIVED | [Proof](../03-research/phase-2271-lossy-tag-bell/LAW.md) |
+| LT2271D | Pre-tag contrast is at least .885064 on good pilots. | PROVED | DERIVED | [Proof](../03-research/phase-2271-lossy-tag-bell/LAW.md) |
+| LT2271E | E gives conditional hold and geometry limits. | PROVED | DERIVED | [Proof](../03-research/phase-2271-lossy-tag-bell/LAW.md) |
+| LT2271F | At independent .98 readout and .01 extra normalized wait the 100000-attempt heralded Bell design bounds false rejection by .002282 and miss by .006245. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2271-lossy-tag-bell/LAW.md) |
+| LT2271G | The aligned benchmark fails at .92 efficiency. | NO-GO | DERIVED | [Proof](../03-research/phase-2271-lossy-tag-bell/LAW.md) |
+| LT2271H | The device feasibility test remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2271-lossy-tag-bell/LAW.md) |
