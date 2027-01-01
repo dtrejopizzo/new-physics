@@ -10992,3 +10992,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | SR2249F | All pilot and failed shots enter a finite upper bound. | PROVED | DERIVED | [Proof](../03-research/phase-2249-signed-risk/LAW.md) |
 | SR2249G | Early calibrated access equalizes the tag channels and unknown offsets confound absolute phase. | NO-GO | DERIVED | [Proof](../03-research/phase-2249-signed-risk/LAW.md) |
 | SR2249H | At 100000 preparations the plus triple reduces global squared chord risk by at least 6.86 percent against adaptive individual minus readers within the stated calibration box. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2249-signed-risk/LAW.md) |
+| BO2250A | The absolute orientation is unknown under a tight shape contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2250-blind-orientation/LAW.md) |
+| BO2250B | Standards estimate the nominal sum up to perturbations. | PROVED | DERIVED | [Proof](../03-research/phase-2250-blind-orientation/LAW.md) |
+| BO2250C | Second and fourth moments control the random orientation. | PROVED | DERIVED | [Proof](../03-research/phase-2250-blind-orientation/LAW.md) |
+| BO2250D | The relative gain budget uses the transverse plane projector. | PROVED | DERIVED | [Proof](../03-research/phase-2250-blind-orientation/LAW.md) |
+| BO2250E | The second through sixth moments admit uniform bounds. | PROVED | DERIVED | [Proof](../03-research/phase-2250-blind-orientation/LAW.md) |
+| BO2250F | The finite upper and lower bounds charge all standard and pilot attempts. | PROVED | DERIVED | [Proof](../03-research/phase-2250-blind-orientation/LAW.md) |
+| BO2250G | Unrestricted handedness without standards forces minimax chord risk two. | NO-GO | DERIVED | [Proof](../03-research/phase-2250-blind-orientation/LAW.md) |
+| BO2250H | With unknown absolute orientation and tightly bounded relative geometry, 6000 standards suffice for a certified global risk separation above .96 percent. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2250-blind-orientation/LAW.md) |

@@ -1,0 +1,2 @@
+# Bibliography
+Read after design. On 2027-01-01 searched local GS quant-ph index copies /tmp/1828-physics-audit.md and /tmp/1829-earlier.md for reference frame alignment and self-calibrating tomography. Title lead Mear M. Koochakie, Vahid Jannesary and Vahid Karimipour, GHZ states as near-optimal states for reference frame alignment (2020), [2004.08797](https://arxiv.org/abs/2004.08797). Full text, version and priority not checked.

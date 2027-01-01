@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2250-blind-orientation/checks/control.py": ("5a6a0f031db2eecdcac6956deba09c9a553cb6f20c795123f77e77f4968a4d0a", "03-research/phase-2250-blind-orientation/experiments/control.txt"),
     "03-research/phase-2249-signed-risk/checks/control.py": ("55b8aea232b313b44337efde5787561b9b915e3e008b5551e542fd81893ea32d", "03-research/phase-2249-signed-risk/experiments/control.txt"),
     "03-research/phase-2248-central-gram/checks/control.py": ("e7c2633e7bc9a55877c6d77892f4ee6d63ce5a8f479c78cd706665a4f2129727", "03-research/phase-2248-central-gram/experiments/control.txt"),
     "03-research/phase-2247-polarized-record/checks/control.py": ("80ccaf0e0db874efbfe5de9bb955c15b1e43955d46a7cd89b402d0d2f3af41b5", "03-research/phase-2247-polarized-record/experiments/control.txt"),

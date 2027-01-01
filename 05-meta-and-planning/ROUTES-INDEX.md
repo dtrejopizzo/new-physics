@@ -71234,3 +71234,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Orientation range supplied.
 - **Reopens if** Measured orientation.
 - **Where** [Proof](../03-research/phase-2249-signed-risk/LAW.md)
+
+### 2250-1 — Frame
+- **Target** Which frame is known?
+- **Idea** Separate rotation from shape. Specify a standard.
+- **Outcome** CONDITIONAL. The absolute orientation is unknown under a tight shape contract.
+- **Why it stops** Known relative tolerance.
+- **Reopens if** Shape audit.
+- **Where** [Proof](../03-research/phase-2250-blind-orientation/LAW.md)
+
+### 2250-2 — Standards
+- **Target** How to learn a direction?
+- **Idea** Pool zero phases. Use three laboratory axes.
+- **Outcome** PROVED. Standards estimate the nominal sum up to perturbations.
+- **Why it stops** Matched visibility.
+- **Reopens if** Drifting source.
+- **Where** [Proof](../03-research/phase-2250-blind-orientation/LAW.md)
+
+### 2250-3 — Orientation
+- **Target** How accurate is normalization?
+- **Idea** Average spherical tails. Bound transverse moments.
+- **Outcome** PROVED. Second and fourth moments control the random orientation.
+- **Why it stops** Independent trials.
+- **Reopens if** Memory.
+- **Where** [Proof](../03-research/phase-2250-blind-orientation/LAW.md)
+
+### 2250-4 — Gain
+- **Target** What is the gain cost?
+- **Idea** Average across sectors. Bound normalization shifts.
+- **Outcome** PROVED. The relative gain budget uses the transverse plane projector.
+- **Why it stops** Near rigid geometry.
+- **Reopens if** Larger shape error.
+- **Where** [Proof](../03-research/phase-2250-blind-orientation/LAW.md)
+
+### 2250-5 — Pilot
+- **Target** Can noisy phases lock?
+- **Idea** Acquire two quadratures. Bound angle moments.
+- **Outcome** PROVED. The second through sixth moments admit uniform bounds.
+- **Why it stops** Positive gained contrast.
+- **Reopens if** Sign ambiguity.
+- **Where** [Proof](../03-research/phase-2250-blind-orientation/LAW.md)
+
+### 2250-6 — Risk
+- **Target** Do the budgets separate?
+- **Idea** Combine independent stages. Grant the rival the frame.
+- **Outcome** PROVED. The finite upper and lower bounds charge all standard and pilot attempts.
+- **Why it stops** Individual access.
+- **Reopens if** Collective tags.
+- **Where** [Proof](../03-research/phase-2250-blind-orientation/LAW.md)
+
+### 2250-7 — Inversion
+- **Target** Can standards be omitted?
+- **Idea** Invert all axes. Translate the phases.
+- **Outcome** NO-GO. Unrestricted handedness without standards forces minimax chord risk two.
+- **Why it stops** Orientation class.
+- **Reopens if** Known handedness.
+- **Where** [Proof](../03-research/phase-2250-blind-orientation/LAW.md)
+
+### 2250-8 — Replay
+- **Target** What survives?
+- **Idea** Round rational bounds outward. Compare risks.
+- **Outcome** NUMERICAL. With unknown absolute orientation and tightly bounded relative geometry, 6000 standards suffice for a certified global risk separation above .96 percent.
+- **Why it stops** Tight relative tolerance.
+- **Reopens if** Shape audit.
+- **Where** [Proof](../03-research/phase-2250-blind-orientation/LAW.md)
