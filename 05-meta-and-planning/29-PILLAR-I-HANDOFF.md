@@ -590,3 +590,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2298](../03-research/phase-2298-sparse-sea-readout/LAW.md) Two coherent memory settings remove the logarithmic risk overhead with vanishing average sea occupation under ideal conversion. Priority open.
 
 [2299](../03-research/phase-2299-causal-split-loader/LAW.md) Causal Markov capture and release retain the upper rate with explicit growing slew, register and clock requirements. Priority open.
+
+[2300](../03-research/phase-2300-fixed-tone-memory/LAW.md) One level per rail and bounded adjustable tones give sharp log log n over log n risk. A permanently finite menu fails. Priority open.

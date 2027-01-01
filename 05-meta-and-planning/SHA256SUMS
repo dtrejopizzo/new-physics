@@ -4712,3 +4712,5 @@ f2e6038581eb26c7ddb158fb7135161c74f8762952b5a7c0e8cba1cc487fd363  03-research/ph
 e20586e1428b5b0fa4ba91862348d586085e94b1be93c16f1cfd65aa33655850  03-research/phase-2298-sparse-sea-readout/experiments/control.txt
 73e35006ff95cd810896504ba780b4a05855b15dadc94d544f3f881998cd2d75  03-research/phase-2299-causal-split-loader/checks/control.py
 996d18d5f849e8a1a7891f0fc191e103bd7105f6a50345524273e6c08b0998ce  03-research/phase-2299-causal-split-loader/experiments/control.txt
+fc3d5ad868ec63790f970912d4169784baae645dd23b4999766a19da1438ca1c  03-research/phase-2300-fixed-tone-memory/checks/control.py
+1062cab886457ceb87d44dbdf92702e29adb3d03f376a4e749bac6393ca5944d  03-research/phase-2300-fixed-tone-memory/experiments/control.txt

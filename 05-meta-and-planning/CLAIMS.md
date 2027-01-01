@@ -11439,3 +11439,12 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | CL2299F | Unit singular value impossible at finite action. | NO-GO | DERIVED | [Proof](../03-research/phase-2299-causal-split-loader/LAW.md) |
 | CL2299G | 677 comparisons. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2299-causal-split-loader/LAW.md) |
 | CL2299H | Fixed action consistency unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2299-causal-split-loader/LAW.md) |
+| FT2300A | Fixed action and slew with trusted synthesis. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2300-fixed-tone-memory/LAW.md) |
+| FT2300B | Minimax order log log n over log n. | PROVED | DERIVED | [Proof](../03-research/phase-2300-fixed-tone-memory/LAW.md) |
+| FT2300C | Grid moments estimated with charged blanks. | PROVED | DERIVED | [Proof](../03-research/phase-2300-fixed-tone-memory/LAW.md) |
+| FT2300D | Uniform upper rate despite boundary traces. | PROVED | DERIVED | [Proof](../03-research/phase-2300-fixed-tone-memory/LAW.md) |
+| FT2300E | Positive inputs hide order inverse m separation. | PROVED | DERIVED | [Proof](../03-research/phase-2300-fixed-tone-memory/LAW.md) |
+| FT2300F | Adaptive lower rate matches. | PROVED | DERIVED | [Proof](../03-research/phase-2300-fixed-tone-memory/LAW.md) |
+| FT2300G | Risk floor inverse menu size. | NO-GO | DERIVED | [Proof](../03-research/phase-2300-fixed-tone-memory/LAW.md) |
+| FT2300H | 270 exact polynomial identities. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2300-fixed-tone-memory/LAW.md) |
+| FT2300I | Faster bounded slew rates open. | OPEN | DERIVED | [Proof](../03-research/phase-2300-fixed-tone-memory/LAW.md) |

@@ -74810,3 +74810,75 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Growing resources.
 - **Reopens if** Bounded schedule.
 - **Where** [Proof](../03-research/phase-2299-causal-split-loader/LAW.md)
+
+### 2300-1 — Interface
+- **Target** Set resources
+- **Idea** Program two tones. Read terminal bits.
+- **Outcome** CONDITIONAL. Fixed action and slew with trusted synthesis.
+- **Why it stops** Precision.
+- **Reopens if** Digital control.
+- **Where** [Proof](../03-research/phase-2300-fixed-tone-memory/LAW.md)
+
+### 2300-2 — Rate
+- **Target** Risk
+- **Idea** Compare interpolation and adversaries. Track all windows.
+- **Outcome** PROVED. Minimax order log log n over log n.
+- **Why it stops** Tone class.
+- **Reopens if** Other waveforms.
+- **Where** [Proof](../03-research/phase-2300-fixed-tone-memory/LAW.md)
+
+### 2300-3 — Moments
+- **Target** Moments
+- **Idea** Center bits. Polarize locally.
+- **Outcome** PROVED. Grid moments estimated with charged blanks.
+- **Why it stops** Independent rails.
+- **Reopens if** Shared background.
+- **Where** [Proof](../03-research/phase-2300-fixed-tone-memory/LAW.md)
+
+### 2300-4 — Upper
+- **Target** Upper
+- **Idea** Extrapolate to sine modes. Invert cosine restriction.
+- **Outcome** PROVED. Uniform upper rate despite boundary traces.
+- **Why it stops** Asymptotic.
+- **Reopens if** Finite accuracy design.
+- **Where** [Proof](../03-research/phase-2300-fixed-tone-memory/LAW.md)
+
+### 2300-5 — Adversary
+- **Target** Adversary
+- **Idea** Concentrate bands. Kill moments.
+- **Outcome** PROVED. Positive inputs hide order inverse m separation.
+- **Why it stops** Tone range.
+- **Reopens if** Variable range.
+- **Where** [Proof](../03-research/phase-2300-fixed-tone-memory/LAW.md)
+
+### 2300-6 — Lower
+- **Target** Lower
+- **Idea** Couple histories. Choose factorial cutoff.
+- **Outcome** PROVED. Adaptive lower rate matches.
+- **Why it stops** Terminal bits.
+- **Reopens if** Through port.
+- **Where** [Proof](../03-research/phase-2300-fixed-tone-memory/LAW.md)
+
+### 2300-7 — Menu
+- **Target** Finite menu
+- **Idea** Annihilate each tone. Compare inputs.
+- **Outcome** NO-GO. Risk floor inverse menu size.
+- **Why it stops** Fixed menu.
+- **Reopens if** Growing grid.
+- **Where** [Proof](../03-research/phase-2300-fixed-tone-memory/LAW.md)
+
+### 2300-8 — Checks
+- **Target** Controls
+- **Idea** Interpolate monomials. Check bounds.
+- **Outcome** NUMERICAL. 270 exact polynomial identities.
+- **Why it stops** Finite controls.
+- **Reopens if** New grid.
+- **Where** [Proof](../03-research/phase-2300-fixed-tone-memory/LAW.md)
+
+### 2300-9 — Boundary
+- **Target** Digital
+- **Idea** Price precision. Compare shapes.
+- **Outcome** OPEN. Faster bounded slew rates open.
+- **Why it stops** Analytic family only.
+- **Reopens if** Pulse model.
+- **Where** [Proof](../03-research/phase-2300-fixed-tone-memory/LAW.md)
