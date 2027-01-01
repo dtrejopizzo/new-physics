@@ -1,0 +1,3 @@
+four exact product compressions, sign extraction, optimal strength above 3/10
+100000 attempts, J=2, rho=1/16: simultaneous tail exponent below 2, bound vacuous
+real-component gate rho=1/10, exponent 1125/202 false accept <1/250, false reject <4/250

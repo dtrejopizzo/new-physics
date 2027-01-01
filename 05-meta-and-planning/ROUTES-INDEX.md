@@ -73866,3 +73866,75 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** No angle precision claim.
 - **Reopens if** Revised cost.
 - **Where** [Proof](../03-research/phase-2286-paired-gain-audit/APERTURE.md)
+
+### 2287-1 — Interface
+- **Target** What access changes?
+- **Idea** Fix a common detector. Control internal spins.
+- **Outcome** CONDITIONAL. Requires shared response after all controls.
+- **Why it stops** Isolation assumed.
+- **Reopens if** Leakage model.
+- **Where** [Proof](../03-research/phase-2287-internal-spin-reference/LAW.md)
+
+### 2287-2 — Product
+- **Target** Can both terms coexist?
+- **Idea** Damp a rotated spin. Compress on opposite spins.
+- **Outcome** PROVED. One parity observable carries an offset and both quadratures.
+- **Why it stops** Local interaction needed.
+- **Reopens if** Imperfect reset.
+- **Where** [Proof](../03-research/phase-2287-internal-spin-reference/LAW.md)
+
+### 2287-3 — Optimum
+- **Target** What is the strength?
+- **Idea** Extract signs. Optimize the weakest coefficient.
+- **Outcome** PROVED. Balanced maximum p^(5/2) for p=(√5−1)/2 in the specified family.
+- **Why it stops** One projective factor.
+- **Reopens if** General channels.
+- **Where** [Proof](../03-research/phase-2287-internal-spin-reference/LAW.md)
+
+### 2287-4 — Audit
+- **Target** How recover and audit?
+- **Idea** Invert masked cells. Test the real component.
+- **Outcome** PROVED. Upper squared order N^(−2/5) on accepted records in the stated sense.
+- **Why it stops** Margin requirement.
+- **Reopens if** Vanishing margin.
+- **Where** [Proof](../03-research/phase-2287-internal-spin-reference/LAW.md)
+
+### 2287-5 — Converse
+- **Target** Is the rate sharp?
+- **Idea** Test tent alternatives. Bound adaptive divergence.
+- **Outcome** PROVED. Matching lower order in the fixed analyzer experiment.
+- **Why it stops** Parity output.
+- **Reopens if** Extra records.
+- **Where** [Proof](../03-research/phase-2287-internal-spin-reference/LAW.md)
+
+### 2287-6 — Controls
+- **Target** Check constants?
+- **Idea** Verify compression. Check first gate.
+- **Outcome** NUMERICAL. Simultaneous bound vacuous at stated 100000 example.
+- **Why it stops** Conservative tails.
+- **Reopens if** Decision-only bound in 2287-9.
+- **Where** [Proof](../03-research/phase-2287-internal-spin-reference/LAW.md)
+
+### 2287-7 — Unital
+- **Target** Are unital products sufficient?
+- **Idea** Compress transverse products. Reverse the angle.
+- **Outcome** NO-GO. Unital local products alone lose the sign on this parity interface.
+- **Why it stops** Specific interface.
+- **Reopens if** Nonunital control in 2287-2.
+- **Where** [Proof](../03-research/phase-2287-internal-spin-reference/LAW.md)
+
+### 2287-8 — Boundary
+- **Target** What remains?
+- **Idea** Audit sector dependence. Check timing.
+- **Outcome** OPEN. Leakage and device costs open.
+- **Why it stops** Sector assumed.
+- **Reopens if** Leakage test.
+- **Where** [Proof](../03-research/phase-2287-internal-spin-reference/LAW.md)
+
+### 2287-9 — Gate
+- **Target** Can the gate work at finite budget?
+- **Idea** Bound one-sided variance tails. Separate wrong-side events.
+- **Outcome** PROVED. At 100000 pairs false acceptance below 1/250 and false rejection below 4/250 at stated margins.
+- **Why it stops** No angle precision claim.
+- **Reopens if** Other budget.
+- **Where** [Proof](../03-research/phase-2287-internal-spin-reference/GATE.md)

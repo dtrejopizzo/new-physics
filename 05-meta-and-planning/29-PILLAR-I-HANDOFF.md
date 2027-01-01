@@ -564,3 +564,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2285](../03-research/phase-2285-sector-certificate/LAW.md) Sector controls certify aggregate defect. The sharp worst-case squared risk has an additive defect power 4/3 despite arbitrary unresolved gain variation. Priority open.
 
 [2286](../03-research/phase-2286-paired-gain-audit/LAW.md) Paired controls certify attenuated gain under a resolution condition. Arbitrary unresolved variation defeats any fixed absolutely continuous pairing on this interface. Priority open.
+
+[2287](../03-research/phase-2287-internal-spin-reference/LAW.md) One pair and a local polarized ancilla give a common reference and both quadratures, retaining sharp N^(−2/5) squared risk on a signal margin class. Priority open.

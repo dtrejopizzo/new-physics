@@ -11321,3 +11321,12 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | PG2286I | Uniform marginals with coordinate separation at most 2/K. | PROVED | DERIVED | [Proof](../03-research/phase-2286-paired-gain-audit/APERTURE.md) |
 | PG2286J | Quadratic derivative order necessary for deterministic proximity. | PROVED | DERIVED | [Proof](../03-research/phase-2286-paired-gain-audit/APERTURE.md) |
 | PG2286K | 80000 preparations give tails below 1/100 for the stated coarse gate. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2286-paired-gain-audit/APERTURE.md) |
+| IS2287A | Requires shared response after all controls. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2287-internal-spin-reference/LAW.md) |
+| IS2287B | One parity observable carries an offset and both quadratures. | PROVED | DERIVED | [Proof](../03-research/phase-2287-internal-spin-reference/LAW.md) |
+| IS2287C | Balanced maximum p^(5/2) for p=(√5−1)/2 in the specified family. | PROVED | DERIVED | [Proof](../03-research/phase-2287-internal-spin-reference/LAW.md) |
+| IS2287D | Upper squared order N^(−2/5) on accepted records in the stated sense. | PROVED | DERIVED | [Proof](../03-research/phase-2287-internal-spin-reference/LAW.md) |
+| IS2287E | Matching lower order in the fixed analyzer experiment. | PROVED | DERIVED | [Proof](../03-research/phase-2287-internal-spin-reference/LAW.md) |
+| IS2287F | Simultaneous bound vacuous at stated 100000 example. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2287-internal-spin-reference/LAW.md) |
+| IS2287G | Unital local products alone lose the sign on this parity interface. | NO-GO | DERIVED | [Proof](../03-research/phase-2287-internal-spin-reference/LAW.md) |
+| IS2287H | Leakage and device costs open. | OPEN | DERIVED | [Proof](../03-research/phase-2287-internal-spin-reference/LAW.md) |
+| IS2287I | At 100000 pairs false acceptance below 1/250 and false rejection below 4/250 at stated margins. | PROVED | DERIVED | [Proof](../03-research/phase-2287-internal-spin-reference/GATE.md) |

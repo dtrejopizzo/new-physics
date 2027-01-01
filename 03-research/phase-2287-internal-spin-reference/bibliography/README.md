@@ -1,0 +1,2 @@
+# Prior screen
+2027-01-01. Local GS physics snapshot 1828-physics-audit.md. Title queries exchange gate, spin exchange and self-calibrating tomography. Pan Zeming, Tan Naiming, Gao Chao, Yao Zhihai and Wang Xiaoqian, [Spin exchange of two spin-1/2 atoms](https://arxiv.org/abs/2510.10091), 2025, adjacent title only. No result imported. Read before proof. Full texts, joint observables, qubit channels, detector symmetrization and priority remain open.
