@@ -75482,3 +75482,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Noncommuting window.
 - **Reopens if** Known multiplier.
 - **Where** [Proof](../03-research/phase-2309-heralded-pair/LAW.md)
+
+### 2310-1 — Contract
+- **Target** Thermal law
+- **Idea** Fix temperature. Scale the aperture.
+- **Outcome** CONDITIONAL. Known Fermi occupation required.
+- **Why it stops** Fixed positive temperature.
+- **Reopens if** Unknown temperature.
+- **Where** [Proof](../03-research/phase-2310-thermal-inverse/LAW.md)
+
+### 2310-2 — Kernel
+- **Target** Modulus
+- **Idea** Compare normalized images. Bound powers.
+- **Outcome** PROVED. Sharp deterministic exponent arctan(θ)/π.
+- **Why it stops** Not a sample rate.
+- **Reopens if** Noisy record.
+- **Where** [Proof](../03-research/phase-2310-thermal-inverse/LAW.md)
+
+### 2310-3 — Score
+- **Target** Continuation
+- **Idea** Weight analytic extensions. Sum spectral shells.
+- **Outcome** PROVED. One-rail factorization at endpoint exponent.
+- **Why it stops** Known shift.
+- **Reopens if** Other filters.
+- **Where** [Proof](../03-research/phase-2310-thermal-inverse/LAW.md)
+
+### 2310-4 — Graph
+- **Target** Trace
+- **Idea** Interpolate powers. Normalize.
+- **Outcome** PROVED. Same exponent for mixed pair trace distance.
+- **Why it stops** Transmission floor.
+- **Reopens if** Weak transmission.
+- **Where** [Proof](../03-research/phase-2310-thermal-inverse/LAW.md)
+
+### 2310-5 — Shape
+- **Target** Sharpness
+- **Idea** Cancel endpoint poles. Match flags.
+- **Outcome** PROVED. No larger exponent even for products.
+- **Why it stops** Asymptotic.
+- **Reopens if** Finite constants.
+- **Where** [Proof](../03-research/phase-2310-thermal-inverse/LAW.md)
+
+### 2310-6 — Risk
+- **Target** Statistics
+- **Idea** Fit feasible images. Couple affinities.
+- **Outcome** PROVED. Upper power alpha over ten and lower alpha over two with logarithm.
+- **Why it stops** Gap.
+- **Reopens if** Targeted estimators.
+- **Where** [Proof](../03-research/phase-2310-thermal-inverse/LAW.md)
+
+### 2310-7 — Shift
+- **Target** Checks
+- **Idea** Bound rows. Compare powers.
+- **Outcome** NUMERICAL. 128 truncated checks.
+- **Why it stops** Finite sums.
+- **Reopens if** Other weights.
+- **Where** [Proof](../03-research/phase-2310-thermal-inverse/LAW.md)
+
+### 2310-8 — Blocking
+- **Target** Gap
+- **Idea** Target shifted parts. Bound variance.
+- **Outcome** OPEN. Sharp statistical power open.
+- **Why it stops** Global modulus only.
+- **Reopens if** Direct functional design.
+- **Where** [Proof](../03-research/phase-2310-thermal-inverse/LAW.md)

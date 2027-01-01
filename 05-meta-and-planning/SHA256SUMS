@@ -4732,3 +4732,5 @@ b46a1b43aa14c7079660810611929b3c9af6ae9ad19dcef0dacc85087ff4defb  03-research/ph
 9c01664828b9cc87ebb61cdd6a034cb08535085755d52c4e9211224cb8efe1bb  03-research/phase-2308-centered-sea/experiments/control.txt
 bca6891326656410c03d2e92191b40a5a79d99d8105e0f9971c5302537b58257  03-research/phase-2309-heralded-pair/checks/control.py
 4dd73046d402f16243093a3a9d21a3f5ebe0e32526e28b1e2b220eccb232141b  03-research/phase-2309-heralded-pair/experiments/control.txt
+ef15b3ea849b0e84c44d5fa6d19f690d85097cdadcb242ed2ecc66d169968fff  03-research/phase-2310-thermal-inverse/checks/control.py
+494d0db851f39000f031afb6301b80f515fa50ce1e31ce6d8d075ceba1a56b2d  03-research/phase-2310-thermal-inverse/experiments/control.txt

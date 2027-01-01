@@ -610,3 +610,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2308](../03-research/phase-2308-centered-sea/LAW.md) Short-lag sea calibration retains sharp gated risk under unknown balanced occupations with a separate source port. Priority open.
 
 [2309](../03-research/phase-2309-heralded-pair/LAW.md) Direct heralded addition identifies the two-sided hole-filtered excess at the sharp uniform rate with all rejected attempts charged. Priority open.
+
+[2310](../03-research/phase-2310-thermal-inverse/LAW.md) Known thermal inversion has sharp deterministic aperture exponent arctan(θ)/π. Finite-attempt powers remain separated. Priority open.

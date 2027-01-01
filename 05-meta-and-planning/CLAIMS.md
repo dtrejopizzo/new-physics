@@ -11523,3 +11523,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | HP2309F | Energy does not bound creation norm. | NO-GO | DERIVED | [Proof](../03-research/phase-2309-heralded-pair/LAW.md) |
 | HP2309G | 32 exact matrix entries. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2309-heralded-pair/LAW.md) |
 | HP2309H | Bare stability open. | OPEN | DERIVED | [Proof](../03-research/phase-2309-heralded-pair/LAW.md) |
+| TI2310A | Known Fermi occupation required. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2310-thermal-inverse/LAW.md) |
+| TI2310B | Sharp deterministic exponent arctan(θ)/π. | PROVED | DERIVED | [Proof](../03-research/phase-2310-thermal-inverse/LAW.md) |
+| TI2310C | One-rail factorization at endpoint exponent. | PROVED | DERIVED | [Proof](../03-research/phase-2310-thermal-inverse/LAW.md) |
+| TI2310D | Same exponent for mixed pair trace distance. | PROVED | DERIVED | [Proof](../03-research/phase-2310-thermal-inverse/LAW.md) |
+| TI2310E | No larger exponent even for products. | PROVED | DERIVED | [Proof](../03-research/phase-2310-thermal-inverse/LAW.md) |
+| TI2310F | Upper power alpha over ten and lower alpha over two with logarithm. | PROVED | DERIVED | [Proof](../03-research/phase-2310-thermal-inverse/LAW.md) |
+| TI2310G | 128 truncated checks. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2310-thermal-inverse/LAW.md) |
+| TI2310H | Sharp statistical power open. | OPEN | DERIVED | [Proof](../03-research/phase-2310-thermal-inverse/LAW.md) |
