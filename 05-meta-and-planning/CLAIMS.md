@@ -10847,3 +10847,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | AC2231F | The exact-phase oracle pays half the zero-or-one-bright probability. | PROVED | DERIVED | [Proof](../03-research/phase-2231-adaptive-phase-cut/LAW.md) |
 | AC2231G | Feedback invalidates the predetermined-cut extension. | NO-GO | DERIVED | [Proof](../03-research/phase-2231-adaptive-phase-cut/LAW.md) |
 | AC2231H | At .015 radian drift risk is below .003216. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2231-adaptive-phase-cut/LAW.md) |
+| CV2232A | Ideal instruments respect the block decision order. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2232-causal-phase-value/LAW.md) |
+| CV2232B | A finite causal SDP gives exact minimax risk. | PROVED | DERIVED | [Proof](../03-research/phase-2232-causal-phase-value/LAW.md) |
+| CV2232C | Covariant seeds suffice for worst-case loss. | PROVED | DERIVED | [Proof](../03-research/phase-2232-causal-phase-value/LAW.md) |
+| CV2232D | An exact-angle block oracle attains half the outage mass. | PROVED | DERIVED | [Proof](../03-research/phase-2232-causal-phase-value/LAW.md) |
+| CV2232E | A strictly positive correction excludes oracle equality. | PROVED | DERIVED | [Proof](../03-research/phase-2232-causal-phase-value/LAW.md) |
+| CV2232F | Ideal joint halves need only one role change. | PROVED | DERIVED | [Proof](../03-research/phase-2232-causal-phase-value/LAW.md) |
+| CV2232G | Two-state matrices price both bounds. | PROVED | DERIVED | [Proof](../03-research/phase-2232-causal-phase-value/LAW.md) |
+| CV2232H | Upper and lower differ by less than tenfold. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2232-causal-phase-value/LAW.md) |

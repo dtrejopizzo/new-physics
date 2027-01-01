@@ -70074,3 +70074,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Model.
 - **Reopens if** Measured response.
 - **Where** [Proof](../03-research/phase-2231-adaptive-phase-cut/LAW.md)
+
+### 2232-1 — Clock
+- **Target** Which clock?
+- **Idea** Choose before each block. Hide brightness.
+- **Outcome** CONDITIONAL. Ideal instruments respect the block decision order.
+- **Why it stops** Zero drift.
+- **Reopens if** Clock change.
+- **Where** [Proof](../03-research/phase-2232-causal-phase-value/LAW.md)
+
+### 2232-2 — Causality
+- **Target** What causal law?
+- **Idea** Pull back prefix effects. Realize square-root filters.
+- **Outcome** PROVED. A finite causal SDP gives exact minimax risk.
+- **Why it stops** Huge dimensions.
+- **Reopens if** Compression.
+- **Where** [Proof](../03-research/phase-2232-causal-phase-value/LAW.md)
+
+### 2232-3 — Symmetry
+- **Target** How to remove angles?
+- **Idea** Rotate each chosen role. Integrate reports.
+- **Outcome** PROVED. Covariant seeds suffice for worst-case loss.
+- **Why it stops** Full rotation freedom.
+- **Reopens if** Restricted analyzers.
+- **Where** [Proof](../03-research/phase-2232-causal-phase-value/LAW.md)
+
+### 2232-4 — Oracle
+- **Target** Which oracle?
+- **Idea** Count occupied blocks. Switch on first occupation.
+- **Outcome** PROVED. An exact-angle block oracle attains half the outage mass.
+- **Why it stops** Ideal flags.
+- **Reopens if** Hidden positions.
+- **Where** [Proof](../03-research/phase-2232-causal-phase-value/LAW.md)
+
+### 2232-5 — Bursts
+- **Target** Can the hidden receiver reach it?
+- **Idea** Mix short internal runs. Bound trace distance.
+- **Outcome** PROVED. A strictly positive correction excludes oracle equality.
+- **Why it stops** Selected strata.
+- **Reopens if** More hidden patterns.
+- **Where** [Proof](../03-research/phase-2232-causal-phase-value/LAW.md)
+
+### 2232-6 — Receiver
+- **Target** Which feasible readout?
+- **Idea** Project onto symmetric halves. Decode the azimuth.
+- **Outcome** PROVED. Ideal joint halves need only one role change.
+- **Why it stops** Collective operations.
+- **Reopens if** Passive reduction.
+- **Where** [Proof](../03-research/phase-2232-causal-phase-value/LAW.md)
+
+### 2232-7 — Transfers
+- **Target** What path weights?
+- **Idea** Propagate endpoint counts. Split ties.
+- **Outcome** PROVED. Two-state matrices price both bounds.
+- **Why it stops** Markov law.
+- **Reopens if** Drift.
+- **Where** [Proof](../03-research/phase-2232-causal-phase-value/LAW.md)
+
+### 2232-8 — Replay
+- **Target** Which bracket?
+- **Idea** Round transfer entries. Enclose square roots.
+- **Outcome** NUMERICAL. Upper and lower differ by less than tenfold.
+- **Why it stops** Ideal processing.
+- **Reopens if** Electronic implementation.
+- **Where** [Proof](../03-research/phase-2232-causal-phase-value/LAW.md)
