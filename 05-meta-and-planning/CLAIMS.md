@@ -10815,3 +10815,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | IC2227F | Spacing 2000 forces risk above .00451 for blind readers. | NO-GO | DERIVED | [Proof](../03-research/phase-2227-integrated-charge/LAW.md) |
 | IC2227G | Eight-slot risk is below .003395. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2227-integrated-charge/LAW.md) |
 | IC2227H | An 800 ps reset is compatible with a 50 ps selector assumption. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2227-integrated-charge/LAW.md) |
+| SC2228A | Overlapping currents enter separate noisy role channels. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2228-synchronous-charge/LAW.md) |
+| SC2228B | A smooth gate cancels the known pole exactly. | PROVED | DERIVED | [Proof](../03-research/phase-2228-synchronous-charge/LAW.md) |
+| SC2228C | Universal exact inversion fails for nonzero compact tests. | NO-GO | DERIVED | [Proof](../03-research/phase-2228-synchronous-charge/LAW.md) |
+| SC2228D | Residual per block is at most 3.1 times pole error. | PROVED | DERIVED | [Proof](../03-research/phase-2228-synchronous-charge/LAW.md) |
+| SC2228E | Projected noise admits a finite variance proxy. | PROVED | DERIVED | [Proof](../03-research/phase-2228-synchronous-charge/LAW.md) |
+| SC2228F | Mismatch permits disjoint sufficient tests. | PROVED | DERIVED | [Proof](../03-research/phase-2228-synchronous-charge/LAW.md) |
+| SC2228G | Full-slot risk below .003412 at .01 slot error. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2228-synchronous-charge/LAW.md) |
+| SC2228H | At 100 ps spacing the full-width certificate allows 1 ps pole mismatch. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2228-synchronous-charge/LAW.md) |

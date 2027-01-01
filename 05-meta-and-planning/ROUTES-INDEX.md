@@ -69818,3 +69818,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Hypothetical.
 - **Reopens if** Measured electronics.
 - **Where** [Proof](../03-research/phase-2227-integrated-charge/LAW.md)
+
+### 2228-1 — Current
+- **Target** Which current?
+- **Idea** Filter signed arrivals. Blank guards.
+- **Outcome** CONDITIONAL. Overlapping currents enter separate noisy role channels.
+- **Why it stops** Linear front end.
+- **Reopens if** Saturation.
+- **Where** [Proof](../03-research/phase-2228-synchronous-charge/LAW.md)
+
+### 2228-2 — Weight
+- **Target** Which weights?
+- **Idea** Integrate by parts. Bound filter energy.
+- **Outcome** PROVED. A smooth gate cancels the known pole exactly.
+- **Why it stops** Single pole.
+- **Reopens if** Higher order.
+- **Where** [Proof](../03-research/phase-2228-synchronous-charge/LAW.md)
+
+### 2228-3 — Inversion
+- **Target** Can one weight invert two poles?
+- **Idea** Test impulses. Differentiate the response.
+- **Outcome** NO-GO. Universal exact inversion fails for nonzero compact tests.
+- **Why it stops** Exact equality.
+- **Reopens if** Extra channels.
+- **Where** [Proof](../03-research/phase-2228-synchronous-charge/LAW.md)
+
+### 2228-4 — Spill
+- **Target** How much spill?
+- **Idea** Extract common gain. Bound taper current.
+- **Outcome** PROVED. Residual per block is at most 3.1 times pole error.
+- **Why it stops** Constant pole.
+- **Reopens if** Drift.
+- **Where** [Proof](../03-research/phase-2228-synchronous-charge/LAW.md)
+
+### 2228-5 — Timing
+- **Target** What timing noise?
+- **Idea** Average harmonics. Bound the slots.
+- **Outcome** PROVED. Projected noise admits a finite variance proxy.
+- **Why it stops** Independent electronics.
+- **Reopens if** Shared noise.
+- **Where** [Proof](../03-research/phase-2228-synchronous-charge/LAW.md)
+
+### 2228-6 — Risk
+- **Target** How to control outages?
+- **Idea** Dominate by ideal tests. Propagate bright chunks.
+- **Outcome** PROVED. Mismatch permits disjoint sufficient tests.
+- **Why it stops** Empty guards.
+- **Reopens if** Guard leakage.
+- **Where** [Proof](../03-research/phase-2228-synchronous-charge/LAW.md)
+
+### 2228-7 — Replay
+- **Target** Which tolerance?
+- **Idea** Compare rational bounds. Charge startup.
+- **Outcome** NUMERICAL. Full-slot risk below .003412 at .01 slot error.
+- **Why it stops** Calibration assumed.
+- **Reopens if** Measured tolerances.
+- **Where** [Proof](../03-research/phase-2228-synchronous-charge/LAW.md)
+
+### 2228-8 — Scope
+- **Target** Which hardware price?
+- **Idea** Scale gates. Account for conversion.
+- **Outcome** CONDITIONAL. At 100 ps spacing the full-width certificate allows 1 ps pole mismatch.
+- **Why it stops** Hypothetical.
+- **Reopens if** Calibration data.
+- **Where** [Proof](../03-research/phase-2228-synchronous-charge/LAW.md)
