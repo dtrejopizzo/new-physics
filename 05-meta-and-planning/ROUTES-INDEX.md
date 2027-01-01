@@ -75738,3 +75738,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** No sharp lower.
 - **Reopens if** Sketch design.
 - **Where** [Proof](../03-research/phase-2313-replica-calibration/LAW.md)
+
+### 2314-1 — Scope
+- **Target** Scope
+- **Idea** Price all calibration. Compare powers.
+- **Outcome** PROVED. Improved upper power at fixed temperature.
+- **Why it stops** Lower gap.
+- **Reopens if** New converse.
+- **Where** [Proof](../03-research/phase-2314-detail-sketch/LAW.md)
+
+### 2314-2 — Pilot
+- **Target** Pilot
+- **Idea** Monitor both anchors. Stop on accumulated mass.
+- **Outcome** PROVED. Pilot and remainder share one floor.
+- **Why it stops** Private choices.
+- **Reopens if** Leaked roles.
+- **Where** [Proof](../03-research/phase-2314-detail-sketch/LAW.md)
+
+### 2314-3 — Linear
+- **Target** Linear
+- **Idea** Normalize details. Estimate slope.
+- **Outcome** PROVED. Directional error order inverse K squared up to logs.
+- **Why it stops** Fixed directions.
+- **Reopens if** Adaptive tests.
+- **Where** [Proof](../03-research/phase-2314-detail-sketch/LAW.md)
+
+### 2314-4 — Square
+- **Target** Square
+- **Idea** Refine hat averages. Drop small row sums.
+- **Outcome** PROVED. Sparse difference forms suffice.
+- **Why it stops** Lipschitz.
+- **Reopens if** Other classes.
+- **Where** [Proof](../03-research/phase-2314-detail-sketch/LAW.md)
+
+### 2314-5 — Sketch
+- **Target** Sketch
+- **Idea** Pair random signs. Allocate frequency labels.
+- **Outcome** PROVED. Signed queries have controlled second moment.
+- **Why it stops** No finite menu.
+- **Reopens if** Digital restrictions.
+- **Where** [Proof](../03-research/phase-2314-detail-sketch/LAW.md)
+
+### 2314-6 — Noise
+- **Target** Noise
+- **Idea** Order time products. Bound covariance.
+- **Outcome** PROVED. Weak square error order inverse K squared up to logs.
+- **Why it stops** Upper only.
+- **Reopens if** Lower bound.
+- **Where** [Proof](../03-research/phase-2314-detail-sketch/LAW.md)
+
+### 2314-7 — Signal
+- **Target** Signal
+- **Idea** Use one correction per term. Price separate scales.
+- **Outcome** PROVED. Matches nominal power above and at one quarter.
+- **Why it stops** No necessity.
+- **Reopens if** Sharper method.
+- **Where** [Proof](../03-research/phase-2314-detail-sketch/LAW.md)
+
+### 2314-8 — Gap
+- **Target** Gap
+- **Idea** Test lower bounds. Include repeated sketches.
+- **Outcome** OPEN. Low-temperature gap remains.
+- **Why it stops** No converse.
+- **Reopens if** Adaptive lower family.
+- **Where** [Proof](../03-research/phase-2314-detail-sketch/LAW.md)

@@ -618,3 +618,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2312](../03-research/phase-2312-weak-calibration/LAW.md) Weak thermal calibration matches the nominal power for Lipschitz profiles at alpha at least 0.3 and gives a smoothness-dependent bound below. Priority open.
 
 [2313](../03-research/phase-2313-replica-calibration/LAW.md) Second-order replica correction matches the nominal thermal power for Lipschitz profiles at alpha at least 11/40. Priority open.
+
+[2314](../03-research/phase-2314-detail-sketch/LAW.md) Local quadratic sketches improve the Lipschitz thermal upper power to min(1/10,2α/5), matching nominal performance for α at least one quarter. Priority open.

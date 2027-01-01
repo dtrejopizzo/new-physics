@@ -11555,3 +11555,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | RC2313F | Directional bias order n to minus four elevenths up to logs. | PROVED | DERIVED | [Proof](../03-research/phase-2313-replica-calibration/LAW.md) |
 | RC2313G | Nominal exponent at alpha at least 11/40. | PROVED | DERIVED | [Proof](../03-research/phase-2313-replica-calibration/LAW.md) |
 | RC2313H | Remaining power gap open. | OPEN | DERIVED | [Proof](../03-research/phase-2313-replica-calibration/LAW.md) |
+| DK2314A | Improved upper power at fixed temperature. | PROVED | DERIVED | [Proof](../03-research/phase-2314-detail-sketch/LAW.md) |
+| DK2314B | Pilot and remainder share one floor. | PROVED | DERIVED | [Proof](../03-research/phase-2314-detail-sketch/LAW.md) |
+| DK2314C | Directional error order inverse K squared up to logs. | PROVED | DERIVED | [Proof](../03-research/phase-2314-detail-sketch/LAW.md) |
+| DK2314D | Sparse difference forms suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2314-detail-sketch/LAW.md) |
+| DK2314E | Signed queries have controlled second moment. | PROVED | DERIVED | [Proof](../03-research/phase-2314-detail-sketch/LAW.md) |
+| DK2314F | Weak square error order inverse K squared up to logs. | PROVED | DERIVED | [Proof](../03-research/phase-2314-detail-sketch/LAW.md) |
+| DK2314G | Matches nominal power above and at one quarter. | PROVED | DERIVED | [Proof](../03-research/phase-2314-detail-sketch/LAW.md) |
+| DK2314H | Low-temperature gap remains. | OPEN | DERIVED | [Proof](../03-research/phase-2314-detail-sketch/LAW.md) |
