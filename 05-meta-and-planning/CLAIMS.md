@@ -10783,3 +10783,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | MS2223F | Persistence separates rare-event rates. | PROVED | DERIVED | [Proof](../03-research/phase-2223-memory-phase-stream/LAW.md) |
 | MS2223G | Local substitution fails even with classical memory. | NO-GO | DERIVED | [Proof](../03-research/phase-2223-memory-phase-stream/LAW.md) |
 | MS2223H | At 1000 cells iid success is below 4.01e-20 and persistent success exceeds .03679. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2223-memory-phase-stream/LAW.md) |
+| HP2224A | References identify the shared contrast. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2224-hidden-phase-information/LAW.md) |
+| HP2224B | Quantum phase weights are posterior second moments. | PROVED | DERIVED | [Proof](../03-research/phase-2224-hidden-phase-information/LAW.md) |
+| HP2224C | Sharp local variance is 1/U+1/V. | PROVED | DERIVED | [Proof](../03-research/phase-2224-hidden-phase-information/LAW.md) |
+| HP2224D | All-Y and optimal iid information are bounded by np²/4. | PROVED | DERIVED | [Proof](../03-research/phase-2224-hidden-phase-information/LAW.md) |
+| HP2224E | Gated difference information equals A²/(24P). | PROVED | DERIVED | [Proof](../03-research/phase-2224-hidden-phase-information/LAW.md) |
+| HP2224F | 1250 blocks price a shared slope under resets. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2224-hidden-phase-information/LAW.md) |
+| HP2224G | Independent uniform phases erase shift information. | NO-GO | DERIVED | [Proof](../03-research/phase-2224-hidden-phase-information/LAW.md) |
+| HP2224H | Budget adjusted local ratio exceeds 4.21 against iid. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2224-hidden-phase-information/LAW.md) |

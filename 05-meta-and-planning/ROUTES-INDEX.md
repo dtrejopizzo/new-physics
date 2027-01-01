@@ -69562,3 +69562,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Score event only.
 - **Reopens if** Experimental data.
 - **Where** [Proof](../03-research/phase-2223-memory-phase-stream/LAW.md)
+
+### 2224-1 — Angles
+- **Target** Which angles?
+- **Idea** Measure two quadratures. Divide phase factors.
+- **Outcome** CONDITIONAL. References identify the shared contrast.
+- **Why it stops** Repeated inputs.
+- **Reopens if** Unknown reference.
+- **Where** [Proof](../03-research/phase-2224-hidden-phase-information/LAW.md)
+
+### 2224-2 — Metric
+- **Target** Which metric?
+- **Idea** Diagonalize at lock. Condition on neighboring signs.
+- **Outcome** PROVED. Quantum phase weights are posterior second moments.
+- **Why it stops** Binary brightness.
+- **Reopens if** Coherent paths.
+- **Where** [Proof](../03-research/phase-2224-hidden-phase-information/LAW.md)
+
+### 2224-3 — Offset
+- **Target** What offset cost?
+- **Idea** Project scores. Measure the contrast observable.
+- **Outcome** PROVED. Sharp local variance is 1/U+1/V.
+- **Why it stops** Nominal law.
+- **Reopens if** Uniform efficiency.
+- **Where** [Proof](../03-research/phase-2224-hidden-phase-information/LAW.md)
+
+### 2224-4 — Control
+- **Target** What control?
+- **Idea** Differentiate fair signs. Balance allocations.
+- **Outcome** PROVED. All-Y and optimal iid information are bounded by np²/4.
+- **Why it stops** Local lock.
+- **Reopens if** Adaptive settings.
+- **Where** [Proof](../03-research/phase-2224-hidden-phase-information/LAW.md)
+
+### 2224-5 — Schedule
+- **Target** What passive schedule?
+- **Idea** Gate on eight diagnostics. Randomize roles.
+- **Outcome** PROVED. Gated difference information equals A²/(24P).
+- **Why it stops** Repeated blocks.
+- **Reopens if** Dependent blocks.
+- **Where** [Proof](../03-research/phase-2224-hidden-phase-information/LAW.md)
+
+### 2224-6 — Training
+- **Target** How much training?
+- **Idea** Compute pair moments. Bound training error.
+- **Outcome** CONDITIONAL. 1250 blocks price a shared slope under resets.
+- **Why it stops** Nominal offset.
+- **Reopens if** Drift.
+- **Where** [Proof](../03-research/phase-2224-hidden-phase-information/LAW.md)
+
+### 2224-7 — Limits
+- **Target** Uniform gain?
+- **Idea** Average phase. Rotate the lock.
+- **Outcome** NO-GO. Independent uniform phases erase shift information.
+- **Why it stops** Common shift.
+- **Reopens if** Structured phases.
+- **Where** [Proof](../03-research/phase-2224-hidden-phase-information/LAW.md)
+
+### 2224-8 — Replay
+- **Target** What finite ratio?
+- **Idea** Propagate hidden weights. Count training.
+- **Outcome** NUMERICAL. Budget adjusted local ratio exceeds 4.21 against iid.
+- **Why it stops** Ideal orbitals.
+- **Reopens if** Hardware costs.
+- **Where** [Proof](../03-research/phase-2224-hidden-phase-information/LAW.md)

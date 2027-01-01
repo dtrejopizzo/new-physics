@@ -1,0 +1,7 @@
+12-cell quantum contrast information floor in 1e-6 units 295865
+pilot acceptance floor in 1e-6 units 103012
+32-cell passive contrast information floor in 1e-6 units 561374
+ratio to best iid allocation floor in 1e-6 units 7017176
+training failure upper floor in 1e-6 units 42725
+randomized contrast information floor in 1e-6 units 561374
+budget adjusted local slope ratio floor in 1e-6 units 4210308

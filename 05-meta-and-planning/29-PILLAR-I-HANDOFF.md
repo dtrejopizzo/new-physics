@@ -432,3 +432,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2222](../03-research/phase-2222-threshold-exponent/LAW.md) Two prices determine the collective partial decoding exponent for iid finite records, including selective abstention. Priority open.
 
 [2223](../03-research/phase-2223-memory-phase-stream/LAW.md) Block prices certify partial-hit exponents under two-sided factorization. Markov visibility changes continuous phase tails at fixed local calibration. Priority open.
+
+[2224](../03-research/phase-2224-hidden-phase-information/LAW.md) Hidden brightness gives a conditional second-moment quantum metric. Compatible counters retain a local contrast information ratio above 4.21 against iid visibility including training. Priority open.
