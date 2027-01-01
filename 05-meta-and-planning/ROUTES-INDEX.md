@@ -76506,3 +76506,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Finite controls.
 - **Reopens if** Other corruption.
 - **Where** [Proof](../03-research/phase-2328-coincidence-floor/LAW.md)
+
+### 2329-1 — Scope
+- **Target** Scope
+- **Idea** Restore ideal bits. Keep complex calibration.
+- **Outcome** CONDITIONAL. Stationary thermal aperture model.
+- **Why it stops** No false clicks.
+- **Reopens if** Corrupted records.
+- **Where** [Proof](../03-research/phase-2329-dark-bin/LAW.md)
+
+### 2329-2 — Expansion
+- **Target** Expansion
+- **Idea** Localize output intervals. Bound shifted outputs.
+- **Outcome** PROVED. Bin power matches thermal converse.
+- **Why it stops** Compact temperature range.
+- **Reopens if** Moving bath.
+- **Where** [Proof](../03-research/phase-2329-dark-bin/LAW.md)
+
+### 2329-3 — Bands
+- **Target** Bands
+- **Idea** Use local Fourier rows. Remove negative tail.
+- **Outcome** PROVED. Positive groups have inverse frequency analysis bound.
+- **Why it stops** Positive support.
+- **Reopens if** Spectral leakage.
+- **Where** [Proof](../03-research/phase-2329-dark-bin/LAW.md)
+
+### 2329-4 — Omission
+- **Target** Omission
+- **Idea** Bound restricted rectangles. Apply spectator estimates.
+- **Outcome** PROVED. Tuple bound exp(−αb)/R.
+- **Why it stops** Energy floor and caps.
+- **Reopens if** Other energy classes.
+- **Where** [Proof](../03-research/phase-2329-dark-bin/LAW.md)
+
+### 2329-5 — Calibration
+- **Target** Calibration
+- **Idea** Tune inverse resolution. Contract directional errors.
+- **Outcome** PROVED. Calibration cost R n^(−2/5) before amplification.
+- **Why it stops** Private settings.
+- **Reopens if** Public settings.
+- **Where** [Proof](../03-research/phase-2329-dark-bin/LAW.md)
+
+### 2329-6 — Counts
+- **Target** Counts
+- **Idea** Average joint overlaps. Price each coincidence.
+- **Outcome** PROVED. Root trial cost R^(3/2) before correction.
+- **Why it stops** Ideal blanks.
+- **Reopens if** Independent false counts.
+- **Where** [Proof](../03-research/phase-2329-dark-bin/LAW.md)
+
+### 2329-7 — Cutoffs
+- **Target** Cutoffs
+- **Idea** Retain two budgets. Normalize both masses.
+- **Outcome** PROVED. Thermal power throughout.
+- **Why it stops** Fixed bin.
+- **Reopens if** Variable bins.
+- **Where** [Proof](../03-research/phase-2329-dark-bin/LAW.md)
+
+### 2329-8 — Checks
+- **Target** Checks
+- **Idea** Check rail costs. Enumerate cutoff grids.
+- **Outcome** NUMERICAL. 7203 scale and 45750 allocation checks.
+- **Why it stops** Finite controls.
+- **Reopens if** Changed scales.
+- **Where** [Proof](../03-research/phase-2329-dark-bin/LAW.md)

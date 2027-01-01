@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2329-dark-bin/checks/control.py": ("f54e5b5712c0033dfcabb7555464585c3b7f115e68639c01a5dcd133f8c26b9d", "03-research/phase-2329-dark-bin/experiments/control.txt"),
     "03-research/phase-2328-coincidence-floor/checks/control.py": ("55501909191ba3f2d4c68e6f042894d7aa6696f3376ac323398c2acf8e3d8003", "03-research/phase-2328-coincidence-floor/experiments/control.txt"),
     "03-research/phase-2327-bin-contraction/checks/control.py": ("44ede798f0850c1138c89ca80cd7281bdbce148fa106344a085073ff08435d08", "03-research/phase-2327-bin-contraction/experiments/control.txt"),
     "03-research/phase-2326-common-carrier/checks/control.py": ("240d10b55af949b705362315b889ddd11c3fcc16270261849e412b30d14fd6f1", "03-research/phase-2326-common-carrier/experiments/control.txt"),

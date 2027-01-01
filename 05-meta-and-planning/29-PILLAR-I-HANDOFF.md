@@ -648,3 +648,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2327](../03-research/phase-2327-bin-contraction/LAW.md) Direct late-bin recovery beats full-state power for θ above one and matches the thermal converse through 2+√3. Priority open.
 
 [2328](../03-research/phase-2328-coincidence-floor/LAW.md) Matched continuum mixtures price independent false clicks at K⁸+p²K¹⁶ trials for fixed fractional precision. The ideal scalar gap remains. Priority open.
+
+[2329](../03-research/phase-2329-dark-bin/LAW.md) The ideal late-bin power is 2α/5 for every fixed positive temperature, including above the earlier crossover. Priority open.

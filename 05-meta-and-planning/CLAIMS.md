@@ -11651,3 +11651,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | CF2328D | Matching family risk over continuous correlation. | PROVED | DERIVED | [Proof](../03-research/phase-2328-coincidence-floor/LAW.md) |
 | CF2328E | Fixed false clicks worsen the full risk above tan(5π/16). | PROVED | DERIVED | [Proof](../03-research/phase-2328-coincidence-floor/LAW.md) |
 | CF2328F | 160 finite cell differences. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2328-coincidence-floor/LAW.md) |
+| DB2329A | Stationary thermal aperture model. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2329-dark-bin/LAW.md) |
+| DB2329B | Bin power matches thermal converse. | PROVED | DERIVED | [Proof](../03-research/phase-2329-dark-bin/LAW.md) |
+| DB2329C | Positive groups have inverse frequency analysis bound. | PROVED | DERIVED | [Proof](../03-research/phase-2329-dark-bin/LAW.md) |
+| DB2329D | Tuple bound exp(−αb)/R. | PROVED | DERIVED | [Proof](../03-research/phase-2329-dark-bin/LAW.md) |
+| DB2329E | Calibration cost R n^(−2/5) before amplification. | PROVED | DERIVED | [Proof](../03-research/phase-2329-dark-bin/LAW.md) |
+| DB2329F | Root trial cost R^(3/2) before correction. | PROVED | DERIVED | [Proof](../03-research/phase-2329-dark-bin/LAW.md) |
+| DB2329G | Thermal power throughout. | PROVED | DERIVED | [Proof](../03-research/phase-2329-dark-bin/LAW.md) |
+| DB2329H | 7203 scale and 45750 allocation checks. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2329-dark-bin/LAW.md) |
