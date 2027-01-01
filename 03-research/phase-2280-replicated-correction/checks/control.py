@@ -68,3 +68,50 @@ for y in product((-1,1),repeat=3):
         return (1+a[0]*z)*(1+a[1]*z)*(1+a[2]*z)
     assert likelihood(1)+likelihood(-1)-2==2*sum(a[j]*sum(a[:j]) for j in range(3))
 print('Walsh curvature orders 2..16, 99 moment exponents, 8 adaptive likelihood identities pass')
+
+# Gaussian variance interpolation, denominator and power checks.
+g0,r=Q(3,4),Q(1,8)
+L=g0*g0*(1-r*r)/(12*r)
+assert 0<L<Q(1,2)
+for D in (-1,1):
+    g=g0*(1-r*D)
+    assert Q(1,4)*Q(5,4)<g*g<1
+    assert -g/24+L*D/(2*g)==D*(g0*r/24+L/(2*g0*(1-r*r)))
+for i in range(1,301):
+    e=Q(i,3612)
+    t=1/(2+4*e)
+    assert Q(3,7)<t<Q(1,2)
+    k=2+e
+    n=9+e
+    q=floor((1+e)/(2*e))+1
+    assert 1-(k+2*e)*t==e*t>0
+    assert min(9+k-1,9+2*e,11)>n>2*(k-1)+k
+    assert 10+4*k-2*n-(k-1)/q==2*e-(1+e)/q>0
+    assert 2/n<Q(2,9)
+# Check heat derivative on a product with explicit path and one shared latent.
+# p_j = constant + lambda*c_j + u_j z + v_j z^2
+for sign in (-1,1):
+    poly={(0,0):Q(1)}
+    for j in range(1,5):
+        row={(0,0):Q(1,2),(1,0):Q(j,15),(0,1):Q(1,j+1),(0,2):Q(-j,20)}
+        new={}
+        for (a,b),x in poly.items():
+            for (c,d),y in row.items():
+                key=(a+c,b+d)
+                new[key]=new.get(key,0)+x*y
+        poly=new
+    def moment(b):
+        if b%2: return Q(0)
+        return Q(1) if not b else (b-1)*moment(b-2)
+    lam=Q(2,5)
+    v=1+lam*L*sign
+    for b in range(2,9,2):
+        assert (b//2)*moment(b)==Q(b*(b-1),2)*moment(b-2)
+    from math import comb
+    slope=sum(x*moment(b)*comb(b//2,j)*(L*sign)**j*(a+j)*lam**(a+j-1)
+              for (a,b),x in poly.items() for j in range(b//2+1) if a+j)
+    heat=sum(x*(a*lam**(a-1)*moment(b)*v**(b//2) if a else 0)
+             + (x*lam**a*L*sign*b*(b-1)*moment(b-2)*v**((b-2)//2)/2 if b>=2 else 0)
+             for (a,b),x in poly.items())
+    assert slope==heat
+print('signed cubic cancellation, 300 subcritical exponents and both Gaussian variance derivative signs pass')

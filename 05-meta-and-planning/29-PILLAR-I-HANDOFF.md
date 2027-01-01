@@ -550,3 +550,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2280 adaptive converse](../03-research/phase-2280-replicated-correction/ADAPTIVE.md) narrows the threshold interval to [3/7,1/2]. Priority open.
 
 [2280 projection](../03-research/phase-2280-replicated-correction/PROJECTION.md) gives a method-specific lower bound. Priority open.
+
+[2280 threshold](../03-research/phase-2280-replicated-correction/INTERPOLATION.md) The sharp equal-exponent damping threshold for regular exchange risk is 1/2 with unknown measurable visibility and one resolved time. Priority open.

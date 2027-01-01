@@ -73346,3 +73346,51 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Fixed angle submodel.
 - **Reopens if** Matched full length mixtures.
 - **Where** [Proof](../03-research/phase-2280-replicated-correction/PROJECTION.md)
+
+### 2280-22 — Endpoints
+- **Target** Can angle and damping move together?
+- **Idea** Use a Walsh visibility pattern. Taper clipped Gaussian fields.
+- **Outcome** PROVED. All realizations satisfy the specified class for large N.
+- **Why it stops** Measurable visibility.
+- **Reopens if** Calibrated source.
+- **Where** [Proof](../03-research/phase-2280-replicated-correction/INTERPOLATION.md)
+
+### 2280-23 — Interpolation
+- **Target** How compare adaptive mixtures?
+- **Idea** Differentiate Gaussian variance. Expand the likelihood product.
+- **Outcome** PROVED. Within-trial and cross-trial derivative sums suffice.
+- **Why it stops** Smooth path.
+- **Reopens if** Other prior.
+- **Where** [Proof](../03-research/phase-2280-replicated-correction/INTERPOLATION.md)
+
+### 2280-24 — Cancellation
+- **Target** Can every length be masked?
+- **Idea** Cancel the cubic mean. Bound Walsh leakage.
+- **Outcome** PROVED. Within-trial derivative sum vanishes in mean square.
+- **Why it stops** Bounded length.
+- **Reopens if** Unbounded controls.
+- **Where** [Proof](../03-research/phase-2280-replicated-correction/INTERPOLATION.md)
+
+### 2280-25 — Feedback
+- **Target** Can feedback resolve the covariance?
+- **Idea** Separate rank-one leading scores. Apply matrix moments.
+- **Outcome** PROVED. Cross-trial sum vanishes in mean square uniformly over policies.
+- **Why it stops** One resolved time.
+- **Reopens if** Additional timing.
+- **Where** [Proof](../03-research/phase-2280-replicated-correction/INTERPOLATION.md)
+
+### 2280-26 — Threshold
+- **Target** Is regular order possible below half?
+- **Idea** Compare distinct angle fields. Sum local testing risks.
+- **Outcome** PROVED. Regular minimax order holds exactly from exponent 1/2.
+- **Why it stops** Integrated-time model only.
+- **Reopens if** Changed experiment.
+- **Where** [Proof](../03-research/phase-2280-replicated-correction/INTERPOLATION.md)
+
+### 2280-27 — Controls
+- **Target** Check interpolation constants?
+- **Idea** Expand Gaussian moments. Test both signs.
+- **Outcome** NUMERICAL. 300 exponent checks and interpolation controls pass.
+- **Why it stops** Finite identities.
+- **Reopens if** Changed constants.
+- **Where** [Proof](../03-research/phase-2280-replicated-correction/INTERPOLATION.md)

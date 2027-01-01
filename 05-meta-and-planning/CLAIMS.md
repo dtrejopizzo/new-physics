@@ -11256,3 +11256,9 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | RC2280S | Required sixth-power variance fails for curvature-sensitive length-one correction above grid exponent two. | PROVED | DERIVED | [Proof](../03-research/phase-2280-replicated-correction/PROJECTION.md) |
 | RC2280T | Four Walsh sizes, 99 moment choices and eight adaptive identities pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2280-replicated-correction/PROJECTION.md) |
 | RC2280U | Threshold still in [3/7,1/2]. | OPEN | DERIVED | [Proof](../03-research/phase-2280-replicated-correction/PROJECTION.md) |
+| RC2280V | All realizations satisfy the specified class for large N. | PROVED | DERIVED | [Proof](../03-research/phase-2280-replicated-correction/INTERPOLATION.md) |
+| RC2280W | Within-trial and cross-trial derivative sums suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2280-replicated-correction/INTERPOLATION.md) |
+| RC2280X | Within-trial derivative sum vanishes in mean square. | PROVED | DERIVED | [Proof](../03-research/phase-2280-replicated-correction/INTERPOLATION.md) |
+| RC2280Y | Cross-trial sum vanishes in mean square uniformly over policies. | PROVED | DERIVED | [Proof](../03-research/phase-2280-replicated-correction/INTERPOLATION.md) |
+| RC2280Z | Regular minimax order holds exactly from exponent 1/2. | PROVED | DERIVED | [Proof](../03-research/phase-2280-replicated-correction/INTERPOLATION.md) |
+| RC2280AA | 300 exponent checks and interpolation controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2280-replicated-correction/INTERPOLATION.md) |

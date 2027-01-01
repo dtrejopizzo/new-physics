@@ -9,3 +9,6 @@ After RC2280J, test the possibility that projected measurements evade the full-g
 
 ## Compressed residual decision
 After RC2280N test whether randomized masks can estimate the missing quadratic term at smaller variance. Use a local continuum submodel with A fixed and a Walsh pattern in reciprocal visibility. Compare arbitrary adaptive length-one residual probes against full-grid variance using a second derivative of the transcript law. Require local curvature accuracy only for this correction. Do not extend the converse to biased final angle estimators or unrestricted lengths.
+
+## Full-length follow-up
+After RC2280U test a path of Gaussian damping variances with signed Walsh derivatives. Move angle and visibility together, targeting cancellation of the low-frequency cubic response at all lengths. Differentiate the adaptive transcript mixture, retaining both within-trial and across-trial terms. Require genuinely different angles, admissible continuous damping after tapering, uniform control of adaptive choices, and a lower rate strictly slower than the regular power for each fixed 3/7<t<1/2. Success would refute the original universal claim. Failure of a method-specific estimator alone does not close this phase.

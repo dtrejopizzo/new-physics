@@ -6,3 +6,6 @@
 
 ## Projection follow-up
 2027-01-01. GS physics snapshot 1828-physics-audit.md, title searches Hutchinson, randomized trace and random projection. Xiaoyu Liu, Jordi Tura and Johannes Knörzer, [Random Projections for Multi-Copy Quantum Algorithms](https://arxiv.org/abs/2606.20238), indexed 2026, adjacent title only. Project and context searches Hutchinson and random projection included 010 and 1006. No external result invoked. Adaptive quadratic sketching and matrix concentration priority remain open.
+
+## Full-length interpolation
+2027-01-01. Local GS physics snapshot 1828-physics-audit.md. Title queries adaptive tomography and Gaussian prior. Alireza Goldar, Zhen Qin, Zhihui Zhu, Zhe-Xuan Gong and Michael B. Wakin, [An Exponential Advantage for Adaptive Tomography of Structured States under Pauli Basis Measurements](https://arxiv.org/abs/2604.26043), indexed 2026, adjacent title only. Project and context searches Gaussian prior and Gaussian mixture included 009, 091, 2245. The Gaussian integration identity is derived locally. Full texts, versions, variance-mixture lower bounds, adjacent statistics and independent citation audit remain open.

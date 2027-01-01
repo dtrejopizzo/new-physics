@@ -6,7 +6,11 @@ Require an explicit bounded-length estimator with all replicas charged and a mat
 ## Starting point
 [Multiscale damping](../phase-2279-multiscale-damping/LAW.md) leaves a variance bias in fine pilot fits.
 ## Status
-OPEN
+CLOSED
+
+**Outcome** The sharp equal-exponent damping threshold for regular exchange risk is 1/2 with unknown measurable visibility and one resolved time.
+
+Read the [conclusion](FINAL-MEMO.md) and [full adaptive proof](INTERPOLATION.md), routes 2280-22 through 27. Earlier open bounds below are historical.
 ## Reading order
 [Design](DESIGN.md), [screen](bibliography/), [checks](checks/), [results](experiments/).
 
