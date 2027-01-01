@@ -76458,3 +76458,51 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Finite checks.
 - **Reopens if** Changed allocation.
 - **Where** [Proof](../03-research/phase-2327-bin-contraction/LAW.md)
+
+### 2328-1 — Noise
+- **Target** Noise
+- **Idea** Keep the success flag exact. Corrupt zero terminal bits independently.
+- **Outcome** CONDITIONAL. Known false-click probability including zero.
+- **Why it stops** Specified corruption.
+- **Reopens if** Other noise models.
+- **Where** [Proof](../03-research/phase-2328-coincidence-floor/LAW.md)
+
+### 2328-2 — Packets
+- **Target** Packets
+- **Idea** Translate projected packets. Mix with a common baseline.
+- **Outcome** PROVED. Equal marginals and bin derivative of order K^−2.
+- **Why it stops** Product mixture.
+- **Reopens if** Different sources.
+- **Where** [Proof](../03-research/phase-2328-coincidence-floor/LAW.md)
+
+### 2328-3 — Converse
+- **Target** Converse
+- **Idea** Bound overlaps by Bessel. Compare adaptive histories.
+- **Outcome** PROVED. Information bound O(K^−16/(K^−8+p²)) per trial.
+- **Why it stops** Slope limited.
+- **Reopens if** Other records.
+- **Where** [Proof](../03-research/phase-2328-coincidence-floor/LAW.md)
+
+### 2328-4 — Protocol
+- **Target** Protocol
+- **Idea** Select one high carrier. Invert the coincidence law.
+- **Outcome** PROVED. Matching family risk over continuous correlation.
+- **Why it stops** Known family.
+- **Reopens if** Unknown packets.
+- **Where** [Proof](../03-research/phase-2328-coincidence-floor/LAW.md)
+
+### 2328-5 — Separation
+- **Target** Separation
+- **Idea** Optimize scale. Compare with ideal upper rate.
+- **Outcome** PROVED. Fixed false clicks worsen the full risk above tan(5π/16).
+- **Why it stops** Ideal gap still open.
+- **Reopens if** Stronger hidden family.
+- **Where** [Proof](../03-research/phase-2328-coincidence-floor/LAW.md)
+
+### 2328-6 — Checks
+- **Target** Checks
+- **Idea** Verify marginal cancellation. Test crossover.
+- **Outcome** NUMERICAL. 160 finite cell differences.
+- **Why it stops** Finite controls.
+- **Reopens if** Other corruption.
+- **Where** [Proof](../03-research/phase-2328-coincidence-floor/LAW.md)

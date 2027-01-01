@@ -4768,3 +4768,5 @@ cf6b729ab21a9cd47803f07be300b46a69d22e2d8753005bb77785bd5bd52031  03-research/ph
 936fde5865be69fafaa0e8e68eee64692b58a207d9482d534600fb32dce7b145  03-research/phase-2326-common-carrier/experiments/control.txt
 44ede798f0850c1138c89ca80cd7281bdbce148fa106344a085073ff08435d08  03-research/phase-2327-bin-contraction/checks/control.py
 7f18e529e81d5f7c5cfa327bf50e99aa4b6315d52137d2d49c26cb34d0fa592d  03-research/phase-2327-bin-contraction/experiments/control.txt
+55501909191ba3f2d4c68e6f042894d7aa6696f3376ac323398c2acf8e3d8003  03-research/phase-2328-coincidence-floor/checks/control.py
+13f06f2c0fed53bdca2aa8586c20c191ef8fd50d1d906b513fb96047112e7dbc  03-research/phase-2328-coincidence-floor/experiments/control.txt

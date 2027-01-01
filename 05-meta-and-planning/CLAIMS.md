@@ -11645,3 +11645,9 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | BC2327E | Single correction error P n^(−2/5) up to logs. | PROVED | DERIVED | [Proof](../03-research/phase-2327-bin-contraction/LAW.md) |
 | BC2327F | Achievable exponent min(1/6,2α/5). | PROVED | DERIVED | [Proof](../03-research/phase-2327-bin-contraction/LAW.md) |
 | BC2327G | 128 projections and 56730 allocation checks. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2327-bin-contraction/LAW.md) |
+| CF2328A | Known false-click probability including zero. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2328-coincidence-floor/LAW.md) |
+| CF2328B | Equal marginals and bin derivative of order K^−2. | PROVED | DERIVED | [Proof](../03-research/phase-2328-coincidence-floor/LAW.md) |
+| CF2328C | Information bound O(K^−16/(K^−8+p²)) per trial. | PROVED | DERIVED | [Proof](../03-research/phase-2328-coincidence-floor/LAW.md) |
+| CF2328D | Matching family risk over continuous correlation. | PROVED | DERIVED | [Proof](../03-research/phase-2328-coincidence-floor/LAW.md) |
+| CF2328E | Fixed false clicks worsen the full risk above tan(5π/16). | PROVED | DERIVED | [Proof](../03-research/phase-2328-coincidence-floor/LAW.md) |
+| CF2328F | 160 finite cell differences. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2328-coincidence-floor/LAW.md) |
