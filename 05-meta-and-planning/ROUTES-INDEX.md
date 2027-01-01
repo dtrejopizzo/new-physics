@@ -73778,3 +73778,91 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Mean comparison insufficient.
 - **Reopens if** Common-time paired gain measurements.
 - **Where** [Proof](../03-research/phase-2285-sector-certificate/LAW.md)
+
+### 2286-1 — Interface
+- **Target** Which copies?
+- **Idea** Pair controls only. Charge every preparation.
+- **Outcome** CONDITIONAL. Requires independent conditional readouts.
+- **Why it stops** Shared pointers excluded.
+- **Reopens if** Correlated noise.
+- **Where** [Proof](../03-research/phase-2286-paired-gain-audit/LAW.md)
+
+### 2286-2 — Risk
+- **Target** What risk is controlled?
+- **Idea** Invert cells. Couple unresolved strips.
+- **Outcome** PROVED. Sharp squared order N^(−2/5) plus quadratic defect budget, capped at one.
+- **Why it stops** Measurable class.
+- **Reopens if** Mixed signal pilots.
+- **Where** [Proof](../03-research/phase-2286-paired-gain-audit/LAW.md)
+
+### 2286-3 — Product
+- **Target** What does pairing measure?
+- **Idea** Center two scores. Expand differences.
+- **Outcome** PROVED. The missing term is half the mean squared gain difference.
+- **Why it stops** Resolution dependent.
+- **Reopens if** Other coupling.
+- **Where** [Proof](../03-research/phase-2286-paired-gain-audit/LAW.md)
+
+### 2286-4 — Gate
+- **Target** How certify?
+- **Idea** Bound missing variation. Apply range tails.
+- **Outcome** PROVED. Paired blocks of order log(1/delta)/b² suffice under the modulus condition.
+- **Why it stops** External modulus.
+- **Reopens if** Alternative pilots.
+- **Where** [Proof](../03-research/phase-2286-paired-gain-audit/LAW.md)
+
+### 2286-5 — Cost
+- **Target** What is necessary?
+- **Idea** Mix latent signs. Bound binary KL.
+- **Outcome** PROVED. Matching diagnostic-only order for ideal paired labels.
+- **Why it stops** Unrestricted gain.
+- **Reopens if** Smoothness constraints.
+- **Where** [Proof](../03-research/phase-2286-paired-gain-audit/LAW.md)
+
+### 2286-6 — Controls
+- **Target** Check mixtures?
+- **Idea** Compare rational angles. Compute moments.
+- **Outcome** NUMERICAL. 303 separation checks and paired identities pass.
+- **Why it stops** Finite algebra.
+- **Reopens if** Changed law.
+- **Where** [Proof](../03-research/phase-2286-paired-gain-audit/LAW.md)
+
+### 2286-7 — Failure
+- **Target** Can finite timing suffice uniformly?
+- **Idea** Refine sign strips. Couple visits.
+- **Outcome** NO-GO. Absolutely continuous fixed pairs cannot uniformly test arbitrary gain variation.
+- **Why it stops** Uniform incidence.
+- **Reopens if** Different interface.
+- **Where** [Proof](../03-research/phase-2286-paired-gain-audit/LAW.md)
+
+### 2286-8 — Boundary
+- **Target** What remains?
+- **Idea** Inspect shared controls. Separate physical access.
+- **Outcome** OPEN. Same-shot product open.
+- **Why it stops** No signal pairing.
+- **Reopens if** Shared probe.
+- **Where** [Proof](../03-research/phase-2286-paired-gain-audit/LAW.md)
+
+### 2286-9 — Aperture
+- **Target** How realize finite width?
+- **Idea** Mix neighboring orbitals. Normalize both copies.
+- **Outcome** PROVED. Uniform marginals with coordinate separation at most 2/K.
+- **Why it stops** Aperture model.
+- **Reopens if** Positive-energy embedding.
+- **Where** [Proof](../03-research/phase-2286-paired-gain-audit/APERTURE.md)
+
+### 2286-10 — Derivative
+- **Target** What is the derivative cost?
+- **Idea** Bound slice maxima. Integrate over copies.
+- **Outcome** PROVED. Quadratic derivative order necessary for deterministic proximity.
+- **Why it stops** Not all designs.
+- **Reopens if** Other timing criterion.
+- **Where** [Proof](../03-research/phase-2286-paired-gain-audit/APERTURE.md)
+
+### 2286-11 — Budget
+- **Target** Finite budget?
+- **Idea** Tighten range bound. Evaluate exponential.
+- **Outcome** NUMERICAL. 80000 preparations give tails below 1/100 for the stated coarse gate.
+- **Why it stops** No angle precision claim.
+- **Reopens if** Revised cost.
+- **Where** [Proof](../03-research/phase-2286-paired-gain-audit/APERTURE.md)

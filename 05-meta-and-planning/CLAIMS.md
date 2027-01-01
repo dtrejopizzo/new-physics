@@ -11310,3 +11310,14 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | SC2285G | No uniform finite essential-floor test. | NO-GO | DERIVED | [Proof](../03-research/phase-2285-sector-certificate/LAW.md) |
 | SC2285H | Matching diagnostic-only cost lower bound. | PROVED | DERIVED | [Proof](../03-research/phase-2285-sector-certificate/LAW.md) |
 | SC2285I | Away-from-saturation certification open. | OPEN | DERIVED | [Proof](../03-research/phase-2285-sector-certificate/LAW.md) |
+| PG2286A | Requires independent conditional readouts. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2286-paired-gain-audit/LAW.md) |
+| PG2286B | Sharp squared order N^(−2/5) plus quadratic defect budget, capped at one. | PROVED | DERIVED | [Proof](../03-research/phase-2286-paired-gain-audit/LAW.md) |
+| PG2286C | The missing term is half the mean squared gain difference. | PROVED | DERIVED | [Proof](../03-research/phase-2286-paired-gain-audit/LAW.md) |
+| PG2286D | Paired blocks of order log(1/delta)/b² suffice under the modulus condition. | PROVED | DERIVED | [Proof](../03-research/phase-2286-paired-gain-audit/LAW.md) |
+| PG2286E | Matching diagnostic-only order for ideal paired labels. | PROVED | DERIVED | [Proof](../03-research/phase-2286-paired-gain-audit/LAW.md) |
+| PG2286F | 303 separation checks and paired identities pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2286-paired-gain-audit/LAW.md) |
+| PG2286G | Absolutely continuous fixed pairs cannot uniformly test arbitrary gain variation. | NO-GO | DERIVED | [Proof](../03-research/phase-2286-paired-gain-audit/LAW.md) |
+| PG2286H | Same-shot product open. | OPEN | DERIVED | [Proof](../03-research/phase-2286-paired-gain-audit/LAW.md) |
+| PG2286I | Uniform marginals with coordinate separation at most 2/K. | PROVED | DERIVED | [Proof](../03-research/phase-2286-paired-gain-audit/APERTURE.md) |
+| PG2286J | Quadratic derivative order necessary for deterministic proximity. | PROVED | DERIVED | [Proof](../03-research/phase-2286-paired-gain-audit/APERTURE.md) |
+| PG2286K | 80000 preparations give tails below 1/100 for the stated coarse gate. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2286-paired-gain-audit/APERTURE.md) |

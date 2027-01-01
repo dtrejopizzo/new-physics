@@ -562,3 +562,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2284](../03-research/phase-2284-spin-replacement/LAW.md) One polarized replacement spin per control yields sharp fixed-length risk priced by replacement count, shared attenuation and relative mismatch. Priority open.
 
 [2285](../03-research/phase-2285-sector-certificate/LAW.md) Sector controls certify aggregate defect. The sharp worst-case squared risk has an additive defect power 4/3 despite arbitrary unresolved gain variation. Priority open.
+
+[2286](../03-research/phase-2286-paired-gain-audit/LAW.md) Paired controls certify attenuated gain under a resolution condition. Arbitrary unresolved variation defeats any fixed absolutely continuous pairing on this interface. Priority open.

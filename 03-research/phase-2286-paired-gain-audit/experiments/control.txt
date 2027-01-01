@@ -1,0 +1,1 @@
+303 visibility and separation checks, paired moments, finite tail <1/100, 20000 signal slots

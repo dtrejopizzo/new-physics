@@ -1,0 +1,2 @@
+# Prior screen
+2027-01-01. Local GS physics snapshot 1828-physics-audit.md, detector calibration, detector tomography and time-correlated photon title queries. Jianwei Lee, Lijiong Shen, Adrian Nugraha Utama and Christian Kurtsiefer, [Absolute clock synchronization with a single time-correlated photon pair source over 10km](https://arxiv.org/abs/2009.04815), indexed 2020, adjacent title only. Read before proof. No electronic transfer inferred. Full versions, calibration with repeated measurements, nonparametric testing and independent priority remain open.
