@@ -72906,3 +72906,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Source already correlated.
 - **Reopens if** Matched control.
 - **Where** [Proof](../03-research/phase-2275-carrier-hole-code/LAW.md)
+
+### 2276-1 — Intervention
+- **Target** Where intervene?
+- **Idea** Sign four ports. Read before decoding.
+- **Outcome** CONDITIONAL. Requires trusted masks and raw linear counters.
+- **Why it stops** Isolation assumed.
+- **Reopens if** Device model.
+- **Where** [Proof](../03-research/phase-2276-four-sign-transfer/LAW.md)
+
+### 2276-2 — Null
+- **Target** Can the source mimic transfer?
+- **Idea** Expand linear fields. Average signs.
+- **Outcome** PROVED. Quadratic output gives zero even for correlated sources.
+- **Why it stops** Not a converse.
+- **Reopens if** Higher readout degree.
+- **Where** [Proof](../03-research/phase-2276-four-sign-transfer/LAW.md)
+
+### 2276-3 — Response
+- **Target** What response survives?
+- **Idea** Swap spins. Calibrate with maximal exchange.
+- **Outcome** PROVED. Signed densities recover wf and w.
+- **Why it stops** Reference assumed.
+- **Reopens if** Unknown standard.
+- **Where** [Proof](../03-research/phase-2276-four-sign-transfer/LAW.md)
+
+### 2276-4 — Classes
+- **Target** Which angles agree?
+- **Idea** Span rectangles. Compare measures.
+- **Outcome** PROVED. Visible sine response identifiable up to aliases.
+- **Why it stops** Dark support.
+- **Reopens if** Additional probes.
+- **Where** [Proof](../03-research/phase-2276-four-sign-transfer/LAW.md)
+
+### 2276-5 — Rate
+- **Target** How many shots?
+- **Idea** Invert Walsh masks. Pair neighboring tents.
+- **Outcome** PROVED. Sharp integrated squared risk order N^(−2/5) with positive visibility and Lipschitz response.
+- **Why it stops** Integrated second time.
+- **Reopens if** Resolved second time.
+- **Where** [Proof](../03-research/phase-2276-four-sign-transfer/LAW.md)
+
+### 2276-6 — Test
+- **Target** Can the null be tested?
+- **Idea** Compare bypass. Bound tails.
+- **Outcome** NUMERICAL. At gap 1/5 each error below 1/70000000000 in the stated design.
+- **Why it stops** Model only.
+- **Reopens if** Budget changes.
+- **Where** [Proof](../03-research/phase-2276-four-sign-transfer/LAW.md)
+
+### 2276-7 — Mimic
+- **Target** Is this contextuality?
+- **Idea** Simulate records. Move swap into detector.
+- **Outcome** NO-GO. Untrusted boxes mimic response.
+- **Why it stops** Isolation essential.
+- **Reopens if** Independent locality controls.
+- **Where** [Proof](../03-research/phase-2276-four-sign-transfer/LAW.md)
+
+### 2276-8 — Standard
+- **Target** What remains?
+- **Idea** Audit standard. Consider variable length.
+- **Outcome** OPEN. Self-calibration remains open.
+- **Why it stops** Unknown visibility.
+- **Reopens if** Length sweep.
+- **Where** [Proof](../03-research/phase-2276-four-sign-transfer/LAW.md)

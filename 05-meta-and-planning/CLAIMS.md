@@ -11201,3 +11201,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | CH2275F | All sixteen corrections agree. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2275-carrier-hole-code/LAW.md) |
 | CH2275G | Uniform differential phases erase rail coherence. | NO-GO | DERIVED | [Proof](../03-research/phase-2275-carrier-hole-code/LAW.md) |
 | CH2275H | Medium attribution remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2275-carrier-hole-code/LAW.md) |
+| FS2276A | Requires trusted masks and raw linear counters. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2276-four-sign-transfer/LAW.md) |
+| FS2276B | Quadratic output gives zero even for correlated sources. | PROVED | DERIVED | [Proof](../03-research/phase-2276-four-sign-transfer/LAW.md) |
+| FS2276C | Signed densities recover wf and w. | PROVED | DERIVED | [Proof](../03-research/phase-2276-four-sign-transfer/LAW.md) |
+| FS2276D | Visible sine response identifiable up to aliases. | PROVED | DERIVED | [Proof](../03-research/phase-2276-four-sign-transfer/LAW.md) |
+| FS2276E | Sharp integrated squared risk order N^(−2/5) with positive visibility and Lipschitz response. | PROVED | DERIVED | [Proof](../03-research/phase-2276-four-sign-transfer/LAW.md) |
+| FS2276F | At gap 1/5 each error below 1/70000000000 in the stated design. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2276-four-sign-transfer/LAW.md) |
+| FS2276G | Untrusted boxes mimic response. | NO-GO | DERIVED | [Proof](../03-research/phase-2276-four-sign-transfer/LAW.md) |
+| FS2276H | Self-calibration remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2276-four-sign-transfer/LAW.md) |

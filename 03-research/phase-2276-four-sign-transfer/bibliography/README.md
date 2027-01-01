@@ -1,0 +1,2 @@
+# Search before analysis
+2027-01-01, local GS physics snapshot 1828-physics-audit.md. Title queries for fermionic Gaussian channels, fermion cumulants, phase cycling and fermionic Gaussian states. Adjacent background Jacopo Surace and Luca Tagliacozzo, [Fermionic Gaussian states: an introduction to numerical approaches](https://arxiv.org/abs/2111.08343), 2021, title screen only. No theorem imported. Version, full text, nonlinear spectroscopy, operator spreading and priority checks remain open.

@@ -536,3 +536,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2274](../03-research/phase-2274-calibrated-rail-noise/LAW.md) A charged masked rail diagnostic plus envelope delay bound gives conditional Bell miss at most .007354 at .99 efficiency and reference error at most .0006. Priority open.
 
 [2275](../03-research/phase-2275-carrier-hole-code/LAW.md) Complementary holes protect continuous rail experiments against common carrier phases at sharp label-preserving cost m electrons. Four-rail equal encoding has Slater fidelity ceiling 27/64. Priority open.
+
+[2276](../03-research/phase-2276-four-sign-transfer/LAW.md) Four signs isolate higher-order transfer despite source correlations. Calibrated integrated-time exchange reconstruction has sharp squared risk order N^(−2/5). Priority open.

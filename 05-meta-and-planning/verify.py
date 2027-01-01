@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2276-four-sign-transfer/checks/control.py": ("f5ed8ef19b7aa46cc985c934fc66e5542263eaeeaf272bd7de3a985a5e9c6329", "03-research/phase-2276-four-sign-transfer/experiments/control.txt"),
     "03-research/phase-2275-carrier-hole-code/checks/control.py": ("6bc316bedc47fe451ac1da15e553306d11fd25c529a7453b10fc113bdba91ef7", "03-research/phase-2275-carrier-hole-code/experiments/control.txt"),
     "03-research/phase-2274-calibrated-rail-noise/checks/control.py": ("a5ab203a69a642071ddc4df0c7a003e0660b1a232de0d164019512803da712fd", "03-research/phase-2274-calibrated-rail-noise/experiments/control.txt"),
     "03-research/phase-2273-rail-bell-frontier/checks/control.py": ("deb6ef026d0744262fa1d2792b09cf271b7b548e68c3d33397b2b0c91b86761f", "03-research/phase-2273-rail-bell-frontier/experiments/control.txt"),

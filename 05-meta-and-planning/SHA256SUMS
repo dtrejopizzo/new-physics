@@ -4664,3 +4664,5 @@ a5ab203a69a642071ddc4df0c7a003e0660b1a232de0d164019512803da712fd  03-research/ph
 3567e25444f7e74040a63f741fe383587a15e9e2ecf01b93ffb196d21a373d50  03-research/phase-2274-calibrated-rail-noise/experiments/control.txt
 6bc316bedc47fe451ac1da15e553306d11fd25c529a7453b10fc113bdba91ef7  03-research/phase-2275-carrier-hole-code/checks/control.py
 f557feb71cf47dfdf8e9c4036038b342659b72f3006a2de0eeccc7a3f07b294d  03-research/phase-2275-carrier-hole-code/experiments/control.txt
+f5ed8ef19b7aa46cc985c934fc66e5542263eaeeaf272bd7de3a985a5e9c6329  03-research/phase-2276-four-sign-transfer/checks/control.py
+a9aa48d3c5b5c13658da9bc0efabfa84fcf9de78c9b1ca4d327dfd03b27f3a11  03-research/phase-2276-four-sign-transfer/experiments/control.txt
