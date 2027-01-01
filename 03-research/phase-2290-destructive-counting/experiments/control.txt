@@ -1,0 +1,4 @@
+calibrated True efficiency 1/20 log lower 25/2 tail exponent 125/16
+calibrated False efficiency 4/25 log lower 399803392/48820125 tail exponent 80
+occupations through 64, 50 paired completions and both error budgets pass
+positive-factor log and corruption margins pass

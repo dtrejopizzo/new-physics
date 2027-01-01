@@ -570,3 +570,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2288](../03-research/phase-2288-spin-field-tomography/LAW.md) Sixteen correlated scores identify the time-diagonal two-spin field and preserve the sharp angle power under parallel-spin leakage with surviving contrast. Priority open.
 
 [2289](../03-research/phase-2289-charge-envelope/LAW.md) A two-term concurrence inequality exactly characterizes Gaussian-mixture compatibility of integrated spin and charge data. An all-attempt test tolerates bounded flag errors. Priority open.
+
+[2290](../03-research/phase-2290-destructive-counting/LAW.md) Terminal number counts suffice for a Bell-pair benchmark. Low-efficiency trial powers are inverse square with calibrated thinning and inverse fourth without calibration. Priority open.

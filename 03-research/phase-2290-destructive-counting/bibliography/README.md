@@ -1,0 +1,2 @@
+# Prior screen
+2027-01-01. Local GS physics snapshot 1828-physics-audit.md. Title queries number resolving detector and fermionic loss. Jan Provazník, Lukáš Lachman, Radim Filip and Petr Marek, [Benchmarking photon number resolving detectors](https://arxiv.org/abs/2005.02093), indexed 2020, adjacent optical title only. Read before proof. No physical constants or theorems imported. Full versions, inefficient fermionic counting, Gaussian testing and priority remain open.

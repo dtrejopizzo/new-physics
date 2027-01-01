@@ -11352,3 +11352,13 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | CE2289I | Spectra, minors and tail controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2289-charge-envelope/TEST.md) |
 | CE2289J | Either omission rejects a valid Gaussian input. | NO-GO | DERIVED | [Proof](../03-research/phase-2289-charge-envelope/TEST.md) |
 | CE2289K | Destructive detection remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2289-charge-envelope/TEST.md) |
+| DC2290A | Requires setting isolation and number resolution up to two. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2290-destructive-counting/LAW.md) |
+| DC2290B | Mean bounded by detected charge terms. | PROVED | DERIVED | [Proof](../03-research/phase-2290-destructive-counting/LAW.md) |
+| DC2290C | Calibrated null score mean at most q/2. | PROVED | DERIVED | [Proof](../03-research/phase-2290-destructive-counting/LAW.md) |
+| DC2290D | Both efficiency powers attainable at fixed errors. | PROVED | DERIVED | [Proof](../03-research/phase-2290-destructive-counting/LAW.md) |
+| DC2290E | Matching low-efficiency lower powers for the two nulls. | PROVED | DERIVED | [Proof](../03-research/phase-2290-destructive-counting/LAW.md) |
+| DC2290F | At 100000 attempts the two separate examples bound each error by 1/2000. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2290-destructive-counting/LAW.md) |
+| DC2290G | Conditional products alone can agree. | NO-GO | DERIVED | [Proof](../03-research/phase-2290-destructive-counting/LAW.md) |
+| DC2290H | Binary-only interface remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2290-destructive-counting/LAW.md) |
+| DC2290I | Positive factors preserve powers at small specified corruption. | PROVED | DERIVED | [Proof](../03-research/phase-2290-destructive-counting/ROBUST.md) |
+| DC2290J | Order q or q squared unrestricted corruption can defeat separation. | NO-GO | DERIVED | [Proof](../03-research/phase-2290-destructive-counting/ROBUST.md) |

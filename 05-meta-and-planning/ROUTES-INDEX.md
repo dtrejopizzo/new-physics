@@ -74114,3 +74114,83 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Trusted charge flag.
 - **Reopens if** Output number instrument.
 - **Where** [Proof](../03-research/phase-2289-charge-envelope/TEST.md)
+
+### 2290-1 — Instrument
+- **Target** Which measurement?
+- **Idea** Rotate spins. Count destructive outputs.
+- **Outcome** CONDITIONAL. Requires setting isolation and number resolution up to two.
+- **Why it stops** No arbitrary electronics.
+- **Reopens if** Threshold readouts.
+- **Where** [Proof](../03-research/phase-2290-destructive-counting/LAW.md)
+
+### 2290-2 — Score
+- **Target** What statistic?
+- **Idea** Score correct and wrong products. Keep all slots.
+- **Outcome** PROVED. Mean bounded by detected charge terms.
+- **Why it stops** Gaussian output.
+- **Reopens if** Setting-dependent transfer.
+- **Where** [Proof](../03-research/phase-2290-destructive-counting/LAW.md)
+
+### 2290-3 — Overflow
+- **Target** Can higher charges imitate a pair?
+- **Idea** Compare binomial sectors. Penalize overflow.
+- **Outcome** PROVED. Calibrated null score mean at most q/2.
+- **Why it stops** Uniform loss.
+- **Reopens if** Unequal efficiencies.
+- **Where** [Proof](../03-research/phase-2290-destructive-counting/LAW.md)
+
+### 2290-4 — Tests
+- **Target** Which test works?
+- **Idea** Build nonnegative factors. Bound benchmark counts.
+- **Outcome** PROVED. Both efficiency powers attainable at fixed errors.
+- **Why it stops** Ideal benchmark.
+- **Reopens if** Contamination in 2290-9.
+- **Where** [Proof](../03-research/phase-2290-destructive-counting/LAW.md)
+
+### 2290-5 — Lower
+- **Target** Can efficiency powers improve?
+- **Idea** Match surviving singles. Complete a dilute paired state.
+- **Outcome** PROVED. Matching low-efficiency lower powers for the two nulls.
+- **Why it stops** Source free under null.
+- **Reopens if** Additional source knowledge.
+- **Where** [Proof](../03-research/phase-2290-destructive-counting/LAW.md)
+
+### 2290-6 — Checks
+- **Target** Finite examples?
+- **Idea** Check rational tails. Verify completions.
+- **Outcome** NUMERICAL. At 100000 attempts the two separate examples bound each error by 1/2000.
+- **Why it stops** No dark counts.
+- **Reopens if** Detector law.
+- **Where** [Proof](../03-research/phase-2290-destructive-counting/LAW.md)
+
+### 2290-7 — Selection
+- **Target** Can we keep only pairs?
+- **Idea** Split a determinant. Compare its selected law.
+- **Outcome** NO-GO. Conditional products alone can agree.
+- **Why it stops** Selection only.
+- **Reopens if** All-slot counts.
+- **Where** [Proof](../03-research/phase-2290-destructive-counting/LAW.md)
+
+### 2290-8 — Limits
+- **Target** What remains?
+- **Idea** Check saturation. Separate loss from reporting.
+- **Outcome** OPEN. Binary-only interface remains open.
+- **Why it stops** Needs double detection.
+- **Reopens if** Multiplexing.
+- **Where** [Proof](../03-research/phase-2290-destructive-counting/LAW.md)
+
+### 2290-9 — Robust
+- **Target** Can one error destroy evidence?
+- **Idea** Mix factors with one. Normalize for corruption.
+- **Outcome** PROVED. Positive factors preserve powers at small specified corruption.
+- **Why it stops** Large constants.
+- **Reopens if** Physical error kernel.
+- **Where** [Proof](../03-research/phase-2290-destructive-counting/ROBUST.md)
+
+### 2290-10 — Failure
+- **Target** How much error is fatal?
+- **Idea** Replace coincidence or contaminant records. Match benchmark.
+- **Outcome** NO-GO. Order q or q squared unrestricted corruption can defeat separation.
+- **Why it stops** Adversarial changes.
+- **Reopens if** Restricted noise model.
+- **Where** [Proof](../03-research/phase-2290-destructive-counting/ROBUST.md)
