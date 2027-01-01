@@ -1,0 +1,24 @@
+signal pairs 100000
+controls,rows,quota,agreement 2 64 36 31
+complete amplitude boundary ppb 4739083 4739084
+local number intensity boundary ppb 2392000 2392001
+basis intensity boundary ppb 9568003 9568004
+anchor intensity boundary ppb 24824070 24824071
+power lower and visible upper ppm 992174 991808
+pointer attempts, simultaneous rails 76800000 1536
+controls,rows,quota,agreement 3 62 29 24
+complete amplitude boundary ppb 4471121 4471122
+local number intensity boundary ppb 2255551 2255552
+basis intensity boundary ppb 9022207 9022208
+anchor intensity boundary ppb 16088172 16088173
+power lower and visible upper ppm 992218 991808
+pointer attempts, simultaneous rails 86800000 1736
+controls,rows,quota,agreement 3 60 28 23
+complete amplitude boundary ppb 2127043 2127044
+local number intensity boundary ppb 1068046 1068047
+basis intensity boundary ppb 4272184 4272185
+anchor intensity boundary ppb 7631786 7631787
+power lower and visible upper ppm 992225 991808
+pointer attempts, simultaneous rails 84000000 1680
+three-control guard bracket at one percent bath collection in thousandths 5091 5092
+one percent survival, selective and preselected risk upper per quadrillion 437574 207717

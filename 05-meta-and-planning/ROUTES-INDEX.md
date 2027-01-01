@@ -69306,3 +69306,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Conditional model.
 - **Reopens if** Measured device.
 - **Where** [Proof](../03-research/phase-2219-coherent-reset/LAW.md)
+
+### 2220-1 — Model
+- **Target** Which conservation?
+- **Idea** Separate total and local charges. Specify pinching.
+- **Outcome** CONDITIONAL. Different accessible sectors define distinct comparisons.
+- **Why it stops** Aligned basis.
+- **Reopens if** Other algebras.
+- **Where** [Proof](../03-research/phase-2220-charge-quota/LAW.md)
+
+### 2220-2 — Sectors
+- **Target** Which cost?
+- **Idea** Pinch the channel matrix. Optimize each block.
+- **Outcome** PROVED. The cost is a sum of squared block sums.
+- **Why it stops** One excitation.
+- **Reopens if** Higher occupations.
+- **Where** [Proof](../03-research/phase-2220-charge-quota/LAW.md)
+
+### 2220-3 — Witness
+- **Target** Can fixed charge attain it?
+- **Idea** Use a compensating hole. Test one invariant effect.
+- **Outcome** PROVED. A fixed total charge suffices for tightness.
+- **Why it stops** General invariant controls.
+- **Reopens if** Quadratic controls only.
+- **Where** [Proof](../03-research/phase-2220-charge-quota/LAW.md)
+
+### 2220-4 — Anchor
+- **Target** What leaks?
+- **Idea** Store a classical root. Read commuting outputs.
+- **Outcome** CONDITIONAL. Survival reveals one independent anchor.
+- **Why it stops** Classical register.
+- **Reopens if** Nonorthogonal messages.
+- **Where** [Proof](../03-research/phase-2220-charge-quota/LAW.md)
+
+### 2220-5 — Selection
+- **Target** Which bank risk?
+- **Idea** Select exposed rows first. Match the converse with control loss.
+- **Outcome** PROVED. The three-control selective tail is exact.
+- **Why it stops** Single bank.
+- **Reopens if** Final test.
+- **Where** [Proof](../03-research/phase-2220-charge-quota/LAW.md)
+
+### 2220-6 — Guard
+- **Target** What guard?
+- **Idea** Couple exposure counts. Invert the decay.
+- **Outcome** PROVED. The bank risk threshold gives the guard in the anchor model.
+- **Why it stops** Fresh writers.
+- **Reopens if** Memory feedback.
+- **Where** [Proof](../03-research/phase-2220-charge-quota/LAW.md)
+
+### 2220-7 — Failure
+- **Target** Is the complete threshold necessary?
+- **Idea** Compare at one percent. Include selective reporting.
+- **Outcome** NO-GO. The complete comparison can be too conservative for classical anchors.
+- **Why it stops** Restricted register.
+- **Reopens if** Coherent anchor.
+- **Where** [Proof](../03-research/phase-2220-charge-quota/LAW.md)
+
+### 2220-8 — Replay
+- **Target** What intensity?
+- **Idea** Bisect exact tails. Enclose the guard.
+- **Outcome** NUMERICAL. The three-control intensity threshold exceeds .016088172.
+- **Why it stops** Model inputs.
+- **Reopens if** Physical verification.
+- **Where** [Proof](../03-research/phase-2220-charge-quota/LAW.md)

@@ -1,0 +1,2 @@
+# Bibliography
+GS quant-ph 2025 title search 2026-12-31. Superselection, particle-number entanglement, dense coding charge and fermionic reference frames yielded Unified framework for bosonic quantum information encoding, resources and universality from superselection rules and Resources for bosonic metrology: quantum-enhanced precision from a superselection rule perspective. Titles only. Priority open, especially channel comparison and reference frames.

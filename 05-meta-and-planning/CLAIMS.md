@@ -10751,3 +10751,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | CR2219F | A dimensionless guard of 11.294 suffices at ten ppm collection. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2219-coherent-reset/LAW.md) |
 | CR2219G | Perfect collection reveals every stored anchor. | NO-GO | DERIVED | [Proof](../03-research/phase-2219-coherent-reset/LAW.md) |
 | CR2219H | The 64-row sufficient intensity threshold lies between 22.45 and 22.46 ppm. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2219-coherent-reset/LAW.md) |
+| CQ2220A | Different accessible sectors define distinct comparisons. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2220-charge-quota/LAW.md) |
+| CQ2220B | The cost is a sum of squared block sums. | PROVED | DERIVED | [Proof](../03-research/phase-2220-charge-quota/LAW.md) |
+| CQ2220C | A fixed total charge suffices for tightness. | PROVED | DERIVED | [Proof](../03-research/phase-2220-charge-quota/LAW.md) |
+| CQ2220D | Survival reveals one independent anchor. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2220-charge-quota/LAW.md) |
+| CQ2220E | The three-control selective tail is exact. | PROVED | DERIVED | [Proof](../03-research/phase-2220-charge-quota/LAW.md) |
+| CQ2220F | The bank risk threshold gives the guard in the anchor model. | PROVED | DERIVED | [Proof](../03-research/phase-2220-charge-quota/LAW.md) |
+| CQ2220G | The complete comparison can be too conservative for classical anchors. | NO-GO | DERIVED | [Proof](../03-research/phase-2220-charge-quota/LAW.md) |
+| CQ2220H | The three-control intensity threshold exceeds .016088172. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2220-charge-quota/LAW.md) |

@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2220-charge-quota/checks/control.py": ("2c0b97081602b504bd1db31113ba1786ab13c10ee292eeaea797269fb3692bfc", "03-research/phase-2220-charge-quota/experiments/control.txt"),
     "03-research/phase-2219-coherent-reset/checks/control.py": ("a31e333cf0a9bd0b66e36df2f83e0cedc1af8803fbcbfb5546abb6d1627c94cd", "03-research/phase-2219-coherent-reset/experiments/control.txt"),
     "03-research/phase-2218-segmented-memory/checks/control.py": ("739ba083fffd949937995ecc8ee577691846b6905feefb67ecca1e3fef6362f3", "03-research/phase-2218-segmented-memory/experiments/control.txt"),
     "03-research/phase-2217-boundary-tags/checks/control.py": ("9542e87fb63955366851a41d935390c4e3d48f922e44ffce45b0c3f3436eda86", "03-research/phase-2217-boundary-tags/experiments/control.txt"),
