@@ -4520,3 +4520,5 @@ dd68afcda02b31736f93c958dc49d2e6badbb7423a99c946a3016a660e451b0d  03-research/ph
 2bd7f428febbc7809ebb7d4e4e7480df6abd884ec67fe5be454fc64d87d7f75d  03-research/phase-2202-sequential-budget/experiments/control.txt
 c1dd795abc267e92fb6513d5f98c3d759f383510057518f9d6a22d2149497470  03-research/phase-2203-batched-readout/checks/control.py
 d3c98b9b9d395c6a26c0a72ed7cf76c354715ae27ddd5b43d83c58ef5ed838ab  03-research/phase-2203-batched-readout/experiments/control.txt
+c64df35d841d3d603a3aa56e1d1575fd7938bb5fb6f326e644a9fb7e4da98633  03-research/phase-2204-shared-polarity/checks/control.py
+36a111f2ec383ffa408878cc1151ca56c27b21937b33a0c0cd7c0b3178c64985  03-research/phase-2204-shared-polarity/experiments/control.txt

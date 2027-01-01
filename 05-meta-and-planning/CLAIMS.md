@@ -10623,3 +10623,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | BR2203F | The sequential risk bound transfers with updated errors. | PROVED | DERIVED | [Proof](../03-research/phase-2203-batched-readout/LAW.md) |
 | BR2203G | Marginal calibration alone fails. | NO-GO | DERIVED | [Proof](../03-research/phase-2203-batched-readout/LAW.md) |
 | BR2203H | Power at least .992051 at 2810000 pointers. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2203-batched-readout/LAW.md) |
+| SP2204A | The model acts downstream of routing. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2204-shared-polarity/LAW.md) |
+| SP2204B | Eight patterns preserve all reported products. | PROVED | DERIVED | [Proof](../03-research/phase-2204-shared-polarity/LAW.md) |
+| SP2204C | Three independent sign directions can be protected. | PROVED | DERIVED | [Proof](../03-research/phase-2204-shared-polarity/LAW.md) |
+| SP2204D | Pair tables miss complete parity randomization. | NO-GO | DERIVED | [Proof](../03-research/phase-2204-shared-polarity/LAW.md) |
+| SP2204E | Null size survives independent residual syndromes with adjusted randomization. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2204-shared-polarity/LAW.md) |
+| SP2204F | Comparison and parity faults have distinct power penalties. | PROVED | DERIVED | [Proof](../03-research/phase-2204-shared-polarity/LAW.md) |
+| SP2204G | The zero-event rule has an exact minimum control count. | PROVED | DERIVED | [Proof](../03-research/phase-2204-shared-polarity/LAW.md) |
+| SP2204H | Power at least .991856 requires over 599 million controls for this direct qualification point. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2204-shared-polarity/LAW.md) |

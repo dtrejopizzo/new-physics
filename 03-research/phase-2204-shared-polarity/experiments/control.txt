@@ -1,0 +1,7 @@
+erased, abstain or wrong ceiling ppb 761274 10410862
+wrong ceiling per trillion 630 125464
+mean upper thousandths 27674 hard cap 2810000
+power lower and visible upper millionths 991856 991808
+cosets 8 kernel 8
+fault 1/200000000 individual zero-event controls 599146454
+fault 1/10000000 individual zero-event controls 29957322

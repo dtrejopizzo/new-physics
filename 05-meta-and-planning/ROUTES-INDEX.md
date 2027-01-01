@@ -68282,3 +68282,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Conditional lanes.
 - **Reopens if** Calibrated dependence.
 - **Where** [Proof](../03-research/phase-2203-batched-readout/LAW.md)
+
+### 2204-1 — Model
+- **Target** Which errors?
+- **Idea** Reverse bank signs. Preserve blanks and scheduling.
+- **Outcome** CONDITIONAL. The model acts downstream of routing.
+- **Why it stops** Stable labels.
+- **Reopens if** Changes within a bank.
+- **Where** [Proof](../03-research/phase-2204-shared-polarity/LAW.md)
+
+### 2204-2 — Kernel
+- **Target** What is invariant?
+- **Idea** Compute product signs. Check full records.
+- **Outcome** PROVED. Eight patterns preserve all reported products.
+- **Why it stops** Product record.
+- **Reopens if** Different outputs.
+- **Where** [Proof](../03-research/phase-2204-shared-polarity/LAW.md)
+
+### 2204-3 — Routing
+- **Target** How to route?
+- **Idea** Factor the kernel. Test columns.
+- **Outcome** PROVED. Three independent sign directions can be protected.
+- **Why it stops** Exact wiring.
+- **Reopens if** Differential faults.
+- **Where** [Proof](../03-research/phase-2204-shared-polarity/LAW.md)
+
+### 2204-4 — Pair laws
+- **Target** Do pair laws suffice?
+- **Idea** Compare two cosets. Mix them equally.
+- **Outcome** NO-GO. Pair tables miss complete parity randomization.
+- **Why it stops** Unrestricted shared bits.
+- **Reopens if** Higher order controls.
+- **Where** [Proof](../03-research/phase-2204-shared-polarity/LAW.md)
+
+### 2204-5 — Size
+- **Target** What size?
+- **Idea** Condition on selected signs. Charge false comparisons.
+- **Outcome** CONDITIONAL. Null size survives independent residual syndromes with adjusted randomization.
+- **Why it stops** Mask independence.
+- **Reopens if** Mask drift.
+- **Where** [Proof](../03-research/phase-2204-shared-polarity/LAW.md)
+
+### 2204-6 — Power
+- **Target** What power?
+- **Idea** Charge residuals. Retain other decisive pairs.
+- **Outcome** PROVED. Comparison and parity faults have distinct power penalties.
+- **Why it stops** Independent pairs.
+- **Reopens if** Temporal dependence.
+- **Where** [Proof](../03-research/phase-2204-shared-polarity/LAW.md)
+
+### 2204-7 — Calibration
+- **Target** Can zero events certify?
+- **Idea** Invert binomial silence. Bound false passage.
+- **Outcome** PROVED. The zero-event rule has an exact minimum control count.
+- **Why it stops** Direct iid testing.
+- **Reopens if** Structural control.
+- **Where** [Proof](../03-research/phase-2204-shared-polarity/LAW.md)
+
+### 2204-8 — Replay
+- **Target** What cost?
+- **Idea** Enumerate cosets. Bound powers.
+- **Outcome** NUMERICAL. Power at least .991856 requires over 599 million controls for this direct qualification point.
+- **Why it stops** Sufficient point only.
+- **Reopens if** Physical suppression.
+- **Where** [Proof](../03-research/phase-2204-shared-polarity/LAW.md)

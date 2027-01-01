@@ -392,3 +392,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2202](../03-research/phase-2202-sequential-budget/LAW.md) Adaptive binary oracle power requires and suffices with diverging average votes. A finite sequential policy caps use at 2400000 pointers with priced feedback. Priority open.
 
 [2203](../03-research/phase-2203-batched-readout/LAW.md) Two rounds with four lanes per bank preserve the finite separation at a cap of 2810000 pointers under conditional channel bounds. Priority open.
+
+[2204](../03-research/phase-2204-shared-polarity/LAW.md) Eight shared polarity patterns preserve the record. Pairwise controls miss parity faults and direct zero-event qualification exceeds the budget. Priority open.
