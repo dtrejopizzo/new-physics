@@ -71434,3 +71434,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Above device budget.
 - **Reopens if** Better bias control.
 - **Where** [Proof](../03-research/phase-2252-finite-chiral-risk/LAW.md)
+
+### 2253-1 — Protocol
+- **Target** Which protocol?
+- **Idea** Stop at balanced quotas. Shrink the final update.
+- **Outcome** CONDITIONAL. All pilot angles use unknown signals under the exact geometry contract.
+- **Why it stops** Stable quadratures.
+- **Reopens if** Calibration drift.
+- **Where** [Proof](../03-research/phase-2253-stopped-pilot/LAW.md)
+
+### 2253-2 — Duration
+- **Target** How long is acquisition?
+- **Idea** Bound maximum waits. Expand the inverse remaining budget.
+- **Outcome** PROVED. Mean pilot duration is at most 18308 at quota 840.
+- **Why it stops** Independent streams.
+- **Reopens if** Dependent loss.
+- **Where** [Proof](../03-research/phase-2253-stopped-pilot/LAW.md)
+
+### 2253-3 — Angle
+- **Target** How does the angle shift?
+- **Idea** Expand the logarithm. Bound the Gram remainder.
+- **Outcome** PROVED. The pilot angle has a quadratic plus cubic error envelope.
+- **Why it stops** Good matrix event.
+- **Reopens if** Larger radius.
+- **Where** [Proof](../03-research/phase-2253-stopped-pilot/LAW.md)
+
+### 2253-4 — Projection
+- **Target** Can sector errors be separated?
+- **Idea** Project onto transverse axes. Isolate independent factors.
+- **Outcome** PROVED. The common direction correction admits a sector-specific norm bound.
+- **Why it stops** Balanced sectors.
+- **Reopens if** Different designs.
+- **Where** [Proof](../03-research/phase-2253-stopped-pilot/LAW.md)
+
+### 2253-5 — Bias
+- **Target** How do scores combine?
+- **Idea** Keep the signed affine gain. Bound the residual product.
+- **Outcome** PROVED. The finite risk envelope includes stopped allocation and pilot reuse.
+- **Why it stops** Individual records.
+- **Reopens if** Quantum memory.
+- **Where** [Proof](../03-research/phase-2253-stopped-pilot/LAW.md)
+
+### 2253-6 — Risk
+- **Target** Do the bounds separate?
+- **Idea** Enclose pilot moments. Compare the periodic converse.
+- **Outcome** NUMERICAL. At 100000 preparations the stopped source-only pilot certifies at least .7956 percent minimax savings for the exact plus triple versus individual minus readers.
+- **Why it stops** Small gap.
+- **Reopens if** Physical noise.
+- **Where** [Proof](../03-research/phase-2253-stopped-pilot/LAW.md)
+
+### 2253-7 — Order
+- **Target** Is delay necessary?
+- **Idea** Disclose labels early. Simulate other readouts.
+- **Outcome** NO-GO. Known-axis early access equalizes the experiments.
+- **Why it stops** Fully calibrated comparison.
+- **Reopens if** Partial timing.
+- **Where** [Proof](../03-research/phase-2253-stopped-pilot/LAW.md)
+
+### 2253-8 — Limits
+- **Target** Is this a hardware verdict?
+- **Idea** Compare the gain and access assumptions. Identify the missing test.
+- **Outcome** OPEN. The collective and macroscopic comparisons remain open.
+- **Why it stops** Ideal model.
+- **Reopens if** Memory price.
+- **Where** [Proof](../03-research/phase-2253-stopped-pilot/LAW.md)

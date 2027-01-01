@@ -4618,3 +4618,5 @@ fa9fa082c187da3e6c393bb3b4c9467c841136cbbb1580154870b1cdb3b1be91  03-research/ph
 c61355b9534e380de1f88fe2abe6ce599445ed99916632d51902a1ed73cd8317  03-research/phase-2251-chiral-frame/experiments/control.txt
 391091de5609ec5842f5de16da9d2a14ae099c6a413bfcca2fccd970298697d2  03-research/phase-2252-finite-chiral-risk/checks/control.py
 d7f495133e4ed446de46b21b171a0d4cb6a288a1f3197adf52a506e26f9d7523  03-research/phase-2252-finite-chiral-risk/experiments/control.txt
+ab16fb39aafcb0b4e58d1bbccb1b763a229a2b69eac662accde85bfc6f993c98  03-research/phase-2253-stopped-pilot/checks/control.py
+5a2768d9cd0ef244ce6a621dfa4727ce7d1e8863b27d8a22f3cd46b03e65e845  03-research/phase-2253-stopped-pilot/experiments/control.txt

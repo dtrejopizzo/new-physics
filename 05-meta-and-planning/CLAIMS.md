@@ -11017,3 +11017,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | FC2252F | Orthogonality controls mixed fourth moments. | PROVED | DERIVED | [Proof](../03-research/phase-2252-finite-chiral-risk/LAW.md) |
 | FC2252G | The risk bound includes joint phase and orientation learning. | PROVED | DERIVED | [Proof](../03-research/phase-2252-finite-chiral-risk/LAW.md) |
 | FC2252H | Source-only risk bounds separate at 200000 preparations. At 100000 the bias allowance leaves the comparison open. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2252-finite-chiral-risk/LAW.md) |
+| SP2253A | All pilot angles use unknown signals under the exact geometry contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2253-stopped-pilot/LAW.md) |
+| SP2253B | Mean pilot duration is at most 18308 at quota 840. | PROVED | DERIVED | [Proof](../03-research/phase-2253-stopped-pilot/LAW.md) |
+| SP2253C | The pilot angle has a quadratic plus cubic error envelope. | PROVED | DERIVED | [Proof](../03-research/phase-2253-stopped-pilot/LAW.md) |
+| SP2253D | The common direction correction admits a sector-specific norm bound. | PROVED | DERIVED | [Proof](../03-research/phase-2253-stopped-pilot/LAW.md) |
+| SP2253E | The finite risk envelope includes stopped allocation and pilot reuse. | PROVED | DERIVED | [Proof](../03-research/phase-2253-stopped-pilot/LAW.md) |
+| SP2253F | At 100000 preparations the stopped source-only pilot certifies at least .7956 percent minimax savings for the exact plus triple versus individual minus readers. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2253-stopped-pilot/LAW.md) |
+| SP2253G | Known-axis early access equalizes the experiments. | NO-GO | DERIVED | [Proof](../03-research/phase-2253-stopped-pilot/LAW.md) |
+| SP2253H | The collective and macroscopic comparisons remain open. | OPEN | DERIVED | [Proof](../03-research/phase-2253-stopped-pilot/LAW.md) |

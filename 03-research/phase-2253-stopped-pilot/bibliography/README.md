@@ -1,0 +1,2 @@
+# Search
+Read after design. Searched local GS quant-ph copies /tmp/1828-physics-audit.md and /tmp/1829-earlier.md on 2027-01-01 for adaptive phase estimation and two-stage estimation. M. A. Rodríguez-García and F. E. Becerra, Adaptive Phase Estimation with Squeezed Vacuum Approaching the Quantum Limit (2023), [2312.07686](https://arxiv.org/abs/2312.07686), title lead only. Full texts, versions and priority for stopped designs unchecked.
