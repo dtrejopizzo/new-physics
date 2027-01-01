@@ -1,0 +1,32 @@
+signal pairs 100000
+alphabet,pointers,block,controls,lanes 2 1 43 43 215 bad upper ppb 560545
+power lower and visible upper ppm 992121 991808
+pointer attempts, simultaneous rails 43000000 430
+alphabet,pointers,block,controls,lanes 2 2 51 51 255 bad upper ppb 791237
+power lower and visible upper ppm 992121 991808
+pointer attempts, simultaneous rails 102000000 1020
+alphabet,pointers,block,controls,lanes 4 1 24 24 120 bad upper ppb 659351
+power lower and visible upper ppm 992121 991808
+pointer attempts, simultaneous rails 24000000 480
+alphabet,pointers,block,controls,lanes 4 2 29 30 146 bad upper ppb 631702
+power lower and visible upper ppm 992121 991808
+pointer attempts, simultaneous rails 58400000 1168
+alphabet,pointers,block,controls,lanes 6 1 20 29 109 bad upper ppb 589692
+power lower and visible upper ppm 992121 991808
+pointer attempts, simultaneous rails 21800000 654
+alphabet,pointers,block,controls,lanes 6 2 25 32 132 bad upper ppb 627834
+power lower and visible upper ppm 992121 991808
+pointer attempts, simultaneous rails 52800000 1584
+alphabet,pointers,block,controls,lanes 8 1 17 38 106 bad upper ppb 768669
+power lower and visible upper ppm 992121 991808
+pointer attempts, simultaneous rails 21200000 848
+alphabet,pointers,block,controls,lanes 8 2 22 39 127 bad upper ppb 698984
+power lower and visible upper ppm 992121 991808
+pointer attempts, simultaneous rails 50800000 2032
+alphabet,pointers,block,controls,lanes 16 1 17 38 106 bad upper ppb 714819
+power lower and visible upper ppm 992121 991808
+pointer attempts, simultaneous rails 21200000 1696
+alphabet,pointers,block,controls,lanes 16 2 21 43 127 bad upper ppb 715031
+power lower and visible upper ppm 992121 991808
+pointer attempts, simultaneous rails 50800000 4064
+corner checks 3125 single-bank example 2319959400 16384

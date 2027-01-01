@@ -10695,3 +10695,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | LS2212F | Failure probability below two to minus 500 at the planning point. | PROVED | DERIVED | [Proof](../03-research/phase-2212-live-strata/LAW.md) |
 | LS2212G | Reported counts need not yield uniform assignments. | NO-GO | DERIVED | [Proof](../03-research/phase-2212-live-strata/LAW.md) |
 | LS2212H | 127 lanes suffice with trusted occupation checks. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2212-live-strata/LAW.md) |
+| UR2213A | Loss privacy is essential to the model. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2213-unmonitored-readout/LAW.md) |
+| UR2213B | Missing pointers force uniform guesses. | PROVED | DERIVED | [Proof](../03-research/phase-2213-unmonitored-readout/LAW.md) |
+| UR2213C | Three exposure inequalities replace occupation checks. | PROVED | DERIVED | [Proof](../03-research/phase-2213-unmonitored-readout/LAW.md) |
+| UR2213D | The conditional counting envelope is sharp. | PROVED | DERIVED | [Proof](../03-research/phase-2213-unmonitored-readout/LAW.md) |
+| UR2213E | Uniform size survives hostile blank reporting. | PROVED | DERIVED | [Proof](../03-research/phase-2213-unmonitored-readout/LAW.md) |
+| UR2213F | Subset counting alone fails on forged flags. | NO-GO | DERIVED | [Proof](../03-research/phase-2213-unmonitored-readout/LAW.md) |
+| UR2213G | M labels incur at most an M minus one factor. | PROVED | DERIVED | [Proof](../03-research/phase-2213-unmonitored-readout/LAW.md) |
+| UR2213H | Four labels need 24 million attempts in the single design. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2213-unmonitored-readout/LAW.md) |

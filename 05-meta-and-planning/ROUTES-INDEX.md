@@ -68858,3 +68858,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Additional ancillas.
 - **Reopens if** Monitor pricing.
 - **Where** [Proof](../03-research/phase-2212-live-strata/LAW.md)
+
+### 2213-1 — Model
+- **Target** Which trust remains?
+- **Idea** Hide missing shifts. Permit forged reports.
+- **Outcome** CONDITIONAL. Loss privacy is essential to the model.
+- **Why it stops** Isolated dump.
+- **Reopens if** Leakage.
+- **Where** [Proof](../03-research/phase-2213-unmonitored-readout/LAW.md)
+
+### 2213-2 — Encoding
+- **Target** How to encode?
+- **Idea** Shift occupied rails. Decode modulo d.
+- **Outcome** PROVED. Missing pointers force uniform guesses.
+- **Why it stops** Private controls.
+- **Reopens if** Biased shifts.
+- **Where** [Proof](../03-research/phase-2213-unmonitored-readout/LAW.md)
+
+### 2213-3 — Rule
+- **Target** Which reports count?
+- **Idea** Freeze raw nonblanks. Require valid unanimity.
+- **Outcome** PROVED. Three exposure inequalities replace occupation checks.
+- **Why it stops** No honest errors for power.
+- **Reopens if** Rail errors.
+- **Where** [Proof](../03-research/phase-2213-unmonitored-readout/LAW.md)
+
+### 2213-4 — Envelope
+- **Target** What worst split?
+- **Idea** Condition on live roles. Minimize the denominator.
+- **Outcome** PROVED. The conditional counting envelope is sharp.
+- **Why it stops** Fixed counting game.
+- **Reopens if** Alternate rule.
+- **Where** [Proof](../03-research/phase-2213-unmonitored-readout/LAW.md)
+
+### 2213-5 — Risk
+- **Target** Does size hold?
+- **Idea** Charge eligible events. Separate exposure power.
+- **Outcome** PROVED. Uniform size survives hostile blank reporting.
+- **Why it stops** Honest reader for power.
+- **Reopens if** Noise.
+- **Where** [Proof](../03-research/phase-2213-unmonitored-readout/LAW.md)
+
+### 2213-6 — Forgery
+- **Target** Does subset counting suffice?
+- **Idea** Forge control reports. Count correct guesses.
+- **Outcome** NO-GO. Subset counting alone fails on forged flags.
+- **Why it stops** Extreme losses.
+- **Reopens if** Bounded contrast.
+- **Where** [Proof](../03-research/phase-2213-unmonitored-readout/LAW.md)
+
+### 2213-7 — Alphabet
+- **Target** What larger alphabet?
+- **Idea** Fix each wrong offset. Sum bounds.
+- **Outcome** PROVED. M labels incur at most an M minus one factor.
+- **Why it stops** Basis outcomes.
+- **Reopens if** Estimation.
+- **Where** [Proof](../03-research/phase-2213-unmonitored-readout/LAW.md)
+
+### 2213-8 — Replay
+- **Target** What hardware?
+- **Idea** Scan integer blocks. Count physical modes.
+- **Outcome** NUMERICAL. Four labels need 24 million attempts in the single design.
+- **Why it stops** Unpriced switching.
+- **Reopens if** Drive limits.
+- **Where** [Proof](../03-research/phase-2213-unmonitored-readout/LAW.md)
