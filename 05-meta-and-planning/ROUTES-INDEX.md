@@ -69114,3 +69114,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Model only.
 - **Reopens if** Physical coupling.
 - **Where** [Proof](../03-research/phase-2216-memory-pressure/LAW.md)
+
+### 2217-1 — Model
+- **Target** What can leak?
+- **Idea** Order losses physically. Enlarge the reader.
+- **Outcome** CONDITIONAL. The full lost window is contiguous.
+- **Why it stops** No role tags.
+- **Reopens if** Additional leakage.
+- **Where** [Proof](../03-research/phase-2217-boundary-tags/LAW.md)
+
+### 2217-2 — Cuts
+- **Target** How to price outside access?
+- **Idea** Cut outside the window. Tensor finite decision bounds.
+- **Outcome** PROVED. Two exterior cuts suffice.
+- **Why it stops** Operator factorization.
+- **Reopens if** Nonfactorizing memory.
+- **Where** [Proof](../03-research/phase-2217-boundary-tags/LAW.md)
+
+### 2217-3 — Gaps
+- **Target** What does distance buy?
+- **Idea** Sum link effects. Extract a uniform component.
+- **Outcome** PROVED. Gap likelihood approaches one quarter for full-rank effects.
+- **Why it stops** Independent links given labels.
+- **Reopens if** Interacting links.
+- **Where** [Proof](../03-research/phase-2217-boundary-tags/LAW.md)
+
+### 2217-4 — Anchors
+- **Target** Can both anchors leak?
+- **Idea** Condition the total. Bound all internal sums.
+- **Outcome** PROVED. One exterior factor suffices for the quota risk bound.
+- **Why it stops** Difference probes.
+- **Reopens if** Absolute labels.
+- **Where** [Proof](../03-research/phase-2217-boundary-tags/LAW.md)
+
+### 2217-5 — Example
+- **Target** Which links pass?
+- **Idea** Rotate one Bell vector. Bound the spectrum.
+- **Outcome** PROVED. The entangled q=.55 model admits tau 55/96.
+- **Why it stops** Certified upper.
+- **Reopens if** Sharper effects.
+- **Where** [Proof](../03-research/phase-2217-boundary-tags/LAW.md)
+
+### 2217-6 — Risk
+- **Target** How does risk transfer?
+- **Idea** Keep padding. Charge visible errors.
+- **Outcome** CONDITIONAL. The parity proof applies against exterior reading.
+- **Why it stops** Honest power.
+- **Reopens if** Hardware model.
+- **Where** [Proof](../03-research/phase-2217-boundary-tags/LAW.md)
+
+### 2217-7 — Failure
+- **Target** Does strong memory pass?
+- **Idea** Ignore extra information. Reapply the earlier attack.
+- **Outcome** NO-GO. The 66-lane bank still fails at q=.99.
+- **Why it stops** Fixed design.
+- **Reopens if** Interrupted links.
+- **Where** [Proof](../03-research/phase-2217-boundary-tags/LAW.md)
+
+### 2217-8 — Replay
+- **Target** What cost?
+- **Idea** Scan exact risk. Count attempts.
+- **Outcome** NUMERICAL. Power at least .992176 at q=.55 with 140 million attempts.
+- **Why it stops** Conditional model.
+- **Reopens if** Reduced cost.
+- **Where** [Proof](../03-research/phase-2217-boundary-tags/LAW.md)

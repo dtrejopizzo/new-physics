@@ -418,3 +418,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2215](../03-research/phase-2215-coherent-selection/LAW.md) Optional-answer decision duality gives the exact independent-site selection exponent and a finite collective bound for coherent loss tags. Priority open.
 
 [2216](../03-research/phase-2216-memory-pressure/LAW.md) Two-sided cut bounds give the selected-answer pressure law. Locally blind nearest-neighbor probes can break the quota size guarantee. Priority open.
+
+[2217](../03-research/phase-2217-boundary-tags/LAW.md) Finite block and gap bounds cover exterior quantum information. An entangled noncommuting link model admits a finite quota certificate. Priority open.

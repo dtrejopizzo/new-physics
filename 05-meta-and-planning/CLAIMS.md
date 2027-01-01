@@ -10727,3 +10727,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | MP2216F | A noncommuting deformation retains the separation. | PROVED | DERIVED | [Proof](../03-research/phase-2216-memory-pressure/LAW.md) |
 | MP2216G | Three pairs suffice to exceed size under local blindness. | NO-GO | DERIVED | [Proof](../03-research/phase-2216-memory-pressure/LAW.md) |
 | MP2216H | The trigger lower bound exceeds .05054. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2216-memory-pressure/LAW.md) |
+| BT2217A | The full lost window is contiguous. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2217-boundary-tags/LAW.md) |
+| BT2217B | Two exterior cuts suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2217-boundary-tags/LAW.md) |
+| BT2217C | Gap likelihood approaches one quarter for full-rank effects. | PROVED | DERIVED | [Proof](../03-research/phase-2217-boundary-tags/LAW.md) |
+| BT2217D | One exterior factor suffices for the quota risk bound. | PROVED | DERIVED | [Proof](../03-research/phase-2217-boundary-tags/LAW.md) |
+| BT2217E | The entangled q=.55 model admits tau 55/96. | PROVED | DERIVED | [Proof](../03-research/phase-2217-boundary-tags/LAW.md) |
+| BT2217F | The parity proof applies against exterior reading. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2217-boundary-tags/LAW.md) |
+| BT2217G | The 66-lane bank still fails at q=.99. | NO-GO | DERIVED | [Proof](../03-research/phase-2217-boundary-tags/LAW.md) |
+| BT2217H | Power at least .992176 at q=.55 with 140 million attempts. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2217-boundary-tags/LAW.md) |

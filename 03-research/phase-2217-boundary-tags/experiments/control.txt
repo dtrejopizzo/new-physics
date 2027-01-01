@@ -1,0 +1,15 @@
+signal pairs 100000
+q,upper,size,quota,tolerance 3/10 45/149 49 36 3
+risk per trillion upper 427 failure upper ppm 1365
+power lower and visible upper ppm 992241 991808
+pointer attempts, simultaneous rails 49000000 980
+q,upper,size,quota,tolerance 11/20 55/96 140 111 5
+risk per trillion upper 858 failure upper ppm 1947
+power lower and visible upper ppm 992176 991808
+pointer attempts, simultaneous rails 140000000 2800
+q,upper,size,quota,tolerance 3/5 90/143 209 173 7
+risk per trillion upper 693 failure upper ppm 1691
+power lower and visible upper ppm 992205 991808
+pointer attempts, simultaneous rails 209000000 4180
+strong memory failure retained
+split envelopes checked
