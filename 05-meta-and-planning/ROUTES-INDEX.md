@@ -73114,3 +73114,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** No smoothness bound.
 - **Reopens if** Regularity constraints.
 - **Where** [Proof](../03-research/phase-2278-damped-exchange/RATE.md)
+
+### 2279-1 — Axes
+- **Target** Which fields vary?
+- **Idea** Separate time axes. Keep visibility measurable.
+- **Outcome** CONDITIONAL. Anisotropic Hölder attenuation assumed.
+- **Why it stops** Model.
+- **Reopens if** Physical constraints.
+- **Where** [Proof](../03-research/phase-2279-multiscale-damping/LAW.md)
+
+### 2279-2 — Noise
+- **Target** What does fine sampling cost?
+- **Idea** Bound row covariance. Apply Walsh inverse.
+- **Outcome** PROVED. Operator variance order at most UV²/N.
+- **Why it stops** Balanced rows.
+- **Reopens if** Other masks.
+- **Where** [Proof](../03-research/phase-2279-multiscale-damping/LAW.md)
+
+### 2279-3 — Correction
+- **Target** Can fine pilots help?
+- **Idea** Cancel linear error. Split coarse and fine noise.
+- **Outcome** PROVED. Squared risk upper order N^(−2/D) under the stated grid law.
+- **Why it stops** Unpriced bandwidth.
+- **Reopens if** Higher correction.
+- **Where** [Proof](../03-research/phase-2279-multiscale-damping/LAW.md)
+
+### 2279-4 — Sharpness
+- **Target** Where is the rate sharp?
+- **Idea** Compare exponents. Restrict to zero damping.
+- **Outcome** PROVED. Equal exponents at least 3/5 attain regular order.
+- **Why it stops** Sufficient range.
+- **Reopens if** Sharper lower bound.
+- **Where** [Proof](../03-research/phase-2279-multiscale-damping/LAW.md)
+
+### 2279-5 — Texture
+- **Target** Can continuous textures hide exchange?
+- **Idea** Interpolate random phases. Average reverse KL.
+- **Outcome** PROVED. Constant-angle alternatives give slower rates below beta 1/5.
+- **Why it stops** Global alternatives.
+- **Reopens if** Local refinement in 2279-7.
+- **Where** [Proof](../03-research/phase-2279-multiscale-damping/LAW.md)
+
+### 2279-6 — Checks
+- **Target** Check balances?
+- **Idea** Compare rational exponents. Check bias.
+- **Outcome** NUMERICAL. One hundred grid points and identities pass.
+- **Why it stops** Finite controls.
+- **Reopens if** Changed law.
+- **Where** [Proof](../03-research/phase-2279-multiscale-damping/LAW.md)
+
+### 2279-7 — Local
+- **Target** Can adaptation beat local textures?
+- **Idea** Hide tents in independent cells. Bound neighboring KL.
+- **Outcome** NO-GO. Regular order impossible below beta 1/3.
+- **Why it stops** Integrated second time.
+- **Reopens if** Additional outputs.
+- **Where** [Proof](../03-research/phase-2279-multiscale-damping/LAW.md)
+
+### 2279-8 — Gap
+- **Target** Where is the threshold?
+- **Idea** Nest classes. Compare regions.
+- **Outcome** OPEN. Equal-exponent threshold bracketed by 1/3 and 3/5.
+- **Why it stops** Gap persists.
+- **Reopens if** Higher-order corrections.
+- **Where** [Proof](../03-research/phase-2279-multiscale-damping/LAW.md)

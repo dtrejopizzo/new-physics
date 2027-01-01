@@ -1,0 +1,2 @@
+# Search record
+2027-01-01. Local GS physics snapshot 1828-physics-audit.md. Title queries quadratic functional and nonparametric estimation. Vladimir A. Orlov and Liubov A. Markovich, [Optimal Nonparametric Estimation of Phase-Space Representations for Non-Gaussian Continuous Variable Quantum States](https://arxiv.org/abs/2608.22379), 2026, adjacent title only. No result imported. Read before proof. Full versions, orthogonal scores, variance estimation with unknown design and priority review remain open.

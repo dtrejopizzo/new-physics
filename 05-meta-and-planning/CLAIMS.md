@@ -11227,3 +11227,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | DE2278H | Intermediate regularity and shot costs open. | OPEN | DERIVED | [Proof](../03-research/phase-2278-damped-exchange/LAW.md) |
 | DE2278I | Squared risk at most order (log log N/log N)². | PROVED | DERIVED | [Proof](../03-research/phase-2278-damped-exchange/RATE.md) |
 | DE2278J | Matching logarithmic lower order for arbitrary bounded adaptive lengths. | PROVED | DERIVED | [Proof](../03-research/phase-2278-damped-exchange/RATE.md) |
+| MD2279A | Anisotropic Hölder attenuation assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2279-multiscale-damping/LAW.md) |
+| MD2279B | Operator variance order at most UV²/N. | PROVED | DERIVED | [Proof](../03-research/phase-2279-multiscale-damping/LAW.md) |
+| MD2279C | Squared risk upper order N^(−2/D) under the stated grid law. | PROVED | DERIVED | [Proof](../03-research/phase-2279-multiscale-damping/LAW.md) |
+| MD2279D | Equal exponents at least 3/5 attain regular order. | PROVED | DERIVED | [Proof](../03-research/phase-2279-multiscale-damping/LAW.md) |
+| MD2279E | Constant-angle alternatives give slower rates below beta 1/5. | PROVED | DERIVED | [Proof](../03-research/phase-2279-multiscale-damping/LAW.md) |
+| MD2279F | One hundred grid points and identities pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2279-multiscale-damping/LAW.md) |
+| MD2279G | Regular order impossible below beta 1/3. | NO-GO | DERIVED | [Proof](../03-research/phase-2279-multiscale-damping/LAW.md) |
+| MD2279H | Equal-exponent threshold bracketed by 1/3 and 3/5. | OPEN | DERIVED | [Proof](../03-research/phase-2279-multiscale-damping/LAW.md) |
