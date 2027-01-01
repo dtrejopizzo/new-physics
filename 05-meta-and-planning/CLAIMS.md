@@ -11097,3 +11097,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | GS2262F | Minimum width contributes the fourth term of B. | PROVED | DERIVED | [Proof](../03-research/phase-2262-gate-spacing/LAW.md) |
 | GS2262G | Budgets strictly below four preclude the narrow power and four suffices. | PROVED | DERIVED | [Proof](../03-research/phase-2262-gate-spacing/LAW.md) |
 | GS2262H | Exact controls pass through 256 bins. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2262-gate-spacing/LAW.md) |
+| JC2263A | Every reference consumes an attempt. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2263-jitter-calibration/LAW.md) |
+| JC2263B | The three-term order in B is sharp. | PROVED | DERIVED | [Proof](../03-research/phase-2263-jitter-calibration/LAW.md) |
+| JC2263C | Quarter-width shifts preserve separated windows. | PROVED | DERIVED | [Proof](../03-research/phase-2263-jitter-calibration/LAW.md) |
+| JC2263D | Bin-scale stamp noise permits unbiased row estimates. | PROVED | DERIVED | [Proof](../03-research/phase-2263-jitter-calibration/LAW.md) |
+| JC2263E | The density risk obeys E. | PROVED | DERIVED | [Proof](../03-research/phase-2263-jitter-calibration/LAW.md) |
+| JC2263F | Jitter up to inverse grid size preserves the two-cut power. | PROVED | DERIVED | [Proof](../03-research/phase-2263-jitter-calibration/LAW.md) |
+| JC2263G | An order epsilon squared floor persists. | NO-GO | DERIVED | [Proof](../03-research/phase-2263-jitter-calibration/LAW.md) |
+| JC2263H | Rational controls hold through order eight. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2263-jitter-calibration/LAW.md) |

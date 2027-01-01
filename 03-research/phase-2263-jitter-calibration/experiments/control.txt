@@ -1,0 +1,8 @@
+degree 1 determinant lower 1/8 statistical power 1/3
+degree 2 determinant lower 5/64 statistical power 1/4
+degree 3 determinant lower 225/1024 statistical power 1/5
+degree 4 determinant lower 131625/32768 statistical power 1/6
+degree 5 determinant lower 1309010625/2097152 statistical power 1/7
+degree 6 determinant lower 273380323978125/268435456 statistical power 1/8
+degree 7 determinant lower 1427352844030287890625/68719476736 statistical power 1/9
+degree 8 determinant lower 216119240915841469025244140625/35184372088832 statistical power 1/10

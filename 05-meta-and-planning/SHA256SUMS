@@ -4638,3 +4638,5 @@ d99a4aac204dfdf73bbe1cafb62d8d88c7945d2cb71d52aed8e7375ea81972bc  03-research/ph
 1fcdaf44e9abc96e25f00c16edf0afe6f8b17ed509579cd46a9503d5762baf28  03-research/phase-2261-programmable-clock/experiments/control.txt
 bb2fc61d6a5cba6277968d4791e6192c3da9a26b78e42d8a3c9378b934928cd9  03-research/phase-2262-gate-spacing/checks/control.py
 27ab08cd398fd7529026791c1f5da3bfb3c552c84844747a151e53ead252586b  03-research/phase-2262-gate-spacing/experiments/control.txt
+2fcc7fa673d79fac913717b0cceea2222e5d5c7004dbd521a54f23a2b3a353fb  03-research/phase-2263-jitter-calibration/checks/control.py
+f027ad8394581eb6bac60c69b45d8c0e7e6e8c7e1837e02df682940bc7774f17  03-research/phase-2263-jitter-calibration/experiments/control.txt

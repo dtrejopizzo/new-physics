@@ -72074,3 +72074,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Geometry only.
 - **Reopens if** Device timings.
 - **Where** [Proof](../03-research/phase-2262-gate-spacing/LAW.md)
+
+### 2263-1 — Access
+- **Target** Which information?
+- **Idea** Hide the transaction type. Price a noisy stamp.
+- **Outcome** CONDITIONAL. Every reference consumes an attempt.
+- **Why it stops** Independent known moments.
+- **Reopens if** Blind reference.
+- **Where** [Proof](../03-research/phase-2263-jitter-calibration/LAW.md)
+
+### 2263-2 — Law
+- **Target** What risk?
+- **Idea** Compare the floors. Balance probe width.
+- **Outcome** PROVED. The three-term order in B is sharp.
+- **Why it stops** Bounded jitter.
+- **Reopens if** Unbounded errors.
+- **Where** [Proof](../03-research/phase-2263-jitter-calibration/LAW.md)
+
+### 2263-3 — Layout
+- **Target** Which layout?
+- **Idea** Separate the probes. Sort the settings.
+- **Outcome** PROVED. Quarter-width shifts preserve separated windows.
+- **Why it stops** Command travel.
+- **Reopens if** Actuator cost.
+- **Where** [Proof](../03-research/phase-2263-jitter-calibration/LAW.md)
+
+### 2263-4 — Moments
+- **Target** Can noisy stamps work?
+- **Idea** Invert moments. Center before each trial.
+- **Outcome** PROVED. Bin-scale stamp noise permits unbiased row estimates.
+- **Why it stops** Known moments.
+- **Reopens if** Unknown noise.
+- **Where** [Proof](../03-research/phase-2263-jitter-calibration/LAW.md)
+
+### 2263-5 — Stability
+- **Target** Is inversion stable?
+- **Idea** Integrate a Vandermonde determinant. Truncate bad solves.
+- **Outcome** PROVED. The density risk obeys E.
+- **Why it stops** Fixed degree.
+- **Reopens if** Growing degree.
+- **Where** [Proof](../03-research/phase-2263-jitter-calibration/LAW.md)
+
+### 2263-6 — Transfer
+- **Target** Does calibration dominate?
+- **Idea** Transfer errors together. Normalize signals.
+- **Outcome** PROVED. Jitter up to inverse grid size preserves the two-cut power.
+- **Why it stops** Reference interface.
+- **Reopens if** No auxiliary stamp.
+- **Where** [Proof](../03-research/phase-2263-jitter-calibration/LAW.md)
+
+### 2263-7 — Floor
+- **Target** Can jitter be eliminated?
+- **Idea** Round cuts to a grid. Grant all grid labels.
+- **Outcome** NO-GO. An order epsilon squared floor persists.
+- **Why it stops** Worst-case jitter.
+- **Reopens if** Stochastic response.
+- **Where** [Proof](../03-research/phase-2263-jitter-calibration/LAW.md)
+
+### 2263-8 — Control
+- **Target** Which checks?
+- **Idea** Expand moment polynomials. Compute determinant bounds.
+- **Outcome** NUMERICAL. Rational controls hold through order eight.
+- **Why it stops** Algebra only.
+- **Reopens if** Finite sample risk.
+- **Where** [Proof](../03-research/phase-2263-jitter-calibration/LAW.md)
