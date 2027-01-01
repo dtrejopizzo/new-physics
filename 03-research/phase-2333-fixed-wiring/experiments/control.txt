@@ -1,0 +1,1 @@
+64 pair bounds, 144 score identities, 9 erasure laws

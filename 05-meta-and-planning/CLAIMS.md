@@ -11680,3 +11680,10 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | CM2332E | Doubled positive decay threshold for uniform bursts. | PROVED | DERIVED | [Proof](../03-research/phase-2332-correlated-masks/LAW.md) |
 | CM2332F | Naive product biased without symmetry. | NO-GO | DERIVED | [Proof](../03-research/phase-2332-correlated-masks/LAW.md) |
 | CM2332G | 1024 routed records. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2332-correlated-masks/LAW.md) |
+| FW2333A | No swap interface. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2333-fixed-wiring/LAW.md) |
+| FW2333B | Threshold max(2κ−1,κ−√v). | PROVED | DERIVED | [Proof](../03-research/phase-2333-fixed-wiring/LAW.md) |
+| FW2333C | Exact indistinguishability even with disclosed mask. | NO-GO | DERIVED | [Proof](../03-research/phase-2333-fixed-wiring/LAW.md) |
+| FW2333D | Root sample ratio estimation up to logs. | PROVED | DERIVED | [Proof](../03-research/phase-2333-fixed-wiring/LAW.md) |
+| FW2333E | Mean perturbation fits clean budget. | PROVED | DERIVED | [Proof](../03-research/phase-2333-fixed-wiring/LAW.md) |
+| FW2333F | Routed rate without swaps at fixed positive margin. | PROVED | DERIVED | [Proof](../03-research/phase-2333-fixed-wiring/LAW.md) |
+| FW2333G | 64 pair bounds, 144 score identities and 9 erasure laws. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2333-fixed-wiring/LAW.md) |

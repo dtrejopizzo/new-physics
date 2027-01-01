@@ -76738,3 +76738,59 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Exact finite checks.
 - **Reopens if** Changed interface.
 - **Where** [Proof](../03-research/phase-2332-correlated-masks/LAW.md)
+
+### 2333-1 — Scope
+- **Target** Scope
+- **Idea** Fix assignments. Permit stable vacancy ratios.
+- **Outcome** CONDITIONAL. No swap interface.
+- **Why it stops** Stable pair ratios.
+- **Reopens if** Changing ratios.
+- **Where** [Proof](../03-research/phase-2333-fixed-wiring/LAW.md)
+
+### 2333-2 — Margin
+- **Target** Margin
+- **Idea** Bound each vacancy. Compare worst cases.
+- **Outcome** PROVED. Threshold max(2κ−1,κ−√v).
+- **Why it stops** Fixed positive slack for rate.
+- **Reopens if** Shrinking margin.
+- **Where** [Proof](../03-research/phase-2333-fixed-wiring/LAW.md)
+
+### 2333-3 — Erasure
+- **Target** Erasure
+- **Idea** Cover one signal. Use matched marginal worlds.
+- **Outcome** NO-GO. Exact indistinguishability even with disclosed mask.
+- **Why it stops** Nonpositive margin.
+- **Reopens if** Joint exposure.
+- **Where** [Proof](../03-research/phase-2333-fixed-wiring/LAW.md)
+
+### 2333-4 — Calibration
+- **Target** Calibration
+- **Idea** Interleave zero drives. Estimate pair ratios.
+- **Outcome** PROVED. Root sample ratio estimation up to logs.
+- **Why it stops** Stable ratios.
+- **Reopens if** Predictable ratio drift.
+- **Where** [Proof](../03-research/phase-2333-fixed-wiring/LAW.md)
+
+### 2333-5 — Mean
+- **Target** Mean
+- **Idea** Weight vacancies. Cycle both phases.
+- **Outcome** PROVED. Mean perturbation fits clean budget.
+- **Why it stops** Private phases.
+- **Reopens if** Public labels.
+- **Where** [Proof](../03-research/phase-2333-fixed-wiring/LAW.md)
+
+### 2333-6 — Variance
+- **Target** Variance
+- **Idea** Expand mixed differences. Bound split costs.
+- **Outcome** PROVED. Routed rate without swaps at fixed positive margin.
+- **Why it stops** Stable ratios.
+- **Reopens if** Changing ratios.
+- **Where** [Proof](../03-research/phase-2333-fixed-wiring/LAW.md)
+
+### 2333-7 — Checks
+- **Target** Checks
+- **Idea** Enumerate slots. Test asymmetric weights.
+- **Outcome** NUMERICAL. 64 pair bounds, 144 score identities and 9 erasure laws.
+- **Why it stops** Finite controls.
+- **Reopens if** Other noise.
+- **Where** [Proof](../03-research/phase-2333-fixed-wiring/LAW.md)

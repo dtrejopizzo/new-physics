@@ -4778,3 +4778,5 @@ a101383803e12e3d78a59d2b227f33e7489c6524a8103877216361ce04805174  03-research/ph
 35d995d1cf2f12bf58882a0f60875ae5d9282af472669d983a934469c6d59d94  03-research/phase-2331-noise-frontier/experiments/control.txt
 dce7b063af741a7cb86d553d92ce4d59c0ec55f1446c1af0b2ac9490a2c1c694  03-research/phase-2332-correlated-masks/checks/control.py
 d8950e6194566b08b844b57f6be24062082ccbfff1fb831c4bd3dea5e812aa9f  03-research/phase-2332-correlated-masks/experiments/control.txt
+3b15543504212c702f5cf218dc739ecaa624340b5a446296f8d8fb62e3b34b2c  03-research/phase-2333-fixed-wiring/checks/control.py
+9ea9afffd87052794fbbd182011519108579912a01470262ccde573d45ab646f  03-research/phase-2333-fixed-wiring/experiments/control.txt
