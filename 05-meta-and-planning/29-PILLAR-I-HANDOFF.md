@@ -578,3 +578,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2292](../03-research/phase-2292-private-port-routing/LAW.md) Private routing cancels unknown false-click rates in the null test and preserves benchmark efficiency powers including blank windows. Priority open.
 
 [2293](../03-research/phase-2293-delay-spin-record/LAW.md) Full delay records identify the two-rail orbital state and preserve the calibrated spin test. Uniform trace recovery fails without regularity. Priority open.
+
+[2294](../03-research/phase-2294-delay-minimax/LAW.md) Derivative-constrained orbital trace risk scales as the inverse fifth root of expected coincidences at fixed excess budget, even with adaptive delays. Priority open.

@@ -11391,3 +11391,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | DS2293G | Worst trace distance risk at least one half. | NO-GO | DERIVED | [Proof](../03-research/phase-2293-delay-spin-record/LAW.md) |
 | DS2293H | Sharp rates pending. | OPEN | DERIVED | [Proof](../03-research/phase-2293-delay-spin-record/LAW.md) |
 | DS2293I | Even adaptive delay records have unrestricted minimax trace distance risk one. | PROVED | DERIVED | [Proof](../03-research/phase-2293-delay-spin-record/LAW.md) |
+| DM2294A | Gated two-rail model. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2294-delay-minimax/LAW.md) |
+| DM2294B | Risk comparable to min(1,E^(3/5) N^(-1/5)) for E at least four. | PROVED | DERIVED | [Proof](../03-research/phase-2294-delay-minimax/LAW.md) |
+| DM2294C | No logarithmic loss. | PROVED | DERIVED | [Proof](../03-research/phase-2294-delay-minimax/LAW.md) |
+| DM2294D | Exponential packing with equal marginals. | PROVED | DERIVED | [Proof](../03-research/phase-2294-delay-minimax/LAW.md) |
+| DM2294E | Per coincidence divergence of order at most alpha squared over D. | PROVED | DERIVED | [Proof](../03-research/phase-2294-delay-minimax/LAW.md) |
+| DM2294F | Matching adaptive exponent. | PROVED | DERIVED | [Proof](../03-research/phase-2294-delay-minimax/LAW.md) |
+| DM2294G | Sufficient tolerance E^(-1/2) N^(-3/4). | PROVED | DERIVED | [Proof](../03-research/phase-2294-delay-minimax/LAW.md) |
+| DM2294H | Positive energy packing open. | OPEN | DERIVED | [Proof](../03-research/phase-2294-delay-minimax/LAW.md) |

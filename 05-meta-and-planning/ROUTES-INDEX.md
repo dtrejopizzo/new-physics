@@ -74426,3 +74426,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** No rate upper bound under regularity.
 - **Reopens if** A bounded derivative class or a different receiver.
 - **Where** [Proof](../03-research/phase-2293-delay-spin-record/LAW.md)
+
+### 2294-1 — Interface
+- **Target** Define budget
+- **Idea** Use Dirichlet form. Charge loss.
+- **Outcome** CONDITIONAL. Gated two-rail model.
+- **Why it stops** No source model.
+- **Reopens if** Physical aperture.
+- **Where** [Proof](../03-research/phase-2294-delay-minimax/LAW.md)
+
+### 2294-2 — Rate
+- **Target** Sharp rate
+- **Idea** Compare upper and lower powers. Track budget.
+- **Outcome** PROVED. Risk comparable to min(1,E^(3/5) N^(-1/5)) for E at least four.
+- **Why it stops** Receiver specific.
+- **Reopens if** Other receiver.
+- **Where** [Proof](../03-research/phase-2294-delay-minimax/LAW.md)
+
+### 2294-3 — Upper
+- **Target** Control upper risk
+- **Idea** Estimate unequal blocks. Sum geometrically.
+- **Outcome** PROVED. No logarithmic loss.
+- **Why it stops** Ideal timing.
+- **Reopens if** Timing errors.
+- **Where** [Proof](../03-research/phase-2294-delay-minimax/LAW.md)
+
+### 2294-4 — Packing
+- **Target** Pack states
+- **Idea** Use separated cells. Bound sign norms.
+- **Outcome** PROVED. Exponential packing with equal marginals.
+- **Why it stops** Compact cells.
+- **Reopens if** Positive energies.
+- **Where** [Proof](../03-research/phase-2294-delay-minimax/LAW.md)
+
+### 2294-5 — Information
+- **Target** Bound information
+- **Idea** Use ground floor. Chain divergences.
+- **Outcome** PROVED. Per coincidence divergence of order at most alpha squared over D.
+- **Why it stops** Two paths.
+- **Reopens if** More paths.
+- **Where** [Proof](../03-research/phase-2294-delay-minimax/LAW.md)
+
+### 2294-6 — Converse
+- **Target** Adaptive converse
+- **Idea** Decode labels. Bound entropy.
+- **Outcome** PROVED. Matching adaptive exponent.
+- **Why it stops** Constants not sharp.
+- **Reopens if** Exact constants needed.
+- **Where** [Proof](../03-research/phase-2294-delay-minimax/LAW.md)
+
+### 2294-7 — Timing
+- **Target** Timing tolerance
+- **Idea** Extend sines. Bound perturbations.
+- **Outcome** PROVED. Sufficient tolerance E^(-1/2) N^(-3/4).
+- **Why it stops** Necessity unknown.
+- **Reopens if** Blur model.
+- **Where** [Proof](../03-research/phase-2294-delay-minimax/LAW.md)
+
+### 2294-8 — Boundary
+- **Target** Physical embedding
+- **Idea** Price carrier. Include lost trials.
+- **Outcome** OPEN. Positive energy packing open.
+- **Why it stops** No aperture law here.
+- **Reopens if** Explicit source class.
+- **Where** [Proof](../03-research/phase-2294-delay-minimax/LAW.md)
