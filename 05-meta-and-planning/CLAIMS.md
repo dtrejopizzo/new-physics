@@ -11482,3 +11482,12 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | SG2304F | Matching adaptive lower exponent one eleventh. | PROVED | DERIVED | [Proof](../03-research/phase-2304-shrinking-codes/LAW.md) |
 | SG2304G | Doubly logarithmic menu attains general power. | PROVED | DERIVED | [Proof](../03-research/phase-2304-shrinking-codes/LAW.md) |
 | SG2304H | Minimum gain count open. | OPEN | DERIVED | [Proof](../03-research/phase-2304-shrinking-codes/LAW.md) |
+| GL2305A | Common preset per block. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2305-gain-ladder/LAW.md) |
+| GL2305B | Sharp menu order log log n. | PROVED | DERIVED | [Proof](../03-research/phase-2305-gain-ladder/LAW.md) |
+| GL2305C | A missing interval splits the menu. | PROVED | DERIVED | [Proof](../03-research/phase-2305-gain-ladder/LAW.md) |
+| GL2305D | Marginals fixed with bounded energy. | PROVED | DERIVED | [Proof](../03-research/phase-2305-gain-ladder/LAW.md) |
+| GL2305E | Good targets separated by normalized squared distance. | PROVED | DERIVED | [Proof](../03-research/phase-2305-gain-ladder/LAW.md) |
+| GL2305F | Small tangent information on both sides. | PROVED | DERIVED | [Proof](../03-research/phase-2305-gain-ladder/LAW.md) |
+| GL2305G | A gap precludes target constant. | PROVED | DERIVED | [Proof](../03-research/phase-2305-gain-ladder/LAW.md) |
+| GL2305H | Doubly logarithmic lower count. | PROVED | DERIVED | [Proof](../03-research/phase-2305-gain-ladder/LAW.md) |
+| GL2305I | Calibration risk open. | OPEN | DERIVED | [Proof](../03-research/phase-2305-gain-ladder/LAW.md) |

@@ -75154,3 +75154,75 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Upper bound only.
 - **Reopens if** New converse.
 - **Where** [Proof](../03-research/phase-2304-shrinking-codes/LAW.md)
+
+### 2305-1 — Menu
+- **Target** Menu
+- **Idea** Fix preset pairs. Allow adaptive choices.
+- **Outcome** CONDITIONAL. Common preset per block.
+- **Why it stops** Exact gains.
+- **Reopens if** Calibration error.
+- **Where** [Proof](../03-research/phase-2305-gain-ladder/LAW.md)
+
+### 2305-2 — Order
+- **Target** Order
+- **Idea** Compare with 2304G. Count separated intervals.
+- **Outcome** PROVED. Sharp menu order log log n.
+- **Why it stops** No crossover.
+- **Reopens if** Finite bounds.
+- **Where** [Proof](../03-research/phase-2305-gain-ladder/LAW.md)
+
+### 2305-3 — Gap
+- **Target** Gap
+- **Idea** Collect coarse knots. Bound fine amplitudes.
+- **Outcome** PROVED. A missing interval splits the menu.
+- **Why it stops** Uniform grids.
+- **Reopens if** Moving knots.
+- **Where** [Proof](../03-research/phase-2305-gain-ladder/LAW.md)
+
+### 2305-4 — Family
+- **Target** Family
+- **Idea** Mix low packets. Couple to independent high unitaries.
+- **Outcome** PROVED. Marginals fixed with bounded energy.
+- **Why it stops** Two scales.
+- **Reopens if** Other constraints.
+- **Where** [Proof](../03-research/phase-2305-gain-ladder/LAW.md)
+
+### 2305-5 — Separation
+- **Target** Separation
+- **Idea** Control Gram deviations. Normalize transmissions.
+- **Outcome** PROVED. Good targets separated by normalized squared distance.
+- **Why it stops** Prior typicality.
+- **Reopens if** Other prior.
+- **Where** [Proof](../03-research/phase-2305-gain-ladder/LAW.md)
+
+### 2305-6 — Information
+- **Target** Information
+- **Idea** Differentiate each unitary. Bound joint click probabilities.
+- **Outcome** PROVED. Small tangent information on both sides.
+- **Why it stops** Filled sea.
+- **Reopens if** Finite sea.
+- **Where** [Proof](../03-research/phase-2305-gain-ladder/LAW.md)
+
+### 2305-7 — Adaptive
+- **Target** Adaptive
+- **Idea** Integrate scores. Decode within good set.
+- **Outcome** PROVED. A gap precludes target constant.
+- **Why it stops** Asymptotic.
+- **Reopens if** Finite constants.
+- **Where** [Proof](../03-research/phase-2305-gain-ladder/LAW.md)
+
+### 2305-8 — Count
+- **Target** Count
+- **Idea** Iterate sixth powers. Separate intervals.
+- **Outcome** PROVED. Doubly logarithmic lower count.
+- **Why it stops** Paired clocks.
+- **Reopens if** Arbitrary clocks per gain.
+- **Where** [Proof](../03-research/phase-2305-gain-ladder/LAW.md)
+
+### 2305-9 — Calibration
+- **Target** Calibration
+- **Idea** Vary gain. Price references.
+- **Outcome** OPEN. Calibration risk open.
+- **Why it stops** Trusted settings.
+- **Reopens if** Nuisance model.
+- **Where** [Proof](../03-research/phase-2305-gain-ladder/LAW.md)

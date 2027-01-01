@@ -1,0 +1,1 @@
+96 dimension and interval checks, energy and Fisher exponents
