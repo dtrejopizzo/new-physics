@@ -1,0 +1,39 @@
+# Same-occupation calibration and continuous reconstruction
+## Record check
+[Design](DESIGN.md), [screen](bibliography/), [BG](../phase-2187-blind-gates/LAW.md), [RF](../phase-2186-redundant-flags/LAW.md), [orbital model](../phase-2184-orbital-orbit/LAW.md). Internal derivations. Priority open.
+
+## IP2188A · CONDITIONAL · Intervention
+Use BG2187A with n independent pairs, k≥2 ordinary reads per site, fixed assignment, stationary unknown independent attempt efficiencies ≥.95, common live probability λ≥.95, private miss β_i≤ε≤.05 and symmetric independent jitter bounded by b≤.2 radians. Occupations O_i are independent Bernoulli p with .47≤p≤.53. Target the incident common orbital Bloch vector s on the radius .15 ball with fixed physical tensor T throughout and h=−tr(T)/3≥.65. On m≤n prescheduled pairs read Y=O₁E with independent Bernoulli E of unknown mean ≥.95. Copy occupation upstream of both gates. No false hits, disturbance or access to live bits. A downstream copy is covered by BG2187F even with arbitrarily many repeats.
+
+## IP2188B · PROVED · Nuisance estimation
+Let e_j be ordinary efficiency j at site one. Its frequency estimate conditional on another read there clicking has squared error O(1/n), since selection certifies both gates live with occupation one and occurs with probability above .3. Clip to [.95,1]. For u=∏(1−e_j) the telescoping product bound gives root mean square error O(k .05^(k−1)/√n), uniform even with dependent estimates. Estimate r=p(1−β₁) by BG2187B using the two sites.
+
+## IP2188C · PROVED · Rare discrepancies
+Select Y=1 with first ordinary click at site two. This certifies common survival and O₁=1 with selection probability ≥.47² .95⁴>.17. Conditional all-miss frequency at site one targets z=β₁+(1−β₁)u. Its squared error is O((ε+.05^k)/(m+1)). Indeed given positive count J variance is ≤z/J, and E[1/(J+1)]≤1/[.17(m+1)] by integrating the binomial generating function. Returning zero on empty costs ≤z² exp(−.17m). Plug into β₁=(z−u)/(1−u), clip to range, then p=r/(1−β₁), again clipped. Denominators stay bounded away from zero. BG2187C tomography thus incurs O(1/n+(ε+.05^k)/(m+1)) squared marginal error by bounded derivatives and constant event probabilities. Choosing by known envelopes among this and BG2187D gives the upper half of E.
+
+## IP2188D · PROVED · Hidden-load alternatives
+Put v=ε+.05^k and d=.001 min{b²,ε,√(v/(m+1))}. For d>0 take loads .5 and .5−d, common visible rate r=.5(1−ε) and private failures 1−r/p on each site. Use λ=1 and all ordinary efficiencies .95. Put c=1/(1+4d)≥cos b by 1−cos b≥b²/3. Use BG2187F's isotropic −.70I input at s=(.10,0,0) with independent jitter ±arccos c and zero common offset in A. In B apply transverse contraction c at both input sites and no jitter. Both tensors are physical over the ball as in BG2187F and h≥.65.
+
+Condition on visible labels O_i times private survival. At label one both effective transverse factors are −c. At label zero the unnormalized factors coincide since .5−(.5−r)c=(1−2(.5−d)+r)c. Axial factors agree. Tensoring these diagonal maps and adding detector coins proves exact equality of all unaided quantum records.
+
+## IP2188E · PROVED · Minimax law
+Even grant true occupations on aided trials. At each site nonzero ordinary patterns then have identical masses r times detector pattern probabilities. The other masses 1−p and p−r+r .05^k differ by d each and exceed .24v. Squared Euclidean distance of probability square roots is ≤6d²/v per site by rationalization, hence ≤12d²/v per pair. Extra independent bypasses given occupations add nothing for matched efficiencies.
+
+Conditional signals have eigenvalues ≥.025 by the .075 isotropic floor minus .05 marginal perturbation and mixtures of rotations. Their Hilbert–Schmidt difference is ≤2(1−c)≤8d by telescoping transverse contractions in the orthonormal Pauli basis. Square roots differ by ≤8d/(2√.025) by solving the difference Sylvester equation in the two eigenbases. Purify each block by vectorizing its square root, weighted by square-root probability with copied classical labels. Squared vector distance is ≤24d²/v+1280d²≤1400d²/v. Over m trials trace distance is ≤√(1400m/v)d<.05 by tensoring nonnegative overlaps. The input separation .10(1−c)≥.3d forces squared risk of order at least d² by nearest-point testing. The independent 1/n floor from OO2184G persists because all flags can be simulated from an input-independent environment. Including d=0 gives
+
+    inf estimator sup model E||ŝ−s||² ≍ 1/n + min{b⁴, ε², (ε+.05^k)/(m+1)}.
+
+Constants are uniform. Compared with fresh load draws in BG2187D the calibration term gains a factor v when active. No adaptive selection converse is claimed.
+
+## IP2188F · PROVED · Finite source declaration
+Change to RF2186E–H's fair switched banks, N=100000 pairs, ε=.01, b=.2, two ordinary and two independent upstream reads per site on every pair. All efficiencies ≥.95. OR the four bits. Conditional on occupation a miss costs at most D=(1−.95×.99×.9975)/400. Conditional on both occupied a double miss costs ≤1/400² even with common failure. Given two silent sites any occupation therefore has probability ≤2(.53/.47)D+(.53/.47)²/400²<.00036 by retaining only double vacancy in the denominator.
+
+The silent singlet mean is a mixture of (1+3h)/4 and an arbitrary probability with contamination below .00036. Thus under h≤.686 it is ≤.764585 and at h=.70 it is ≥.774720. Use the first 20200 complete silent pairs, abstaining if insufficient. These enter identical cube measurements in both blocks. Independent trials give iid selected indicators. Availability mean ≥N .9702² .47² gives shortfall below 1/2800 by the exponential bound of RF2186E. Reject above 15544 singlets, randomizing at equality to exact .05 size under the upper null, as there.
+
+## IP2188G · PROVED · Simultaneous estimator
+Use exactly RF2186F–G's initial 1500, then 98500 main pairs, .17 discordant pilot coin, signed pilot, corrected cube and .992 transverse divisor for h≥.686. The following substitutions account for dependence. Pair discrepancy probability is ≤1.06D<.000165. Actual data probability exceeds .914 and discordance exceeds .498. Couple the independent thinning coin first. Conditional pilot mean perturbation is ≤2×.000165/.498<.00067 and data multiplier perturbation ≤2×.000165/.914<.00037. Pilot absolute mean stays below .146. Cube moment allowance increases to .0005 by multiplying the latter bound by 4/3. Initial two-bit average variance ≤.126 since replacing true occupations changes each of its first two moments by ≤.000165 and the ideal variance is ≤1/8.
+
+The mean click x differs from p by ≤.53D. Hence for ideal data probability w and ℓ=1.6x−.07 the RF slope residual is bounded by .00068+.03 max over .915≤w≤.916 of |1/w−1.0944|+1.0944×.53D<.0009. Multiplier modulus remains ≥.984. Angle error relative to fδ is ≤.079(.1/.995−.1)+(.079×.1/.995)³/3+arcsin(.00037/.984)<.00045. Thus RF2186G applies replacing .000080 by .00045, .00017 by .00067, 1/8 by .126 and 3960 by 2N(.15)²=4500. Counts still have means above 1400. The same unconditional separable comparator floor applies by the prior information bound decreasing in its prior penalty divided by N, with occupations and masks independent of s.
+
+## IP2188H · NUMERICAL · Exact rational replay
+[Code](checks/control.py) and [output](experiments/control.txt). Power ≥.961839, scaled unconditional risk ≤3.243838 and declaration-conditioned endpoint risk ≤3.268363. Compare only unconditional risk to the restricted 3.326019 floor of RF2186H. Eight reads per pair require six auxiliary pointer electrons with ideal RF copying, including independent paths before the gates. This prices 200000 incident signal electrons plus 600000 pointers, excluding spectator preparation. It neither certifies physical bandwidth nor meets a 100000 individual-electron cap. Independence is an assumption to challenge experimentally.

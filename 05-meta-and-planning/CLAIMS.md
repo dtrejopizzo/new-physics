@@ -10495,3 +10495,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | BG2187F | No consistent audit with both thresholds reached. | NO-GO | DERIVED | [Proof](../03-research/phase-2187-blind-gates/LAW.md) |
 | BG2187G | Inverse-square optimal pair count near the boundary. | PROVED | DERIVED | [Proof](../03-research/phase-2187-blind-gates/LAW.md) |
 | BG2187H | At least 129489 pairs at .55 percent private miss and .2 radian jitter. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2187-blind-gates/LAW.md) |
+| IP2188A | Independent bypass requires upstream access. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2188-independent-path/LAW.md) |
+| IP2188B | Miss product has uniform root-n accuracy. | PROVED | DERIVED | [Proof](../03-research/phase-2188-independent-path/LAW.md) |
+| IP2188C | Variance scales with rare disagreements. | PROVED | DERIVED | [Proof](../03-research/phase-2188-independent-path/LAW.md) |
+| IP2188D | Unaided records coincide. | PROVED | DERIVED | [Proof](../03-research/phase-2188-independent-path/LAW.md) |
+| IP2188E | Calibration term is (epsilon plus .05 to power k) divided by m+1 before truncation. | PROVED | DERIVED | [Proof](../03-research/phase-2188-independent-path/LAW.md) |
+| IP2188F | Silent contamination below .00036. | PROVED | DERIVED | [Proof](../03-research/phase-2188-independent-path/LAW.md) |
+| IP2188G | Cube and exchange bounds tolerate common outages with upstream flags. | PROVED | DERIVED | [Proof](../03-research/phase-2188-independent-path/LAW.md) |
+| IP2188H | Power at least .961839 and scaled risk at most 3.243838 at 100000 pairs. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2188-independent-path/LAW.md) |

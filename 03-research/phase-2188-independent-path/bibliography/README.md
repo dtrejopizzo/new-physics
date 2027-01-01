@@ -1,0 +1,2 @@
+# Priority screen
+2026-12-31. Read after design. GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md index screen for detector calibration, tomography and correlated measurement or readout errors. Leads 2502.11772 (joint detector and state estimation through multiple processes), 2503.24276 (correlated readout mitigation). Index only. No result imported. Full texts, capture-recapture statistics, journal and independent equivalence checks pending.

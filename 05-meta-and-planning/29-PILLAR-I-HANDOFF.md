@@ -360,3 +360,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2186](../03-research/phase-2186-redundant-flags/LAW.md) Independent calibration gives risk order 1/n plus min of jitter to the fourth and reciprocal calibration size. Four independent reads certify a joint 88000-pair protocol. Priority open.
 
 [2187](../03-research/phase-2187-blind-gates/LAW.md) Pair-wide outages are identifiable. Private outages and jitter together yield an exact source-audit boundary and inverse-square sample cost near it. Priority open.
+
+[2188](../03-research/phase-2188-independent-path/LAW.md) Same-occupation calibration has a rare-disagreement minimax cost. Two upstream reads per site restore the joint test at 100000 pairs. Priority open.

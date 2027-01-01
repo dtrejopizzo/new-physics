@@ -67258,3 +67258,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Lower bound only.
 - **Reopens if** Independent path.
 - **Where** [Proof](../03-research/phase-2187-blind-gates/LAW.md)
+
+### 2188-1 — Model
+- **Target** Where to read?
+- **Idea** Copy before failure. Compare downstream repeats.
+- **Outcome** CONDITIONAL. Independent bypass requires upstream access.
+- **Why it stops** Ideal pointers.
+- **Reopens if** Gate design.
+- **Where** [Proof](../03-research/phase-2188-independent-path/LAW.md)
+
+### 2188-2 — Efficiency
+- **Target** Unknown detectors?
+- **Idea** Select another click. Telescope products.
+- **Outcome** PROVED. Miss product has uniform root-n accuracy.
+- **Why it stops** Stationary.
+- **Reopens if** Drift.
+- **Where** [Proof](../03-research/phase-2188-independent-path/LAW.md)
+
+### 2188-3 — Calibration
+- **Target** Calibration variance?
+- **Idea** Cross-select sites. Count misses.
+- **Outcome** PROVED. Variance scales with rare disagreements.
+- **Why it stops** No dark hits.
+- **Reopens if** False clicks.
+- **Where** [Proof](../03-research/phase-2188-independent-path/LAW.md)
+
+### 2188-4 — Collision
+- **Target** Hidden alternatives?
+- **Idea** Match visible loads. Contract both inputs.
+- **Outcome** PROVED. Unaided records coincide.
+- **Why it stops** Specific path.
+- **Reopens if** Additional labels.
+- **Where** [Proof](../03-research/phase-2188-independent-path/LAW.md)
+
+### 2188-5 — Rate
+- **Target** Sharp order?
+- **Idea** Purify aided records. Test separated inputs.
+- **Outcome** PROVED. Calibration term is (epsilon plus .05 to power k) divided by m+1 before truncation.
+- **Why it stops** Prescheduled.
+- **Reopens if** Adaptive selection.
+- **Where** [Proof](../03-research/phase-2188-independent-path/LAW.md)
+
+### 2188-6 — Audit
+- **Target** Finite audit?
+- **Idea** Bound double misses. Test silent singlets.
+- **Outcome** PROVED. Silent contamination below .00036.
+- **Why it stops** Independent bypass.
+- **Reopens if** Residual dependence.
+- **Where** [Proof](../03-research/phase-2188-independent-path/LAW.md)
+
+### 2188-7 — Reconstruction
+- **Target** Joint risk?
+- **Idea** Couple before thinning. Bound angular error.
+- **Outcome** PROVED. Cube and exchange bounds tolerate common outages with upstream flags.
+- **Why it stops** Trusted rotations.
+- **Reopens if** Control noise.
+- **Where** [Proof](../03-research/phase-2188-independent-path/LAW.md)
+
+### 2188-8 — Finite
+- **Target** Budget?
+- **Idea** Invert binomial tails. Evaluate rational risk.
+- **Outcome** NUMERICAL. Power at least .961839 and scaled risk at most 3.243838 at 100000 pairs.
+- **Why it stops** Pair budget.
+- **Reopens if** Individual electron cap.
+- **Where** [Proof](../03-research/phase-2188-independent-path/LAW.md)
