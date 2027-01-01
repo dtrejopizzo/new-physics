@@ -68730,3 +68730,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Ideal reader.
 - **Reopens if** Calibration error.
 - **Where** [Proof](../03-research/phase-2210-local-equalizer/LAW.md)
+
+### 2211-1 — Model
+- **Target** Which output?
+- **Idea** Separate roles from signs. Fill skipped positions.
+- **Outcome** CONDITIONAL. Only occupation leaks the role in this model.
+- **Why it stops** Isolated release.
+- **Reopens if** Extra tags.
+- **Where** [Proof](../03-research/phase-2211-calibration-leakage/LAW.md)
+
+### 2211-2 — Stability
+- **Target** How stable is capture?
+- **Idea** Augment by residual amplitude. Integrate the overlap.
+- **Outcome** PROVED. The uniform drive Lipschitz constant is one.
+- **Why it stops** Markov memory.
+- **Reopens if** Bath memory.
+- **Where** [Proof](../03-research/phase-2211-calibration-leakage/LAW.md)
+
+### 2211-3 — Contrast
+- **Target** How different are roles?
+- **Idea** Subtract coherent overlaps. Bound the perpendicular component.
+- **Outcome** PROVED. Common errors scale with packet distance.
+- **Why it stops** Phase matching.
+- **Reopens if** Differential gain.
+- **Where** [Proof](../03-research/phase-2211-calibration-leakage/LAW.md)
+
+### 2211-4 — Odds
+- **Target** What odds?
+- **Idea** Condition on occupancy. Compare likelihoods.
+- **Outcome** PROVED. Survival contrast bounds posterior odds.
+- **Why it stops** No release tag.
+- **Reopens if** Spectral leakage.
+- **Where** [Proof](../03-research/phase-2211-calibration-leakage/LAW.md)
+
+### 2211-5 — Sampling
+- **Target** What sampling penalty?
+- **Idea** Exchange one position. Compare adjacent masses.
+- **Outcome** PROVED. A tilted hypergeometric tail bounds the wrong count.
+- **Why it stops** Conditional range.
+- **Reopens if** Joint optimization.
+- **Where** [Proof](../03-research/phase-2211-calibration-leakage/LAW.md)
+
+### 2211-6 — Risk
+- **Target** What size?
+- **Idea** Use local tails. Separate honest power.
+- **Outcome** PROVED. Size survives arbitrary downstream reading in the specified model.
+- **Why it stops** Hidden masks.
+- **Reopens if** Mask leakage.
+- **Where** [Proof](../03-research/phase-2211-calibration-leakage/LAW.md)
+
+### 2211-7 — Masks
+- **Target** Can skips be revealed?
+- **Idea** Disclose skips. Select eligible pairs.
+- **Outcome** NO-GO. Mask disclosure defeats the randomization.
+- **Why it stops** Orthogonal tag.
+- **Reopens if** Partial leakage.
+- **Where** [Proof](../03-research/phase-2211-calibration-leakage/LAW.md)
+
+### 2211-8 — Replay
+- **Target** What tolerance?
+- **Idea** Maximize exact tails. Price the gain.
+- **Outcome** NUMERICAL. Power at least .991851 at drive error .050.
+- **Why it stops** Known envelope.
+- **Reopens if** Finite calibration.
+- **Where** [Proof](../03-research/phase-2211-calibration-leakage/LAW.md)

@@ -10679,3 +10679,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | LE2210F | Scaled peak 43 and slew 52000 suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2210-local-equalizer/LAW.md) |
 | LE2210G | Finite peak action forbids a positive full passive optimum. | PROVED | DERIVED | [Proof](../03-research/phase-2210-local-equalizer/LAW.md) |
 | LE2210H | Power at least .992441 under exact controls. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2210-local-equalizer/LAW.md) |
+| CL2211A | Only occupation leaks the role in this model. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2211-calibration-leakage/LAW.md) |
+| CL2211B | The uniform drive Lipschitz constant is one. | PROVED | DERIVED | [Proof](../03-research/phase-2211-calibration-leakage/LAW.md) |
+| CL2211C | Common errors scale with packet distance. | PROVED | DERIVED | [Proof](../03-research/phase-2211-calibration-leakage/LAW.md) |
+| CL2211D | Survival contrast bounds posterior odds. | PROVED | DERIVED | [Proof](../03-research/phase-2211-calibration-leakage/LAW.md) |
+| CL2211E | A tilted hypergeometric tail bounds the wrong count. | PROVED | DERIVED | [Proof](../03-research/phase-2211-calibration-leakage/LAW.md) |
+| CL2211F | Size survives arbitrary downstream reading in the specified model. | PROVED | DERIVED | [Proof](../03-research/phase-2211-calibration-leakage/LAW.md) |
+| CL2211G | Mask disclosure defeats the randomization. | NO-GO | DERIVED | [Proof](../03-research/phase-2211-calibration-leakage/LAW.md) |
+| CL2211H | Power at least .991851 at drive error .050. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2211-calibration-leakage/LAW.md) |

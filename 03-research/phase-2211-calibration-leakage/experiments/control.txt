@@ -1,0 +1,92 @@
+signal pairs 100000
+bank erasure upper ppb 100156
+drive thousandths 0 odds upper ppm 1000001 survival lower ppm 926637
+failure ppb, wrong per trillion 100156 271
+power lower and visible upper ppm 992441 991808
+physical pointers 76800000
+bound clears comparator True
+bank erasure upper ppb 182687
+drive thousandths 10 odds upper ppm 1042569 survival lower ppm 922083
+failure ppb, wrong per trillion 182687 448
+power lower and visible upper ppm 992417 991808
+physical pointers 76800000
+bound clears comparator True
+bank erasure upper ppb 325123
+drive thousandths 20 odds upper ppm 1091115 survival lower ppm 917356
+failure ppb, wrong per trillion 325123 770
+power lower and visible upper ppm 992374 991808
+physical pointers 76800000
+bound clears comparator True
+bank erasure upper ppb 564628
+drive thousandths 30 odds upper ppm 1147005 survival lower ppm 912458
+failure ppb, wrong per trillion 564628 1386
+power lower and visible upper ppm 992296 991808
+physical pointers 76800000
+bound clears comparator True
+bank erasure upper ppb 957096
+drive thousandths 40 odds upper ppm 1212062 survival lower ppm 907389
+failure ppb, wrong per trillion 957096 2623
+power lower and visible upper ppm 992147 991808
+physical pointers 76800000
+bound clears comparator True
+bank erasure upper ppb 1507782
+drive thousandths 49 odds upper ppm 1280479 survival lower ppm 902683
+failure ppb, wrong per trillion 1507782 4900
+power lower and visible upper ppm 991891 991808
+physical pointers 76800000
+bound clears comparator True
+bank erasure upper ppb 1584000
+drive thousandths 50 odds upper ppm 1288762 survival lower ppm 902151
+failure ppb, wrong per trillion 1584000 5269
+power lower and visible upper ppm 991851 991808
+physical pointers 76800000
+bound clears comparator True
+bank erasure upper ppb 1663677
+drive thousandths 51 odds upper ppm 1297194 survival lower ppm 901618
+failure ppb, wrong per trillion 1663677 5670
+power lower and visible upper ppm 991807 991808
+physical pointers 76800000
+bound clears comparator False
+bank erasure upper ppb 1746951
+drive thousandths 52 odds upper ppm 1305781 survival lower ppm 901084
+failure ppb, wrong per trillion 1746951 6106
+power lower and visible upper ppm 991760 991808
+physical pointers 76800000
+bound clears comparator False
+bank erasure upper ppb 1833963
+drive thousandths 53 odds upper ppm 1314525 survival lower ppm 900547
+failure ppb, wrong per trillion 1833963 6580
+power lower and visible upper ppm 991709 991808
+physical pointers 76800000
+bound clears comparator False
+bank erasure upper ppb 1924856
+drive thousandths 54 odds upper ppm 1323433 survival lower ppm 900009
+failure ppb, wrong per trillion 1924856 7095
+power lower and visible upper ppm 991654 991808
+physical pointers 76800000
+bound clears comparator False
+bank erasure upper ppb 2019780
+drive thousandths 55 odds upper ppm 1332507 survival lower ppm 899470
+failure ppb, wrong per trillion 2019780 7657
+power lower and visible upper ppm 991595 991808
+physical pointers 76800000
+bound clears comparator False
+bank erasure upper ppb 2560431
+drive thousandths 60 odds upper ppm 1380562 survival lower ppm 896747
+failure ppb, wrong per trillion 2560431 11337
+power lower and visible upper ppm 991213 991808
+physical pointers 76800000
+bound clears comparator False
+bank erasure upper ppb 4043863
+drive thousandths 70 odds upper ppm 1492439 survival lower ppm 891176
+failure ppb, wrong per trillion 4043863 26454
+power lower and visible upper ppm 989706 991808
+physical pointers 76800000
+bound clears comparator False
+bank erasure upper ppb 6242880
+drive thousandths 80 odds upper ppm 1631826 survival lower ppm 885442
+failure ppb, wrong per trillion 6242880 67982
+power lower and visible upper ppm 985688 991808
+physical pointers 76800000
+bound clears comparator False
+common gain guaranteed per thousand 23
