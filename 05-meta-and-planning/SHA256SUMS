@@ -4762,3 +4762,5 @@ f9241ca8400fe94a3c9f15ab062315a1fcd70b6be6e2901ce4cfa51ce33e5849  03-research/ph
 283d737fad1aeb322d4ab1d45a45e1cb8e7ea558ca299c313c011031855bc579  03-research/phase-2323-edge-gauge/experiments/control.txt
 528123ff4f250b2dd4d5f0dca497a5fc801f213944da7bdbe68231ee51be83ba  03-research/phase-2324-shared-phase/checks/control.py
 a1a6ae4a833e8e2aee6b89ff8478e51eeeaaf776ccf4cdb060d0f1d3753d8353  03-research/phase-2324-shared-phase/experiments/control.txt
+fbd6755ef67f3795527acc2b88a7ba2eb903cae74cfd3c38228782910fc38a17  03-research/phase-2325-phase-moment/checks/control.py
+cf6b729ab21a9cd47803f07be300b46a69d22e2d8753005bb77785bd5bd52031  03-research/phase-2325-phase-moment/experiments/control.txt

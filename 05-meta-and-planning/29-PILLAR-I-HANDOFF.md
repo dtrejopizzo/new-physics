@@ -640,3 +640,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2323](../03-research/phase-2323-edge-gauge/LAW.md) A common unknown Fermi edge leaves relative recovery intact but imposes a laboratory error floor with two free phases. One phase-calibrated rail restores the separate-shape power. Priority open.
 
 [2324](../03-research/phase-2324-shared-phase/LAW.md) Shared phase identifies differential Fermi shifts at root sample power up to logs. Phase slope mismatch imposes a proportional floor. Priority open.
+
+[2325](../03-research/phase-2325-phase-moment/LAW.md) Distinct unknown amplitudes preserve the differential shift power one half up to logs and the proportional phase mismatch floor. Priority open.

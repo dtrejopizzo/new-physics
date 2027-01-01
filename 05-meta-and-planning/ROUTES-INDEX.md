@@ -76298,3 +76298,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Finite cycles.
 - **Reopens if** Changed convention.
 - **Where** [Proof](../03-research/phase-2324-shared-phase/LAW.md)
+
+### 2325-1 — Weight bias
+- **Target** Weight bias
+- **Idea** Tilt one amplitude. Differentiate the anchor contrast.
+- **Outcome** NO-GO. Unequal envelopes can bias the old contrast.
+- **Why it stops** Old statistic.
+- **Reopens if** Matched weights.
+- **Where** [Proof](../03-research/phase-2325-phase-moment/LAW.md)
+
+### 2325-2 — Functional
+- **Target** Functional
+- **Idea** Translate local log weights. Cancel constant phases.
+- **Outcome** PROVED. Root sample power plus mismatch.
+- **Why it stops** Positive profiles.
+- **Reopens if** Zeros.
+- **Where** [Proof](../03-research/phase-2325-phase-moment/LAW.md)
+
+### 2325-3 — Pilot
+- **Target** Pilot
+- **Idea** Estimate a smooth cutoff. Control the primitive.
+- **Outcome** PROVED. Small residual and primitive at separate scales.
+- **Why it stops** Interior.
+- **Reopens if** Boundary.
+- **Where** [Proof](../03-research/phase-2325-phase-moment/LAW.md)
+
+### 2325-4 — Feedback
+- **Target** Feedback
+- **Idea** Subtract visible frequencies. Bound the survival error.
+- **Outcome** PROVED. Filtered row norm of inverse cutoff order.
+- **Why it stops** Nested plateaus.
+- **Reopens if** Other seas.
+- **Where** [Proof](../03-research/phase-2325-phase-moment/LAW.md)
+
+### 2325-5 — Induction
+- **Target** Induction
+- **Idea** Add back the linear correction. Bound projections.
+- **Outcome** PROVED. Uniform slope and primitive caps.
+- **Why it stops** Private choices.
+- **Reopens if** Other control caps.
+- **Where** [Proof](../03-research/phase-2325-phase-moment/LAW.md)
+
+### 2325-6 — Square
+- **Target** Square
+- **Idea** Query against the fitted negative projection. Bound the paired tail.
+- **Outcome** PROVED. Root sample local log phase accuracy up to logs.
+- **Why it stops** Integrated phase.
+- **Reopens if** Pointwise target.
+- **Where** [Proof](../03-research/phase-2325-phase-moment/LAW.md)
+
+### 2325-7 — State
+- **Target** State
+- **Idea** Rotate the reconstructed density. Compare nominal slice.
+- **Outcome** PROVED. Common-frame upper and lower powers may differ.
+- **Why it stops** Low temperature.
+- **Reopens if** Shared converse.
+- **Where** [Proof](../03-research/phase-2325-phase-moment/LAW.md)
+
+### 2325-8 — Checks
+- **Target** Checks
+- **Idea** Enumerate Fourier tails. Verify feedback algebra.
+- **Outcome** NUMERICAL. 8748 tails and 1089 identities.
+- **Why it stops** Finite checks.
+- **Reopens if** Changed projection.
+- **Where** [Proof](../03-research/phase-2325-phase-moment/LAW.md)

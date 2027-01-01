@@ -11625,3 +11625,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | SP2324D | Matching differential lower bound and fixed common ambiguity. | PROVED | DERIVED | [Proof](../03-research/phase-2324-shared-phase/LAW.md) |
 | SP2324E | Common-frame state rate with proportional mismatch floor. | PROVED | DERIVED | [Proof](../03-research/phase-2324-shared-phase/LAW.md) |
 | SP2324F | 4096 phase tuples and 12 signed products. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2324-shared-phase/LAW.md) |
+| PM2325A | Unequal envelopes can bias the old contrast. | NO-GO | DERIVED | [Proof](../03-research/phase-2325-phase-moment/LAW.md) |
+| PM2325B | Root sample power plus mismatch. | PROVED | DERIVED | [Proof](../03-research/phase-2325-phase-moment/LAW.md) |
+| PM2325C | Small residual and primitive at separate scales. | PROVED | DERIVED | [Proof](../03-research/phase-2325-phase-moment/LAW.md) |
+| PM2325D | Filtered row norm of inverse cutoff order. | PROVED | DERIVED | [Proof](../03-research/phase-2325-phase-moment/LAW.md) |
+| PM2325E | Uniform slope and primitive caps. | PROVED | DERIVED | [Proof](../03-research/phase-2325-phase-moment/LAW.md) |
+| PM2325F | Root sample local log phase accuracy up to logs. | PROVED | DERIVED | [Proof](../03-research/phase-2325-phase-moment/LAW.md) |
+| PM2325G | Common-frame upper and lower powers may differ. | PROVED | DERIVED | [Proof](../03-research/phase-2325-phase-moment/LAW.md) |
+| PM2325H | 8748 tails and 1089 identities. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2325-phase-moment/LAW.md) |
