@@ -76626,3 +76626,59 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Finite controls.
 - **Reopens if** Changed schedule.
 - **Where** [Proof](../03-research/phase-2330-noisy-bin/LAW.md)
+
+### 2331-1 — Scope
+- **Target** Scope
+- **Idea** Bound both offsets. Retain private matched settings.
+- **Outcome** CONDITIONAL. Sample-dependent ceiling with contrast floor.
+- **Why it stops** Independent corruptions.
+- **Reopens if** Shared errors.
+- **Where** [Proof](../03-research/phase-2331-noise-frontier/LAW.md)
+
+### 2331-2 — Frontier
+- **Target** Frontier
+- **Idea** Combine thermal and coincidence obstructions. Price the ceiling.
+- **Outcome** PROVED. Critical decay power max(0,8α/5−1/2).
+- **Why it stops** Asymptotic.
+- **Reopens if** Finite constants.
+- **Where** [Proof](../03-research/phase-2331-noise-frontier/LAW.md)
+
+### 2331-3 — Recombination
+- **Target** Recombination
+- **Idea** Normalize low forms. Telescope adjacent windows.
+- **Outcome** PROVED. Constant pair cancels.
+- **Why it stops** Ordered boundary chains.
+- **Reopens if** Different aperture.
+- **Where** [Proof](../03-research/phase-2331-noise-frontier/LAW.md)
+
+### 2331-4 — Omission
+- **Target** Omission
+- **Idea** Subtract local averages. Bound spectator norms.
+- **Outcome** PROVED. Scale budget a^(3/2)b^(1/2).
+- **Why it stops** Energy bound.
+- **Reopens if** Lower regularity.
+- **Where** [Proof](../03-research/phase-2331-noise-frontier/LAW.md)
+
+### 2331-5 — Scores
+- **Target** Scores
+- **Idea** Separate changed row scale. Bound single and double errors.
+- **Outcome** PROVED. Per rail costs r^1.5 and √p r³.
+- **Why it stops** Independent readout.
+- **Reopens if** Correlated errors.
+- **Where** [Proof](../03-research/phase-2331-noise-frontier/LAW.md)
+
+### 2331-6 — Allocation
+- **Target** Allocation
+- **Idea** Retain noise factors. Apply five cutoffs.
+- **Outcome** PROVED. Matching upper order uniformly in p.
+- **Why it stops** Known ceiling.
+- **Reopens if** Unknown ceiling.
+- **Where** [Proof](../03-research/phase-2331-noise-frontier/LAW.md)
+
+### 2331-7 — Checks
+- **Target** Checks
+- **Idea** Verify boundary sums. Test rational scales.
+- **Outcome** NUMERICAL. 105 basis, 2145 scale and 5050 exponent cases.
+- **Why it stops** Finite controls.
+- **Reopens if** Changed schedule.
+- **Where** [Proof](../03-research/phase-2331-noise-frontier/LAW.md)

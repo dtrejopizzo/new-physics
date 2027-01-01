@@ -4774,3 +4774,5 @@ f54e5b5712c0033dfcabb7555464585c3b7f115e68639c01a5dcd133f8c26b9d  03-research/ph
 3d7e3a24f0bb59c44c6ddca9a6650c23329b3b02146c6ecfc6e9c7eb10bd49e8  03-research/phase-2329-dark-bin/experiments/control.txt
 a101383803e12e3d78a59d2b227f33e7489c6524a8103877216361ce04805174  03-research/phase-2330-noisy-bin/checks/control.py
 1bff44384d88d5a77a3f663ae1994b56517822ec8d5831a0c95f82f436e5b703  03-research/phase-2330-noisy-bin/experiments/control.txt
+75214eab10195d4e6c64fa06375dc772e9cd99039059431bb373a8da04620736  03-research/phase-2331-noise-frontier/checks/control.py
+35d995d1cf2f12bf58882a0f60875ae5d9282af472669d983a934469c6d59d94  03-research/phase-2331-noise-frontier/experiments/control.txt

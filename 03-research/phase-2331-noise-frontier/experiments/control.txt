@@ -1,0 +1,3 @@
+boundary basis 105
+scale pairs 2145
+exponent pairs 5050

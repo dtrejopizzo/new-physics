@@ -11666,3 +11666,10 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | NB2330E | Sharp power min(1/8,2α/5). | PROVED | DERIVED | [Proof](../03-research/phase-2330-noisy-bin/LAW.md) |
 | NB2330F | Threshold tan(5π/16) at fixed p. | PROVED | DERIVED | [Proof](../03-research/phase-2330-noisy-bin/LAW.md) |
 | NB2330G | 20736 product cases and 27216 cutoffs. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2330-noisy-bin/LAW.md) |
+| NF2331A | Sample-dependent ceiling with contrast floor. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2331-noise-frontier/LAW.md) |
+| NF2331B | Critical decay power max(0,8α/5−1/2). | PROVED | DERIVED | [Proof](../03-research/phase-2331-noise-frontier/LAW.md) |
+| NF2331C | Constant pair cancels. | PROVED | DERIVED | [Proof](../03-research/phase-2331-noise-frontier/LAW.md) |
+| NF2331D | Scale budget a^(3/2)b^(1/2). | PROVED | DERIVED | [Proof](../03-research/phase-2331-noise-frontier/LAW.md) |
+| NF2331E | Per rail costs r^1.5 and √p r³. | PROVED | DERIVED | [Proof](../03-research/phase-2331-noise-frontier/LAW.md) |
+| NF2331F | Matching upper order uniformly in p. | PROVED | DERIVED | [Proof](../03-research/phase-2331-noise-frontier/LAW.md) |
+| NF2331G | 105 basis, 2145 scale and 5050 exponent cases. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2331-noise-frontier/LAW.md) |

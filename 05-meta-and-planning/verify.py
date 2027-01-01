@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2331-noise-frontier/checks/control.py": ("75214eab10195d4e6c64fa06375dc772e9cd99039059431bb373a8da04620736", "03-research/phase-2331-noise-frontier/experiments/control.txt"),
     "03-research/phase-2330-noisy-bin/checks/control.py": ("a101383803e12e3d78a59d2b227f33e7489c6524a8103877216361ce04805174", "03-research/phase-2330-noisy-bin/experiments/control.txt"),
     "03-research/phase-2329-dark-bin/checks/control.py": ("f54e5b5712c0033dfcabb7555464585c3b7f115e68639c01a5dcd133f8c26b9d", "03-research/phase-2329-dark-bin/experiments/control.txt"),
     "03-research/phase-2328-coincidence-floor/checks/control.py": ("55501909191ba3f2d4c68e6f042894d7aa6696f3376ac323398c2acf8e3d8003", "03-research/phase-2328-coincidence-floor/experiments/control.txt"),
