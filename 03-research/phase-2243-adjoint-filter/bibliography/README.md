@@ -1,0 +1,2 @@
+# Bibliography
+Read after design. Local GS quant-ph index copies /tmp/1828-physics-audit.md and /tmp/1829-earlier.md searched on 2027-01-01 for waveguide dispersion and finite bandwidth. T. Berndsen and I. M. Mirza (2023), Electromagnetically induced transparency in many-emitter waveguide quantum electrodynamics, [2307.03836](https://arxiv.org/abs/2307.03836). Title lead only. Full text, versions and engineering priority unchecked.

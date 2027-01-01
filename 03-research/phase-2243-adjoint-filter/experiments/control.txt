@@ -1,0 +1,4 @@
+first integer half width for leakage target 97
+defect ceiling times 1e39 2336
+derivative moment 256/63
+peak and slew caps 300 40000000

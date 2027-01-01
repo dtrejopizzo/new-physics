@@ -10936,3 +10936,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | CL2242F | The additive comparator penalty is at most four times n squared times fault probability. | PROVED | DERIVED | [Proof](../03-research/phase-2242-causal-loading/LAW.md) |
 | CL2242G | Compact nonzero emission precludes exact positive support. | NO-GO | DERIVED | [Proof](../03-research/phase-2242-causal-loading/LAW.md) |
 | CL2242H | Local thermal emitters remove vacancy heralding and retain information above 2511 with net charge above .909 per active cell under a full-line Markov model with spectral tails. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2242-causal-loading/LAW.md) |
+| AF2243A | Known unequal delays cost common latency. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2243-adjoint-filter/LAW.md) |
+| AF2243B | The two-port realizes a finite half-power width. | PROVED | DERIVED | [Proof](../03-research/phase-2243-adjoint-filter/LAW.md) |
+| AF2243C | The input-arm response is exactly proportional to the desired aperture. | PROVED | DERIVED | [Proof](../03-research/phase-2243-adjoint-filter/LAW.md) |
+| AF2243D | A quadratic timing term enters the defect. | PROVED | DERIVED | [Proof](../03-research/phase-2243-adjoint-filter/LAW.md) |
+| AF2243E | Finite signed coupling and slew suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2243-adjoint-filter/LAW.md) |
+| AF2243F | The coupling integral remains fixed. | PROVED | DERIVED | [Proof](../03-research/phase-2243-adjoint-filter/LAW.md) |
+| AF2243G | Magnitude alone cannot ensure same-slot transfer. | NO-GO | DERIVED | [Proof](../03-research/phase-2243-adjoint-filter/LAW.md) |
+| AF2243H | A compact adjoint receiver preserves both comparison bounds for a rational link with calibrated unequal delays, but the residual timing allowance is impractically small. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2243-adjoint-filter/LAW.md) |

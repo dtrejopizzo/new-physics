@@ -70786,3 +70786,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Matched delay.
 - **Reopens if** Finite bandwidth.
 - **Where** [Proof](../03-research/phase-2242-causal-loading/LAW.md)
+
+### 2243-1 — Contract
+- **Target** What is calibrated?
+- **Idea** Align delays. Trim carrier phases.
+- **Outcome** CONDITIONAL. Known unequal delays cost common latency.
+- **Why it stops** Matched hardware.
+- **Reopens if** Uncertain calibration.
+- **Where** [Proof](../03-research/phase-2243-adjoint-filter/LAW.md)
+
+### 2243-2 — Link
+- **Target** Is the link causal?
+- **Idea** Factor stable roots. Check unitarity.
+- **Outcome** PROVED. The two-port realizes a finite half-power width.
+- **Why it stops** Rational model.
+- **Reopens if** Measured scattering.
+- **Where** [Proof](../03-research/phase-2243-adjoint-filter/LAW.md)
+
+### 2243-3 — Adjoint
+- **Target** How to remove tails?
+- **Idea** Shape the adjoint test. Normalize by derivative moments.
+- **Outcome** PROVED. The input-arm response is exactly proportional to the desired aperture.
+- **Why it stops** Exact matching.
+- **Reopens if** Relaxed target.
+- **Where** [Proof](../03-research/phase-2243-adjoint-filter/LAW.md)
+
+### 2243-4 — Delay
+- **Target** How does timing enter?
+- **Idea** Bound translation differences. Control the diagonal block.
+- **Outcome** PROVED. A quadratic timing term enters the defect.
+- **Why it stops** Constant shifts.
+- **Reopens if** Jitter.
+- **Where** [Proof](../03-research/phase-2243-adjoint-filter/LAW.md)
+
+### 2243-5 — Slew
+- **Target** Can the test be captured?
+- **Idea** Bound early derivatives. Apply endpoint polynomial bounds.
+- **Outcome** PROVED. Finite signed coupling and slew suffice.
+- **Why it stops** Large bound.
+- **Reopens if** Tighter actuator cap.
+- **Where** [Proof](../03-research/phase-2243-adjoint-filter/LAW.md)
+
+### 2243-6 — Cost
+- **Target** What resource changes?
+- **Idea** Integrate capture strength. Scan widths.
+- **Outcome** PROVED. The coupling integral remains fixed.
+- **Why it stops** Peak changes.
+- **Reopens if** Peak constraint.
+- **Where** [Proof](../03-research/phase-2243-adjoint-filter/LAW.md)
+
+### 2243-7 — Limits
+- **Target** Is bandwidth sufficient?
+- **Idea** Delay one slot. Inspect overlap.
+- **Outcome** NO-GO. Magnitude alone cannot ensure same-slot transfer.
+- **Why it stops** No timing correction.
+- **Reopens if** Known shifts.
+- **Where** [Proof](../03-research/phase-2243-adjoint-filter/LAW.md)
+
+### 2243-8 — Replay
+- **Target** Do both comparisons survive?
+- **Idea** Evaluate exact moments. Transfer prior bounds.
+- **Outcome** NUMERICAL. A compact adjoint receiver preserves both comparison bounds for a rational link with calibrated unequal delays, but the residual timing allowance is impractically small.
+- **Why it stops** Tiny tolerance.
+- **Reopens if** Direct leakage model.
+- **Where** [Proof](../03-research/phase-2243-adjoint-filter/LAW.md)

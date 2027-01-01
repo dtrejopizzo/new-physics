@@ -470,3 +470,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2241](../03-research/phase-2241-thermal-comparator/LAW.md) With vacancy heralding and shared capture, thermal exchange certifies information at least 2510.604 versus at most 2160.018577 for fully separable compressed effects on the same schedule. Priority open.
 
 [2242](../03-research/phase-2242-causal-loading/LAW.md) Local thermal emitters remove vacancy heralding and retain information above 2511 with net charge above .909 per active cell under a full-line Markov model with spectral tails. Priority open.
+
+[2243](../03-research/phase-2243-adjoint-filter/LAW.md) A compact adjoint receiver preserves both comparison bounds for a rational link with calibrated unequal delays, but the residual timing allowance is impractically small. Priority open.
