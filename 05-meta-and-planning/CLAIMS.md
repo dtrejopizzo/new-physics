@@ -10984,3 +10984,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | CG2248F | Equal pair spectra allow a triple gap of two fifteenths. | PROVED | DERIVED | [Proof](../03-research/phase-2248-central-gram/LAW.md) |
 | CG2248G | Anticommutation permits retention above one half outside the centralizer. | NO-GO | DERIVED | [Proof](../03-research/phase-2248-central-gram/LAW.md) |
 | CG2248H | A central Gram formula gives the shared phase value. Equal pairwise commutator spectra allow triple retention 3/5 versus 7/15. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2248-central-gram/LAW.md) |
+| SR2249A | The experiment has three global phases and bounded geometry error. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2249-signed-risk/LAW.md) |
+| SR2249B | The minus trace ceiling survives adaptive individual readout. | PROVED | DERIVED | [Proof](../03-research/phase-2249-signed-risk/LAW.md) |
+| SR2249C | The torus average lower bounds worst risk without unbiasedness. | PROVED | DERIVED | [Proof](../03-research/phase-2249-signed-risk/LAW.md) |
+| SR2249D | The receiver tolerates unknown gains within a fixed range. | PROVED | DERIVED | [Proof](../03-research/phase-2249-signed-risk/LAW.md) |
+| SR2249E | Second through sixth moments bound correction errors. | PROVED | DERIVED | [Proof](../03-research/phase-2249-signed-risk/LAW.md) |
+| SR2249F | All pilot and failed shots enter a finite upper bound. | PROVED | DERIVED | [Proof](../03-research/phase-2249-signed-risk/LAW.md) |
+| SR2249G | Early calibrated access equalizes the tag channels and unknown offsets confound absolute phase. | NO-GO | DERIVED | [Proof](../03-research/phase-2249-signed-risk/LAW.md) |
+| SR2249H | At 100000 preparations the plus triple reduces global squared chord risk by at least 6.86 percent against adaptive individual minus readers within the stated calibration box. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2249-signed-risk/LAW.md) |

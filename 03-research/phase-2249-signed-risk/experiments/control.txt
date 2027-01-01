@@ -1,0 +1,6 @@
+bad event upper ppb 71
+risk upper and lower units 1e-9 88303 91321
+savings floor ppm 33062
+refined bad event upper ppb 3
+refined uniform upper and lower units 1e-9 82602 88687
+uniform savings floor ppm 68631

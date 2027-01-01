@@ -482,3 +482,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2247](../03-research/phase-2247-polarized-record/LAW.md) Faithful shared phase recovery is lossless exactly for accessible commuting tags. Polarization separates general POVMs from projective mixtures and paired access beats number access in a controlled example. Priority open.
 
 [2248](../03-research/phase-2248-central-gram/LAW.md) A central Gram formula gives the shared phase value. Equal pairwise commutator spectra allow triple retention 3/5 versus 7/15. Priority open.
+
+[2249](../03-research/phase-2249-signed-risk/LAW.md) At 100000 preparations the plus triple reduces global squared chord risk by at least 6.86 percent against adaptive individual minus readers within the stated calibration box. Priority open.

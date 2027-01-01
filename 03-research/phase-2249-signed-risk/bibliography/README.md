@@ -1,0 +1,2 @@
+# Search
+Read after design. Searched local GS quant-ph index copies /tmp/1828-physics-audit.md and /tmp/1829-earlier.md on 2027-01-01 for adaptive and Bayesian phase estimation. Title leads Kentaro Yamamoto et al., Demonstrating Bayesian Quantum Phase Estimation with Quantum Error Detection (2023), [2306.16608](https://arxiv.org/abs/2306.16608), and Boyu Zhou et al., Bayesian quantum phase estimation with fixed photon states (2023), [2308.01293](https://arxiv.org/abs/2308.01293). Versions, full text and priority for finite adaptive comparisons unverified.

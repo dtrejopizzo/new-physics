@@ -71170,3 +71170,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Known geometry.
 - **Reopens if** Calibration.
 - **Where** [Proof](../03-research/phase-2248-central-gram/LAW.md)
+
+### 2249-1 — Budget
+- **Target** What is priced?
+- **Idea** Fix the delayed label. Allocate independent copies.
+- **Outcome** CONDITIONAL. The experiment has three global phases and bounded geometry error.
+- **Why it stops** Stable reference.
+- **Reopens if** Reference drift.
+- **Where** [Proof](../03-research/phase-2249-signed-risk/LAW.md)
+
+### 2249-2 — Adaptive
+- **Target** How strong is adaptive readout?
+- **Idea** Bound conditional qubit scores. Sum martingale differences.
+- **Outcome** PROVED. The minus trace ceiling survives adaptive individual readout.
+- **Why it stops** No quantum memory.
+- **Reopens if** Collective tags.
+- **Where** [Proof](../03-research/phase-2249-signed-risk/LAW.md)
+
+### 2249-3 — Converse
+- **Target** Is the converse local?
+- **Idea** Integrate periodic scores. Bound sine loss.
+- **Outcome** PROVED. The torus average lower bounds worst risk without unbiasedness.
+- **Why it stops** Chord loss.
+- **Reopens if** Other losses.
+- **Where** [Proof](../03-research/phase-2249-signed-risk/LAW.md)
+
+### 2249-4 — Acquisition
+- **Target** How are angles acquired?
+- **Idea** Measure the plus sum. Estimate three pilot angles.
+- **Outcome** PROVED. The receiver tolerates unknown gains within a fixed range.
+- **Why it stops** Nominal orientation.
+- **Reopens if** Uncalibrated axes.
+- **Where** [Proof](../03-research/phase-2249-signed-risk/LAW.md)
+
+### 2249-5 — Moments
+- **Target** How often does lock fail?
+- **Idea** Bound the pilot disk. Expand moments.
+- **Outcome** PROVED. Second through sixth moments bound correction errors.
+- **Why it stops** Independent shots.
+- **Reopens if** Dependent source.
+- **Where** [Proof](../03-research/phase-2249-signed-risk/LAW.md)
+
+### 2249-6 — Risk
+- **Target** What is the total risk?
+- **Idea** Average inverse counts. Charge exceptional events.
+- **Outcome** PROVED. All pilot and failed shots enter a finite upper bound.
+- **Why it stops** Declared budget.
+- **Reopens if** Different loss process.
+- **Where** [Proof](../03-research/phase-2249-signed-risk/LAW.md)
+
+### 2249-7 — Scope
+- **Target** What removes the gap?
+- **Idea** Disclose sectors early. Shift reference angles.
+- **Outcome** NO-GO. Early calibrated access equalizes the tag channels and unknown offsets confound absolute phase.
+- **Why it stops** Access order.
+- **Reopens if** Additional standards.
+- **Where** [Proof](../03-research/phase-2249-signed-risk/LAW.md)
+
+### 2249-8 — Replay
+- **Target** Are the intervals separated?
+- **Idea** Enclose tails rationally. Compare risk bounds.
+- **Outcome** NUMERICAL. At 100000 preparations the plus triple reduces global squared chord risk by at least 6.86 percent against adaptive individual minus readers within the stated calibration box.
+- **Why it stops** Orientation range supplied.
+- **Reopens if** Measured orientation.
+- **Where** [Proof](../03-research/phase-2249-signed-risk/LAW.md)

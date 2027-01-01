@@ -4610,3 +4610,5 @@ dee310bb12d2368e8913743a3e1b1bfeb4bc903e0a420a8030df48537219920f  03-research/ph
 723ffe90715d2fa2bde1d1f19f7b305bd5545314705c185d780df1c0a5095c32  03-research/phase-2247-polarized-record/experiments/control.txt
 e7c2633e7bc9a55877c6d77892f4ee6d63ce5a8f479c78cd706665a4f2129727  03-research/phase-2248-central-gram/checks/control.py
 4a3d855020f6e5148a52cd91d450c096b1aa7af0fa533817a32b91efeb668256  03-research/phase-2248-central-gram/experiments/control.txt
+55b8aea232b313b44337efde5787561b9b915e3e008b5551e542fd81893ea32d  03-research/phase-2249-signed-risk/checks/control.py
+a66f80ad4bcadf0810b88d218d17b192661a8c60f14ea847e5315d290c6b895f  03-research/phase-2249-signed-risk/experiments/control.txt
