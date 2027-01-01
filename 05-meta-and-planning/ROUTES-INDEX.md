@@ -67578,3 +67578,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Lossless storage.
 - **Reopens if** Dot decay.
 - **Where** [Proof](../03-research/phase-2192-local-number/LAW.md)
+
+### 2193-1 — Model
+- **Target** Which decay?
+- **Idea** Start an exponential clock. Share it over pointers.
+- **Outcome** CONDITIONAL. One irreversible jump empties the dot.
+- **Why it stops** No refill.
+- **Reopens if** Thermal reservoir.
+- **Where** [Proof](../03-research/phase-2193-decaying-write/LAW.md)
+
+### 2193-2 — Switch
+- **Target** What survives a jump?
+- **Idea** Split the pulse at death. Multiply conditional laws.
+- **Outcome** PROVED. Three rail probabilities follow from successive rotations.
+- **Why it stops** One switch.
+- **Reopens if** Further jumps.
+- **Where** [Proof](../03-research/phase-2193-decaying-write/LAW.md)
+
+### 2193-3 — Clock
+- **Target** Is the rate identifiable?
+- **Idea** Ratio two positive moments. Differentiate the tilted law.
+- **Outcome** PROVED. The coincidence ratio strictly decreases with the active rate.
+- **Why it stops** Calibrated pulse.
+- **Reopens if** Unknown gain.
+- **Where** [Proof](../03-research/phase-2193-decaying-write/LAW.md)
+
+### 2193-4 — Recovery
+- **Target** Can the signal be recovered?
+- **Idea** Fit the load and invert conditional states. Order pulses by cumulative area.
+- **Outcome** PROVED. Inverse-count risk and maximal positive reports hold under calibrated dynamics.
+- **Why it stops** Fixed rate range.
+- **Reopens if** Control uncertainty.
+- **Where** [Proof](../03-research/phase-2193-decaying-write/LAW.md)
+
+### 2193-5 — Waiting
+- **Target** Independent wait loss?
+- **Idea** Match labels before the pulse. Compare a zero-wait arm.
+- **Outcome** NO-GO. An unknown common waiting loss can hide the source even with active calibration.
+- **Why it stops** No bypass.
+- **Reopens if** Random delays.
+- **Where** [Proof](../03-research/phase-2193-decaying-write/LAW.md)
+
+### 2193-6 — Decisions
+- **Target** Finite declarations?
+- **Idea** Charge every jump. Reprice the binomial decisions.
+- **Outcome** PROVED. A loss budget of one in 20000 preserves both tests.
+- **Why it stops** Sufficient only.
+- **Reopens if** Sharper jump costs.
+- **Where** [Proof](../03-research/phase-2193-decaying-write/LAW.md)
+
+### 2193-7 — Risk
+- **Target** Risk with selection?
+- **Idea** Couple accepted records. Bound branch shifts.
+- **Outcome** PROVED. Independent trial thinning errors admit finite unconditional risk control.
+- **Why it stops** No memory.
+- **Reopens if** Persistent reservoir.
+- **Where** [Proof](../03-research/phase-2193-decaying-write/LAW.md)
+
+### 2193-8 — Finite
+- **Target** Joint replay?
+- **Idea** Compute rational tails. Include mode infidelity.
+- **Outcome** NUMERICAL. Joint power at least .957849 and scaled unconditional risk at most 3.312161.
+- **Why it stops** Conditional comparison unresolved.
+- **Reopens if** Tighter event-weighted risk.
+- **Where** [Proof](../03-research/phase-2193-decaying-write/LAW.md)

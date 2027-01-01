@@ -370,3 +370,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2191](../03-research/phase-2191-heralded-write/LAW.md) Three rails herald skipped drives with a sharp pulse bound. An upstream corrupted control remains indistinguishable. Priority open.
 
 [2192](../03-research/phase-2192-local-number/LAW.md) Local number error is sharp for coherent and diagonal inputs. A finite chiral capture transfers the writer guarantees under lossless storage. Priority open.
+
+[2193](../03-research/phase-2193-decaying-write/LAW.md) Pointer coincidences identify a calibrated active decay rate. Separate waiting loss can hide source quality. A finite unconditional comparison survives. Priority open.

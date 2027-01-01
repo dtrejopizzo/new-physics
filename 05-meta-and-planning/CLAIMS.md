@@ -10535,3 +10535,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | LN2192F | Positive density couplings suffice with simultaneous one-body drive. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2192-local-number/LAW.md) |
 | LN2192G | Variation at most twice the pair count times mode infidelity. | PROVED | DERIVED | [Proof](../03-research/phase-2192-local-number/LAW.md) |
 | LN2192H | Scaled risk at most 3.300031 with lossless capture apparatus and imperfect transfer. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2192-local-number/LAW.md) |
+| DW2193A | One irreversible jump empties the dot. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2193-decaying-write/LAW.md) |
+| DW2193B | Three rail probabilities follow from successive rotations. | PROVED | DERIVED | [Proof](../03-research/phase-2193-decaying-write/LAW.md) |
+| DW2193C | The coincidence ratio strictly decreases with the active rate. | PROVED | DERIVED | [Proof](../03-research/phase-2193-decaying-write/LAW.md) |
+| DW2193D | Inverse-count risk and maximal positive reports hold under calibrated dynamics. | PROVED | DERIVED | [Proof](../03-research/phase-2193-decaying-write/LAW.md) |
+| DW2193E | An unknown common waiting loss can hide the source even with active calibration. | NO-GO | DERIVED | [Proof](../03-research/phase-2193-decaying-write/LAW.md) |
+| DW2193F | A loss budget of one in 20000 preserves both tests. | PROVED | DERIVED | [Proof](../03-research/phase-2193-decaying-write/LAW.md) |
+| DW2193G | Independent trial thinning errors admit finite unconditional risk control. | PROVED | DERIVED | [Proof](../03-research/phase-2193-decaying-write/LAW.md) |
+| DW2193H | Joint power at least .957849 and scaled unconditional risk at most 3.312161. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2193-decaying-write/LAW.md) |
