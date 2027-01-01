@@ -10711,3 +10711,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | LA2214F | Marginal access alone fails in three pairs. | NO-GO | DERIVED | [Proof](../03-research/phase-2214-loss-access/LAW.md) |
 | LA2214G | Risk pruning is monotone. | PROVED | DERIVED | [Proof](../03-research/phase-2214-loss-access/LAW.md) |
 | LA2214H | Power at least .992184 with 47 million attempts at two percent independent access. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2214-loss-access/LAW.md) |
+| CS2215A | Coherence is in the accessible probes. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2215-coherent-selection/LAW.md) |
+| CS2215B | Optional-answer value multiplies exactly. | PROVED | DERIVED | [Proof](../03-research/phase-2215-coherent-selection/LAW.md) |
+| CS2215C | Independent decisions match the collective exponent. | PROVED | DERIVED | [Proof](../03-research/phase-2215-coherent-selection/LAW.md) |
+| CS2215D | The four-state tilted value is explicit. | PROVED | DERIVED | [Proof](../03-research/phase-2215-coherent-selection/LAW.md) |
+| CS2215E | Selection defeats the forced-guess bound. | NO-GO | DERIVED | [Proof](../03-research/phase-2215-coherent-selection/LAW.md) |
+| CS2215F | A single tilted bound covers all rank choices. | PROVED | DERIVED | [Proof](../03-research/phase-2215-coherent-selection/LAW.md) |
+| CS2215G | The endpoint proof applies to independent quantum tags. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2215-coherent-selection/LAW.md) |
+| CS2215H | Power at least .992214 at epsilon .01. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2215-coherent-selection/LAW.md) |

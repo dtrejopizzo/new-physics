@@ -1,0 +1,14 @@
+signal pairs 100000
+epsilon,tilt,size,quota,tolerance 1/1000 37/10 46 34 3
+risk per trillion upper 753 failure upper ppm 1573
+power lower and visible upper ppm 992218 991808
+pointer attempts, simultaneous rails 46000000 920
+epsilon,tilt,size,quota,tolerance 1/100 16/5 66 51 4
+risk per trillion upper 806 failure upper ppm 1611
+power lower and visible upper ppm 992214 991808
+pointer attempts, simultaneous rails 66000000 1320
+epsilon,tilt,size,quota,tolerance 1/50 3 77 60 4
+risk per trillion upper 943 failure upper ppm 1673
+power lower and visible upper ppm 992207 991808
+pointer attempts, simultaneous rails 77000000 1540
+99 sites, 33 required, product to dual ratio ppm floor 84804

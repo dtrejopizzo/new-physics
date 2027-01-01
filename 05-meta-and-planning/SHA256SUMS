@@ -4542,3 +4542,5 @@ c6c12d7725d5b2e56009b7c2a1d3862562b06357ab28f81a2338931bfcc0f7a6  03-research/ph
 a93c74262f893669c406aababde64a47572b1c1d6679f80a59e7ff10da3999c3  03-research/phase-2213-unmonitored-readout/experiments/control.txt
 f8a8c04b3c70d9fc7c52eeb6c8d43f8d38f63dcc50d6325755874d50e2acbfa2  03-research/phase-2214-loss-access/checks/control.py
 bb05ce48a75c1d42a85c76c32fa7fb34c18831fd7a10b6ed212a016ac5bbeb26  03-research/phase-2214-loss-access/experiments/control.txt
+22d37fc958b7deedfb0b79986c6e87e3c3273442a6b9002a33ed4d28406cfb4e  03-research/phase-2215-coherent-selection/checks/control.py
+424ffe5341fac64a31d61ed1bee19bc1e44860843efffce86e92295096929035  03-research/phase-2215-coherent-selection/experiments/control.txt

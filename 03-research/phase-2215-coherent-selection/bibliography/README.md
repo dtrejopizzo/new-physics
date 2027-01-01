@@ -1,0 +1,2 @@
+# Bibliography
+GS quant-ph 2025 title search 2026-12-31. Maximum confidence, abstention, postselection and inconclusive discrimination returned Factorizability of optimal quantum sequence discrimination under maximum-confidence measurements and Coherence based on positive operator-valued measures for standard and concatenated quantum state discrimination with inconclusive results. Nearby priority risks. Title screen only. Full texts and equivalence audit pending.

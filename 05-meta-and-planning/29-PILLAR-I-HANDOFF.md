@@ -414,3 +414,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2213](../03-research/phase-2213-unmonitored-readout/LAW.md) Private multirail labels remove occupation checks under isolated loss. A four-label design uses 24000000 pointer attempts. Priority open.
 
 [2214](../03-research/phase-2214-loss-access/LAW.md) A quota test tolerates one percent rail confusion and two percent independent loss disclosure. Marginal disclosure alone fails. Priority open.
+
+[2215](../03-research/phase-2215-coherent-selection/LAW.md) Optional-answer decision duality gives the exact independent-site selection exponent and a finite collective bound for coherent loss tags. Priority open.

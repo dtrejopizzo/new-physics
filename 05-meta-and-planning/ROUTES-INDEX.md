@@ -68986,3 +68986,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Model inputs.
 - **Reopens if** Physical certification.
 - **Where** [Proof](../03-research/phase-2214-loss-access/LAW.md)
+
+### 2215-1 — Model
+- **Target** Which side states?
+- **Idea** Keep orthogonal records private. Export nonorthogonal probes.
+- **Outcome** CONDITIONAL. Coherence is in the accessible probes.
+- **Why it stops** Product preparations.
+- **Reopens if** Memory.
+- **Where** [Proof](../03-research/phase-2215-coherent-selection/LAW.md)
+
+### 2215-2 — Dual
+- **Target** Which collective bound?
+- **Idea** Reward abstention and correct guesses. Tensor the dual.
+- **Outcome** PROVED. Optional-answer value multiplies exactly.
+- **Why it stops** Product ensembles.
+- **Reopens if** Correlations.
+- **Where** [Proof](../03-research/phase-2215-coherent-selection/LAW.md)
+
+### 2215-3 — Exponent
+- **Target** Is the rate attained?
+- **Idea** Tilt the answer fraction. Retain a binomial mode.
+- **Outcome** PROVED. Independent decisions match the collective exponent.
+- **Why it stops** Finite prefactor.
+- **Reopens if** Exact finite optimum.
+- **Where** [Proof](../03-research/phase-2215-coherent-selection/LAW.md)
+
+### 2215-4 — Family
+- **Target** Which solvable family?
+- **Idea** Use a Fourier filter. Match a diagonal dual.
+- **Outcome** PROVED. The four-state tilted value is explicit.
+- **Why it stops** Symmetric probes.
+- **Reopens if** Broken symmetry.
+- **Where** [Proof](../03-research/phase-2215-coherent-selection/LAW.md)
+
+### 2215-5 — Selection
+- **Target** Can forced guesses be multiplied?
+- **Idea** Select conclusive outcomes. Compare one-site success.
+- **Outcome** NO-GO. Selection defeats the forced-guess bound.
+- **Why it stops** Optional answers.
+- **Reopens if** Fixed sites.
+- **Where** [Proof](../03-research/phase-2215-coherent-selection/LAW.md)
+
+### 2215-6 — Transfer
+- **Target** How to charge arbitrary selection?
+- **Idea** Use a common operator envelope. Count live splits.
+- **Outcome** PROVED. A single tilted bound covers all rank choices.
+- **Why it stops** Union bound.
+- **Reopens if** Sharper ranks.
+- **Where** [Proof](../03-research/phase-2215-coherent-selection/LAW.md)
+
+### 2215-7 — Risk
+- **Target** Does the parity proof transfer?
+- **Idea** Verify masks. Separate honest power.
+- **Outcome** CONDITIONAL. The endpoint proof applies to independent quantum tags.
+- **Why it stops** Honest power.
+- **Reopens if** Correlated readout.
+- **Where** [Proof](../03-research/phase-2215-coherent-selection/LAW.md)
+
+### 2215-8 — Replay
+- **Target** What cost?
+- **Idea** Scan rational tilts. Replay the risk proof.
+- **Outcome** NUMERICAL. Power at least .992214 at epsilon .01.
+- **Why it stops** Model inputs.
+- **Reopens if** Physical validation.
+- **Where** [Proof](../03-research/phase-2215-coherent-selection/LAW.md)
