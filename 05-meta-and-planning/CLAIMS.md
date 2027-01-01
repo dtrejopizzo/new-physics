@@ -11531,3 +11531,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | TI2310F | Upper power alpha over ten and lower alpha over two with logarithm. | PROVED | DERIVED | [Proof](../03-research/phase-2310-thermal-inverse/LAW.md) |
 | TI2310G | 128 truncated checks. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2310-thermal-inverse/LAW.md) |
 | TI2310H | Sharp statistical power open. | OPEN | DERIVED | [Proof](../03-research/phase-2310-thermal-inverse/LAW.md) |
+| TP2311A | Known Lipschitz receiver. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2311-thermal-power/LAW.md) |
+| TP2311B | Sharp exponent with logarithmic slack. | PROVED | DERIVED | [Proof](../03-research/phase-2311-thermal-power/LAW.md) |
+| TP2311C | Shift increments have polynomial logarithmic rank. | PROVED | DERIVED | [Proof](../03-research/phase-2311-thermal-power/LAW.md) |
+| TP2311D | Bounded rows with linear slope. | PROVED | DERIVED | [Proof](../03-research/phase-2311-thermal-power/LAW.md) |
+| TP2311E | Upper power matches both branches. | PROVED | DERIVED | [Proof](../03-research/phase-2311-thermal-power/LAW.md) |
+| TP2311F | Inverse tenth-root lower power at fixed positive temperature. | PROVED | DERIVED | [Proof](../03-research/phase-2311-thermal-power/LAW.md) |
+| TP2311G | 45012 allocation checks. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2311-thermal-power/LAW.md) |
+| TP2311H | Uncalibrated power open. | OPEN | DERIVED | [Proof](../03-research/phase-2311-thermal-power/LAW.md) |

@@ -75546,3 +75546,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Global modulus only.
 - **Reopens if** Direct functional design.
 - **Where** [Proof](../03-research/phase-2310-thermal-inverse/LAW.md)
+
+### 2311-1 — Contract
+- **Target** Receiver
+- **Idea** Fix calibration. Retain flags and blanks.
+- **Outcome** CONDITIONAL. Known Lipschitz receiver.
+- **Why it stops** No profile uncertainty.
+- **Reopens if** Blind controls.
+- **Where** [Proof](../03-research/phase-2311-thermal-power/LAW.md)
+
+### 2311-2 — Kernel
+- **Target** Power
+- **Idea** Compare statistical branches. Locate crossover.
+- **Outcome** PROVED. Sharp exponent with logarithmic slack.
+- **Why it stops** No constants.
+- **Reopens if** Exact rate.
+- **Where** [Proof](../03-research/phase-2311-thermal-power/LAW.md)
+
+### 2311-3 — Score
+- **Target** Shift
+- **Idea** Smooth analytic weights. Expand Cauchy kernel.
+- **Outcome** PROVED. Shift increments have polynomial logarithmic rank.
+- **Why it stops** Fixed temperature.
+- **Reopens if** Variable temperature.
+- **Where** [Proof](../03-research/phase-2311-thermal-power/LAW.md)
+
+### 2311-4 — Graph
+- **Target** Ordinary
+- **Idea** Interpolate averages. Rotate hats.
+- **Outcome** PROVED. Bounded rows with linear slope.
+- **Why it stops** Analog control.
+- **Reopens if** Finite words.
+- **Where** [Proof](../03-research/phase-2311-thermal-power/LAW.md)
+
+### 2311-5 — Shape
+- **Target** Allocation
+- **Idea** Expand four legs. Threshold product cost.
+- **Outcome** PROVED. Upper power matches both branches.
+- **Why it stops** Calibrated tests.
+- **Reopens if** Unknown profile.
+- **Where** [Proof](../03-research/phase-2311-thermal-power/LAW.md)
+
+### 2311-6 — Risk
+- **Target** Lower
+- **Idea** Compress hole multiplier. Integrate tangent scores.
+- **Outcome** PROVED. Inverse tenth-root lower power at fixed positive temperature.
+- **Why it stops** Terminal bits.
+- **Reopens if** Other readout.
+- **Where** [Proof](../03-research/phase-2311-thermal-power/LAW.md)
+
+### 2311-7 — Shift
+- **Target** Checks
+- **Idea** Enumerate powers. Test inequalities.
+- **Outcome** NUMERICAL. 45012 allocation checks.
+- **Why it stops** Finite controls.
+- **Reopens if** New allocation.
+- **Where** [Proof](../03-research/phase-2311-thermal-power/LAW.md)
+
+### 2311-8 — Blocking
+- **Target** Gap
+- **Idea** Propagate profile errors. Price probes.
+- **Outcome** OPEN. Uncalibrated power open.
+- **Why it stops** Amplification.
+- **Reopens if** Direct calibration.
+- **Where** [Proof](../03-research/phase-2311-thermal-power/LAW.md)

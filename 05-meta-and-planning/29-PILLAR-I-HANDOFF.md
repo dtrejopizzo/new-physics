@@ -612,3 +612,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2309](../03-research/phase-2309-heralded-pair/LAW.md) Direct heralded addition identifies the two-sided hole-filtered excess at the sharp uniform rate with all rejected attempts charged. Priority open.
 
 [2310](../03-research/phase-2310-thermal-inverse/LAW.md) Known thermal inversion has sharp deterministic aperture exponent arctan(θ)/π. Finite-attempt powers remain separated. Priority open.
+
+[2311](../03-research/phase-2311-thermal-power/LAW.md) Calibrated bare thermal minimax power is min(1/10,arctan(θ)/(2π)) up to logarithms at every fixed positive temperature. Priority open.

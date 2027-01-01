@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2311-thermal-power/checks/control.py": ("b4d03fa775d6cc0490af93598478cb87d3d970ed43718044154a70f60524c909", "03-research/phase-2311-thermal-power/experiments/control.txt"),
     "03-research/phase-2310-thermal-inverse/checks/control.py": ("ef15b3ea849b0e84c44d5fa6d19f690d85097cdadcb242ed2ecc66d169968fff", "03-research/phase-2310-thermal-inverse/experiments/control.txt"),
     "03-research/phase-2309-heralded-pair/checks/control.py": ("bca6891326656410c03d2e92191b40a5a79d99d8105e0f9971c5302537b58257", "03-research/phase-2309-heralded-pair/experiments/control.txt"),
     "03-research/phase-2308-centered-sea/checks/control.py": ("b46a1b43aa14c7079660810611929b3c9af6ae9ad19dcef0dacc85087ff4defb", "03-research/phase-2308-centered-sea/experiments/control.txt"),
