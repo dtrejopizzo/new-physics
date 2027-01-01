@@ -1,0 +1,2 @@
+cycle tuples 4096
+signed products 12

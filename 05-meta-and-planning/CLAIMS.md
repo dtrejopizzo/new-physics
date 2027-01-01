@@ -11619,3 +11619,9 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | EG2323D | One real rail recovers the common edge at root sample scale up to logs. | PROVED | DERIVED | [Proof](../03-research/phase-2323-edge-gauge/LAW.md) |
 | EG2323E | Both targets recover nominal separate-shape power. | PROVED | DERIVED | [Proof](../03-research/phase-2323-edge-gauge/LAW.md) |
 | EG2323F | 1024 tuples and four exact gaps. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2323-edge-gauge/LAW.md) |
+| SP2324A | Common-frame density target. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2324-shared-phase/LAW.md) |
+| SP2324B | Uniform transverse differential zero at exact sharing. | PROVED | DERIVED | [Proof](../03-research/phase-2324-shared-phase/LAW.md) |
+| SP2324C | Root sample upper power plus slope error. | PROVED | DERIVED | [Proof](../03-research/phase-2324-shared-phase/LAW.md) |
+| SP2324D | Matching differential lower bound and fixed common ambiguity. | PROVED | DERIVED | [Proof](../03-research/phase-2324-shared-phase/LAW.md) |
+| SP2324E | Common-frame state rate with proportional mismatch floor. | PROVED | DERIVED | [Proof](../03-research/phase-2324-shared-phase/LAW.md) |
+| SP2324F | 4096 phase tuples and 12 signed products. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2324-shared-phase/LAW.md) |

@@ -76250,3 +76250,51 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Finite cycles.
 - **Reopens if** Changed reference group.
 - **Where** [Proof](../03-research/phase-2323-edge-gauge/LAW.md)
+
+### 2324-1 — Scope
+- **Target** Scope
+- **Idea** Translate rails separately. Bound relative phase slope.
+- **Outcome** CONDITIONAL. Common-frame density target.
+- **Why it stops** Unit profiles.
+- **Reopens if** Unknown amplitudes.
+- **Where** [Proof](../03-research/phase-2324-shared-phase/LAW.md)
+
+### 2324-2 — Contrast
+- **Target** Contrast
+- **Idea** Compare anchor products. Bound the contrast derivative.
+- **Outcome** PROVED. Uniform transverse differential zero at exact sharing.
+- **Why it stops** Common thermal law.
+- **Reopens if** Different temperatures.
+- **Where** [Proof](../03-research/phase-2324-shared-phase/LAW.md)
+
+### 2324-3 — Pricing
+- **Target** Pricing
+- **Idea** Multiply matched blank scores. Fit the imaginary zero.
+- **Outcome** PROVED. Root sample upper power plus slope error.
+- **Why it stops** Private settings.
+- **Reopens if** Correlated blanks.
+- **Where** [Proof](../03-research/phase-2324-shared-phase/LAW.md)
+
+### 2324-4 — Converse
+- **Target** Converse
+- **Idea** Control adaptive affinities. Cancel shifts by phase ramps.
+- **Outcome** PROVED. Matching differential lower bound and fixed common ambiguity.
+- **Why it stops** No phase standard.
+- **Reopens if** External reference.
+- **Where** [Proof](../03-research/phase-2324-shared-phase/LAW.md)
+
+### 2324-5 — Transfer
+- **Target** Transfer
+- **Idea** Conjugate relative density. Test translated characteristic functions.
+- **Outcome** PROVED. Common-frame state rate with proportional mismatch floor.
+- **Why it stops** Distribution sampling power open.
+- **Reopens if** Distribution-specific bounds.
+- **Where** [Proof](../03-research/phase-2324-shared-phase/LAW.md)
+
+### 2324-6 — Checks
+- **Target** Checks
+- **Idea** Enumerate phase tuples. Check signed products.
+- **Outcome** NUMERICAL. 4096 phase tuples and 12 signed products.
+- **Why it stops** Finite cycles.
+- **Reopens if** Changed convention.
+- **Where** [Proof](../03-research/phase-2324-shared-phase/LAW.md)
