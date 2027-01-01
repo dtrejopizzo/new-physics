@@ -4482,3 +4482,5 @@ a692f9c35230b0d1ba46cf99af907053327daa0164b7b7ba848ae1bb608207d0  03-research/ph
 6a3f382092edc0619bfeaa1cced6efcef3238b6c7eb27082f1a7fe525d1344ed  03-research/phase-2183-click-extrapolation/experiments/control.txt
 b4822867fdb386740e15298301f315aed34b35174cef3a1b160174cff33681d7  03-research/phase-2184-orbital-orbit/checks/control.py
 8cb11114adaaa01dc89b5edaccb9831d27f23c4387e99252f372f6e81523d3d0  03-research/phase-2184-orbital-orbit/experiments/control.txt
+4e757d7b5f29391eec71ddb11e086de82f599ff0402ffdf89bbab290a6246c60  03-research/phase-2185-rotation-chords/checks/control.py
+00a22cdf9f7d09e39ef5c44b4b6ebaceafc3ced5471f046901e8bc745c0a8d8c  03-research/phase-2185-rotation-chords/experiments/control.txt

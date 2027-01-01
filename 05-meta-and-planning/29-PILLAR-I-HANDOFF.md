@@ -354,3 +354,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2183](../03-research/phase-2183-click-extrapolation/LAW.md) A joint protocol at 88000 pairs clears the double-click barrier and excludes randomized simulation of its full record within .0015 total variation. Priority open.
 
 [2184](../03-research/phase-2184-orbital-orbit/LAW.md) Single clicks restore a continuous azimuth by reflection. Unknown-phase deletion has asymptotically maximal simulation loss and calibrated retention still has a collective risk gap. Priority open.
+
+[2185](../03-research/phase-2185-rotation-chords/LAW.md) Logged single clicks invert unequal coherent rotations without feedback. Independent symmetric phase jitter has a sharp quality-audit boundary at squared cosine .97. Priority open.

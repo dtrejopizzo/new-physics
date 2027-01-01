@@ -1,0 +1,5 @@
+chord identities 729
+matched jitter laws 101
+critical squared coherence 97/100
+counterexample h 321181/468750
+irreducible squared risk at radius .15 9/6250000

@@ -10471,3 +10471,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | OO2184F | Exact local identity-weight functional including independent erasures. | PROVED | DERIVED | [Proof](../03-research/phase-2184-orbital-orbit/LAW.md) |
 | OO2184G | Finite minimax lower bound for retained registers. | PROVED | DERIVED | [Proof](../03-research/phase-2184-orbital-orbit/LAW.md) |
 | OO2184H | Collective floor 3.231145 exceeds full ceiling 3.222339. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2184-orbital-orbit/LAW.md) |
+| RC2185A | Static and random control classes defined. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2185-rotation-chords/LAW.md) |
+| RC2185B | Old reflection shrinks the signal for opposite offsets. | NO-GO | DERIVED | [Proof](../03-research/phase-2185-rotation-chords/LAW.md) |
+| RC2185C | Uniform inverse for unequal near-half-turn z rotations. | PROVED | DERIVED | [Proof](../03-research/phase-2185-rotation-chords/LAW.md) |
+| RC2185D | Joint state identifiable for deterministic unitary actions. | PROVED | DERIVED | [Proof](../03-research/phase-2185-rotation-chords/LAW.md) |
+| RC2185E | Squared risk O(1/n) away from identity and O(1/sqrt n) uniformly. | PROVED | DERIVED | [Proof](../03-research/phase-2185-rotation-chords/LAW.md) |
+| RC2185F | Squared risk order 1/sqrt n is unavoidable in the enlarged model. | PROVED | DERIVED | [Proof](../03-research/phase-2185-rotation-chords/LAW.md) |
+| RC2185G | Any positive jitter allowance can hide marginal differences. | NO-GO | DERIVED | [Proof](../03-research/phase-2185-rotation-chords/LAW.md) |
+| RC2185H | Uniform consistency exactly for cos squared above .97. | PROVED | DERIVED | [Proof](../03-research/phase-2185-rotation-chords/LAW.md) |

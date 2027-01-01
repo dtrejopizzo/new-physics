@@ -67066,3 +67066,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Isotropic calibration check.
 - **Reopens if** Unequal rotations.
 - **Where** [Proof](../03-research/phase-2184-orbital-orbit/LAW.md)
+
+### 2185-1 — Access
+- **Target** Access?
+- **Idea** Separate bypass from active feedback. Keep the assignment.
+- **Outcome** CONDITIONAL. Static and random control classes defined.
+- **Why it stops** Trusted terminal.
+- **Reopens if** Terminal drift.
+- **Where** [Proof](../03-research/phase-2185-rotation-chords/LAW.md)
+
+### 2185-2 — Reflection
+- **Target** Reflection?
+- **Idea** Oppose site offsets. Compare common offsets.
+- **Outcome** NO-GO. Old reflection shrinks the signal for opposite offsets.
+- **Why it stops** Old estimator.
+- **Reopens if** Use assignment.
+- **Where** [Proof](../03-research/phase-2185-rotation-chords/LAW.md)
+
+### 2185-3 — Cube
+- **Target** Cube?
+- **Idea** Resolve the two silent sites. Use a parallelogram.
+- **Outcome** PROVED. Uniform inverse for unequal near-half-turn z rotations.
+- **Why it stops** Phase axis.
+- **Reopens if** Unknown axes.
+- **Where** [Proof](../03-research/phase-2185-rotation-chords/LAW.md)
+
+### 2185-4 — State inverse
+- **Target** State inverse?
+- **Idea** Use conditional tomography. Extrapolate equal-norm chords.
+- **Outcome** PROVED. Joint state identifiable for deterministic unitary actions.
+- **Why it stops** Changed terminal.
+- **Reopens if** Nonunitary noise.
+- **Where** [Proof](../03-research/phase-2185-rotation-chords/LAW.md)
+
+### 2185-5 — Stability
+- **Target** Stability?
+- **Idea** Bound reciprocal vacancy effects. Use the tensor singular floor.
+- **Outcome** PROVED. Squared risk O(1/n) away from identity and O(1/sqrt n) uniformly.
+- **Why it stops** No sharp constants.
+- **Reopens if** New controls.
+- **Where** [Proof](../03-research/phase-2185-rotation-chords/LAW.md)
+
+### 2185-6 — Small angles
+- **Target** Small angles?
+- **Idea** Match first derivatives. Compare purifications.
+- **Outcome** PROVED. Squared risk order 1/sqrt n is unavoidable in the enlarged model.
+- **Why it stops** Near identity allowed.
+- **Reopens if** Angle floor.
+- **Where** [Proof](../03-research/phase-2185-rotation-chords/LAW.md)
+
+### 2185-7 — Jitter
+- **Target** Jitter?
+- **Idea** Trade attenuation for source dephasing. Match every flag block.
+- **Outcome** NO-GO. Any positive jitter allowance can hide marginal differences.
+- **Why it stops** Unknown calibration.
+- **Reopens if** Supply independent rates.
+- **Where** [Proof](../03-research/phase-2185-rotation-chords/LAW.md)
+
+### 2185-8 — Audit
+- **Target** Audit threshold?
+- **Idea** Bound the observed trace. Match a null at equality.
+- **Outcome** PROVED. Uniform consistency exactly for cos squared above .97.
+- **Why it stops** Independent symmetric jitter.
+- **Reopens if** Calibrated rates or correlated jitter.
+- **Where** [Proof](../03-research/phase-2185-rotation-chords/LAW.md)
