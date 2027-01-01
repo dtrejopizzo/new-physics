@@ -4524,3 +4524,5 @@ c64df35d841d3d603a3aa56e1d1575fd7938bb5fb6f326e644a9fb7e4da98633  03-research/ph
 36a111f2ec383ffa408878cc1151ca56c27b21937b33a0c0cd7c0b3178c64985  03-research/phase-2204-shared-polarity/experiments/control.txt
 238d0261630e029dc28d7d09f61ae4c7c5769c1806805e6563a12ca910721284  03-research/phase-2205-differential-votes/checks/control.py
 674f136c0d1ab2f2ae706073e7799eee29ffac0cc978961caa8c4805b9d910fa  03-research/phase-2205-differential-votes/experiments/control.txt
+e1cbcc2cee4a785f966e9690850aaae93bc89cae033f615a9dda9ed83d8ccf79  03-research/phase-2206-lane-pooling/checks/control.py
+9bd63a09f2d880760ae755fcea1896025ec0058c5b6e3dc309cb203293f7c82b  03-research/phase-2206-lane-pooling/experiments/control.txt

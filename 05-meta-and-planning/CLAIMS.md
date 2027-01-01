@@ -10639,3 +10639,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | DV2205F | Up to 96 simultaneous early pointers are budgeted. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2205-differential-votes/LAW.md) |
 | DV2205G | Single-vote controls miss persistent differential errors. | NO-GO | DERIVED | [Proof](../03-research/phase-2205-differential-votes/LAW.md) |
 | DV2205H | Concurrent controls give at least .992285 at 23010000 pointers. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2205-differential-votes/LAW.md) |
+| LP2206A | Stationarity is explicit. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2206-lane-pooling/LAW.md) |
+| LP2206B | Twenty training products per lane suffice at the operating point. | PROVED | DERIVED | [Proof](../03-research/phase-2206-lane-pooling/LAW.md) |
+| LP2206C | Independent validation controls size after training. | PROVED | DERIVED | [Proof](../03-research/phase-2206-lane-pooling/LAW.md) |
+| LP2206D | Fresh iid replacement fails for heterogeneous lanes. | NO-GO | DERIVED | [Proof](../03-research/phase-2206-lane-pooling/LAW.md) |
+| LP2206E | A collision factor suffices for the block bounds. | PROVED | DERIVED | [Proof](../03-research/phase-2206-lane-pooling/LAW.md) |
+| LP2206F | Within-pair assignment dependence preserves the risk proof. | PROVED | DERIVED | [Proof](../03-research/phase-2206-lane-pooling/LAW.md) |
+| LP2206G | 128 physical pointers can be required concurrently. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2206-lane-pooling/LAW.md) |
+| LP2206H | Serial controls leave power at least .991901. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2206-lane-pooling/LAW.md) |

@@ -1,0 +1,2 @@
+# Bibliography
+2026-12-31 GS quant-ph 2025 title index. Readout mitigation, calibration and randomized readout returned Personalized Improvement of Standard Readout Error Mitigation using Low-Depth Circuits and Machine Learning, Improving VQE Parameter Quality on Noisy Quantum Processors with Cost-Effective Readout Error Mitigation, and False Positives Raised by Quantum Readout Error Mitigation. Title screen only. No results used. Independent priority and full texts pending.

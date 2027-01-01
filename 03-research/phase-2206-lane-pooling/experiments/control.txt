@@ -1,0 +1,12 @@
+signal pairs 93720
+certified before qualification 16 5 991904
+failure ppb and wrong per trillion 4346749 941
+qualification false pass and total miss upper ppb 60654 3261
+net lower and visible upper ppm 991901 991808
+pointers 18006800
+signal pairs 94980
+certified before qualification 16 5 991905
+failure ppb and wrong per trillion 4346749 941
+qualification false pass and total miss upper ppb 60654 3261
+net lower and visible upper ppm 991902 991808
+pointers 18248720

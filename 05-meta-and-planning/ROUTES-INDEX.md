@@ -68410,3 +68410,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Model-specific.
 - **Reopens if** Reduced hardware.
 - **Where** [Proof](../03-research/phase-2205-differential-votes/LAW.md)
+
+### 2206-1 — Model
+- **Target** Which faults?
+- **Idea** Assign fixed signs. Allow unequal laws.
+- **Outcome** CONDITIONAL. Stationarity is explicit.
+- **Why it stops** Fixed apparatus.
+- **Reopens if** Time drift.
+- **Where** [Proof](../03-research/phase-2206-lane-pooling/LAW.md)
+
+### 2206-2 — Training
+- **Target** How to learn?
+- **Idea** Sum known signs. Bound mistakes.
+- **Outcome** PROVED. Twenty training products per lane suffice at the operating point.
+- **Why it stops** Rate envelope.
+- **Reopens if** Weaker rates.
+- **Where** [Proof](../03-research/phase-2206-lane-pooling/LAW.md)
+
+### 2206-3 — Validation
+- **Target** How to validate?
+- **Idea** Freeze orientation. Sample with replacement.
+- **Outcome** PROVED. Independent validation controls size after training.
+- **Why it stops** Transferability.
+- **Reopens if** Time drift.
+- **Where** [Proof](../03-research/phase-2206-lane-pooling/LAW.md)
+
+### 2206-4 — Replacement
+- **Target** Does convex domination hold?
+- **Idea** Mix blank and fair lanes. Compare hinges.
+- **Outcome** NO-GO. Fresh iid replacement fails for heterogeneous lanes.
+- **Why it stops** General laws.
+- **Reopens if** Ordered lanes.
+- **Where** [Proof](../03-research/phase-2206-lane-pooling/LAW.md)
+
+### 2206-5 — Pooling
+- **Target** How to pool?
+- **Idea** Condition on distinct labels. Bound tails.
+- **Outcome** PROVED. A collision factor suffices for the block bounds.
+- **Why it stops** Loose comparison.
+- **Reopens if** Sharper envelope.
+- **Where** [Proof](../03-research/phase-2206-lane-pooling/LAW.md)
+
+### 2206-6 — Dependence
+- **Target** Are dependent banks allowed?
+- **Idea** Reserve X blocks. Use union bounds.
+- **Outcome** PROVED. Within-pair assignment dependence preserves the risk proof.
+- **Why it stops** Independent pairs.
+- **Reopens if** Shared drift.
+- **Where** [Proof](../03-research/phase-2206-lane-pooling/LAW.md)
+
+### 2206-7 — Hardware
+- **Target** What hardware?
+- **Idea** Count training cycles. Expose switching limits.
+- **Outcome** CONDITIONAL. 128 physical pointers can be required concurrently.
+- **Why it stops** Routing cost.
+- **Reopens if** Serial routing.
+- **Where** [Proof](../03-research/phase-2206-lane-pooling/LAW.md)
+
+### 2206-8 — Replay
+- **Target** What power?
+- **Idea** Scan integer margins. Include training losses.
+- **Outcome** NUMERICAL. Serial controls leave power at least .991901.
+- **Why it stops** Endpoint experiment.
+- **Reopens if** Drift controls.
+- **Where** [Proof](../03-research/phase-2206-lane-pooling/LAW.md)
