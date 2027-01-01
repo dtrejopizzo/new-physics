@@ -1,0 +1,1 @@
+Read after design. GS quant-ph copy /tmp/1828-physics-audit.md screened 2027-01-01 for mode sorter and time-bin interferometer. Adjacent optical lead M. Anderson et al. (2020), [GHz-clocked teleportation of time-bin qubits with a telecom C-band quantum dot](https://arxiv.org/abs/2001.07073). Index only. Electronic implementations, Pauli randomization and priority audit pending.

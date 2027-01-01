@@ -530,3 +530,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2271](../03-research/phase-2271-lossy-tag-bell/LAW.md) At independent .98 readout and .01 extra normalized wait the 100000-attempt heralded Bell design bounds false rejection by .002282 and miss by .006245. Priority open.
 
 [2272](../03-research/phase-2272-unfiltered-tag-bell/LAW.md) Reweighted preparation removes the four-mode flag and predicts at least .760870 wins with shared source absence and .98 detection. Priority open.
+
+[2273](../03-research/phase-2273-rail-bell-frontier/LAW.md) Direct rail interference gives a .760668 conditional win floor with .99 efficiency, .005 unilateral supply and .04 unitary radius. Priority open.

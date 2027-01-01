@@ -72714,3 +72714,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** No validation.
 - **Reopens if** Device evidence.
 - **Where** [Proof](../03-research/phase-2272-unfiltered-tag-bell/LAW.md)
+
+### 2273-1 — Faults
+- **Target** What faults?
+- **Idea** Separate unilateral inputs. Charge misses.
+- **Outcome** CONDITIONAL. Pilot quotas include the reduced pair supply.
+- **Why it stops** Specified losses.
+- **Reopens if** Correlated noise.
+- **Where** [Proof](../03-research/phase-2273-rail-bell-frontier/LAW.md)
+
+### 2273-2 — Rails
+- **Target** Can sorting be avoided?
+- **Idea** Align four envelopes. Integrate residual time.
+- **Outcome** PROVED. Translations replace waveform projection.
+- **Why it stops** Ideal routing.
+- **Reopens if** Dispersion.
+- **Where** [Proof](../03-research/phase-2273-rail-bell-frontier/LAW.md)
+
+### 2273-3 — Covariance
+- **Target** What coherence is lost?
+- **Idea** Center each half. Bound residual covariance.
+- **Outcome** PROVED. The additional pre-tag penalty is at most (1−a²)/2.
+- **Why it stops** Lipschitz phases.
+- **Reopens if** Sharper overlap.
+- **Where** [Proof](../03-research/phase-2273-rail-bell-frontier/LAW.md)
+
+### 2273-4 — Control
+- **Target** Can coherent errors be controlled?
+- **Idea** Permute rails. Project the analyzer onto X.
+- **Outcome** PROVED. The radius z costs at most 2z² relative contrast.
+- **Why it stops** Fixed rail response.
+- **Reopens if** Setting dependence.
+- **Where** [Proof](../03-research/phase-2273-rail-bell-frontier/LAW.md)
+
+### 2273-5 — Budget
+- **Target** What is the combined budget?
+- **Idea** Separate failure patterns. Solve the score inequality.
+- **Outcome** PROVED. E gives a sufficient unilateral fault frontier.
+- **Why it stops** Specified measurement.
+- **Reopens if** Other fallbacks.
+- **Where** [Proof](../03-research/phase-2273-rail-bell-frontier/LAW.md)
+
+### 2273-6 — Power
+- **Target** Is finite power possible?
+- **Idea** Include pilot shortfalls. Bound binomial tails.
+- **Outcome** NUMERICAL. Direct rail interference gives a .760668 conditional win floor with .99 efficiency, .005 unilateral supply and .04 unitary radius.
+- **Why it stops** Conditional.
+- **Reopens if** Device test.
+- **Where** [Proof](../03-research/phase-2273-rail-bell-frontier/LAW.md)
+
+### 2273-7 — Sign
+- **Target** Can populations calibrate it?
+- **Idea** Reverse the X sign. Compare basis inputs.
+- **Outcome** NO-GO. Port populations alone cannot determine the required contrast.
+- **Why it stops** Basis probes.
+- **Reopens if** Coherent probes.
+- **Where** [Proof](../03-research/phase-2273-rail-bell-frontier/LAW.md)
+
+### 2273-8 — Audit
+- **Target** What remains?
+- **Idea** Audit replacements. Identify missing controls.
+- **Outcome** OPEN. Phase and mode calibration remain open.
+- **Why it stops** Ideal translation.
+- **Reopens if** Detector evidence.
+- **Where** [Proof](../03-research/phase-2273-rail-bell-frontier/LAW.md)

@@ -11177,3 +11177,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | UB2272F | Reweighted preparation removes the four-mode flag and predicts at least .760870 wins with shared source absence and .98 detection. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2272-unfiltered-tag-bell/LAW.md) |
 | UB2272G | At .85 signal-only survival the specified benchmark fails. | NO-GO | DERIVED | [Proof](../03-research/phase-2272-unfiltered-tag-bell/LAW.md) |
 | UB2272H | Sorter and supply compatibility remain open. | OPEN | DERIVED | [Proof](../03-research/phase-2272-unfiltered-tag-bell/LAW.md) |
+| RF2273A | Pilot quotas include the reduced pair supply. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2273-rail-bell-frontier/LAW.md) |
+| RF2273B | Translations replace waveform projection. | PROVED | DERIVED | [Proof](../03-research/phase-2273-rail-bell-frontier/LAW.md) |
+| RF2273C | The additional pre-tag penalty is at most (1−a²)/2. | PROVED | DERIVED | [Proof](../03-research/phase-2273-rail-bell-frontier/LAW.md) |
+| RF2273D | The radius z costs at most 2z² relative contrast. | PROVED | DERIVED | [Proof](../03-research/phase-2273-rail-bell-frontier/LAW.md) |
+| RF2273E | E gives a sufficient unilateral fault frontier. | PROVED | DERIVED | [Proof](../03-research/phase-2273-rail-bell-frontier/LAW.md) |
+| RF2273F | Direct rail interference gives a .760668 conditional win floor with .99 efficiency, .005 unilateral supply and .04 unitary radius. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2273-rail-bell-frontier/LAW.md) |
+| RF2273G | Port populations alone cannot determine the required contrast. | NO-GO | DERIVED | [Proof](../03-research/phase-2273-rail-bell-frontier/LAW.md) |
+| RF2273H | Phase and mode calibration remain open. | OPEN | DERIVED | [Proof](../03-research/phase-2273-rail-bell-frontier/LAW.md) |

@@ -1,0 +1,12 @@
+efficiency, single-only supply, rail radius
+49/50 0 0 win floor ppm 758234 miss upper ppm 98891
+49/50 1/200 1/25 win floor ppm 756259 miss upper ppm 904915
+49/50 1/100 1/20 win floor ppm 754597 miss upper ppm 1000000
+99/100 0 0 win floor ppm 762697 miss upper ppm 380
+99/100 1/200 1/25 win floor ppm 760668 miss upper ppm 3918
+99/100 1/100 1/20 win floor ppm 758960 miss upper ppm 42143
+1 0 0 win floor ppm 767247 miss upper ppm 303
+1 1/200 1/25 win floor ppm 765165 miss upper ppm 303
+1 1/100 1/20 win floor ppm 763409 miss upper ppm 318
+null upper ppm 2247
+rail Pauli character projection OK
