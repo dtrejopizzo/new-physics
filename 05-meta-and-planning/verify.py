@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2225-global-phase-stream/checks/control.py": ("002fbcb9cb815465a6fd468d7f5279a1e9a23b6d3e72ce60109a7f7934565745", "03-research/phase-2225-global-phase-stream/experiments/control.txt"),
     "03-research/phase-2224-hidden-phase-information/checks/control.py": ("7a161fee3d73593fb9bd2456de94f4293da5b0578a6e111208d687941386dcc1", "03-research/phase-2224-hidden-phase-information/experiments/control.txt"),
     "03-research/phase-2223-memory-phase-stream/checks/control.py": ("d80b222e72d95ef8f5c0565a854b817b7abbae2fcbb7217e8800f1cdfc5a1e3f", "03-research/phase-2223-memory-phase-stream/experiments/control.txt"),
     "03-research/phase-2222-threshold-exponent/checks/control.py": ("a0e346aa4b9e603193fe1cdfcdb5c0140f6510e92084b7768a0cfaeeae679315", "03-research/phase-2222-threshold-exponent/experiments/control.txt"),

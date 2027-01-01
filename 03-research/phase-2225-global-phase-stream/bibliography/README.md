@@ -1,0 +1,2 @@
+# Bibliography
+GS quant-ph 2025 index on 2027-01-01. Global, Bayesian, minimax and correlated phase estimation title filter located [Ghosh et al., Optimal phase estimation in the presence of correlated dephasing](https://arxiv.org/abs/2511.07211) (2025 preprint, revision unknown, title only). [Prior screen](../../phase-2224-hidden-phase-information/bibliography/). No external theorem used. Priority open including burst channels, block pilots, adaptive optical phase estimation and change detection.

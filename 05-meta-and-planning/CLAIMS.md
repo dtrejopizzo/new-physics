@@ -10791,3 +10791,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | HP2224F | 1250 blocks price a shared slope under resets. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2224-hidden-phase-information/LAW.md) |
 | HP2224G | Independent uniform phases erase shift information. | NO-GO | DERIVED | [Proof](../03-research/phase-2224-hidden-phase-information/LAW.md) |
 | HP2224H | Budget adjusted local ratio exceeds 4.21 against iid. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2224-hidden-phase-information/LAW.md) |
+| GS2225A | Global risk uses a single stationary stream. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2225-global-phase-stream/LAW.md) |
+| GS2225B | Balanced cut minimizes the dark-event lower bound. | PROVED | DERIVED | [Proof](../03-research/phase-2225-global-phase-stream/LAW.md) |
+| GS2225C | Two directions within π/4 suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2225-global-phase-stream/LAW.md) |
+| GS2225D | Six tails per window plus exceptional paths suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2225-global-phase-stream/LAW.md) |
+| GS2225E | Five weights bound no acquisition without resets. | PROVED | DERIVED | [Proof](../03-research/phase-2225-global-phase-stream/LAW.md) |
+| GS2225F | Uniform bounds include unobserved failures. | PROVED | DERIVED | [Proof](../03-research/phase-2225-global-phase-stream/LAW.md) |
+| GS2225G | Ordering alone cannot beat arbitrary iid joint readout. | NO-GO | DERIVED | [Proof](../03-research/phase-2225-global-phase-stream/LAW.md) |
+| GS2225H | Failure bounds separate by a factor above 2.5. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2225-global-phase-stream/LAW.md) |

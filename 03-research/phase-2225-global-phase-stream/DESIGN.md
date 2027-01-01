@@ -1,0 +1,4 @@
+# Design
+Use one stationary 100000-cell path, unknown constant offset and unknown repeatable angle. Compare fixed two-segment schedules in either order with interleaved quadrature counts. Test a radius threshold for both roles in disjoint blocks. Bound false direction and no accepted block separately, including path fluctuations. Tune block length and threshold analytically and certify the selected design. Require uniform risk separation against the best fixed cut even with arbitrary joint readout. Exclude angle-dependent preparation schedules.
+## Record check
+Read route 2224-8 and searched context and research for reset-free phase, all-dark and dark-run phase and adjacent trace norms. [Harmonic benchmark](../phase-1282-harmonic-connectivity/FINAL-MEMO.md) treats a different score. This comparison prices both roles on the same correlated stream.

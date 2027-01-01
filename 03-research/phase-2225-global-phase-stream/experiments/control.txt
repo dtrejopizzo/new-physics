@@ -1,0 +1,6 @@
+bright reject upper in 1e-22 units 748694709180021394358
+no acceptance upper in 1e-22 units 24781387356488533875
+transition union upper in 1e-22 units 18486042934712538
+wrong directions upper in 1e-22 units 1032386632076113620
+stream risk upper in 1e-22 units 13441566353255093096
+single-cut risk lower in 1e-22 units 34719188619309819597

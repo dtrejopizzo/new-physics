@@ -4562,3 +4562,5 @@ d80b222e72d95ef8f5c0565a854b817b7abbae2fcbb7217e8800f1cdfc5a1e3f  03-research/ph
 ebff531dd0c6d985e3c1f17458f5fba26c0e55a40b25e259eab11df1f241f916  03-research/phase-2223-memory-phase-stream/experiments/control.txt
 7a161fee3d73593fb9bd2456de94f4293da5b0578a6e111208d687941386dcc1  03-research/phase-2224-hidden-phase-information/checks/control.py
 9acc341deeb6397da434f2f60487e9880668ccddf83a1d3de0b002aba954a7ae  03-research/phase-2224-hidden-phase-information/experiments/control.txt
+002fbcb9cb815465a6fd468d7f5279a1e9a23b6d3e72ce60109a7f7934565745  03-research/phase-2225-global-phase-stream/checks/control.py
+a032c5cadfc085ccb4a7564d2ea6e7d01b1348b68275c89b298888a6495a688f  03-research/phase-2225-global-phase-stream/experiments/control.txt

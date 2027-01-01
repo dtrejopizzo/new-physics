@@ -69626,3 +69626,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Ideal orbitals.
 - **Reopens if** Hardware costs.
 - **Where** [Proof](../03-research/phase-2224-hidden-phase-information/LAW.md)
+
+### 2225-1 — Stream
+- **Target** Which resource?
+- **Idea** Charge every cell. Hide the path.
+- **Outcome** CONDITIONAL. Global risk uses a single stationary stream.
+- **Why it stops** Ideal switching.
+- **Reopens if** Finite response.
+- **Where** [Proof](../03-research/phase-2225-global-phase-stream/LAW.md)
+
+### 2225-2 — Converse
+- **Target** What converse?
+- **Idea** Average the offset. Count dark segments.
+- **Outcome** PROVED. Balanced cut minimizes the dark-event lower bound.
+- **Why it stops** Predetermined cut.
+- **Reopens if** Adaptive timing.
+- **Where** [Proof](../03-research/phase-2225-global-phase-stream/LAW.md)
+
+### 2225-3 — Schedule
+- **Target** Which estimator?
+- **Idea** Interleave analyzers. Gate on radii.
+- **Outcome** PROVED. Two directions within π/4 suffice.
+- **Why it stops** Coarse risk.
+- **Reopens if** Finer loss.
+- **Where** [Proof](../03-research/phase-2225-global-phase-stream/LAW.md)
+
+### 2225-4 — Directions
+- **Target** Which false acceptance?
+- **Idea** Count transitions. Bound projections.
+- **Outcome** PROVED. Six tails per window plus exceptional paths suffice.
+- **Why it stops** Binary path.
+- **Reopens if** Continuous drift.
+- **Where** [Proof](../03-research/phase-2225-global-phase-stream/LAW.md)
+
+### 2225-5 — Outage
+- **Target** How to price outages?
+- **Idea** Select disjoint bright windows. Propagate weights.
+- **Outcome** PROVED. Five weights bound no acquisition without resets.
+- **Why it stops** Known transitions.
+- **Reopens if** Transition uncertainty.
+- **Where** [Proof](../03-research/phase-2225-global-phase-stream/LAW.md)
+
+### 2225-6 — Risk
+- **Target** Which risk?
+- **Idea** Charge fallback. Round outward.
+- **Outcome** PROVED. Uniform bounds include unobserved failures.
+- **Why it stops** Constant phases.
+- **Reopens if** Time variation.
+- **Where** [Proof](../03-research/phase-2225-global-phase-stream/LAW.md)
+
+### 2225-7 — Limits
+- **Target** Universal ordering gain?
+- **Idea** Permute iid cells. Compare readouts.
+- **Outcome** NO-GO. Ordering alone cannot beat arbitrary iid joint readout.
+- **Why it stops** Fixed role counts.
+- **Reopens if** Correlated paths.
+- **Where** [Proof](../03-research/phase-2225-global-phase-stream/LAW.md)
+
+### 2225-8 — Replay
+- **Target** What separation?
+- **Idea** Compare equal budgets. Certify strict inequalities.
+- **Outcome** NUMERICAL. Failure bounds separate by a factor above 2.5.
+- **Why it stops** Ideal switching.
+- **Reopens if** Hardware constraints.
+- **Where** [Proof](../03-research/phase-2225-global-phase-stream/LAW.md)
