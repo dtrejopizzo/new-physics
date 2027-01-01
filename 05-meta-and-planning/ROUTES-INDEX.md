@@ -71370,3 +71370,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Fixed overlap margin.
 - **Reopens if** Shrinking overlaps.
 - **Where** [Proof](../03-research/phase-2251-chiral-frame/LAW.md)
+
+### 2252-1 — Allocation
+- **Target** Which risk?
+- **Idea** Use the exact triples. Grant the rival full calibration.
+- **Outcome** CONDITIONAL. The comparison is minimax across the visibility box.
+- **Why it stops** Known handedness.
+- **Reopens if** Additional uncertainty.
+- **Where** [Proof](../03-research/phase-2252-finite-chiral-risk/LAW.md)
+
+### 2252-2 — Noise
+- **Target** How large is pilot noise?
+- **Idea** Stack the errors. Integrate a Gaussian tilt.
+- **Outcome** PROVED. A joint radius controls the pilot.
+- **Why it stops** Independent preparations.
+- **Reopens if** Memory.
+- **Where** [Proof](../03-research/phase-2252-finite-chiral-risk/LAW.md)
+
+### 2252-3 — Signs
+- **Target** Can signs be aligned?
+- **Idea** Fit proper rotations. Bound distinct orbit distances.
+- **Outcome** PROVED. The .32 event guarantees simultaneous alignment.
+- **Why it stops** Rigid frame.
+- **Reopens if** Shape perturbation.
+- **Where** [Proof](../03-research/phase-2252-finite-chiral-risk/LAW.md)
+
+### 2252-4 — Phase
+- **Target** How accurate are phases?
+- **Idea** Split off the true axis. Bound angular rotation.
+- **Outcome** PROVED. The absolute pilot angle is controlled by a projection plus quadratic remainder.
+- **Why it stops** Small pilot noise.
+- **Reopens if** Larger radius.
+- **Where** [Proof](../03-research/phase-2252-finite-chiral-risk/LAW.md)
+
+### 2252-5 — Gain
+- **Target** How accurate is the gain?
+- **Idea** Average measured pilot vectors. Normalize the sum.
+- **Outcome** PROVED. A transverse linear fluctuation controls the gain up to second order.
+- **Why it stops** Plus geometry.
+- **Reopens if** Other templates.
+- **Where** [Proof](../03-research/phase-2252-finite-chiral-risk/LAW.md)
+
+### 2252-6 — Moments
+- **Target** How correlated are errors?
+- **Idea** Expand index partitions. Bound mixed cumulants.
+- **Outcome** PROVED. Orthogonality controls mixed fourth moments.
+- **Why it stops** Balanced independent cells.
+- **Reopens if** Correlated counts.
+- **Where** [Proof](../03-research/phase-2252-finite-chiral-risk/LAW.md)
+
+### 2252-7 — Risk
+- **Target** What is the total cost?
+- **Idea** Combine signed leading errors. Price every failure.
+- **Outcome** PROVED. The risk bound includes joint phase and orientation learning.
+- **Why it stops** Split estimator.
+- **Reopens if** Reuse pilot scores.
+- **Where** [Proof](../03-research/phase-2252-finite-chiral-risk/LAW.md)
+
+### 2252-8 — Replay
+- **Target** Where do bounds separate?
+- **Idea** Enclose finite moments. Compare the two designs.
+- **Outcome** NUMERICAL. Source-only risk bounds separate at 200000 preparations. At 100000 the bias allowance leaves the comparison open.
+- **Why it stops** Above device budget.
+- **Reopens if** Better bias control.
+- **Where** [Proof](../03-research/phase-2252-finite-chiral-risk/LAW.md)

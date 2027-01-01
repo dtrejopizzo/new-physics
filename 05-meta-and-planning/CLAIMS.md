@@ -11009,3 +11009,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | CF2251G | Pointwise identifiability allows uniform risk two without a shape floor. | NO-GO | DERIVED | [Proof](../03-research/phase-2251-chiral-frame/LAW.md) |
 | CF2251H | Handedness and connected overlap signs permit source-only phase recovery. The exact rigid asymptotic risk ratio is 7/9 and near-coplanarity costs inverse squared singular scale. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2251-chiral-frame/LAW.md) |
 | CF2251I | Uniform consistency requires and suffices that N times squared minimum singular floor diverge in the positive-overlap class. | PROVED | DERIVED | [Proof](../03-research/phase-2251-chiral-frame/LAW.md) |
+| FC2252A | The comparison is minimax across the visibility box. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2252-finite-chiral-risk/LAW.md) |
+| FC2252B | A joint radius controls the pilot. | PROVED | DERIVED | [Proof](../03-research/phase-2252-finite-chiral-risk/LAW.md) |
+| FC2252C | The .32 event guarantees simultaneous alignment. | PROVED | DERIVED | [Proof](../03-research/phase-2252-finite-chiral-risk/LAW.md) |
+| FC2252D | The absolute pilot angle is controlled by a projection plus quadratic remainder. | PROVED | DERIVED | [Proof](../03-research/phase-2252-finite-chiral-risk/LAW.md) |
+| FC2252E | A transverse linear fluctuation controls the gain up to second order. | PROVED | DERIVED | [Proof](../03-research/phase-2252-finite-chiral-risk/LAW.md) |
+| FC2252F | Orthogonality controls mixed fourth moments. | PROVED | DERIVED | [Proof](../03-research/phase-2252-finite-chiral-risk/LAW.md) |
+| FC2252G | The risk bound includes joint phase and orientation learning. | PROVED | DERIVED | [Proof](../03-research/phase-2252-finite-chiral-risk/LAW.md) |
+| FC2252H | Source-only risk bounds separate at 200000 preparations. At 100000 the bias allowance leaves the comparison open. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2252-finite-chiral-risk/LAW.md) |

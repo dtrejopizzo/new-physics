@@ -4616,3 +4616,5 @@ a66f80ad4bcadf0810b88d218d17b192661a8c60f14ea847e5315d290c6b895f  03-research/ph
 57349ab2c0cd72594fa4139b06840cb95da7eec11cea754f23ad3fab693c26c7  03-research/phase-2250-blind-orientation/experiments/control.txt
 fa9fa082c187da3e6c393bb3b4c9467c841136cbbb1580154870b1cdb3b1be91  03-research/phase-2251-chiral-frame/checks/control.py
 c61355b9534e380de1f88fe2abe6ce599445ed99916632d51902a1ed73cd8317  03-research/phase-2251-chiral-frame/experiments/control.txt
+391091de5609ec5842f5de16da9d2a14ae099c6a413bfcca2fccd970298697d2  03-research/phase-2252-finite-chiral-risk/checks/control.py
+d7f495133e4ed446de46b21b171a0d4cb6a288a1f3197adf52a506e26f9d7523  03-research/phase-2252-finite-chiral-risk/experiments/control.txt
