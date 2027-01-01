@@ -4556,3 +4556,5 @@ bed05219076373477809e0656a19192aa92456e36ef17881e1f3e49d4c9b4196  03-research/ph
 226d77a8ab2c56f2a368bf9398e51afa127a6c28c0df5ef34fb119de22df65c1  03-research/phase-2220-charge-quota/experiments/control.txt
 dbe28164dc968c44595b64c4e544c54d794f3c8e160dd80c3f30d9ce569d2787  03-research/phase-2221-nonorthogonal-anchors/checks/control.py
 273a66b68b147ee18ade15f04eaa5009c05c3930bc0a917fbe5ac642eff1ace5  03-research/phase-2221-nonorthogonal-anchors/experiments/control.txt
+a0e346aa4b9e603193fe1cdfcdb5c0140f6510e92084b7768a0cfaeeae679315  03-research/phase-2222-threshold-exponent/checks/control.py
+2f0787895b88e032413df18233a347d3d71ef2b633b1805a5e745df15e98d83c  03-research/phase-2222-threshold-exponent/experiments/control.txt

@@ -1,0 +1,2 @@
+# Bibliography
+GS quant-ph 2025 title rescreen on 2026-12-31 for maximum confidence and inconclusive discrimination. Two hits including a coherence paper (title only). Rechecked Ha and Kim full-string theorem in cached GS TeX. See [source provenance and comparison](../../phase-2221-nonorthogonal-anchors/bibliography/). Fixed inconclusive rates, classical large deviations and quantum repetition literature still require independent priority review.

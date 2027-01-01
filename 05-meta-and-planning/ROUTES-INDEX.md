@@ -69434,3 +69434,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Model only.
 - **Reopens if** Physical audit.
 - **Where** [Proof](../03-research/phase-2221-nonorthogonal-anchors/LAW.md)
+
+### 2222-1 — Model
+- **Target** Which bank?
+- **Idea** Use hidden shifts. Reduce to guesses.
+- **Outcome** CONDITIONAL. Independent root records give a partial decoding game.
+- **Why it stops** Specified bank.
+- **Reopens if** Shared memory.
+- **Where** [Proof](../03-research/phase-2222-threshold-exponent/LAW.md)
+
+### 2222-2 — Dual
+- **Target** What upper bound?
+- **Idea** Tilt two counts. Tensor positive duals.
+- **Outcome** PROVED. The single-letter exponential bound holds collectively.
+- **Why it stops** Product signals.
+- **Reopens if** Correlated labels.
+- **Where** [Proof](../03-research/phase-2222-threshold-exponent/LAW.md)
+
+### 2222-3 — Gradients
+- **Target** Which POVM?
+- **Idea** Separate active gradients. Mix optimizers.
+- **Outcome** PROVED. A tilted optimizer matches both quotas or exceeds the hit constraint.
+- **Why it stops** Interior quotas.
+- **Reopens if** Boundary quotas.
+- **Where** [Proof](../03-research/phase-2222-threshold-exponent/LAW.md)
+
+### 2222-4 — Lower
+- **Target** Matching rate?
+- **Idea** Count two binomial modes. Undo tilt.
+- **Outcome** PROVED. Independent readout matches within a polynomial factor.
+- **Why it stops** Exponent only.
+- **Reopens if** Exact prefactor.
+- **Where** [Proof](../03-research/phase-2222-threshold-exponent/LAW.md)
+
+### 2222-5 — Transition
+- **Target** Where is the transition?
+- **Idea** Separate the ray. Fill blanks.
+- **Outcome** PROVED. Fixed-answer success separates strict asymptotic regimes.
+- **Why it stops** Equality unresolved.
+- **Reopens if** Boundary scaling.
+- **Where** [Proof](../03-research/phase-2222-threshold-exponent/LAW.md)
+
+### 2222-6 — Cyclic
+- **Target** What cyclic frontier?
+- **Idea** Average the seed. Equalize capped weights.
+- **Outcome** PROVED. Four cyclic signals give a two-branch frontier.
+- **Why it stops** Pure states.
+- **Reopens if** Mixed inputs.
+- **Where** [Proof](../03-research/phase-2222-threshold-exponent/LAW.md)
+
+### 2222-7 — Linear
+- **Target** Are linear rules exact?
+- **Idea** Compare endpoints. Test two thresholds.
+- **Outcome** NO-GO. Both linear extrapolations fail.
+- **Why it stops** Cyclic example.
+- **Reopens if** Restricted ensembles.
+- **Where** [Proof](../03-research/phase-2222-threshold-exponent/LAW.md)
+
+### 2222-8 — Replay
+- **Target** Finite check?
+- **Idea** Tilt rationally. Count exact events.
+- **Outcome** NUMERICAL. At 844 rows the single-bank upper bound is below 4e-46.
+- **Why it stops** Illustrative parameters.
+- **Reopens if** Measured calibration.
+- **Where** [Proof](../03-research/phase-2222-threshold-exponent/LAW.md)

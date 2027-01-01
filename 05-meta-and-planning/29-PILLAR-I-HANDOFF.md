@@ -428,3 +428,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2220](../03-research/phase-2220-charge-quota/LAW.md) Global fixed charge attains the full channel comparison. Local charge pinching reduces it and a classical three-control anchor has an exact selective bank law. Priority open.
 
 [2221](../03-research/phase-2221-nonorthogonal-anchors/LAW.md) Noncommuting fixed-charge anchors admit exact selective tails. Equal one-label success can coexist with opposite large-quota limits. Priority open.
+
+[2222](../03-research/phase-2222-threshold-exponent/LAW.md) Two prices determine the collective partial decoding exponent for iid finite records, including selective abstention. Priority open.

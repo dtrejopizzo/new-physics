@@ -10767,3 +10767,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | NA2221F | Average success fails as a posterior bound. | NO-GO | DERIVED | [Proof](../03-research/phase-2221-nonorthogonal-anchors/LAW.md) |
 | NA2221G | Scaled guard 3.254 suffices at one percent collection. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2221-nonorthogonal-anchors/LAW.md) |
 | NA2221H | Tetrahedral threshold exceeds .048264517. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2221-nonorthogonal-anchors/LAW.md) |
+| TE2222A | Independent root records give a partial decoding game. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2222-threshold-exponent/LAW.md) |
+| TE2222B | The single-letter exponential bound holds collectively. | PROVED | DERIVED | [Proof](../03-research/phase-2222-threshold-exponent/LAW.md) |
+| TE2222C | A tilted optimizer matches both quotas or exceeds the hit constraint. | PROVED | DERIVED | [Proof](../03-research/phase-2222-threshold-exponent/LAW.md) |
+| TE2222D | Independent readout matches within a polynomial factor. | PROVED | DERIVED | [Proof](../03-research/phase-2222-threshold-exponent/LAW.md) |
+| TE2222E | Fixed-answer success separates strict asymptotic regimes. | PROVED | DERIVED | [Proof](../03-research/phase-2222-threshold-exponent/LAW.md) |
+| TE2222F | Four cyclic signals give a two-branch frontier. | PROVED | DERIVED | [Proof](../03-research/phase-2222-threshold-exponent/LAW.md) |
+| TE2222G | Both linear extrapolations fail. | NO-GO | DERIVED | [Proof](../03-research/phase-2222-threshold-exponent/LAW.md) |
+| TE2222H | At 844 rows the single-bank upper bound is below 4e-46. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2222-threshold-exponent/LAW.md) |
