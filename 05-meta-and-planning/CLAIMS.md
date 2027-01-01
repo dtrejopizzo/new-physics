@@ -11105,3 +11105,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | JC2263F | Jitter up to inverse grid size preserves the two-cut power. | PROVED | DERIVED | [Proof](../03-research/phase-2263-jitter-calibration/LAW.md) |
 | JC2263G | An order epsilon squared floor persists. | NO-GO | DERIVED | [Proof](../03-research/phase-2263-jitter-calibration/LAW.md) |
 | JC2263H | Rational controls hold through order eight. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2263-jitter-calibration/LAW.md) |
+| SC2264A | Each input uses only comparator labels and settings. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2264-stampless-calibration/LAW.md) |
+| SC2264B | Fixed harmonics suffice inside the aperture. | PROVED | DERIVED | [Proof](../03-research/phase-2264-stampless-calibration/LAW.md) |
+| SC2264C | Row risk obeys C. | PROVED | DERIVED | [Proof](../03-research/phase-2264-stampless-calibration/LAW.md) |
+| SC2264D | Function error obeys D without global inverse stability. | PROVED | DERIVED | [Proof](../03-research/phase-2264-stampless-calibration/LAW.md) |
+| SC2264E | Fixed reference profiles without per-event auxiliary timestamps retain the sharp jitter rate under bounded global fitting. | PROVED | DERIVED | [Proof](../03-research/phase-2264-stampless-calibration/LAW.md) |
+| SC2264F | Stage errors contribute at most linearly. | PROVED | DERIVED | [Proof](../03-research/phase-2264-stampless-calibration/LAW.md) |
+| SC2264G | Universal reference-only row recovery requires m+1 profiles. | NO-GO | DERIVED | [Proof](../03-research/phase-2264-stampless-calibration/LAW.md) |
+| SC2264H | Affine examples pass through degree eight. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2264-stampless-calibration/LAW.md) |

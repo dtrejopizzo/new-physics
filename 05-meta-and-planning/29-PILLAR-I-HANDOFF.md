@@ -512,3 +512,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2262](../03-research/phase-2262-gate-spacing/LAW.md) Two scanned thresholds retain the narrow-gate exponent at sharp fixed travel four, given sufficient settings, precision and spacing control. Priority open.
 
 [2263](../03-research/phase-2263-jitter-calibration/LAW.md) Paid interleaved reference pulses preserve the movable gate power up to a sharp squared placement floor under predictable jitter. Priority open.
+
+[2264](../03-research/phase-2264-stampless-calibration/LAW.md) Fixed reference profiles without per-event auxiliary timestamps retain the sharp jitter rate under bounded global fitting. Priority open.

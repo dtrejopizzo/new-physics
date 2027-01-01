@@ -1,0 +1,8 @@
+order 1 first unmatched mass 1/3200 sufficient profile exponent 1/3
+order 2 first unmatched mass 1/1185408 sufficient profile exponent 3/8
+order 3 first unmatched mass 1/573308928 sufficient profile exponent 2/5
+order 4 first unmatched mass 3/1030726400000 sufficient profile exponent 5/12
+order 5 first unmatched mass 5/1229890085978112 sufficient profile exponent 3/7
+order 6 first unmatched mass 1/204923851776000000 sufficient profile exponent 7/16
+order 7 first unmatched mass 315/61359411351395634249728 sufficient profile exponent 4/9
+order 8 first unmatched mass 35/7282699689748035093921792 sufficient profile exponent 9/20

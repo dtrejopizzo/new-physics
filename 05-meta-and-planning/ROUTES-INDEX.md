@@ -72138,3 +72138,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Algebra only.
 - **Reopens if** Finite sample risk.
 - **Where** [Proof](../03-research/phase-2263-jitter-calibration/LAW.md)
+
+### 2264-1 — Interface
+- **Target** What replaces a stamp?
+- **Idea** Hide profile choices. Count null transactions.
+- **Outcome** CONDITIONAL. Each input uses only comparator labels and settings.
+- **Why it stops** Common response.
+- **Reopens if** Class dependence.
+- **Where** [Proof](../03-research/phase-2264-stampless-calibration/LAW.md)
+
+### 2264-2 — Library
+- **Target** Which profiles?
+- **Idea** Use a monotone sinusoidal coordinate. Cascade rotations.
+- **Outcome** PROVED. Fixed harmonics suffice inside the aperture.
+- **Why it stops** Ramp synchronization.
+- **Reopens if** Finite rise.
+- **Where** [Proof](../03-research/phase-2264-stampless-calibration/LAW.md)
+
+### 2264-3 — Rows
+- **Target** How are rows estimated?
+- **Idea** Interleave references. Bound predictable errors.
+- **Outcome** PROVED. Row risk obeys C.
+- **Why it stops** Uniform profile tolerance.
+- **Reopens if** Unknown shape.
+- **Where** [Proof](../03-research/phase-2264-stampless-calibration/LAW.md)
+
+### 2264-4 — Fit
+- **Target** Is fitting stable?
+- **Idea** Restrict global coefficients. Control local polynomial values.
+- **Outcome** PROVED. Function error obeys D without global inverse stability.
+- **Why it stops** Fixed degree.
+- **Reopens if** Finite conditioning.
+- **Where** [Proof](../03-research/phase-2264-stampless-calibration/LAW.md)
+
+### 2264-5 — Rate
+- **Target** Which risk?
+- **Idea** Transfer density errors. Optimize block count.
+- **Outcome** PROVED. Fixed reference profiles without per-event auxiliary timestamps retain the sharp jitter rate under bounded global fitting.
+- **Why it stops** Exact profiles for sharpness.
+- **Reopens if** Profile lower bound.
+- **Where** [Proof](../03-research/phase-2264-stampless-calibration/LAW.md)
+
+### 2264-6 — Tolerance
+- **Target** Which tolerance?
+- **Idea** Telescope transmission errors. Bound ramp offsets.
+- **Outcome** PROVED. Stage errors contribute at most linearly.
+- **Why it stops** Matched routes.
+- **Reopens if** Differential drift.
+- **Where** [Proof](../03-research/phase-2264-stampless-calibration/LAW.md)
+
+### 2264-7 — Rank
+- **Target** Can fewer profiles calibrate all moments?
+- **Idea** Separate endpoint laws. Count primitive dimensions.
+- **Outcome** NO-GO. Universal reference-only row recovery requires m+1 profiles.
+- **Why it stops** Local calibration.
+- **Reopens if** Joint estimators.
+- **Where** [Proof](../03-research/phase-2264-stampless-calibration/LAW.md)
+
+### 2264-8 — Gaps
+- **Target** What replay?
+- **Idea** Pair binomial mixtures. Check exact gaps.
+- **Outcome** NUMERICAL. Affine examples pass through degree eight.
+- **Why it stops** Special coordinate.
+- **Reopens if** Physical profiles.
+- **Where** [Proof](../03-research/phase-2264-stampless-calibration/LAW.md)
