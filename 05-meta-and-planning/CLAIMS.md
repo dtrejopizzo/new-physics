@@ -11041,3 +11041,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | CT2255F | Randomized timing equalizes all three sectors. | PROVED | DERIVED | [Proof](../03-research/phase-2255-causal-tag-tree/LAW.md) |
 | CT2255G | Fixed final timing caps retention at 7/15. | NO-GO | DERIVED | [Proof](../03-research/phase-2255-causal-tag-tree/LAW.md) |
 | CT2255H | Causal stopping raises worst local Fisher retention from 7/15 to 567/943 on the delayed minus triple with exact tree converse. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2255-causal-tag-tree/LAW.md) |
+| DF2256A | Static nuisance ranges include signal attenuation. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2256-decaying-phase-field/LAW.md) |
+| DF2256B | Only bin means enter the experiment. | PROVED | DERIVED | [Proof](../03-research/phase-2256-decaying-phase-field/LAW.md) |
+| DF2256C | Fixed minimax risk exceeds .000099007. | PROVED | DERIVED | [Proof](../03-research/phase-2256-decaying-phase-field/LAW.md) |
+| DF2256D | One tick suffices for positive signed projections. | PROVED | DERIVED | [Proof](../03-research/phase-2256-decaying-phase-field/LAW.md) |
+| DF2256E | Pilot and decay are charged in E. | PROVED | DERIVED | [Proof](../03-research/phase-2256-decaying-phase-field/LAW.md) |
+| DF2256F | Causal upper is below fixed lower. | PROVED | DERIVED | [Proof](../03-research/phase-2256-decaying-phase-field/LAW.md) |
+| DF2256G | A positive aliasing floor persists. | NO-GO | DERIVED | [Proof](../03-research/phase-2256-decaying-phase-field/LAW.md) |
+| DF2256H | At 100000 attempts causal readout saves over 8.37 percent in integrated minimax risk under bounded phase variation and signal decay. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2256-decaying-phase-field/LAW.md) |

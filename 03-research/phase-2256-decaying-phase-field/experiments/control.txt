@@ -1,0 +1,2 @@
+fast slow mean upper and fixed lower in billionths 63471 98338 90715 99007
+savings floor ppm 83754

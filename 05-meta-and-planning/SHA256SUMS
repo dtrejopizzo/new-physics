@@ -4624,3 +4624,5 @@ ab16fb39aafcb0b4e58d1bbccb1b763a229a2b69eac662accde85bfc6f993c98  03-research/ph
 f1937dd064d8e614989b8d70bbadf98524bd8a3c855816591076b27492682609  03-research/phase-2254-noisy-tag-memory/experiments/control.txt
 86518c0e3dd6acafc8641ef1b91b59ed303fa21803c088250f1432da9f590b38  03-research/phase-2255-causal-tag-tree/checks/control.py
 d864df984a4ea50a49b1db6507594c178493f32bce90b9613d16e9262d8e3d8b  03-research/phase-2255-causal-tag-tree/experiments/control.txt
+4b775d539cca22f76482278f49c6d54ce522be23374b2bc3bed572a45e7852ee  03-research/phase-2256-decaying-phase-field/checks/control.py
+156cad5120387cdcce5457f23b423038ce9bc3c31a1040b11290134e0e4bc053  03-research/phase-2256-decaying-phase-field/experiments/control.txt

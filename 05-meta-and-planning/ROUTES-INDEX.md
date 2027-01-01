@@ -71626,3 +71626,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Local model.
 - **Reopens if** Finite risk.
 - **Where** [Proof](../03-research/phase-2255-causal-tag-tree/LAW.md)
+
+### 2256-1 — Clock
+- **Target** Which timing?
+- **Idea** Hold signal until disclosure. Decay both paths.
+- **Outcome** CONDITIONAL. Static nuisance ranges include signal attenuation.
+- **Why it stops** Specified clock.
+- **Reopens if** Jitter.
+- **Where** [Proof](../03-research/phase-2256-decaying-phase-field/LAW.md)
+
+### 2256-2 — Reduction
+- **Target** What is observed?
+- **Idea** Trace out time. Resolve chord loss.
+- **Outcome** PROVED. Only bin means enter the experiment.
+- **Why it stops** Fixed binning.
+- **Reopens if** Temporal access.
+- **Where** [Proof](../03-research/phase-2256-decaying-phase-field/LAW.md)
+
+### 2256-3 — Converse
+- **Target** What fixed converse?
+- **Idea** Weight the tree. Integrate scores.
+- **Outcome** PROVED. Fixed minimax risk exceeds .000099007.
+- **Why it stops** Individual access.
+- **Reopens if** Collective readout.
+- **Where** [Proof](../03-research/phase-2256-decaying-phase-field/LAW.md)
+
+### 2256-4 — Axis
+- **Target** Which measurement?
+- **Idea** Use silence. Bound all gains.
+- **Outcome** PROVED. One tick suffices for positive signed projections.
+- **Why it stops** Orientation tolerance.
+- **Reopens if** Unknown frame.
+- **Where** [Proof](../03-research/phase-2256-decaying-phase-field/LAW.md)
+
+### 2256-5 — Pilot
+- **Target** How to calibrate?
+- **Idea** Alternate quadratures. Correct the angle.
+- **Outcome** PROVED. Pilot and decay are charged in E.
+- **Why it stops** Static gains.
+- **Reopens if** Drift.
+- **Where** [Proof](../03-research/phase-2256-decaying-phase-field/LAW.md)
+
+### 2256-6 — Comparison
+- **Target** Do bounds separate?
+- **Idea** Average risks. Charge unresolved variation.
+- **Outcome** PROVED. Causal upper is below fixed lower.
+- **Why it stops** Mean loss.
+- **Reopens if** Worst bin.
+- **Where** [Proof](../03-research/phase-2256-decaying-phase-field/LAW.md)
+
+### 2256-7 — Aliasing
+- **Target** Can more data suffice?
+- **Idea** Reverse half bins. Compare histories.
+- **Outcome** NO-GO. A positive aliasing floor persists.
+- **Why it stops** Coarse time.
+- **Reopens if** Refined clock.
+- **Where** [Proof](../03-research/phase-2256-decaying-phase-field/LAW.md)
+
+### 2256-8 — Risk
+- **Target** How large?
+- **Idea** Enclose moments. Check spectral minors.
+- **Outcome** NUMERICAL. At 100000 attempts causal readout saves over 8.37 percent in integrated minimax risk under bounded phase variation and signal decay.
+- **Why it stops** Specified box.
+- **Reopens if** Physical calibration.
+- **Where** [Proof](../03-research/phase-2256-decaying-phase-field/LAW.md)
