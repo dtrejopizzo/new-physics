@@ -422,3 +422,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2217](../03-research/phase-2217-boundary-tags/LAW.md) Finite block and gap bounds cover exterior quantum information. An entangled noncommuting link model admits a finite quota certificate. Priority open.
 
 [2218](../03-research/phase-2218-segmented-memory/LAW.md) Independent memory components retain one uniform root each. Row quotas restore size under complete difference access with priced reset failures. Priority open.
+
+[2219](../03-research/phase-2219-coherent-reset/LAW.md) The complete reset comparison costs the square of one plus the sum of accessible singular amplitudes. Bath access sets a guard-independent floor. Priority open.

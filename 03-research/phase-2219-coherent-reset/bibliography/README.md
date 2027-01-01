@@ -1,0 +1,2 @@
+# Bibliography
+GS quant-ph 2025 title search 2026-12-31 for channel max-relative, qubit reset, quantum erasure channel, quantum maximal leakage and amplitude damping capacity. Nearby titles include Flexible Readout and Unconditional Reset for Superconducting Multi-Qubit Processors with Tunable Purcell Filters. Titles only. Channel information measures, dense coding and physical literature require priority review.

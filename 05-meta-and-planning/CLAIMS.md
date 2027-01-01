@@ -10743,3 +10743,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | SM2218F | The test survives full internal difference access. | PROVED | DERIVED | [Proof](../03-research/phase-2218-segmented-memory/LAW.md) |
 | SM2218G | Common failures break size in 22 pairs. | NO-GO | DERIVED | [Proof](../03-research/phase-2218-segmented-memory/LAW.md) |
 | SM2218H | Power at least .992174 with 76.8 million attempts. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2218-segmented-memory/LAW.md) |
+| CR2219A | The writer must remain independent under replacement. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2219-coherent-reset/LAW.md) |
+| CR2219B | The complete comparison has an exact trace-norm formula. | PROVED | DERIVED | [Proof](../03-research/phase-2219-coherent-reset/LAW.md) |
+| CR2219C | The full decision ratio is attainable. | PROVED | DERIVED | [Proof](../03-research/phase-2219-coherent-reset/LAW.md) |
+| CR2219D | Finite guards require collection below the target. | PROVED | DERIVED | [Proof](../03-research/phase-2219-coherent-reset/LAW.md) |
+| CR2219E | The product of complete costs bounds the quota risk multiplier. | PROVED | DERIVED | [Proof](../03-research/phase-2219-coherent-reset/LAW.md) |
+| CR2219F | A dimensionless guard of 11.294 suffices at ten ppm collection. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2219-coherent-reset/LAW.md) |
+| CR2219G | Perfect collection reveals every stored anchor. | NO-GO | DERIVED | [Proof](../03-research/phase-2219-coherent-reset/LAW.md) |
+| CR2219H | The 64-row sufficient intensity threshold lies between 22.45 and 22.46 ppm. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2219-coherent-reset/LAW.md) |

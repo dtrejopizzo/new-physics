@@ -69242,3 +69242,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Conditional design.
 - **Reopens if** Clock feasibility.
 - **Where** [Proof](../03-research/phase-2218-segmented-memory/LAW.md)
+
+### 2219-1 — Model
+- **Target** What crosses a cut?
+- **Idea** Expose residual and bath jointly. Specify the replacement benchmark.
+- **Outcome** CONDITIONAL. The writer must remain independent under replacement.
+- **Why it stops** No bypass.
+- **Reopens if** Writer feedback.
+- **Where** [Proof](../03-research/phase-2219-coherent-reset/LAW.md)
+
+### 2219-2 — Comparison
+- **Target** Which channel cost?
+- **Idea** Diagonalize transmission. Optimize a positive majorant.
+- **Outcome** PROVED. The complete comparison has an exact trace-norm formula.
+- **Why it stops** One excitation.
+- **Reopens if** Multiple excitations.
+- **Where** [Proof](../03-research/phase-2219-coherent-reset/LAW.md)
+
+### 2219-3 — Attainment
+- **Target** Can the factor be attained?
+- **Idea** Encode on a reference. Measure the entangled basis.
+- **Outcome** PROVED. The full decision ratio is attainable.
+- **Why it stops** Reference access.
+- **Reopens if** Charge restrictions.
+- **Where** [Proof](../03-research/phase-2219-coherent-reset/LAW.md)
+
+### 2219-4 — Emission
+- **Target** How long to wait?
+- **Idea** Integrate emitted modes. Include collection.
+- **Outcome** PROVED. Finite guards require collection below the target.
+- **Why it stops** Exponential decay.
+- **Reopens if** Colored reservoirs.
+- **Where** [Proof](../03-research/phase-2219-coherent-reset/LAW.md)
+
+### 2219-5 — Transport
+- **Target** How to price a sequence?
+- **Idea** Replace one cut at a time. Bound the visible event.
+- **Outcome** PROVED. The product of complete costs bounds the quota risk multiplier.
+- **Why it stops** Benchmark assumption.
+- **Reopens if** Interactive controller.
+- **Where** [Proof](../03-research/phase-2219-coherent-reset/LAW.md)
+
+### 2219-6 — Clock
+- **Target** What clock?
+- **Idea** Price guards. Include exterior cuts.
+- **Outcome** CONDITIONAL. A dimensionless guard of 11.294 suffices at ten ppm collection.
+- **Why it stops** Specified quota.
+- **Reopens if** Changed caps.
+- **Where** [Proof](../03-research/phase-2219-coherent-reset/LAW.md)
+
+### 2219-7 — Failure
+- **Target** Is local reset enough?
+- **Idea** Compare identical residual channels. Collect all emission.
+- **Outcome** NO-GO. Perfect collection reveals every stored anchor.
+- **Why it stops** Private bath absent.
+- **Reopens if** Restricted collection.
+- **Where** [Proof](../03-research/phase-2219-coherent-reset/LAW.md)
+
+### 2219-8 — Replay
+- **Target** Which thresholds?
+- **Idea** Bisect amplitudes. Enclose exponentials.
+- **Outcome** NUMERICAL. The 64-row sufficient intensity threshold lies between 22.45 and 22.46 ppm.
+- **Why it stops** Conditional model.
+- **Reopens if** Measured device.
+- **Where** [Proof](../03-research/phase-2219-coherent-reset/LAW.md)

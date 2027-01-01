@@ -1,0 +1,21 @@
+signal pairs 100000
+accessible probability,factor,rows,quota,agreement 1/62500 16129/15625 64 36 31
+risk per trillion upper 686 failure upper ppm 1965
+power lower and visible upper ppm 992174 991808
+pointer attempts, simultaneous rails 76800000 1536
+accessible probability,factor,rows,quota,agreement 1/10000 676/625 71 40 35
+risk per trillion upper 528 failure upper ppm 1977
+power lower and visible upper ppm 992173 991808
+pointer attempts, simultaneous rails 85200000 1704
+accessible probability,factor,rows,quota,agreement 1/1600 121/100 97 56 50
+risk per trillion upper 547 failure upper ppm 1751
+power lower and visible upper ppm 992198 991808
+pointer attempts, simultaneous rails 116400000 2328
+accessible probability,factor,rows,quota,agreement 1/400 36/25 186 117 107
+risk per trillion upper 592 failure upper ppm 1877
+power lower and visible upper ppm 992184 991808
+pointer attempts, simultaneous rails 223200000 4464
+no design through 300 rows at 1/100
+64-row amplitude boundary in 1e-7 47390 47391
+guard bracket in thousandths 11293 11294
+isolation floor bracket 22.45 to 22.46 ppm
