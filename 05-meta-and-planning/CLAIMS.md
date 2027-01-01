@@ -10543,3 +10543,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | DW2193F | A loss budget of one in 20000 preserves both tests. | PROVED | DERIVED | [Proof](../03-research/phase-2193-decaying-write/LAW.md) |
 | DW2193G | Independent trial thinning errors admit finite unconditional risk control. | PROVED | DERIVED | [Proof](../03-research/phase-2193-decaying-write/LAW.md) |
 | DW2193H | Joint power at least .957849 and scaled unconditional risk at most 3.312161. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2193-decaying-write/LAW.md) |
+| TW2194A | A two-rate model allows occupation return. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2194-thermal-write/LAW.md) |
+| TW2194B | Exact block dynamics include all jumps. | PROVED | DERIVED | [Proof](../03-research/phase-2194-thermal-write/LAW.md) |
+| TW2194C | The directional coefficient is bounded below by 3/256. | PROVED | DERIVED | [Proof](../03-research/phase-2194-thermal-write/LAW.md) |
+| TW2194D | Four moments have a uniform inverse through normalized rate .0015. | PROVED | DERIVED | [Proof](../03-research/phase-2194-thermal-write/LAW.md) |
+| TW2194E | Calibrated marginal squared risk has inverse-count order. | PROVED | DERIVED | [Proof](../03-research/phase-2194-thermal-write/LAW.md) |
+| TW2194F | At 100000 pairs the specified entry alternative fails the .05 and .95 test. | NO-GO | DERIVED | [Proof](../03-research/phase-2194-thermal-write/LAW.md) |
+| TW2194G | Total rate budget preserves the source and skip tests. | PROVED | DERIVED | [Proof](../03-research/phase-2194-thermal-write/LAW.md) |
+| TW2194H | Joint source and skip power at least .957849 with thermal return. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2194-thermal-write/LAW.md) |

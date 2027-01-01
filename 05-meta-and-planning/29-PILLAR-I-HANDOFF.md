@@ -372,3 +372,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2192](../03-research/phase-2192-local-number/LAW.md) Local number error is sharp for coherent and diagonal inputs. A finite chiral capture transfers the writer guarantees under lossless storage. Priority open.
 
 [2193](../03-research/phase-2193-decaying-write/LAW.md) Pointer coincidences identify a calibrated active decay rate. Separate waiting loss can hide source quality. A finite unconditional comparison survives. Priority open.
+
+[2194](../03-research/phase-2194-thermal-write/LAW.md) Four pointer moments separate thermal entry and escape with a known pulse. Weak entry remains undetectable at a finite source budget. Priority open.

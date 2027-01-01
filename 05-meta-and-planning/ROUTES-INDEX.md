@@ -67642,3 +67642,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Conditional comparison unresolved.
 - **Reopens if** Tighter event-weighted risk.
 - **Where** [Proof](../03-research/phase-2193-decaying-write/LAW.md)
+
+### 2194-1 — Model
+- **Target** Which reservoir?
+- **Idea** Introduce two rates. Separate thermal parametrization.
+- **Outcome** CONDITIONAL. A two-rate model allows occupation return.
+- **Why it stops** Fresh Markov bath.
+- **Reopens if** Memory.
+- **Where** [Proof](../03-research/phase-2194-thermal-write/LAW.md)
+
+### 2194-2 — Dynamics
+- **Target** How are repeated jumps included?
+- **Idea** Condition on Poisson event times. Rotate between marks.
+- **Outcome** PROVED. Exact block dynamics include all jumps.
+- **Why it stops** Fixed generator.
+- **Reopens if** Back-action.
+- **Where** [Proof](../03-research/phase-2194-thermal-write/LAW.md)
+
+### 2194-3 — Direction
+- **Target** Can direction survive averaging?
+- **Idea** Reflect the pulse. Antisymmetrize mixed blank reports.
+- **Outcome** PROVED. The directional coefficient is bounded below by 3/256.
+- **Why it stops** Symmetric drive.
+- **Reopens if** Asymmetric pulse.
+- **Where** [Proof](../03-research/phase-2194-thermal-write/LAW.md)
+
+### 2194-4 — Inverse
+- **Target** Does the exact law invert?
+- **Idea** Couple chains. Bound the higher-event Lipschitz remainder.
+- **Outcome** PROVED. Four moments have a uniform inverse through normalized rate .0015.
+- **Why it stops** Sufficient range.
+- **Reopens if** Larger rates.
+- **Where** [Proof](../03-research/phase-2194-thermal-write/LAW.md)
+
+### 2194-5 — Recovery
+- **Target** Can the continuous source be recovered?
+- **Idea** Fit rates and skips. Invert two binary channels.
+- **Outcome** PROVED. Calibrated marginal squared risk has inverse-count order.
+- **Why it stops** Known drive.
+- **Reopens if** Unknown gain.
+- **Where** [Proof](../03-research/phase-2194-thermal-write/LAW.md)
+
+### 2194-6 — Testing
+- **Target** Can weak refill be detected?
+- **Idea** Couple the paths. Bound the common record mass.
+- **Outcome** NO-GO. At 100000 pairs the specified entry alternative fails the .05 and .95 test.
+- **Why it stops** Two specified models.
+- **Reopens if** Larger exposure.
+- **Where** [Proof](../03-research/phase-2194-thermal-write/LAW.md)
+
+### 2194-7 — Protection
+- **Target** Do finite decisions survive?
+- **Idea** Bound the first change. Correct the vacancy denominator.
+- **Outcome** PROVED. Total rate budget preserves the source and skip tests.
+- **Why it stops** Stationary.
+- **Reopens if** Drift.
+- **Where** [Proof](../03-research/phase-2194-thermal-write/LAW.md)
+
+### 2194-8 — Finite
+- **Target** Joint replay?
+- **Idea** Check inverse constants. Recompute tails and conditional denominators.
+- **Outcome** NUMERICAL. Joint source and skip power at least .957849 with thermal return.
+- **Why it stops** No thermal precision claim.
+- **Reopens if** Rate budget change.
+- **Where** [Proof](../03-research/phase-2194-thermal-write/LAW.md)

@@ -1,0 +1,2 @@
+# Literature screen
+2026-12-31. GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md. Titles for telegraph, quantum jumps and charge sensing included Imperfection analyses for random-telegraph-noise mitigation using spectator qubits and Hidden correlations in quantum jumps: A theory of individual trials. Index only. No theorem imported. Full text, hidden Markov identification and independent priority pending. Read after design.
