@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2205-differential-votes/checks/control.py": ("238d0261630e029dc28d7d09f61ae4c7c5769c1806805e6563a12ca910721284", "03-research/phase-2205-differential-votes/experiments/control.txt"),
     "03-research/phase-2204-shared-polarity/checks/control.py": ("c64df35d841d3d603a3aa56e1d1575fd7938bb5fb6f326e644a9fb7e4da98633", "03-research/phase-2204-shared-polarity/experiments/control.txt"),
     "03-research/phase-2203-batched-readout/checks/control.py": ("c1dd795abc267e92fb6513d5f98c3d759f383510057518f9d6a22d2149497470", "03-research/phase-2203-batched-readout/experiments/control.txt"),
     "03-research/phase-2202-sequential-budget/checks/control.py": ("dd68afcda02b31736f93c958dc49d2e6badbb7423a99c946a3016a660e451b0d", "03-research/phase-2202-sequential-budget/experiments/control.txt"),

@@ -68346,3 +68346,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Sufficient point only.
 - **Reopens if** Physical suppression.
 - **Where** [Proof](../03-research/phase-2204-shared-polarity/LAW.md)
+
+### 2205-1 — Model
+- **Target** Which reference?
+- **Idea** Drive a fixed positive control. Share sign convention.
+- **Outcome** CONDITIONAL. A reference requires a separate simultaneous write.
+- **Why it stops** Matched outputs.
+- **Reopens if** Physical mismatch.
+- **Where** [Proof](../03-research/phase-2205-differential-votes/LAW.md)
+
+### 2205-2 — Symmetry
+- **Target** Which symmetry?
+- **Idea** Multiply signed outputs. Classify orbits.
+- **Outcome** PROVED. Common polarity cancels pathwise.
+- **Why it stops** Pairwise sharing.
+- **Reopens if** Differential reversal.
+- **Where** [Proof](../03-research/phase-2205-differential-votes/LAW.md)
+
+### 2205-3 — Rates
+- **Target** What rates?
+- **Idea** Multiply success bounds. Charge wrong signs.
+- **Outcome** PROVED. Independent pointer responses yield explicit product rates.
+- **Why it stops** Independent rails.
+- **Reopens if** Cross-talk.
+- **Where** [Proof](../03-research/phase-2205-differential-votes/LAW.md)
+
+### 2205-4 — Qualification
+- **Target** Can controls qualify?
+- **Idea** Invert count tails. Gate the verdict.
+- **Outcome** PROVED. 5000 iid controls suffice under the specified model.
+- **Why it stops** Transferability.
+- **Reopens if** Control drift.
+- **Where** [Proof](../03-research/phase-2205-differential-votes/LAW.md)
+
+### 2205-5 — Decoder
+- **Target** How to decode?
+- **Idea** Batch products. Price overflow.
+- **Outcome** PROVED. 115 products per pair on average as a hard total allowance suffice.
+- **Why it stops** Independent responses.
+- **Reopens if** Persistent errors.
+- **Where** [Proof](../03-research/phase-2205-differential-votes/LAW.md)
+
+### 2205-6 — Hardware
+- **Target** How many lanes?
+- **Idea** Schedule concurrent controls. Count both writes.
+- **Outcome** CONDITIONAL. Up to 96 simultaneous early pointers are budgeted.
+- **Why it stops** Aggregate power open.
+- **Reopens if** Power constraints.
+- **Where** [Proof](../03-research/phase-2205-differential-votes/LAW.md)
+
+### 2205-7 — Persistence
+- **Target** Can marginal tests replace independence?
+- **Idea** Reverse one bank persistently. Compare single votes.
+- **Outcome** NO-GO. Single-vote controls miss persistent differential errors.
+- **Why it stops** Bank persistence.
+- **Reopens if** Random assignment.
+- **Where** [Proof](../03-research/phase-2205-differential-votes/LAW.md)
+
+### 2205-8 — Replay
+- **Target** What net power?
+- **Idea** Include qualification misses. Compare matched exposures.
+- **Outcome** NUMERICAL. Concurrent controls give at least .992285 at 23010000 pointers.
+- **Why it stops** Model-specific.
+- **Reopens if** Reduced hardware.
+- **Where** [Proof](../03-research/phase-2205-differential-votes/LAW.md)

@@ -394,3 +394,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2203](../03-research/phase-2203-batched-readout/LAW.md) Two rounds with four lanes per bank preserve the finite separation at a cap of 2810000 pointers under conditional channel bounds. Priority open.
 
 [2204](../03-research/phase-2204-shared-polarity/LAW.md) Eight shared polarity patterns preserve the record. Pairwise controls miss parity faults and direct zero-event qualification exceeds the budget. Priority open.
+
+[2205](../03-research/phase-2205-differential-votes/LAW.md) Matched references cancel common polarity per vote. Under transferable iid responses 5000 controls suffice, with substantial parallel hardware cost. Priority open.

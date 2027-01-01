@@ -1,0 +1,14 @@
+signal pairs 95000
+erased, abstain or wrong ceiling ppb 1309239 10813385
+wrong ceiling per trillion 1 23
+mean vote upper thousandths 104298 physical pointer cap 21860000
+power lower and visible upper millionths 992278 991808
+41/50 1/50 false pass ppb 60654 miss ppb 79 net ppm 992278
+83/100 9/500 false pass ppb 561 miss ppb 657552 net ppm 991626
+signal pairs 100000
+erased, abstain or wrong ceiling ppb 1309239 10813385
+wrong ceiling per trillion 1 23
+mean vote upper thousandths 104297 physical pointer cap 23010000
+power lower and visible upper millionths 992285 991808
+41/50 1/50 false pass ppb 60654 miss ppb 79 net ppm 992285
+83/100 9/500 false pass ppb 561 miss ppb 657552 net ppm 991632

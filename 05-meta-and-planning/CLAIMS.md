@@ -10631,3 +10631,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | SP2204F | Comparison and parity faults have distinct power penalties. | PROVED | DERIVED | [Proof](../03-research/phase-2204-shared-polarity/LAW.md) |
 | SP2204G | The zero-event rule has an exact minimum control count. | PROVED | DERIVED | [Proof](../03-research/phase-2204-shared-polarity/LAW.md) |
 | SP2204H | Power at least .991856 requires over 599 million controls for this direct qualification point. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2204-shared-polarity/LAW.md) |
+| DV2205A | A reference requires a separate simultaneous write. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2205-differential-votes/LAW.md) |
+| DV2205B | Common polarity cancels pathwise. | PROVED | DERIVED | [Proof](../03-research/phase-2205-differential-votes/LAW.md) |
+| DV2205C | Independent pointer responses yield explicit product rates. | PROVED | DERIVED | [Proof](../03-research/phase-2205-differential-votes/LAW.md) |
+| DV2205D | 5000 iid controls suffice under the specified model. | PROVED | DERIVED | [Proof](../03-research/phase-2205-differential-votes/LAW.md) |
+| DV2205E | 115 products per pair on average as a hard total allowance suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2205-differential-votes/LAW.md) |
+| DV2205F | Up to 96 simultaneous early pointers are budgeted. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2205-differential-votes/LAW.md) |
+| DV2205G | Single-vote controls miss persistent differential errors. | NO-GO | DERIVED | [Proof](../03-research/phase-2205-differential-votes/LAW.md) |
+| DV2205H | Concurrent controls give at least .992285 at 23010000 pointers. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2205-differential-votes/LAW.md) |
