@@ -1,0 +1,2 @@
+# Literature screen
+2026-12-31. After design see GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md. Title search for readout error, detector calibration and detector tomography. Leads include Mitigation of correlated readout errors without randomized measurements and Gradient-descent methods for scalable quantum detector tomography. Index only. No theorem imported. Full texts, dual-rail erasure literature and priority pending.

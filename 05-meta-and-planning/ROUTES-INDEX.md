@@ -67386,3 +67386,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Pair budget.
 - **Reopens if** Electron budget.
 - **Where** [Proof](../03-research/phase-2189-dependent-paths/LAW.md)
+
+### 2190-1 — Model
+- **Target** Can the standard travel with the signal?
+- **Idea** Write occupation to a pointer. Randomize the rail.
+- **Outcome** CONDITIONAL. Ideal fixed-charge pointers carry a reference on each shot.
+- **Why it stops** Faithful writes.
+- **Reopens if** Writer faults.
+- **Where** [Proof](../03-research/phase-2190-complementary-rails/LAW.md)
+
+### 2190-2 — Erasure
+- **Target** Are erasures informative?
+- **Idea** Average over independent swaps. Decode reported labels.
+- **Outcome** PROVED. Reported records are ideal thinnings.
+- **Why it stops** No dark counts.
+- **Reopens if** Wrong rail.
+- **Where** [Proof](../03-research/phase-2190-complementary-rails/LAW.md)
+
+### 2190-3 — Inverse
+- **Target** Identify gates?
+- **Idea** Condition on duplicate hits. Invert cross-site rates.
+- **Outcome** PROVED. Private covariance identifiable with inverse-count squared risk upper bound.
+- **Why it stops** Stationary.
+- **Reopens if** Drift.
+- **Where** [Proof](../03-research/phase-2190-complementary-rails/LAW.md)
+
+### 2190-4 — Dependence
+- **Target** Detect dependence?
+- **Idea** Select on the other bank. Count double silence.
+- **Outcome** PROVED. Three double silences among 1200 selected trials detect strong dependence.
+- **Why it stops** One bank.
+- **Reopens if** Bank scan.
+- **Where** [Proof](../03-research/phase-2190-complementary-rails/LAW.md)
+
+### 2190-5 — Source
+- **Target** Recover the source?
+- **Idea** Use decoded vacancy. Allocate size across tests.
+- **Outcome** PROVED. Continuous squared risk has inverse pair order.
+- **Why it stops** Pair budget.
+- **Reopens if** Loss-dependent selection.
+- **Where** [Proof](../03-research/phase-2190-complementary-rails/LAW.md)
+
+### 2190-6 — Risk
+- **Target** Finite risk?
+- **Idea** Retain discordant pilots. Price random erasure.
+- **Outcome** PROVED. Shared estimator uses both calibration and data blocks.
+- **Why it stops** Restricted comparator.
+- **Reopens if** Larger menu.
+- **Where** [Proof](../03-research/phase-2190-complementary-rails/LAW.md)
+
+### 2190-7 — Writer
+- **Target** Can writer faults hide?
+- **Idea** Pass the hidden occupation through a faulty writer. Match all pointer records.
+- **Outcome** NO-GO. A common logical write failure below one percent destroys certification.
+- **Why it stops** Unobserved writer.
+- **Reopens if** Independent write audit.
+- **Where** [Proof](../03-research/phase-2190-complementary-rails/LAW.md)
+
+### 2190-8 — Finite
+- **Target** Joint certificate?
+- **Idea** Sum exact tails. Bound joint power by union.
+- **Outcome** NUMERICAL. Joint power at least .952800 with 406000 pointers and 100000 pairs.
+- **Why it stops** No speed bound.
+- **Reopens if** Bandwidth model.
+- **Where** [Proof](../03-research/phase-2190-complementary-rails/LAW.md)

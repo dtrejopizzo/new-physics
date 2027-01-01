@@ -1,0 +1,5 @@
+boundary and power floor millionths 15006 966286
+risk and selected ceiling millionths 3257145 3264457
+gate size ceiling and power floor millionths 943 986513
+pointers and rail opportunities 406000 812000
+joint power floor and conditional risk ceiling millionths 952800 3310663

@@ -364,3 +364,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2188](../03-research/phase-2188-independent-path/LAW.md) Same-occupation calibration has a rare-disagreement minimax cost. Two upstream reads per site restore the joint test at 100000 pairs. Priority open.
 
 [2189](../03-research/phase-2189-dependent-paths/LAW.md) Two dependent gates yield a sharp load interval and audit boundary. An asymmetric design tolerates residual covariance at 100000 pairs. Priority open.
+
+[2190](../03-research/phase-2190-complementary-rails/LAW.md) Fixed-charge pointers turn shared erasures into observed losses and certify strong dependence alongside source recovery. Common logical writer faults remain hidden. Priority open.

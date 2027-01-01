@@ -10511,3 +10511,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | DP2189F | Critical covariance equals critical private loss minus .0001. | PROVED | DERIVED | [Proof](../03-research/phase-2189-dependent-paths/LAW.md) |
 | DP2189G | Asymmetric gates preserve a finite joint guarantee. | PROVED | DERIVED | [Proof](../03-research/phase-2189-dependent-paths/LAW.md) |
 | DP2189H | Critical covariance between .006704431 and .006704432 and separate asymmetric power at least .958922. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2189-dependent-paths/LAW.md) |
+| CR2190A | Ideal fixed-charge pointers carry a reference on each shot. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2190-complementary-rails/LAW.md) |
+| CR2190B | Reported records are ideal thinnings. | PROVED | DERIVED | [Proof](../03-research/phase-2190-complementary-rails/LAW.md) |
+| CR2190C | Private covariance identifiable with inverse-count squared risk upper bound. | PROVED | DERIVED | [Proof](../03-research/phase-2190-complementary-rails/LAW.md) |
+| CR2190D | Three double silences among 1200 selected trials detect strong dependence. | PROVED | DERIVED | [Proof](../03-research/phase-2190-complementary-rails/LAW.md) |
+| CR2190E | Continuous squared risk has inverse pair order. | PROVED | DERIVED | [Proof](../03-research/phase-2190-complementary-rails/LAW.md) |
+| CR2190F | Shared estimator uses both calibration and data blocks. | PROVED | DERIVED | [Proof](../03-research/phase-2190-complementary-rails/LAW.md) |
+| CR2190G | A common logical write failure below one percent destroys certification. | NO-GO | DERIVED | [Proof](../03-research/phase-2190-complementary-rails/LAW.md) |
+| CR2190H | Joint power at least .952800 with 406000 pointers and 100000 pairs. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2190-complementary-rails/LAW.md) |
