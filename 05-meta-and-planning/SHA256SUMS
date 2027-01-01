@@ -4628,3 +4628,5 @@ d864df984a4ea50a49b1db6507594c178493f32bce90b9613d16e9262d8e3d8b  03-research/ph
 156cad5120387cdcce5457f23b423038ce9bc3c31a1040b11290134e0e4bc053  03-research/phase-2256-decaying-phase-field/experiments/control.txt
 1f14b00522761b2f78af04a5145be0cb54a5da4d3b23fb3d8155fd97e7b2327a  03-research/phase-2257-serial-timestamp/checks/control.py
 e6a016fe2caedbbe555eed48cbdeec8e9c0b40c2cdf19c5ef9a9842a0608c749  03-research/phase-2257-serial-timestamp/experiments/control.txt
+b08a60ddab1c46703e45635a9e00153f4e558768544eb41a19b96dae82c84659  03-research/phase-2258-exponential-timestamp/checks/control.py
+a49b55f6389fbbe54ccd7b0b99c3cdf0e384c7b4c3d823766604c3b81c5012d7  03-research/phase-2258-exponential-timestamp/experiments/control.txt

@@ -11057,3 +11057,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | ST2257F | Serial risk exponent equals 2/(3+log₂(1/h)). | PROVED | DERIVED | [Proof](../03-research/phase-2257-serial-timestamp/LAW.md) |
 | ST2257G | Retrospective access restores the direct exponent. | NO-GO | DERIVED | [Proof](../03-research/phase-2257-serial-timestamp/LAW.md) |
 | ST2257H | Seven bits per sector cross the ten ppm floor at unit slope. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2257-serial-timestamp/LAW.md) |
+| ET2258A | Static positive exponential lag acts on fine records. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2258-exponential-timestamp/LAW.md) |
+| ET2258B | The exponential adjoint recovers every cosine coefficient. | PROVED | DERIVED | [Proof](../03-research/phase-2258-exponential-timestamp/LAW.md) |
+| ET2258C | Pilot contributes order K/m. | PROVED | DERIVED | [Proof](../03-research/phase-2258-exponential-timestamp/LAW.md) |
+| ET2258D | D gives a uniform finite upper bound. | PROVED | DERIVED | [Proof](../03-research/phase-2258-exponential-timestamp/LAW.md) |
+| ET2258E | Individual adaptive readers obey matching lower order. | PROVED | DERIVED | [Proof](../03-research/phase-2258-exponential-timestamp/LAW.md) |
+| ET2258F | Direct order requires b of order at most N^(−1/3). | PROVED | DERIVED | [Proof](../03-research/phase-2258-exponential-timestamp/LAW.md) |
+| ET2258G | Any fixed early closure loses identifiability. | NO-GO | DERIVED | [Proof](../03-research/phase-2258-exponential-timestamp/LAW.md) |
+| ET2258H | The grid gives sufficient finite risk bounds. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2258-exponential-timestamp/LAW.md) |

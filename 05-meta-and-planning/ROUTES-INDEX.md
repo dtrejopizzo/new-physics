@@ -71754,3 +71754,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Infinite data.
 - **Reopens if** Finite certification.
 - **Where** [Proof](../03-research/phase-2257-serial-timestamp/LAW.md)
+
+### 2258-1 — Clock
+- **Target** What is delayed?
+- **Idea** Hold coarse routing fixed. Blur physical fine time.
+- **Outcome** CONDITIONAL. Static positive exponential lag acts on fine records.
+- **Why it stops** Independent lag.
+- **Reopens if** Dependent noise.
+- **Where** [Proof](../03-research/phase-2258-exponential-timestamp/LAW.md)
+
+### 2258-2 — Inverse
+- **Target** Can blur be inverted?
+- **Idea** Extend basis functions constantly. Integrate by parts.
+- **Outcome** PROVED. The exponential adjoint recovers every cosine coefficient.
+- **Why it stops** Known pulse.
+- **Reopens if** Unknown envelope.
+- **Where** [Proof](../03-research/phase-2258-exponential-timestamp/LAW.md)
+
+### 2258-3 — Pilot
+- **Target** Does calibration dominate?
+- **Idea** Estimate the lag. Bound density variation.
+- **Outcome** PROVED. Pilot contributes order K/m.
+- **Why it stops** Specified family.
+- **Reopens if** Unknown kernel.
+- **Where** [Proof](../03-research/phase-2258-exponential-timestamp/LAW.md)
+
+### 2258-4 — Upper
+- **Target** Which upper rate?
+- **Idea** Invert parity moments. Bound series tails.
+- **Outcome** PROVED. D gives a uniform finite upper bound.
+- **Why it stops** Positive gains.
+- **Reopens if** Gain drift.
+- **Where** [Proof](../03-research/phase-2258-exponential-timestamp/LAW.md)
+
+### 2258-5 — Lower
+- **Target** Can adaptive choices improve order?
+- **Idea** Flip tents. Bound weighted primitive norms.
+- **Outcome** PROVED. Individual adaptive readers obey matching lower order.
+- **Why it stops** Classical timestamp.
+- **Reopens if** Coherent access.
+- **Where** [Proof](../03-research/phase-2258-exponential-timestamp/LAW.md)
+
+### 2258-6 — Response
+- **Target** Which response scale?
+- **Idea** Balance the risk terms. Transform the delay.
+- **Outcome** PROVED. Direct order requires b of order at most N^(−1/3).
+- **Why it stops** Timing response.
+- **Reopens if** Different transfer.
+- **Where** [Proof](../03-research/phase-2258-exponential-timestamp/LAW.md)
+
+### 2258-7 — Cutoff
+- **Target** Can records close early?
+- **Idea** Hide a terminal tent. Invert clipped means.
+- **Outcome** NO-GO. Any fixed early closure loses identifiability.
+- **Why it stops** Overflow flag.
+- **Reopens if** Erased parity.
+- **Where** [Proof](../03-research/phase-2258-exponential-timestamp/LAW.md)
+
+### 2258-8 — Grid
+- **Target** What finite guarantee?
+- **Idea** Scan pilot sizes. Enclose constants.
+- **Outcome** NUMERICAL. The grid gives sufficient finite risk bounds.
+- **Why it stops** Loose constants.
+- **Reopens if** Sharper estimator.
+- **Where** [Proof](../03-research/phase-2258-exponential-timestamp/LAW.md)

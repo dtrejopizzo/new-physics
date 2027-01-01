@@ -1,0 +1,5 @@
+lag cap 0 pilot 100 harmonics 6 upper ppm 26790
+lag cap 1/1000 pilot 100 harmonics 4 upper ppm 39434
+lag cap 1/100 pilot 50000 harmonics 2 upper ppm 90797
+lag cap 1/10 pilot 50000 harmonics 1 upper ppm 146082
+lag cap 1 pilot 100 harmonics 0 upper ppm 406862
