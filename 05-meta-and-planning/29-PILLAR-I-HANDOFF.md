@@ -402,3 +402,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2207](../03-research/phase-2207-blind-windows/LAW.md) Blinded within-window controls preserve size under exogenous drift and separate endpoints under bounded bad-pair counts. Priority open.
 
 [2208](../03-research/phase-2208-role-tags/LAW.md) Fixed-charge randomized rails induce an input-independent response table. Ordered quantum routing tags preserve the separation through ratio eight. Priority open.
+
+[2209](../03-research/phase-2209-mode-equalization/LAW.md) Exact common-filter throughput has a singular equal-shape limit for unequal losses. Randomized mode mixing can outperform fixed scattering. Priority open.

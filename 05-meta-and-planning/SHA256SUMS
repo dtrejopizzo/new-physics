@@ -4530,3 +4530,5 @@ e1cbcc2cee4a785f966e9690850aaae93bc89cae033f615a9dda9ed83d8ccf79  03-research/ph
 e4f529a10b96cbb6b84ba84c4636949545043f5da3ddd6a83e9256a4053e2927  03-research/phase-2207-blind-windows/experiments/control.txt
 cec0ff15f5b18c46640e76a8aeb6ca10f908b4491405f1b4740fe4cbeb347266  03-research/phase-2208-role-tags/checks/control.py
 2b96f75ffe9d6fb1d0ff864932587a65bdd3ab428e0710f94a0f8212093ffad5  03-research/phase-2208-role-tags/experiments/control.txt
+524311606890867896793c0ec5d19077a90bdc366fd52a633d0f004d899d29d7  03-research/phase-2209-mode-equalization/checks/control.py
+9b5be979106e965ebd1b640e0314f79c0b8a4895118228205d78bbe1378afd2e  03-research/phase-2209-mode-equalization/experiments/control.txt

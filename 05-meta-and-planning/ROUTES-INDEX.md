@@ -68602,3 +68602,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Conditional endpoints.
 - **Reopens if** Realistic loss.
 - **Where** [Proof](../03-research/phase-2208-role-tags/LAW.md)
+
+### 2209-1 — Model
+- **Target** Which interface?
+- **Idea** Include vacuum. Hide dump modes.
+- **Outcome** CONDITIONAL. A common charge filter defines the scope.
+- **Why it stops** No replacement.
+- **Reopens if** Trusted injection.
+- **Where** [Proof](../03-research/phase-2209-mode-equalization/LAW.md)
+
+### 2209-2 — Dual
+- **Target** What optimum?
+- **Idea** Pull back occupancy. Separate the trace image.
+- **Outcome** PROVED. The equalized transmission has a positive-part trace dual.
+- **Why it stops** Finite role list.
+- **Reopens if** Continuous roles.
+- **Where** [Proof](../03-research/phase-2209-mode-equalization/LAW.md)
+
+### 2209-3 — Packets
+- **Target** Which two shapes?
+- **Idea** Bound accepted and rejected overlaps. Construct the effect.
+- **Outcome** PROVED. An exact two-branch law holds.
+- **Why it stops** Pure inputs.
+- **Reopens if** Mixed packets.
+- **Where** [Proof](../03-research/phase-2209-mode-equalization/LAW.md)
+
+### 2209-4 — Scattering
+- **Target** Does fixed scattering suffice?
+- **Idea** Project the output. Randomize modes.
+- **Outcome** PROVED. A fixed passive row can lose half the charge at equal survival.
+- **Why it stops** Finite span mixing.
+- **Reopens if** Limited drives.
+- **Where** [Proof](../03-research/phase-2209-mode-equalization/LAW.md)
+
+### 2209-5 — Limit
+- **Target** Which limit?
+- **Idea** Rescale the mismatch. Compare equal shapes.
+- **Outcome** PROVED. Squared amplitude mismatch competes with overlap deficit.
+- **Why it stops** Common device.
+- **Reopens if** Approximate hiding.
+- **Where** [Proof](../03-research/phase-2209-mode-equalization/LAW.md)
+
+### 2209-6 — Coupling
+- **Target** How to couple?
+- **Idea** Embed in positive bands. Price a mode swap.
+- **Outcome** CONDITIONAL. The ideal swap assumes full mode access.
+- **Why it stops** Temporal tails.
+- **Reopens if** Local gate.
+- **Where** [Proof](../03-research/phase-2209-mode-equalization/LAW.md)
+
+### 2209-7 — Loss
+- **Target** Which loss law?
+- **Idea** Pair independent transmissions. Count surviving votes.
+- **Outcome** PROVED. The honest reader has a binomial erasure tail.
+- **Why it stops** Independent loss.
+- **Reopens if** Correlated loss.
+- **Where** [Proof](../03-research/phase-2209-mode-equalization/LAW.md)
+
+### 2209-8 — Replay
+- **Target** What power?
+- **Idea** Replay matched survival. Check concentration.
+- **Outcome** NUMERICAL. Power at least .992449 at overlap .99.
+- **Why it stops** Ideal reader.
+- **Reopens if** Finite aperture.
+- **Where** [Proof](../03-research/phase-2209-mode-equalization/LAW.md)

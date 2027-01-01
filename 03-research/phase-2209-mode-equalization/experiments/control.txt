@@ -1,0 +1,22 @@
+signal pairs 100000
+overlap 9/10 survival 9409/10000 ppm floor 940900
+bank erasure upper ppb 10620
+ratio 1
+failure ppb, wrong per trillion 10620 271
+power lower and visible upper ppm 992451 991808
+physical pointers 76800000
+overlap 99/100 survival 18351304191/19606000000 ppm floor 936004
+bank erasure upper ppb 24616
+ratio 1
+failure ppb, wrong per trillion 24616 271
+power lower and visible upper ppm 992449 991808
+physical pointers 76800000
+overlap 199/200 survival 5256403713/5716000000 ppm floor 919594
+bank erasure upper ppb 248879
+ratio 1
+failure ppb, wrong per trillion 248879 271
+power lower and visible upper ppm 992425 991808
+physical pointers 76800000
+overlap 999/1000 survival 184343000391/232060000000 ppm floor 794376
+bank erasure upper ppb 290395862
+outside proof envelope

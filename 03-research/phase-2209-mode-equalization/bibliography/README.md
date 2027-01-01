@@ -1,0 +1,2 @@
+# Bibliography
+GS quant-ph 2025 title search 2026-12-31. Mode mismatch, photon indistinguishability, filtering and state exclusion returned adjacent titles including Optimal distillation of photonic indistinguishability and Enhancing Photon Indistinguishability of Spectrally Mismatched Single Photons by Cavity Floquet Engineering. Titles only. Equivalent theorems, full texts and citations remain unaudited.

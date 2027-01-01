@@ -10663,3 +10663,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | RT2208F | One mixed tag per window suffices under isolation. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2208-role-tags/LAW.md) |
 | RT2208G | Swaps alone fail for arbitrary rail states. | NO-GO | DERIVED | [Proof](../03-research/phase-2208-role-tags/LAW.md) |
 | RT2208H | Ratio eight gives power at least .991829. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2208-role-tags/LAW.md) |
+| ME2209A | A common charge filter defines the scope. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2209-mode-equalization/LAW.md) |
+| ME2209B | The equalized transmission has a positive-part trace dual. | PROVED | DERIVED | [Proof](../03-research/phase-2209-mode-equalization/LAW.md) |
+| ME2209C | An exact two-branch law holds. | PROVED | DERIVED | [Proof](../03-research/phase-2209-mode-equalization/LAW.md) |
+| ME2209D | A fixed passive row can lose half the charge at equal survival. | PROVED | DERIVED | [Proof](../03-research/phase-2209-mode-equalization/LAW.md) |
+| ME2209E | Squared amplitude mismatch competes with overlap deficit. | PROVED | DERIVED | [Proof](../03-research/phase-2209-mode-equalization/LAW.md) |
+| ME2209F | The ideal swap assumes full mode access. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2209-mode-equalization/LAW.md) |
+| ME2209G | The honest reader has a binomial erasure tail. | PROVED | DERIVED | [Proof](../03-research/phase-2209-mode-equalization/LAW.md) |
+| ME2209H | Power at least .992449 at overlap .99. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2209-mode-equalization/LAW.md) |
