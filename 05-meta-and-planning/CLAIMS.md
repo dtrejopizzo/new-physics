@@ -11169,3 +11169,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | LT2271F | At independent .98 readout and .01 extra normalized wait the 100000-attempt heralded Bell design bounds false rejection by .002282 and miss by .006245. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2271-lossy-tag-bell/LAW.md) |
 | LT2271G | The aligned benchmark fails at .92 efficiency. | NO-GO | DERIVED | [Proof](../03-research/phase-2271-lossy-tag-bell/LAW.md) |
 | LT2271H | The device feasibility test remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2271-lossy-tag-bell/LAW.md) |
+| UB2272A | The design assumes shared absence. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2272-unfiltered-tag-bell/LAW.md) |
+| UB2272B | Pilot failure is bounded by .000303. | PROVED | DERIVED | [Proof](../03-research/phase-2272-unfiltered-tag-bell/LAW.md) |
+| UB2272C | Complete signal effects need no success herald. | PROVED | DERIVED | [Proof](../03-research/phase-2272-unfiltered-tag-bell/LAW.md) |
+| UB2272D | D gives a pre-tag lower bound. | PROVED | DERIVED | [Proof](../03-research/phase-2272-unfiltered-tag-bell/LAW.md) |
+| UB2272E | Smoothing costs at most .001 contrast. | PROVED | DERIVED | [Proof](../03-research/phase-2272-unfiltered-tag-bell/LAW.md) |
+| UB2272F | Reweighted preparation removes the four-mode flag and predicts at least .760870 wins with shared source absence and .98 detection. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2272-unfiltered-tag-bell/LAW.md) |
+| UB2272G | At .85 signal-only survival the specified benchmark fails. | NO-GO | DERIVED | [Proof](../03-research/phase-2272-unfiltered-tag-bell/LAW.md) |
+| UB2272H | Sorter and supply compatibility remain open. | OPEN | DERIVED | [Proof](../03-research/phase-2272-unfiltered-tag-bell/LAW.md) |

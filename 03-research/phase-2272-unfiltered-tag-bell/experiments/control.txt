@@ -1,0 +1,6 @@
+pilot fail upper ppm 303 contrast lower ppm 773631
+eff 49/50 win lower ppm 760870 miss upper ppm 2889
+eff 99/100 win lower ppm 765386 miss upper ppm 303
+eff 1 win lower ppm 769991 miss upper ppm 303
+null upper ppm 2247
+one-sided aligned nonconstant score factor upper ppm 956026

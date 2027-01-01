@@ -72650,3 +72650,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** No apparatus.
 - **Reopens if** Filter-free design.
 - **Where** [Proof](../03-research/phase-2271-lossy-tag-bell/LAW.md)
+
+### 2272-1 — Source
+- **Target** Which source?
+- **Idea** Separate emission from loss. Keep all slots.
+- **Outcome** CONDITIONAL. The design assumes shared absence.
+- **Why it stops** Correlated supply.
+- **Reopens if** Asymmetric supply.
+- **Where** [Proof](../03-research/phase-2272-unfiltered-tag-bell/LAW.md)
+
+### 2272-2 — Pilot
+- **Target** How to align?
+- **Idea** Learn six angles. Project onto wedge normals.
+- **Outcome** PROVED. Pilot failure is bounded by .000303.
+- **Why it stops** Static timing.
+- **Reopens if** Drift.
+- **Where** [Proof](../03-research/phase-2272-unfiltered-tag-bell/LAW.md)
+
+### 2272-3 — Effects
+- **Target** Can projection be avoided?
+- **Idea** Balance at preparation. Extend observables by zero.
+- **Outcome** PROVED. Complete signal effects need no success herald.
+- **Why it stops** Mode sorting.
+- **Reopens if** Sorter error.
+- **Where** [Proof](../03-research/phase-2272-unfiltered-tag-bell/LAW.md)
+
+### 2272-4 — Contrast
+- **Target** What contrast?
+- **Idea** Retain all residual modes. Bound half overlaps.
+- **Outcome** PROVED. D gives a pre-tag lower bound.
+- **Why it stops** Common dephasing.
+- **Reopens if** Lobe decoherence.
+- **Where** [Proof](../03-research/phase-2272-unfiltered-tag-bell/LAW.md)
+
+### 2272-5 — Ramp
+- **Target** Can ramps be finite?
+- **Idea** Smooth over 1/3000. Charge overlap errors.
+- **Outcome** PROVED. Smoothing costs at most .001 contrast.
+- **Why it stops** Large slope.
+- **Reopens if** Slower ramp.
+- **Where** [Proof](../03-research/phase-2272-unfiltered-tag-bell/LAW.md)
+
+### 2272-6 — Power
+- **Target** What power?
+- **Idea** Include every attempt. Enclose binomial tails.
+- **Outcome** NUMERICAL. Reweighted preparation removes the four-mode flag and predicts at least .760870 wins with shared source absence and .98 detection.
+- **Why it stops** Prospective.
+- **Reopens if** Physical test.
+- **Where** [Proof](../03-research/phase-2272-unfiltered-tag-bell/LAW.md)
+
+### 2272-7 — Loss
+- **Target** Is shared supply necessary here?
+- **Idea** Move the loss to signal alone. Optimize aligned measurements.
+- **Outcome** NO-GO. At .85 signal-only survival the specified benchmark fails.
+- **Why it stops** Fixed model.
+- **Reopens if** Other faults.
+- **Where** [Proof](../03-research/phase-2272-unfiltered-tag-bell/LAW.md)
+
+### 2272-8 — Audit
+- **Target** What remains?
+- **Idea** Audit measurement requirements. Separate flags.
+- **Outcome** OPEN. Sorter and supply compatibility remain open.
+- **Why it stops** No validation.
+- **Reopens if** Device evidence.
+- **Where** [Proof](../03-research/phase-2272-unfiltered-tag-bell/LAW.md)
