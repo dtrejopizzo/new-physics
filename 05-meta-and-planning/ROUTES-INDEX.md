@@ -71882,3 +71882,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** No fit replay.
 - **Reopens if** Constructive implementation.
 - **Where** [Proof](../03-research/phase-2259-blind-causal-response/LAW.md)
+
+### 2260-1 — Hierarchy
+- **Target** Which hierarchy?
+- **Idea** Fix right traces. Include Erlang cascades.
+- **Outcome** CONDITIONAL. Orders one through M share a tagged timing model.
+- **Why it stops** Known derivative bounds.
+- **Reopens if** Fractional order.
+- **Where** [Proof](../03-research/phase-2260-response-onset/LAW.md)
+
+### 2260-2 — Counts
+- **Target** Can onset be learned?
+- **Idea** Count prompt edge hits. Separate probability ranges.
+- **Outcome** PROVED. The order error is exponentially small for fixed classes.
+- **Why it stops** Prompt strength.
+- **Reopens if** Unknown scale.
+- **Where** [Proof](../03-research/phase-2260-response-onset/LAW.md)
+
+### 2260-3 — Pilot
+- **Target** What needs fitting?
+- **Idea** Estimate the edge density. Fit its forward map.
+- **Outcome** PROVED. Cumulative kernel error obeys C.
+- **Why it stops** Known pulse.
+- **Reopens if** Routing uncertainty.
+- **Where** [Proof](../03-research/phase-2260-response-onset/LAW.md)
+
+### 2260-4 — Transfer
+- **Target** How does inversion scale?
+- **Idea** Differentiate to order m. Bound disjoint derivatives jointly.
+- **Outcome** PROVED. Calibration and noise balance at the same order.
+- **Why it stops** Continuous time.
+- **Reopens if** Quantization.
+- **Where** [Proof](../03-research/phase-2260-response-onset/LAW.md)
+
+### 2260-5 — Lower
+- **Target** Can adaptivity beat it?
+- **Idea** Cancel physical moments. Compare neighbor laws.
+- **Outcome** PROVED. The Erlang submodel gives the matching lower order.
+- **Why it stops** Individual access.
+- **Reopens if** Coherent time modes.
+- **Where** [Proof](../03-research/phase-2260-response-onset/LAW.md)
+
+### 2260-6 — Rate
+- **Target** Which adaptive rate?
+- **Idea** Combine the estimates. Charge classification error.
+- **Outcome** PROVED. Adaptive source calibration attains minimax phase risk of order N^(−2/(2m+3)) for finite onset order m with erased late reports.
+- **Why it stops** Asymptotic.
+- **Reopens if** Finite risk.
+- **Where** [Proof](../03-research/phase-2260-response-onset/LAW.md)
+
+### 2260-7 — Strength
+- **Target** Can prompt strength vanish?
+- **Idea** Mix in complete erasure. Couple all attempts.
+- **Outcome** NO-GO. Uniform consistency can fail without a positive lower trace.
+- **Why it stops** Growing delay class.
+- **Reopens if** Tail constraints.
+- **Where** [Proof](../03-research/phase-2260-response-onset/LAW.md)
+
+### 2260-8 — Control
+- **Target** What finite check?
+- **Idea** Bound binomial tails. Verify cancellations.
+- **Outcome** NUMERICAL. Two restricted onset classes separate with error below 0.000016 at 25000 attempts.
+- **Why it stops** Order only.
+- **Reopens if** Finite reconstruction.
+- **Where** [Proof](../03-research/phase-2260-response-onset/LAW.md)

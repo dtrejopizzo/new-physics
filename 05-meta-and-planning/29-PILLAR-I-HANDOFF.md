@@ -504,3 +504,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2258](../03-research/phase-2258-exponential-timestamp/LAW.md) Unknown exponential timing blur gives minimax risk of order max(N^(−2/3),(b²/N)^(2/5)) with sharp fixed censoring threshold at the aperture end. Priority open.
 
 [2259](../03-research/phase-2259-blind-causal-response/LAW.md) Source-only calibration retains order N^(−2/5) under unknown prompt Lipschitz lag and complete late erasure. Priority open.
+
+[2260](../03-research/phase-2260-response-onset/LAW.md) Adaptive source calibration attains minimax phase risk of order N^(−2/(2m+3)) for finite onset order m with erased late reports. Priority open.

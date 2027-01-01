@@ -11073,3 +11073,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | BR2259F | Source-only calibration retains order N^(−2/5) under unknown prompt Lipschitz lag and complete late erasure. | PROVED | DERIVED | [Proof](../03-research/phase-2259-blind-causal-response/LAW.md) |
 | BR2259G | A positive blind interval can prevent consistency. | NO-GO | DERIVED | [Proof](../03-research/phase-2259-blind-causal-response/LAW.md) |
 | BR2259H | All three risk terms have exponent minus two fifths. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2259-blind-causal-response/LAW.md) |
+| RO2260A | Orders one through M share a tagged timing model. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2260-response-onset/LAW.md) |
+| RO2260B | The order error is exponentially small for fixed classes. | PROVED | DERIVED | [Proof](../03-research/phase-2260-response-onset/LAW.md) |
+| RO2260C | Cumulative kernel error obeys C. | PROVED | DERIVED | [Proof](../03-research/phase-2260-response-onset/LAW.md) |
+| RO2260D | Calibration and noise balance at the same order. | PROVED | DERIVED | [Proof](../03-research/phase-2260-response-onset/LAW.md) |
+| RO2260E | The Erlang submodel gives the matching lower order. | PROVED | DERIVED | [Proof](../03-research/phase-2260-response-onset/LAW.md) |
+| RO2260F | Adaptive source calibration attains minimax phase risk of order N^(−2/(2m+3)) for finite onset order m with erased late reports. | PROVED | DERIVED | [Proof](../03-research/phase-2260-response-onset/LAW.md) |
+| RO2260G | Uniform consistency can fail without a positive lower trace. | NO-GO | DERIVED | [Proof](../03-research/phase-2260-response-onset/LAW.md) |
+| RO2260H | Two restricted onset classes separate with error below 0.000016 at 25000 attempts. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2260-response-onset/LAW.md) |
