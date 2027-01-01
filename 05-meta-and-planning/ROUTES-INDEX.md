@@ -70330,3 +70330,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** No fourfold causal certificate.
 - **Reopens if** New causal source.
 - **Where** [Proof](../03-research/phase-2235-positive-rail-train/LAW.md)
+
+### 2236-1 — Dimension
+- **Target** How many dimensions?
+- **Idea** Separate deterministic corners. Encode orbital labels.
+- **Outcome** PROVED. Minimum dimension is four.
+- **Why it stops** Exact bright access.
+- **Reopens if** Approximate reconstruction.
+- **Where** [Proof](../03-research/phase-2236-late-rail-choice/LAW.md)
+
+### 2236-2 — Rigidity
+- **Target** Which geometry?
+- **Idea** Fix the corner basis. Align the square links.
+- **Outcome** PROVED. At dimension four the family is a product up to unitary.
+- **Why it stops** Fixed decoder.
+- **Reopens if** Robust rigidity.
+- **Where** [Proof](../03-research/phase-2236-late-rail-choice/LAW.md)
+
+### 2236-3 — Query
+- **Target** Can one query suffice?
+- **Idea** Count characters. Bound mean overlap.
+- **Outcome** NO-GO. A single three-character query has nonzero corner error.
+- **Why it stops** Specified interaction.
+- **Reopens if** Sum-phase path.
+- **Where** [Proof](../03-research/phase-2236-late-rail-choice/LAW.md)
+
+### 2236-4 — Characters
+- **Target** What does two-use access force?
+- **Idea** Expand the amplitudes. Invert at corners.
+- **Outcome** PROVED. Four orthogonal equal-weight coefficients are necessary.
+- **Why it stops** Pure encoding.
+- **Reopens if** Mixed environment.
+- **Where** [Proof](../03-research/phase-2236-late-rail-choice/LAW.md)
+
+### 2236-5 — Rails
+- **Target** Which resources?
+- **Idea** Preload four rails. Route after the past record.
+- **Outcome** CONDITIONAL. Late choice requires two phase interactions in the construction.
+- **Why it stops** Preloaded phases.
+- **Reopens if** Independent source validation.
+- **Where** [Proof](../03-research/phase-2236-late-rail-choice/LAW.md)
+
+### 2236-6 — Transfer
+- **Target** What leakage?
+- **Idea** Capture all modes. Contract the entire instrument.
+- **Outcome** PROVED. Transfer uses four columns per active electron.
+- **Why it stops** Memory model.
+- **Reopens if** Thermal inputs.
+- **Where** [Proof](../03-research/phase-2236-late-rail-choice/LAW.md)
+
+### 2236-7 — Access
+- **Target** Which benchmark fails?
+- **Idea** Project on opposite labels. Read contrast.
+- **Outcome** NO-GO. Full access beats the one-cell single-role uniform bound.
+- **Why it stops** Different access.
+- **Reopens if** Matched comparator.
+- **Where** [Proof](../03-research/phase-2236-late-rail-choice/LAW.md)
+
+### 2236-8 — Replay
+- **Target** What risk?
+- **Idea** Transfer prior intervals. Check exact examples.
+- **Outcome** NUMERICAL. All restricted risks are below .000072757.
+- **Why it stops** Extra phase resources.
+- **Reopens if** Equal-access comparison.
+- **Where** [Proof](../03-research/phase-2236-late-rail-choice/LAW.md)

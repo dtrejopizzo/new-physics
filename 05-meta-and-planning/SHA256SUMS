@@ -4584,3 +4584,5 @@ c815c0e4841b72ce015a94b3d5d3332c0cf27d17f180efa0a9c74dee82b61c01  03-research/ph
 6804bc646523afcef6f8035bdd0b33edf74e8e660038d4bff4780d481232694b  03-research/phase-2234-gated-phase-counts/experiments/control.txt
 3674c2dd1485f23c21db757bb18d55e322e736895247cbfc84edc50aed7c4f64  03-research/phase-2235-positive-rail-train/checks/control.py
 9ee539f0da9adf7ef77108f32d6c559076ff2750e584ede61b395c7b599384e5  03-research/phase-2235-positive-rail-train/experiments/control.txt
+abba3f24389d3d52064bee3a7c320ac98c0de02bb64faf34d08e0f2f4aecd48e  03-research/phase-2236-late-rail-choice/checks/control.py
+81c6e34263532cf97927918e94a1d6151013cb84f2fbe60a04ffd596b21413dc  03-research/phase-2236-late-rail-choice/experiments/control.txt

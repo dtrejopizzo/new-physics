@@ -1,0 +1,2 @@
+# Bibliography
+GS quant-ph 2025 title screen 2027-01-01 on random access codes, multiparameter phase estimation, path and polarization. [2501.04168](https://arxiv.org/abs/2501.04168) and [2506.01903](https://arxiv.org/abs/2506.01903) are title leads on random access, not imported results. Priority open including dimension witnesses, self-testing, hyperencoding, programmable measurements and distributed metrology.

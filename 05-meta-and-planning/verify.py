@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2236-late-rail-choice/checks/control.py": ("abba3f24389d3d52064bee3a7c320ac98c0de02bb64faf34d08e0f2f4aecd48e", "03-research/phase-2236-late-rail-choice/experiments/control.txt"),
     "03-research/phase-2235-positive-rail-train/checks/control.py": ("3674c2dd1485f23c21db757bb18d55e322e736895247cbfc84edc50aed7c4f64", "03-research/phase-2235-positive-rail-train/experiments/control.txt"),
     "03-research/phase-2234-gated-phase-counts/checks/control.py": ("6376c3fdf4e8eebf9af236f62ace7acc7927bedddb6ee511639f07bccb9accb3", "03-research/phase-2234-gated-phase-counts/experiments/control.txt"),
     "03-research/phase-2233-passive-phase-kernel/checks/control.py": ("c815c0e4841b72ce015a94b3d5d3332c0cf27d17f180efa0a9c74dee82b61c01", "03-research/phase-2233-passive-phase-kernel/experiments/control.txt"),

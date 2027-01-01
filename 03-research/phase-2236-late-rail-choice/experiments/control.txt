@@ -1,0 +1,7 @@
+rational phase pairs 36
+dimension 2 corner error exceeds 9/100
+dimension 3 corner error exceeds 7/250
+runs blocks electrons 2 333 90576 risk units 1e-12 70877742 70881058
+runs blocks electrons 2 332 90304 risk units 1e-12 72612743 72615957
+runs blocks electrons 3 333 90576 risk units 1e-12 70722942 71167458
+runs blocks electrons 3 332 90304 risk units 1e-12 72753043 72756257

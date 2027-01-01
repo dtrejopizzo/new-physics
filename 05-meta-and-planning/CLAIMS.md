@@ -10879,3 +10879,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | PT2235F | Fixed schedules have a dark-event floor above .0000251101. | PROVED | DERIVED | [Proof](../03-research/phase-2235-positive-rail-train/LAW.md) |
 | PT2235G | Both role arrival orders enter the angular law. | PROVED | DERIVED | [Proof](../03-research/phase-2235-positive-rail-train/LAW.md) |
 | PT2235H | All four half-circle bounds fall below .000103701. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2235-positive-rail-train/LAW.md) |
+| LC2236A | Minimum dimension is four. | PROVED | DERIVED | [Proof](../03-research/phase-2236-late-rail-choice/LAW.md) |
+| LC2236B | At dimension four the family is a product up to unitary. | PROVED | DERIVED | [Proof](../03-research/phase-2236-late-rail-choice/LAW.md) |
+| LC2236C | A single three-character query has nonzero corner error. | NO-GO | DERIVED | [Proof](../03-research/phase-2236-late-rail-choice/LAW.md) |
+| LC2236D | Four orthogonal equal-weight coefficients are necessary. | PROVED | DERIVED | [Proof](../03-research/phase-2236-late-rail-choice/LAW.md) |
+| LC2236E | Late choice requires two phase interactions in the construction. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2236-late-rail-choice/LAW.md) |
+| LC2236F | Transfer uses four columns per active electron. | PROVED | DERIVED | [Proof](../03-research/phase-2236-late-rail-choice/LAW.md) |
+| LC2236G | Full access beats the one-cell single-role uniform bound. | NO-GO | DERIVED | [Proof](../03-research/phase-2236-late-rail-choice/LAW.md) |
+| LC2236H | All restricted risks are below .000072757. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2236-late-rail-choice/LAW.md) |
