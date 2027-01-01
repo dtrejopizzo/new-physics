@@ -4570,3 +4570,5 @@ f2407d7ad54f05c0a7b41c27f4f269c12ffca54d4984716dbde4c4367b03ed75  03-research/ph
 d299bb2e633715557f96cf7b5ebf5ea89b6e8b36d608faa2943166dfbf92e890  03-research/phase-2227-integrated-charge/experiments/control.txt
 8ce8daf2976ba8f323f2a99f446d3c7adad10b5c9ea91077f9b59dcb1d434f60  03-research/phase-2228-synchronous-charge/checks/control.py
 e349813f898db6d335ffef27a80b1474eab712baba3d11c842f3f5836f70512a  03-research/phase-2228-synchronous-charge/experiments/control.txt
+15c96ff8390f7d6bb6657e80fa380093864a6ffcb16e074eb87c395505a74a5e  03-research/phase-2229-priced-pole/checks/control.py
+3545eb6051dc8f0c7e9a7ec90a46532bc0703344e44e87e4ed12fe37c68524dc  03-research/phase-2229-priced-pole/experiments/control.txt

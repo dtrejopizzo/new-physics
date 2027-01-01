@@ -69882,3 +69882,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Hypothetical.
 - **Reopens if** Calibration data.
 - **Where** [Proof](../03-research/phase-2228-synchronous-charge/LAW.md)
+
+### 2229-1 — Budget
+- **Target** Which budget?
+- **Idea** Inject a tone. Reserve settling time.
+- **Outcome** CONDITIONAL. 97760 slots remain after calibration and startup.
+- **Why it stops** Trusted current.
+- **Reopens if** Unknown input.
+- **Where** [Proof](../03-research/phase-2229-priced-pole/LAW.md)
+
+### 2229-2 — Tone
+- **Target** Which measurement?
+- **Idea** Fold smooth weights. Bound projected noise.
+- **Outcome** PROVED. One complex response identifies gain and pole.
+- **Why it stops** Single pole.
+- **Reopens if** Extra poles.
+- **Where** [Proof](../03-research/phase-2229-priced-pole/LAW.md)
+
+### 2229-3 — Precision
+- **Target** What precision?
+- **Idea** Invert the complex response. Bound both errors.
+- **Outcome** PROVED. Pole error below .085 slots on the good event.
+- **Why it stops** Stable electronics.
+- **Reopens if** Drift.
+- **Where** [Proof](../03-research/phase-2229-priced-pole/LAW.md)
+
+### 2229-4 — Spill
+- **Target** How does error propagate?
+- **Idea** Cancel common phase. Bound spill.
+- **Outcome** PROVED. The radial cost uses only the transfer modulus error.
+- **Why it stops** Common response.
+- **Reopens if** Unequal channels.
+- **Where** [Proof](../03-research/phase-2229-priced-pole/LAW.md)
+
+### 2229-5 — Variance
+- **Target** What rejection cost?
+- **Idea** Sum squared means. Apply a variance bound.
+- **Outcome** PROVED. Full-slot timing allows variance-sensitive bright rejection.
+- **Why it stops** Independent arrivals.
+- **Reopens if** Correlated timing.
+- **Where** [Proof](../03-research/phase-2229-priced-pole/LAW.md)
+
+### 2229-6 — Risk
+- **Target** How to compose?
+- **Idea** Condition on training. Charge all failures.
+- **Outcome** PROVED. Uniform global risk includes startup and pilot error.
+- **Why it stops** Clocked source.
+- **Reopens if** Clock uncertainty.
+- **Where** [Proof](../03-research/phase-2229-priced-pole/LAW.md)
+
+### 2229-7 — Amplitude
+- **Target** Is amplitude dispensable?
+- **Idea** Scale the current. Match the gain.
+- **Outcome** NO-GO. Unknown pilot amplitude prevents electronics-only gain identification.
+- **Why it stops** Pilot alone.
+- **Reopens if** Joint data.
+- **Where** [Proof](../03-research/phase-2229-priced-pole/LAW.md)
+
+### 2229-8 — Replay
+- **Target** Which risk?
+- **Idea** Replay the path. Compare equal clocks.
+- **Outcome** NUMERICAL. Worst-case risk below .002791 versus single-cut lower above .003471.
+- **Why it stops** Model assumptions.
+- **Reopens if** Hardware validation.
+- **Where** [Proof](../03-research/phase-2229-priced-pole/LAW.md)

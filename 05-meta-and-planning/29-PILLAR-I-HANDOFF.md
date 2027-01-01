@@ -442,3 +442,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2227](../03-research/phase-2227-integrated-charge/LAW.md) Two alternating charge integrators retain the global single-cut separation with eight unresolved arrivals per bin under explicit noise and routing assumptions. Priority open.
 
 [2228](../03-research/phase-2228-synchronous-charge/LAW.md) Smooth harmonic integration removes subslot handoff under a linear current model and retains the global separation at bounded pole mismatch. Priority open.
+
+[2229](../03-research/phase-2229-priced-pole/LAW.md) A 2240-slot trusted calibration and startup budget retains global half-circle separation with unknown gain and current pole. Priority open.

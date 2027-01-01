@@ -10823,3 +10823,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | SC2228F | Mismatch permits disjoint sufficient tests. | PROVED | DERIVED | [Proof](../03-research/phase-2228-synchronous-charge/LAW.md) |
 | SC2228G | Full-slot risk below .003412 at .01 slot error. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2228-synchronous-charge/LAW.md) |
 | SC2228H | At 100 ps spacing the full-width certificate allows 1 ps pole mismatch. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2228-synchronous-charge/LAW.md) |
+| PP2229A | 97760 slots remain after calibration and startup. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2229-priced-pole/LAW.md) |
+| PP2229B | One complex response identifies gain and pole. | PROVED | DERIVED | [Proof](../03-research/phase-2229-priced-pole/LAW.md) |
+| PP2229C | Pole error below .085 slots on the good event. | PROVED | DERIVED | [Proof](../03-research/phase-2229-priced-pole/LAW.md) |
+| PP2229D | The radial cost uses only the transfer modulus error. | PROVED | DERIVED | [Proof](../03-research/phase-2229-priced-pole/LAW.md) |
+| PP2229E | Full-slot timing allows variance-sensitive bright rejection. | PROVED | DERIVED | [Proof](../03-research/phase-2229-priced-pole/LAW.md) |
+| PP2229F | Uniform global risk includes startup and pilot error. | PROVED | DERIVED | [Proof](../03-research/phase-2229-priced-pole/LAW.md) |
+| PP2229G | Unknown pilot amplitude prevents electronics-only gain identification. | NO-GO | DERIVED | [Proof](../03-research/phase-2229-priced-pole/LAW.md) |
+| PP2229H | Worst-case risk below .002791 versus single-cut lower above .003471. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2229-priced-pole/LAW.md) |
