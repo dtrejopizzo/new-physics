@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2269-equal-clock-tag/checks/control.py": ("de99915448837bb7ac6daa47185bfce204dfad18c1a36b156c6acee9e0adaef4", "03-research/phase-2269-equal-clock-tag/experiments/control.txt"),
     "03-research/phase-2268-finite-sector-risk/checks/control.py": ("85a34aa0147bd04804a62dbee58883e4e877d94e98f54af67ded0d346b1d9860", "03-research/phase-2268-finite-sector-risk/experiments/control.txt"),
     "03-research/phase-2267-sparse-port-calibration/checks/control.py": ("ff1bab92480a7d43963b9388f06f8909809b1c38a1375a4e54c9de22443f5ca2", "03-research/phase-2267-sparse-port-calibration/experiments/control.txt"),
     "03-research/phase-2266-heterogeneous-ports/checks/control.py": ("945b4a56b23b4f8dd81251802ddab4a0017a19e711045c02d11da70081d31b66", "03-research/phase-2266-heterogeneous-ports/experiments/control.txt"),

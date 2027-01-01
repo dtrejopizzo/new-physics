@@ -1,0 +1,5 @@
+angle mrad 0 tag upper ppm 70985 signal lower ppm 333333 relative reduction floor ppm 787047
+angle mrad 8 tag upper ppm 74806 signal lower ppm 176470 relative reduction floor ppm 576102
+angle mrad 10 tag upper ppm 75783 signal lower ppm 150000 relative reduction floor ppm 494782
+angle mrad 12 tag upper ppm 76769 signal lower ppm 128205 relative reduction floor ppm 401204
+angle mrad 15 tag upper ppm 78265 signal lower ppm 102564 relative reduction floor ppm 236924

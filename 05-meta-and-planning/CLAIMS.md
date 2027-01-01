@@ -11145,3 +11145,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | FS2268F | F bounds integrated risk uniformly. | PROVED | DERIVED | [Proof](../03-research/phase-2268-finite-sector-risk/LAW.md) |
 | FS2268G | Weak orientation defeats reliable total calibration, yet two direct cuts save over 40 percent in phase minimax risk against coarse sectors at .001 timing caps. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2268-finite-sector-risk/LAW.md) |
 | FS2268H | Equal-clock and physical validation remain open. | OPEN | DERIVED | [Proof](../03-research/phase-2268-finite-sector-risk/LAW.md) |
+| EC2269A | Finite kinetic form holds on the stated model. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2269-equal-clock-tag/LAW.md) |
+| EC2269B | Tag access differs after the same interaction. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2269-equal-clock-tag/LAW.md) |
+| EC2269C | Collective information is bounded by N H. | PROVED | DERIVED | [Proof](../03-research/phase-2269-equal-clock-tag/LAW.md) |
+| EC2269D | Worst risk is at least 1/(1+N H). | PROVED | DERIVED | [Proof](../03-research/phase-2269-equal-clock-tag/LAW.md) |
+| EC2269E | E gives a uniform finite field risk upper. | PROVED | DERIVED | [Proof](../03-research/phase-2269-equal-clock-tag/LAW.md) |
+| EC2269F | Tag access saves over 49 percent in worst integrated risk against collective post-contact signal readers at .010 radian tolerance and the specified timing box. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2269-equal-clock-tag/LAW.md) |
+| EC2269G | The ideal diagonal experiment admits classical phase noise. | NO-GO | DERIVED | [Proof](../03-research/phase-2269-equal-clock-tag/LAW.md) |
+| EC2269H | Hardware compatibility and coherent witnesses remain open. | OPEN | DERIVED | [Proof](../03-research/phase-2269-equal-clock-tag/LAW.md) |

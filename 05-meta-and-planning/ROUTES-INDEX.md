@@ -72458,3 +72458,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Timing specifications.
 - **Reopens if** Interaction test.
 - **Where** [Proof](../03-research/phase-2268-finite-sector-risk/LAW.md)
+
+### 2269-1 — Contact
+- **Target** What contact?
+- **Idea** Separate three lobes by nodes. Couple to orthogonal axes.
+- **Outcome** CONDITIONAL. Finite kinetic form holds on the stated model.
+- **Why it stops** Full line.
+- **Reopens if** Positive energy restriction.
+- **Where** [Proof](../03-research/phase-2269-equal-clock-tag/LAW.md)
+
+### 2269-2 — Resources
+- **Target** Which access?
+- **Idea** Grant joint signal processing. Hold the contact fixed.
+- **Outcome** CONDITIONAL. Tag access differs after the same interaction.
+- **Why it stops** Independent loss.
+- **Reopens if** Correlated loss.
+- **Where** [Proof](../03-research/phase-2269-equal-clock-tag/LAW.md)
+
+### 2269-3 — Gauge
+- **Target** How much can signals retain?
+- **Idea** Rotate environmental basis phases. Bound perpendicular derivatives.
+- **Outcome** PROVED. Collective information is bounded by N H.
+- **Why it stops** Specified source.
+- **Reopens if** Other interactions.
+- **Where** [Proof](../03-research/phase-2269-equal-clock-tag/LAW.md)
+
+### 2269-4 — Risk
+- **Target** Can global estimation evade it?
+- **Idea** Average over phases. Integrate by parts.
+- **Outcome** PROVED. Worst risk is at least 1/(1+N H).
+- **Why it stops** Lobe offsets.
+- **Reopens if** Known offsets.
+- **Where** [Proof](../03-research/phase-2269-equal-clock-tag/LAW.md)
+
+### 2269-5 — Tag
+- **Target** Can the tag readout tolerate errors?
+- **Idea** Bound complex mismatch. Propagate timing noise.
+- **Outcome** PROVED. E gives a uniform finite field risk upper.
+- **Why it stops** Timing box.
+- **Reopens if** Drift.
+- **Where** [Proof](../03-research/phase-2269-equal-clock-tag/LAW.md)
+
+### 2269-6 — Bounds
+- **Target** Does it separate?
+- **Idea** Enclose roots. Compare collective and tag risks.
+- **Outcome** NUMERICAL. Tag access saves over 49 percent in worst integrated risk against collective post-contact signal readers at .010 radian tolerance and the specified timing box.
+- **Why it stops** Conditional parameters.
+- **Reopens if** Physical validation.
+- **Where** [Proof](../03-research/phase-2269-equal-clock-tag/LAW.md)
+
+### 2269-7 — Classical
+- **Target** Is the record nonclassical?
+- **Idea** Simulate with phase signs. Disable contact.
+- **Outcome** NO-GO. The ideal diagonal experiment admits classical phase noise.
+- **Why it stops** Diagonal records.
+- **Reopens if** Coherent labels.
+- **Where** [Proof](../03-research/phase-2269-equal-clock-tag/LAW.md)
+
+### 2269-8 — Audit
+- **Target** Does this close the gate?
+- **Idea** Audit physical assumptions. Separate attribution.
+- **Outcome** OPEN. Hardware compatibility and coherent witnesses remain open.
+- **Why it stops** Model only.
+- **Reopens if** Device evidence.
+- **Where** [Proof](../03-research/phase-2269-equal-clock-tag/LAW.md)
