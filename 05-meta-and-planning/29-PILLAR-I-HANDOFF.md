@@ -450,3 +450,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2231](../03-research/phase-2231-adaptive-phase-cut/LAW.md) One causal role change beats the predetermined-cut floor even with bounded phase drift. Repeated interleaving versus feedback remains unresolved. Priority open.
 
 [2232](../03-research/phase-2232-causal-phase-value/LAW.md) A causal phase SDP and hidden-burst correction bracket ideal unflagged minimax risk within a factor of ten on the 333-block clock. Priority open.
+
+[2233](../03-research/phase-2233-passive-phase-kernel/LAW.md) Local occupation measurements place half-circle risk within four times the ideal causal optimum at 97 percent efficiency on the block clock. Priority open.

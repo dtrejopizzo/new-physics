@@ -70138,3 +70138,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Ideal processing.
 - **Reopens if** Electronic implementation.
 - **Where** [Proof](../03-research/phase-2232-causal-phase-value/LAW.md)
+
+### 2233-1 — Access
+- **Target** Which access?
+- **Idea** Mix rails locally. Count signs.
+- **Outcome** CONDITIONAL. Ideal loss-aware local readout fits the block clock.
+- **Why it stops** Fast axes.
+- **Reopens if** Finite bandwidth.
+- **Where** [Proof](../03-research/phase-2233-passive-phase-kernel/LAW.md)
+
+### 2233-2 — Decision
+- **Target** Which decisions?
+- **Idea** Gate on radius. Switch on first acceptance.
+- **Outcome** PROVED. Two counts per group suffice for the rule.
+- **Why it stops** Known loss.
+- **Reopens if** Drift.
+- **Where** [Proof](../03-research/phase-2233-passive-phase-kernel/LAW.md)
+
+### 2233-3 — Rotation
+- **Target** Why uniform?
+- **Idea** Rotate on 256 settings. Smooth the report.
+- **Outcome** PROVED. The error law has degree at most 72.
+- **Why it stops** Exact settings.
+- **Reopens if** Axis error.
+- **Where** [Proof](../03-research/phase-2233-passive-phase-kernel/LAW.md)
+
+### 2233-4 — Stopping
+- **Target** How to keep memory?
+- **Idea** Carry hidden endpoints. Freeze on second hit.
+- **Outcome** PROVED. Transfer products preserve the hidden Markov law.
+- **Why it stops** Stationarity.
+- **Reopens if** Different source.
+- **Where** [Proof](../03-research/phase-2233-passive-phase-kernel/LAW.md)
+
+### 2233-5 — Loss
+- **Target** Which loss?
+- **Idea** Integrate the harmonic density. Include fallback.
+- **Outcome** PROVED. All angular tails follow from 72 moments.
+- **Why it stops** This decoder.
+- **Reopens if** Different score.
+- **Where** [Proof](../03-research/phase-2233-passive-phase-kernel/LAW.md)
+
+### 2233-6 — Optimum
+- **Target** How close?
+- **Idea** Use the hidden-run lower bound. Simulate loss locally.
+- **Outcome** PROVED. Half-circle risk is within fourfold of the ideal optimum.
+- **Why it stops** No exact optimizer.
+- **Reopens if** Tighter converse.
+- **Where** [Proof](../03-research/phase-2233-passive-phase-kernel/LAW.md)
+
+### 2233-7 — Rounding
+- **Target** What rounding?
+- **Idea** Propagate lower masses. Bound Fourier errors.
+- **Outcome** PROVED. Absolute padding of 1e-9 suffices.
+- **Why it stops** Fixed grid.
+- **Reopens if** New precision.
+- **Where** [Proof](../03-research/phase-2233-passive-phase-kernel/LAW.md)
+
+### 2233-8 — Replay
+- **Target** Which certificate?
+- **Idea** Run integer transfers. Enclose angular tails.
+- **Outcome** NUMERICAL. At .97 efficiency half-circle risk is below .000071303.
+- **Why it stops** Ideal local controls.
+- **Reopens if** Electronic validation.
+- **Where** [Proof](../03-research/phase-2233-passive-phase-kernel/LAW.md)

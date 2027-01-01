@@ -1,0 +1,2 @@
+# Bibliography
+GS quant-ph 2025 index, 2027-01-01. Local, collective and single-readout phase estimation title queries returned [2505.17842](https://arxiv.org/abs/2505.17842), [2506.07684](https://arxiv.org/abs/2506.07684), [2506.15668](https://arxiv.org/abs/2506.15668) and [2506.18765](https://arxiv.org/abs/2506.18765). Title-level leads only. No result imported. Quantum phase estimation, phase-covariant measurements and stopping theory priority remain open.

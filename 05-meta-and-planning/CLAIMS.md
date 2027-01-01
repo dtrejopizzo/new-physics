@@ -10855,3 +10855,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | CV2232F | Ideal joint halves need only one role change. | PROVED | DERIVED | [Proof](../03-research/phase-2232-causal-phase-value/LAW.md) |
 | CV2232G | Two-state matrices price both bounds. | PROVED | DERIVED | [Proof](../03-research/phase-2232-causal-phase-value/LAW.md) |
 | CV2232H | Upper and lower differ by less than tenfold. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2232-causal-phase-value/LAW.md) |
+| PK2233A | Ideal loss-aware local readout fits the block clock. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2233-passive-phase-kernel/LAW.md) |
+| PK2233B | Two counts per group suffice for the rule. | PROVED | DERIVED | [Proof](../03-research/phase-2233-passive-phase-kernel/LAW.md) |
+| PK2233C | The error law has degree at most 72. | PROVED | DERIVED | [Proof](../03-research/phase-2233-passive-phase-kernel/LAW.md) |
+| PK2233D | Transfer products preserve the hidden Markov law. | PROVED | DERIVED | [Proof](../03-research/phase-2233-passive-phase-kernel/LAW.md) |
+| PK2233E | All angular tails follow from 72 moments. | PROVED | DERIVED | [Proof](../03-research/phase-2233-passive-phase-kernel/LAW.md) |
+| PK2233F | Half-circle risk is within fourfold of the ideal optimum. | PROVED | DERIVED | [Proof](../03-research/phase-2233-passive-phase-kernel/LAW.md) |
+| PK2233G | Absolute padding of 1e-9 suffices. | PROVED | DERIVED | [Proof](../03-research/phase-2233-passive-phase-kernel/LAW.md) |
+| PK2233H | At .97 efficiency half-circle risk is below .000071303. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2233-passive-phase-kernel/LAW.md) |

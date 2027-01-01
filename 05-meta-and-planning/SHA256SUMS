@@ -4578,3 +4578,5 @@ c728e86199d04d8eefc01cf23b8fea06526cdbf4346ef2339ade21bc9d33e442  03-research/ph
 80e22df7f49d87aedc3b33a965c9df57bfd45c4ad2311d85d9bf4d4831352b24  03-research/phase-2231-adaptive-phase-cut/experiments/control.txt
 a944057d56f0fa8ed5c7ec8135fc49e0392948dd47ee1b60c64afc0a888baeef  03-research/phase-2232-causal-phase-value/checks/control.py
 e3f841f76d59a195dc6f60f9f259e30f9d4d5263b31a5a6f65a9061d3c46b54b  03-research/phase-2232-causal-phase-value/experiments/control.txt
+c815c0e4841b72ce015a94b3d5d3332c0cf27d17f180efa0a9c74dee82b61c01  03-research/phase-2233-passive-phase-kernel/checks/control.py
+19fd05c1d02c975b288ee68058d3cb76c40443218b0d340be29af6c92e25e8c6  03-research/phase-2233-passive-phase-kernel/experiments/control.txt
