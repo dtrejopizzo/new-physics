@@ -11399,3 +11399,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | DM2294F | Matching adaptive exponent. | PROVED | DERIVED | [Proof](../03-research/phase-2294-delay-minimax/LAW.md) |
 | DM2294G | Sufficient tolerance E^(-1/2) N^(-3/4). | PROVED | DERIVED | [Proof](../03-research/phase-2294-delay-minimax/LAW.md) |
 | DM2294H | Positive energy packing open. | OPEN | DERIVED | [Proof](../03-research/phase-2294-delay-minimax/LAW.md) |
+| PA2295A | Trusted pair channel required. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2295-positive-aperture/LAW.md) |
+| PA2295B | Risk comparable to min(1,B^(3/5) N^(-1/5)) for B at least 200. | PROVED | DERIVED | [Proof](../03-research/phase-2295-positive-aperture/LAW.md) |
+| PA2295C | Arbitrary polynomial synthesis accuracy. | PROVED | DERIVED | [Proof](../03-research/phase-2295-positive-aperture/LAW.md) |
+| PA2295D | Gated packing retains order alpha. | PROVED | DERIVED | [Proof](../03-research/phase-2295-positive-aperture/LAW.md) |
+| PA2295E | Adaptive lower rate matches upper. | PROVED | DERIVED | [Proof](../03-research/phase-2295-positive-aperture/LAW.md) |
+| PA2295F | Uniform incident risk at least one eighth. | NO-GO | DERIVED | [Proof](../03-research/phase-2295-positive-aperture/LAW.md) |
+| PA2295G | 45 finite scale checks. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2295-positive-aperture/LAW.md) |
+| PA2295H | Background rate open. | OPEN | DERIVED | [Proof](../03-research/phase-2295-positive-aperture/LAW.md) |

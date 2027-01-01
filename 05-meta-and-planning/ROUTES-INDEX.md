@@ -74490,3 +74490,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** No aperture law here.
 - **Reopens if** Explicit source class.
 - **Where** [Proof](../03-research/phase-2294-delay-minimax/LAW.md)
+
+### 2295-1 — Interface
+- **Target** Model aperture
+- **Idea** Restrict positive packets. Count erasures.
+- **Outcome** CONDITIONAL. Trusted pair channel required.
+- **Why it stops** Empty ports.
+- **Reopens if** Filled background.
+- **Where** [Proof](../03-research/phase-2295-positive-aperture/LAW.md)
+
+### 2295-2 — Rate
+- **Target** Gated rate
+- **Idea** Use cosine shells. Condition on counted pairs.
+- **Outcome** PROVED. Risk comparable to min(1,B^(3/5) N^(-1/5)) for B at least 200.
+- **Why it stops** Ideal timing.
+- **Reopens if** Blur channel.
+- **Where** [Proof](../03-research/phase-2295-positive-aperture/LAW.md)
+
+### 2295-3 — Packets
+- **Target** Localize basis
+- **Idea** Periodize a bump. Compare orthogonal cuts.
+- **Outcome** PROVED. Arbitrary polynomial synthesis accuracy.
+- **Why it stops** Constants unspecified.
+- **Reopens if** Finite threshold.
+- **Where** [Proof](../03-research/phase-2295-positive-aperture/LAW.md)
+
+### 2295-4 — Packing
+- **Target** Pay carrier
+- **Idea** Mix translated cells. Bound second moment.
+- **Outcome** PROVED. Gated packing retains order alpha.
+- **Why it stops** Mean budget.
+- **Reopens if** Hard cap.
+- **Where** [Proof](../03-research/phase-2295-positive-aperture/LAW.md)
+
+### 2295-5 — Transfer
+- **Target** Transfer information
+- **Idea** Reveal erasures. Substitute only on pair flags.
+- **Outcome** PROVED. Adaptive lower rate matches upper.
+- **Why it stops** Two paths.
+- **Reopens if** Other receiver.
+- **Where** [Proof](../03-research/phase-2295-positive-aperture/LAW.md)
+
+### 2295-6 — Incident
+- **Target** Whole incident target
+- **Idea** Translate late component. Compare blank records.
+- **Outcome** NO-GO. Uniform incident risk at least one eighth.
+- **Why it stops** No time tightness.
+- **Reopens if** Time budget.
+- **Where** [Proof](../03-research/phase-2295-positive-aperture/LAW.md)
+
+### 2295-7 — Checks
+- **Target** Control constants
+- **Idea** Check centers. Bound weights.
+- **Outcome** NUMERICAL. 45 finite scale checks.
+- **Why it stops** No asymptotic certification by computation.
+- **Reopens if** Changed scales.
+- **Where** [Proof](../03-research/phase-2295-positive-aperture/LAW.md)
+
+### 2295-8 — Boundary
+- **Target** Filled sea
+- **Idea** Replace empty ports. Audit charge identification.
+- **Outcome** OPEN. Background rate open.
+- **Why it stops** No sea here.
+- **Reopens if** Explicit background experiment.
+- **Where** [Proof](../03-research/phase-2295-positive-aperture/LAW.md)
