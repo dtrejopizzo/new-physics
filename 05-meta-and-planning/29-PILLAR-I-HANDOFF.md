@@ -486,3 +486,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2249](../03-research/phase-2249-signed-risk/LAW.md) At 100000 preparations the plus triple reduces global squared chord risk by at least 6.86 percent against adaptive individual minus readers within the stated calibration box. Priority open.
 
 [2250](../03-research/phase-2250-blind-orientation/LAW.md) With unknown absolute orientation and tightly bounded relative geometry, 6000 standards suffice for a certified global risk separation above .96 percent. Priority open.
+
+[2251](../03-research/phase-2251-chiral-frame/LAW.md) Handedness and connected overlap signs permit source-only phase recovery. The exact rigid asymptotic risk ratio is 7/9 and near-coplanarity costs inverse squared singular scale. Priority open.

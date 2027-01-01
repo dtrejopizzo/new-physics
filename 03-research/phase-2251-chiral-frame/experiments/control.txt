@@ -1,0 +1,7 @@
+exception ceiling in trillionths 6
+mean squared chord risk ceiling ppm 828
+0 edges 4 residual assignments
+1 edges 2 residual assignments
+2 edges 1 residual assignments
+asymptotic worst risk constant 1000000/134657
+asymptotic worst risk constant 9000000/942599

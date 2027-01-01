@@ -1,0 +1,2 @@
+# Bibliography
+Read after design. Searched GS quant-ph index copies /tmp/1828-physics-audit.md and /tmp/1829-earlier.md on 2027-01-01 for quantum gloves, chirality and self-calibration. Title lead Manuel Unternährer and André Stefanov, Self-calibrating Optical Low-Coherence Reflectometry with Energy-Time Entangled Photons for Absolute Distance Measurements (2020), [2004.01772](https://arxiv.org/abs/2004.01772). Full versions, frame synchronization, invariant tomography and priority remain unchecked.

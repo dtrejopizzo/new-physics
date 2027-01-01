@@ -11000,3 +11000,12 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | BO2250F | The finite upper and lower bounds charge all standard and pilot attempts. | PROVED | DERIVED | [Proof](../03-research/phase-2250-blind-orientation/LAW.md) |
 | BO2250G | Unrestricted handedness without standards forces minimax chord risk two. | NO-GO | DERIVED | [Proof](../03-research/phase-2250-blind-orientation/LAW.md) |
 | BO2250H | With unknown absolute orientation and tightly bounded relative geometry, 6000 standards suffice for a certified global risk separation above .96 percent. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2250-blind-orientation/LAW.md) |
+| CF2251A | The experiment permits arbitrary unknown rotations and known handedness. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2251-chiral-frame/LAW.md) |
+| CF2251B | Joint sign inversions exhaust the fibres before geometry constraints. | PROVED | DERIVED | [Proof](../03-research/phase-2251-chiral-frame/LAW.md) |
+| CF2251C | A connected graph and handedness fix all signs, while handedness alone leaves four. | PROVED | DERIVED | [Proof](../03-research/phase-2251-chiral-frame/LAW.md) |
+| CF2251D | The concentration bound includes count shortfalls. | PROVED | DERIVED | [Proof](../03-research/phase-2251-chiral-frame/LAW.md) |
+| CF2251E | Signed alignment is stable on the stated success event. | PROVED | DERIVED | [Proof](../03-research/phase-2251-chiral-frame/LAW.md) |
+| CF2251F | The exact rigid minimax constant is three divided by survival, squared minimum visibility and retention. | PROVED | DERIVED | [Proof](../03-research/phase-2251-chiral-frame/LAW.md) |
+| CF2251G | Pointwise identifiability allows uniform risk two without a shape floor. | NO-GO | DERIVED | [Proof](../03-research/phase-2251-chiral-frame/LAW.md) |
+| CF2251H | Handedness and connected overlap signs permit source-only phase recovery. The exact rigid asymptotic risk ratio is 7/9 and near-coplanarity costs inverse squared singular scale. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2251-chiral-frame/LAW.md) |
+| CF2251I | Uniform consistency requires and suffices that N times squared minimum singular floor diverge in the positive-overlap class. | PROVED | DERIVED | [Proof](../03-research/phase-2251-chiral-frame/LAW.md) |

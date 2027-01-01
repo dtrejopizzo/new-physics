@@ -71298,3 +71298,75 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Tight relative tolerance.
 - **Reopens if** Shape audit.
 - **Where** [Proof](../03-research/phase-2250-blind-orientation/LAW.md)
+
+### 2251-1 — Access
+- **Target** Which standards remain?
+- **Idea** Remove phase pilots. Retain calibrated quadratures.
+- **Outcome** CONDITIONAL. The experiment permits arbitrary unknown rotations and known handedness.
+- **Why it stops** Stable analyzer.
+- **Reopens if** Unknown offset.
+- **Where** [Proof](../03-research/phase-2251-chiral-frame/LAW.md)
+
+### 2251-2 — Fibres
+- **Target** What is observed?
+- **Idea** Assemble real matrices. Factor their unit directions.
+- **Outcome** PROVED. Joint sign inversions exhaust the fibres before geometry constraints.
+- **Why it stops** Delayed time label.
+- **Reopens if** Coherent temporal access.
+- **Where** [Proof](../03-research/phase-2251-chiral-frame/LAW.md)
+
+### 2251-3 — Signs
+- **Target** Which signs suffice?
+- **Idea** Connect supplied signs. Use determinant parity.
+- **Outcome** PROVED. A connected graph and handedness fix all signs, while handedness alone leaves four.
+- **Why it stops** Independent axes.
+- **Reopens if** Singular shape.
+- **Where** [Proof](../03-research/phase-2251-chiral-frame/LAW.md)
+
+### 2251-4 — Sampling
+- **Target** How to sample?
+- **Idea** Balance six settings. Bound matrix errors.
+- **Outcome** PROVED. The concentration bound includes count shortfalls.
+- **Why it stops** Independent trials.
+- **Reopens if** Memory.
+- **Where** [Proof](../03-research/phase-2251-chiral-frame/LAW.md)
+
+### 2251-5 — Alignment
+- **Target** Can signs be stable?
+- **Idea** Control singular lines. Bound the determinant perturbation.
+- **Outcome** PROVED. Signed alignment is stable on the stated success event.
+- **Why it stops** Uniform shape floor.
+- **Reopens if** Vanishing floor.
+- **Where** [Proof](../03-research/phase-2251-chiral-frame/LAW.md)
+
+### 2251-6 — Cost
+- **Target** What is the learning cost?
+- **Idea** Spend a vanishing pilot fraction. Weight the main correction.
+- **Outcome** PROVED. The exact rigid minimax constant is three divided by survival, squared minimum visibility and retention.
+- **Why it stops** Asymptotic.
+- **Reopens if** Finite separation.
+- **Where** [Proof](../03-research/phase-2251-chiral-frame/LAW.md)
+
+### 2251-7 — Limits
+- **Target** Does identifiability imply uniformity?
+- **Idea** Reflect nearly planar axes. Negate and shift phases.
+- **Outcome** NO-GO. Pointwise identifiability allows uniform risk two without a shape floor.
+- **Why it stops** Nearly singular frames.
+- **Reopens if** Explicit shape floor.
+- **Where** [Proof](../03-research/phase-2251-chiral-frame/LAW.md)
+
+### 2251-8 — Replay
+- **Target** What is certified?
+- **Idea** Evaluate moments and tails. Enumerate signs.
+- **Outcome** NUMERICAL. Handedness and connected overlap signs permit source-only phase recovery. The exact rigid asymptotic risk ratio is 7/9 and near-coplanarity costs inverse squared singular scale.
+- **Why it stops** No finite risk gap certified.
+- **Reopens if** Sharper estimator.
+- **Where** [Proof](../03-research/phase-2251-chiral-frame/LAW.md)
+
+### 2251-9 — Threshold
+- **Target** How fast can the shape floor vanish?
+- **Idea** Bound determinant errors. Compare antipodal relative entropy.
+- **Outcome** PROVED. Uniform consistency requires and suffices that N times squared minimum singular floor diverge in the positive-overlap class.
+- **Why it stops** Fixed overlap margin.
+- **Reopens if** Shrinking overlaps.
+- **Where** [Proof](../03-research/phase-2251-chiral-frame/LAW.md)

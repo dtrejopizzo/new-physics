@@ -4614,3 +4614,5 @@ e7c2633e7bc9a55877c6d77892f4ee6d63ce5a8f479c78cd706665a4f2129727  03-research/ph
 a66f80ad4bcadf0810b88d218d17b192661a8c60f14ea847e5315d290c6b895f  03-research/phase-2249-signed-risk/experiments/control.txt
 5a6a0f031db2eecdcac6956deba09c9a553cb6f20c795123f77e77f4968a4d0a  03-research/phase-2250-blind-orientation/checks/control.py
 57349ab2c0cd72594fa4139b06840cb95da7eec11cea754f23ad3fab693c26c7  03-research/phase-2250-blind-orientation/experiments/control.txt
+fa9fa082c187da3e6c393bb3b4c9467c841136cbbb1580154870b1cdb3b1be91  03-research/phase-2251-chiral-frame/checks/control.py
+c61355b9534e380de1f88fe2abe6ce599445ed99916632d51902a1ed73cd8317  03-research/phase-2251-chiral-frame/experiments/control.txt
