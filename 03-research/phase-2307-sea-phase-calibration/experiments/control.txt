@@ -1,0 +1,1 @@
+8 exact anchor and phase cases, 4 grids, exposure exponent

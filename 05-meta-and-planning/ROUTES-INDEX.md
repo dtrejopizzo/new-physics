@@ -75290,3 +75290,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Scalar argument only.
 - **Reopens if** Profile class.
 - **Where** [Proof](../03-research/phase-2306-blind-gain/LAW.md)
+
+### 2307-1 — Contract
+- **Target** Nuisance
+- **Idea** Separate fixed profiles. Allow scalar drift.
+- **Outcome** CONDITIONAL. Known filled half-line and profile bounds required.
+- **Why it stops** Exact sea.
+- **Reopens if** Occupation law.
+- **Where** [Proof](../03-research/phase-2307-sea-phase-calibration/LAW.md)
+
+### 2307-2 — Kernel
+- **Target** Kernel
+- **Idea** Separate hats. Polarize blank bits.
+- **Outcome** PROVED. Bounded bias order h and second moment order inverse fifth power.
+- **Why it stops** Known kernel.
+- **Reopens if** Distorted kernel.
+- **Where** [Proof](../03-research/phase-2307-sea-phase-calibration/LAW.md)
+
+### 2307-3 — Exposure
+- **Target** Exposure
+- **Idea** Sample edges privately. Weight scores.
+- **Outcome** PROVED. Order J to the eighth calibration blocks suffice.
+- **Why it stops** Not necessary cost.
+- **Reopens if** Improved allocation.
+- **Where** [Proof](../03-research/phase-2307-sea-phase-calibration/LAW.md)
+
+### 2307-4 — Shape
+- **Target** Shape
+- **Idea** Recover triangle. Propagate along short paths.
+- **Outcome** PROVED. Relative profiles recovered in mean squared integral order inverse J squared.
+- **Why it stops** No absolute phase.
+- **Reopens if** Additional reference.
+- **Where** [Proof](../03-research/phase-2307-sea-phase-calibration/LAW.md)
+
+### 2307-5 — Risk
+- **Target** Risk
+- **Idea** Estimate dressed density. Invert profiles.
+- **Outcome** PROVED. Sharp inverse tenth-root rate retained.
+- **Why it stops** Static profile.
+- **Reopens if** Shape drift.
+- **Where** [Proof](../03-research/phase-2307-sea-phase-calibration/LAW.md)
+
+### 2307-6 — Gauge
+- **Target** Gauge
+- **Idea** Translate spectrum. Compensate drive.
+- **Outcome** NO-GO. Vacuum or movable edge hides phase ramp.
+- **Why it stops** Changed nuisance class.
+- **Reopens if** External anchor.
+- **Where** [Proof](../03-research/phase-2307-sea-phase-calibration/LAW.md)
+
+### 2307-7 — Checks
+- **Target** Checks
+- **Idea** Enumerate complex products. Check grids.
+- **Outcome** NUMERICAL. Eight exact phase cases.
+- **Why it stops** Finite control.
+- **Reopens if** Changed graph.
+- **Where** [Proof](../03-research/phase-2307-sea-phase-calibration/LAW.md)
+
+### 2307-8 — Temperature
+- **Target** Temperature
+- **Idea** Perturb occupations. Compare kernels.
+- **Outcome** OPEN. Unknown shape open.
+- **Why it stops** Exact edge model.
+- **Reopens if** Specified shape class.
+- **Where** [Proof](../03-research/phase-2307-sea-phase-calibration/LAW.md)

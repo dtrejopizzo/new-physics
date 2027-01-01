@@ -11499,3 +11499,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | BG2306F | Leaked roles break common factor. | NO-GO | DERIVED | [Proof](../03-research/phase-2306-blind-gain/LAW.md) |
 | BG2306G | Six adaptive moment pairs. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2306-blind-gain/LAW.md) |
 | BG2306H | Identifiability open. | OPEN | DERIVED | [Proof](../03-research/phase-2306-blind-gain/LAW.md) |
+| SP2307A | Known filled half-line and profile bounds required. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2307-sea-phase-calibration/LAW.md) |
+| SP2307B | Bounded bias order h and second moment order inverse fifth power. | PROVED | DERIVED | [Proof](../03-research/phase-2307-sea-phase-calibration/LAW.md) |
+| SP2307C | Order J to the eighth calibration blocks suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2307-sea-phase-calibration/LAW.md) |
+| SP2307D | Relative profiles recovered in mean squared integral order inverse J squared. | PROVED | DERIVED | [Proof](../03-research/phase-2307-sea-phase-calibration/LAW.md) |
+| SP2307E | Sharp inverse tenth-root rate retained. | PROVED | DERIVED | [Proof](../03-research/phase-2307-sea-phase-calibration/LAW.md) |
+| SP2307F | Vacuum or movable edge hides phase ramp. | NO-GO | DERIVED | [Proof](../03-research/phase-2307-sea-phase-calibration/LAW.md) |
+| SP2307G | Eight exact phase cases. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2307-sea-phase-calibration/LAW.md) |
+| SP2307H | Unknown shape open. | OPEN | DERIVED | [Proof](../03-research/phase-2307-sea-phase-calibration/LAW.md) |
