@@ -1,0 +1,1 @@
+677 scale comparisons and pair efficiency checked

@@ -1,0 +1,2 @@
+# Prior screen
+2027-01-01. Local GS physics snapshot 1828-physics-audit.md searched for quantum memory and perfect absorption. Nearby title only, Rodrigo S. Sousa, Priscila G.M. dos Santos, Tiago M.L. Veras, Wilson R. de Oliveira and Adenilton J. da Silva, [Parametric Probabilistic Quantum Memory](https://arxiv.org/abs/2001.04798) (2020). No result imported. Read after design. Full input-output synthesis and electronic implementation priority audit pending.

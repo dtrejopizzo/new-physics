@@ -11431,3 +11431,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | SR2298F | Sector dephasing loses general memory coherence. | NO-GO | DERIVED | [Proof](../03-research/phase-2298-sparse-sea-readout/LAW.md) |
 | SR2298G | 9315 dimension checks. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2298-sparse-sea-readout/LAW.md) |
 | SR2298H | Physical cost open. | OPEN | DERIVED | [Proof](../03-research/phase-2298-sparse-sea-readout/LAW.md) |
+| CL2299A | Trusted Markov interface required. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2299-causal-split-loader/LAW.md) |
+| CL2299B | Pair yield multiplier one sixteenth. | PROVED | DERIVED | [Proof](../03-research/phase-2299-causal-split-loader/LAW.md) |
+| CL2299C | Average occupation still vanishes. | PROVED | DERIVED | [Proof](../03-research/phase-2299-causal-split-loader/LAW.md) |
+| CL2299D | Explicit jitter tolerance preserves upper power. | PROVED | DERIVED | [Proof](../03-research/phase-2299-causal-split-loader/LAW.md) |
+| CL2299E | Action at most twice register dimension times log two. | PROVED | DERIVED | [Proof](../03-research/phase-2299-causal-split-loader/LAW.md) |
+| CL2299F | Unit singular value impossible at finite action. | NO-GO | DERIVED | [Proof](../03-research/phase-2299-causal-split-loader/LAW.md) |
+| CL2299G | 677 comparisons. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2299-causal-split-loader/LAW.md) |
+| CL2299H | Fixed action consistency unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2299-causal-split-loader/LAW.md) |

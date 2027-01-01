@@ -588,3 +588,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2297](../03-research/phase-2297-modular-memory/LAW.md) Single-projection amplitude preservation costs squared logarithmic sea occupation. Full-sea trace risk admits an inverse fifth-root upper rate up to logarithms. Priority open.
 
 [2298](../03-research/phase-2298-sparse-sea-readout/LAW.md) Two coherent memory settings remove the logarithmic risk overhead with vanishing average sea occupation under ideal conversion. Priority open.
+
+[2299](../03-research/phase-2299-causal-split-loader/LAW.md) Causal Markov capture and release retain the upper rate with explicit growing slew, register and clock requirements. Priority open.

@@ -74746,3 +74746,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Formal isometries.
 - **Reopens if** Control budget.
 - **Where** [Proof](../03-research/phase-2298-sparse-sea-readout/LAW.md)
+
+### 2299-1 — Interface
+- **Target** Set dynamics
+- **Idea** Load a register. Release to an empty line.
+- **Outcome** CONDITIONAL. Trusted Markov interface required.
+- **Why it stops** No filled release line.
+- **Reopens if** Different reservoir.
+- **Where** [Proof](../03-research/phase-2299-causal-split-loader/LAW.md)
+
+### 2299-2 — Transfer
+- **Target** Transfer
+- **Idea** Solve backward capture. Reverse coupling for emission.
+- **Outcome** PROVED. Pair yield multiplier one sixteenth.
+- **Why it stops** Loss.
+- **Reopens if** Other efficiency.
+- **Where** [Proof](../03-research/phase-2299-causal-split-loader/LAW.md)
+
+### 2299-3 — Taper
+- **Target** Taper
+- **Idea** Ramp edges. Bound sea perturbation.
+- **Outcome** PROVED. Average occupation still vanishes.
+- **Why it stops** Growing bandwidth.
+- **Reopens if** Fixed response.
+- **Where** [Proof](../03-research/phase-2299-causal-split-loader/LAW.md)
+
+### 2299-4 — Clock
+- **Target** Clock
+- **Idea** Use Lipschitz outputs. Charge simultaneous errors.
+- **Outcome** PROVED. Explicit jitter tolerance preserves upper power.
+- **Why it stops** Exact delays.
+- **Reopens if** Delay errors.
+- **Where** [Proof](../03-research/phase-2299-causal-split-loader/LAW.md)
+
+### 2299-5 — Resources
+- **Target** Resources
+- **Idea** Bound derivatives. Integrate determinant.
+- **Outcome** PROVED. Action at most twice register dimension times log two.
+- **Why it stops** Conditional drive only.
+- **Reopens if** Device parameters.
+- **Where** [Proof](../03-research/phase-2299-causal-split-loader/LAW.md)
+
+### 2299-6 — Perfect
+- **Target** Perfect capture
+- **Idea** Check determinant. Require full transfer.
+- **Outcome** NO-GO. Unit singular value impossible at finite action.
+- **Why it stops** Markov model.
+- **Reopens if** Different coupling.
+- **Where** [Proof](../03-research/phase-2299-causal-split-loader/LAW.md)
+
+### 2299-7 — Checks
+- **Target** Check
+- **Idea** Enumerate scales. Check efficiency.
+- **Outcome** NUMERICAL. 677 comparisons.
+- **Why it stops** Finite grid.
+- **Reopens if** New schedule.
+- **Where** [Proof](../03-research/phase-2299-causal-split-loader/LAW.md)
+
+### 2299-8 — Boundary
+- **Target** Necessity
+- **Idea** Bound action. Trade samples for modes.
+- **Outcome** OPEN. Fixed action consistency unresolved.
+- **Why it stops** Growing resources.
+- **Reopens if** Bounded schedule.
+- **Where** [Proof](../03-research/phase-2299-causal-split-loader/LAW.md)

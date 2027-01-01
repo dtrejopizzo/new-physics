@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2299-causal-split-loader/checks/control.py": ("73e35006ff95cd810896504ba780b4a05855b15dadc94d544f3f881998cd2d75", "03-research/phase-2299-causal-split-loader/experiments/control.txt"),
     "03-research/phase-2298-sparse-sea-readout/checks/control.py": ("f2e6038581eb26c7ddb158fb7135161c74f8762952b5a7c0e8cba1cc487fd363", "03-research/phase-2298-sparse-sea-readout/experiments/control.txt"),
     "03-research/phase-2297-modular-memory/checks/control.py": ("214034e0dcb52ecf4b9184caaaeb0155fc1bdc3a940098f2f4190694b8189ef5", "03-research/phase-2297-modular-memory/experiments/control.txt"),
     "03-research/phase-2296-sea-contrast/checks/control.py": ("cfb2c019aa08af1a809c808e11354a45122f83c32c9d66dca092c7ffa7cdc298", "03-research/phase-2296-sea-contrast/experiments/control.txt"),
