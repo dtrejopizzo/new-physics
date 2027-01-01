@@ -4746,3 +4746,5 @@ b4d03fa775d6cc0490af93598478cb87d3d970ed43718044154a70f60524c909  03-research/ph
 73b49e57f39d09255e5242c4fc9c6c87780da52a858b2f2648183435ef47fdec  03-research/phase-2315-hidden-carrier/experiments/control.txt
 e3dd9573bf8762e5b4e4c96114e04167376da1bd5e8493c1da11f1cb0a2ee581  03-research/phase-2316-mirror-search/checks/control.py
 20c0a937f3f91f7b85116ac3ac5f111057225982b6f382163db0be0099dccb08  03-research/phase-2316-mirror-search/experiments/control.txt
+b4a9268c38c8ed2142c59ae6cf8d91e1f0f1592dd48b3f48cdd239327f19d35c  03-research/phase-2317-dense-sweep/checks/control.py
+3eec983d492078b21cbade02d6213549159dd39695d9de5fbeec52cee7cc6163  03-research/phase-2317-dense-sweep/experiments/control.txt

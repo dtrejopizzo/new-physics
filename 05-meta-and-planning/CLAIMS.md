@@ -11577,3 +11577,8 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | MS2316C | Uniform vanishing error before K⁵. | PROVED | DERIVED | [Proof](../03-research/phase-2316-mirror-search/LAW.md) |
 | MS2316D | Average total variation tends to one. | NO-GO | DERIVED | [Proof](../03-research/phase-2316-mirror-search/LAW.md) |
 | MS2316E | Exact finite tree checks. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2316-mirror-search/LAW.md) |
+| DS2317A | Dense two-site cells under nominal hardware. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2317-dense-sweep/LAW.md) |
+| DS2317B | Scaled probability remainder O(K^−2). | PROVED | DERIVED | [Proof](../03-research/phase-2317-dense-sweep/LAW.md) |
+| DS2317C | Vanishing bit fraction in O(K⁷ log⁴ K). | PROVED | DERIVED | [Proof](../03-research/phase-2317-dense-sweep/LAW.md) |
+| DS2317D | Half error lower bound up to o(1) below K⁷ log² K in little-o sense. | PROVED | DERIVED | [Proof](../03-research/phase-2317-dense-sweep/LAW.md) |
+| DS2317E | Exact ideal decoding through ten cells. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2317-dense-sweep/LAW.md) |

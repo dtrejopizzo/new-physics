@@ -75914,3 +75914,43 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** No noise.
 - **Reopens if** Changed tree.
 - **Where** [Proof](../03-research/phase-2316-mirror-search/LAW.md)
+
+### 2317-1 — Scope
+- **Target** Scope
+- **Idea** Restrict to fixed envelope sweeps. Add a known upper pilot.
+- **Outcome** CONDITIONAL. Dense two-site cells under nominal hardware.
+- **Why it stops** Blank only.
+- **Reopens if** Other settings.
+- **Where** [Proof](../03-research/phase-2317-dense-sweep/LAW.md)
+
+### 2317-2 — Reduction
+- **Target** Reduction
+- **Idea** Separate harmonic bands. Bound survival.
+- **Outcome** PROVED. Scaled probability remainder O(K^−2).
+- **Why it stops** Fixed positive temperature.
+- **Reopens if** Overlapping bands.
+- **Where** [Proof](../03-research/phase-2317-dense-sweep/LAW.md)
+
+### 2317-3 — Decoding
+- **Target** Decoding
+- **Idea** Orthogonalize translates. Round midpoint contrasts.
+- **Outcome** PROVED. Vanishing bit fraction in O(K⁷ log⁴ K).
+- **Why it stops** Known pilot.
+- **Reopens if** Unknown pilot.
+- **Where** [Proof](../03-research/phase-2317-dense-sweep/LAW.md)
+
+### 2317-4 — Converse
+- **Target** Converse
+- **Idea** Sum neighboring divergences. Remove inadmissible vertices.
+- **Outcome** PROVED. Half error lower bound up to o(1) below K⁷ log² K in little-o sense.
+- **Why it stops** Sweep only.
+- **Reopens if** General commands.
+- **Where** [Proof](../03-research/phase-2317-dense-sweep/LAW.md)
+
+### 2317-5 — Checks
+- **Target** Checks
+- **Idea** Enumerate sites. Count edges.
+- **Outcome** NUMERICAL. Exact ideal decoding through ten cells.
+- **Why it stops** Sharp diagonal only.
+- **Reopens if** Changed grid.
+- **Where** [Proof](../03-research/phase-2317-dense-sweep/LAW.md)
