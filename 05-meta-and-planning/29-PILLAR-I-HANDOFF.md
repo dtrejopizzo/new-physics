@@ -544,3 +544,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2278](../03-research/phase-2278-damped-exchange/LAW.md) Three lengths retain squared risk order N^(−2/9) for Lipschitz damping. Arbitrary measurable damping requires growing menus and gives sharp order (log log N/log N)². Priority open.
 
 [2279](../03-research/phase-2279-multiscale-damping/LAW.md) The regular exchange rate holds for equal damping exponents at least 3/5 and fails below 1/3 even with adaptive bounded lengths. Priority open.
+
+[2280](../03-research/phase-2280-replicated-correction/LAW.md) Sharp regular order for equal exponents at least 1/2. The proposed extension to 3/7 fails its variance test. The threshold remains open. Priority open.

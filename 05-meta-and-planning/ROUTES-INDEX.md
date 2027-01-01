@@ -73178,3 +73178,83 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Gap persists.
 - **Reopens if** Higher-order corrections.
 - **Where** [Proof](../03-research/phase-2279-multiscale-damping/LAW.md)
+
+### 2280-1 — Contract
+- **Target** What is observed?
+- **Idea** Keep three lengths. Charge split blocks.
+- **Outcome** CONDITIONAL. Requires independent copies.
+- **Why it stops** Model only.
+- **Reopens if** Other readouts.
+- **Where** [Proof](../03-research/phase-2280-replicated-correction/LAW.md)
+
+### 2280-2 — Bias
+- **Target** Can bias be cancelled?
+- **Idea** Fit intermediate ratios. Add fine residual squares.
+- **Outcome** PROVED. Population correction leaves O(s h²) bias.
+- **Why it stops** Unknown denominator.
+- **Reopens if** Replicated inverse.
+- **Where** [Proof](../03-research/phase-2280-replicated-correction/LAW.md)
+
+### 2280-3 — Inverse
+- **Target** How estimate inverse?
+- **Idea** Take medians. Multiply independent factors.
+- **Outcome** PROVED. Fixed splits suffice for k at most two.
+- **Why it stops** Large constants.
+- **Reopens if** Different grids.
+- **Where** [Proof](../03-research/phase-2280-replicated-correction/LAW.md)
+
+### 2280-4 — Variance
+- **Target** Do correlations matter?
+- **Idea** Compress tensor covariances. Bound centered products.
+- **Outcome** PROVED. Variance O(h⁶) for k at most two.
+- **Why it stops** Grid dependent.
+- **Reopens if** Compressed masks.
+- **Where** [Proof](../03-research/phase-2280-replicated-correction/LAW.md)
+
+### 2280-5 — Sharpness
+- **Target** What is sharp?
+- **Idea** Clip transformed ratios. Apply zero damping converse.
+- **Outcome** PROVED. Regular order for t at least 1/2.
+- **Why it stops** Unresolved below.
+- **Reopens if** Better statistic.
+- **Where** [Proof](../03-research/phase-2280-replicated-correction/LAW.md)
+
+### 2280-6 — Control
+- **Target** Check powers?
+- **Idea** Audit rational exponents. Preserve failed condition.
+- **Outcome** NUMERICAL. 200 scale checks and regression pass.
+- **Why it stops** Finite.
+- **Reopens if** Changed law.
+- **Where** [Proof](../03-research/phase-2280-replicated-correction/LAW.md)
+
+### 2280-7 — Square
+- **Target** Reuse block?
+- **Idea** Square one residual. Compare expectation.
+- **Outcome** NO-GO. Single square has variance bias.
+- **Why it stops** Naive substitution.
+- **Reopens if** Noise subtraction.
+- **Where** [Proof](../03-research/phase-2280-replicated-correction/LAW.md)
+
+### 2280-8 — Gap
+- **Target** Where is threshold?
+- **Idea** Compare bounds. Check endpoint.
+- **Outcome** OPEN. Infimum in [1/3,1/2].
+- **Why it stops** Gap.
+- **Reopens if** Compressed quadratic probes.
+- **Where** [Proof](../03-research/phase-2280-replicated-correction/LAW.md)
+
+### 2280-9 — Budget
+- **Target** Below half?
+- **Idea** Increase sample power. Rebalance grids.
+- **Outcome** PROVED. Upper exponent 2/(5+2/t) for 1/3<t<1/2.
+- **Why it stops** No matching converse.
+- **Reopens if** Sharper rate.
+- **Where** [Proof](../03-research/phase-2280-replicated-correction/ENDPOINT.md)
+
+### 2280-10 — Failure
+- **Target** Is product variance real?
+- **Idea** Project onto two noise blocks. Lower bound tensor covariance.
+- **Outcome** NO-GO. Original split fails variance requirement below half toward 3/7.
+- **Why it stops** Intermediate statistic only.
+- **Reopens if** Other design.
+- **Where** [Proof](../03-research/phase-2280-replicated-correction/ENDPOINT.md)

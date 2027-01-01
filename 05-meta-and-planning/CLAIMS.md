@@ -11235,3 +11235,13 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | MD2279F | One hundred grid points and identities pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2279-multiscale-damping/LAW.md) |
 | MD2279G | Regular order impossible below beta 1/3. | NO-GO | DERIVED | [Proof](../03-research/phase-2279-multiscale-damping/LAW.md) |
 | MD2279H | Equal-exponent threshold bracketed by 1/3 and 3/5. | OPEN | DERIVED | [Proof](../03-research/phase-2279-multiscale-damping/LAW.md) |
+| RC2280A | Requires independent copies. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2280-replicated-correction/LAW.md) |
+| RC2280B | Population correction leaves O(s h²) bias. | PROVED | DERIVED | [Proof](../03-research/phase-2280-replicated-correction/LAW.md) |
+| RC2280C | Fixed splits suffice for k at most two. | PROVED | DERIVED | [Proof](../03-research/phase-2280-replicated-correction/LAW.md) |
+| RC2280D | Variance O(h⁶) for k at most two. | PROVED | DERIVED | [Proof](../03-research/phase-2280-replicated-correction/LAW.md) |
+| RC2280E | Regular order for t at least 1/2. | PROVED | DERIVED | [Proof](../03-research/phase-2280-replicated-correction/LAW.md) |
+| RC2280F | 200 scale checks and regression pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2280-replicated-correction/LAW.md) |
+| RC2280G | Single square has variance bias. | NO-GO | DERIVED | [Proof](../03-research/phase-2280-replicated-correction/LAW.md) |
+| RC2280H | Infimum in [1/3,1/2]. | OPEN | DERIVED | [Proof](../03-research/phase-2280-replicated-correction/LAW.md) |
+| RC2280I | Upper exponent 2/(5+2/t) for 1/3<t<1/2. | PROVED | DERIVED | [Proof](../03-research/phase-2280-replicated-correction/ENDPOINT.md) |
+| RC2280J | Original split fails variance requirement below half toward 3/7. | NO-GO | DERIVED | [Proof](../03-research/phase-2280-replicated-correction/ENDPOINT.md) |

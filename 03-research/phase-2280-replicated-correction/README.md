@@ -1,0 +1,13 @@
+# Replicated correction
+## Question
+Can independent quadratic residual measurements retain the regular exchange rate for every equal Hölder exponent above 3/7 with unknown measurable visibility?
+## Closing criterion
+Require an explicit bounded-length estimator with all replicas charged and a matching adaptive converse, or a counterexample to that rate. Leave open on an unbounded denominator error.
+## Starting point
+[Multiscale damping](../phase-2279-multiscale-damping/LAW.md) leaves a variance bias in fine pilot fits.
+## Status
+OPEN
+## Reading order
+[Design](DESIGN.md), [screen](bibliography/), [checks](checks/), [results](experiments/).
+
+Sharp regular order for equal exponents at least 1/2. The proposed extension to 3/7 fails its variance test. The threshold remains open. Read [proof](LAW.md) and [failed extension](ENDPOINT.md). Routes 2280-1 through 10.

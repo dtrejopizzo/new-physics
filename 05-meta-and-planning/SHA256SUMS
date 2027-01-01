@@ -4672,3 +4672,5 @@ efcb264048b6f11e43374d1e8abd51fa7315bffcca86e236d9bb503e3d7340c9  03-research/ph
 e57f10dd8fb171436353f417e8c648ec3b1f411f41292de81848e7dc2f48777e  03-research/phase-2278-damped-exchange/experiments/control.txt
 831be62c45d53bda903010001eafe9f95c44f2faf529d61369bec81dc43dd4f1  03-research/phase-2279-multiscale-damping/checks/control.py
 14196f8d752b7582a1b0a912b40fc09649e865d96018a085745a4ce944ab3f63  03-research/phase-2279-multiscale-damping/experiments/control.txt
+3c3dd42d9c4c658aaf5d298a44043050bd8bc9323f233c528f83872ffe7beeb8  03-research/phase-2280-replicated-correction/checks/control.py
+6f51bb7b7b06accf5c2aa98fd7429673d5babc815840fcdc0f2f40f4475e7856  03-research/phase-2280-replicated-correction/experiments/control.txt

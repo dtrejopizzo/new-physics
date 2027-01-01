@@ -1,0 +1,2 @@
+# Prior screen
+2027-01-01. Local GS physics snapshot 1828-physics-audit.md. Title search U-statistic, higher-order bias and quadratic functional. Xinyu Song, [Batched and Complete U-Statistics for Trace-Polynomial Estimation from Classical Shadows](https://arxiv.org/abs/2608.22962), indexed 2026, title only, adjacent replicated estimation. No theorem imported. Read before proof. Full versions, nonparametric higher-order influence functions and independent priority remain open.
