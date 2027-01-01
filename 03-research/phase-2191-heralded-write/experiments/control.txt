@@ -1,0 +1,7 @@
+boundary and power floor millionths 14622 962764
+risk and selected ceiling millionths 3299991 3319235
+skip size ceiling billionths, power floor millionths 1125 998354
+joint power floor millionths 961118
+pair retention floor millionths 960191
+endpoint conditional on both ceiling millionths 3324916
+pointers and rail opportunities 600000 1800000

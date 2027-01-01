@@ -10519,3 +10519,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | CR2190F | Shared estimator uses both calibration and data blocks. | PROVED | DERIVED | [Proof](../03-research/phase-2190-complementary-rails/LAW.md) |
 | CR2190G | A common logical write failure below one percent destroys certification. | NO-GO | DERIVED | [Proof](../03-research/phase-2190-complementary-rails/LAW.md) |
 | CR2190H | Joint power at least .952800 with 406000 pointers and 100000 pairs. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2190-complementary-rails/LAW.md) |
+| HW2191A | Common drive skips act after the number interaction. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2191-heralded-write/LAW.md) |
+| HW2191B | Three dimensions suffice and are necessary for conclusive reports of both bits at one setting. | PROVED | DERIVED | [Proof](../03-research/phase-2191-heralded-write/LAW.md) |
+| HW2191C | Triangle or trapezoid attains minimum nominal duration and fixed-axis robust transfer. | PROVED | DERIVED | [Proof](../03-research/phase-2191-heralded-write/LAW.md) |
+| HW2191D | Pair thinning is independent and continuous risk has inverse count order. | PROVED | DERIVED | [Proof](../03-research/phase-2191-heralded-write/LAW.md) |
+| HW2191E | Two triple blanks suffice at the stated envelope. | PROVED | DERIVED | [Proof](../03-research/phase-2191-heralded-write/LAW.md) |
+| HW2191F | Vacancy audit and reconstruction share all pairs. | PROVED | DERIVED | [Proof](../03-research/phase-2191-heralded-write/LAW.md) |
+| HW2191G | Upstream label corruption defeats ideal pointers. | NO-GO | DERIVED | [Proof](../03-research/phase-2191-heralded-write/LAW.md) |
+| HW2191H | Joint power at least .961118 and scaled unconditional risk at most 3.299991. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2191-heralded-write/LAW.md) |

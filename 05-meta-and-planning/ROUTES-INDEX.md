@@ -67450,3 +67450,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** No speed bound.
 - **Reopens if** Bandwidth model.
 - **Where** [Proof](../03-research/phase-2190-complementary-rails/LAW.md)
+
+### 2191-1 — Model
+- **Target** Which fault?
+- **Idea** Separate suppressed drives from wrong controls. Fix the rotation model.
+- **Outcome** CONDITIONAL. Common drive skips act after the number interaction.
+- **Why it stops** Model premise.
+- **Reopens if** Other fault location.
+- **Where** [Proof](../03-research/phase-2191-heralded-write/LAW.md)
+
+### 2191-2 — Action
+- **Target** Minimum alphabet?
+- **Idea** Annihilate the blank. Integrate the survival angle.
+- **Outcome** PROVED. Three dimensions suffice and are necessary for conclusive reports of both bits at one setting.
+- **Why it stops** Pure blank.
+- **Reopens if** Mixed initialization.
+- **Where** [Proof](../03-research/phase-2191-heralded-write/LAW.md)
+
+### 2191-3 — Slew
+- **Target** Slew cost?
+- **Idea** Integrate the maximum envelope. Optimize the gain interval.
+- **Outcome** PROVED. Triangle or trapezoid attains minimum nominal duration and fixed-axis robust transfer.
+- **Why it stops** Single axis.
+- **Reopens if** Composite control.
+- **Where** [Proof](../03-research/phase-2191-heralded-write/LAW.md)
+
+### 2191-4 — Thinning
+- **Target** Does selection bias the signal?
+- **Idea** Randomize all rails. Retain logical hits.
+- **Outcome** PROVED. Pair thinning is independent and continuous risk has inverse count order.
+- **Why it stops** Symmetric coupling.
+- **Reopens if** Unequal amplitudes.
+- **Where** [Proof](../03-research/phase-2191-heralded-write/LAW.md)
+
+### 2191-5 — Skip
+- **Target** Can skips be detected?
+- **Idea** Observe triple blanks. Test a prespecified bank.
+- **Outcome** PROVED. Two triple blanks suffice at the stated envelope.
+- **Why it stops** No dark hits.
+- **Reopens if** False positives.
+- **Where** [Proof](../03-research/phase-2191-heralded-write/LAW.md)
+
+### 2191-6 — Source
+- **Target** Joint schedule?
+- **Idea** Reuse both initial records. Bound counts by thinning.
+- **Outcome** PROVED. Vacancy audit and reconstruction share all pairs.
+- **Why it stops** Restricted comparator.
+- **Reopens if** Expanded comparator.
+- **Where** [Proof](../03-research/phase-2191-heralded-write/LAW.md)
+
+### 2191-7 — Control
+- **Target** Wrong input?
+- **Idea** Corrupt the common label. Pass through a perfect writer.
+- **Outcome** NO-GO. Upstream label corruption defeats ideal pointers.
+- **Why it stops** Latched control.
+- **Reopens if** Direct physical coupling.
+- **Where** [Proof](../03-research/phase-2191-heralded-write/LAW.md)
+
+### 2191-8 — Finite
+- **Target** Finite cost?
+- **Idea** Invert the binomial boundary. Price erasure in risk.
+- **Outcome** NUMERICAL. Joint power at least .961118 and scaled unconditional risk at most 3.299991.
+- **Why it stops** No device timing.
+- **Reopens if** Physical interaction model.
+- **Where** [Proof](../03-research/phase-2191-heralded-write/LAW.md)

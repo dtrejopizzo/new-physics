@@ -4494,3 +4494,5 @@ fbfbec3055a4c579f0432b6832477439afb0ee83412b756932638b6ad4fd1aa2  03-research/ph
 31a2e005ed1f4abb77565cb5f7bd0519daebce4fc47be70dc0b893aa55c22463  03-research/phase-2189-dependent-paths/experiments/control.txt
 9430cfda1727eb6bc4b2c97092bc0f3cd818b82d468a58946bfda027066ca9e8  03-research/phase-2190-complementary-rails/checks/control.py
 dd69939c45144a7f07bf2d39803607771b2dae999fa120581e9e3e8cda15f26c  03-research/phase-2190-complementary-rails/experiments/control.txt
+6227177e4b28d8921f4cdc6b2efbf1060f9ab119f96d30798abe6108bf556cae  03-research/phase-2191-heralded-write/checks/control.py
+cc760135ebb9e634729f36b440ee52f87d2b856383d875f94261675d60a624d9  03-research/phase-2191-heralded-write/experiments/control.txt

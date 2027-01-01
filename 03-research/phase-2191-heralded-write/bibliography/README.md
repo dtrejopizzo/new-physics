@@ -1,0 +1,2 @@
+# Literature screen
+2026-12-31. After design see GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md. Title search for erasure detection, dual-rail and readout symmetry. Leads include Dynamical error reshaping for dual-rail erasure qubits and Bias-preserving and error-detectable entangling operations in a superconducting dual-rail system. Metadata only. No theorem imported. Full text, unambiguous discrimination, speed limits and independent priority pending.
