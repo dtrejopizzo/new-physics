@@ -73474,3 +73474,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Reference interface.
 - **Reopens if** Physical alternative.
 - **Where** [Proof](../03-research/phase-2281-visibility-budget/DRIFT.md)
+
+### 2282-1 — Access
+- **Target** What is the added resource?
+- **Idea** Retain spin coherence. Price both counters.
+- **Outcome** CONDITIONAL. Requires a common erasure flag and matched spin axes.
+- **Why it stops** Encoded sector.
+- **Reopens if** Sector leakage.
+- **Where** [Proof](../03-research/phase-2282-spin-quadratures/LAW.md)
+
+### 2282-2 — Record
+- **Target** Can local measurements recover both components?
+- **Idea** Sort one spin in X. Use a joint noisy POVM on the other.
+- **Outcome** PROVED. The same record samples attenuated sine and cosine.
+- **Why it stops** Known gains.
+- **Reopens if** Unknown gains.
+- **Where** [Proof](../03-research/phase-2282-spin-quadratures/LAW.md)
+
+### 2282-3 — Compatibility
+- **Target** Which gains are compatible?
+- **Idea** Compress to the logical qubit. Bound joint effect vectors.
+- **Outcome** PROVED. Squared marginal gains sum to at most one and the bound is attainable.
+- **Why it stops** Unbiased marginals.
+- **Reopens if** Other loss functions.
+- **Where** [Proof](../03-research/phase-2282-spin-quadratures/LAW.md)
+
+### 2282-4 — Recovery
+- **Target** What is identifiable?
+- **Idea** Invert signed cells. Take the argument.
+- **Outcome** PROVED. Angle risk at most order N^(−2/5) with measurable damping.
+- **Why it stops** Positive attenuation floor.
+- **Reopens if** Vanishing amplitude.
+- **Where** [Proof](../03-research/phase-2282-spin-quadratures/LAW.md)
+
+### 2282-5 — Memory
+- **Target** Can quantum storage improve the exponent?
+- **Idea** Purify conditional spin outputs. Accumulate overlap across adaptive histories.
+- **Outcome** PROVED. Matching lower rate with retained output spins.
+- **Why it stops** Classical queries and unresolved v.
+- **Reopens if** Coherent input queries.
+- **Where** [Proof](../03-research/phase-2282-spin-quadratures/LAW.md)
+
+### 2282-6 — Checks
+- **Target** Check spin identities?
+- **Idea** Compress Pauli products. Sum rational probabilities.
+- **Outcome** NUMERICAL. Compression, gain and rate controls pass.
+- **Why it stops** Finite tests.
+- **Reopens if** Revised settings.
+- **Where** [Proof](../03-research/phase-2282-spin-quadratures/LAW.md)
+
+### 2282-7 — Collision
+- **Target** Do counts verify relative gain?
+- **Idea** Change the angle. Rescale both gains.
+- **Outcome** NO-GO. Hidden relative gain permits identical one-length records.
+- **Why it stops** Fixed length.
+- **Reopens if** Length variation.
+- **Where** [Proof](../03-research/phase-2282-spin-quadratures/LAW.md)
+
+### 2282-8 — Gains
+- **Target** What remains?
+- **Idea** Audit assumptions. Inspect spin detector.
+- **Outcome** OPEN. Self-calibration and implementation remain open.
+- **Why it stops** Trusted axes.
+- **Reopens if** Additional controls.
+- **Where** [Proof](../03-research/phase-2282-spin-quadratures/LAW.md)

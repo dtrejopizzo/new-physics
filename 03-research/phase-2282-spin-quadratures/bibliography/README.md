@@ -1,0 +1,2 @@
+# Prior screen
+2027-01-01. GS physics index snapshot 1828-physics-audit.md, title queries spin correlation, spin readout and spin tomography. Yuta Matsumoto, Takafumi Fujita, Arne Ludwig, Andreas D. Wieck, Kazunori Komatani and Akira Oiwa, [Noise-robust classification of single-shot electron spin readouts using a deep neural network](https://arxiv.org/abs/2012.10841), indexed 2020, adjacent detector title only. No theorem imported. Read before proof. Full versions, local decoding, joint qubit observables, phase estimation, electronic spin detection and priority remain open.

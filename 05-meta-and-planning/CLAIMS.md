@@ -11272,3 +11272,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | VB2281H | Realization without trusted swap is open. | OPEN | DERIVED | [Proof](../03-research/phase-2281-visibility-budget/LAW.md) |
 | VB2281I | Sharp mismatch and shot law under Lipschitz damping. | PROVED | DERIVED | [Proof](../03-research/phase-2281-visibility-budget/DRIFT.md) |
 | VB2281J | Linear budget and mismatch O(N^(−1/5)) necessary and sufficient for fixed positive regularity. | PROVED | DERIVED | [Proof](../03-research/phase-2281-visibility-budget/DRIFT.md) |
+| SQ2282A | Requires a common erasure flag and matched spin axes. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2282-spin-quadratures/LAW.md) |
+| SQ2282B | The same record samples attenuated sine and cosine. | PROVED | DERIVED | [Proof](../03-research/phase-2282-spin-quadratures/LAW.md) |
+| SQ2282C | Squared marginal gains sum to at most one and the bound is attainable. | PROVED | DERIVED | [Proof](../03-research/phase-2282-spin-quadratures/LAW.md) |
+| SQ2282D | Angle risk at most order N^(−2/5) with measurable damping. | PROVED | DERIVED | [Proof](../03-research/phase-2282-spin-quadratures/LAW.md) |
+| SQ2282E | Matching lower rate with retained output spins. | PROVED | DERIVED | [Proof](../03-research/phase-2282-spin-quadratures/LAW.md) |
+| SQ2282F | Compression, gain and rate controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2282-spin-quadratures/LAW.md) |
+| SQ2282G | Hidden relative gain permits identical one-length records. | NO-GO | DERIVED | [Proof](../03-research/phase-2282-spin-quadratures/LAW.md) |
+| SQ2282H | Self-calibration and implementation remain open. | OPEN | DERIVED | [Proof](../03-research/phase-2282-spin-quadratures/LAW.md) |
