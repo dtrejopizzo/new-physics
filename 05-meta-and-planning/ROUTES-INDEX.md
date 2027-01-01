@@ -67706,3 +67706,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** No thermal precision claim.
 - **Reopens if** Rate budget change.
 - **Where** [Proof](../03-research/phase-2194-thermal-write/LAW.md)
+
+### 2195-1 — Model
+- **Target** How to schedule?
+- **Idea** Split early and late writes. Separate finite and identification settings.
+- **Outcome** CONDITIONAL. A forty-width gap is priced explicitly.
+- **Why it stops** Pointer storage.
+- **Reopens if** Storage decay.
+- **Where** [Proof](../03-research/phase-2195-staggered-gain/LAW.md)
+
+### 2195-2 — Direction
+- **Target** Does gain mimic a switch?
+- **Idea** Track populated rails. Compare opposite labels.
+- **Outcome** PROVED. Ordered opposites require a switch under faithful targeting.
+- **Why it stops** No false labels.
+- **Reopens if** Misrouting.
+- **Where** [Proof](../03-research/phase-2195-staggered-gain/LAW.md)
+
+### 2195-3 — Exposure
+- **Target** Which exposure?
+- **Idea** Count one-switch paths. Couple against frozen controls.
+- **Outcome** PROVED. Inverse count is the small-exposure detection order.
+- **Why it stops** Independent pairs.
+- **Reopens if** Correlated noise.
+- **Where** [Proof](../03-research/phase-2195-staggered-gain/LAW.md)
+
+### 2195-4 — Finite
+- **Target** Finite detection?
+- **Idea** Bound misses. Transfer the first-switch coupling.
+- **Outcome** NUMERICAL. Switch power at least .983613 at total exposure .00005.
+- **Why it stops** Triple guarantee below target.
+- **Reopens if** Stronger joint test.
+- **Where** [Proof](../03-research/phase-2195-staggered-gain/LAW.md)
+
+### 2195-5 — Reference
+- **Target** Unknown gain?
+- **Idea** Normalize a half-area response. Invert gap transitions.
+- **Outcome** PROVED. The frozen-edge inverse is Lipschitz with constant four.
+- **Why it stops** Reference law.
+- **Reopens if** Edge jumps.
+- **Where** [Proof](../03-research/phase-2195-staggered-gain/LAW.md)
+
+### 2195-6 — Inverse
+- **Target** Exact switching?
+- **Idea** Couple Poisson marks. Bound the residual variation.
+- **Outcome** PROVED. Exact inverse Lipschitz constant at most six.
+- **Why it stops** Stationary gain.
+- **Reopens if** Gain drift.
+- **Where** [Proof](../03-research/phase-2195-staggered-gain/LAW.md)
+
+### 2195-7 — Recovery
+- **Target** Continuous source?
+- **Idea** Fit moments. Invert early channels.
+- **Outcome** PROVED. Inverse-count squared risk survives common unknown gain.
+- **Why it stops** Ideal capture.
+- **Reopens if** Unknown storage.
+- **Where** [Proof](../03-research/phase-2195-staggered-gain/LAW.md)
+
+### 2195-8 — Replay
+- **Target** Replay?
+- **Idea** Round the miss bound up. Certify inverse inequalities.
+- **Outcome** NUMERICAL. Three-decision power floor .941462.
+- **Why it stops** No optimality claim.
+- **Reopens if** Joint optimization.
+- **Where** [Proof](../03-research/phase-2195-staggered-gain/LAW.md)

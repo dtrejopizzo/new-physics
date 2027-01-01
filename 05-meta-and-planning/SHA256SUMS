@@ -4502,3 +4502,5 @@ cc760135ebb9e634729f36b440ee52f87d2b856383d875f94261675d60a624d9  03-research/ph
 dd905e29b014a7f2116a4f0eebd28faea8c4e72d0a882b0492cc3006a4195252  03-research/phase-2193-decaying-write/experiments/control.txt
 ea8fd1feba62dd468c2cad7e336c3da0ced56331657f3b056fa1dc82e45285f2  03-research/phase-2194-thermal-write/checks/control.py
 5ad00f4762542d2c07ba8488d906258717cc3a17142ce2c49d7f47eb925372e3  03-research/phase-2194-thermal-write/experiments/control.txt
+b04c1dd45973870ee22fa0d35ed40fea0d459084c9bf6a3b67a04b4bc5822c94  03-research/phase-2195-staggered-gain/checks/control.py
+7092d69d3e5f2c316f1b0995fb8610423adcb70bab94c3f18fe3891feb4f890b  03-research/phase-2195-staggered-gain/experiments/control.txt

@@ -1,0 +1,2 @@
+# Index screen
+2026-12-31. GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md. Title searches for self-calibration, unknown gain, random telegraph and time-resolved readout surfaced Quantum Speed Limits in Qubit Dynamics Driven by Bistable Random Telegraph Noise and Performance of rotation-symmetric bosonic codes in the presence of random telegraph noise. Metadata only. No imported theorem. Full texts, system identification and independent priority pending.

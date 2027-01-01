@@ -1,0 +1,3 @@
+switch power floor millionths 983613
+three decisions union floor millionths 941462
+inverse ceiling 6 edge Lipschitz 257/5000

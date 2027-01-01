@@ -374,3 +374,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2193](../03-research/phase-2193-decaying-write/LAW.md) Pointer coincidences identify a calibrated active decay rate. Separate waiting loss can hide source quality. A finite unconditional comparison survives. Priority open.
 
 [2194](../03-research/phase-2194-thermal-write/LAW.md) Four pointer moments separate thermal entry and escape with a known pulse. Weak entry remains undetectable at a finite source budget. Priority open.
+
+[2195](../03-research/phase-2195-staggered-gain/LAW.md) Ordered labels witness switching under gain uncertainty. A separate half-area reference identifies both rates and fixed gain. Priority open.

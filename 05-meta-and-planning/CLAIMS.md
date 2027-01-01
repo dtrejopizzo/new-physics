@@ -10551,3 +10551,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | TW2194F | At 100000 pairs the specified entry alternative fails the .05 and .95 test. | NO-GO | DERIVED | [Proof](../03-research/phase-2194-thermal-write/LAW.md) |
 | TW2194G | Total rate budget preserves the source and skip tests. | PROVED | DERIVED | [Proof](../03-research/phase-2194-thermal-write/LAW.md) |
 | TW2194H | Joint source and skip power at least .957849 with thermal return. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2194-thermal-write/LAW.md) |
+| SG2195A | A forty-width gap is priced explicitly. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2195-staggered-gain/LAW.md) |
+| SG2195B | Ordered opposites require a switch under faithful targeting. | PROVED | DERIVED | [Proof](../03-research/phase-2195-staggered-gain/LAW.md) |
+| SG2195C | Inverse count is the small-exposure detection order. | PROVED | DERIVED | [Proof](../03-research/phase-2195-staggered-gain/LAW.md) |
+| SG2195D | Switch power at least .983613 at total exposure .00005. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2195-staggered-gain/LAW.md) |
+| SG2195E | The frozen-edge inverse is Lipschitz with constant four. | PROVED | DERIVED | [Proof](../03-research/phase-2195-staggered-gain/LAW.md) |
+| SG2195F | Exact inverse Lipschitz constant at most six. | PROVED | DERIVED | [Proof](../03-research/phase-2195-staggered-gain/LAW.md) |
+| SG2195G | Inverse-count squared risk survives common unknown gain. | PROVED | DERIVED | [Proof](../03-research/phase-2195-staggered-gain/LAW.md) |
+| SG2195H | Three-decision power floor .941462. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2195-staggered-gain/LAW.md) |
