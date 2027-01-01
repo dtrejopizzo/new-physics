@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2320-drift-calibration/checks/control.py": ("ee0cbbdbc832802bcd98b370715c0b00b6ec7ae1860dad1afebae7a4f19ddd6e", "03-research/phase-2320-drift-calibration/experiments/control.txt"),
     "03-research/phase-2319-continuous-calibration/checks/control.py": ("526ad001a22e12b85b0b70b3569db046667cf07a4cca0edfad102a793316a6c2", "03-research/phase-2319-continuous-calibration/experiments/control.txt"),
     "03-research/phase-2318-dark-reference/checks/control.py": ("9f2e4efb2d1eeb379adcc8f5f357ecf850a6515789e588dabfbd192a3ea08ccb", "03-research/phase-2318-dark-reference/experiments/control.txt"),
     "03-research/phase-2317-dense-sweep/checks/control.py": ("b4a9268c38c8ed2142c59ae6cf8d91e1f0f1592dd48b3f48cdd239327f19d35c", "03-research/phase-2317-dense-sweep/experiments/control.txt"),

@@ -11593,3 +11593,9 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | CC2319D | High coefficients within inverse resolution in aggregate root norm. | PROVED | DERIVED | [Proof](../03-research/phase-2319-continuous-calibration/LAW.md) |
 | CC2319E | Matching upper power one quarter. | PROVED | DERIVED | [Proof](../03-research/phase-2319-continuous-calibration/LAW.md) |
 | CC2319F | Exact dyadic controls. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2319-continuous-calibration/LAW.md) |
+| DC2320A | Separate profile classes under one epoch floor. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2320-drift-calibration/LAW.md) |
+| DC2320B | Shape lower power one quarter and scale ambiguity with slack. | PROVED | DERIVED | [Proof](../03-research/phase-2320-drift-calibration/LAW.md) |
+| DC2320C | Dark variance survives bounded gain drift. | PROVED | DERIVED | [Proof](../03-research/phase-2320-drift-calibration/LAW.md) |
+| DC2320D | Total stochastic error squared bounded by K²/n up to logs. | PROVED | DERIVED | [Proof](../03-research/phase-2320-drift-calibration/LAW.md) |
+| DC2320E | Matching shape power one quarter. | PROVED | DERIVED | [Proof](../03-research/phase-2320-drift-calibration/LAW.md) |
+| DC2320F | Exact finite stopping checks. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2320-drift-calibration/LAW.md) |

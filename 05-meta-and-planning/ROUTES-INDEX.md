@@ -76042,3 +76042,51 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Finite scales.
 - **Reopens if** Changed allocation.
 - **Where** [Proof](../03-research/phase-2319-continuous-calibration/LAW.md)
+
+### 2320-1 — Scope
+- **Target** Scope
+- **Idea** Normalize by anchor. Allow predictable dropouts.
+- **Outcome** CONDITIONAL. Separate profile classes under one epoch floor.
+- **Why it stops** Private settings.
+- **Reopens if** Visible settings.
+- **Where** [Proof](../03-research/phase-2320-drift-calibration/LAW.md)
+
+### 2320-2 — Scale
+- **Target** Scale
+- **Idea** Rescale gains. Transfer the dense packing.
+- **Outcome** PROVED. Shape lower power one quarter and scale ambiguity with slack.
+- **Why it stops** Absolute gain unknown.
+- **Reopens if** Independent gain reference.
+- **Where** [Proof](../03-research/phase-2320-drift-calibration/LAW.md)
+
+### 2320-3 — Survival
+- **Target** Survival
+- **Idea** Remove compensation. Bound smooth carrier tails.
+- **Outcome** PROVED. Dark variance survives bounded gain drift.
+- **Why it stops** Scalar gains.
+- **Reopens if** Time dependent waveform distortion.
+- **Where** [Proof](../03-research/phase-2320-drift-calibration/LAW.md)
+
+### 2320-4 — Stops
+- **Target** Stops
+- **Idea** Monitor anchor mass. Stop each refinement.
+- **Outcome** PROVED. Total stochastic error squared bounded by K²/n up to logs.
+- **Why it stops** Epoch floor.
+- **Reopens if** Weaker floor.
+- **Where** [Proof](../03-research/phase-2320-drift-calibration/LAW.md)
+
+### 2320-5 — Assembly
+- **Target** Assembly
+- **Idea** Repeat conditionally. Double resolution.
+- **Outcome** PROVED. Matching shape power one quarter.
+- **Why it stops** Calibration only.
+- **Reopens if** Bare reconstruction.
+- **Where** [Proof](../03-research/phase-2320-drift-calibration/LAW.md)
+
+### 2320-6 — Checks
+- **Target** Checks
+- **Idea** Enumerate dropout paths. Test bounded errors.
+- **Outcome** NUMERICAL. Exact finite stopping checks.
+- **Why it stops** Finite paths.
+- **Reopens if** Changed schedule.
+- **Where** [Proof](../03-research/phase-2320-drift-calibration/LAW.md)

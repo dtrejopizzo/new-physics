@@ -630,3 +630,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2318](../03-research/phase-2318-dark-reference/LAW.md) General blank commands reduce the dense support power from seven to four up to logarithms. Priority open.
 
 [2319](../03-research/phase-2319-continuous-calibration/LAW.md) Continuous amplitude or phase calibration has nominal root L² power one quarter up to logarithms. Priority open.
+
+[2320](../03-research/phase-2320-drift-calibration/LAW.md) Predictable gain drift preserves the quarter power for normalized amplitude or phase calibration under an aggregate floor. Priority open.

@@ -1,0 +1,39 @@
+# Shape calibration under predictable dropouts
+## Record check
+[2319 C–E](../phase-2319-continuous-calibration/LAW.md) used a known survival factor. [2314 B](../phase-2314-detail-sketch/LAW.md) monitored one stopping time. Project and context search for drift with dark reference found no direct replacement. [Screen](bibliography/). The uncompensated pulse and repeated stops are analytical choices.
+
+## DC2320A · CONDITIONAL · Target
+Use the calibration epoch of [2312 A](../phase-2312-weak-calibration/LAW.md) with n attempted blocks. Each rail has a known class as in 2319A. Use only the two terminal blanks. For each rail set A=∫aF with the fixed short anchor, G=F/A and d_i=η_i |g_i A|². The sum of d_i is at least c n for known c>0 separately on each rail by the product floor and upper bounds. The pulse on that rail is g_i F b. We claim minimax root mean squared L² error for G of order n^(−1/4) up to logarithms. The controls are private after the predictable multipliers are fixed. No per-stage floor is assumed.
+
+## DC2320B · PROVED · Identifiability and lower bound
+Whenever the gain and profile bounds and floor admit both settings, F→rF, g_i→g_i/r for constant r>0 preserves the entire experiment, including survival. Thus in the amplitude class absolute scale cannot generally be claimed. In the phase class G/|G| recovers the anchor-oriented F. For the nominal dense lower family of [2319 B](../phase-2319-continuous-calibration/LAW.md), amplitude F has integral one and is recovered from G by dividing by its integral. Both inverses are uniformly Lipschitz on these families in L². Hence all word separations persist. Fix the other rail and nominal gains. Its independent blanks are simulable by policy randomness. The adaptive lower bound therefore carries over.
+
+## DC2320C · PROVED · Keeping a dark row without gain compensation
+Follow 2319C on each rail with pilot P in the normalized class at distance ≤2/K from G. Use e=conj(G/P)−1. All Lipschitz, sup and L² bounds persist. In the phase class 2 Re e=ρ²−1−|e|² for a constant ρ=|G/P|. The constant term after windowing by u² has negligible Fourier tail beyond 2s as proved below. Low indices are measured on both sides. Thus negative high indices suffice as in 2319.
+
+Keep the local windows, u,U,V,w of 2319D but set J=ceil(log K), s=ceil(D J³) with fixed sufficiently large D. Use conj(b)=√t w/conj(P) without the nominal survival correction. Caps still hold. The actual divided row apart from a scalar is
+
+    (1+e) w exp(−t |g_i A|² ∫_y^1 |1+e|² |w|²/2).
+
+For the low carrier alone at e=0 its envelope in window coordinates is proportional to
+
+    u(x) exp(−q ∫_x^1 u²),    0≤q≤C.
+
+This envelope stays dark uniformly. Indeed for 0≤r≤J the derivatives of u are bounded by (16J)^r by differentiating distinct box convolutions in 2319C as signed measures. Those of u² are bounded by (32J)^r. For E=exp(−q∫u²), differentiate E'=qu²E by Leibniz to get ||E^(r)||∞≤r!(C₁J)^r for r≤J by induction (the sum after factoring (r−1)!(C₁J)^(r−1) is bounded by C exp(32/C₁)). The product uE satisfies the same estimate with an enlarged constant. By Parseval and J derivatives the L² Fourier norm beyond angular frequency πs is ≤(C₂ J²/s)^J, eventually below K^−12. This also applies to u² and its Fourier series. On the remaining frequencies the shifted thermal square root is exponentially small since ℓ≤1. The estimate for (1−C)V follows by the opposite shift.
+
+Restoring the reference and e changes the exponent uniformly by O(1/K) by Cauchy–Schwarz, bounded row amplitudes and ||e||₂≤C/K. The added reference has norm O(√ℓ/K) and e w has norm O(ℓ/K). Hence the filtered divided row has norm O(√ℓ/K) even for unknown gains. The divided click probability extends analytically in t with uniformly bounded modulus on the radius-three disk as in 2319D. Randomized interpolation at zero and randomized four-phase cycling therefore have the same variance bounds as 2319D up to logs and target the same cross moment multiplied by d_i. All conditional interpolation biases below may be made ≤n^−12 by using O(log n) nodes before rescaling, with a sufficiently large constant. The finite K initial scales can instead use direct moments.
+
+## DC2320D · PROVED · One floor across all refinements
+Fix final dyadic resolution N. Use R=O(log² N) stages per rail, counting initialization and every repeat of 2319E. Run the two rail schedules concurrently, with unused blocks ignored. In each stage half the private choices estimate d_i by the anchor square of 2312D with inverse sampling weight. The other half randomly sample the required moments, uniformly over windows, equally between low and high groups, then uniformly within the group. For low coefficients use the rank-one cancellation of 2312D with anchor on one side and test divided by conj(P) as in 2319C. This targets d_i times the local coefficient of conj(G/P) before subtracting the known bump. High scores use C above. Every estimate includes inverse selection probabilities.
+
+Stop each stage at monitor sum H=c n/(3R), or exhaustion. Monitor increments are bounded by polylog n by interpolation. With probability 1−O(n^−8) every interval of the epoch has monitor error ≤√n polylog n by the bounded martingale estimate in 2313D and a union bound over endpoints (continue monitoring after completion). This is o(H). Overshoots cost at most polylog n. Thus all R stages finish, since otherwise the sum is below RH plus overshoots, contradicting the floor. No adversarial ordering of dropouts changes this argument.
+
+For clarity about conditioning, when testing a single repeat count an unfinished stage as no bad completed estimate. From any starting history stop the centered score sums at threshold or exhaustion, at most n steps later. For a target coefficient μ before known subtraction, subtract μ times the monitor increment from its score. Its conditional mean is negligible and its conditional second moment is bounded by twice the inverse-probability second moment plus polylog n since μ is bounded. By orthogonality of stopped martingale differences the expected squared error on completion after division by the actual monitor sum is bounded by this uniform variance times n/H² plus negligible bias. No conditioning on the completion event or future gains is needed.
+
+In particular n/H² is polylog(n)/n. Low coefficients cost at most polylog(n) ℓ^−4/n each, high coefficients at most polylog(n) J_ℓ ℓ^−3/n each. Weighted summation as in 2319C–D gives total stochastic squared error ≤polylog(n) K²/n since ℓ_min^−3=O(K²) and J_ℓ=O(Kℓ). For n=N⁴ log^B N with sufficiently large B this is an arbitrarily small multiple of K^−2 at every refinement. Deterministic tail, reflection and quadratic errors are unchanged by C. Initialization uses fixed direct moments and the same monitor estimate.
+
+## DC2320E · PROVED · Assembly
+With a valid pilot the conditional probability of a completed bad repeat is at most 1/8 as in 2319E. Keep the pilot fixed for each group of repeats. For any specified subset of r/2 repeats the chance all are completed and bad given a valid group start is at most (1/8)^(r/2) by successive conditioning. Thus the same majority proof works without independence. Use O(log N) repeats per level, assigning a bounded fallback on exhaustion. The global monitor event and union bound give failure O(N^−4), proving A with B. For arbitrary n choose the largest N fitting the budget and use the full epoch for thresholds. The result concerns shape calibration. Propagation through the thermal inverse requires directional error control beyond this L² statement.
+
+## DC2320F · NUMERICAL · Check
+[Exact control](checks/control.py) enumerates finite dropout paths, bounded monitor errors and threshold crossings. It does not test the continuum estimates or the martingale tail.
