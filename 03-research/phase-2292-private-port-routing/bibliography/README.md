@@ -1,0 +1,2 @@
+# Prior screen
+2027-01-01. Local GS physics snapshot 1828-physics-audit.md, detector calibration and dark count title search. Artur Czerwinski, [Entanglement quantification enhanced by dark count correction](https://arxiv.org/abs/2205.01074), indexed 2022, adjacent title only. No result imported. Full versions, randomized detector calibration, causal inference and priority remain open. Read before the proof.

@@ -74290,3 +74290,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Binary counts.
 - **Reopens if** Extra observables.
 - **Where** [Proof](../03-research/phase-2291-binary-spin-counts/DARK.md)
+
+### 2292-1 — Interface
+- **Target** Specify faults
+- **Idea** Pair windows. Hide assignments.
+- **Outcome** CONDITIONAL. Requires conditional clean null given potential faults.
+- **Why it stops** Trusted sorting.
+- **Reopens if** New interface.
+- **Where** [Proof](../03-research/phase-2292-private-port-routing/LAW.md)
+
+### 2292-2 — Projection
+- **Target** Remove nuisance
+- **Idea** Invert each port. Tensor the weights.
+- **Outcome** PROVED. Expected clean score scaled by nonnegative survival.
+- **Why it stops** Scale can vanish.
+- **Reopens if** Different fault model.
+- **Where** [Proof](../03-research/phase-2292-private-port-routing/LAW.md)
+
+### 2292-3 — Powers
+- **Target** Price windows
+- **Idea** Bound second moments. Compare known-rate lower bounds.
+- **Outcome** PROVED. Independent benchmark retains both powers.
+- **Why it stops** Independent power model.
+- **Reopens if** Dependent power guarantee.
+- **Where** [Proof](../03-research/phase-2292-private-port-routing/LAW.md)
+
+### 2292-4 — Pilot
+- **Target** Choose stake
+- **Idea** Estimate second moment. Freeze stake.
+- **Outcome** PROVED. Pilot preserves order.
+- **Why it stops** Asymptotic constants.
+- **Reopens if** Finite adaptive target.
+- **Where** [Proof](../03-research/phase-2292-private-port-routing/LAW.md)
+
+### 2292-5 — Switch
+- **Target** Share switch
+- **Idea** Use vacuum. Correlate two faults.
+- **Outcome** NO-GO. Positive null mean with shared switch.
+- **Why it stops** Specific estimator.
+- **Reopens if** Different statistic.
+- **Where** [Proof](../03-research/phase-2292-private-port-routing/LAW.md)
+
+### 2292-6 — Controls
+- **Target** Check fixed designs
+- **Idea** Enumerate reports. Bound inverse product.
+- **Outcome** NUMERICAL. Both errors below or equal to 1/2000 in specified designs.
+- **Why it stops** Model only.
+- **Reopens if** Hardware data.
+- **Where** [Proof](../03-research/phase-2292-private-port-routing/LAW.md)
+
+### 2292-7 — Leakage
+- **Target** Leak routes
+- **Idea** Generate target on vacuum. Write active bits.
+- **Outcome** NO-GO. Full leakage allows exact mimicry.
+- **Why it stops** Unrestricted spoofing.
+- **Reopens if** Bounded leakage.
+- **Where** [Proof](../03-research/phase-2292-private-port-routing/LAW.md)
+
+### 2292-8 — Boundary
+- **Target** Recover orbital phase
+- **Idea** Mix temporal modes. Compare spin records.
+- **Outcome** OPEN. Joint orbital identification remains open.
+- **Why it stops** No interference analysis here.
+- **Reopens if** Trusted mixing model.
+- **Where** [Proof](../03-research/phase-2292-private-port-routing/LAW.md)

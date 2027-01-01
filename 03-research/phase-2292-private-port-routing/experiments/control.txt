@@ -1,0 +1,8 @@
+extrema 0 c -8 9
+extrema 0 L 0 0
+extrema 0 I -18 18
+extrema 1 c -17/2 9
+extrema 1 L -11/2 6
+extrema 1 I -18 18
+inverse margin ppm 405
+inverse margin ppm 514

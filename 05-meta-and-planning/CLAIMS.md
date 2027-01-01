@@ -11374,3 +11374,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | BS2291J | Four clicks cost at least one ninth on detected 22. | PROVED | DERIVED | [Proof](../03-research/phase-2291-binary-spin-counts/DARK.md) |
 | BS2291K | Corrected variances give the two crossover upper powers. | PROVED | DERIVED | [Proof](../03-research/phase-2291-binary-spin-counts/DARK.md) |
 | BS2291L | Matching lower powers with known dark rates. | PROVED | DERIVED | [Proof](../03-research/phase-2291-binary-spin-counts/DARK.md) |
+| PR2292A | Requires conditional clean null given potential faults. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2292-private-port-routing/LAW.md) |
+| PR2292B | Expected clean score scaled by nonnegative survival. | PROVED | DERIVED | [Proof](../03-research/phase-2292-private-port-routing/LAW.md) |
+| PR2292C | Independent benchmark retains both powers. | PROVED | DERIVED | [Proof](../03-research/phase-2292-private-port-routing/LAW.md) |
+| PR2292D | Pilot preserves order. | PROVED | DERIVED | [Proof](../03-research/phase-2292-private-port-routing/LAW.md) |
+| PR2292E | Positive null mean with shared switch. | NO-GO | DERIVED | [Proof](../03-research/phase-2292-private-port-routing/LAW.md) |
+| PR2292F | Both errors below or equal to 1/2000 in specified designs. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2292-private-port-routing/LAW.md) |
+| PR2292G | Full leakage allows exact mimicry. | NO-GO | DERIVED | [Proof](../03-research/phase-2292-private-port-routing/LAW.md) |
+| PR2292H | Joint orbital identification remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2292-private-port-routing/LAW.md) |

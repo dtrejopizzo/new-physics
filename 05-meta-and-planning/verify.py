@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2292-private-port-routing/checks/control.py": ("eba1c21efb5f3a33b8fc368326a1b0a21eae343f2f596d996838aec37ca6cbdd", "03-research/phase-2292-private-port-routing/experiments/control.txt"),
     "03-research/phase-2291-binary-spin-counts/checks/control.py": ("8da5e715c3ea5eb324115f2973fe367dc03c8ea448fe3ebdeecd04e41a94b12b", "03-research/phase-2291-binary-spin-counts/experiments/control.txt"),
     "03-research/phase-2290-destructive-counting/checks/control.py": ("4c7e7eb96ba89e9fd97f7f2d3e72d56caf3fe882ee0db2e67396348eff87d6fc", "03-research/phase-2290-destructive-counting/experiments/control.txt"),
     "03-research/phase-2289-charge-envelope/checks/control.py": ("b2ca93bec311ef8e82564b41a791c03baa2ae943b26c5b2e0df2dccd7a3a5434", "03-research/phase-2289-charge-envelope/experiments/control.txt"),

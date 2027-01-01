@@ -1,0 +1,41 @@
+# Private port routing with an uncalibrated false-click process
+## Record check
+[Design](DESIGN.md), [screen](bibliography/), [binary test](../phase-2291-binary-spin-counts/LAW.md), [known noise](../phase-2291-binary-spin-counts/DARK.md). The empirical second-moment pilot and finite stakes were added during analysis. These are theoretical designs. No measured rates or priority claims.
+
+## PR2292A · CONDITIONAL · Physical and statistical interface
+Keep the two survival nulls of BS2291A and their respective clean scores X_c,X_u in BS2291J. The calibrated null uses q=η², with known per-electron survival η. Under the uncalibrated null q is a preselected design value and survival need not be known. Each active trial sorts two rails into four spin ports. In each port privately route the entire outgoing bundle to one of two possible detection windows, independently and fairly, with vacuum in the other. This is a switch of whole ports after sorting, not a copy or a random split of particles within a port. Cost per block: one preparation, two four-port windows, four independent private routing bits and the spin setting. All blocks count. No number resolution is available.
+Conditional on past data the eight potential false bits d may have any joint distribution, including drift. Given d, the pre-electronics four-bit vector x and current setting must obey the clean conditional null, including fresh private axes and branch probabilities. Routing coins are independent of these variables. The true bits do not change with their route and the observed active and blank bits are y_i=x_i OR d_(i,R_i), w_i=d_(i,1−R_i). Spin controls and route cannot induce extra clicks or change survival. The electronics are a classical OR map, not a model of dead time, afterpulsing triggered by the incident pair or shared switching losses. Conditional validity given d is substantive: independence of d from current measurement and source given past suffices.
+
+## PR2292B · PROVED · Exact cancellation for arbitrary within-block correlations
+For any score X of the four latent bits at the chosen setting define
+    W = sum_{z in {0,1}⁴} X(z) product_i h_i(z_i),
+    h_i(0)=1−y_i,    h_i(1)=y_i−w_i.
+Holding x,d fixed, the coin average of h_i(j) is (1−(d_i0+d_i1)/2) times the indicator j=x_i. This follows by the two assignments even for x_i=1. Thus
+    E_route W = X(x) product_i (1−(d_i0+d_i1)/2).
+The factor is nonnegative and common to all latent records at fixed d. Taking the conditional clean expectation proves E[W | past]≤0 for either null. No division by a measured noise probability occurs. If both potential bits of any port are one, this block contributes zero in expectation. Uniform power against unrestricted noise is impossible, since eight stuck bits erase the record.
+
+## PR2292C · PROVED · Sharp benchmark powers without knowing p
+For clarity use linked spin axes and the signed-product score Z of BS2291A, with D the indicator of any within-rail double and V the vacuum indicator. The calibrated score is Z−8D−q/2. For the uncalibrated score use equal branch probabilities and t=q/2: on linked settings use 2(tZ−5tD−t²V), and on independent axes use −18 times the all-four indicator. The fresh benchmark is the DC2290A Bell state, actual η=√q≤1/2, with all eight false bits independent Bernoulli(p) of unknown common p≤1/2, independent across blocks. In this paragraph p enters performance only.
+Set s=q, v=(η+p)² in the calibrated case and s=q², v=(η+p)⁴ otherwise. For either design E W≥s/64 since the mean factor is (1−p)⁴≥1/16 and clean means are at least s/4. Write μ=E W². Then μ≤C v with an absolute C. Indeed each monomial on a subset A of k latent ports transforms into the product of y_i−w_i on A times the product of 1−w_i outside A by summing the other indices. The square is at most the indicator of activity on every port in A counting either window. A union over chosen true survivors and false bits bounds its mean by (2η+2p)^k, since at most one true survivor occurs per rail and survival is independent. Polynomials for Z,D have minimum degree two, the four-click indicator degree four, and coefficients are absolutely bounded on the finite cube. Hence μ is O((η+p)²+q²) for calibrated survival and O(q²(η+p)²+q⁴+(η+p)⁴) otherwise. In both cases |W|≤B=288 by the sixteen summands.
+For both wrong-side probabilities ≤δ≤1/4, D below yields a fixed-budget test using no p, with sufficient total window order v s^(−2) log(1/δ). The [BS2291L lower comparisons](../phase-2291-binary-spin-counts/DARK.md) still apply even with known p: under independent noise simulate the paired windows by adjoining four independent Bernoulli blanks and fair labels to a single reported active record. Thus the two sharp orders in windows are
+    (η+p)² η^(−4) log(1/δ),   (η+p)⁴ η^(−8) log(1/δ).
+These are power curves for a chosen budget, not a p-free forecast of the minimum budget. The uncalibrated design still targets a specified alternative efficiency.
+
+## PR2292D · PROVED · Choosing the stake from charged observations
+Take 2n blocks (4n windows), first n used solely to form m=mean W², and put U=2m+s. Then with failure probability at most 2 exp(−ns/(8B²)), μ≤U≤4μ+3s. For the lower tail, failure requires μ>s and m<μ/2. For bounded Y=W²/B² in [0,1], E exp(tY)≤exp((exp t−1) E Y) by the chord inequality. Markov at −log 2 yields the claimed exponent. For m>2μ+s use log 2, giving at least s log 2 per block divided by B².
+Use λ=s/(1024 B U) and reject when the product of 1+λW in the remaining n blocks exceeds 1/δ. The conditional null bound in B holds for any pilot. λB≤1/1024 so the factors are positive. Markov controls false rejection. On good pilots the independent benchmark has
+    E[(1+λW)⁻¹ | pilot] ≤ 1−λs/64+2λ²μ ≤ 1−λs/128.
+This uses 1/(1+x)≤1−x+2x² for |x|≤1/2. Since s≤v, U≤(4C+3)v, reciprocal Markov bounds the miss contribution by exp(−const n s²/v)/δ. Taking a sufficiently large universal multiple of the order in C also controls pilot failure. All pilot observations and blanks are charged. The bound does not imply power for a detector whose false bits follow arbitrary drift.
+
+## PR2292E · NO-GO · A common switch is insufficient for this identity
+With a single shared routing sign, true vacuum, and false bits on the two positive spin ports only in window zero, the calibrated clean score is −q/2. In the assignment with both false bits active W=1−q/2. When both are in the blank window, the signed expansion gives W=1 by inclusion-exclusion of single-port terms. Hence E W=1−q/4>0. Implement the minus signs by reversing one spin axis before routing so a pair of positive ports always counts as correct. The false pattern is fixed in hardware labels without knowing the private axis. This refutes this estimator with a common switch.
+
+## PR2292F · NUMERICAL · Fixed designs
+Charge 50000 preparations and 50000 blanks. Use a product threshold of 2000. The [control](checks/control.py) checks positivity over all 256 reports per branch, hence B gives false alarm at most 1/2000. For power only take independent false probability 1/1000 and the Bell input of C. By simultaneous sign reversal the linked ideal pair may be fixed to ++. The independent audit ignores both signs. After independent loss the two selected active bits have probability p+(1−p)η and all remaining bits probability p, independently conditional on the ideal pair.
+At calibrated η=3/20 use stake 1/16. At uncalibrated design and true η=2/5 use 1/20. The exact mean inverse factor is below 1−1/2500 in both cases. Independence and Markov give miss probability below 2000 exp(−20)<1/2000 by the checked Taylor sum. Exploratory design tuning before experimental data replaced η=1/8 calibrated and η=1/4 with stake 1/40 uncalibrated, which missed this sufficient margin. No hardware validation.
+
+## PR2292G · NO-GO · Route leakage
+Given a vacuum input and access to routes and settings, a false-bit generator can draw the entire lossy target record and write it into active ports, leaving blanks empty. This reproduces the clean target exactly, so no record test separates those laws under that enlarged null.
+
+## PR2292H · OPEN · Orbital recovery
+Can a terminal spin witness coexist with recovery of off-diagonal orbital coherence by trusted temporal interference? Cancellation alone supplies no injectivity.
