@@ -1,0 +1,7 @@
+rank, wedge mean, cross 1 1/2 1/4
+rank, wedge mean, cross 2 2/27 4/729
+rank, wedge mean, cross 3 3/400 9/160000
+size grid 404, critical ratio 19
+references, rank-four conditional miss ceiling millionths 1000 925904
+references, rank-four conditional miss ceiling millionths 10000 555477
+references, rank-four conditional miss ceiling millionths 100000 111080

@@ -67898,3 +67898,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Asymptotic.
 - **Reopens if** Finite convergence.
 - **Where** [Proof](../03-research/phase-2197-storage-clock/LAW.md)
+
+### 2198-1 — Model
+- **Target** Which calibration?
+- **Idea** Specify independent references. Protect every null rank.
+- **Outcome** CONDITIONAL. The type-I target has uniform size and pointwise oracle power.
+- **Why it stops** Tensor access.
+- **Reopens if** Restricted operations.
+- **Where** [Proof](../03-research/phase-2198-unknown-support/LAW.md)
+
+### 2198-2 — Kernel
+- **Target** How to exclude rank?
+- **Idea** Project onto common antisymmetry kernels. Bound overlap moments.
+- **Outcome** PROVED. Disjoint reference groups give an inverse-group miss bound.
+- **Why it stops** Rank dependent.
+- **Reopens if** Sharper rates.
+- **Where** [Proof](../03-research/phase-2198-unknown-support/LAW.md)
+
+### 2198-3 — Blocks
+- **Target** Unknown eigenvectors?
+- **Idea** Use growing blocks. Resolve a single contamination.
+- **Outcome** PROVED. Known rank needs no reference copies.
+- **Why it stops** Pointwise limit.
+- **Reopens if** Growing rank.
+- **Where** [Proof](../03-research/phase-2198-unknown-support/LAW.md)
+
+### 2198-4 — Converse
+- **Target** Necessary ratio?
+- **Idea** Drift the null. Condition on pure training.
+- **Outcome** PROVED. Reference ratio at least (1-a)/a is necessary.
+- **Why it stops** Unrestricted rank class.
+- **Reopens if** Structured signals.
+- **Where** [Proof](../03-research/phase-2198-unknown-support/LAW.md)
+
+### 2198-5 — Size
+- **Target** Uniform size?
+- **Idea** Estimate elementary symmetric sums. Nest reference and pooled kernels.
+- **Outcome** PROVED. Finite level is controlled by vanishing scaling.
+- **Why it stops** Collective effects.
+- **Reopens if** Memory bound.
+- **Where** [Proof](../03-research/phase-2198-unknown-support/LAW.md)
+
+### 2198-6 — Threshold
+- **Target** Sharpness?
+- **Idea** Split reference groups in the proof. Average the contaminated kernel.
+- **Outcome** PROVED. The lower reference ratio is attainable asymptotically.
+- **Why it stops** Fixed finite rank.
+- **Reopens if** Infinite rank.
+- **Where** [Proof](../03-research/phase-2198-unknown-support/LAW.md)
+
+### 2198-7 — Switches
+- **Target** Transfer to switches?
+- **Idea** Decode fixed labels. Preserve the quantum register.
+- **Outcome** PROVED. The support exponent is attainable with collective orbital access.
+- **Why it stops** Converse not transferred.
+- **Reopens if** Structured lower bound.
+- **Where** [Proof](../03-research/phase-2198-unknown-support/LAW.md)
+
+### 2198-8 — Replay
+- **Target** Finite examples?
+- **Idea** Check permutations. Price the split.
+- **Outcome** NUMERICAL. Nominal universal ratio 19 at size .05.
+- **Why it stops** No finite power guarantee.
+- **Reopens if** Finite calibrated risk.
+- **Where** [Proof](../03-research/phase-2198-unknown-support/LAW.md)

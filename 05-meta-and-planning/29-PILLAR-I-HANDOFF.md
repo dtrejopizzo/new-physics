@@ -380,3 +380,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2196](../03-research/phase-2196-rail-errors/LAW.md) Logarithmic redundancy is order sharp for noisy fixed counter banks. Eight early and seven late pointers certify joint power above .95 at 100000 pairs. Priority open.
 
 [2197](../03-research/phase-2197-storage-clock/LAW.md) Accessible support fixes rare-contamination power on general von Neumann algebras. The finite triple decision survives bounded pointer loss. Priority open.
+
+[2198](../03-research/phase-2198-unknown-support/LAW.md) Unknown eigenvectors cost no references at known rank. Uniform size over unknown ranks has sharp asymptotic reference ratio (1-a)/a for oracle power. Priority open.

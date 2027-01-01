@@ -10575,3 +10575,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | SC2197F | Hidden flip evidence survives according to conditional signal support. | PROVED | DERIVED | [Proof](../03-research/phase-2197-storage-clock/LAW.md) |
 | SC2197G | Superlogarithmic banks attain the limiting power at positive size. | PROVED | DERIVED | [Proof](../03-research/phase-2197-storage-clock/LAW.md) |
 | SC2197H | At exposure five with common signal support complete early loss leaves limiting power below .157. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2197-storage-clock/LAW.md) |
+| US2198A | The type-I target has uniform size and pointwise oracle power. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2198-unknown-support/LAW.md) |
+| US2198B | Disjoint reference groups give an inverse-group miss bound. | PROVED | DERIVED | [Proof](../03-research/phase-2198-unknown-support/LAW.md) |
+| US2198C | Known rank needs no reference copies. | PROVED | DERIVED | [Proof](../03-research/phase-2198-unknown-support/LAW.md) |
+| US2198D | Reference ratio at least (1-a)/a is necessary. | PROVED | DERIVED | [Proof](../03-research/phase-2198-unknown-support/LAW.md) |
+| US2198E | Finite level is controlled by vanishing scaling. | PROVED | DERIVED | [Proof](../03-research/phase-2198-unknown-support/LAW.md) |
+| US2198F | The lower reference ratio is attainable asymptotically. | PROVED | DERIVED | [Proof](../03-research/phase-2198-unknown-support/LAW.md) |
+| US2198G | The support exponent is attainable with collective orbital access. | PROVED | DERIVED | [Proof](../03-research/phase-2198-unknown-support/LAW.md) |
+| US2198H | Nominal universal ratio 19 at size .05. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2198-unknown-support/LAW.md) |
