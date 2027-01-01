@@ -556,3 +556,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2281](../03-research/phase-2281-visibility-budget/LAW.md) For every fixed positive damping exponent the calibrated squared rate N^(−2/5) holds exactly with a linear reference budget and mismatch O(N^(−1/5)). Priority open.
 
 [2282](../03-research/phase-2282-spin-quadratures/LAW.md) A compatible two-spin record at one length attains sharp squared angle risk order N^(−2/5) for measurable damping with common loss and known gains, without a separate exchange standard. Priority open.
+
+[2283](../03-research/phase-2283-spin-axis-swap/LAW.md) Local axis swapping restores calibrated angle risk with arbitrary matched timed gains. Repeatable independent sorter reports preserve the exponent under a linear total cost. Priority open.

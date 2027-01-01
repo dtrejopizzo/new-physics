@@ -11280,3 +11280,14 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | SQ2282F | Compression, gain and rate controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2282-spin-quadratures/LAW.md) |
 | SQ2282G | Hidden relative gain permits identical one-length records. | NO-GO | DERIVED | [Proof](../03-research/phase-2282-spin-quadratures/LAW.md) |
 | SQ2282H | Self-calibration and implementation remain open. | OPEN | DERIVED | [Proof](../03-research/phase-2282-spin-quadratures/LAW.md) |
+| AS2283A | Setting-independent gain fields required. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2283-spin-axis-swap/LAW.md) |
+| AS2283B | Two lengths identify x. | PROVED | DERIVED | [Proof](../03-research/phase-2283-spin-axis-swap/LAW.md) |
+| AS2283C | Equal mixing replaces both gains by their mean. | PROVED | DERIVED | [Proof](../03-research/phase-2283-spin-axis-swap/LAW.md) |
+| AS2283D | Linear swap cap suffices for calibrated power. | PROVED | DERIVED | [Proof](../03-research/phase-2283-spin-axis-swap/LAW.md) |
+| AS2283E | Linear cap necessary for calibrated order under unknown gain fields. | PROVED | DERIVED | [Proof](../03-research/phase-2283-spin-axis-swap/LAW.md) |
+| AS2283F | Permutation, tangent, budget and collision controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2283-spin-axis-swap/LAW.md) |
+| AS2283G | One-length collision with unknown complementary errors. | NO-GO | DERIVED | [Proof](../03-research/phase-2283-spin-axis-swap/LAW.md) |
+| AS2283H | Physical realization open. | OPEN | DERIVED | [Proof](../03-research/phase-2283-spin-axis-swap/LAW.md) |
+| AS2283I | Positive fidelity margin assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2283-spin-axis-swap/REPEATS.md) |
+| AS2283J | Calibrated exponent retained with a linear total report budget. | PROVED | DERIVED | [Proof](../03-research/phase-2283-spin-axis-swap/REPEATS.md) |
+| AS2283K | Persistent common flip survives all repeats at one length. | NO-GO | DERIVED | [Proof](../03-research/phase-2283-spin-axis-swap/REPEATS.md) |

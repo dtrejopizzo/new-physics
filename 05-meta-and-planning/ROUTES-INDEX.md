@@ -73538,3 +73538,91 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Trusted axes.
 - **Reopens if** Additional controls.
 - **Where** [Proof](../03-research/phase-2282-spin-quadratures/LAW.md)
+
+### 2283-1 — Gains
+- **Target** Which nuisance?
+- **Idea** Allow unknown local gains. Price quarter-turns.
+- **Outcome** CONDITIONAL. Setting-independent gain fields required.
+- **Why it stops** Common transfer.
+- **Reopens if** Setting drift.
+- **Where** [Proof](../03-research/phase-2283-spin-axis-swap/LAW.md)
+
+### 2283-2 — Lengths
+- **Target** Do lengths identify?
+- **Idea** Divide two quadratures. Invert tangent doubling.
+- **Outcome** PROVED. Two lengths identify x.
+- **Why it stops** Weak-angle conditioning.
+- **Reopens if** Rate in 2283-5.
+- **Where** [Proof](../03-research/phase-2283-spin-axis-swap/LAW.md)
+
+### 2283-3 — Swap
+- **Target** Can gains be equalized?
+- **Idea** Rotate timed spin. Relabel signs.
+- **Outcome** PROVED. Equal mixing replaces both gains by their mean.
+- **Why it stops** Trusted rotation.
+- **Reopens if** Axis error.
+- **Where** [Proof](../03-research/phase-2283-spin-axis-swap/LAW.md)
+
+### 2283-4 — Rate
+- **Target** What power is attainable?
+- **Idea** Balance pairs. Invert Walsh cells.
+- **Outcome** PROVED. Linear swap cap suffices for calibrated power.
+- **Why it stops** Known sorter.
+- **Reopens if** Read errors.
+- **Where** [Proof](../03-research/phase-2283-spin-axis-swap/LAW.md)
+
+### 2283-5 — Cap
+- **Target** Are swaps necessary?
+- **Idea** Match weak signals. Price full adaptive KL.
+- **Outcome** PROVED. Linear cap necessary for calibrated order under unknown gain fields.
+- **Why it stops** Two settings.
+- **Reopens if** Other controls.
+- **Where** [Proof](../03-research/phase-2283-spin-axis-swap/LAW.md)
+
+### 2283-6 — Controls
+- **Target** Check identities?
+- **Idea** Enumerate records. Balance rational powers.
+- **Outcome** NUMERICAL. Permutation, tangent, budget and collision controls pass.
+- **Why it stops** Finite checks.
+- **Reopens if** Revised interfaces.
+- **Where** [Proof](../03-research/phase-2283-spin-axis-swap/LAW.md)
+
+### 2283-7 — Collision
+- **Target** Is sorter gain certified?
+- **Idea** Rescale visibility. Vary sorter errors.
+- **Outcome** NO-GO. One-length collision with unknown complementary errors.
+- **Why it stops** Single report.
+- **Reopens if** Repeated pointer.
+- **Where** [Proof](../03-research/phase-2283-spin-axis-swap/LAW.md)
+
+### 2283-8 — Limits
+- **Target** What remains?
+- **Idea** Audit storage. Separate projection errors.
+- **Outcome** OPEN. Physical realization open.
+- **Why it stops** Ideal storage.
+- **Reopens if** Storage dynamics.
+- **Where** [Proof](../03-research/phase-2283-spin-axis-swap/LAW.md)
+
+### 2283-9 — Pointer
+- **Target** Can sign be repeated?
+- **Idea** Store pointer. Require independent reports.
+- **Outcome** CONDITIONAL. Positive fidelity margin assumed.
+- **Why it stops** Latent projection.
+- **Reopens if** Relaxation.
+- **Where** [Proof](../03-research/phase-2283-spin-axis-swap/REPEATS.md)
+
+### 2283-10 — Repeats
+- **Target** What is the cost?
+- **Idea** Randomize nested majorities. Cap the total schedule.
+- **Outcome** PROVED. Calibrated exponent retained with a linear total report budget.
+- **Why it stops** No fixed dwell time.
+- **Reopens if** Finite storage.
+- **Where** [Proof](../03-research/phase-2283-spin-axis-swap/REPEATS.md)
+
+### 2283-11 — Persistence
+- **Target** Does repetition certify?
+- **Idea** Copy one faulty sign. Apply collision.
+- **Outcome** NO-GO. Persistent common flip survives all repeats at one length.
+- **Why it stops** Common error.
+- **Reopens if** Independent diagnostic.
+- **Where** [Proof](../03-research/phase-2283-spin-axis-swap/REPEATS.md)

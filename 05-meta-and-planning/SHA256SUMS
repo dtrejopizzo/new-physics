@@ -4678,3 +4678,5 @@ cfbe435db57b3eca748a1e051fd5c56ee6175de3851ac145f7248a2e1ad40ed4  03-research/ph
 0771049180d37a0b1e4d1c895259e9f862e67e5163d97225e58f393a6e1b57e7  03-research/phase-2281-visibility-budget/experiments/control.txt
 0bd714c0e084f14a9e696c95d468463de9d6bdaf9de403c366b5eee7bdb6948c  03-research/phase-2282-spin-quadratures/checks/control.py
 3666485627c2cd5b71bcf1736de50c3193540407503c44eaf3a3e1cde4a36818  03-research/phase-2282-spin-quadratures/experiments/control.txt
+a0fdbbb6a6101b4d2c3283f119a39a15652d181c6660738fba1aa8251bf48ad3  03-research/phase-2283-spin-axis-swap/checks/control.py
+eed265f6ab5b870759905fcbeb2c8c39ccabf2dca401b6b1fad5d6c56bd49500  03-research/phase-2283-spin-axis-swap/experiments/control.txt

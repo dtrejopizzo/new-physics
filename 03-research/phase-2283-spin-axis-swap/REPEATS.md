@@ -1,0 +1,15 @@
+# Correcting an unknown readout error with a hard operation cap
+## Record check
+Post-design extension of [AS2283G](LAW.md) after its failure test. [Screen](bibliography/). No empirical repeatability assumption is claimed as measured.
+## AS2283I · CONDITIONAL · Repeatable sign
+Suppose the complementary spin has already been projected onto the correct X basis and can be stored without relaxation. Conditional on its ideal sign r and all other trial data, each report equals r with probability at least 1/2+γ for some fixed γ>0, independently across reports. The probabilities can depend on latent times, setting and report index. The repeat schedule does not affect these probabilities or the timing of other preparations. The analyst need not know γ. This is noise after projection. It assumes a repeatable pointer or a quantum nondemolition device, rather than reusing a destroyed particle.
+## AS2283J · PROVED · No exponent penalty
+Let M_j be majority on the first 2j+1 reports, j≥0. The conditional error is at most exp(−2γ²(2j+1)): the sum of independent correct indicators has centered log moment bound (2j+1)λ²/8 by the tilted variance argument in RC2280L, then optimize Markov. Draw an independent positive integer L with probabilities p_j=j^(−3)−(j+1)^(−3). Using one nested sequence form
+    R=M₀+(M_L−M_(L−1))/p_L.
+The expectations telescope to r since the sum of probabilities of consecutive changes is finite by the two majority error bounds. The conditional second moment is bounded by
+    2+8 sum_{j≥1} [exp(−2γ²(2j+1))+exp(−2γ²(2j−1))]/p_j,
+finite uniformly for fixed γ since 1/p_j grows polynomially. This real score need not be a physical binary outcome.
+Substitute R for r only in the signed score S r y' after relabeling. Conditional unbiasedness preserves the exact two-setting mean and uniform second moments give O_γ(1/J) second moment per u bin by the uniform incident marginal. The proof of AS2283D thus applies. It is equality of score means, not of entire corrected outcome laws.
+For n scheduled attempts pre-draw all repeat counts even for possible misses. E L=sum j^(−3)≤3/2 by integral comparison. E L²=sum (2j−1) j^(−3)≤4. Hence the total number of complementary reports has mean ≤4n and variance ≤16n. If the presampled total exceeds 8n, output the zero field without using this schedule. The probability is ≤1/n by Chebyshev. Compare unconditionally to the uncapped estimator, charging the abort event its bounded loss ≤1/16. The power is unchanged under a hard cap of 8n complementary reports plus n timed measurements and at most n rotations. Taking n a fixed fraction of a linear operation budget preserves order n^(−2/5). This is a total count, not a fixed per-particle storage time. The converse from the ideal experiment survives by restricting to perfect reports.
+## AS2283K · NO-GO · Common-mode errors
+If all repeats copy the same erroneous sign with a single flip probability, the entire transcript is generated from the single noisy bit and independent schedule. The collision of AS2283G survives at one length. Repetition alone cannot establish independence or a fidelity margin.
