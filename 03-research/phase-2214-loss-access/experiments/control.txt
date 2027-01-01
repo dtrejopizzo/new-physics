@@ -1,0 +1,14 @@
+signal pairs 100000
+access 0 size,quota,tolerance 44 32 3
+risk per trillion upper 819 failure upper ppm 1096
+power lower and visible upper ppm 992271 991808
+pointer attempts, simultaneous rails 44000000 880
+access 1/50 size,quota,tolerance 47 35 3
+risk per trillion upper 594 failure upper ppm 1878
+power lower and visible upper ppm 992184 991808
+pointer attempts, simultaneous rails 47000000 940
+access 1/20 size,quota,tolerance 65 50 4
+risk per trillion upper 833 failure upper ppm 1368
+power lower and visible upper ppm 992241 991808
+pointer attempts, simultaneous rails 65000000 1300
+split minima and three-pair common-disclosure counterexample OK

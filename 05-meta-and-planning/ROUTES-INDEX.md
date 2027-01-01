@@ -68922,3 +68922,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Unpriced switching.
 - **Reopens if** Drive limits.
 - **Where** [Proof](../03-research/phase-2213-unmonitored-readout/LAW.md)
+
+### 2214-1 — Model
+- **Target** What leaks?
+- **Idea** Route lost particles. Trace isolated ports.
+- **Outcome** CONDITIONAL. Independent disclosure is a flagged model.
+- **Why it stops** Inaccessible dump.
+- **Reopens if** Coherent access.
+- **Where** [Proof](../03-research/phase-2214-loss-access/LAW.md)
+
+### 2214-2 — Quota
+- **Target** How to decode?
+- **Idea** Sample raw answers. Require agreement quotas.
+- **Outcome** PROVED. The quota decoder is unambiguous.
+- **Why it stops** Private ordering.
+- **Reopens if** Ordered selection.
+- **Where** [Proof](../03-research/phase-2214-loss-access/LAW.md)
+
+### 2214-3 — Selection
+- **Target** How to bound selective reporting?
+- **Idea** Freeze live unions. Count missing guesses.
+- **Outcome** PROVED. A split bound includes unused disclosures.
+- **Why it stops** Uniform residual shifts.
+- **Reopens if** Biased labels.
+- **Where** [Proof](../03-research/phase-2214-loss-access/LAW.md)
+
+### 2214-4 — Split
+- **Target** Which split?
+- **Idea** Minimize by total live count. Couple leakage tails.
+- **Outcome** PROVED. Two endpoints give the exact denominator minimum.
+- **Why it stops** Union bound.
+- **Reopens if** Joint rank events.
+- **Where** [Proof](../03-research/phase-2214-loss-access/LAW.md)
+
+### 2214-5 — Risk
+- **Target** How much confusion?
+- **Idea** Bound shortfalls. Price label errors.
+- **Outcome** PROVED. Independent rail confusion admits a binomial power charge.
+- **Why it stops** Independent pairs.
+- **Reopens if** Common failures.
+- **Where** [Proof](../03-research/phase-2214-loss-access/LAW.md)
+
+### 2214-6 — Dependence
+- **Target** Are marginal rates sufficient?
+- **Idea** Disclose both windows together. Reverse early signs.
+- **Outcome** NO-GO. Marginal access alone fails in three pairs.
+- **Why it stops** No global gate.
+- **Reopens if** Tail controls.
+- **Where** [Proof](../03-research/phase-2214-loss-access/LAW.md)
+
+### 2214-7 — Search
+- **Target** How to search?
+- **Idea** Order tolerances. Check split minima.
+- **Outcome** PROVED. Risk pruning is monotone.
+- **Why it stops** Fixed quota family.
+- **Reopens if** Different decoder.
+- **Where** [Proof](../03-research/phase-2214-loss-access/LAW.md)
+
+### 2214-8 — Replay
+- **Target** What resources?
+- **Idea** Scan quotas. Replay risk bounds.
+- **Outcome** NUMERICAL. Power at least .992184 with 47 million attempts at two percent independent access.
+- **Why it stops** Model inputs.
+- **Reopens if** Physical certification.
+- **Where** [Proof](../03-research/phase-2214-loss-access/LAW.md)

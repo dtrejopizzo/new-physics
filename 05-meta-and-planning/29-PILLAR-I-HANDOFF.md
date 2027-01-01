@@ -412,3 +412,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2212](../03-research/phase-2212-live-strata/LAW.md) Conditioning on trusted live counts eliminates unknown role odds for size. Two 127-lane designs certify endpoint separation at the planning point. Priority open.
 
 [2213](../03-research/phase-2213-unmonitored-readout/LAW.md) Private multirail labels remove occupation checks under isolated loss. A four-label design uses 24000000 pointer attempts. Priority open.
+
+[2214](../03-research/phase-2214-loss-access/LAW.md) A quota test tolerates one percent rail confusion and two percent independent loss disclosure. Marginal disclosure alone fails. Priority open.

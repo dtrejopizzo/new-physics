@@ -10703,3 +10703,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | UR2213F | Subset counting alone fails on forged flags. | NO-GO | DERIVED | [Proof](../03-research/phase-2213-unmonitored-readout/LAW.md) |
 | UR2213G | M labels incur at most an M minus one factor. | PROVED | DERIVED | [Proof](../03-research/phase-2213-unmonitored-readout/LAW.md) |
 | UR2213H | Four labels need 24 million attempts in the single design. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2213-unmonitored-readout/LAW.md) |
+| LA2214A | Independent disclosure is a flagged model. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2214-loss-access/LAW.md) |
+| LA2214B | The quota decoder is unambiguous. | PROVED | DERIVED | [Proof](../03-research/phase-2214-loss-access/LAW.md) |
+| LA2214C | A split bound includes unused disclosures. | PROVED | DERIVED | [Proof](../03-research/phase-2214-loss-access/LAW.md) |
+| LA2214D | Two endpoints give the exact denominator minimum. | PROVED | DERIVED | [Proof](../03-research/phase-2214-loss-access/LAW.md) |
+| LA2214E | Independent rail confusion admits a binomial power charge. | PROVED | DERIVED | [Proof](../03-research/phase-2214-loss-access/LAW.md) |
+| LA2214F | Marginal access alone fails in three pairs. | NO-GO | DERIVED | [Proof](../03-research/phase-2214-loss-access/LAW.md) |
+| LA2214G | Risk pruning is monotone. | PROVED | DERIVED | [Proof](../03-research/phase-2214-loss-access/LAW.md) |
+| LA2214H | Power at least .992184 with 47 million attempts at two percent independent access. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2214-loss-access/LAW.md) |
