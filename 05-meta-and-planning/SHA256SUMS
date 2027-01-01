@@ -4704,3 +4704,5 @@ f221c1cb55710c9e7bd162cf27020f6f067f93a7b78366b41f0a00b386f52d79  03-research/ph
 b09c9b565550af2f500cd0996944044bca5c38cd9b49b4803eb9aec351fef22f  03-research/phase-2294-delay-minimax/experiments/control.txt
 4528790ac1042f4abf77a0650550168855d02e17845cb9147c3287ae9ddcf710  03-research/phase-2295-positive-aperture/checks/control.py
 19b81460175bba9df823ef64b055c6a7c9d6f66515907b5d11ffebda061e4097  03-research/phase-2295-positive-aperture/experiments/control.txt
+cfb2c019aa08af1a809c808e11354a45122f83c32c9d66dca092c7ffa7cdc298  03-research/phase-2296-sea-contrast/checks/control.py
+f4339e25a60a7db5abd2cf1cf49a74526003c4aea041bc41abf5267fddefc72b  03-research/phase-2296-sea-contrast/experiments/control.txt

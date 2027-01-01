@@ -11407,3 +11407,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | PA2295F | Uniform incident risk at least one eighth. | NO-GO | DERIVED | [Proof](../03-research/phase-2295-positive-aperture/LAW.md) |
 | PA2295G | 45 finite scale checks. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2295-positive-aperture/LAW.md) |
 | PA2295H | Background rate open. | OPEN | DERIVED | [Proof](../03-research/phase-2295-positive-aperture/LAW.md) |
+| SC2296A | Independent rail seas and trusted memory required. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2296-sea-contrast/LAW.md) |
+| SC2296B | Unbiased gated coefficients after efficiency correction. | PROVED | DERIVED | [Proof](../03-research/phase-2296-sea-contrast/LAW.md) |
+| SC2296C | Entry error controlled by accepted occupation. | PROVED | DERIVED | [Proof](../03-research/phase-2296-sea-contrast/LAW.md) |
+| SC2296D | Inverse fifth-root upper rate for fixed occupation. | PROVED | DERIVED | [Proof](../03-research/phase-2296-sea-contrast/LAW.md) |
+| SC2296E | No finite all-band blank list. | NO-GO | DERIVED | [Proof](../03-research/phase-2296-sea-contrast/LAW.md) |
+| SC2296F | Consistent upper bound with inverse sixth-root power and logs. | PROVED | DERIVED | [Proof](../03-research/phase-2296-sea-contrast/LAW.md) |
+| SC2296G | Shared orbital biases simple centering. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2296-sea-contrast/LAW.md) |
+| SC2296H | Rate penalty unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2296-sea-contrast/LAW.md) |

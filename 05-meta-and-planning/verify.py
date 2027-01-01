@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2296-sea-contrast/checks/control.py": ("cfb2c019aa08af1a809c808e11354a45122f83c32c9d66dca092c7ffa7cdc298", "03-research/phase-2296-sea-contrast/experiments/control.txt"),
     "03-research/phase-2295-positive-aperture/checks/control.py": ("4528790ac1042f4abf77a0650550168855d02e17845cb9147c3287ae9ddcf710", "03-research/phase-2295-positive-aperture/experiments/control.txt"),
     "03-research/phase-2294-delay-minimax/checks/control.py": ("f221c1cb55710c9e7bd162cf27020f6f067f93a7b78366b41f0a00b386f52d79", "03-research/phase-2294-delay-minimax/experiments/control.txt"),
     "03-research/phase-2293-delay-spin-record/checks/control.py": ("e14a8d201a9ef365daa8feed2e294a9522d2c61f56c5c5c8ac24ceb29d9d8ac0", "03-research/phase-2293-delay-spin-record/experiments/control.txt"),

@@ -74554,3 +74554,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** No sea here.
 - **Reopens if** Explicit background experiment.
 - **Where** [Proof](../03-research/phase-2295-positive-aperture/LAW.md)
+
+### 2296-1 — Interface
+- **Target** Set contract
+- **Idea** Pair injections and blanks. Match settings.
+- **Outcome** CONDITIONAL. Independent rail seas and trusted memory required.
+- **Why it stops** No dynamics.
+- **Reopens if** Interaction model.
+- **Where** [Proof](../03-research/phase-2296-sea-contrast/LAW.md)
+
+### 2296-2 — Entries
+- **Target** Recover entries
+- **Idea** Subtract weighted counts. Compress local means.
+- **Outcome** PROVED. Unbiased gated coefficients after efficiency correction.
+- **Why it stops** Independent backgrounds.
+- **Reopens if** Rail correlations.
+- **Where** [Proof](../03-research/phase-2296-sea-contrast/LAW.md)
+
+### 2296-3 — Variance
+- **Target** Bound noise
+- **Idea** Use Wick variance. Tensor positive forms.
+- **Outcome** PROVED. Entry error controlled by accepted occupation.
+- **Why it stops** Quasifree sea.
+- **Reopens if** Cumulant bounds.
+- **Where** [Proof](../03-research/phase-2296-sea-contrast/LAW.md)
+
+### 2296-4 — Finite
+- **Target** Finite band
+- **Idea** Estimate unequal blocks. Normalize.
+- **Outcome** PROVED. Inverse fifth-root upper rate for fixed occupation.
+- **Why it stops** No fixed sea converse.
+- **Reopens if** Converse.
+- **Where** [Proof](../03-research/phase-2296-sea-contrast/LAW.md)
+
+### 2296-5 — Counts
+- **Target** Full counts
+- **Idea** Exhaust modes. Use variance.
+- **Outcome** NO-GO. No finite all-band blank list.
+- **Why it stops** Absolute counts.
+- **Reopens if** Relative currents.
+- **Where** [Proof](../03-research/phase-2296-sea-contrast/LAW.md)
+
+### 2296-6 — Multiscale
+- **Target** Full sea
+- **Idea** Split scales. Price modes.
+- **Outcome** PROVED. Consistent upper bound with inverse sixth-root power and logs.
+- **Why it stops** Ideal memory.
+- **Reopens if** Sharper acceptance.
+- **Where** [Proof](../03-research/phase-2296-sea-contrast/LAW.md)
+
+### 2296-7 — Correlation
+- **Target** Correlation
+- **Idea** Rotate two modes. Compare blanks.
+- **Outcome** NUMERICAL. Shared orbital biases simple centering.
+- **Why it stops** Unit weights.
+- **Reopens if** Correlated calibration.
+- **Where** [Proof](../03-research/phase-2296-sea-contrast/LAW.md)
+
+### 2296-8 — Boundary
+- **Target** Optimality
+- **Idea** Compare acceptance families. Price noise.
+- **Outcome** OPEN. Rate penalty unresolved.
+- **Why it stops** Upper bound only.
+- **Reopens if** Improved construction or converse.
+- **Where** [Proof](../03-research/phase-2296-sea-contrast/LAW.md)
