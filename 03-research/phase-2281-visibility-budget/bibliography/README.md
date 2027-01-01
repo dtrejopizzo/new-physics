@@ -1,0 +1,2 @@
+# Prior screen
+2027-01-01. Local GS physics snapshot 1828-physics-audit.md. Title search Prony and exponential fitting. Zi-Hao Chen, Yao Wang, Xiao Zheng, Rui-Xue Xu, YiJing Yan, [Universal Prony fitting decomposition for optimized hierarchical quantum master equations](https://arxiv.org/abs/2204.06875), indexed 2022, adjacent title only. No external theorem imported. Read before proof. Full texts, versions, confluent exponential sampling, nonparametric calibration and independent priority remain open.

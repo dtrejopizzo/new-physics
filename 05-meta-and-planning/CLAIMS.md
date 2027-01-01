@@ -11262,3 +11262,13 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | RC2280Y | Cross-trial sum vanishes in mean square uniformly over policies. | PROVED | DERIVED | [Proof](../03-research/phase-2280-replicated-correction/INTERPOLATION.md) |
 | RC2280Z | Regular minimax order holds exactly from exponent 1/2. | PROVED | DERIVED | [Proof](../03-research/phase-2280-replicated-correction/INTERPOLATION.md) |
 | RC2280AA | 300 exponent checks and interpolation controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2280-replicated-correction/INTERPOLATION.md) |
+| VB2281A | Matched visibility readout assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2281-visibility-budget/LAW.md) |
+| VB2281B | Finite lengths suffice at each positive exponent. | PROVED | DERIVED | [Proof](../03-research/phase-2281-visibility-budget/LAW.md) |
+| VB2281C | Linear reference budget attains calibrated rate. | PROVED | DERIVED | [Proof](../03-research/phase-2281-visibility-budget/LAW.md) |
+| VB2281D | Linear budget necessary for calibrated rate. | PROVED | DERIVED | [Proof](../03-research/phase-2281-visibility-budget/LAW.md) |
+| VB2281E | Sharp Lipschitz law with transition at N^(1/3) reference shots. | PROVED | DERIVED | [Proof](../03-research/phase-2281-visibility-budget/LAW.md) |
+| VB2281F | 3721 budget and drift pairs pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2281-visibility-budget/LAW.md) |
+| VB2281G | Unmatched reference cannot guarantee calibrated rate. | NO-GO | DERIVED | [Proof](../03-research/phase-2281-visibility-budget/LAW.md) |
+| VB2281H | Realization without trusted swap is open. | OPEN | DERIVED | [Proof](../03-research/phase-2281-visibility-budget/LAW.md) |
+| VB2281I | Sharp mismatch and shot law under Lipschitz damping. | PROVED | DERIVED | [Proof](../03-research/phase-2281-visibility-budget/DRIFT.md) |
+| VB2281J | Linear budget and mismatch O(N^(−1/5)) necessary and sufficient for fixed positive regularity. | PROVED | DERIVED | [Proof](../03-research/phase-2281-visibility-budget/DRIFT.md) |

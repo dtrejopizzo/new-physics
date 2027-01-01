@@ -73394,3 +73394,83 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Finite identities.
 - **Reopens if** Changed constants.
 - **Where** [Proof](../03-research/phase-2280-replicated-correction/INTERPOLATION.md)
+
+### 2281-1 — Contract
+- **Target** What is charged?
+- **Idea** Replace the medium by a trusted standard. Count each trial.
+- **Outcome** CONDITIONAL. Matched visibility readout assumed.
+- **Why it stops** Trusted swap.
+- **Reopens if** Physical alternative.
+- **Where** [Proof](../03-research/phase-2281-visibility-budget/LAW.md)
+
+### 2281-2 — Slope
+- **Target** How recover the slope?
+- **Idea** Approximate locally. Use confluent sampling.
+- **Outcome** PROVED. Finite lengths suffice at each positive exponent.
+- **Why it stops** Constants depend on regularity.
+- **Reopens if** Unknown exponent.
+- **Where** [Proof](../03-research/phase-2281-visibility-budget/LAW.md)
+
+### 2281-3 — Upper
+- **Target** Does calibration suffice?
+- **Idea** Transform Walsh bins. Divide slopes by visibility.
+- **Outcome** PROVED. Linear reference budget attains calibrated rate.
+- **Why it stops** Matched standard.
+- **Reopens if** Mismatch in 2281-9.
+- **Where** [Proof](../03-research/phase-2281-visibility-budget/LAW.md)
+
+### 2281-4 — Lower
+- **Target** How much is necessary?
+- **Idea** Match linear terms. Charge adaptive reference KL.
+- **Outcome** PROVED. Linear budget necessary for calibrated rate.
+- **Why it stops** Same masks.
+- **Reopens if** Other readouts.
+- **Where** [Proof](../03-research/phase-2281-visibility-budget/LAW.md)
+
+### 2281-5 — Tradeoff
+- **Target** What about sublinear budgets?
+- **Idea** Switch by contrast. Price both branches.
+- **Outcome** PROVED. Sharp Lipschitz law with transition at N^(1/3) reference shots.
+- **Why it stops** Lipschitz damping.
+- **Reopens if** Rougher damping.
+- **Where** [Proof](../03-research/phase-2281-visibility-budget/LAW.md)
+
+### 2281-6 — Checks
+- **Target** Check powers?
+- **Idea** Compare rational balances. Check confluent samples.
+- **Outcome** NUMERICAL. 3721 budget and drift pairs pass.
+- **Why it stops** Finite checks.
+- **Reopens if** Revised model.
+- **Where** [Proof](../03-research/phase-2281-visibility-budget/LAW.md)
+
+### 2281-7 — Failure
+- **Target** Can references be unrelated?
+- **Idea** Fix all reference laws. Vary real visibility.
+- **Outcome** NO-GO. Unmatched reference cannot guarantee calibrated rate.
+- **Why it stops** Unknown mismatch.
+- **Reopens if** Bounded mismatch.
+- **Where** [Proof](../03-research/phase-2281-visibility-budget/LAW.md)
+
+### 2281-8 — Hardware
+- **Target** What remains?
+- **Idea** Audit resource. Separate hardware.
+- **Outcome** OPEN. Realization without trusted swap is open.
+- **Why it stops** Physical cost.
+- **Reopens if** Alternate readout.
+- **Where** [Proof](../03-research/phase-2281-visibility-budget/LAW.md)
+
+### 2281-9 — Drift
+- **Target** How much drift?
+- **Idea** Balance reference error. Hide alternatives inside tolerance.
+- **Outcome** PROVED. Sharp mismatch and shot law under Lipschitz damping.
+- **Why it stops** Pointwise mismatch.
+- **Reopens if** Different drift metric.
+- **Where** [Proof](../03-research/phase-2281-visibility-budget/DRIFT.md)
+
+### 2281-10 — Joint
+- **Target** When is calibrated rate retained?
+- **Idea** Compare lower powers. Bound slope bias.
+- **Outcome** PROVED. Linear budget and mismatch O(N^(−1/5)) necessary and sufficient for fixed positive regularity.
+- **Why it stops** Reference interface.
+- **Reopens if** Physical alternative.
+- **Where** [Proof](../03-research/phase-2281-visibility-budget/DRIFT.md)

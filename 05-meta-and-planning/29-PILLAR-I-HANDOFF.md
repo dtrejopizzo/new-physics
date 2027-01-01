@@ -552,3 +552,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2280 projection](../03-research/phase-2280-replicated-correction/PROJECTION.md) gives a method-specific lower bound. Priority open.
 
 [2280 threshold](../03-research/phase-2280-replicated-correction/INTERPOLATION.md) The sharp equal-exponent damping threshold for regular exchange risk is 1/2 with unknown measurable visibility and one resolved time. Priority open.
+
+[2281](../03-research/phase-2281-visibility-budget/LAW.md) For every fixed positive damping exponent the calibrated squared rate N^(−2/5) holds exactly with a linear reference budget and mismatch O(N^(−1/5)). Priority open.
