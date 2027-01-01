@@ -11448,3 +11448,12 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | FT2300G | Risk floor inverse menu size. | NO-GO | DERIVED | [Proof](../03-research/phase-2300-fixed-tone-memory/LAW.md) |
 | FT2300H | 270 exact polynomial identities. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2300-fixed-tone-memory/LAW.md) |
 | FT2300I | Faster bounded slew rates open. | OPEN | DERIVED | [Proof](../03-research/phase-2300-fixed-tone-memory/LAW.md) |
+| DS2301A | Trusted single-level digital model. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2301-digital-slew/LAW.md) |
+| DS2301B | Sharp inverse tenth-root power. | PROVED | DERIVED | [Proof](../03-research/phase-2301-digital-slew/LAW.md) |
+| DS2301C | Strip analysis error inverse resolution. | PROVED | DERIVED | [Proof](../03-research/phase-2301-digital-slew/LAW.md) |
+| DS2301D | Square root n clock intervals suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2301-digital-slew/LAW.md) |
+| DS2301E | Summable risk without logarithms. | PROVED | DERIVED | [Proof](../03-research/phase-2301-digital-slew/LAW.md) |
+| DS2301F | Fixed marginals hide order inverse m separation. | PROVED | DERIVED | [Proof](../03-research/phase-2301-digital-slew/LAW.md) |
+| DS2301G | Per block Fisher trace at most order m to minus seven. | PROVED | DERIVED | [Proof](../03-research/phase-2301-digital-slew/LAW.md) |
+| DS2301H | Adaptive lower bound matches. | PROVED | DERIVED | [Proof](../03-research/phase-2301-digital-slew/LAW.md) |
+| DS2301I | Minimum clock growth pending. | OPEN | DERIVED | [Proof](../03-research/phase-2301-digital-slew/LAW.md) |

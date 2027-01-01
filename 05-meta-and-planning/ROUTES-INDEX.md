@@ -74882,3 +74882,75 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Analytic family only.
 - **Reopens if** Pulse model.
 - **Where** [Proof](../03-research/phase-2300-fixed-tone-memory/LAW.md)
+
+### 2301-1 — Interface
+- **Target** Set controls
+- **Idea** Bound slew. Permit quantized ramps.
+- **Outcome** CONDITIONAL. Trusted single-level digital model.
+- **Why it stops** Clock grows.
+- **Reopens if** Fixed clock.
+- **Where** [Proof](../03-research/phase-2301-digital-slew/LAW.md)
+
+### 2301-2 — Rate
+- **Target** Rate
+- **Idea** Compare allocation and group converse. Charge blanks.
+- **Outcome** PROVED. Sharp inverse tenth-root power.
+- **Why it stops** Fixed B and efficiency.
+- **Reopens if** Variable loss.
+- **Where** [Proof](../03-research/phase-2301-digital-slew/LAW.md)
+
+### 2301-3 — Edges
+- **Target** Edges
+- **Idea** Correct cosine traces. Cancel constants.
+- **Outcome** PROVED. Strip analysis error inverse resolution.
+- **Why it stops** Derivative budget.
+- **Reopens if** Other regularity.
+- **Where** [Proof](../03-research/phase-2301-digital-slew/LAW.md)
+
+### 2301-4 — Digital
+- **Target** Digital
+- **Idea** Round controls. Bound click variance.
+- **Outcome** PROVED. Square root n clock intervals suffice.
+- **Why it stops** Sufficient only.
+- **Reopens if** Faster synthesis.
+- **Where** [Proof](../03-research/phase-2301-digital-slew/LAW.md)
+
+### 2301-5 — Allocation
+- **Target** Allocation
+- **Idea** Discard provisional shrinking strip scale. Use common edge correction per strip.
+- **Outcome** PROVED. Summable risk without logarithms.
+- **Why it stops** Asymptotic.
+- **Reopens if** Finite sample budget.
+- **Where** [Proof](../03-research/phase-2301-digital-slew/LAW.md)
+
+### 2301-6 — Family
+- **Target** Family
+- **Idea** Concentrate positive packets. Entangle by a unitary.
+- **Outcome** PROVED. Fixed marginals hide order inverse m separation.
+- **Why it stops** Terminal effects.
+- **Reopens if** Other measurement.
+- **Where** [Proof](../03-research/phase-2301-digital-slew/LAW.md)
+
+### 2301-7 — Information
+- **Target** Information
+- **Idea** Differentiate joint probabilities. Bound tangent sum.
+- **Outcome** PROVED. Per block Fisher trace at most order m to minus seven.
+- **Why it stops** Local terminal bits.
+- **Reopens if** Cross-rail coupling.
+- **Where** [Proof](../03-research/phase-2301-digital-slew/LAW.md)
+
+### 2301-8 — Converse
+- **Target** Converse
+- **Idea** Integrate over Haar prior. Decode nearest targets.
+- **Outcome** PROVED. Adaptive lower bound matches.
+- **Why it stops** No through port.
+- **Reopens if** Through port.
+- **Where** [Proof](../03-research/phase-2301-digital-slew/LAW.md)
+
+### 2301-9 — Clock
+- **Target** Clock
+- **Idea** Price update period. Compare precision.
+- **Outcome** OPEN. Minimum clock growth pending.
+- **Why it stops** Sufficient design.
+- **Reopens if** Fixed update model.
+- **Where** [Proof](../03-research/phase-2301-digital-slew/LAW.md)

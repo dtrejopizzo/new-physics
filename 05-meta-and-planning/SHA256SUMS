@@ -4714,3 +4714,5 @@ e20586e1428b5b0fa4ba91862348d586085e94b1be93c16f1cfd65aa33655850  03-research/ph
 996d18d5f849e8a1a7891f0fc191e103bd7105f6a50345524273e6c08b0998ce  03-research/phase-2299-causal-split-loader/experiments/control.txt
 fc3d5ad868ec63790f970912d4169784baae645dd23b4999766a19da1438ca1c  03-research/phase-2300-fixed-tone-memory/checks/control.py
 1062cab886457ceb87d44dbdf92702e29adb3d03f376a4e749bac6393ca5944d  03-research/phase-2300-fixed-tone-memory/experiments/control.txt
+768b678f8b8ec92efe09436aa464a38e565ea00888b703a2873e6afa0f4f2769  03-research/phase-2301-digital-slew/checks/control.py
+ce9bbef2002c62f2aa8253f8770689130e6e4cff942c174351c7d039bc33b119  03-research/phase-2301-digital-slew/experiments/control.txt
