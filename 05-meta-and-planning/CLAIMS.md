@@ -11382,3 +11382,12 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | PR2292F | Both errors below or equal to 1/2000 in specified designs. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2292-private-port-routing/LAW.md) |
 | PR2292G | Full leakage allows exact mimicry. | NO-GO | DERIVED | [Proof](../03-research/phase-2292-private-port-routing/LAW.md) |
 | PR2292H | Joint orbital identification remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2292-private-port-routing/LAW.md) |
+| DS2293A | Requires trusted time resolution and full tail. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2293-delay-spin-record/LAW.md) |
+| DS2293B | Entire coarse law unchanged. | PROVED | DERIVED | [Proof](../03-research/phase-2293-delay-spin-record/LAW.md) |
+| DS2293C | Identifies arbitrary mixed orbital kernel under input promise. | PROVED | DERIVED | [Proof](../03-research/phase-2293-delay-spin-record/LAW.md) |
+| DS2293D | Conditional variance bounded for bounded probes. | PROVED | DERIVED | [Proof](../03-research/phase-2293-delay-spin-record/LAW.md) |
+| DS2293E | Short delay hides orthogonal states. | NO-GO | DERIVED | [Proof](../03-research/phase-2293-delay-spin-record/LAW.md) |
+| DS2293F | All twelve checks pass. | PROVED | DERIVED | [Proof](../03-research/phase-2293-delay-spin-record/LAW.md) |
+| DS2293G | Worst trace distance risk at least one half. | NO-GO | DERIVED | [Proof](../03-research/phase-2293-delay-spin-record/LAW.md) |
+| DS2293H | Sharp rates pending. | OPEN | DERIVED | [Proof](../03-research/phase-2293-delay-spin-record/LAW.md) |
+| DS2293I | Even adaptive delay records have unrestricted minimax trace distance risk one. | PROVED | DERIVED | [Proof](../03-research/phase-2293-delay-spin-record/LAW.md) |

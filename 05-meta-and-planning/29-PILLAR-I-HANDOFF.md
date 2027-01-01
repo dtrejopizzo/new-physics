@@ -576,3 +576,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2291](../03-research/phase-2291-binary-spin-counts/LAW.md) Four binary spin ports retain both clean efficiency powers. Known independent dark clicks produce a sharp crossover when their probability exceeds the survival scale. Priority open.
 
 [2292](../03-research/phase-2292-private-port-routing/LAW.md) Private routing cancels unknown false-click rates in the null test and preserves benchmark efficiency powers including blank windows. Priority open.
+
+[2293](../03-research/phase-2293-delay-spin-record/LAW.md) Full delay records identify the two-rail orbital state and preserve the calibrated spin test. Uniform trace recovery fails without regularity. Priority open.

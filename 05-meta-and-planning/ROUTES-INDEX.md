@@ -74354,3 +74354,75 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** No interference analysis here.
 - **Reopens if** Trusted mixing model.
 - **Where** [Proof](../03-research/phase-2292-private-port-routing/LAW.md)
+
+### 2293-1 — Interface
+- **Target** Specify readout
+- **Idea** Split each rail. Record both paths.
+- **Outcome** CONDITIONAL. Requires trusted time resolution and full tail.
+- **Why it stops** Ideal instrument.
+- **Reopens if** Blur model.
+- **Where** [Proof](../03-research/phase-2293-delay-spin-record/LAW.md)
+
+### 2293-2 — Witness
+- **Target** Retain witness
+- **Idea** Pull back no-click events. Apply inclusion-exclusion.
+- **Outcome** PROVED. Entire coarse law unchanged.
+- **Why it stops** Complete paths.
+- **Reopens if** Missing outputs.
+- **Where** [Proof](../03-research/phase-2293-delay-spin-record/LAW.md)
+
+### 2293-3 — Inversion
+- **Target** Invert orbitals
+- **Idea** Fourier weight ports. Change variables.
+- **Outcome** PROVED. Identifies arbitrary mixed orbital kernel under input promise.
+- **Why it stops** One per rail.
+- **Reopens if** Unknown charge.
+- **Where** [Proof](../03-research/phase-2293-delay-spin-record/LAW.md)
+
+### 2293-4 — Moments
+- **Target** Estimate moments
+- **Idea** Sum orientations. Bound modulus.
+- **Outcome** PROVED. Conditional variance bounded for bounded probes.
+- **Why it stops** Probe dependent.
+- **Reopens if** Basis growth.
+- **Where** [Proof](../03-research/phase-2293-delay-spin-record/LAW.md)
+
+### 2293-5 — Cap
+- **Target** Cap delay
+- **Idea** Separate packets. Change sign.
+- **Outcome** NO-GO. Short delay hides orthogonal states.
+- **Why it stops** Restricted schedule.
+- **Reopens if** Longer memory.
+- **Where** [Proof](../03-research/phase-2293-delay-spin-record/LAW.md)
+
+### 2293-6 — Checks
+- **Target** Verify coefficients
+- **Idea** Expand units. Sum integer pairs.
+- **Outcome** PROVED. All twelve checks pass.
+- **Why it stops** Finite control.
+- **Reopens if** Other splitter.
+- **Where** [Proof](../03-research/phase-2293-delay-spin-record/LAW.md)
+
+### 2293-7 — Risk
+- **Target** Uniform risk
+- **Idea** Shrink packets. Condition on missed delays.
+- **Outcome** NO-GO. Worst trace distance risk at least one half.
+- **Why it stops** Unbounded derivatives.
+- **Reopens if** Energy budget.
+- **Where** [Proof](../03-research/phase-2293-delay-spin-record/LAW.md)
+
+### 2293-8 — Boundary
+- **Target** Regularize
+- **Idea** Bound derivatives. Price timing.
+- **Outcome** OPEN. Sharp rates pending.
+- **Why it stops** No uniform smoothness yet.
+- **Reopens if** Specified budget.
+- **Where** [Proof](../03-research/phase-2293-delay-spin-record/LAW.md)
+
+### 2293-9 — Adaptive delays
+- **Target** Can adaptation evade 2293-7?
+- **Idea** Replace a single hidden separation by independent packet signs. Count signs in the transcript likelihood.
+- **Outcome** PROVED. Unrestricted minimax trace distance risk equals one for adaptive two-path timing records.
+- **Why it stops** No rate upper bound under regularity.
+- **Reopens if** A bounded derivative class or a different receiver.
+- **Where** [Proof](../03-research/phase-2293-delay-spin-record/LAW.md)

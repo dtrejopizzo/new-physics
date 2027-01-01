@@ -4698,3 +4698,5 @@ d4759a8c0751e681ca330744b5aa179bf4e415c63d0c58e99734efdbe3c5f0b6  03-research/ph
 b6530ed1672ac1cdea5869450bc2fba20bb8677986d84829c2211348185b5b33  03-research/phase-2291-binary-spin-counts/experiments/control.txt
 eba1c21efb5f3a33b8fc368326a1b0a21eae343f2f596d996838aec37ca6cbdd  03-research/phase-2292-private-port-routing/checks/control.py
 a0051f5b05a624991584b8cc17f1ecc05565f31bd81ed729725ebe0df0e549af  03-research/phase-2292-private-port-routing/experiments/control.txt
+e14a8d201a9ef365daa8feed2e294a9522d2c61f56c5c5c8ac24ceb29d9d8ac0  03-research/phase-2293-delay-spin-record/checks/control.py
+21d4256df96cfa46ff77555c21c12c5e72dfad8f33ced60cd41648937cc1dd1e  03-research/phase-2293-delay-spin-record/experiments/control.txt
