@@ -4518,3 +4518,5 @@ f016c51ccca87352e40bf95baebfe7507c4efafde12443809449bbceade9a031  03-research/ph
 72d0fbdfd24964d51fd8b9f740437215ce80e85fe17a04af55b8df09da6ebcb0  03-research/phase-2201-raw-signs/experiments/control.txt
 dd68afcda02b31736f93c958dc49d2e6badbb7423a99c946a3016a660e451b0d  03-research/phase-2202-sequential-budget/checks/control.py
 2bd7f428febbc7809ebb7d4e4e7480df6abd884ec67fe5be454fc64d87d7f75d  03-research/phase-2202-sequential-budget/experiments/control.txt
+c1dd795abc267e92fb6513d5f98c3d759f383510057518f9d6a22d2149497470  03-research/phase-2203-batched-readout/checks/control.py
+d3c98b9b9d395c6a26c0a72ed7cf76c354715ae27ddd5b43d83c58ef5ed838ab  03-research/phase-2203-batched-readout/experiments/control.txt

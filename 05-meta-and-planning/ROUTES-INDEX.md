@@ -68218,3 +68218,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Ten slots per window.
 - **Reopens if** Fewer rounds.
 - **Where** [Proof](../03-research/phase-2202-sequential-budget/LAW.md)
+
+### 2203-1 — Model
+- **Target** Which schedule?
+- **Idea** Split each window. Price concurrent lanes.
+- **Outcome** CONDITIONAL. Two rounds require parallel resources.
+- **Why it stops** Trusted control.
+- **Reopens if** Shared faults.
+- **Where** [Proof](../03-research/phase-2203-batched-readout/LAW.md)
+
+### 2203-2 — Writes
+- **Target** Can writes overlap?
+- **Idea** Factor controlled propagators. Trace the target.
+- **Outcome** PROVED. Disjoint controlled writes factor on a fixed sector.
+- **Why it stops** Ideal controls.
+- **Reopens if** Target drift.
+- **Where** [Proof](../03-research/phase-2203-batched-readout/LAW.md)
+
+### 2203-3 — Kernel
+- **Target** How to decide?
+- **Idea** Accept unanimity. Threshold pooled signs otherwise.
+- **Outcome** PROVED. The terminal decision is monotone.
+- **Why it stops** Conditional bounds.
+- **Reopens if** Correlated errors.
+- **Where** [Proof](../03-research/phase-2203-batched-readout/LAW.md)
+
+### 2203-4 — Cost
+- **Target** What total cap?
+- **Idea** Price second batches. Concentrate costs.
+- **Outcome** PROVED. Overflow below one in 20000.
+- **Why it stops** Independent pairs.
+- **Reopens if** Common drift.
+- **Where** [Proof](../03-research/phase-2203-batched-readout/LAW.md)
+
+### 2203-5 — Clock
+- **Target** How much time?
+- **Idea** Split the aperture. Compare pulse shapes.
+- **Outcome** CONDITIONAL. Slot duration increases fivefold.
+- **Why it stops** Parallel rails.
+- **Reopens if** Shared power cap.
+- **Where** [Proof](../03-research/phase-2203-batched-readout/LAW.md)
+
+### 2203-6 — Risk
+- **Target** Does risk transfer?
+- **Idea** Preserve mask independence. Charge aborts.
+- **Outcome** PROVED. The sequential risk bound transfers with updated errors.
+- **Why it stops** Stable targets.
+- **Reopens if** Changed masks.
+- **Where** [Proof](../03-research/phase-2203-batched-readout/LAW.md)
+
+### 2203-7 — Faults
+- **Target** Are marginals enough?
+- **Idea** Copy one error. Check unanimity.
+- **Outcome** NO-GO. Marginal calibration alone fails.
+- **Why it stops** Common faults.
+- **Reopens if** Joint calibration.
+- **Where** [Proof](../03-research/phase-2203-batched-readout/LAW.md)
+
+### 2203-8 — Replay
+- **Target** What separation?
+- **Idea** Replay exact votes. Compare power bounds.
+- **Outcome** NUMERICAL. Power at least .992051 at 2810000 pointers.
+- **Why it stops** Conditional lanes.
+- **Reopens if** Calibrated dependence.
+- **Where** [Proof](../03-research/phase-2203-batched-readout/LAW.md)

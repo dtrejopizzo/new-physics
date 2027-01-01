@@ -10615,3 +10615,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | SQ2202F | Overflow probability below one in 20000. | PROVED | DERIVED | [Proof](../03-research/phase-2202-sequential-budget/LAW.md) |
 | SQ2202G | The hard cap preserves size with an explicit miss allowance. | PROVED | DERIVED | [Proof](../03-research/phase-2202-sequential-budget/LAW.md) |
 | SQ2202H | Power at least .992047 at 2400000 pointers. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2202-sequential-budget/LAW.md) |
+| BR2203A | Two rounds require parallel resources. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2203-batched-readout/LAW.md) |
+| BR2203B | Disjoint controlled writes factor on a fixed sector. | PROVED | DERIVED | [Proof](../03-research/phase-2203-batched-readout/LAW.md) |
+| BR2203C | The terminal decision is monotone. | PROVED | DERIVED | [Proof](../03-research/phase-2203-batched-readout/LAW.md) |
+| BR2203D | Overflow below one in 20000. | PROVED | DERIVED | [Proof](../03-research/phase-2203-batched-readout/LAW.md) |
+| BR2203E | Slot duration increases fivefold. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2203-batched-readout/LAW.md) |
+| BR2203F | The sequential risk bound transfers with updated errors. | PROVED | DERIVED | [Proof](../03-research/phase-2203-batched-readout/LAW.md) |
+| BR2203G | Marginal calibration alone fails. | NO-GO | DERIVED | [Proof](../03-research/phase-2203-batched-readout/LAW.md) |
+| BR2203H | Power at least .992051 at 2810000 pointers. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2203-batched-readout/LAW.md) |
