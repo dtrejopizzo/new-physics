@@ -4486,3 +4486,5 @@ b4822867fdb386740e15298301f315aed34b35174cef3a1b160174cff33681d7  03-research/ph
 00a22cdf9f7d09e39ef5c44b4b6ebaceafc3ced5471f046901e8bc745c0a8d8c  03-research/phase-2185-rotation-chords/experiments/control.txt
 fbfbec3055a4c579f0432b6832477439afb0ee83412b756932638b6ad4fd1aa2  03-research/phase-2186-redundant-flags/checks/control.py
 3aabf519c9bec99407d0a9a25f533536e2410465a05f3e98f16dcb6bdc5f6c66  03-research/phase-2186-redundant-flags/experiments/control.txt
+4d78cd6c99c40af6051c16270ce4ed26ec08bb96828f5834083864ba61cbf444  03-research/phase-2187-blind-gates/checks/control.py
+2d9b8111cfc2642b7528a8a378f6df7ca40acd2dbae5efa26a96e69965a12b5b  03-research/phase-2187-blind-gates/experiments/control.txt

@@ -10487,3 +10487,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | RF2186F | Unequal jitter gives a bounded pilot shift. | PROVED | DERIVED | [Proof](../03-research/phase-2186-redundant-flags/LAW.md) |
 | RF2186G | Finite unconditional risk certificate. | PROVED | DERIVED | [Proof](../03-research/phase-2186-redundant-flags/LAW.md) |
 | RF2186H | Power at least .951004 and scaled risk at most 3.130017 at 88000 pairs. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2186-redundant-flags/LAW.md) |
+| BG2187A | Fresh common and private gate experiment. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2187-blind-gates/LAW.md) |
+| BG2187B | Pair-wide outage and effective loads identified. | PROVED | DERIVED | [Proof](../03-research/phase-2187-blind-gates/LAW.md) |
+| BG2187C | Known-load inverse and generic load diagnostic. | PROVED | DERIVED | [Proof](../03-research/phase-2187-blind-gates/LAW.md) |
+| BG2187D | Sharp order 1/n plus min of b^4, private error squared and reciprocal calibration size. | PROVED | DERIVED | [Proof](../03-research/phase-2187-blind-gates/LAW.md) |
+| BG2187E | Positive gap suffices uniformly. | PROVED | DERIVED | [Proof](../03-research/phase-2187-blind-gates/LAW.md) |
+| BG2187F | No consistent audit with both thresholds reached. | NO-GO | DERIVED | [Proof](../03-research/phase-2187-blind-gates/LAW.md) |
+| BG2187G | Inverse-square optimal pair count near the boundary. | PROVED | DERIVED | [Proof](../03-research/phase-2187-blind-gates/LAW.md) |
+| BG2187H | At least 129489 pairs at .55 percent private miss and .2 radian jitter. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2187-blind-gates/LAW.md) |

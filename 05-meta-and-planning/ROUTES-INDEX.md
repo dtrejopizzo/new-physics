@@ -67194,3 +67194,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Hardware open.
 - **Reopens if** Shared miss mechanism.
 - **Where** [Proof](../03-research/phase-2186-redundant-flags/LAW.md)
+
+### 2187-1 — Model
+- **Target** Model?
+- **Idea** Separate two outage levels. Keep independent loading.
+- **Outcome** CONDITIONAL. Fresh common and private gate experiment.
+- **Why it stops** Stationary gates.
+- **Reopens if** Time dependence.
+- **Where** [Proof](../03-research/phase-2187-blind-gates/LAW.md)
+
+### 2187-2 — Shared
+- **Target** Shared gate?
+- **Idea** Compare within and cross coincidences. Cancel efficiencies.
+- **Outcome** PROVED. Pair-wide outage and effective loads identified.
+- **Why it stops** Independent site gates.
+- **Reopens if** Correlated loading.
+- **Where** [Proof](../03-research/phase-2187-blind-gates/LAW.md)
+
+### 2187-3 — Channels
+- **Target** Channels?
+- **Idea** Use inclusion and exclusion. Compare complex coherence ratios.
+- **Outcome** PROVED. Known-load inverse and generic load diagnostic.
+- **Why it stops** Singular ratio geometry.
+- **Reopens if** Additional references.
+- **Where** [Proof](../03-research/phase-2187-blind-gates/LAW.md)
+
+### 2187-4 — Risk
+- **Target** Risk?
+- **Idea** Fit three load proxies. Match private failure laws.
+- **Outcome** PROVED. Sharp order 1/n plus min of b^4, private error squared and reciprocal calibration size.
+- **Why it stops** Two reads per site.
+- **Reopens if** External gate sensor.
+- **Where** [Proof](../03-research/phase-2187-blind-gates/LAW.md)
+
+### 2187-5 — Sufficiency
+- **Target** Sufficiency?
+- **Idea** Clip attenuation inverses. Bound the trace score.
+- **Outcome** PROVED. Positive gap suffices uniformly.
+- **Why it stops** Symmetric independent jitter.
+- **Reopens if** Correlated jitter.
+- **Where** [Proof](../03-research/phase-2187-blind-gates/LAW.md)
+
+### 2187-6 — Necessity
+- **Target** Necessity?
+- **Idea** Match the latent visible bits. Dephase the second source.
+- **Outcome** NO-GO. No consistent audit with both thresholds reached.
+- **Why it stops** No external calibration.
+- **Reopens if** Access before private gate.
+- **Where** [Proof](../03-research/phase-2187-blind-gates/LAW.md)
+
+### 2187-7 — Cost
+- **Target** Cost?
+- **Idea** Compare diagonal inputs. Bound their overlap.
+- **Outcome** PROVED. Inverse-square optimal pair count near the boundary.
+- **Why it stops** Leading constant open.
+- **Reopens if** Sharper testing.
+- **Where** [Proof](../03-research/phase-2187-blind-gates/LAW.md)
+
+### 2187-8 — Finite
+- **Target** Finite test?
+- **Idea** Round overlap down. Check each excluded budget.
+- **Outcome** NUMERICAL. At least 129489 pairs at .55 percent private miss and .2 radian jitter.
+- **Why it stops** Lower bound only.
+- **Reopens if** Independent path.
+- **Where** [Proof](../03-research/phase-2187-blind-gates/LAW.md)

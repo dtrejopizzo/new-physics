@@ -358,3 +358,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2185](../03-research/phase-2185-rotation-chords/LAW.md) Logged single clicks invert unequal coherent rotations without feedback. Independent symmetric phase jitter has a sharp quality-audit boundary at squared cosine .97. Priority open.
 
 [2186](../03-research/phase-2186-redundant-flags/LAW.md) Independent calibration gives risk order 1/n plus min of jitter to the fourth and reciprocal calibration size. Four independent reads certify a joint 88000-pair protocol. Priority open.
+
+[2187](../03-research/phase-2187-blind-gates/LAW.md) Pair-wide outages are identifiable. Private outages and jitter together yield an exact source-audit boundary and inverse-square sample cost near it. Priority open.

@@ -1,0 +1,14 @@
+gate checks 96
+critical private miss in billionths 6804431 6804432
+matched signal and label checks 402
+complex ratio checks 144
+private basis points 0 necessary pairs 4375
+private basis points 10 necessary pairs 6107
+private basis points 30 necessary pairs 14663
+private basis points 50 necessary pairs 67171
+private basis points 55 necessary pairs 129489
+private basis points 60 necessary pairs 342995
+private basis points 65 necessary pairs 2412440
+private basis points 68 necessary pairs 11433682069
+private basis points 70 impossible
+private basis points 100 impossible
