@@ -1,0 +1,1 @@
+16 detector coefficients, 101 collision pairs and 101 storage powers pass

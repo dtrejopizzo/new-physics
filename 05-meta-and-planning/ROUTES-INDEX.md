@@ -73626,3 +73626,83 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Common error.
 - **Reopens if** Independent diagnostic.
 - **Where** [Proof](../03-research/phase-2283-spin-axis-swap/REPEATS.md)
+
+### 2284-1 — Resource
+- **Target** What replaces repeatability?
+- **Idea** Insert one polarized spin. Retain the orbital.
+- **Outcome** CONDITIONAL. Requires trusted replacement before storage.
+- **Why it stops** Sector assumption.
+- **Reopens if** Physical reset model.
+- **Where** [Proof](../03-research/phase-2284-spin-replacement/LAW.md)
+
+### 2284-2 — Projection
+- **Target** Which detector component survives?
+- **Idea** Randomize Pauli signs. Project the product score.
+- **Outcome** PROVED. Both quadratures share the Y tensor X coefficient under matched response.
+- **Why it stops** Private settings.
+- **Reopens if** Leakage of gates.
+- **Where** [Proof](../03-research/phase-2284-spin-replacement/LAW.md)
+
+### 2284-3 — Upper
+- **Target** Can the angle be recovered?
+- **Idea** Estimate signed Walsh cells. Take floored argument.
+- **Outcome** PROVED. Upper risk order capped sum of effective sample power and squared relative mismatch.
+- **Why it stops** Known response floor.
+- **Reopens if** Unknown floor.
+- **Where** [Proof](../03-research/phase-2284-spin-replacement/LAW.md)
+
+### 2284-4 — Budget
+- **Target** How many resets?
+- **Idea** Hold the cosine product fixed. Vary the angle.
+- **Outcome** PROVED. Matching budget lower bound with all raw signs.
+- **Why it stops** Timed attenuation allowed.
+- **Reopens if** Restricted electronics.
+- **Where** [Proof](../03-research/phase-2284-spin-replacement/LAW.md)
+
+### 2284-5 — Mismatch
+- **Target** Can mismatch hide the signal?
+- **Idea** Match sine product. Alter unresolved gain.
+- **Outcome** PROVED. Matching mismatch floor with identical records.
+- **Why it stops** One length.
+- **Reopens if** Length sweep.
+- **Where** [Proof](../03-research/phase-2284-spin-replacement/LAW.md)
+
+### 2284-6 — Checks
+- **Target** Check identities?
+- **Idea** Project all Paulis. Compare rational gains.
+- **Outcome** NUMERICAL. Sixteen coefficients and 101 collision pairs pass.
+- **Why it stops** Exact finite controls.
+- **Reopens if** Changed channel.
+- **Where** [Proof](../03-research/phase-2284-spin-replacement/LAW.md)
+
+### 2284-7 — Collision
+- **Target** Can coincidence certify matching?
+- **Idea** Compare the raw signs. Inspect the gain collision.
+- **Outcome** NO-GO. Equal raw records do not certify matching.
+- **Why it stops** No external diagnostic.
+- **Reopens if** Independent controls.
+- **Where** [Proof](../03-research/phase-2284-spin-replacement/LAW.md)
+
+### 2284-8 — Limits
+- **Target** What remains?
+- **Idea** Audit costs. Separate hardware constraints.
+- **Outcome** OPEN. Realization and floor certification remain open.
+- **Why it stops** Trusted reset.
+- **Reopens if** Sector diagnostic.
+- **Where** [Proof](../03-research/phase-2284-spin-replacement/LAW.md)
+
+### 2284-9 — Storage
+- **Target** How does storage enter?
+- **Idea** Average flip parity. Insert common attenuation.
+- **Outcome** CONDITIONAL. Exponential storage prices effective replacement count.
+- **Why it stops** Poisson assumption.
+- **Reopens if** Other memory.
+- **Where** [Proof](../03-research/phase-2284-spin-replacement/STORAGE.md)
+
+### 2284-10 — Scaling
+- **Target** Where is consistency lost?
+- **Idea** Scale dwell time. Compare both risk terms.
+- **Outcome** PROVED. Logarithmic time coefficient one half is critical in the stated class.
+- **Why it stops** Asymptotic only.
+- **Reopens if** Measured device law.
+- **Where** [Proof](../03-research/phase-2284-spin-replacement/STORAGE.md)

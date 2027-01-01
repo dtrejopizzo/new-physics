@@ -4680,3 +4680,5 @@ cfbe435db57b3eca748a1e051fd5c56ee6175de3851ac145f7248a2e1ad40ed4  03-research/ph
 3666485627c2cd5b71bcf1736de50c3193540407503c44eaf3a3e1cde4a36818  03-research/phase-2282-spin-quadratures/experiments/control.txt
 a0fdbbb6a6101b4d2c3283f119a39a15652d181c6660738fba1aa8251bf48ad3  03-research/phase-2283-spin-axis-swap/checks/control.py
 eed265f6ab5b870759905fcbeb2c8c39ccabf2dca401b6b1fad5d6c56bd49500  03-research/phase-2283-spin-axis-swap/experiments/control.txt
+27b158154ee53dc683a6424f054d3652b2d97ea34f79c8a9d8327096bc3f78be  03-research/phase-2284-spin-replacement/checks/control.py
+a62529b39c42726b3664f03e1a1bb5fb11eca4e5d2b568aecce4633e46400636  03-research/phase-2284-spin-replacement/experiments/control.txt

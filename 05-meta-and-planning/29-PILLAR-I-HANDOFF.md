@@ -558,3 +558,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2282](../03-research/phase-2282-spin-quadratures/LAW.md) A compatible two-spin record at one length attains sharp squared angle risk order N^(−2/5) for measurable damping with common loss and known gains, without a separate exchange standard. Priority open.
 
 [2283](../03-research/phase-2283-spin-axis-swap/LAW.md) Local axis swapping restores calibrated angle risk with arbitrary matched timed gains. Repeatable independent sorter reports preserve the exponent under a linear total cost. Priority open.
+
+[2284](../03-research/phase-2284-spin-replacement/LAW.md) One polarized replacement spin per control yields sharp fixed-length risk priced by replacement count, shared attenuation and relative mismatch. Priority open.

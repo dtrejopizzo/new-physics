@@ -11291,3 +11291,13 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | AS2283I | Positive fidelity margin assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2283-spin-axis-swap/REPEATS.md) |
 | AS2283J | Calibrated exponent retained with a linear total report budget. | PROVED | DERIVED | [Proof](../03-research/phase-2283-spin-axis-swap/REPEATS.md) |
 | AS2283K | Persistent common flip survives all repeats at one length. | NO-GO | DERIVED | [Proof](../03-research/phase-2283-spin-axis-swap/REPEATS.md) |
+| SR2284A | Requires trusted replacement before storage. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2284-spin-replacement/LAW.md) |
+| SR2284B | Both quadratures share the Y tensor X coefficient under matched response. | PROVED | DERIVED | [Proof](../03-research/phase-2284-spin-replacement/LAW.md) |
+| SR2284C | Upper risk order capped sum of effective sample power and squared relative mismatch. | PROVED | DERIVED | [Proof](../03-research/phase-2284-spin-replacement/LAW.md) |
+| SR2284D | Matching budget lower bound with all raw signs. | PROVED | DERIVED | [Proof](../03-research/phase-2284-spin-replacement/LAW.md) |
+| SR2284E | Matching mismatch floor with identical records. | PROVED | DERIVED | [Proof](../03-research/phase-2284-spin-replacement/LAW.md) |
+| SR2284F | Sixteen coefficients and 101 collision pairs pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2284-spin-replacement/LAW.md) |
+| SR2284G | Equal raw records do not certify matching. | NO-GO | DERIVED | [Proof](../03-research/phase-2284-spin-replacement/LAW.md) |
+| SR2284H | Realization and floor certification remain open. | OPEN | DERIVED | [Proof](../03-research/phase-2284-spin-replacement/LAW.md) |
+| SR2284I | Exponential storage prices effective replacement count. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2284-spin-replacement/STORAGE.md) |
+| SR2284J | Logarithmic time coefficient one half is critical in the stated class. | PROVED | DERIVED | [Proof](../03-research/phase-2284-spin-replacement/STORAGE.md) |
