@@ -602,3 +602,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2304](../03-research/phase-2304-shrinking-codes/LAW.md) A single shrinking few-level lattice has sharp inverse eleventh-root risk in the filled sea. Doubly logarithmic gain menus suffice for the inverse tenth-root power. Priority open.
 
 [2305](../03-research/phase-2305-gain-ladder/LAW.md) Doubly logarithmic preset counts are necessary and sufficient for the sharp few-level rate. Nested dyadic grids require that many distinct gains. Priority open.
+
+[2306](../03-research/phase-2306-blind-gain/LAW.md) Private interleaved signal references retain the sharp terminal rate under predictable scalar drift with a group survival floor. Priority open.

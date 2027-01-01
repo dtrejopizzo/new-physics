@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2306-blind-gain/checks/control.py": ("611b7ee2b80389e9fcad60dbec58bf503af59fce5ff7707934e251399dc07a5d", "03-research/phase-2306-blind-gain/experiments/control.txt"),
     "03-research/phase-2305-gain-ladder/checks/control.py": ("3194f6b2b31865a0baadfbe7280cd200d6b81ee1084d5ae939b075ebb26cc1c0", "03-research/phase-2305-gain-ladder/experiments/control.txt"),
     "03-research/phase-2304-shrinking-codes/checks/control.py": ("21af9ab319085ae11a51ddfaf94dd91a5bf44625f62a8cda4dcf212415c9f022", "03-research/phase-2304-shrinking-codes/experiments/control.txt"),
     "03-research/phase-2303-amplitude-threshold/checks/control.py": ("5894bdbe6cd987d52076d5bb64db603f704065d615ac9266d10087542b99d2d0", "03-research/phase-2303-amplitude-threshold/experiments/control.txt"),

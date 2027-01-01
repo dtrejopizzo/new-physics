@@ -75226,3 +75226,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Trusted settings.
 - **Reopens if** Nuisance model.
 - **Where** [Proof](../03-research/phase-2305-gain-ladder/LAW.md)
+
+### 2306-1 — Contract
+- **Target** Nuisance
+- **Idea** Fix gains before choices. Require group floor.
+- **Outcome** CONDITIONAL. Matched scalar gain contract.
+- **Why it stops** No temporal distortion.
+- **Reopens if** Profile model.
+- **Where** [Proof](../03-research/phase-2306-blind-gain/LAW.md)
+
+### 2306-2 — Reference
+- **Target** Reference
+- **Idea** Approximate with hats. Bound projected mass.
+- **Outcome** PROVED. Common unknown signal reference at least one quarter.
+- **Why it stops** Fixed energy.
+- **Reopens if** Unbounded class.
+- **Where** [Proof](../03-research/phase-2306-blind-gain/LAW.md)
+
+### 2306-3 — Randomization
+- **Target** Randomization
+- **Idea** Mix strengths. Replay blanks.
+- **Outcome** PROVED. All query means share the nuisance factor up to controlled bias.
+- **Why it stops** Private choice.
+- **Reopens if** Leak.
+- **Where** [Proof](../03-research/phase-2306-blind-gain/LAW.md)
+
+### 2306-4 — Cost
+- **Target** Cost
+- **Idea** Weight by selection probability. Bound martingale noise.
+- **Outcome** PROVED. Order n to three fifths reference blocks suffice.
+- **Why it stops** No cost converse.
+- **Reopens if** Sharper design.
+- **Where** [Proof](../03-research/phase-2306-blind-gain/LAW.md)
+
+### 2306-5 — Risk
+- **Target** Risk
+- **Idea** Clip denominators. Sum trace errors.
+- **Outcome** PROVED. Inverse tenth-root minimax power retained.
+- **Why it stops** Terminal bits.
+- **Reopens if** Profile nuisance.
+- **Where** [Proof](../03-research/phase-2306-blind-gain/LAW.md)
+
+### 2306-6 — Leak
+- **Target** Leak
+- **Idea** Change gain by role. Compare means.
+- **Outcome** NO-GO. Leaked roles break common factor.
+- **Why it stops** Estimator specific.
+- **Reopens if** Other reference.
+- **Where** [Proof](../03-research/phase-2306-blind-gain/LAW.md)
+
+### 2306-7 — Checks
+- **Target** Checks
+- **Idea** Enumerate histories. Check weighting.
+- **Outcome** NUMERICAL. Six adaptive moment pairs.
+- **Why it stops** Finite controls.
+- **Reopens if** New design.
+- **Where** [Proof](../03-research/phase-2306-blind-gain/LAW.md)
+
+### 2306-8 — Profiles
+- **Target** Profiles
+- **Idea** Introduce temporal gain. Compare indistinguishable pairs.
+- **Outcome** OPEN. Identifiability open.
+- **Why it stops** Scalar argument only.
+- **Reopens if** Profile class.
+- **Where** [Proof](../03-research/phase-2306-blind-gain/LAW.md)

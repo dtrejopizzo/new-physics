@@ -11491,3 +11491,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | GL2305G | A gap precludes target constant. | PROVED | DERIVED | [Proof](../03-research/phase-2305-gain-ladder/LAW.md) |
 | GL2305H | Doubly logarithmic lower count. | PROVED | DERIVED | [Proof](../03-research/phase-2305-gain-ladder/LAW.md) |
 | GL2305I | Calibration risk open. | OPEN | DERIVED | [Proof](../03-research/phase-2305-gain-ladder/LAW.md) |
+| BG2306A | Matched scalar gain contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2306-blind-gain/LAW.md) |
+| BG2306B | Common unknown signal reference at least one quarter. | PROVED | DERIVED | [Proof](../03-research/phase-2306-blind-gain/LAW.md) |
+| BG2306C | All query means share the nuisance factor up to controlled bias. | PROVED | DERIVED | [Proof](../03-research/phase-2306-blind-gain/LAW.md) |
+| BG2306D | Order n to three fifths reference blocks suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2306-blind-gain/LAW.md) |
+| BG2306E | Inverse tenth-root minimax power retained. | PROVED | DERIVED | [Proof](../03-research/phase-2306-blind-gain/LAW.md) |
+| BG2306F | Leaked roles break common factor. | NO-GO | DERIVED | [Proof](../03-research/phase-2306-blind-gain/LAW.md) |
+| BG2306G | Six adaptive moment pairs. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2306-blind-gain/LAW.md) |
+| BG2306H | Identifiability open. | OPEN | DERIVED | [Proof](../03-research/phase-2306-blind-gain/LAW.md) |
