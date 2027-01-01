@@ -10655,3 +10655,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | BW2207F | Parallel hardware costs four times lane count per pair. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2207-blind-windows/LAW.md) |
 | BW2207G | Role leakage defeats hidden checks. | NO-GO | DERIVED | [Proof](../03-research/phase-2207-blind-windows/LAW.md) |
 | BW2207H | 192 lanes tolerate 300 unrestricted pairs at power at least .992256. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2207-blind-windows/LAW.md) |
+| RT2208A | Trusted buffers are required here. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2208-role-tags/LAW.md) |
+| RT2208B | Fixed-charge averaging removes rail information. | PROVED | DERIVED | [Proof](../03-research/phase-2208-role-tags/LAW.md) |
+| RT2208C | Relative reports form an input-independent table. | PROVED | DERIVED | [Proof](../03-research/phase-2208-role-tags/LAW.md) |
+| RT2208D | A sharp single-event posterior envelope follows. | PROVED | DERIVED | [Proof](../03-research/phase-2208-role-tags/LAW.md) |
+| RT2208E | Posterior independence is unnecessary. | PROVED | DERIVED | [Proof](../03-research/phase-2208-role-tags/LAW.md) |
+| RT2208F | One mixed tag per window suffices under isolation. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2208-role-tags/LAW.md) |
+| RT2208G | Swaps alone fail for arbitrary rail states. | NO-GO | DERIVED | [Proof](../03-research/phase-2208-role-tags/LAW.md) |
+| RT2208H | Ratio eight gives power at least .991829. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2208-role-tags/LAW.md) |

@@ -1,0 +1,41 @@
+signal pairs 100000
+ratio 1
+failure ppb, wrong per trillion 329824 271
+power lower and visible upper ppm 992256 991808
+physical pointers 76800000
+ratio 2
+failure ppb, wrong per trillion 659431 542
+power lower and visible upper ppm 992196 991808
+physical pointers 76800000
+ratio 3
+failure ppb, wrong per trillion 988819 813
+power lower and visible upper ppm 992136 991808
+physical pointers 76800000
+ratio 4
+failure ppb, wrong per trillion 1317991 1083
+power lower and visible upper ppm 992075 991808
+physical pointers 76800000
+ratio 5
+failure ppb, wrong per trillion 1646946 1354
+power lower and visible upper ppm 992014 991808
+physical pointers 76800000
+ratio 6
+failure ppb, wrong per trillion 1975685 1625
+power lower and visible upper ppm 991953 991808
+physical pointers 76800000
+ratio 7
+failure ppb, wrong per trillion 2304207 1895
+power lower and visible upper ppm 991891 991808
+physical pointers 76800000
+ratio 8
+failure ppb, wrong per trillion 2632513 2166
+power lower and visible upper ppm 991829 991808
+physical pointers 76800000
+ratio 9
+failure ppb, wrong per trillion 2960602 2437
+power lower and visible upper ppm 991767 991808
+physical pointers 76800000
+ratio 10
+failure ppb, wrong per trillion 3288476 2707
+power lower and visible upper ppm 991704 991808
+physical pointers 76800000

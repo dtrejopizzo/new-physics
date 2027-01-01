@@ -4528,3 +4528,5 @@ e1cbcc2cee4a785f966e9690850aaae93bc89cae033f615a9dda9ed83d8ccf79  03-research/ph
 9bd63a09f2d880760ae755fcea1896025ec0058c5b6e3dc309cb203293f7c82b  03-research/phase-2206-lane-pooling/experiments/control.txt
 51d867033d12262fa5aec16c167d91135a6308f2415f8d1b31579e410d1e4889  03-research/phase-2207-blind-windows/checks/control.py
 e4f529a10b96cbb6b84ba84c4636949545043f5da3ddd6a83e9256a4053e2927  03-research/phase-2207-blind-windows/experiments/control.txt
+cec0ff15f5b18c46640e76a8aeb6ca10f908b4491405f1b4740fe4cbeb347266  03-research/phase-2208-role-tags/checks/control.py
+2b96f75ffe9d6fb1d0ff864932587a65bdd3ab428e0710f94a0f8212093ffad5  03-research/phase-2208-role-tags/experiments/control.txt

@@ -68538,3 +68538,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Conditional model.
 - **Reopens if** Hardware audit.
 - **Where** [Proof](../03-research/phase-2207-blind-windows/LAW.md)
+
+### 2208-1 — Model
+- **Target** Which boundary?
+- **Idea** Isolate the writer. Fill skipped ports.
+- **Outcome** CONDITIONAL. Trusted buffers are required here.
+- **Why it stops** Lossless release.
+- **Reopens if** Vacuum flags.
+- **Where** [Proof](../03-research/phase-2208-role-tags/LAW.md)
+
+### 2208-2 — Interface
+- **Target** How to blind?
+- **Idea** Dephase each pointer. Randomize its rail.
+- **Outcome** PROVED. Fixed-charge averaging removes rail information.
+- **Why it stops** Private drives.
+- **Reopens if** Imperfect pulses.
+- **Where** [Proof](../03-research/phase-2208-role-tags/LAW.md)
+
+### 2208-3 — Table
+- **Target** Can a joint reader defeat averaging?
+- **Idea** Condition on released labels. Undo swaps locally.
+- **Outcome** PROVED. Relative reports form an input-independent table.
+- **Why it stops** No decoded feedback.
+- **Reopens if** Feedback.
+- **Where** [Proof](../03-research/phase-2208-role-tags/LAW.md)
+
+### 2208-4 — Tags
+- **Target** Which tag leakage?
+- **Idea** Order side states. Condition on outside permutations.
+- **Outcome** PROVED. A sharp single-event posterior envelope follows.
+- **Why it stops** Operator ratio.
+- **Reopens if** Rare singular tags.
+- **Where** [Proof](../03-research/phase-2208-role-tags/LAW.md)
+
+### 2208-5 — Transport
+- **Target** Does the risk proof survive?
+- **Idea** Bound conditional failures. Couple usable indicators.
+- **Outcome** PROVED. Posterior independence is unnecessary.
+- **Why it stops** Good tables.
+- **Reopens if** Random outages.
+- **Where** [Proof](../03-research/phase-2208-role-tags/LAW.md)
+
+### 2208-6 — Clock
+- **Target** Which physical example?
+- **Idea** Mix one tag. Price three pulse slots.
+- **Outcome** CONDITIONAL. One mixed tag per window suffices under isolation.
+- **Why it stops** Hidden environment.
+- **Reopens if** Purification access.
+- **Where** [Proof](../03-research/phase-2208-role-tags/LAW.md)
+
+### 2208-7 — Failures
+- **Target** Do swaps suffice?
+- **Idea** Compare coherent and basis inputs. Test pure tags.
+- **Outcome** NO-GO. Swaps alone fail for arbitrary rail states.
+- **Why it stops** Coherent inputs.
+- **Reopens if** Classical writes.
+- **Where** [Proof](../03-research/phase-2208-role-tags/LAW.md)
+
+### 2208-8 — Replay
+- **Target** What separation?
+- **Idea** Scan order ratios. Replay risk bounds.
+- **Outcome** NUMERICAL. Ratio eight gives power at least .991829.
+- **Why it stops** Conditional endpoints.
+- **Reopens if** Realistic loss.
+- **Where** [Proof](../03-research/phase-2208-role-tags/LAW.md)
