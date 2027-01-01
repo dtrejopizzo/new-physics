@@ -11137,3 +11137,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | SP2267F | At degree three, 372 routes identify four banks and 92 identify three banks plus a high harmonic anchor. | PROVED | DERIVED | [Proof](../03-research/phase-2267-sparse-port-calibration/LAW.md) |
 | SP2267G | A low-degree anchor fails the spanning test. | NO-GO | DERIVED | [Proof](../03-research/phase-2267-sparse-port-calibration/LAW.md) |
 | SP2267H | 50760 attempts leave 49240 with a 43 ppm shortfall bound for ten clicks. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2267-sparse-port-calibration/LAW.md) |
+| FS2268A | The comparator lacks within-sector time. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2268-finite-sector-risk/LAW.md) |
+| FS2268B | A .6 profile difference leaves only weak orientation evidence. | PROVED | DERIVED | [Proof](../03-research/phase-2268-finite-sector-risk/LAW.md) |
+| FS2268C | Calibration testing error is at least .322178. | NO-GO | DERIVED | [Proof](../03-research/phase-2268-finite-sector-risk/LAW.md) |
+| FS2268D | Integrated risk is at least .082291. | PROVED | DERIVED | [Proof](../03-research/phase-2268-finite-sector-risk/LAW.md) |
+| FS2268E | Each sector receives 32826 attempted observations. | PROVED | DERIVED | [Proof](../03-research/phase-2268-finite-sector-risk/LAW.md) |
+| FS2268F | F bounds integrated risk uniformly. | PROVED | DERIVED | [Proof](../03-research/phase-2268-finite-sector-risk/LAW.md) |
+| FS2268G | Weak orientation defeats reliable total calibration, yet two direct cuts save over 40 percent in phase minimax risk against coarse sectors at .001 timing caps. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2268-finite-sector-risk/LAW.md) |
+| FS2268H | Equal-clock and physical validation remain open. | OPEN | DERIVED | [Proof](../03-research/phase-2268-finite-sector-risk/LAW.md) |

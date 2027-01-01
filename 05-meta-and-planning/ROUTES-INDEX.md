@@ -72394,3 +72394,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** No conditioning certificate.
 - **Reopens if** Finite design.
 - **Where** [Proof](../03-research/phase-2267-sparse-port-calibration/LAW.md)
+
+### 2268-1 — Access
+- **Target** Which experiment?
+- **Idea** Separate bank and field estimands. Charge all trials.
+- **Outcome** CONDITIONAL. The comparator lacks within-sector time.
+- **Why it stops** Specified delay.
+- **Reopens if** Equal clock.
+- **Where** [Proof](../03-research/phase-2268-finite-sector-risk/LAW.md)
+
+### 2268-2 — Pair
+- **Target** Can banks nearly coincide?
+- **Idea** Reflect all but one stage. Check ranks.
+- **Outcome** PROVED. A .6 profile difference leaves only weak orientation evidence.
+- **Why it stops** Totals only.
+- **Reopens if** Resolved records.
+- **Where** [Proof](../03-research/phase-2268-finite-sector-risk/LAW.md)
+
+### 2268-3 — Calibration
+- **Target** Does occupancy guarantee accuracy?
+- **Idea** Bound port divergence. Pair the banks.
+- **Outcome** NO-GO. Calibration testing error is at least .322178.
+- **Why it stops** Specified design.
+- **Reopens if** Optimized allocation.
+- **Where** [Proof](../03-research/phase-2268-finite-sector-risk/LAW.md)
+
+### 2268-4 — Coarse
+- **Target** What do coarse sectors lose?
+- **Idea** Center weighted sines. Reverse the phase.
+- **Outcome** PROVED. Integrated risk is at least .082291.
+- **Why it stops** No fine labels.
+- **Reopens if** Equal labels.
+- **Where** [Proof](../03-research/phase-2268-finite-sector-risk/LAW.md)
+
+### 2268-5 — Medians
+- **Target** Can remaining trials suffice?
+- **Idea** Pair medians. Pool target hits.
+- **Outcome** PROVED. Each sector receives 32826 attempted observations.
+- **Why it stops** Known median commands.
+- **Reopens if** Pulse drift.
+- **Where** [Proof](../03-research/phase-2268-finite-sector-risk/LAW.md)
+
+### 2268-6 — Risk
+- **Target** What is the cost of blur?
+- **Idea** Bound membership errors. Center increments.
+- **Outcome** PROVED. F bounds integrated risk uniformly.
+- **Why it stops** Independent delay.
+- **Reopens if** Correlated delay.
+- **Where** [Proof](../03-research/phase-2268-finite-sector-risk/LAW.md)
+
+### 2268-7 — Bounds
+- **Target** Does it separate?
+- **Idea** Compute rational bounds. Compare caps.
+- **Outcome** NUMERICAL. Weak orientation defeats reliable total calibration, yet two direct cuts save over 40 percent in phase minimax risk against coarse sectors at .001 timing caps.
+- **Why it stops** Coarse comparator.
+- **Reopens if** Same time access.
+- **Where** [Proof](../03-research/phase-2268-finite-sector-risk/LAW.md)
+
+### 2268-8 — Audit
+- **Target** Does this close the gate?
+- **Idea** Audit resource differences. Identify missing evidence.
+- **Outcome** OPEN. Equal-clock and physical validation remain open.
+- **Why it stops** Timing specifications.
+- **Reopens if** Interaction test.
+- **Where** [Proof](../03-research/phase-2268-finite-sector-risk/LAW.md)

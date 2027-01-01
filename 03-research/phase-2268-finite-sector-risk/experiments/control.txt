@@ -1,0 +1,4 @@
+calibration divergence upper ppm 252965 testing error lower ppm 322178
+timing cap 1/2000 upper ppm 38076 coarse lower ppm 82291 saving ppm floor 537315
+timing cap 1/1000 upper ppm 49234 coarse lower ppm 82291 saving ppm floor 401724
+timing cap 1/500 upper ppm 79849 coarse lower ppm 82291 saving ppm floor 29692
