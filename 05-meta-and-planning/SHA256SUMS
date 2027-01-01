@@ -4742,3 +4742,5 @@ b4d03fa775d6cc0490af93598478cb87d3d970ed43718044154a70f60524c909  03-research/ph
 09d8a6d6c0ea89ed1460933d9bc721858a3c29d51e31d5f6cb2c2554796283c6  03-research/phase-2313-replica-calibration/experiments/control.txt
 81d52037bfff48cd2d54657f4c52885ba2055961395de625e6b878fe7c5ef1a5  03-research/phase-2314-detail-sketch/checks/control.py
 6272bb0d9d521a32ee520f65f001b9b80576c3279d2d21a859466e934db738cb  03-research/phase-2314-detail-sketch/experiments/control.txt
+546c89e1aeeab36b7fc9b0326d9abe0291a9421f1a00cd8b2dcb3ba6e26dae2a  03-research/phase-2315-hidden-carrier/checks/control.py
+73b49e57f39d09255e5242c4fc9c6c87780da52a858b2f2648183435ef47fdec  03-research/phase-2315-hidden-carrier/experiments/control.txt

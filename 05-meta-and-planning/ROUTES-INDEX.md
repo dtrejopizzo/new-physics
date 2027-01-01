@@ -75802,3 +75802,75 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** No converse.
 - **Reopens if** Adaptive lower family.
 - **Where** [Proof](../03-research/phase-2314-detail-sketch/LAW.md)
+
+### 2315-1 — Scope
+- **Target** Scope
+- **Idea** Fix complex profile slack. Retain attempted records.
+- **Outcome** CONDITIONAL. Requires modulus and phase freedom.
+- **Why it stops** Terminal bits.
+- **Reopens if** More records.
+- **Where** [Proof](../03-research/phase-2315-hidden-carrier/LAW.md)
+
+### 2315-2 — Power
+- **Target** Power
+- **Idea** Combine sketch upper and adaptive lower. Locate crossover.
+- **Outcome** PROVED. Matched exponent min(1/10,2α/5).
+- **Why it stops** Logarithms.
+- **Reopens if** Sharp constants.
+- **Where** [Proof](../03-research/phase-2315-hidden-carrier/LAW.md)
+
+### 2315-3 — Carrier
+- **Target** Carrier
+- **Idea** Match drive power. Match survival sideband power.
+- **Outcome** PROVED. Uniform mean square expansion remainder order inverse fifth power.
+- **Why it stops** Lipschitz drives.
+- **Reopens if** Different dynamics.
+- **Where** [Proof](../03-research/phase-2315-hidden-carrier/LAW.md)
+
+### 2315-4 — Blank
+- **Target** Blank
+- **Idea** Separate positive shifts. Bound dark-port leakage.
+- **Outcome** PROVED. Mean squared square-root discrepancy order inverse fifth power.
+- **Why it stops** Thermal multiplier.
+- **Reopens if** Other background.
+- **Where** [Proof](../03-research/phase-2315-hidden-carrier/LAW.md)
+
+### 2315-5 — Source
+- **Target** Source
+- **Idea** Use endpoint zeros. Hide a modulated correction.
+- **Outcome** PROVED. Bare targets cluster at separated signs.
+- **Why it stops** Temperature fixed.
+- **Reopens if** Other filter.
+- **Where** [Proof](../03-research/phase-2315-hidden-carrier/LAW.md)
+
+### 2315-6 — Signal
+- **Target** Signal
+- **Idea** Cancel filtered overlap. Include flags.
+- **Outcome** PROVED. One-step average Hellinger cost bounded up to logs.
+- **Why it stops** Drive fixed per prefix.
+- **Reopens if** Feedback inside trials.
+- **Where** [Proof](../03-research/phase-2315-hidden-carrier/LAW.md)
+
+### 2315-7 — Adaptive
+- **Target** Adaptive
+- **Idea** Stop likelihood ratios. Average reference prefixes.
+- **Outcome** PROVED. Adaptive targeting cannot improve the power.
+- **Why it stops** Same profile class.
+- **Reopens if** Smaller class.
+- **Where** [Proof](../03-research/phase-2315-hidden-carrier/LAW.md)
+
+### 2315-8 — Checks
+- **Target** Checks
+- **Idea** Verify moments. Traverse stopped trees.
+- **Outcome** NUMERICAL. Nine exact affinity trees and carrier controls.
+- **Why it stops** Finite controls.
+- **Reopens if** New priors.
+- **Where** [Proof](../03-research/phase-2315-hidden-carrier/LAW.md)
+
+### 2315-9 — Boundary
+- **Target** Boundary
+- **Idea** Remove amplitude or phase freedom. Check lower construction.
+- **Outcome** OPEN. Restricted profile powers open.
+- **Why it stops** Complex carriers used.
+- **Reopens if** Profile restrictions.
+- **Where** [Proof](../03-research/phase-2315-hidden-carrier/LAW.md)

@@ -11563,3 +11563,12 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | DK2314F | Weak square error order inverse K squared up to logs. | PROVED | DERIVED | [Proof](../03-research/phase-2314-detail-sketch/LAW.md) |
 | DK2314G | Matches nominal power above and at one quarter. | PROVED | DERIVED | [Proof](../03-research/phase-2314-detail-sketch/LAW.md) |
 | DK2314H | Low-temperature gap remains. | OPEN | DERIVED | [Proof](../03-research/phase-2314-detail-sketch/LAW.md) |
+| HC2315A | Requires modulus and phase freedom. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2315-hidden-carrier/LAW.md) |
+| HC2315B | Matched exponent min(1/10,2α/5). | PROVED | DERIVED | [Proof](../03-research/phase-2315-hidden-carrier/LAW.md) |
+| HC2315C | Uniform mean square expansion remainder order inverse fifth power. | PROVED | DERIVED | [Proof](../03-research/phase-2315-hidden-carrier/LAW.md) |
+| HC2315D | Mean squared square-root discrepancy order inverse fifth power. | PROVED | DERIVED | [Proof](../03-research/phase-2315-hidden-carrier/LAW.md) |
+| HC2315E | Bare targets cluster at separated signs. | PROVED | DERIVED | [Proof](../03-research/phase-2315-hidden-carrier/LAW.md) |
+| HC2315F | One-step average Hellinger cost bounded up to logs. | PROVED | DERIVED | [Proof](../03-research/phase-2315-hidden-carrier/LAW.md) |
+| HC2315G | Adaptive targeting cannot improve the power. | PROVED | DERIVED | [Proof](../03-research/phase-2315-hidden-carrier/LAW.md) |
+| HC2315H | Nine exact affinity trees and carrier controls. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2315-hidden-carrier/LAW.md) |
+| HC2315I | Restricted profile powers open. | OPEN | DERIVED | [Proof](../03-research/phase-2315-hidden-carrier/LAW.md) |
