@@ -11113,3 +11113,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | SC2264F | Stage errors contribute at most linearly. | PROVED | DERIVED | [Proof](../03-research/phase-2264-stampless-calibration/LAW.md) |
 | SC2264G | Universal reference-only row recovery requires m+1 profiles. | NO-GO | DERIVED | [Proof](../03-research/phase-2264-stampless-calibration/LAW.md) |
 | SC2264H | Affine examples pass through degree eight. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2264-stampless-calibration/LAW.md) |
+| CC2265A | The model permits unknown common throughput and harmonic distortion. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2265-cascade-calibration/LAW.md) |
+| CC2265B | The finite moment inverse is uniformly Lipschitz on the stated class. | PROVED | DERIVED | [Proof](../03-research/phase-2265-cascade-calibration/LAW.md) |
+| CC2265C | Depth 2D+1 is sharp for consecutive harmonic totals with interior. | PROVED | DERIVED | [Proof](../03-research/phase-2265-cascade-calibration/LAW.md) |
+| CC2265D | Squared calibration risk is O(1/N). | PROVED | DERIVED | [Proof](../03-research/phase-2265-cascade-calibration/LAW.md) |
+| CC2265E | Cascade totals calibrate unknown increasing harmonic distortions at parametric squared risk without changing the sharp phase rate. | PROVED | DERIVED | [Proof](../03-research/phase-2265-cascade-calibration/LAW.md) |
+| CC2265F | Orientation ambiguity and unrestricted smooth shape defeat total calibration. | NO-GO | DERIVED | [Proof](../03-research/phase-2265-cascade-calibration/LAW.md) |
+| CC2265G | A 40000-attempt calibration has a uniform exponential bound. | PROVED | DERIVED | [Proof](../03-research/phase-2265-cascade-calibration/LAW.md) |
+| CC2265H | Calibration error is below .000077 for the stated two slopes. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2265-cascade-calibration/LAW.md) |

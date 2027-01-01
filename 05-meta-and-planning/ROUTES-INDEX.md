@@ -72202,3 +72202,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Special coordinate.
 - **Reopens if** Physical profiles.
 - **Where** [Proof](../03-research/phase-2264-stampless-calibration/LAW.md)
+
+### 2265-1 — Interface
+- **Target** Which distortions?
+- **Idea** Repeat a common transfer. Count total hits.
+- **Outcome** CONDITIONAL. The model permits unknown common throughput and harmonic distortion.
+- **Why it stops** Matched stages.
+- **Reopens if** Unequal stages.
+- **Where** [Proof](../03-research/phase-2265-cascade-calibration/LAW.md)
+
+### 2265-2 — Stability
+- **Target** Are moments stable?
+- **Idea** Count crossings. Integrate a sign polynomial.
+- **Outcome** PROVED. The finite moment inverse is uniformly Lipschitz on the stated class.
+- **Why it stops** Fixed space.
+- **Reopens if** Growing dimension.
+- **Where** [Proof](../03-research/phase-2265-cascade-calibration/LAW.md)
+
+### 2265-3 — Depth
+- **Target** How many depths?
+- **Idea** Differentiate moments. Vary the final coordinate.
+- **Outcome** PROVED. Depth 2D+1 is sharp for consecutive harmonic totals with interior.
+- **Why it stops** Totals only.
+- **Reopens if** Resolved labels.
+- **Where** [Proof](../03-research/phase-2265-cascade-calibration/LAW.md)
+
+### 2265-4 — Fit
+- **Target** What calibration rate?
+- **Idea** Split attempts by depth. Fit probabilities.
+- **Outcome** PROVED. Squared calibration risk is O(1/N).
+- **Why it stops** Static response.
+- **Reopens if** Drift.
+- **Where** [Proof](../03-research/phase-2265-cascade-calibration/LAW.md)
+
+### 2265-5 — Transfer
+- **Target** Does the rate survive?
+- **Idea** Use the fitted coordinate. Charge predictable errors.
+- **Outcome** PROVED. Cascade totals calibrate unknown increasing harmonic distortions at parametric squared risk without changing the sharp phase rate.
+- **Why it stops** Finite class.
+- **Reopens if** Residual distortion.
+- **Where** [Proof](../03-research/phase-2265-cascade-calibration/LAW.md)
+
+### 2265-6 — Twins
+- **Target** Are the assumptions necessary?
+- **Idea** Reflect profiles. Construct moment twins.
+- **Outcome** NO-GO. Orientation ambiguity and unrestricted smooth shape defeat total calibration.
+- **Why it stops** Totals only.
+- **Reopens if** Joint records.
+- **Where** [Proof](../03-research/phase-2265-cascade-calibration/LAW.md)
+
+### 2265-7 — Slopes
+- **Target** Can two slopes separate?
+- **Idea** Measure bypass and depth two. Compare weighted frequencies.
+- **Outcome** PROVED. A 40000-attempt calibration has a uniform exponential bound.
+- **Why it stops** Two profiles.
+- **Reopens if** Continuous shape.
+- **Where** [Proof](../03-research/phase-2265-cascade-calibration/LAW.md)
+
+### 2265-8 — Control
+- **Target** What is certified?
+- **Idea** Bound the exponential. Check Legendre gaps.
+- **Outcome** NUMERICAL. Calibration error is below .000077 for the stated two slopes.
+- **Why it stops** No phase simulation.
+- **Reopens if** Finite reconstruction.
+- **Where** [Proof](../03-research/phase-2265-cascade-calibration/LAW.md)

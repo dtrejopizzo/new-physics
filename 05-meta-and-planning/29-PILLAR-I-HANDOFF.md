@@ -514,3 +514,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2263](../03-research/phase-2263-jitter-calibration/LAW.md) Paid interleaved reference pulses preserve the movable gate power up to a sharp squared placement floor under predictable jitter. Priority open.
 
 [2264](../03-research/phase-2264-stampless-calibration/LAW.md) Fixed reference profiles without per-event auxiliary timestamps retain the sharp jitter rate under bounded global fitting. Priority open.
+
+[2265](../03-research/phase-2265-cascade-calibration/LAW.md) Cascade totals calibrate unknown increasing harmonic distortions at parametric squared risk without changing the sharp phase rate. Priority open.

@@ -1,0 +1,10 @@
+second moments 79/300 91/300 threshold 17/60 total trials 40000
+classification error upper ppb 76438
+depth 1 first separating integral 1/30
+depth 2 first separating integral 1/140
+depth 3 first separating integral 1/630
+depth 4 first separating integral 1/2772
+depth 5 first separating integral 1/12012
+depth 6 first separating integral 1/51480
+depth 7 first separating integral 1/218790
+depth 8 first separating integral 1/923780
