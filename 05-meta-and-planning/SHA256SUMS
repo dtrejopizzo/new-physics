@@ -4694,3 +4694,5 @@ b2ca93bec311ef8e82564b41a791c03baa2ae943b26c5b2e0df2dccd7a3a5434  03-research/ph
 9b5c0eae0f27151b179a83f328bd8d1d38fe23e02ad91cad448427a27d093f10  03-research/phase-2289-charge-envelope/experiments/control.txt
 4c7e7eb96ba89e9fd97f7f2d3e72d56caf3fe882ee0db2e67396348eff87d6fc  03-research/phase-2290-destructive-counting/checks/control.py
 d4759a8c0751e681ca330744b5aa179bf4e415c63d0c58e99734efdbe3c5f0b6  03-research/phase-2290-destructive-counting/experiments/control.txt
+8da5e715c3ea5eb324115f2973fe367dc03c8ea448fe3ebdeecd04e41a94b12b  03-research/phase-2291-binary-spin-counts/checks/control.py
+b6530ed1672ac1cdea5869450bc2fba20bb8677986d84829c2211348185b5b33  03-research/phase-2291-binary-spin-counts/experiments/control.txt

@@ -1,0 +1,4 @@
+calibrated True efficiency 13/200 log lower 2873/320 tail exponent 845/64
+calibrated False efficiency 21/100 log lower 63421126988966178201/7921081384000000000 tail exponent 2205/16
+16 spin entries, 100 factor grids and all binary reports pass
+768 corrected four-bit monomial expectations and loose variance constant pass

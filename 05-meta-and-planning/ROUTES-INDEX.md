@@ -74194,3 +74194,99 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Adversarial changes.
 - **Reopens if** Restricted noise model.
 - **Where** [Proof](../03-research/phase-2290-destructive-counting/ROBUST.md)
+
+### 2291-1 — Ports
+- **Target** What remains observable?
+- **Idea** Sort spins. Record four occupancy bits.
+- **Outcome** CONDITIONAL. Requires private axes and threshold detection after loss.
+- **Why it stops** No electronics model yet.
+- **Reopens if** False reports.
+- **Where** [Proof](../03-research/phase-2291-binary-spin-counts/LAW.md)
+
+### 2291-2 — Overflow
+- **Target** Can multiple particles hide?
+- **Idea** Compare two ordered slots. Average the axes.
+- **Outcome** PROVED. Double click probability at least one third on every high sector.
+- **Why it stops** Private uniform setting.
+- **Reopens if** New basis set.
+- **Where** [Proof](../03-research/phase-2291-binary-spin-counts/LAW.md)
+
+### 2291-3 — Calibration
+- **Target** How use calibrated loss?
+- **Idea** Compare hidden overflow. Penalize doubles.
+- **Outcome** PROVED. Calibrated factor has conditional mean at most one.
+- **Why it stops** Uniform thinning.
+- **Reopens if** Unequal survival.
+- **Where** [Proof](../03-research/phase-2291-binary-spin-counts/LAW.md)
+
+### 2291-4 — Unknown
+- **Target** Can survival be unknown?
+- **Idea** Bound detected sectors. Charge vacuum and doubles.
+- **Outcome** PROVED. Uncalibrated positive factor controls the null.
+- **Why it stops** Setting-independent Gaussian output.
+- **Reopens if** Other null.
+- **Where** [Proof](../03-research/phase-2291-binary-spin-counts/LAW.md)
+
+### 2291-5 — Powers
+- **Target** Are powers retained?
+- **Idea** Accumulate products. Transfer lower comparisons.
+- **Outcome** PROVED. Clean inverse powers two and four remain sharp.
+- **Why it stops** Bell benchmark.
+- **Reopens if** Noise.
+- **Where** [Proof](../03-research/phase-2291-binary-spin-counts/LAW.md)
+
+### 2291-6 — Controls
+- **Target** Finite power?
+- **Idea** Check polynomial inequalities. Evaluate rational tails.
+- **Outcome** NUMERICAL. Each ideal design bounds both errors by 1/2000 at stated efficiencies and 100000 slots.
+- **Why it stops** No dark events.
+- **Reopens if** Nonideal power.
+- **Where** [Proof](../03-research/phase-2291-binary-spin-counts/LAW.md)
+
+### 2291-7 — Leak
+- **Target** Can settings leak?
+- **Idea** Polarize along known axes. Simulate correct pairs.
+- **Outcome** NO-GO. Setting knowledge defeats the diagnostic.
+- **Why it stops** Private randomness required.
+- **Reopens if** Isolation checks.
+- **Where** [Proof](../03-research/phase-2291-binary-spin-counts/LAW.md)
+
+### 2291-8 — Costs
+- **Target** What remains?
+- **Idea** Separate loss and saturation. Examine errors.
+- **Outcome** OPEN. Unknown false rates unresolved.
+- **Why it stops** Ideal finite design.
+- **Reopens if** Calibration.
+- **Where** [Proof](../03-research/phase-2291-binary-spin-counts/LAW.md)
+
+### 2291-9 — Noise
+- **Target** Which noise model?
+- **Idea** OR independent bits. Hold probability fixed.
+- **Outcome** CONDITIONAL. Known independent port noise assumed.
+- **Why it stops** Not correlated.
+- **Reopens if** Dependence model.
+- **Where** [Proof](../03-research/phase-2291-binary-spin-counts/DARK.md)
+
+### 2291-10 — Joint
+- **Target** How flag two high rails?
+- **Idea** Randomize axes independently. Multiply disagreement effects.
+- **Outcome** PROVED. Four clicks cost at least one ninth on detected 22.
+- **Why it stops** Extra setting choice.
+- **Reopens if** Restricted choices.
+- **Where** [Proof](../03-research/phase-2291-binary-spin-counts/DARK.md)
+
+### 2291-11 — Inverse
+- **Target** Upper cost under dark noise?
+- **Idea** Invert monomials. Test positive products.
+- **Outcome** PROVED. Corrected variances give the two crossover upper powers.
+- **Why it stops** Loose constants.
+- **Reopens if** Finite optimization.
+- **Where** [Proof](../03-research/phase-2291-binary-spin-counts/DARK.md)
+
+### 2291-12 — Lower
+- **Target** Are dark powers necessary?
+- **Idea** Smooth the two null comparisons. Bound adaptive divergence.
+- **Outcome** PROVED. Matching lower powers with known dark rates.
+- **Why it stops** Binary counts.
+- **Reopens if** Extra observables.
+- **Where** [Proof](../03-research/phase-2291-binary-spin-counts/DARK.md)

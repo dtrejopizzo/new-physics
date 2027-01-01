@@ -11362,3 +11362,15 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | DC2290H | Binary-only interface remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2290-destructive-counting/LAW.md) |
 | DC2290I | Positive factors preserve powers at small specified corruption. | PROVED | DERIVED | [Proof](../03-research/phase-2290-destructive-counting/ROBUST.md) |
 | DC2290J | Order q or q squared unrestricted corruption can defeat separation. | NO-GO | DERIVED | [Proof](../03-research/phase-2290-destructive-counting/ROBUST.md) |
+| BS2291A | Requires private axes and threshold detection after loss. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2291-binary-spin-counts/LAW.md) |
+| BS2291B | Double click probability at least one third on every high sector. | PROVED | DERIVED | [Proof](../03-research/phase-2291-binary-spin-counts/LAW.md) |
+| BS2291C | Calibrated factor has conditional mean at most one. | PROVED | DERIVED | [Proof](../03-research/phase-2291-binary-spin-counts/LAW.md) |
+| BS2291D | Uncalibrated positive factor controls the null. | PROVED | DERIVED | [Proof](../03-research/phase-2291-binary-spin-counts/LAW.md) |
+| BS2291E | Clean inverse powers two and four remain sharp. | PROVED | DERIVED | [Proof](../03-research/phase-2291-binary-spin-counts/LAW.md) |
+| BS2291F | Each ideal design bounds both errors by 1/2000 at stated efficiencies and 100000 slots. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2291-binary-spin-counts/LAW.md) |
+| BS2291G | Setting knowledge defeats the diagnostic. | NO-GO | DERIVED | [Proof](../03-research/phase-2291-binary-spin-counts/LAW.md) |
+| BS2291H | Unknown false rates unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2291-binary-spin-counts/LAW.md) |
+| BS2291I | Known independent port noise assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2291-binary-spin-counts/DARK.md) |
+| BS2291J | Four clicks cost at least one ninth on detected 22. | PROVED | DERIVED | [Proof](../03-research/phase-2291-binary-spin-counts/DARK.md) |
+| BS2291K | Corrected variances give the two crossover upper powers. | PROVED | DERIVED | [Proof](../03-research/phase-2291-binary-spin-counts/DARK.md) |
+| BS2291L | Matching lower powers with known dark rates. | PROVED | DERIVED | [Proof](../03-research/phase-2291-binary-spin-counts/DARK.md) |

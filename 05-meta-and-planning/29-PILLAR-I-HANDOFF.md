@@ -572,3 +572,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2289](../03-research/phase-2289-charge-envelope/LAW.md) A two-term concurrence inequality exactly characterizes Gaussian-mixture compatibility of integrated spin and charge data. An all-attempt test tolerates bounded flag errors. Priority open.
 
 [2290](../03-research/phase-2290-destructive-counting/LAW.md) Terminal number counts suffice for a Bell-pair benchmark. Low-efficiency trial powers are inverse square with calibrated thinning and inverse fourth without calibration. Priority open.
+
+[2291](../03-research/phase-2291-binary-spin-counts/LAW.md) Four binary spin ports retain both clean efficiency powers. Known independent dark clicks produce a sharp crossover when their probability exceeds the survival scale. Priority open.
