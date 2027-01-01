@@ -11065,3 +11065,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | ET2258F | Direct order requires b of order at most N^(−1/3). | PROVED | DERIVED | [Proof](../03-research/phase-2258-exponential-timestamp/LAW.md) |
 | ET2258G | Any fixed early closure loses identifiability. | NO-GO | DERIVED | [Proof](../03-research/phase-2258-exponential-timestamp/LAW.md) |
 | ET2258H | The grid gives sufficient finite risk bounds. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2258-exponential-timestamp/LAW.md) |
+| BR2259A | The lag class includes mixtures of exponential rates one to two. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2259-blind-causal-response/LAW.md) |
+| BR2259B | Pilot squared density risk is O(m^(−4/5)). | PROVED | DERIVED | [Proof](../03-research/phase-2259-blind-causal-response/LAW.md) |
+| BR2259C | The cumulative response inherits the pilot rate. | PROVED | DERIVED | [Proof](../03-research/phase-2259-blind-causal-response/LAW.md) |
+| BR2259D | The joint transfer norm squared is O(K³). | PROVED | DERIVED | [Proof](../03-research/phase-2259-blind-causal-response/LAW.md) |
+| BR2259E | The calibration term is O(K² m^(−4/5)). | PROVED | DERIVED | [Proof](../03-research/phase-2259-blind-causal-response/LAW.md) |
+| BR2259F | Source-only calibration retains order N^(−2/5) under unknown prompt Lipschitz lag and complete late erasure. | PROVED | DERIVED | [Proof](../03-research/phase-2259-blind-causal-response/LAW.md) |
+| BR2259G | A positive blind interval can prevent consistency. | NO-GO | DERIVED | [Proof](../03-research/phase-2259-blind-causal-response/LAW.md) |
+| BR2259H | All three risk terms have exponent minus two fifths. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2259-blind-causal-response/LAW.md) |

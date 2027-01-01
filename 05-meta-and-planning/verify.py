@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2259-blind-causal-response/checks/control.py": ("5c68060ad559d574de0d7bac4ee95b85b989ed9ab8dedf0769edda8d1b9630e5", "03-research/phase-2259-blind-causal-response/experiments/control.txt"),
     "03-research/phase-2258-exponential-timestamp/checks/control.py": ("b08a60ddab1c46703e45635a9e00153f4e558768544eb41a19b96dae82c84659", "03-research/phase-2258-exponential-timestamp/experiments/control.txt"),
     "03-research/phase-2257-serial-timestamp/checks/control.py": ("1f14b00522761b2f78af04a5145be0cb54a5da4d3b23fb3d8155fd97e7b2327a", "03-research/phase-2257-serial-timestamp/experiments/control.txt"),
     "03-research/phase-2256-decaying-phase-field/checks/control.py": ("4b775d539cca22f76482278f49c6d54ce522be23374b2bc3bed572a45e7852ee", "03-research/phase-2256-decaying-phase-field/experiments/control.txt"),

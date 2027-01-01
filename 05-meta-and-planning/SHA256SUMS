@@ -4630,3 +4630,5 @@ d864df984a4ea50a49b1db6507594c178493f32bce90b9613d16e9262d8e3d8b  03-research/ph
 e6a016fe2caedbbe555eed48cbdeec8e9c0b40c2cdf19c5ef9a9842a0608c749  03-research/phase-2257-serial-timestamp/experiments/control.txt
 b08a60ddab1c46703e45635a9e00153f4e558768544eb41a19b96dae82c84659  03-research/phase-2258-exponential-timestamp/checks/control.py
 a49b55f6389fbbe54ccd7b0b99c3cdf0e384c7b4c3d823766604c3b81c5012d7  03-research/phase-2258-exponential-timestamp/experiments/control.txt
+5c68060ad559d574de0d7bac4ee95b85b989ed9ab8dedf0769edda8d1b9630e5  03-research/phase-2259-blind-causal-response/checks/control.py
+68e40d1d5be604eaca958be8acdf8a24c9bb3cca9c256c212dd30f293add2a35  03-research/phase-2259-blind-causal-response/experiments/control.txt

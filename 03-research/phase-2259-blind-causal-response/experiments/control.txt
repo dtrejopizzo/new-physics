@@ -1,0 +1,5 @@
+pilot bias squared -4/5
+pilot variance -4/5
+phase approximation -2/5
+phase variance -2/5
+calibration transfer -2/5

@@ -71818,3 +71818,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Loose constants.
 - **Reopens if** Sharper estimator.
 - **Where** [Proof](../03-research/phase-2258-exponential-timestamp/LAW.md)
+
+### 2259-1 — Access
+- **Target** Which records?
+- **Idea** Erase late outcomes. Keep sector labels on prompt hits.
+- **Outcome** CONDITIONAL. The lag class includes mixtures of exponential rates one to two.
+- **Why it stops** Independent response.
+- **Reopens if** Dependent lag.
+- **Where** [Proof](../03-research/phase-2259-blind-causal-response/LAW.md)
+
+### 2259-2 — Edge
+- **Target** Can signals calibrate?
+- **Idea** Use the last sector edge. Estimate the unnormalized density.
+- **Outcome** PROVED. Pilot squared density risk is O(m^(−4/5)).
+- **Why it stops** Known pulse.
+- **Reopens if** Envelope error.
+- **Where** [Proof](../03-research/phase-2259-blind-causal-response/LAW.md)
+
+### 2259-3 — Stability
+- **Target** What is stable?
+- **Idea** Fit the causal forward map. Invert one integral equation.
+- **Outcome** PROVED. The cumulative response inherits the pilot rate.
+- **Why it stops** Positive sector edge.
+- **Reopens if** Unknown routing.
+- **Where** [Proof](../03-research/phase-2259-blind-causal-response/LAW.md)
+
+### 2259-4 — Transfer
+- **Target** How do errors propagate?
+- **Idea** Use bounded variation. Control all bumps by Bessel.
+- **Outcome** PROVED. The joint transfer norm squared is O(K³).
+- **Why it stops** Prompt kernel.
+- **Reopens if** Zero prompt density.
+- **Where** [Proof](../03-research/phase-2259-blind-causal-response/LAW.md)
+
+### 2259-5 — Risk
+- **Target** What calibrated upper?
+- **Idea** Invert bump averages. Normalize parity estimates.
+- **Outcome** PROVED. The calibration term is O(K² m^(−4/5)).
+- **Why it stops** Static gains.
+- **Reopens if** Gain drift.
+- **Where** [Proof](../03-research/phase-2259-blind-causal-response/LAW.md)
+
+### 2259-6 — Order
+- **Target** Is this sharp?
+- **Idea** Reveal erased data. Restrict to the exponential model.
+- **Outcome** PROVED. Source-only calibration retains order N^(−2/5) under unknown prompt Lipschitz lag and complete late erasure.
+- **Why it stops** Order only.
+- **Reopens if** Finite constants.
+- **Where** [Proof](../03-research/phase-2259-blind-causal-response/LAW.md)
+
+### 2259-7 — Dead time
+- **Target** Does dead time matter?
+- **Idea** Hide a terminal tent. Reverse its sign.
+- **Outcome** NO-GO. A positive blind interval can prevent consistency.
+- **Why it stops** Fixed cutoff.
+- **Reopens if** Extended capture.
+- **Where** [Proof](../03-research/phase-2259-blind-causal-response/LAW.md)
+
+### 2259-8 — Powers
+- **Target** Which powers?
+- **Idea** Check kernel moments. Balance variance and bias.
+- **Outcome** NUMERICAL. All three risk terms have exponent minus two fifths.
+- **Why it stops** No fit replay.
+- **Reopens if** Constructive implementation.
+- **Where** [Proof](../03-research/phase-2259-blind-causal-response/LAW.md)
