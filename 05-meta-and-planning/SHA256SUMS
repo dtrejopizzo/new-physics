@@ -4690,3 +4690,5 @@ ac131cb799c932ffaa843a5af7406e7ab8604ef74a4a0e3afe8710817e09564b  03-research/ph
 7015d37c3e075ec3d0256b39a84feea384f0f9c718c3b31407f9f05c175cba5c  03-research/phase-2287-internal-spin-reference/experiments/control.txt
 f9101d08f6d035ba887ecd0ef39dc919a5062cc895e4ae76816a605a25451f03  03-research/phase-2288-spin-field-tomography/checks/control.py
 61021594e90be9a9de9436206004767945e44ab57902bda5cb63c67674b53aee  03-research/phase-2288-spin-field-tomography/experiments/control.txt
+b2ca93bec311ef8e82564b41a791c03baa2ae943b26c5b2e0df2dccd7a3a5434  03-research/phase-2289-charge-envelope/checks/control.py
+9b5c0eae0f27151b179a83f328bd8d1d38fe23e02ad91cad448427a27d093f10  03-research/phase-2289-charge-envelope/experiments/control.txt

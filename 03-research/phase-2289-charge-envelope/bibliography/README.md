@@ -1,0 +1,2 @@
+# Prior screen
+2027-01-01. Local GS physics snapshot 1828-physics-audit.md, titles fermionic Gaussian, fidelity, concurrence and Pfaffian. M. A. Rajabpour, M. A. Seifi Mirjafarlou and Reyhaneh Khasseh, [Explicit Pfaffian Formula for Amplitudes of Fermionic Gaussian Pure States in Arbitrary Pauli Bases](https://arxiv.org/abs/2502.04857), indexed 2025, adjacent title only. No external theorem imported. Read before proof. Full versions, concurrence and Gaussian convex hull literature, journal and independent priority remain open.

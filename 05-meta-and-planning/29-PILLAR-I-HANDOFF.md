@@ -568,3 +568,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2287](../03-research/phase-2287-internal-spin-reference/LAW.md) One pair and a local polarized ancilla give a common reference and both quadratures, retaining sharp N^(−2/5) squared risk on a signal margin class. Priority open.
 
 [2288](../03-research/phase-2288-spin-field-tomography/LAW.md) Sixteen correlated scores identify the time-diagonal two-spin field and preserve the sharp angle power under parallel-spin leakage with surviving contrast. Priority open.
+
+[2289](../03-research/phase-2289-charge-envelope/LAW.md) A two-term concurrence inequality exactly characterizes Gaussian-mixture compatibility of integrated spin and charge data. An all-attempt test tolerates bounded flag errors. Priority open.

@@ -1,0 +1,1 @@
+two saturating completions, 3124 nonzero spectra, 90 signed minors and 100000-trial tails pass

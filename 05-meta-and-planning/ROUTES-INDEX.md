@@ -74026,3 +74026,91 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Exact support needed.
 - **Reopens if** Unconditional witness.
 - **Where** [Proof](../03-research/phase-2288-spin-field-tomography/WITNESS.md)
+
+### 2289-1 — Data
+- **Target** What data are retained?
+- **Idea** Keep all charges. Use an unnormalized spin roof.
+- **Outcome** CONDITIONAL. Normal two-rail Fock states with integrated spin matrix.
+- **Why it stops** No orbital phases.
+- **Reopens if** Finer data.
+- **Where** [Proof](../03-research/phase-2289-charge-envelope/LAW.md)
+
+### 2289-2 — Orbitals
+- **Target** Do continuum modes spoil minors?
+- **Idea** Subtract a Schmidt product. Bound the pointwise determinant.
+- **Outcome** PROVED. Integrated determinant controlled by exterior square norm.
+- **Why it stops** Two spins.
+- **Reopens if** More internal levels.
+- **Where** [Proof](../03-research/phase-2289-charge-envelope/LAW.md)
+
+### 2289-3 — Necessity
+- **Target** What is necessary?
+- **Idea** Expand vacuum charts. Pass through finite restrictions.
+- **Outcome** PROVED. Two geometric means bound unnormalized concurrence.
+- **Why it stops** Gaussian mixture null.
+- **Reopens if** Other state classes.
+- **Where** [Proof](../03-research/phase-2289-charge-envelope/LAW.md)
+
+### 2289-4 — Converse
+- **Target** Is this sufficient?
+- **Idea** Split a minimizing decomposition. Complete each piece.
+- **Outcome** PROVED. Every allowed histogram and integrated spin matrix has a Gaussian mixture realization.
+- **Why it stops** Coarse data only.
+- **Reopens if** Spatial constraints.
+- **Where** [Proof](../03-research/phase-2289-charge-envelope/LAW.md)
+
+### 2289-5 — Envelope
+- **Target** How sharp is the witness?
+- **Idea** Use Bell overlaps. Construct extremal spin vectors.
+- **Outcome** PROVED. Exact charge envelope at ideal gain.
+- **Why it stops** Nonnegative detector transfer.
+- **Reopens if** Signed transfer.
+- **Where** [Proof](../03-research/phase-2289-charge-envelope/LAW.md)
+
+### 2289-6 — Score
+- **Target** How retain all shots?
+- **Idea** Score the spin branch. Penalize every other sector.
+- **Outcome** PROVED. Nonpositive null mean without renormalization.
+- **Why it stops** Trusted instrument.
+- **Reopens if** Destructive readout.
+- **Where** [Proof](../03-research/phase-2289-charge-envelope/TEST.md)
+
+### 2289-7 — Flags
+- **Target** What about errors?
+- **Idea** Couple flag reports. Bound score shifts.
+- **Outcome** CONDITIONAL. Mean changes by at most five times the error probability.
+- **Why it stops** Correct flags preserve spin.
+- **Reopens if** Extra disturbance.
+- **Where** [Proof](../03-research/phase-2289-charge-envelope/TEST.md)
+
+### 2289-8 — Power
+- **Target** What is the finite comparison?
+- **Idea** Use conditional range tails. Charge all attempts.
+- **Outcome** PROVED. Each stated tail below 1/2000 at 100000 preparations.
+- **Why it stops** Conditional margin.
+- **Reopens if** Device calibration.
+- **Where** [Proof](../03-research/phase-2289-charge-envelope/TEST.md)
+
+### 2289-9 — Checks
+- **Target** Check algebra?
+- **Idea** Expand signed minors. Test rational bounds.
+- **Outcome** NUMERICAL. Spectra, minors and tail controls pass.
+- **Why it stops** Finite checks.
+- **Reopens if** Other settings.
+- **Where** [Proof](../03-research/phase-2289-charge-envelope/TEST.md)
+
+### 2289-10 — Omissions
+- **Target** Can a charge term be omitted?
+- **Idea** Complete one Bell block twice. Compare charge sectors.
+- **Outcome** NO-GO. Either omission rejects a valid Gaussian input.
+- **Why it stops** Measured sectors required.
+- **Reopens if** Other null.
+- **Where** [Proof](../03-research/phase-2289-charge-envelope/TEST.md)
+
+### 2289-11 — Detector
+- **Target** What remains?
+- **Idea** Audit instrument disturbance. Inspect charge detection.
+- **Outcome** OPEN. Destructive detection remains open.
+- **Why it stops** Trusted charge flag.
+- **Reopens if** Output number instrument.
+- **Where** [Proof](../03-research/phase-2289-charge-envelope/TEST.md)

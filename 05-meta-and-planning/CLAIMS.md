@@ -11341,3 +11341,14 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | SF2288I | Exact one-per-rail Gaussian mixtures satisfy the separable witness bound. | PROVED | DERIVED | [Proof](../03-research/phase-2288-spin-field-tomography/WITNESS.md) |
 | SF2288J | At 50000 trials both tails below 1/400 at specified margin. | PROVED | DERIVED | [Proof](../03-research/phase-2288-spin-field-tomography/WITNESS.md) |
 | SF2288K | Charge projection can create the entangled alternative. | NO-GO | DERIVED | [Proof](../03-research/phase-2288-spin-field-tomography/WITNESS.md) |
+| CE2289A | Normal two-rail Fock states with integrated spin matrix. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2289-charge-envelope/LAW.md) |
+| CE2289B | Integrated determinant controlled by exterior square norm. | PROVED | DERIVED | [Proof](../03-research/phase-2289-charge-envelope/LAW.md) |
+| CE2289C | Two geometric means bound unnormalized concurrence. | PROVED | DERIVED | [Proof](../03-research/phase-2289-charge-envelope/LAW.md) |
+| CE2289D | Every allowed histogram and integrated spin matrix has a Gaussian mixture realization. | PROVED | DERIVED | [Proof](../03-research/phase-2289-charge-envelope/LAW.md) |
+| CE2289E | Exact charge envelope at ideal gain. | PROVED | DERIVED | [Proof](../03-research/phase-2289-charge-envelope/LAW.md) |
+| CE2289F | Nonpositive null mean without renormalization. | PROVED | DERIVED | [Proof](../03-research/phase-2289-charge-envelope/TEST.md) |
+| CE2289G | Mean changes by at most five times the error probability. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2289-charge-envelope/TEST.md) |
+| CE2289H | Each stated tail below 1/2000 at 100000 preparations. | PROVED | DERIVED | [Proof](../03-research/phase-2289-charge-envelope/TEST.md) |
+| CE2289I | Spectra, minors and tail controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2289-charge-envelope/TEST.md) |
+| CE2289J | Either omission rejects a valid Gaussian input. | NO-GO | DERIVED | [Proof](../03-research/phase-2289-charge-envelope/TEST.md) |
+| CE2289K | Destructive detection remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2289-charge-envelope/TEST.md) |
