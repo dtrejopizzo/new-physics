@@ -10687,3 +10687,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | CL2211F | Size survives arbitrary downstream reading in the specified model. | PROVED | DERIVED | [Proof](../03-research/phase-2211-calibration-leakage/LAW.md) |
 | CL2211G | Mask disclosure defeats the randomization. | NO-GO | DERIVED | [Proof](../03-research/phase-2211-calibration-leakage/LAW.md) |
 | CL2211H | Power at least .991851 at drive error .050. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2211-calibration-leakage/LAW.md) |
+| LS2212A | Common live likelihood is assumed within roles. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2212-live-strata/LAW.md) |
+| LS2212B | The ideal instrument preserves rail coherence. | PROVED | DERIVED | [Proof](../03-research/phase-2212-live-strata/LAW.md) |
+| LS2212C | Conditional block assignment is uniform. | PROVED | DERIVED | [Proof](../03-research/phase-2212-live-strata/LAW.md) |
+| LS2212D | The conditional error is bounded by inverse subset count. | PROVED | DERIVED | [Proof](../03-research/phase-2212-live-strata/LAW.md) |
+| LS2212E | At most 500 unexposed pairs suffice for conditional comparison. | PROVED | DERIVED | [Proof](../03-research/phase-2212-live-strata/LAW.md) |
+| LS2212F | Failure probability below two to minus 500 at the planning point. | PROVED | DERIVED | [Proof](../03-research/phase-2212-live-strata/LAW.md) |
+| LS2212G | Reported counts need not yield uniform assignments. | NO-GO | DERIVED | [Proof](../03-research/phase-2212-live-strata/LAW.md) |
+| LS2212H | 127 lanes suffice with trusted occupation checks. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2212-live-strata/LAW.md) |

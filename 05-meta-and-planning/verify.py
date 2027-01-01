@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2212-live-strata/checks/control.py": ("6736a135bb3773dbab559ece9b2529fe1a1db4a748aac15d16c936f4c34153d2", "03-research/phase-2212-live-strata/experiments/control.txt"),
     "03-research/phase-2211-calibration-leakage/checks/control.py": ("026fec27e39d06935fb5f29631ffd99bc6489de1f1a7646bc4c4a46102d07448", "03-research/phase-2211-calibration-leakage/experiments/control.txt"),
     "03-research/phase-2210-local-equalizer/checks/control.py": ("d2ec3902f33614d7fa1137d55afb272b58606942339e7834902953904559bd84", "03-research/phase-2210-local-equalizer/experiments/control.txt"),
     "03-research/phase-2209-mode-equalization/checks/control.py": ("524311606890867896793c0ec5d19077a90bdc366fd52a633d0f004d899d29d7", "03-research/phase-2209-mode-equalization/experiments/control.txt"),

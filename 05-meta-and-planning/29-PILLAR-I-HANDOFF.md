@@ -408,3 +408,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2210](../03-research/phase-2210-local-equalizer/LAW.md) A scalar support equation and phase dual give the peak-limited common transmission frontier. A bounded-slew local design transmits at least .926644. Priority open.
 
 [2211](../03-research/phase-2211-calibration-leakage/LAW.md) A capture stability identity and conditional sampling bound certify common gain errors through 2.3 percent under isolated release. Priority open.
+
+[2212](../03-research/phase-2212-live-strata/LAW.md) Conditioning on trusted live counts eliminates unknown role odds for size. Two 127-lane designs certify endpoint separation at the planning point. Priority open.

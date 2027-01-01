@@ -68794,3 +68794,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Known envelope.
 - **Reopens if** Finite calibration.
 - **Where** [Proof](../03-research/phase-2211-calibration-leakage/LAW.md)
+
+### 2212-1 — Model
+- **Target** Which observations?
+- **Idea** Monitor both occupations. Pad skipped targets.
+- **Outcome** CONDITIONAL. Common live likelihood is assumed within roles.
+- **Why it stops** Hidden routing.
+- **Reopens if** Extra tags.
+- **Where** [Proof](../03-research/phase-2212-live-strata/LAW.md)
+
+### 2212-2 — Monitor
+- **Target** Can flags preserve signs?
+- **Idea** Copy total charge. Trace the ancilla.
+- **Outcome** PROVED. The ideal instrument preserves rail coherence.
+- **Why it stops** Trusted reporting.
+- **Reopens if** Monitor faults.
+- **Where** [Proof](../03-research/phase-2212-live-strata/LAW.md)
+
+### 2212-3 — Conditioning
+- **Target** Can odds cancel?
+- **Idea** Fix nonlive roles. Exchange live assignments.
+- **Outcome** PROVED. Conditional block assignment is uniform.
+- **Why it stops** Exchangeable likelihoods.
+- **Reopens if** Lane bias.
+- **Where** [Proof](../03-research/phase-2212-live-strata/LAW.md)
+
+### 2212-4 — Decision
+- **Target** What decision?
+- **Idea** Require unanimity. Bound a subset guess.
+- **Outcome** PROVED. The conditional error is bounded by inverse subset count.
+- **Why it stops** Product signs.
+- **Reopens if** Other tests.
+- **Where** [Proof](../03-research/phase-2212-live-strata/LAW.md)
+
+### 2212-5 — Exposure
+- **Target** Can exposure be observed?
+- **Idea** Gate on counts. Reuse sparse risk.
+- **Outcome** PROVED. At most 500 unexposed pairs suffice for conditional comparison.
+- **Why it stops** Honest reader for power.
+- **Reopens if** Noisy reports.
+- **Where** [Proof](../03-research/phase-2212-live-strata/LAW.md)
+
+### 2212-6 — Planning
+- **Target** What advance guarantee?
+- **Idea** Sum binomial masses. Bound unexposed pairs.
+- **Outcome** PROVED. Failure probability below two to minus 500 at the planning point.
+- **Why it stops** Independent live products.
+- **Reopens if** Dependence.
+- **Where** [Proof](../03-research/phase-2212-live-strata/LAW.md)
+
+### 2212-7 — Forgery
+- **Target** Can the reader self-report?
+- **Idea** Forge live flags. Identify actual vacancies.
+- **Outcome** NO-GO. Reported counts need not yield uniform assignments.
+- **Why it stops** Untrusted reports.
+- **Reopens if** Alternate rule.
+- **Where** [Proof](../03-research/phase-2212-live-strata/LAW.md)
+
+### 2212-8 — Replay
+- **Target** What cost?
+- **Idea** Scan integer blocks. Check exact tails.
+- **Outcome** NUMERICAL. 127 lanes suffice with trusted occupation checks.
+- **Why it stops** Additional ancillas.
+- **Reopens if** Monitor pricing.
+- **Where** [Proof](../03-research/phase-2212-live-strata/LAW.md)

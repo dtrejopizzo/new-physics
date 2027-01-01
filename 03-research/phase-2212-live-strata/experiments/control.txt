@@ -1,0 +1,11 @@
+signal pairs 100000
+first passing designs [(21, 43), (22, 39)]
+30 72 192 bad upper ppb 1
+power lower and visible upper ppm 992121 991808
+pointers and occupation checks 76800000
+21 43 127 bad upper ppb 715031
+power lower and visible upper ppm 992121 991808
+pointers and occupation checks 50800000
+22 39 127 bad upper ppb 696396
+power lower and visible upper ppm 992121 991808
+pointers and occupation checks 50800000
