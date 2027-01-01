@@ -388,3 +388,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2200](../03-research/phase-2200-noisy-parity/LAW.md) Honest pure-endpoint oracle detection requires vanishing total decoded sign error. Finite noisy parity beats the visible-only ceiling under explicit hardware assumptions. Priority open.
 
 [2201](../03-research/phase-2201-raw-signs/LAW.md) Likelihood tails determine hidden-switch power for separated record laws. Seven selective votes preserve the finite advantage with 4200000 pointers. Priority open.
+
+[2202](../03-research/phase-2202-sequential-budget/LAW.md) Adaptive binary oracle power requires and suffices with diverging average votes. A finite sequential policy caps use at 2400000 pointers with priced feedback. Priority open.

@@ -10607,3 +10607,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | RS2201F | Seven votes admit a size-controlled selective test. | PROVED | DERIVED | [Proof](../03-research/phase-2201-raw-signs/LAW.md) |
 | RS2201G | Only consequential abstentions require a switch penalty. | PROVED | DERIVED | [Proof](../03-research/phase-2201-raw-signs/LAW.md) |
 | RS2201H | Power at least .992099 with 4200000 pointers. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2201-raw-signs/LAW.md) |
+| SQ2202A | Two distinct resource models are specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2202-sequential-budget/LAW.md) |
+| SQ2202B | Bounded average votes preclude oracle power. | NO-GO | DERIVED | [Proof](../03-research/phase-2202-sequential-budget/LAW.md) |
+| SQ2202C | Any diverging average suffices at the endpoints. | PROVED | DERIVED | [Proof](../03-research/phase-2202-sequential-budget/LAW.md) |
+| SQ2202D | Depth has sharp leading constant reciprocal to binary relative entropy. | PROVED | DERIVED | [Proof](../03-research/phase-2202-sequential-budget/LAW.md) |
+| SQ2202E | The schedule requires on-demand pointer generation. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2202-sequential-budget/LAW.md) |
+| SQ2202F | Overflow probability below one in 20000. | PROVED | DERIVED | [Proof](../03-research/phase-2202-sequential-budget/LAW.md) |
+| SQ2202G | The hard cap preserves size with an explicit miss allowance. | PROVED | DERIVED | [Proof](../03-research/phase-2202-sequential-budget/LAW.md) |
+| SQ2202H | Power at least .992047 at 2400000 pointers. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2202-sequential-budget/LAW.md) |

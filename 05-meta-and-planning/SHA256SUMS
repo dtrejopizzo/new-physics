@@ -4516,3 +4516,5 @@ f016c51ccca87352e40bf95baebfe7507c4efafde12443809449bbceade9a031  03-research/ph
 2f3dd03d0d0360ea93e5929c859f5ab03c964b584a2bf029fb19245c3eda5c13  03-research/phase-2200-noisy-parity/experiments/control.txt
 4317ca346da5e540980c0fa573f52e8b81b7615bc668c34b00a0e5751220922d  03-research/phase-2201-raw-signs/checks/control.py
 72d0fbdfd24964d51fd8b9f740437215ce80e85fe17a04af55b8df09da6ebcb0  03-research/phase-2201-raw-signs/experiments/control.txt
+dd68afcda02b31736f93c958dc49d2e6badbb7423a99c946a3016a660e451b0d  03-research/phase-2202-sequential-budget/checks/control.py
+2bd7f428febbc7809ebb7d4e4e7480df6abd884ec67fe5be454fc64d87d7f75d  03-research/phase-2202-sequential-budget/experiments/control.txt

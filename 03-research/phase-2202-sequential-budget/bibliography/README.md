@@ -1,0 +1,2 @@
+# Literature screen
+2026-12-31. GS Physics quant-ph 2025 title search on sequential tests, adaptive readout and sequential discrimination identified Quantum Sequential Universal Hypothesis Testing and 2511.10978 Maximizing the nondemolition nature of a quantum measurement via an adaptive readout protocol. Metadata only. Classical sequential likelihood tests and adaptive sensing are background. Full texts, sparse sequential detection and independent priority pending. Read after design.

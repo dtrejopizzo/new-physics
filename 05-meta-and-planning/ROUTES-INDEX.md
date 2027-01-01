@@ -68154,3 +68154,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** No hardware optimality.
 - **Reopens if** Adaptive costs.
 - **Where** [Proof](../03-research/phase-2201-raw-signs/LAW.md)
+
+### 2202-1 — Model
+- **Target** Which resources?
+- **Idea** Cap total binary queries. Separate physical scheduling.
+- **Outcome** CONDITIONAL. Two distinct resource models are specified.
+- **Why it stops** Trusted targets.
+- **Reopens if** Control drift.
+- **Where** [Proof](../03-research/phase-2202-sequential-budget/LAW.md)
+
+### 2202-2 — Converse
+- **Target** Can bounded averages suffice?
+- **Idea** Hide one reversal among eligible positions. Compare transcript divergences.
+- **Outcome** NO-GO. Bounded average votes preclude oracle power.
+- **Why it stops** Fixed binary noise.
+- **Reopens if** Changing noise.
+- **Where** [Proof](../03-research/phase-2202-sequential-budget/LAW.md)
+
+### 2202-3 — Attainment
+- **Target** Is slow divergence enough?
+- **Idea** Use asymmetric likelihood boundaries. Cap the run independently of masks.
+- **Outcome** PROVED. Any diverging average suffices at the endpoints.
+- **Why it stops** Stable repeats.
+- **Reopens if** Finite depth.
+- **Where** [Proof](../03-research/phase-2202-sequential-budget/LAW.md)
+
+### 2202-4 — Depth
+- **Target** Can depth be sublogarithmic?
+- **Idea** Simulate with complete records. Truncate a drifted walk.
+- **Outcome** PROVED. Depth has sharp leading constant reciprocal to binary relative entropy.
+- **Why it stops** Sequential access.
+- **Reopens if** Batched queries.
+- **Where** [Proof](../03-research/phase-2202-sequential-budget/LAW.md)
+
+### 2202-5 — Schedule
+- **Target** Which hardware?
+- **Idea** Assign ten slots per window. Stop on signed margins.
+- **Outcome** CONDITIONAL. The schedule requires on-demand pointer generation.
+- **Why it stops** Stable signals.
+- **Reopens if** Target decay.
+- **Where** [Proof](../03-research/phase-2202-sequential-budget/LAW.md)
+
+### 2202-6 — Cost
+- **Target** How often does the cap bind?
+- **Idea** Bound expected work by drift. Concentrate uncapped pair costs.
+- **Outcome** PROVED. Overflow probability below one in 20000.
+- **Why it stops** Independent pairs.
+- **Reopens if** Correlated budgets.
+- **Where** [Proof](../03-research/phase-2202-sequential-budget/LAW.md)
+
+### 2202-7 — Power
+- **Target** How to pay for false triggers?
+- **Idea** Split minority randomization. Couple to uncapped decisions.
+- **Outcome** PROVED. The hard cap preserves size with an explicit miss allowance.
+- **Why it stops** Calibrated envelopes.
+- **Reopens if** Changed noise.
+- **Where** [Proof](../03-research/phase-2202-sequential-budget/LAW.md)
+
+### 2202-8 — Replay
+- **Target** What does speed buy?
+- **Idea** Compute stopped walk tails. Include clock and leakage constraints.
+- **Outcome** NUMERICAL. Power at least .992047 at 2400000 pointers.
+- **Why it stops** Ten slots per window.
+- **Reopens if** Fewer rounds.
+- **Where** [Proof](../03-research/phase-2202-sequential-budget/LAW.md)
