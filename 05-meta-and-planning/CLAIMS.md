@@ -10559,3 +10559,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | SG2195F | Exact inverse Lipschitz constant at most six. | PROVED | DERIVED | [Proof](../03-research/phase-2195-staggered-gain/LAW.md) |
 | SG2195G | Inverse-count squared risk survives common unknown gain. | PROVED | DERIVED | [Proof](../03-research/phase-2195-staggered-gain/LAW.md) |
 | SG2195H | Three-decision power floor .941462. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2195-staggered-gain/LAW.md) |
+| RE2196A | Conditional wrong-rail probability up to one percent is allowed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2196-rail-errors/LAW.md) |
+| RE2196B | A specified incorrect rail costs at most .005 per pointer. | PROVED | DERIVED | [Proof](../03-research/phase-2196-rail-errors/LAW.md) |
+| RE2196C | Logarithmic fixed redundancy is order sharp at inverse-count exposure. | PROVED | DERIVED | [Proof](../03-research/phase-2196-rail-errors/LAW.md) |
+| RE2196D | Majority diagnostics have finite uniform error bounds. | PROVED | DERIVED | [Proof](../03-research/phase-2196-rail-errors/LAW.md) |
+| RE2196E | Double-zero contamination below three millionths. | PROVED | DERIVED | [Proof](../03-research/phase-2196-rail-errors/LAW.md) |
+| RE2196F | The unconditional comparison survives early voting. | PROVED | DERIVED | [Proof](../03-research/phase-2196-rail-errors/LAW.md) |
+| RE2196G | Shared logical corruption reproduces genuine switching. | NO-GO | DERIVED | [Proof](../03-research/phase-2196-rail-errors/LAW.md) |
+| RE2196H | Simultaneous power at least .951189 at 100000 pairs with three million pointers. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2196-rail-errors/LAW.md) |

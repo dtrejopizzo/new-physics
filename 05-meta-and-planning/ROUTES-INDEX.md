@@ -67770,3 +67770,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** No optimality claim.
 - **Reopens if** Joint optimization.
 - **Where** [Proof](../03-research/phase-2195-staggered-gain/LAW.md)
+
+### 2196-1 — Model
+- **Target** Which errors?
+- **Idea** Randomize physical rails. Bound independent substitutions.
+- **Outcome** CONDITIONAL. Conditional wrong-rail probability up to one percent is allowed.
+- **Why it stops** Independent errors.
+- **Reopens if** Common faults.
+- **Where** [Proof](../03-research/phase-2196-rail-errors/LAW.md)
+
+### 2196-2 — Vote
+- **Target** Can a vote be trusted?
+- **Idea** Symmetrize wrong labels. Bound false majorities.
+- **Outcome** PROVED. A specified incorrect rail costs at most .005 per pointer.
+- **Why it stops** Hidden permutation.
+- **Reopens if** Permutation leakage.
+- **Where** [Proof](../03-research/phase-2196-rail-errors/LAW.md)
+
+### 2196-3 — Order
+- **Target** Necessary order?
+- **Idea** Compare sparse mixtures. Tensor likelihood moments.
+- **Outcome** PROVED. Logarithmic fixed redundancy is order sharp at inverse-count exposure.
+- **Why it stops** Classical counters.
+- **Reopens if** Coherent access.
+- **Where** [Proof](../03-research/phase-2196-rail-errors/LAW.md)
+
+### 2196-4 — Diagnostics
+- **Target** Can switches and skips be detected?
+- **Idea** Separate early and late votes. Inspect repeated blank events.
+- **Outcome** PROVED. Majority diagnostics have finite uniform error bounds.
+- **Why it stops** Specified alternatives.
+- **Reopens if** Different exposure.
+- **Where** [Proof](../03-research/phase-2196-rail-errors/LAW.md)
+
+### 2196-5 — Source
+- **Target** Which labels for source?
+- **Idea** Use only early votes. Bound posterior contamination.
+- **Outcome** PROVED. Double-zero contamination below three millionths.
+- **Why it stops** Lossless holding.
+- **Reopens if** Storage loss.
+- **Where** [Proof](../03-research/phase-2196-rail-errors/LAW.md)
+
+### 2196-6 — Risk
+- **Target** Shared reconstruction?
+- **Idea** Couple retained labels. Reprice conditional counts.
+- **Outcome** PROVED. The unconditional comparison survives early voting.
+- **Why it stops** Restricted menu.
+- **Reopens if** Expanded comparator.
+- **Where** [Proof](../03-research/phase-2196-rail-errors/LAW.md)
+
+### 2196-7 — Corruption
+- **Target** Are marginal caps enough?
+- **Idea** Simulate a common path. Replace the logical string.
+- **Outcome** NO-GO. Shared logical corruption reproduces genuine switching.
+- **Why it stops** Pre-permutation faults.
+- **Reopens if** Trusted coupling.
+- **Where** [Proof](../03-research/phase-2196-rail-errors/LAW.md)
+
+### 2196-8 — Replay
+- **Target** Budget?
+- **Idea** Combine marginal failures. Add capture variation.
+- **Outcome** NUMERICAL. Simultaneous power at least .951189 at 100000 pairs with three million pointers.
+- **Why it stops** Auxiliary cost.
+- **Reopens if** Storage budget.
+- **Where** [Proof](../03-research/phase-2196-rail-errors/LAW.md)

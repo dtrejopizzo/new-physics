@@ -1,0 +1,2 @@
+# Index screen
+2026-12-31. GS arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md. Title search for readout errors, readout mitigation, majority voting and single-shot readout found Mitigation of correlated readout errors without randomized measurements and High-Fidelity Single-Shot Readout and Selective Nuclear Spin Control for a Spin-1/2 Quantum Register in Diamond. Metadata only. Full text, sparse mixtures, detector redundancy and priority remain open. Read after design.
