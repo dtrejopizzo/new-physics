@@ -398,3 +398,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2205](../03-research/phase-2205-differential-votes/LAW.md) Matched references cancel common polarity per vote. Under transferable iid responses 5000 controls suffice, with substantial parallel hardware cost. Priority open.
 
 [2206](../03-research/phase-2206-lane-pooling/LAW.md) Orientation training and randomized blocks tolerate fixed lane reversals under stationary heterogeneous responses. Fresh iid convex domination fails. Priority open.
+
+[2207](../03-research/phase-2207-blind-windows/LAW.md) Blinded within-window controls preserve size under exogenous drift and separate endpoints under bounded bad-pair counts. Priority open.

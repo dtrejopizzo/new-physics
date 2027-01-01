@@ -68474,3 +68474,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Endpoint experiment.
 - **Reopens if** Drift controls.
 - **Where** [Proof](../03-research/phase-2206-lane-pooling/LAW.md)
+
+### 2207-1 — Model
+- **Target** Which drift?
+- **Idea** Condition on the table. Separate allocation.
+- **Outcome** CONDITIONAL. Exogenous drift permits arbitrary temporal dependence.
+- **Why it stops** Role blindness.
+- **Reopens if** Input sensitivity.
+- **Where** [Proof](../03-research/phase-2207-blind-windows/LAW.md)
+
+### 2207-2 — Cycles
+- **Target** Can whole cycles suffice?
+- **Idea** Hide one reversal. Average audit coverage.
+- **Outcome** NO-GO. Sparse whole-cycle checks fail for a single-mismatch trigger.
+- **Why it stops** Unmodified trigger.
+- **Reopens if** Different trigger.
+- **Where** [Proof](../03-research/phase-2207-blind-windows/LAW.md)
+
+### 2207-3 — Split
+- **Target** What is the worst split?
+- **Idea** Condition on the union. Couple nested wrong sets.
+- **Outcome** PROVED. The peak is at margin plus control cutoff.
+- **Why it stops** Blind sampling.
+- **Reopens if** Allocation leakage.
+- **Where** [Proof](../03-research/phase-2207-blind-windows/LAW.md)
+
+### 2207-4 — Size
+- **Target** Does size hold?
+- **Idea** Erase suspect windows. Preserve mask independence.
+- **Outcome** PROVED. Size holds uniformly over exogenous tables.
+- **Why it stops** Trusted capture.
+- **Reopens if** Mask leakage.
+- **Where** [Proof](../03-research/phase-2207-blind-windows/LAW.md)
+
+### 2207-5 — Power
+- **Target** Can power survive outages?
+- **Idea** Charge bad-pair jumps. Count untouched good pairs.
+- **Outcome** PROVED. Sparse unrestricted failures admit an explicit power bound.
+- **Why it stops** Good window floor.
+- **Reopens if** Different floor.
+- **Where** [Proof](../03-research/phase-2207-blind-windows/LAW.md)
+
+### 2207-6 — Cost
+- **Target** What resources?
+- **Idea** Fill unused blocks. Count paired writes.
+- **Outcome** CONDITIONAL. Parallel hardware costs four times lane count per pair.
+- **Why it stops** Timing open.
+- **Reopens if** Shared resources.
+- **Where** [Proof](../03-research/phase-2207-blind-windows/LAW.md)
+
+### 2207-7 — Leakage
+- **Target** Can faults see roles?
+- **Idea** Target one block. Leave controls clean.
+- **Outcome** NO-GO. Role leakage defeats hidden checks.
+- **Why it stops** Adversarial routing.
+- **Reopens if** Partial leakage.
+- **Where** [Proof](../03-research/phase-2207-blind-windows/LAW.md)
+
+### 2207-8 — Replay
+- **Target** Which points pass?
+- **Idea** Enumerate splits. Replay risk bounds.
+- **Outcome** NUMERICAL. 192 lanes tolerate 300 unrestricted pairs at power at least .992256.
+- **Why it stops** Conditional model.
+- **Reopens if** Hardware audit.
+- **Where** [Proof](../03-research/phase-2207-blind-windows/LAW.md)

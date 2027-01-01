@@ -1,0 +1,13 @@
+signal pairs 100000
+lanes, block, margin, cutoff, bad pairs 160 26 16 1 100
+failure ppb, wrong per trillion 1557163 1855
+power lower and visible upper ppm 992092 991808
+physical pointers 64000000
+lanes, block, margin, cutoff, bad pairs 192 30 18 2 300
+failure ppb, wrong per trillion 329824 271
+power lower and visible upper ppm 992256 991808
+physical pointers 76800000
+lanes, block, margin, cutoff, bad pairs 256 40 23 5 500
+failure ppb, wrong per trillion 32869 63
+power lower and visible upper ppm 992199 991808
+physical pointers 102400000

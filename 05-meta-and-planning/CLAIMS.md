@@ -10647,3 +10647,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | LP2206F | Within-pair assignment dependence preserves the risk proof. | PROVED | DERIVED | [Proof](../03-research/phase-2206-lane-pooling/LAW.md) |
 | LP2206G | 128 physical pointers can be required concurrently. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2206-lane-pooling/LAW.md) |
 | LP2206H | Serial controls leave power at least .991901. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2206-lane-pooling/LAW.md) |
+| BW2207A | Exogenous drift permits arbitrary temporal dependence. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2207-blind-windows/LAW.md) |
+| BW2207B | Sparse whole-cycle checks fail for a single-mismatch trigger. | NO-GO | DERIVED | [Proof](../03-research/phase-2207-blind-windows/LAW.md) |
+| BW2207C | The peak is at margin plus control cutoff. | PROVED | DERIVED | [Proof](../03-research/phase-2207-blind-windows/LAW.md) |
+| BW2207D | Size holds uniformly over exogenous tables. | PROVED | DERIVED | [Proof](../03-research/phase-2207-blind-windows/LAW.md) |
+| BW2207E | Sparse unrestricted failures admit an explicit power bound. | PROVED | DERIVED | [Proof](../03-research/phase-2207-blind-windows/LAW.md) |
+| BW2207F | Parallel hardware costs four times lane count per pair. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2207-blind-windows/LAW.md) |
+| BW2207G | Role leakage defeats hidden checks. | NO-GO | DERIVED | [Proof](../03-research/phase-2207-blind-windows/LAW.md) |
+| BW2207H | 192 lanes tolerate 300 unrestricted pairs at power at least .992256. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2207-blind-windows/LAW.md) |
