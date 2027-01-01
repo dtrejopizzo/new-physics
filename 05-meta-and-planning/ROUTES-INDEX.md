@@ -69178,3 +69178,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Conditional model.
 - **Reopens if** Reduced cost.
 - **Where** [Proof](../03-research/phase-2217-boundary-tags/LAW.md)
+
+### 2218-1 — Model
+- **Target** Which memory?
+- **Idea** Group by rows. Grant all differences.
+- **Outcome** CONDITIONAL. The model excludes absolute label leakage.
+- **Why it stops** Difference records.
+- **Reopens if** Bath access.
+- **Where** [Proof](../03-research/phase-2218-segmented-memory/LAW.md)
+
+### 2218-2 — Components
+- **Target** What remains hidden?
+- **Idea** Choose spanning trees. Count free roots.
+- **Outcome** PROVED. Each unanchored component retains one uniform label.
+- **Why it stops** Full differences.
+- **Reopens if** Partial anchors.
+- **Where** [Proof](../03-research/phase-2218-segmented-memory/LAW.md)
+
+### 2218-3 — Quota
+- **Target** How to test?
+- **Idea** Require joint responses. Count row errors.
+- **Outcome** PROVED. The wrong quota is bounded by a binomial tail.
+- **Why it stops** Private assignments.
+- **Reopens if** Role leakage.
+- **Where** [Proof](../03-research/phase-2218-segmented-memory/LAW.md)
+
+### 2218-4 — Cuts
+- **Target** How to charge missed cuts?
+- **Idea** Hard-code cross differences. Average the penalty.
+- **Outcome** PROVED. A failed cut costs at most a factor four.
+- **Why it stops** Exogenous patterns.
+- **Reopens if** Coherent bypass.
+- **Where** [Proof](../03-research/phase-2218-segmented-memory/LAW.md)
+
+### 2218-5 — Clock
+- **Target** Which clock?
+- **Idea** Exponentiate a replacement generator. Price guards.
+- **Outcome** CONDITIONAL. A private reset semigroup gives an explicit guard time.
+- **Why it stops** Private bath.
+- **Reopens if** Bath leakage.
+- **Where** [Proof](../03-research/phase-2218-segmented-memory/LAW.md)
+
+### 2218-6 — Risk
+- **Target** Which risk?
+- **Idea** Keep hidden padding. Price live and correct rows.
+- **Outcome** PROVED. The test survives full internal difference access.
+- **Why it stops** Honest power.
+- **Reopens if** Correlated read errors.
+- **Where** [Proof](../03-research/phase-2218-segmented-memory/LAW.md)
+
+### 2218-7 — Failure
+- **Target** Do marginal rates suffice?
+- **Idea** Join all controls together. Guess one root.
+- **Outcome** NO-GO. Common failures break size in 22 pairs.
+- **Why it stops** Joint failures.
+- **Reopens if** Moment bound.
+- **Where** [Proof](../03-research/phase-2218-segmented-memory/LAW.md)
+
+### 2218-8 — Replay
+- **Target** What cost?
+- **Idea** Scan integer quotas. Replay matched risks.
+- **Outcome** NUMERICAL. Power at least .992174 with 76.8 million attempts.
+- **Why it stops** Conditional design.
+- **Reopens if** Clock feasibility.
+- **Where** [Proof](../03-research/phase-2218-segmented-memory/LAW.md)

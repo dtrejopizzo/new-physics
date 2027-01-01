@@ -10735,3 +10735,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | BT2217F | The parity proof applies against exterior reading. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2217-boundary-tags/LAW.md) |
 | BT2217G | The 66-lane bank still fails at q=.99. | NO-GO | DERIVED | [Proof](../03-research/phase-2217-boundary-tags/LAW.md) |
 | BT2217H | Power at least .992176 at q=.55 with 140 million attempts. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2217-boundary-tags/LAW.md) |
+| SM2218A | The model excludes absolute label leakage. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2218-segmented-memory/LAW.md) |
+| SM2218B | Each unanchored component retains one uniform label. | PROVED | DERIVED | [Proof](../03-research/phase-2218-segmented-memory/LAW.md) |
+| SM2218C | The wrong quota is bounded by a binomial tail. | PROVED | DERIVED | [Proof](../03-research/phase-2218-segmented-memory/LAW.md) |
+| SM2218D | A failed cut costs at most a factor four. | PROVED | DERIVED | [Proof](../03-research/phase-2218-segmented-memory/LAW.md) |
+| SM2218E | A private reset semigroup gives an explicit guard time. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2218-segmented-memory/LAW.md) |
+| SM2218F | The test survives full internal difference access. | PROVED | DERIVED | [Proof](../03-research/phase-2218-segmented-memory/LAW.md) |
+| SM2218G | Common failures break size in 22 pairs. | NO-GO | DERIVED | [Proof](../03-research/phase-2218-segmented-memory/LAW.md) |
+| SM2218H | Power at least .992174 with 76.8 million attempts. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2218-segmented-memory/LAW.md) |

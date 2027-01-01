@@ -1,0 +1,38 @@
+signal pairs 100000
+controls,cut failure,rows,quota,agreement 1 0 78 52 47
+risk per trillion upper 643 failure upper ppm 1402
+power lower and visible upper ppm 992237 991808
+pointer attempts, simultaneous rails 78000000 1560
+controls,cut failure,rows,quota,agreement 1 1/100 83 56 51
+risk per trillion upper 701 failure upper ppm 1916
+power lower and visible upper ppm 992180 991808
+pointer attempts, simultaneous rails 83000000 1660
+controls,cut failure,rows,quota,agreement 1 1/20 122 84 78
+risk per trillion upper 664 failure upper ppm 1909
+power lower and visible upper ppm 992180 991808
+pointer attempts, simultaneous rails 122000000 2440
+controls,cut failure,rows,quota,agreement 2 0 61 34 29
+risk per trillion upper 582 failure upper ppm 1717
+power lower and visible upper ppm 992202 991808
+pointer attempts, simultaneous rails 73200000 1464
+controls,cut failure,rows,quota,agreement 2 1/100 64 36 31
+risk per trillion upper 595 failure upper ppm 1965
+power lower and visible upper ppm 992174 991808
+pointer attempts, simultaneous rails 76800000 1536
+controls,cut failure,rows,quota,agreement 2 1/20 84 49 43
+risk per trillion upper 579 failure upper ppm 1919
+power lower and visible upper ppm 992179 991808
+pointer attempts, simultaneous rails 100800000 2016
+controls,cut failure,rows,quota,agreement 3 0 60 28 23
+risk per trillion upper 356 failure upper ppm 1511
+power lower and visible upper ppm 992225 991808
+pointer attempts, simultaneous rails 84000000 1680
+controls,cut failure,rows,quota,agreement 3 1/100 62 29 24
+risk per trillion upper 690 failure upper ppm 1573
+power lower and visible upper ppm 992218 991808
+pointer attempts, simultaneous rails 86800000 1736
+controls,cut failure,rows,quota,agreement 3 1/20 79 39 33
+risk per trillion upper 600 failure upper ppm 1774
+power lower and visible upper ppm 992196 991808
+pointer attempts, simultaneous rails 110600000 2212
+one fixed failed cut certified; log 100 between 4.605 and 4.606; 22-pair common failure crosses size

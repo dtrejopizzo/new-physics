@@ -4548,3 +4548,5 @@ e27b9063c6613a920041e83cc9ef51ce521cbc2c6c06c7459ed36723ca779b65  03-research/ph
 44868b113fe2ca711931a9f0bec84d595978fa2ee1e536ae345c86872772eeb0  03-research/phase-2216-memory-pressure/experiments/control.txt
 9542e87fb63955366851a41d935390c4e3d48f922e44ffce45b0c3f3436eda86  03-research/phase-2217-boundary-tags/checks/control.py
 2a0c183908b843ee982cb1232d5c2acf3b6f4874a1e9e95e8357b9c6bb2458e4  03-research/phase-2217-boundary-tags/experiments/control.txt
+739ba083fffd949937995ecc8ee577691846b6905feefb67ecca1e3fef6362f3  03-research/phase-2218-segmented-memory/checks/control.py
+f356a4e0c851d7240eabaa48f8e7e8d69ac7a87f2843acf5715ca29d719fd89a  03-research/phase-2218-segmented-memory/experiments/control.txt
