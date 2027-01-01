@@ -4754,3 +4754,5 @@ dad7de3ee4103ef56508961a8a328b08a09355807e321282f9c2b52f157e075e  03-research/ph
 9f0c44861e70c1fdb17604d403a0c0ccfb9281c4c8e4cbbf67e75c0eb41cb832  03-research/phase-2319-continuous-calibration/experiments/control.txt
 ee0cbbdbc832802bcd98b370715c0b00b6ec7ae1860dad1afebae7a4f19ddd6e  03-research/phase-2320-drift-calibration/checks/control.py
 e95ec691f37faf1d89f7fb10cb79001877c94620160175d58d959f4c5bc5f8ce  03-research/phase-2320-drift-calibration/experiments/control.txt
+ccfb00cacdbf96ef11459a489eaaff8ace01ff7123abe20c6d977fbef9e9f4f2  03-research/phase-2321-shape-transfer/checks/control.py
+f9241ca8400fe94a3c9f15ab062315a1fcd70b6be6e2901ce4cfa51ce33e5849  03-research/phase-2321-shape-transfer/experiments/control.txt

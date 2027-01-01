@@ -11599,3 +11599,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | DC2320D | Total stochastic error squared bounded by K²/n up to logs. | PROVED | DERIVED | [Proof](../03-research/phase-2320-drift-calibration/LAW.md) |
 | DC2320E | Matching shape power one quarter. | PROVED | DERIVED | [Proof](../03-research/phase-2320-drift-calibration/LAW.md) |
 | DC2320F | Exact finite stopping checks. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2320-drift-calibration/LAW.md) |
+| ST2321A | Private waveform settings. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2321-shape-transfer/LAW.md) |
+| ST2321B | Nominal power with directional transfer. | PROVED | DERIVED | [Proof](../03-research/phase-2321-shape-transfer/LAW.md) |
+| ST2321C | Local variance scales as inverse cube of width. | PROVED | DERIVED | [Proof](../03-research/phase-2321-shape-transfer/LAW.md) |
+| ST2321D | High directional bias at inverse square resolution. | PROVED | DERIVED | [Proof](../03-research/phase-2321-shape-transfer/LAW.md) |
+| ST2321E | Uniform cutoff estimate loses a width factor in slope. | PROVED | DERIVED | [Proof](../03-research/phase-2321-shape-transfer/LAW.md) |
+| ST2321F | Directional order K^−2 with logarithmic slopes. | PROVED | DERIVED | [Proof](../03-research/phase-2321-shape-transfer/LAW.md) |
+| ST2321G | Nominal expected trace power. | PROVED | DERIVED | [Proof](../03-research/phase-2321-shape-transfer/LAW.md) |
+| ST2321H | Finite dyadic identities. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2321-shape-transfer/LAW.md) |

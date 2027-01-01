@@ -76090,3 +76090,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Finite paths.
 - **Reopens if** Changed schedule.
 - **Where** [Proof](../03-research/phase-2320-drift-calibration/LAW.md)
+
+### 2321-1 — Scope
+- **Target** Scope
+- **Idea** Use known shape classes. Retain both floors.
+- **Outcome** CONDITIONAL. Private waveform settings.
+- **Why it stops** Fixed temperature.
+- **Reopens if** Unknown temperature.
+- **Where** [Proof](../03-research/phase-2321-shape-transfer/LAW.md)
+
+### 2321-2 — Power
+- **Target** Power
+- **Idea** Apply nominal converse. Reserve a refinement stage.
+- **Outcome** PROVED. Nominal power with directional transfer.
+- **Why it stops** Restricted profiles.
+- **Reopens if** Additional nuisance.
+- **Where** [Proof](../03-research/phase-2321-shape-transfer/LAW.md)
+
+### 2321-3 — Anchors
+- **Target** Anchors
+- **Idea** Chain adjacent ratios. Recover low coefficients.
+- **Outcome** PROVED. Local variance scales as inverse cube of width.
+- **Why it stops** Anchor floor.
+- **Reopens if** Other kernels.
+- **Where** [Proof](../03-research/phase-2321-shape-transfer/LAW.md)
+
+### 2321-4 — Mixture
+- **Target** Mixture
+- **Idea** Mix uniform and inverse square designs. Bound quadratic errors.
+- **Outcome** PROVED. High directional bias at inverse square resolution.
+- **Why it stops** Restricted shape.
+- **Reopens if** Complex phase and amplitude.
+- **Where** [Proof](../03-research/phase-2321-shape-transfer/LAW.md)
+
+### 2321-5 — Uniform cutoff
+- **Target** Uniform cutoff
+- **Idea** Sum coefficient variances. Price physical derivatives.
+- **Outcome** PROVED. Uniform cutoff estimate loses a width factor in slope.
+- **Why it stops** Bound only.
+- **Reopens if** Improved concentration.
+- **Where** [Proof](../03-research/phase-2321-shape-transfer/LAW.md)
+
+### 2321-6 — Patch cutoff
+- **Target** Patch cutoff
+- **Idea** Reduce endpoint resolution. Extend by constants.
+- **Outcome** PROVED. Directional order K^−2 with logarithmic slopes.
+- **Why it stops** H¹ zero trace tests.
+- **Reopens if** Nonzero traces.
+- **Where** [Proof](../03-research/phase-2321-shape-transfer/LAW.md)
+
+### 2321-7 — Transfer
+- **Target** Transfer
+- **Idea** Correct probe factors. Sum thermal costs.
+- **Outcome** PROVED. Nominal expected trace power.
+- **Why it stops** Known temperature.
+- **Reopens if** Unknown temperature.
+- **Where** [Proof](../03-research/phase-2321-shape-transfer/LAW.md)
+
+### 2321-8 — Checks
+- **Target** Checks
+- **Idea** Enumerate scales. Verify endpoint identities.
+- **Outcome** NUMERICAL. Finite dyadic identities.
+- **Why it stops** No continuum audit.
+- **Reopens if** Other scales.
+- **Where** [Proof](../03-research/phase-2321-shape-transfer/LAW.md)
