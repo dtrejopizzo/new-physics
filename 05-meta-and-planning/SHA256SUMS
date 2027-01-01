@@ -4706,3 +4706,5 @@ b09c9b565550af2f500cd0996944044bca5c38cd9b49b4803eb9aec351fef22f  03-research/ph
 19b81460175bba9df823ef64b055c6a7c9d6f66515907b5d11ffebda061e4097  03-research/phase-2295-positive-aperture/experiments/control.txt
 cfb2c019aa08af1a809c808e11354a45122f83c32c9d66dca092c7ffa7cdc298  03-research/phase-2296-sea-contrast/checks/control.py
 f4339e25a60a7db5abd2cf1cf49a74526003c4aea041bc41abf5267fddefc72b  03-research/phase-2296-sea-contrast/experiments/control.txt
+214034e0dcb52ecf4b9184caaaeb0155fc1bdc3a940098f2f4190694b8189ef5  03-research/phase-2297-modular-memory/checks/control.py
+f2b1b6f0b1c6d56126d076b51e4901530612369bb88fb21e59f2adc1e512f8c2  03-research/phase-2297-modular-memory/experiments/control.txt

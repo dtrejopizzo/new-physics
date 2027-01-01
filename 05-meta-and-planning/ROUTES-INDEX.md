@@ -74618,3 +74618,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Upper bound only.
 - **Reopens if** Improved construction or converse.
 - **Where** [Proof](../03-research/phase-2296-sea-contrast/LAW.md)
+
+### 2297-1 — Law
+- **Target** Memory law
+- **Idea** Fix the Sobolev ball. Compare occupation bounds.
+- **Outcome** PROVED. Optimal order log squared in inverse tolerance.
+- **Why it stops** One projection.
+- **Reopens if** Other channels.
+- **Where** [Proof](../03-research/phase-2297-modular-memory/LAW.md)
+
+### 2297-2 — Construction
+- **Target** Upper cost
+- **Idea** Keep positive modes. Compress negative leakage.
+- **Outcome** PROVED. Dyadic polynomial blocks attain the order.
+- **Why it stops** Large rank.
+- **Reopens if** Rank budget.
+- **Where** [Proof](../03-research/phase-2297-modular-memory/LAW.md)
+
+### 2297-3 — Sign
+- **Target** Sea sign
+- **Idea** Reflect multiplier. Specify domain.
+- **Outcome** CITED. Interval sea multiplier from Paper 02 Appendix A.
+- **Why it stops** One interval.
+- **Reopens if** Multiple intervals.
+- **Where** [Proof](../03-research/phase-2297-modular-memory/LAW.md)
+
+### 2297-4 — Frame
+- **Target** Lower cost
+- **Idea** Invert modular Gaussians. Integrate a frame.
+- **Outcome** PROVED. Log squared occupation necessary.
+- **Why it stops** Uniform amplitude error.
+- **Reopens if** Weaker target.
+- **Where** [Proof](../03-research/phase-2297-modular-memory/LAW.md)
+
+### 2297-5 — Ball
+- **Target** Physical ball
+- **Idea** Perturb baseline. Subtract errors.
+- **Outcome** PROVED. Same order at fixed energy and aperture floor.
+- **Why it stops** Normalized signals.
+- **Reopens if** Different floor.
+- **Where** [Proof](../03-research/phase-2297-modular-memory/LAW.md)
+
+### 2297-6 — Risk
+- **Target** Risk
+- **Idea** Bound entry bias. Sum dyadic blocks.
+- **Outcome** PROVED. Full sea upper power one fifth up to logs.
+- **Why it stops** No statistical converse.
+- **Reopens if** Split readouts.
+- **Where** [Proof](../03-research/phase-2297-modular-memory/LAW.md)
+
+### 2297-7 — Controls
+- **Target** Check
+- **Idea** Expand series. Verify remainders.
+- **Outcome** NUMERICAL. 945 finite equalities.
+- **Why it stops** Finite grid.
+- **Reopens if** New basis.
+- **Where** [Proof](../03-research/phase-2297-modular-memory/LAW.md)
+
+### 2297-8 — Boundary
+- **Target** Optimality
+- **Idea** Separate mode classes. Price variance.
+- **Outcome** OPEN. Logarithmic risk penalty open.
+- **Why it stops** Single projection argument.
+- **Reopens if** Alternative schedule.
+- **Where** [Proof](../03-research/phase-2297-modular-memory/LAW.md)

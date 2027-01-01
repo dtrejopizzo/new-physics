@@ -11415,3 +11415,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | SC2296F | Consistent upper bound with inverse sixth-root power and logs. | PROVED | DERIVED | [Proof](../03-research/phase-2296-sea-contrast/LAW.md) |
 | SC2296G | Shared orbital biases simple centering. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2296-sea-contrast/LAW.md) |
 | SC2296H | Rate penalty unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2296-sea-contrast/LAW.md) |
+| MM2297A | Optimal order log squared in inverse tolerance. | PROVED | DERIVED | [Proof](../03-research/phase-2297-modular-memory/LAW.md) |
+| MM2297B | Dyadic polynomial blocks attain the order. | PROVED | DERIVED | [Proof](../03-research/phase-2297-modular-memory/LAW.md) |
+| MM2297C | Interval sea multiplier from Paper 02 Appendix A. | CITED | KNOWN | [Proof](../03-research/phase-2297-modular-memory/LAW.md) |
+| MM2297D | Log squared occupation necessary. | PROVED | DERIVED | [Proof](../03-research/phase-2297-modular-memory/LAW.md) |
+| MM2297E | Same order at fixed energy and aperture floor. | PROVED | DERIVED | [Proof](../03-research/phase-2297-modular-memory/LAW.md) |
+| MM2297F | Full sea upper power one fifth up to logs. | PROVED | DERIVED | [Proof](../03-research/phase-2297-modular-memory/LAW.md) |
+| MM2297G | 945 finite equalities. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2297-modular-memory/LAW.md) |
+| MM2297H | Logarithmic risk penalty open. | OPEN | DERIVED | [Proof](../03-research/phase-2297-modular-memory/LAW.md) |
