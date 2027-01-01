@@ -11330,3 +11330,14 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | IS2287G | Unital local products alone lose the sign on this parity interface. | NO-GO | DERIVED | [Proof](../03-research/phase-2287-internal-spin-reference/LAW.md) |
 | IS2287H | Leakage and device costs open. | OPEN | DERIVED | [Proof](../03-research/phase-2287-internal-spin-reference/LAW.md) |
 | IS2287I | At 100000 pairs false acceptance below 1/250 and false rejection below 4/250 at stated margins. | PROVED | DERIVED | [Proof](../03-research/phase-2287-internal-spin-reference/GATE.md) |
+| SF2288A | Requires one electron per rail and common response. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2288-spin-field-tomography/LAW.md) |
+| SF2288B | Sixteen response-weighted moments share one record. | PROVED | DERIVED | [Proof](../03-research/phase-2288-spin-field-tomography/LAW.md) |
+| SF2288C | Full time-diagonal spin field identified on nonzero transfer. | PROVED | DERIVED | [Proof](../03-research/phase-2288-spin-field-tomography/LAW.md) |
+| SF2288D | Sharp squared power 2t/(2t+3) for fixed regularity. | PROVED | DERIVED | [Proof](../03-research/phase-2288-spin-field-tomography/LAW.md) |
+| SF2288E | Sharp squared power 2/5 for a surviving block with contrast floor. | PROVED | DERIVED | [Proof](../03-research/phase-2288-spin-field-tomography/LAW.md) |
+| SF2288F | 256 score and 32 embedded entries pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2288-spin-field-tomography/LAW.md) |
+| SF2288G | Orthogonal orbitals share spin records. | NO-GO | DERIVED | [Proof](../03-research/phase-2288-spin-field-tomography/LAW.md) |
+| SF2288H | Charge contamination open. | OPEN | DERIVED | [Proof](../03-research/phase-2288-spin-field-tomography/LAW.md) |
+| SF2288I | Exact one-per-rail Gaussian mixtures satisfy the separable witness bound. | PROVED | DERIVED | [Proof](../03-research/phase-2288-spin-field-tomography/WITNESS.md) |
+| SF2288J | At 50000 trials both tails below 1/400 at specified margin. | PROVED | DERIVED | [Proof](../03-research/phase-2288-spin-field-tomography/WITNESS.md) |
+| SF2288K | Charge projection can create the entangled alternative. | NO-GO | DERIVED | [Proof](../03-research/phase-2288-spin-field-tomography/WITNESS.md) |

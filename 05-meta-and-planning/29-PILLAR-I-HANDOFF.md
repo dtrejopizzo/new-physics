@@ -566,3 +566,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2286](../03-research/phase-2286-paired-gain-audit/LAW.md) Paired controls certify attenuated gain under a resolution condition. Arbitrary unresolved variation defeats any fixed absolutely continuous pairing on this interface. Priority open.
 
 [2287](../03-research/phase-2287-internal-spin-reference/LAW.md) One pair and a local polarized ancilla give a common reference and both quadratures, retaining sharp N^(−2/5) squared risk on a signal margin class. Priority open.
+
+[2288](../03-research/phase-2288-spin-field-tomography/LAW.md) Sixteen correlated scores identify the time-diagonal two-spin field and preserve the sharp angle power under parallel-spin leakage with surviving contrast. Priority open.

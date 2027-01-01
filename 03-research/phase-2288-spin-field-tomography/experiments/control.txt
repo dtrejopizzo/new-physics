@@ -1,0 +1,1 @@
+256 score identities, 32 embedded operator entries and both 50000-attempt tails below 1/400

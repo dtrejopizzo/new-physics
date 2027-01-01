@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2288-spin-field-tomography/checks/control.py": ("f9101d08f6d035ba887ecd0ef39dc919a5062cc895e4ae76816a605a25451f03", "03-research/phase-2288-spin-field-tomography/experiments/control.txt"),
     "03-research/phase-2287-internal-spin-reference/checks/control.py": ("86f278bc4571fc74316f28de7004d5f92fc2f7c032390a248cd50358fb968ccd", "03-research/phase-2287-internal-spin-reference/experiments/control.txt"),
     "03-research/phase-2286-paired-gain-audit/checks/control.py": ("5dd4ccd7352eafac10d980c139d248a106020b07d32edcf914f8c297e3803d67", "03-research/phase-2286-paired-gain-audit/experiments/control.txt"),
     "03-research/phase-2285-sector-certificate/checks/control.py": ("ac131cb799c932ffaa843a5af7406e7ab8604ef74a4a0e3afe8710817e09564b", "03-research/phase-2285-sector-certificate/experiments/control.txt"),

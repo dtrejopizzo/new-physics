@@ -73938,3 +73938,91 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** No angle precision claim.
 - **Reopens if** Other budget.
 - **Where** [Proof](../03-research/phase-2287-internal-spin-reference/GATE.md)
+
+### 2288-1 — Access
+- **Target** What state is accessible?
+- **Idea** Order rails. Take time diagonals.
+- **Outcome** CONDITIONAL. Requires one electron per rail and common response.
+- **Why it stops** No orbital coherence.
+- **Reopens if** Additional measurements.
+- **Where** [Proof](../03-research/phase-2288-spin-field-tomography/LAW.md)
+
+### 2288-2 — Scores
+- **Target** Can one parity record normalize itself?
+- **Idea** Damp both spins. Orthogonalize private signs.
+- **Outcome** PROVED. Sixteen response-weighted moments share one record.
+- **Why it stops** Two ancillas.
+- **Reopens if** Other instruments.
+- **Where** [Proof](../03-research/phase-2288-spin-field-tomography/LAW.md)
+
+### 2288-3 — Classes
+- **Target** Which fields agree?
+- **Idea** Invert masked cells. Divide by identity.
+- **Outcome** PROVED. Full time-diagonal spin field identified on nonzero transfer.
+- **Why it stops** Not pointwise finite precision.
+- **Reopens if** Dark sets.
+- **Where** [Proof](../03-research/phase-2288-spin-field-tomography/LAW.md)
+
+### 2288-4 — Rate
+- **Target** What is the full rate?
+- **Idea** Project Pauli estimates. Test tents.
+- **Outcome** PROVED. Sharp squared power 2t/(2t+3) for fixed regularity.
+- **Why it stops** Fixed parity interface.
+- **Reopens if** Additional readout.
+- **Where** [Proof](../03-research/phase-2288-spin-field-tomography/LAW.md)
+
+### 2288-5 — Leakage
+- **Target** Can the angle survive leakage?
+- **Idea** Embed logical generators. Invert surviving phasors.
+- **Outcome** PROVED. Sharp squared power 2/5 for a surviving block with contrast floor.
+- **Why it stops** Output block only.
+- **Reopens if** Unknown dynamics.
+- **Where** [Proof](../03-research/phase-2288-spin-field-tomography/LAW.md)
+
+### 2288-6 — Controls
+- **Target** Check constants?
+- **Idea** Compress matrices. Bound tails.
+- **Outcome** NUMERICAL. 256 score and 32 embedded entries pass.
+- **Why it stops** Finite checks.
+- **Reopens if** Changed settings.
+- **Where** [Proof](../03-research/phase-2288-spin-field-tomography/LAW.md)
+
+### 2288-7 — Orbitals
+- **Target** Is orbital phase identified?
+- **Idea** Rephase a uniform orbital. Check orthogonality.
+- **Outcome** NO-GO. Orthogonal orbitals share spin records.
+- **Why it stops** Time diagonal access.
+- **Reopens if** Temporal interference.
+- **Where** [Proof](../03-research/phase-2288-spin-field-tomography/LAW.md)
+
+### 2288-8 — Charge
+- **Target** What remains?
+- **Idea** Inspect charges. Distinguish spin leakage.
+- **Outcome** OPEN. Charge contamination open.
+- **Why it stops** Fixed support.
+- **Reopens if** Charge audit.
+- **Where** [Proof](../03-research/phase-2288-spin-field-tomography/LAW.md)
+
+### 2288-9 — Gaussian
+- **Target** Can Gaussian mixtures pass?
+- **Idea** Apply charge support componentwise. Factor Wick products.
+- **Outcome** PROVED. Exact one-per-rail Gaussian mixtures satisfy the separable witness bound.
+- **Why it stops** Trusted measurement.
+- **Reopens if** Charge fluctuations.
+- **Where** [Proof](../03-research/phase-2288-spin-field-tomography/WITNESS.md)
+
+### 2288-10 — Test
+- **Target** What is the finite test?
+- **Idea** Measure raw scores. Bound wrong-side tails.
+- **Outcome** PROVED. At 50000 trials both tails below 1/400 at specified margin.
+- **Why it stops** Not tomography precision.
+- **Reopens if** Changed contrast.
+- **Where** [Proof](../03-research/phase-2288-spin-field-tomography/WITNESS.md)
+
+### 2288-11 — Selection
+- **Target** Is postselection safe?
+- **Idea** Expand a split determinant. Retain opposite rails.
+- **Outcome** NO-GO. Charge projection can create the entangled alternative.
+- **Why it stops** Exact support needed.
+- **Reopens if** Unconditional witness.
+- **Where** [Proof](../03-research/phase-2288-spin-field-tomography/WITNESS.md)

@@ -4688,3 +4688,5 @@ ac131cb799c932ffaa843a5af7406e7ab8604ef74a4a0e3afe8710817e09564b  03-research/ph
 9efaa81bf8e09916b9068af51087b695dc3d34764699a512f347b44ad45c76a1  03-research/phase-2286-paired-gain-audit/experiments/control.txt
 86f278bc4571fc74316f28de7004d5f92fc2f7c032390a248cd50358fb968ccd  03-research/phase-2287-internal-spin-reference/checks/control.py
 7015d37c3e075ec3d0256b39a84feea384f0f9c718c3b31407f9f05c175cba5c  03-research/phase-2287-internal-spin-reference/experiments/control.txt
+f9101d08f6d035ba887ecd0ef39dc919a5062cc895e4ae76816a605a25451f03  03-research/phase-2288-spin-field-tomography/checks/control.py
+61021594e90be9a9de9436206004767945e44ab57902bda5cb63c67674b53aee  03-research/phase-2288-spin-field-tomography/experiments/control.txt
