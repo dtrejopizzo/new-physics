@@ -10719,3 +10719,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | CS2215F | A single tilted bound covers all rank choices. | PROVED | DERIVED | [Proof](../03-research/phase-2215-coherent-selection/LAW.md) |
 | CS2215G | The endpoint proof applies to independent quantum tags. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2215-coherent-selection/LAW.md) |
 | CS2215H | Power at least .992214 at epsilon .01. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2215-coherent-selection/LAW.md) |
+| MP2216A | Two-sided operator bounds define the scope. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2216-memory-pressure/LAW.md) |
+| MP2216B | Pressure has finite block brackets. | PROVED | DERIVED | [Proof](../03-research/phase-2216-memory-pressure/LAW.md) |
+| MP2216C | Interior fractions obey the exact variational exponent. | PROVED | DERIVED | [Proof](../03-research/phase-2216-memory-pressure/LAW.md) |
+| MP2216D | One-site blindness coexists with entangled conditional links. | PROVED | DERIVED | [Proof](../03-research/phase-2216-memory-pressure/LAW.md) |
+| MP2216E | The commuting law gives q to the k minus one divided by four. | PROVED | DERIVED | [Proof](../03-research/phase-2216-memory-pressure/LAW.md) |
+| MP2216F | A noncommuting deformation retains the separation. | PROVED | DERIVED | [Proof](../03-research/phase-2216-memory-pressure/LAW.md) |
+| MP2216G | Three pairs suffice to exceed size under local blindness. | NO-GO | DERIVED | [Proof](../03-research/phase-2216-memory-pressure/LAW.md) |
+| MP2216H | The trigger lower bound exceeds .05054. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2216-memory-pressure/LAW.md) |

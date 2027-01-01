@@ -69050,3 +69050,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Model inputs.
 - **Reopens if** Physical validation.
 - **Where** [Proof](../03-research/phase-2215-coherent-selection/LAW.md)
+
+### 2216-1 — Model
+- **Target** Which memory?
+- **Idea** Compare consecutive joint states. Keep labels hidden.
+- **Outcome** CONDITIONAL. Two-sided operator bounds define the scope.
+- **Why it stops** Finite local spaces.
+- **Reopens if** Continuum probes.
+- **Where** [Proof](../03-research/phase-2216-memory-pressure/LAW.md)
+
+### 2216-2 — Pressure
+- **Target** Can optional values compose?
+- **Idea** Tensor the decision dual. Charge each cut.
+- **Outcome** PROVED. Pressure has finite block brackets.
+- **Why it stops** Cut constants.
+- **Reopens if** Long memory.
+- **Where** [Proof](../03-research/phase-2216-memory-pressure/LAW.md)
+
+### 2216-3 — Exponent
+- **Target** Does compulsory selection match?
+- **Idea** Tilt optimal block actions. Truncate surplus answers.
+- **Outcome** PROVED. Interior fractions obey the exact variational exponent.
+- **Why it stops** Asymptotic result.
+- **Reopens if** Finite prefactors.
+- **Where** [Proof](../03-research/phase-2216-memory-pressure/LAW.md)
+
+### 2216-4 — Links
+- **Target** Can links hide all one-site evidence?
+- **Idea** Encode adjacent differences. Trace halves.
+- **Outcome** PROVED. One-site blindness coexists with entangled conditional links.
+- **Why it stops** Conditional preparation.
+- **Reopens if** Microscopic coupling.
+- **Where** [Proof](../03-research/phase-2216-memory-pressure/LAW.md)
+
+### 2216-5 — Rate
+- **Target** What rate is achieved?
+- **Idea** Diagonalize the links. Optimize gaps.
+- **Outcome** PROVED. The commuting law gives q to the k minus one divided by four.
+- **Why it stops** Bell diagonal.
+- **Reopens if** Noncommuting links.
+- **Where** [Proof](../03-research/phase-2216-memory-pressure/LAW.md)
+
+### 2216-6 — Deformation
+- **Target** Does noncommutation help certification?
+- **Idea** Rotate one Bell vector. Lower-bound propagation.
+- **Outcome** PROVED. A noncommuting deformation retains the separation.
+- **Why it stops** Lower bound.
+- **Reopens if** Exact value.
+- **Where** [Proof](../03-research/phase-2216-memory-pressure/LAW.md)
+
+### 2216-7 — Quota
+- **Target** Does the quota rule extend?
+- **Idea** Identify lost controls. Propagate guessed labels.
+- **Outcome** NO-GO. Three pairs suffice to exceed size under local blindness.
+- **Why it stops** Correlated tags.
+- **Reopens if** Block calibration.
+- **Where** [Proof](../03-research/phase-2216-memory-pressure/LAW.md)
+
+### 2216-8 — Replay
+- **Target** What is checked?
+- **Idea** Enumerate all small subsets. Check rational constants.
+- **Outcome** NUMERICAL. The trigger lower bound exceeds .05054.
+- **Why it stops** Model only.
+- **Reopens if** Physical coupling.
+- **Where** [Proof](../03-research/phase-2216-memory-pressure/LAW.md)

@@ -4544,3 +4544,5 @@ f8a8c04b3c70d9fc7c52eeb6c8d43f8d38f63dcc50d6325755874d50e2acbfa2  03-research/ph
 bb05ce48a75c1d42a85c76c32fa7fb34c18831fd7a10b6ed212a016ac5bbeb26  03-research/phase-2214-loss-access/experiments/control.txt
 22d37fc958b7deedfb0b79986c6e87e3c3273442a6b9002a33ed4d28406cfb4e  03-research/phase-2215-coherent-selection/checks/control.py
 424ffe5341fac64a31d61ed1bee19bc1e44860843efffce86e92295096929035  03-research/phase-2215-coherent-selection/experiments/control.txt
+e27b9063c6613a920041e83cc9ef51ce521cbc2c6c06c7459ed36723ca779b65  03-research/phase-2216-memory-pressure/checks/control.py
+44868b113fe2ca711931a9f0bec84d595978fa2ee1e536ae345c86872772eeb0  03-research/phase-2216-memory-pressure/experiments/control.txt

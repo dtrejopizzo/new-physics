@@ -416,3 +416,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2214](../03-research/phase-2214-loss-access/LAW.md) A quota test tolerates one percent rail confusion and two percent independent loss disclosure. Marginal disclosure alone fails. Priority open.
 
 [2215](../03-research/phase-2215-coherent-selection/LAW.md) Optional-answer decision duality gives the exact independent-site selection exponent and a finite collective bound for coherent loss tags. Priority open.
+
+[2216](../03-research/phase-2216-memory-pressure/LAW.md) Two-sided cut bounds give the selected-answer pressure law. Locally blind nearest-neighbor probes can break the quota size guarantee. Priority open.

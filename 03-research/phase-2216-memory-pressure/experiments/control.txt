@@ -1,0 +1,12 @@
+cut factors 1/75 99/25
+length 1 all subset maxima verified 2
+length 2 all subset maxima verified 4
+length 3 all subset maxima verified 8
+length 4 all subset maxima verified 16
+length 5 all subset maxima verified 32
+length 6 all subset maxima verified 64
+length 7 all subset maxima verified 128
+rotated worst link success 7351/7500
+one-pair trigger lower ppm 17140
+pairs crossing size 3 trigger lower ppm 50544
+independent vs linked success for 66 labels, ratio floor 708250818609298239350651163603502086799
