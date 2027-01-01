@@ -67130,3 +67130,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Independent symmetric jitter.
 - **Reopens if** Calibrated rates or correlated jitter.
 - **Where** [Proof](../03-research/phase-2185-rotation-chords/LAW.md)
+
+### 2186-1 — Budgets
+- **Target** Budgets?
+- **Idea** Separate external samples and read redundancy. Keep noise explicit.
+- **Outcome** CONDITIONAL. Two resource models.
+- **Why it stops** Stationary loading.
+- **Reopens if** Drifting rates.
+- **Where** [Proof](../03-research/phase-2186-redundant-flags/LAW.md)
+
+### 2186-2 — Inverse
+- **Target** Calibrated inverse?
+- **Idea** Estimate the vacancy weights. Cancel the occupied channel.
+- **Outcome** PROVED. Signed recovery for arbitrary independent occupied channels.
+- **Why it stops** Flag independence.
+- **Reopens if** Selection effects.
+- **Where** [Proof](../03-research/phase-2186-redundant-flags/LAW.md)
+
+### 2186-3 — Cost
+- **Target** Calibration cost?
+- **Idea** Compare coherent fitting and external labels. Match jitter alternatives.
+- **Outcome** PROVED. Sharp order 1/n plus min of b^4 and 1/(m+1).
+- **Why it stops** Independent true labels.
+- **Reopens if** Different calibration experiment.
+- **Where** [Proof](../03-research/phase-2186-redundant-flags/LAW.md)
+
+### 2186-4 — Redundancy
+- **Target** Two reads?
+- **Idea** Use coincidence ratios. Challenge common misses.
+- **Outcome** PROVED. Two independent readings restore the parametric rate.
+- **Why it stops** Conditional independence.
+- **Reopens if** Shared blindness.
+- **Where** [Proof](../03-research/phase-2186-redundant-flags/LAW.md)
+
+### 2186-5 — Audit
+- **Target** Audit?
+- **Idea** Pool four flag bits. Test complete silent pairs.
+- **Outcome** PROVED. Robust binomial comparison at 17600 pairs selected.
+- **Why it stops** No false positives.
+- **Reopens if** Dark counts.
+- **Where** [Proof](../03-research/phase-2186-redundant-flags/LAW.md)
+
+### 2186-6 — Skew
+- **Target** Skew?
+- **Idea** Use the Bell compression. Couple to ideal routing.
+- **Outcome** PROVED. Unequal jitter gives a bounded pilot shift.
+- **Why it stops** Independent symmetric noise.
+- **Reopens if** Correlated phase noise.
+- **Where** [Proof](../03-research/phase-2186-redundant-flags/LAW.md)
+
+### 2186-7 — Risk
+- **Target** Reconstruction?
+- **Idea** Fit the pilot scale. Use the amplitude envelope.
+- **Outcome** PROVED. Finite unconditional risk certificate.
+- **Why it stops** Ideal feedback.
+- **Reopens if** Switch error.
+- **Where** [Proof](../03-research/phase-2186-redundant-flags/LAW.md)
+
+### 2186-8 — Joint
+- **Target** Joint budget?
+- **Idea** Compare the adaptive floor. Price ancillary charge.
+- **Outcome** NUMERICAL. Power at least .951004 and scaled risk at most 3.130017 at 88000 pairs.
+- **Why it stops** Hardware open.
+- **Reopens if** Shared miss mechanism.
+- **Where** [Proof](../03-research/phase-2186-redundant-flags/LAW.md)

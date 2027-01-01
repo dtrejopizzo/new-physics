@@ -10479,3 +10479,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | RC2185F | Squared risk order 1/sqrt n is unavoidable in the enlarged model. | PROVED | DERIVED | [Proof](../03-research/phase-2185-rotation-chords/LAW.md) |
 | RC2185G | Any positive jitter allowance can hide marginal differences. | NO-GO | DERIVED | [Proof](../03-research/phase-2185-rotation-chords/LAW.md) |
 | RC2185H | Uniform consistency exactly for cos squared above .97. | PROVED | DERIVED | [Proof](../03-research/phase-2185-rotation-chords/LAW.md) |
+| RF2186A | Two resource models. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2186-redundant-flags/LAW.md) |
+| RF2186B | Signed recovery for arbitrary independent occupied channels. | PROVED | DERIVED | [Proof](../03-research/phase-2186-redundant-flags/LAW.md) |
+| RF2186C | Sharp order 1/n plus min of b^4 and 1/(m+1). | PROVED | DERIVED | [Proof](../03-research/phase-2186-redundant-flags/LAW.md) |
+| RF2186D | Two independent readings restore the parametric rate. | PROVED | DERIVED | [Proof](../03-research/phase-2186-redundant-flags/LAW.md) |
+| RF2186E | Robust binomial comparison at 17600 pairs selected. | PROVED | DERIVED | [Proof](../03-research/phase-2186-redundant-flags/LAW.md) |
+| RF2186F | Unequal jitter gives a bounded pilot shift. | PROVED | DERIVED | [Proof](../03-research/phase-2186-redundant-flags/LAW.md) |
+| RF2186G | Finite unconditional risk certificate. | PROVED | DERIVED | [Proof](../03-research/phase-2186-redundant-flags/LAW.md) |
+| RF2186H | Power at least .951004 and scaled risk at most 3.130017 at 88000 pairs. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2186-redundant-flags/LAW.md) |
