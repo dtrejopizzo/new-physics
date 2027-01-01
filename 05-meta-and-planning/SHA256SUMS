@@ -4506,3 +4506,5 @@ b04c1dd45973870ee22fa0d35ed40fea0d459084c9bf6a3b67a04b4bc5822c94  03-research/ph
 7092d69d3e5f2c316f1b0995fb8610423adcb70bab94c3f18fe3891feb4f890b  03-research/phase-2195-staggered-gain/experiments/control.txt
 43825143b5f0073e2b7a7e7c7d4452630416b1c2cec597765e7fd04669ceb693  03-research/phase-2196-rail-errors/checks/control.py
 f6f6e1f53543eb45ef5ec5952a3dc9f1ab8183033b5db04dba6fae4bcf9f5b2d  03-research/phase-2196-rail-errors/experiments/control.txt
+6b26028644d20e8576dc1fb904edf6c00cf7e5c3c747d28529145b84c079733f  03-research/phase-2197-storage-clock/checks/control.py
+1e999257f5fb0633ab858b13ec64d5257d472c4376bfa79d138bc560d17309c2  03-research/phase-2197-storage-clock/experiments/control.txt

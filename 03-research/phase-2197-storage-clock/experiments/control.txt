@@ -1,0 +1,9 @@
+boundary and power floor millionths 14775 964663
+retention, skip, switch, joint lower millionths 956323 999549 986919 951131
+family size and scaled risk upper millionths 49973 3323271
+pointers, rail opportunities 3000000 9000000
+keep, support leakage, limiting power millionths 0 0 156622 156623
+keep, support leakage, limiting power millionths 1/2 0 926525 926526
+keep, support leakage, limiting power millionths 1 0 993598 993599
+keep, support leakage, limiting power millionths 0 1/2 926525 926526
+keep, support leakage, limiting power millionths 0 1 993598 993599

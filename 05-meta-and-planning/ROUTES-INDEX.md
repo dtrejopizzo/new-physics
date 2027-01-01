@@ -67834,3 +67834,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Auxiliary cost.
 - **Reopens if** Storage budget.
 - **Where** [Proof](../03-research/phase-2196-rail-errors/LAW.md)
+
+### 2197-1 — Model
+- **Target** Which storage losses?
+- **Idea** Separate local decay and common erasure. Compare read schedules.
+- **Outcome** CONDITIONAL. Two pointer storage mechanisms are distinguished.
+- **Why it stops** Fresh masks.
+- **Reopens if** Persistent outage.
+- **Where** [Proof](../03-research/phase-2197-storage-clock/LAW.md)
+
+### 2197-2 — Timing
+- **Target** Must pointers wait?
+- **Idea** Pull back local effects. Retain early counts classically.
+- **Outcome** PROVED. Prompt readout removes exposure to the idle gap under no feedback.
+- **Why it stops** Independent detector.
+- **Reopens if** Back-action.
+- **Where** [Proof](../03-research/phase-2197-storage-clock/LAW.md)
+
+### 2197-3 — Finite
+- **Target** Finite test?
+- **Idea** Thin the early hits. Recompute every decision.
+- **Outcome** NUMERICAL. Joint power at least .951131 with one percent local and .0002 common early loss.
+- **Why it stops** Narrow margin.
+- **Reopens if** Other lifetimes.
+- **Where** [Proof](../03-research/phase-2197-storage-clock/LAW.md)
+
+### 2197-4 — Support
+- **Target** Optimal rare power?
+- **Idea** Approximate by commutant vectors. Rotate the purifying register.
+- **Outcome** PROVED. Support leakage gives exact limiting power at inverse-count mixture weight.
+- **Why it stops** Fixed normal states.
+- **Reopens if** Changing support.
+- **Where** [Proof](../03-research/phase-2197-storage-clock/LAW.md)
+
+### 2197-5 — Restriction
+- **Target** Loss under restriction?
+- **Idea** Compare minimal support projections. Evaluate alternative mass.
+- **Outcome** PROVED. Lost exponent equals the mass of the support difference times exposure.
+- **Why it stops** Independent copies.
+- **Reopens if** Dependent alternatives.
+- **Where** [Proof](../03-research/phase-2197-storage-clock/LAW.md)
+
+### 2197-6 — Exposure
+- **Target** What exposure survives?
+- **Idea** Flag visible jumps. Reduce hidden jumps to the support law.
+- **Outcome** PROVED. Hidden flip evidence survives according to conditional signal support.
+- **Why it stops** Known signal.
+- **Reopens if** Unknown support.
+- **Where** [Proof](../03-research/phase-2197-storage-clock/LAW.md)
+
+### 2197-7 — Attainment
+- **Target** Is it attainable?
+- **Idea** Invert rail frequencies. Measure the inferred support.
+- **Outcome** PROVED. Superlogarithmic banks attain the limiting power at positive size.
+- **Why it stops** Calibrated confusion.
+- **Reopens if** Fixed logarithmic coefficient.
+- **Where** [Proof](../03-research/phase-2197-storage-clock/LAW.md)
+
+### 2197-8 — Replay
+- **Target** Examples?
+- **Idea** Bracket exponentials. Compare erasure masks.
+- **Outcome** NUMERICAL. At exposure five with common signal support complete early loss leaves limiting power below .157.
+- **Why it stops** Asymptotic.
+- **Reopens if** Finite convergence.
+- **Where** [Proof](../03-research/phase-2197-storage-clock/LAW.md)

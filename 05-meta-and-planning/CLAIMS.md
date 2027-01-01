@@ -10567,3 +10567,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | RE2196F | The unconditional comparison survives early voting. | PROVED | DERIVED | [Proof](../03-research/phase-2196-rail-errors/LAW.md) |
 | RE2196G | Shared logical corruption reproduces genuine switching. | NO-GO | DERIVED | [Proof](../03-research/phase-2196-rail-errors/LAW.md) |
 | RE2196H | Simultaneous power at least .951189 at 100000 pairs with three million pointers. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2196-rail-errors/LAW.md) |
+| SC2197A | Two pointer storage mechanisms are distinguished. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2197-storage-clock/LAW.md) |
+| SC2197B | Prompt readout removes exposure to the idle gap under no feedback. | PROVED | DERIVED | [Proof](../03-research/phase-2197-storage-clock/LAW.md) |
+| SC2197C | Joint power at least .951131 with one percent local and .0002 common early loss. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2197-storage-clock/LAW.md) |
+| SC2197D | Support leakage gives exact limiting power at inverse-count mixture weight. | PROVED | DERIVED | [Proof](../03-research/phase-2197-storage-clock/LAW.md) |
+| SC2197E | Lost exponent equals the mass of the support difference times exposure. | PROVED | DERIVED | [Proof](../03-research/phase-2197-storage-clock/LAW.md) |
+| SC2197F | Hidden flip evidence survives according to conditional signal support. | PROVED | DERIVED | [Proof](../03-research/phase-2197-storage-clock/LAW.md) |
+| SC2197G | Superlogarithmic banks attain the limiting power at positive size. | PROVED | DERIVED | [Proof](../03-research/phase-2197-storage-clock/LAW.md) |
+| SC2197H | At exposure five with common signal support complete early loss leaves limiting power below .157. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2197-storage-clock/LAW.md) |
