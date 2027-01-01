@@ -1,0 +1,1 @@
+Read after design. GS quant-ph copy /tmp/1828-physics-audit.md screened 2027-01-01 for time binning. Adjacent lead Nirupam Basak and Goutam Paul (2026), [Nonuniform Time-bins for Making Raw QRNG Outputs Uniform](https://arxiv.org/abs/2611.08096). Index only. No full-text priority audit of scan design or interval estimation.

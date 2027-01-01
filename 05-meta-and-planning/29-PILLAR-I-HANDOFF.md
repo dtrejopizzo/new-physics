@@ -508,3 +508,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2260](../03-research/phase-2260-response-onset/LAW.md) Adaptive source calibration attains minimax phase risk of order N^(−2/(2m+3)) for finite onset order m with erased late reports. Priority open.
 
 [2261](../03-research/phase-2261-programmable-clock/LAW.md) Fixed timing grids retain a floor, while a movable split and a movable gate attain distinct sharp reconstruction powers. Priority open.
+
+[2262](../03-research/phase-2262-gate-spacing/LAW.md) Two scanned thresholds retain the narrow-gate exponent at sharp fixed travel four, given sufficient settings, precision and spacing control. Priority open.

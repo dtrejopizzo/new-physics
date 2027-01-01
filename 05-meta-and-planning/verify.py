@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2262-gate-spacing/checks/control.py": ("bb2fc61d6a5cba6277968d4791e6192c3da9a26b78e42d8a3c9378b934928cd9", "03-research/phase-2262-gate-spacing/experiments/control.txt"),
     "03-research/phase-2261-programmable-clock/checks/control.py": ("747e026d215c7fb1a5299ce289fd2e332674b0aaa638ccceb875ccac605acf1b", "03-research/phase-2261-programmable-clock/experiments/control.txt"),
     "03-research/phase-2260-response-onset/checks/control.py": ("ae8011aad1e2c212fc3d098986a50c9b5f110e0f2e731ab3307f53e0ae7b2e48", "03-research/phase-2260-response-onset/experiments/control.txt"),
     "03-research/phase-2259-blind-causal-response/checks/control.py": ("5c68060ad559d574de0d7bac4ee95b85b989ed9ab8dedf0769edda8d1b9630e5", "03-research/phase-2259-blind-causal-response/experiments/control.txt"),

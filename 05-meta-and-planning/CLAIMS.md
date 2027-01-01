@@ -11089,3 +11089,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | PC2261F | Only boundaries cutting the changed cell see the flip. | PROVED | DERIVED | [Proof](../03-research/phase-2261-programmable-clock/LAW.md) |
 | PC2261G | D is sharp even against adaptive thresholds. | PROVED | DERIVED | [Proof](../03-research/phase-2261-programmable-clock/LAW.md) |
 | PC2261H | Exact controls hold through order eight. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2261-programmable-clock/LAW.md) |
+| GS2262A | Travel includes parking. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2262-gate-spacing/LAW.md) |
+| GS2262B | B gives four matching resource terms. | PROVED | DERIVED | [Proof](../03-research/phase-2262-gate-spacing/LAW.md) |
+| GS2262C | Variance costs order (1+wJ)/N. | PROVED | DERIVED | [Proof](../03-research/phase-2262-gate-spacing/LAW.md) |
+| GS2262D | The general scan uses at most 10.5 aperture units. | PROVED | DERIVED | [Proof](../03-research/phase-2262-gate-spacing/LAW.md) |
+| GS2262E | Block and grid floors scale as inverse squares. | PROVED | DERIVED | [Proof](../03-research/phase-2262-gate-spacing/LAW.md) |
+| GS2262F | Minimum width contributes the fourth term of B. | PROVED | DERIVED | [Proof](../03-research/phase-2262-gate-spacing/LAW.md) |
+| GS2262G | Budgets strictly below four preclude the narrow power and four suffices. | PROVED | DERIVED | [Proof](../03-research/phase-2262-gate-spacing/LAW.md) |
+| GS2262H | Exact controls pass through 256 bins. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2262-gate-spacing/LAW.md) |

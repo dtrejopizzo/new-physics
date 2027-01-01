@@ -72010,3 +72010,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Algebra only.
 - **Reopens if** Implementation.
 - **Where** [Proof](../03-research/phase-2261-programmable-clock/LAW.md)
+
+### 2262-1 — Costs
+- **Target** Which costs?
+- **Idea** Bound grid and blocks. Charge total travel.
+- **Outcome** CONDITIONAL. Travel includes parking.
+- **Why it stops** Exact settings.
+- **Reopens if** Position noise.
+- **Where** [Proof](../03-research/phase-2262-gate-spacing/LAW.md)
+
+### 2262-2 — Risk
+- **Target** Which risk?
+- **Idea** Balance resolution and exposure. Compare converse terms.
+- **Outcome** PROVED. B gives four matching resource terms.
+- **Why it stops** Fixed onset classes.
+- **Reopens if** Fractional response.
+- **Where** [Proof](../03-research/phase-2262-gate-spacing/LAW.md)
+
+### 2262-3 — Anchor
+- **Target** How to isolate a bin?
+- **Idea** Share one endpoint. Difference signed masses.
+- **Outcome** PROVED. Variance costs order (1+wJ)/N.
+- **Why it stops** Stable source.
+- **Reopens if** Drift.
+- **Where** [Proof](../03-research/phase-2262-gate-spacing/LAW.md)
+
+### 2262-4 — Scan
+- **Target** How much travel?
+- **Idea** Sort scans. Charge setup.
+- **Outcome** PROVED. The general scan uses at most 10.5 aperture units.
+- **Why it stops** Serial motion.
+- **Reopens if** Acceleration constraints.
+- **Where** [Proof](../03-research/phase-2262-gate-spacing/LAW.md)
+
+### 2262-5 — Floors
+- **Target** Do finite settings suffice?
+- **Idea** Couple neighbors. Count visited cells.
+- **Outcome** PROVED. Block and grid floors scale as inverse squares.
+- **Why it stops** Fixed grid.
+- **Reopens if** Additional routing.
+- **Where** [Proof](../03-research/phase-2262-gate-spacing/LAW.md)
+
+### 2262-6 — Width
+- **Target** Can adaptation beat width?
+- **Idea** Bound changed label mass. Sum conditional divergences.
+- **Outcome** PROVED. Minimum width contributes the fourth term of B.
+- **Why it stops** Two cuts.
+- **Reopens if** More thresholds.
+- **Where** [Proof](../03-research/phase-2262-gate-spacing/LAW.md)
+
+### 2262-7 — Motion
+- **Target** Can less travel suffice?
+- **Idea** Localize near the end. Construct a monotone scan.
+- **Outcome** PROVED. Budgets strictly below four preclude the narrow power and four suffices.
+- **Why it stops** Fixed budget.
+- **Reopens if** Shrinking travel slack.
+- **Where** [Proof](../03-research/phase-2262-gate-spacing/LAW.md)
+
+### 2262-8 — Controls
+- **Target** What is checked?
+- **Idea** Replay endpoint identities. Verify scan distances.
+- **Outcome** NUMERICAL. Exact controls pass through 256 bins.
+- **Why it stops** Geometry only.
+- **Reopens if** Device timings.
+- **Where** [Proof](../03-research/phase-2262-gate-spacing/LAW.md)

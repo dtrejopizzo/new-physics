@@ -1,0 +1,8 @@
+bins 8 blocks 16 max normalized local travel 17/4
+bins 16 blocks 32 max normalized local travel 35/8
+bins 32 blocks 64 max normalized local travel 71/16
+bins 64 blocks 128 max normalized local travel 143/32
+bins 128 blocks 256 max normalized local travel 287/64
+bins 256 blocks 512 max normalized local travel 575/128
+spacing crossover verified through order eight
+monotone scan geometry verified
