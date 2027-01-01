@@ -76682,3 +76682,59 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Finite controls.
 - **Reopens if** Changed schedule.
 - **Where** [Proof](../03-research/phase-2331-noise-frontier/LAW.md)
+
+### 2332-1 — Scope
+- **Target** Scope
+- **Idea** Permit correlated masks. Swap before corruption.
+- **Outcome** CONDITIONAL. Four-slot mask with split ceilings.
+- **Why it stops** Private routing.
+- **Reopens if** Other interfaces.
+- **Where** [Proof](../03-research/phase-2332-correlated-masks/LAW.md)
+
+### 2332-2 — Offsets
+- **Target** Offsets
+- **Idea** Average the two swaps. Polarize matched blanks.
+- **Outcome** PROVED. Common paired attenuation without factorization.
+- **Why it stops** Independent coins.
+- **Reopens if** Routing leakage.
+- **Where** [Proof](../03-research/phase-2332-correlated-masks/LAW.md)
+
+### 2332-3 — Upper
+- **Target** Upper
+- **Idea** Bound product errors by splits. Apply five cutoffs.
+- **Outcome** PROVED. Risk upper at effective floor √v.
+- **Why it stops** Gain floor.
+- **Reopens if** Weaker floors.
+- **Where** [Proof](../03-research/phase-2332-correlated-masks/LAW.md)
+
+### 2332-4 — Lower
+- **Target** Lower
+- **Idea** Add uniform bursts. Bound complete cell information.
+- **Outcome** PROVED. Matching adaptive lower bound.
+- **Why it stops** Unflagged masks.
+- **Reopens if** Tagged bursts.
+- **Where** [Proof](../03-research/phase-2332-correlated-masks/LAW.md)
+
+### 2332-5 — Rates
+- **Target** Rates
+- **Idea** Equalize marginal rates. Compare three laws.
+- **Outcome** PROVED. Doubled positive decay threshold for uniform bursts.
+- **Why it stops** Specific laws.
+- **Reopens if** Other dependence.
+- **Where** [Proof](../03-research/phase-2332-correlated-masks/LAW.md)
+
+### 2332-6 — Routing
+- **Target** Routing
+- **Idea** Fix the signal slot. Force a false pair.
+- **Outcome** NO-GO. Naive product biased without symmetry.
+- **Why it stops** This score only.
+- **Reopens if** Other observables.
+- **Where** [Proof](../03-research/phase-2332-correlated-masks/LAW.md)
+
+### 2332-7 — Checks
+- **Target** Checks
+- **Idea** Enumerate masks. Check routing.
+- **Outcome** NUMERICAL. 1024 routed records.
+- **Why it stops** Exact finite checks.
+- **Reopens if** Changed interface.
+- **Where** [Proof](../03-research/phase-2332-correlated-masks/LAW.md)

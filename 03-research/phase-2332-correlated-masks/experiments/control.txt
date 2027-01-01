@@ -1,0 +1,2 @@
+mask-word pairs 256 routed records 1024
+minimum success cell factor 1/1024

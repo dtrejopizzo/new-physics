@@ -654,3 +654,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2330](../03-research/phase-2330-noisy-bin/LAW.md) Fixed false clicks and the predictable matched binary channel class have sharp late-bin power min(1/8,2α/5) up to logs. Priority open.
 
 [2331](../03-research/phase-2331-noise-frontier/LAW.md) Late-bin risk matches max(n^(−2α/5), p^(1/4)n^(−1/8)) up to logs uniformly in the independent false-click ceiling. Priority open.
+
+[2332](../03-research/phase-2332-correlated-masks/LAW.md) Private within-rail routing yields sharp bin risk max(n^(−2α/5),(v/n)^(1/8)) up to logs under split ceilings √v and v. Priority open.

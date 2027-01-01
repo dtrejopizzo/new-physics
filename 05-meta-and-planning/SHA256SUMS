@@ -4776,3 +4776,5 @@ a101383803e12e3d78a59d2b227f33e7489c6524a8103877216361ce04805174  03-research/ph
 1bff44384d88d5a77a3f663ae1994b56517822ec8d5831a0c95f82f436e5b703  03-research/phase-2330-noisy-bin/experiments/control.txt
 75214eab10195d4e6c64fa06375dc772e9cd99039059431bb373a8da04620736  03-research/phase-2331-noise-frontier/checks/control.py
 35d995d1cf2f12bf58882a0f60875ae5d9282af472669d983a934469c6d59d94  03-research/phase-2331-noise-frontier/experiments/control.txt
+dce7b063af741a7cb86d553d92ce4d59c0ec55f1446c1af0b2ac9490a2c1c694  03-research/phase-2332-correlated-masks/checks/control.py
+d8950e6194566b08b844b57f6be24062082ccbfff1fb831c4bd3dea5e812aa9f  03-research/phase-2332-correlated-masks/experiments/control.txt

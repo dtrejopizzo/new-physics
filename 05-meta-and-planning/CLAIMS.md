@@ -11673,3 +11673,10 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | NF2331E | Per rail costs r^1.5 and √p r³. | PROVED | DERIVED | [Proof](../03-research/phase-2331-noise-frontier/LAW.md) |
 | NF2331F | Matching upper order uniformly in p. | PROVED | DERIVED | [Proof](../03-research/phase-2331-noise-frontier/LAW.md) |
 | NF2331G | 105 basis, 2145 scale and 5050 exponent cases. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2331-noise-frontier/LAW.md) |
+| CM2332A | Four-slot mask with split ceilings. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2332-correlated-masks/LAW.md) |
+| CM2332B | Common paired attenuation without factorization. | PROVED | DERIVED | [Proof](../03-research/phase-2332-correlated-masks/LAW.md) |
+| CM2332C | Risk upper at effective floor √v. | PROVED | DERIVED | [Proof](../03-research/phase-2332-correlated-masks/LAW.md) |
+| CM2332D | Matching adaptive lower bound. | PROVED | DERIVED | [Proof](../03-research/phase-2332-correlated-masks/LAW.md) |
+| CM2332E | Doubled positive decay threshold for uniform bursts. | PROVED | DERIVED | [Proof](../03-research/phase-2332-correlated-masks/LAW.md) |
+| CM2332F | Naive product biased without symmetry. | NO-GO | DERIVED | [Proof](../03-research/phase-2332-correlated-masks/LAW.md) |
+| CM2332G | 1024 routed records. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2332-correlated-masks/LAW.md) |
