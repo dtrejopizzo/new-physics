@@ -75610,3 +75610,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Amplification.
 - **Reopens if** Direct calibration.
 - **Where** [Proof](../03-research/phase-2311-thermal-power/LAW.md)
+
+### 2312-1 — Contract
+- **Target** Contract
+- **Idea** Allow unknown profiles. Keep private settings.
+- **Outcome** CONDITIONAL. Two epochs under predictable drift.
+- **Why it stops** Known temperature.
+- **Reopens if** Thermal nuisance.
+- **Where** [Proof](../03-research/phase-2312-weak-calibration/LAW.md)
+
+### 2312-2 — Power
+- **Target** Power
+- **Idea** Compare calibrated lower and weak upper. Track smoothness.
+- **Outcome** PROVED. Power matches for alpha gamma at least one tenth.
+- **Why it stops** Low temperature gap.
+- **Reopens if** Sharper weak design.
+- **Where** [Proof](../03-research/phase-2312-weak-calibration/LAW.md)
+
+### 2312-3 — Attenuation
+- **Target** Attenuation
+- **Idea** Randomize Chebyshev strength. Weight outcomes.
+- **Outcome** PROVED. Polylog overhead for linearized queries.
+- **Why it stops** Analog controls.
+- **Reopens if** Quantized settings.
+- **Where** [Proof](../03-research/phase-2312-weak-calibration/LAW.md)
+
+### 2312-4 — Kernel
+- **Target** Kernel
+- **Idea** Cancel principal value. Measure rank-one product.
+- **Outcome** PROVED. Two separable terms yield profile coefficients.
+- **Why it stops** Exact Fermi law.
+- **Reopens if** Other spectra.
+- **Where** [Proof](../03-research/phase-2312-weak-calibration/LAW.md)
+
+### 2312-5 — Fit
+- **Target** Fit
+- **Idea** Bound polynomial tail. Estimate in dual norm.
+- **Outcome** PROVED. Weak rate gamma up to logs.
+- **Why it stops** Existence fit.
+- **Reopens if** Constructive solver.
+- **Where** [Proof](../03-research/phase-2312-weak-calibration/LAW.md)
+
+### 2312-6 — Bias
+- **Target** Bias
+- **Idea** Divide probes by fitted profiles. Use duality.
+- **Outcome** PROVED. Entry error linear in slope times weak error.
+- **Why it stops** Uniform tests.
+- **Reopens if** Specific directions.
+- **Where** [Proof](../03-research/phase-2312-weak-calibration/LAW.md)
+
+### 2312-7 — Allocation
+- **Target** Allocation
+- **Idea** Threshold both costs. Normalize shared scale.
+- **Outcome** PROVED. Upper exponent min of one tenth and alpha gamma.
+- **Why it stops** Matching only in part.
+- **Reopens if** New converse.
+- **Where** [Proof](../03-research/phase-2312-weak-calibration/LAW.md)
+
+### 2312-8 — Gap
+- **Target** Gap
+- **Idea** Inspect analytic probes. Compare nuisance rates.
+- **Outcome** OPEN. Low-temperature Lipschitz power open.
+- **Why it stops** Global norm.
+- **Reopens if** Directional calibration.
+- **Where** [Proof](../03-research/phase-2312-weak-calibration/LAW.md)

@@ -4736,3 +4736,5 @@ ef15b3ea849b0e84c44d5fa6d19f690d85097cdadcb242ed2ecc66d169968fff  03-research/ph
 494d0db851f39000f031afb6301b80f515fa50ce1e31ce6d8d075ceba1a56b2d  03-research/phase-2310-thermal-inverse/experiments/control.txt
 b4d03fa775d6cc0490af93598478cb87d3d970ed43718044154a70f60524c909  03-research/phase-2311-thermal-power/checks/control.py
 8c081213dc17a1f30944dccb7fb3dc7cf6690b145cda4945a52d7961594f30d6  03-research/phase-2311-thermal-power/experiments/control.txt
+3639c12809deb35c765dc31f29767bf088c225acc8914d5d9e4059c2ca73a085  03-research/phase-2312-weak-calibration/checks/control.py
+6020eb2d79cc844b9a0556a4f94d00d459a4aa442bb3d6476da1aacf77ec8414  03-research/phase-2312-weak-calibration/experiments/control.txt

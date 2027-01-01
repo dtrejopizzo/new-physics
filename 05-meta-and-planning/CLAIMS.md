@@ -11539,3 +11539,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | TP2311F | Inverse tenth-root lower power at fixed positive temperature. | PROVED | DERIVED | [Proof](../03-research/phase-2311-thermal-power/LAW.md) |
 | TP2311G | 45012 allocation checks. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2311-thermal-power/LAW.md) |
 | TP2311H | Uncalibrated power open. | OPEN | DERIVED | [Proof](../03-research/phase-2311-thermal-power/LAW.md) |
+| WC2312A | Two epochs under predictable drift. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2312-weak-calibration/LAW.md) |
+| WC2312B | Power matches for alpha gamma at least one tenth. | PROVED | DERIVED | [Proof](../03-research/phase-2312-weak-calibration/LAW.md) |
+| WC2312C | Polylog overhead for linearized queries. | PROVED | DERIVED | [Proof](../03-research/phase-2312-weak-calibration/LAW.md) |
+| WC2312D | Two separable terms yield profile coefficients. | PROVED | DERIVED | [Proof](../03-research/phase-2312-weak-calibration/LAW.md) |
+| WC2312E | Weak rate gamma up to logs. | PROVED | DERIVED | [Proof](../03-research/phase-2312-weak-calibration/LAW.md) |
+| WC2312F | Entry error linear in slope times weak error. | PROVED | DERIVED | [Proof](../03-research/phase-2312-weak-calibration/LAW.md) |
+| WC2312G | Upper exponent min of one tenth and alpha gamma. | PROVED | DERIVED | [Proof](../03-research/phase-2312-weak-calibration/LAW.md) |
+| WC2312H | Low-temperature Lipschitz power open. | OPEN | DERIVED | [Proof](../03-research/phase-2312-weak-calibration/LAW.md) |

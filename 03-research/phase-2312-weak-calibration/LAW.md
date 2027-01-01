@@ -1,0 +1,49 @@
+# Weak thermal calibration and an uncalibrated high-temperature power
+
+## Record check
+Use [055 TH2](../phase-055-thermal-chart/FINAL-MEMO.md), [2306](../phase-2306-blind-gain/LAW.md) private choices, [2309](../phase-2309-heralded-pair/LAW.md) flags and [2311](../phase-2311-thermal-power/LAW.md) increments. [Screen](bibliography/) remains preliminary. The weak norm and second allocation constraint were selected during analysis.
+
+## WC2312A · CONDITIONAL · Experiment
+Start with 2311A at known fixed positive θ, but actual drive g F(t) b(t) per rail as in 2307. Fixed unknown complex F has known positive lower modulus and uniform upper and Lipschitz bounds. For integer s≥1 optionally bound all weak derivatives through s in sup norm. Include unit profiles and nominal hardware. Use two public epochs of comparable size (calibration then signal), totaling n attempted blocks with blanks. Within each, all queries including strength and waveform are private until the predictable block gains and efficiencies are fixed. The average of λ=η₁η₂|g₁g₂|² has a known positive floor in each epoch as in 2306A. Keep Lipschitz analog commands with slack for profile bounds. No finite menu. The state and known thermal occupations are stationary.
+
+## WC2312B · PROVED · Bounds
+Let α=arctan(θ)/π, γ=(s+1)/(2s+4). Expected bare half trace risk is at most a polylogarithmic factor times
+
+    n^(−min(1/10,αγ)).
+
+For Lipschitz profiles γ=1/3. Thus for α≥3/10 this matches the calibrated power even with unknown profiles. For each finite s the same holds when αγ≥1/10. For a class with known bounds at every derivative order and containing the nominal case the limiting logarithmic exponent equals the calibrated min(1/10,α/2), by applying each fixed s and taking the supremum of exponents. That limit argument does not imply a common polylog factor at the limiting exponent. The finite-s low-temperature gap remains.
+
+## WC2312C · PROVED · A linearized query
+Consider nominal conjugate drives proportional to w/M, with sup norm of w bounded and slope O(M), M≥1. Multiply by a sufficiently small fixed constant and √x for x in (0,1). After dividing a blank bit by the nominal squared prefactor (including x/M²), its conditional mean at x=0 by extension is β⟨w,F A F* w⟩ with β=η|g|² and thermal covariance A. For the flag-weighted matched product on two rails divide by both squared prefactors and multiply by four. The extended mean is λ times the gated filtered quadratic form dressed by the two profiles. This follows from 2309B. At positive x the test vectors carry survival multipliers exp(−xH) with H bounded uniformly by the peak and gain bounds. Thus the k-th derivative of either rescaled mean is bounded by C₀ C₁^k by distributing derivatives on at most four factors.
+
+Use p=ceil(C log n) Chebyshev roots x_l=(1+cos((2l−1)π/(2p)))/2. Interpolate at zero. Each weight has absolute value sin(t_l)/(p(1+cos t_l)) with t_l=(2l−1)π/(2p), by differentiating cos(p arccos(2x−1)) at its roots. Thus the absolute sum is O(p), x_l≥c/p², and the Taylor remainder after interpolation is O((1+p)C₁^p/p!)≤n^−4 eventually. Sample l uniformly and multiply by p times its signed weight. Exclusion gives rescaled second moments at most polylog times M² for blank queries and M⁴ for paired queries: before scaling, click probability is O(x/M²) and the matched product second moment O(x²/M⁴). Fourth-root polarization uses constant overhead. The bound holds conditional on the past because the same potential scalar gains apply to every private strength. Use inverse query probabilities as in 2306D: each estimate targets its epoch-average scalar times the desired functional, even when that average depends on earlier events. All stochastic errors below are martingale bounds about these random targets.
+
+## WC2312D · PROVED · Recovering profile coefficients
+By TH2 in the present conjugate convention, A has delta part I/2 and principal value kernel −iθ/(2 sinh(πθ(t−u))). Multiplying by (2i/θ)sinh(πθ(t−u)) annihilates the delta and exactly cancels the principal value singularity. The multiplier is the difference of two separable exponentials. Consequently two polarized blank bilinear queries with input factors exp(±πθt) and exp(∓πθu) give the bilinear form of the rank-one kernel F(t) conjugate(F(u)), times the epoch mean βbar. This is an identity of weak forms: truncate symmetrically, cancel, then use dominated convergence on the remaining bounded kernel. The real exponents change constants at fixed θ.
+
+Fix a nonnegative smooth interior anchor a of integral one supported on an interval short enough that |∫a F| is uniformly bounded below by half the profile floor by Lipschitz continuity. Test against normalized real sines e_k on I and a. This yields coefficients of G=βbar F conjugate(∫a F), which differs from F by a common nonzero complex scalar with known two-sided bounds by the epoch floor. It suffices to use G directly since final normalization removes scalar factors. For k≤K use uniform query probabilities, M proportional to k, and the calibration half of n. The root expected squared error of coefficient k is at most polylog times k√(K/n) plus O(n^−4). In the norm of the first K coefficients weighted by 1/k this gives root mean square error at most polylog times K/√n.
+
+## WC2312E · PROVED · No endpoint condition on the nuisance
+Fit these coefficients in the weighted norm within n^−2 of the infimum over profiles with the known enlarged W^(s,∞) bounds and modulus floor for G. One may search a countable dense subset in uniform norm and take the first adequate fit, a statistical existence construction. Denote the difference of fitted and true G by f, and the weighted first-K discrepancy by e. The triangle inequality bounds e by twice the observation error plus n^−2.
+
+We give the needed approximation detail. On M equal cells approximate f by piecewise polynomials of degree s−1 with L² error C_s M^−s by Taylor with integral remainder. For any such polynomial list v, the squared sine tail beyond K is ≤C_s(M/K+M²/K²)||v||² when K≥M. Indeed cellwise integration by parts gives coefficients equal to a boundary jump sum and a derivative cosine coefficient, both divided by πk up to normalization. The derivative part follows by Parseval and ||v'||₂≤C_s M||v||₂ within cells. The sum of squared jumps including endpoints is ≤C_s M||v||². Both polynomial inequalities follow by norm equivalence on the fixed finite-dimensional unit cell then scaling. Over each 2M consecutive k the squared boundary sums total at most 2M times the squared jump sum by discrete Fourier orthogonality on grid points j/M (take the cosine half-sum of opposite frequencies). Summing with k^−2 over successive groups beginning at K+1 gives the bound. Choose M=floor(c_s K) with c_s small so the low sine projection is bounded below on this space. Thus
+
+    ||f||₂ ≤ C_s (K e + K^−s),
+    ||f||_{H^−1} ≤ C_s (e + K^(−s−1)),
+
+where H^−1 is the dual of H¹₀ by the sine expansion, bounding the remaining tail by ||f||₂/K. With K comparable to n^(1/(2s+4)), the latter error has root mean square at most polylog times n^−γ. Unlike a direct sine truncation this does not assume zero profile traces.
+
+## WC2312F · PROVED · Propagation into thermal queries
+Use the 2311 probes divided in the analysis-vector convention by conjugate fitted G on the corresponding rail. Their sup and slope orders are unchanged by the uniform floor and Lipschitz bound. The effective linearized probe is the desired probe times a common nonzero scalar and conjugate(G/fitted G). Its action error on any filtered H¹ amplitude is bounded by C M ||f||_{H^−1} times the H¹ norm: the tested product is zero at the endpoints, and multiplication by the probe and reciprocal fit costs O(M) in H¹. This argument holds with a spectator Hilbert space by testing against unit vectors. Telescope the four probe factors on a pure component, using bounded sup norms on the untouched legs, then average with the filtered energy bound. The resulting normalized entry bias is O(M) times the sum of the two weak errors. It is not multiplied by the number of observations.
+
+## WC2312G · PROVED · Two simultaneous cutoffs
+Use 2311E notation P=ij, b the shifted index sum, M=max(i,j) after normalizing shifted terms. During the signal epoch randomly choose the tuple and shifted summand with equal probability among retained choices, then a uniform coefficient and polarization, with the strength randomization of C. Inverse-probability weighting keeps one common λbar for the whole epoch. Up to polylogs the stochastic trace term is exp((1−α)b) P⁴ n^−1/2 as in 2311E. The additional weak calibration term after summing entries and converting rank is at most
+
+    C exp((1−α)b) P min(i,j) M n^−γ = C exp((1−α)b) P² n^−γ
+
+up to polylogs by F. No division by an unknown scalar is required because the mean assembled matrix is globally scaled by λbar and the two reciprocal anchor moduli squared, bounded above and below. Here the anchor scalars are G/F, not the profiles themselves.
+
+Keep tuples satisfying both P⁵ exp b≤√n and P³ exp b≤n^γ. Omission costs at most polylog times n^(−min(1/10,αγ)) by the 2311E tail exp(−αb)/P: the second constraint gives γ min(1/3,α) and γ≥1/3. The retained stochastic term obeys the original bound, and the retained calibration term the second bound by 2 log P+(1−α)b≤max(2/3,1−α)(3 log P+b). The n^−4 extrapolation bias is negligible since P≤n^1/10 and exp b≤√n. Positive normalization then proves B. The nominal 2311 lower bounds apply as a submodel.
+
+## WC2312H · OPEN · Boundary
+[Checks](checks/control.py) cover algebraic and allocation controls, not the statistical proof. For α<3/10 at s=1 determine whether the weak error is actually least favorable for the analytic rows. The fit above bounds all H¹₀ tests simultaneously, potentially overcharging their particular directions. No claim of a sharp low-temperature blind power.
