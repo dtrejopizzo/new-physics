@@ -1,0 +1,2 @@
+# Bibliography
+GS quant-ph 2025 title screen 2027-01-01 for memory channels, memory discrimination, quantum large deviations, spin factorization and correlated hypothesis testing. Two hits on Schrodinger bridges and spin-adapted generators, title only. See [earlier limitations](../../phase-2216-memory-pressure/bibliography/). No external theorem imported. Priority open including quantum rate distortion, phase estimation and correlated testing.

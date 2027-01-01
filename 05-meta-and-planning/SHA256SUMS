@@ -4558,3 +4558,5 @@ dbe28164dc968c44595b64c4e544c54d794f3c8e160dd80c3f30d9ce569d2787  03-research/ph
 273a66b68b147ee18ade15f04eaa5009c05c3930bc0a917fbe5ac642eff1ace5  03-research/phase-2221-nonorthogonal-anchors/experiments/control.txt
 a0e346aa4b9e603193fe1cdfcdb5c0140f6510e92084b7768a0cfaeeae679315  03-research/phase-2222-threshold-exponent/checks/control.py
 2f0787895b88e032413df18233a347d3d71ef2b633b1805a5e745df15e98d83c  03-research/phase-2222-threshold-exponent/experiments/control.txt
+d80b222e72d95ef8f5c0565a854b817b7abbae2fcbb7217e8800f1cdfc5a1e3f  03-research/phase-2223-memory-phase-stream/checks/control.py
+ebff531dd0c6d985e3c1f17458f5fba26c0e55a40b25e259eab11df1f241f916  03-research/phase-2223-memory-phase-stream/experiments/control.txt

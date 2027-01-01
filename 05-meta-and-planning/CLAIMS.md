@@ -10775,3 +10775,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | TE2222F | Four cyclic signals give a two-branch frontier. | PROVED | DERIVED | [Proof](../03-research/phase-2222-threshold-exponent/LAW.md) |
 | TE2222G | Both linear extrapolations fail. | NO-GO | DERIVED | [Proof](../03-research/phase-2222-threshold-exponent/LAW.md) |
 | TE2222H | At 844 rows the single-bank upper bound is below 4e-46. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2222-threshold-exponent/LAW.md) |
+| MS2223A | Positive cut bounds define the comparison model. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2223-memory-phase-stream/LAW.md) |
+| MS2223B | Two prices have uniform block bounds. | PROVED | DERIVED | [Proof](../03-research/phase-2223-memory-phase-stream/LAW.md) |
+| MS2223C | Rate width is log(b/a)/k. | PROVED | DERIVED | [Proof](../03-research/phase-2223-memory-phase-stream/LAW.md) |
+| MS2223D | A Markov phase stream fits the cut law. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2223-memory-phase-stream/LAW.md) |
+| MS2223E | Balanced counting saturates the two binomial caps. | PROVED | DERIVED | [Proof](../03-research/phase-2223-memory-phase-stream/LAW.md) |
+| MS2223F | Persistence separates rare-event rates. | PROVED | DERIVED | [Proof](../03-research/phase-2223-memory-phase-stream/LAW.md) |
+| MS2223G | Local substitution fails even with classical memory. | NO-GO | DERIVED | [Proof](../03-research/phase-2223-memory-phase-stream/LAW.md) |
+| MS2223H | At 1000 cells iid success is below 4.01e-20 and persistent success exceeds .03679. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2223-memory-phase-stream/LAW.md) |

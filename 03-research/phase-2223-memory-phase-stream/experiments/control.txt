@@ -1,0 +1,3 @@
+rise, W 1/9000 101/100
+iid upper floor in 1e-24 units 40076
+persistent lower floor in 1e-24 units 36795543636917525823363

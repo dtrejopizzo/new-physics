@@ -69498,3 +69498,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Illustrative parameters.
 - **Reopens if** Measured calibration.
 - **Where** [Proof](../03-research/phase-2222-threshold-exponent/LAW.md)
+
+### 2223-1 — Model
+- **Target** What memory class?
+- **Idea** Bound cut ratios. Allow continuous targets.
+- **Outcome** CONDITIONAL. Positive cut bounds define the comparison model.
+- **Why it stops** Finite probes.
+- **Reopens if** Infinite probes.
+- **Where** [Proof](../03-research/phase-2223-memory-phase-stream/LAW.md)
+
+### 2223-2 — Pressure
+- **Target** What pressure?
+- **Idea** Tensor the dual. Tile the stream.
+- **Outcome** PROVED. Two prices have uniform block bounds.
+- **Why it stops** Cut constants needed.
+- **Reopens if** Weaker mixing.
+- **Where** [Proof](../03-research/phase-2223-memory-phase-stream/LAW.md)
+
+### 2223-3 — Reserve
+- **Target** Matching exponent?
+- **Idea** Tilt repeated blocks. Reserve blind slots.
+- **Outcome** PROVED. Rate width is log(b/a)/k.
+- **Why it stops** Interior quotas.
+- **Reopens if** Zero slack.
+- **Where** [Proof](../03-research/phase-2223-memory-phase-stream/LAW.md)
+
+### 2223-4 — Orbitals
+- **Target** Which realization?
+- **Idea** Embed orbital pairs. Flag visibility.
+- **Outcome** CONDITIONAL. A Markov phase stream fits the cut law.
+- **Why it stops** Ideal time cells.
+- **Reopens if** Positive energy.
+- **Where** [Proof](../03-research/phase-2223-memory-phase-stream/LAW.md)
+
+### 2223-5 — Score
+- **Target** Optimal analyzer?
+- **Idea** Integrate phase. Dominate conditional hits.
+- **Outcome** PROVED. Balanced counting saturates the two binomial caps.
+- **Why it stops** Known flags.
+- **Reopens if** Hidden flags.
+- **Where** [Proof](../03-research/phase-2223-memory-phase-stream/LAW.md)
+
+### 2223-6 — Rates
+- **Target** Distinct rates?
+- **Idea** Fix stationary visibility. Compare persistent paths.
+- **Outcome** PROVED. Persistence separates rare-event rates.
+- **Why it stops** Illustrative transition matrix.
+- **Reopens if** Calibrated transitions.
+- **Where** [Proof](../03-research/phase-2223-memory-phase-stream/LAW.md)
+
+### 2223-7 — Calibration
+- **Target** Local calibration sufficient?
+- **Idea** Match single cells. Compare tails.
+- **Outcome** NO-GO. Local substitution fails even with classical memory.
+- **Why it stops** Classical path.
+- **Reopens if** Quantum witness.
+- **Where** [Proof](../03-research/phase-2223-memory-phase-stream/LAW.md)
+
+### 2223-8 — Replay
+- **Target** Finite separation?
+- **Idea** Price iid flags. Count bright paths.
+- **Outcome** NUMERICAL. At 1000 cells iid success is below 4.01e-20 and persistent success exceeds .03679.
+- **Why it stops** Score event only.
+- **Reopens if** Experimental data.
+- **Where** [Proof](../03-research/phase-2223-memory-phase-stream/LAW.md)
