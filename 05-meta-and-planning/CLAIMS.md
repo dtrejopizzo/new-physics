@@ -11474,3 +11474,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | AT2303F | Sharp power with constant increment alphabet. | PROVED | DERIVED | [Proof](../03-research/phase-2303-amplitude-threshold/LAW.md) |
 | AT2303G | 49 identities and reuse control. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2303-amplitude-threshold/LAW.md) |
 | AT2303H | Fixed output alphabet open. | OPEN | DERIVED | [Proof](../03-research/phase-2303-amplitude-threshold/LAW.md) |
+| SG2304A | One-level terminal model with trusted gains. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2304-shrinking-codes/LAW.md) |
+| SG2304B | One scale loses the sharp general power. | PROVED | DERIVED | [Proof](../03-research/phase-2304-shrinking-codes/LAW.md) |
+| SG2304C | Single scale upper exponent one eleventh. | PROVED | DERIVED | [Proof](../03-research/phase-2304-shrinking-codes/LAW.md) |
+| SG2304D | Finite lattice forces negative spectral fraction. | PROVED | DERIVED | [Proof](../03-research/phase-2304-shrinking-codes/LAW.md) |
+| SG2304E | Background probability dominates row norm squared. | PROVED | DERIVED | [Proof](../03-research/phase-2304-shrinking-codes/LAW.md) |
+| SG2304F | Matching adaptive lower exponent one eleventh. | PROVED | DERIVED | [Proof](../03-research/phase-2304-shrinking-codes/LAW.md) |
+| SG2304G | Doubly logarithmic menu attains general power. | PROVED | DERIVED | [Proof](../03-research/phase-2304-shrinking-codes/LAW.md) |
+| SG2304H | Minimum gain count open. | OPEN | DERIVED | [Proof](../03-research/phase-2304-shrinking-codes/LAW.md) |

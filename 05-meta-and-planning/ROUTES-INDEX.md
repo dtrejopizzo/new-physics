@@ -75090,3 +75090,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** No estimator yet.
 - **Reopens if** Variable scale model.
 - **Where** [Proof](../03-research/phase-2303-amplitude-threshold/LAW.md)
+
+### 2304-1 — Interface
+- **Target** Set resources
+- **Idea** Count signed levels. Separate gain schedules.
+- **Outcome** CONDITIONAL. One-level terminal model with trusted gains.
+- **Why it stops** Ideal switching.
+- **Reopens if** Calibration model.
+- **Where** [Proof](../03-research/phase-2304-shrinking-codes/LAW.md)
+
+### 2304-2 — Comparison
+- **Target** Compare
+- **Idea** Optimize the clock. Price occupation.
+- **Outcome** PROVED. One scale loses the sharp general power.
+- **Why it stops** Fixed code box.
+- **Reopens if** Growing alphabet.
+- **Where** [Proof](../03-research/phase-2304-shrinking-codes/LAW.md)
+
+### 2304-3 — Upper
+- **Target** Construct
+- **Idea** Use grid averages. Sum energy along products.
+- **Outcome** PROVED. Single scale upper exponent one eleventh.
+- **Why it stops** Fixed energy.
+- **Reopens if** Different regularity.
+- **Where** [Proof](../03-research/phase-2304-shrinking-codes/LAW.md)
+
+### 2304-4 — Leakage
+- **Target** Leakage
+- **Idea** Use aliases to control jumps. Interpolate conjugation.
+- **Outcome** PROVED. Finite lattice forces negative spectral fraction.
+- **Why it stops** Mesh interpolation.
+- **Reopens if** Other kernels.
+- **Where** [Proof](../03-research/phase-2304-shrinking-codes/LAW.md)
+
+### 2304-5 — Noise
+- **Target** Noise
+- **Idea** Bound survival distortion. Compress filled sea.
+- **Outcome** PROVED. Background probability dominates row norm squared.
+- **Why it stops** Filled half-line.
+- **Reopens if** Finite band.
+- **Where** [Proof](../03-research/phase-2304-shrinking-codes/LAW.md)
+
+### 2304-6 — Converse
+- **Target** Converse
+- **Idea** Mix unitary blocks. Integrate Fisher trace.
+- **Outcome** PROVED. Matching adaptive lower exponent one eleventh.
+- **Why it stops** Terminal bits.
+- **Reopens if** Through port.
+- **Where** [Proof](../03-research/phase-2304-shrinking-codes/LAW.md)
+
+### 2304-7 — Switch
+- **Target** Switch
+- **Idea** Group strip scales. Adjust mesh and gain.
+- **Outcome** PROVED. Doubly logarithmic menu attains general power.
+- **Why it stops** No necessity.
+- **Reopens if** Smaller menu.
+- **Where** [Proof](../03-research/phase-2304-shrinking-codes/LAW.md)
+
+### 2304-8 — Minimum
+- **Target** Minimum
+- **Idea** Count scales. Price switching.
+- **Outcome** OPEN. Minimum gain count open.
+- **Why it stops** Upper bound only.
+- **Reopens if** New converse.
+- **Where** [Proof](../03-research/phase-2304-shrinking-codes/LAW.md)

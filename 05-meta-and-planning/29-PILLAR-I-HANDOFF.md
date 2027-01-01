@@ -598,3 +598,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2302](../03-research/phase-2302-clock-threshold/LAW.md) The sharp terminal-bit power requires and admits order n^(1/10) uniform clock intervals. A fixed clock excludes every polynomial rate. Priority open.
 
 [2303](../03-research/phase-2303-amplitude-threshold/LAW.md) Fixed-range uniform DAC resolution needs and admits one tenth log base two n plus bounded overhead per quadrature at the sharp clock. Priority open.
+
+[2304](../03-research/phase-2304-shrinking-codes/LAW.md) A single shrinking few-level lattice has sharp inverse eleventh-root risk in the filled sea. Doubly logarithmic gain menus suffice for the inverse tenth-root power. Priority open.

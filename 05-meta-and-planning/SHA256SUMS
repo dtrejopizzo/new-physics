@@ -4720,3 +4720,5 @@ cffde1204ba9aaa71c680f72138fc1ca32bda2fa6664150e52bae820f354e2d0  03-research/ph
 8fd32499ead2341197b931201ddf302d1867b51a8bce5e3574bbc180aee0e5e4  03-research/phase-2302-clock-threshold/experiments/control.txt
 5894bdbe6cd987d52076d5bb64db603f704065d615ac9266d10087542b99d2d0  03-research/phase-2303-amplitude-threshold/checks/control.py
 30d464cd34fc02f94454c1cf7d1cc1dbe37fd96f797a0fdd0575da14ae9e062b  03-research/phase-2303-amplitude-threshold/experiments/control.txt
+21af9ab319085ae11a51ddfaf94dd91a5bf44625f62a8cda4dcf212415c9f022  03-research/phase-2304-shrinking-codes/checks/control.py
+abe72ed8cec6dbf6838d38a3edb4e4b92dc23ea6b076bfda8f9e5871a89adc1c  03-research/phase-2304-shrinking-codes/experiments/control.txt

@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2304-shrinking-codes/checks/control.py": ("21af9ab319085ae11a51ddfaf94dd91a5bf44625f62a8cda4dcf212415c9f022", "03-research/phase-2304-shrinking-codes/experiments/control.txt"),
     "03-research/phase-2303-amplitude-threshold/checks/control.py": ("5894bdbe6cd987d52076d5bb64db603f704065d615ac9266d10087542b99d2d0", "03-research/phase-2303-amplitude-threshold/experiments/control.txt"),
     "03-research/phase-2302-clock-threshold/checks/control.py": ("cffde1204ba9aaa71c680f72138fc1ca32bda2fa6664150e52bae820f354e2d0", "03-research/phase-2302-clock-threshold/experiments/control.txt"),
     "03-research/phase-2301-digital-slew/checks/control.py": ("768b678f8b8ec92efe09436aa464a38e565ea00888b703a2873e6afa0f4f2769", "03-research/phase-2301-digital-slew/experiments/control.txt"),
