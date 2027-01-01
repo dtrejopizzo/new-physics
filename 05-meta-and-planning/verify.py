@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2189-dependent-paths/checks/control.py": ("63bc1ee99b6a2c49c5a0685564a72803a53c2b895aa7c3a6eeaed1d219e76eb8", "03-research/phase-2189-dependent-paths/experiments/control.txt"),
     "03-research/phase-2188-independent-path/checks/control.py": ("87a69863de1f46f4eeb092e212857866e3d07b94ea8b5300ec15cb0a424917d9", "03-research/phase-2188-independent-path/experiments/control.txt"),
     "03-research/phase-2187-blind-gates/checks/control.py": ("4d78cd6c99c40af6051c16270ce4ed26ec08bb96828f5834083864ba61cbf444", "03-research/phase-2187-blind-gates/experiments/control.txt"),
     "03-research/phase-2186-redundant-flags/checks/control.py": ("fbfbec3055a4c579f0432b6832477439afb0ee83412b756932638b6ad4fd1aa2", "03-research/phase-2186-redundant-flags/experiments/control.txt"),

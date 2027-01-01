@@ -1,0 +1,4 @@
+boundary and power floor millionths 15544 958922
+risk and selected ceiling millionths 3259818 3294969
+critical covariance billionths 6704431 6704432
+endpoint and intermediate tables 64

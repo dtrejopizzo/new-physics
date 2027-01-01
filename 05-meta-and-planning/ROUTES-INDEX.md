@@ -67322,3 +67322,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Pair budget.
 - **Reopens if** Individual electron cap.
 - **Where** [Proof](../03-research/phase-2188-independent-path/LAW.md)
+
+### 2189-1 — Model
+- **Target** Which dependence?
+- **Idea** Pair private live variables. Keep common outages separate.
+- **Outcome** CONDITIONAL. Two private gates permit bounded signed covariance.
+- **Why it stops** Fresh pairs.
+- **Reopens if** Persistent faults.
+- **Where** [Proof](../03-research/phase-2189-dependent-paths/LAW.md)
+
+### 2189-2 — Interval
+- **Target** What is observable?
+- **Idea** Divide out read gains. Invert the conditional table.
+- **Outcome** PROVED. Flags give an exact load interval.
+- **Why it stops** Population law.
+- **Reopens if** Control standards.
+- **Where** [Proof](../03-research/phase-2189-dependent-paths/LAW.md)
+
+### 2189-3 — Extremum
+- **Target** Worst ambiguity?
+- **Idea** Optimize the union and quadratic constraints. Match all three visible cells.
+- **Outcome** PROVED. Minimum load ratio equals max of union and root at the extremal gates.
+- **Why it stops** Independent sites.
+- **Reopens if** Cross-site dependence.
+- **Where** [Proof](../03-research/phase-2189-dependent-paths/LAW.md)
+
+### 2189-4 — Risk
+- **Target** Continuous recovery?
+- **Idea** Plug in the lower endpoint. Match hidden rotations.
+- **Outcome** PROVED. Squared risk order is inverse count plus the smaller of jitter fourth power and squared load ambiguity.
+- **Why it stops** Unknown tensor.
+- **Reopens if** Known correlations.
+- **Where** [Proof](../03-research/phase-2189-dependent-paths/LAW.md)
+
+### 2189-5 — Audit
+- **Target** Source audit?
+- **Idea** Transfer the cutoff score. Match Bell input overlap.
+- **Outcome** PROVED. Positive gap is necessary and sufficient with inverse square cost.
+- **Why it stops** Fixed jitter class.
+- **Reopens if** Correlated phase.
+- **Where** [Proof](../03-research/phase-2189-dependent-paths/LAW.md)
+
+### 2189-6 — Threshold
+- **Target** One percent design?
+- **Idea** Invert both inequalities. Compare the thresholds.
+- **Outcome** PROVED. Critical covariance equals critical private loss minus .0001.
+- **Why it stops** Symmetric caps.
+- **Reopens if** Additional calibration.
+- **Where** [Proof](../03-research/phase-2189-dependent-paths/LAW.md)
+
+### 2189-7 — Tolerance
+- **Target** Finite tolerance?
+- **Idea** Bound conditional misses. Couple routing before thinning.
+- **Outcome** PROVED. Asymmetric gates preserve a finite joint guarantee.
+- **Why it stops** Trusted rotations.
+- **Reopens if** Gate drift.
+- **Where** [Proof](../03-research/phase-2189-dependent-paths/LAW.md)
+
+### 2189-8 — Finite
+- **Target** Replay?
+- **Idea** Enclose the threshold. Recompute tails and risk.
+- **Outcome** NUMERICAL. Critical covariance between .006704431 and .006704432 and separate asymmetric power at least .958922.
+- **Why it stops** Pair budget.
+- **Reopens if** Electron budget.
+- **Where** [Proof](../03-research/phase-2189-dependent-paths/LAW.md)

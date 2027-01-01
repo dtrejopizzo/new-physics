@@ -10503,3 +10503,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | IP2188F | Silent contamination below .00036. | PROVED | DERIVED | [Proof](../03-research/phase-2188-independent-path/LAW.md) |
 | IP2188G | Cube and exchange bounds tolerate common outages with upstream flags. | PROVED | DERIVED | [Proof](../03-research/phase-2188-independent-path/LAW.md) |
 | IP2188H | Power at least .961839 and scaled risk at most 3.243838 at 100000 pairs. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2188-independent-path/LAW.md) |
+| DP2189A | Two private gates permit bounded signed covariance. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2189-dependent-paths/LAW.md) |
+| DP2189B | Flags give an exact load interval. | PROVED | DERIVED | [Proof](../03-research/phase-2189-dependent-paths/LAW.md) |
+| DP2189C | Minimum load ratio equals max of union and root at the extremal gates. | PROVED | DERIVED | [Proof](../03-research/phase-2189-dependent-paths/LAW.md) |
+| DP2189D | Squared risk order is inverse count plus the smaller of jitter fourth power and squared load ambiguity. | PROVED | DERIVED | [Proof](../03-research/phase-2189-dependent-paths/LAW.md) |
+| DP2189E | Positive gap is necessary and sufficient with inverse square cost. | PROVED | DERIVED | [Proof](../03-research/phase-2189-dependent-paths/LAW.md) |
+| DP2189F | Critical covariance equals critical private loss minus .0001. | PROVED | DERIVED | [Proof](../03-research/phase-2189-dependent-paths/LAW.md) |
+| DP2189G | Asymmetric gates preserve a finite joint guarantee. | PROVED | DERIVED | [Proof](../03-research/phase-2189-dependent-paths/LAW.md) |
+| DP2189H | Critical covariance between .006704431 and .006704432 and separate asymmetric power at least .958922. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2189-dependent-paths/LAW.md) |

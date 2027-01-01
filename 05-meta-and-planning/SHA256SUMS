@@ -4490,3 +4490,5 @@ fbfbec3055a4c579f0432b6832477439afb0ee83412b756932638b6ad4fd1aa2  03-research/ph
 2d9b8111cfc2642b7528a8a378f6df7ca40acd2dbae5efa26a96e69965a12b5b  03-research/phase-2187-blind-gates/experiments/control.txt
 87a69863de1f46f4eeb092e212857866e3d07b94ea8b5300ec15cb0a424917d9  03-research/phase-2188-independent-path/checks/control.py
 7e4d27f6fdfbd1a74c307aa5016eae1a47e789b4f87ed33fdd1f00e7632b3593  03-research/phase-2188-independent-path/experiments/control.txt
+63bc1ee99b6a2c49c5a0685564a72803a53c2b895aa7c3a6eeaed1d219e76eb8  03-research/phase-2189-dependent-paths/checks/control.py
+31a2e005ed1f4abb77565cb5f7bd0519daebce4fc47be70dc0b893aa55c22463  03-research/phase-2189-dependent-paths/experiments/control.txt

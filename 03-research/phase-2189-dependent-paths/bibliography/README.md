@@ -1,0 +1,2 @@
+# Screen before analysis
+2026-12-31. After design consult the GS index arxiv-kb-tex/listados/physics/quant-ph/quant-ph-2025.md. Searched correlated readout, correlated measurement error, detector efficiency loophole and correlated detection. Lead 2503.24276, Mitigation of correlated readout errors without randomized measurements. Metadata only. No theorem imported. Capture-recapture dependence bounds, full text and independent priority remain to check.
