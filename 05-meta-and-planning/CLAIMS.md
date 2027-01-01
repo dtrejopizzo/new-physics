@@ -11587,3 +11587,9 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | DR2318C | Vanishing fraction within O(K⁴ log⁵ K). | PROVED | DERIVED | [Proof](../03-research/phase-2318-dark-reference/LAW.md) |
 | DR2318D | Half error up to o(1) for n=o(K⁴ log K). | PROVED | DERIVED | [Proof](../03-research/phase-2318-dark-reference/LAW.md) |
 | DR2318E | 49 cycles and 81 trees. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2318-dark-reference/LAW.md) |
+| CC2319A | Separate amplitude and phase classes. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2319-continuous-calibration/LAW.md) |
+| CC2319B | Root loss at least inverse fourth power up to logs. | PROVED | DERIVED | [Proof](../03-research/phase-2319-continuous-calibration/LAW.md) |
+| CC2319C | Endpoint and truncation error controlled at inverse resolution. | PROVED | DERIVED | [Proof](../03-research/phase-2319-continuous-calibration/LAW.md) |
+| CC2319D | High coefficients within inverse resolution in aggregate root norm. | PROVED | DERIVED | [Proof](../03-research/phase-2319-continuous-calibration/LAW.md) |
+| CC2319E | Matching upper power one quarter. | PROVED | DERIVED | [Proof](../03-research/phase-2319-continuous-calibration/LAW.md) |
+| CC2319F | Exact dyadic controls. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2319-continuous-calibration/LAW.md) |

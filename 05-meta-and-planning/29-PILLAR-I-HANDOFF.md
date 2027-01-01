@@ -628,3 +628,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2317](../03-research/phase-2317-dense-sweep/LAW.md) Dense mirrored support recovery under fixed thermal blank sweeps with a pilot costs K⁷ up to logarithms. Priority open.
 
 [2318](../03-research/phase-2318-dark-reference/LAW.md) General blank commands reduce the dense support power from seven to four up to logarithms. Priority open.
+
+[2319](../03-research/phase-2319-continuous-calibration/LAW.md) Continuous amplitude or phase calibration has nominal root L² power one quarter up to logarithms. Priority open.

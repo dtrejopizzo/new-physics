@@ -75994,3 +75994,51 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Finite controls.
 - **Reopens if** Changed comparison.
 - **Where** [Proof](../03-research/phase-2318-dark-reference/LAW.md)
+
+### 2319-1 — Scope
+- **Target** Scope
+- **Idea** Fix phase by anchor. Allow continuous profiles.
+- **Outcome** CONDITIONAL. Separate amplitude and phase classes.
+- **Why it stops** Nominal gains.
+- **Reopens if** Drift.
+- **Where** [Proof](../03-research/phase-2319-continuous-calibration/LAW.md)
+
+### 2319-2 — Lower
+- **Target** Lower
+- **Idea** Decode dense words. Bound quotient separation.
+- **Outcome** PROVED. Root loss at least inverse fourth power up to logs.
+- **Why it stops** Separate classes.
+- **Reopens if** Other records.
+- **Where** [Proof](../03-research/phase-2319-continuous-calibration/LAW.md)
+
+### 2319-3 — Windows
+- **Target** Windows
+- **Idea** Cover the aperture. Recover low moments.
+- **Outcome** PROVED. Endpoint and truncation error controlled at inverse resolution.
+- **Why it stops** Lipschitz.
+- **Reopens if** Other smoothness.
+- **Where** [Proof](../03-research/phase-2319-continuous-calibration/LAW.md)
+
+### 2319-4 — Reference
+- **Target** Reference
+- **Idea** Compensate survival. Cycle local references.
+- **Outcome** PROVED. High coefficients within inverse resolution in aggregate root norm.
+- **Why it stops** Nominal hardware.
+- **Reopens if** Unknown gains.
+- **Where** [Proof](../03-research/phase-2319-continuous-calibration/LAW.md)
+
+### 2319-5 — Iteration
+- **Target** Iteration
+- **Idea** Repeat refinements. Double resolution.
+- **Outcome** PROVED. Matching upper power one quarter.
+- **Why it stops** Calibration only.
+- **Reopens if** Bare pair risk.
+- **Where** [Proof](../03-research/phase-2319-continuous-calibration/LAW.md)
+
+### 2319-6 — Checks
+- **Target** Checks
+- **Idea** Check allocation. Bound majority failure.
+- **Outcome** NUMERICAL. Exact dyadic controls.
+- **Why it stops** Finite scales.
+- **Reopens if** Changed allocation.
+- **Where** [Proof](../03-research/phase-2319-continuous-calibration/LAW.md)
