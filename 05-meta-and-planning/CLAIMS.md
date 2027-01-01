@@ -10968,3 +10968,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | SB2246F | The two null bounds persist for the signed record. | PROVED | DERIVED | [Proof](../03-research/phase-2246-shared-bath-axis/LAW.md) |
 | SB2246G | Identical survival permits full or zero unassisted contrast. | NO-GO | DERIVED | [Proof](../03-research/phase-2246-shared-bath-axis/LAW.md) |
 | SB2246H | A shared tag measurement has an exact preparation-variance deficit and retains one third of local phase information in the worst orthogonal sector, with a separate lossy continuum witness. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2246-shared-bath-axis/LAW.md) |
+| PR2247A | The law assumes a local nominal profile and feedforward. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2247-polarized-record/LAW.md) |
+| PR2247B | Imbalance and Gram residual give the exact fractional Fisher deficit. | PROVED | DERIVED | [Proof](../03-research/phase-2247-polarized-record/LAW.md) |
+| PR2247C | For faithful states lossless shared access requires and suffices that the tags commute and belong to the algebra. | PROVED | DERIVED | [Proof](../03-research/phase-2247-polarized-record/LAW.md) |
+| PR2247D | Normalized-effect variance fails and nonfaithful states can hide incompatibility. | PROVED | DERIVED | [Proof](../03-research/phase-2247-polarized-record/LAW.md) |
+| PR2247E | A pole and a three-point latitude attain the crossing bound. | PROVED | DERIVED | [Proof](../03-research/phase-2247-polarized-record/LAW.md) |
+| PR2247F | General qubit POVMs strictly improve on projective mixtures at interior polarization. | PROVED | DERIVED | [Proof](../03-research/phase-2247-polarized-record/LAW.md) |
+| PR2247G | Number restriction lowers guaranteed retention in the paired example. | NO-GO | DERIVED | [Proof](../03-research/phase-2247-polarized-record/LAW.md) |
+| PR2247H | Faithful shared phase recovery is lossless exactly for accessible commuting tags. Polarization separates general POVMs from projective mixtures and paired access beats number access in a controlled example. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2247-polarized-record/LAW.md) |

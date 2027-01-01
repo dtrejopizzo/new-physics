@@ -71042,3 +71042,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Model dependent.
 - **Reopens if** Polarized bath.
 - **Where** [Proof](../03-research/phase-2246-shared-bath-axis/LAW.md)
+
+### 2247-1 — Access
+- **Target** What access is allowed?
+- **Idea** Measure the tag once. Condition the later quadrature.
+- **Outcome** CONDITIONAL. The law assumes a local nominal profile and feedforward.
+- **Why it stops** Local setting.
+- **Reopens if** Unknown calibration.
+- **Where** [Proof](../03-research/phase-2247-polarized-record/LAW.md)
+
+### 2247-2 — Loss
+- **Target** What replaces variance?
+- **Idea** Expand the two branch Gram matrix. Complete a complex square.
+- **Outcome** PROVED. Imbalance and Gram residual give the exact fractional Fisher deficit.
+- **Why it stops** Controlled tags.
+- **Reopens if** Unbalanced inputs.
+- **Where** [Proof](../03-research/phase-2247-polarized-record/LAW.md)
+
+### 2247-3 — Saturation
+- **Target** When is full retention possible?
+- **Idea** Compress phase estimates. Pass to strong limits.
+- **Outcome** PROVED. For faithful states lossless shared access requires and suffices that the tags commute and belong to the algebra.
+- **Why it stops** Finite or norm compact family.
+- **Reopens if** Noncompact uniformity.
+- **Where** [Proof](../03-research/phase-2247-polarized-record/LAW.md)
+
+### 2247-4 — Limits
+- **Target** Can hypotheses be removed?
+- **Idea** Polarize the reference. Test a pure endpoint.
+- **Outcome** PROVED. Normalized-effect variance fails and nonfaithful states can hide incompatibility.
+- **Why it stops** Specified substitutions.
+- **Reopens if** Support-sensitive criterion.
+- **Where** [Proof](../03-research/phase-2247-polarized-record/LAW.md)
+
+### 2247-5 — Optimum
+- **Target** What is the sharp polarized optimum?
+- **Idea** Tilt the latitude measure. Match its moment inequality.
+- **Outcome** PROVED. A pole and a three-point latitude attain the crossing bound.
+- **Why it stops** Three axes.
+- **Reopens if** General tags.
+- **Where** [Proof](../03-research/phase-2247-polarized-record/LAW.md)
+
+### 2247-6 — Projective
+- **Target** Do projective mixtures suffice?
+- **Idea** Average antipodes. Mix the coordinate bases.
+- **Outcome** PROVED. General qubit POVMs strictly improve on projective mixtures at interior polarization.
+- **Why it stops** No added dilation.
+- **Reopens if** Priced ancilla.
+- **Where** [Proof](../03-research/phase-2247-polarized-record/LAW.md)
+
+### 2247-7 — Pairing
+- **Target** What does pairing change?
+- **Idea** Rotate the thermal pair. Compare parity and number refinements.
+- **Outcome** NO-GO. Number restriction lowers guaranteed retention in the paired example.
+- **Why it stops** Controlled pairing.
+- **Reopens if** Physical implementation.
+- **Where** [Proof](../03-research/phase-2247-polarized-record/LAW.md)
+
+### 2247-8 — Replay
+- **Target** How large are the differences?
+- **Idea** Bisect exactly. Enclose both benchmarks.
+- **Outcome** NUMERICAL. Faithful shared phase recovery is lossless exactly for accessible commuting tags. Polarization separates general POVMs from projective mixtures and paired access beats number access in a controlled example.
+- **Why it stops** Local sensitivity.
+- **Reopens if** Global recovery.
+- **Where** [Proof](../03-research/phase-2247-polarized-record/LAW.md)

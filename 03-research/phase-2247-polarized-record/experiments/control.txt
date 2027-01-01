@@ -1,0 +1,4 @@
+all endpoints in trillionths 543480516904 543480516905
+random projective endpoints in trillionths 515151515151 515151515152
+paired parity endpoints in trillionths 746378064946 746378064947
+paired number endpoints in trillionths 644444444444 644444444445

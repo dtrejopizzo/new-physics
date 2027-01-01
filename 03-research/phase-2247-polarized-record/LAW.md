@@ -1,0 +1,47 @@
+# Phase loss as simultaneous approximation by a classical record
+## Record check
+[Design](DESIGN.md), [screen](bibliography/), [mixed tag](../phase-2246-shared-bath-axis/LAW.md) and [Paper 03](../../04-papers/03-modular-access/main.tex). Route 2246-8 reopens with a nontracial state. The example polarization and arithmetic precision are post-design choices.
+
+## PR2247A · CONDITIONAL · Access order
+Retain the continuous phase and time-diagonal parity experiment of SB2246. On the two balanced branches the tag sees identity or a known unitary U_j in a von Neumann algebra M, where j labels the arrival sector. Use a normal state with standard-form vector ξ. Choose a single POVM in a unital subalgebra N before j is known. After reading the tag and resolving j allow a conditional signal quadrature at a nominal phase, requiring storage or equivalent feedforward. The visibility v and independent survival q are given at evaluation. The comparator retaining the quantum tag can measure the spectrum of U_j in M once j is known. This is a local sensitivity problem. It does not assert simultaneous global estimation of unknown calibration or a bound against all joint quantum probes.
+
+## PR2247B · PROVED · Exact loss law
+For each effect E put a=√E ξ, b=√E U_j ξ, A=||a||², B=||b||², p=(A+B)/2 and c=〈a,b〉, linear in the second argument. The outcome mass is p, independent of phase. Conditional parity mean is v Re(exp(i(θ−α))c)/p by expanding the controlled branches. As in SB2246D the optimal quadrature is perpendicular to the complex mean at lock. Thus in units of qv² the retained information is R_j=sum |c|²/p, omitting zero masses. The continuum form integrates qv² h² R_j over the arrival coordinate for phase tangent h. Spectral measurement of U_j gives R_j=1 since b is a phase multiple of a on each spectral fibre.
+
+Two exact forms of the deficit are
+    1−R_j = sum [ (A−B)²/4 + AB−|c|² ]/p
+          = min_z (1/2) sum [ ||b−z a||² + ||a−conj(z)b||² ].
+The first follows by expanding p². The terms are path imbalance and the Gram determinant. The second is completion of the square with z=c/p per outcome, of modulus at most one. Equality R_j=1 requires and suffices that b is a unit-phase multiple of a on every nonzero outcome. For general outcome spaces take the densities of the two-by-two scalar Gram measure relative to its half trace. Positivity follows by testing a countable dense set of coefficients. The same scalar formulas apply. In the vector formula take a Naimark isometry V and multiplication by a measurable contraction Z in its outcome algebra. The objective is half the sum of ||VU_j ξ−ZVξ||² and ||Vξ−Z*VU_j ξ||². Indeed expansion integrates the same three scalar measures. For a finite family, finite coarse grainings approximate all scores by approximating the bounded functions z_j uniformly by simple functions on a common partition.
+
+## PR2247C · PROVED · Simultaneous saturation without a trace
+For a faithful normal state on M and a finite family, sup over shared records of min_j R_j equals one iff all U_j belong to N and commute pairwise. This also holds for a norm-compact family with infimum over j. It requires no trace, spectral gap or finite-dimensional tag.
+
+For necessity take records with worst deficit tending to zero, and for each one let D_j=V*Z_j V in N (the weak integral of the scalar estimator against the POVM). Then ||(U_j−D_j)ξ|| tends to zero by B. Since ξ is separating for M it is cyclic for M′. The contractions D_j converge strongly to U_j by testing on M′ξ then using uniform boundedness, so U_j belongs to N. On any fixed vector x,
+    ||Z_j Vx−V D_j x||² ≤ ||x||²−||D_j x||² → 0
+by orthogonal projection and unitarity of the limit. Consequently Z_j Vx−V U_j x tends to zero. For each pair replace V U_j U_k x successively by Z_j V U_k x and Z_j Z_k Vx with vanishing error. Reversing j and k gives the same last vector since the estimators commute. Isometry gives [U_j,U_k]=0. The dilation space may change along the sequence.
+
+Conversely take the joint spectral record of the commuting unitaries, or approximate finitely many by scalar phases on a shared finite spectral partition. For a compact family use a finite operator-norm net and the same estimates for the nearest representative. An error δ in both the net and spectral approximation gives vector errors at most 2δ in both terms by unitarity. Thus finite records suffice in the supremum. The statement is uniform over the specified family, not over arbitrary invisible zero-exposure sectors of an integrated loss.
+
+## PR2247D · NO-GO · Naive variance and nonfaithful extension
+For ρ=(I+pZ)/2, 0<p<1, U=Z and the trivial record, R=p². Normalizing the sole effect by its trace instead predicts zero retention. The state-independent normalized-effect variance identity therefore fails. At p=1 a fixed X measurement recovers all three tags X,Y,Z: on |0〉 the images are |1〉, i|1〉 and |0〉, and projection onto either X eigenline gives equal branch norms with known relative phase. The tags do not commute. This disproves necessity without faithfulness. It uses tag-dependent quadrature corrections.
+
+## PR2247E · PROVED · Sharp polarized three-sector law
+Let 0≤p<1 and the three tags be X,Y,Z on positive-measure sectors with full tag access. Write effects w(I+xX+yY+zZ) as in SB2246. Expectations below use weights w, so E z=0. Direct substitution into B gives
+    R_X=E(x²+p² y²),   R_Y=E(y²+p² x²),
+    R_Z=E[(z+p)²/(1+pz)] = 1−(1−p²) E[(1−z²)/(1+pz)].
+For example Xρ=(X−ipY)/2 and the two branch masses average to w. Refinement into rank-one effects never decreases any R by scalar Schwarz. Set A=E(1−z²) and C=(1+p²)/2. Then min(R_X,R_Y)≤CA. Put t=1−A=E z². Positivity of E[(1+z)(z−t)²] implies −E z³≤t(1−t). Thus under weights proportional to 1−z² the mean z is at most t for A>0. Convexity and monotone decrease of 1/(1+pz) give
+    R_Z ≤ 1−(1−p²) A/[1+p(1−A)] = F(A).
+At A=0 the bound holds directly.
+
+Both bounds are attained for every A by a south pole of weight t/(1+t) and a latitude z=t of total weight 1/(1+t) split equally over three azimuths spaced by 120 degrees on the unit sphere. The mean Bloch vector vanishes, transverse second moments agree, and the tilted measure sees only z=t. Thus the optimal guaranteed fraction is C A* where A* is the unique crossing CA=F(A) in [0,1] when p<1: one side increases from zero and the other decreases from one to p²<C. At p=0 this gives 1/3. At p=1 use D. The solution also covers the worst integrated tangent quotient by localizing to each sector as in SB2246E.
+
+## PR2247F · PROVED · Separation from projective mixtures
+A randomized qubit projective measurement with basis label retained has antipodally paired effects. Averaging a pair replaces the reciprocal in E by 1/(1−p²z²)≥1. Thus R_Z≤1−(1−p²)A. Equality together with transverse balance is achieved by a mixture of X,Y,Z bases with probabilities A/2,A/2,1−A. The optimum is C/(C+1−p²). For 0<p<1 it is strictly smaller than the unrestricted optimum because F lies strictly above this line at its interior crossing with CA. Forgetting the basis cannot improve the bound. A dilation with extra degrees of freedom can implement the general POVM, so the separation concerns projective mixtures on the original qubit.
+
+## PR2247G · PROVED · Paired thermal tag and access penalty
+Start with two independent fermionic modes occupied with probability 1/3 each. The even sector has weight w=5/9 and normalized diagonal weights 4/5,1/5 on vacuum and the pair. The odd sector is maximally mixed. Rotate the even basis by π/2 about its Y axis using a pairing generator, leaving the odd sector fixed. This is a quadratic Bogoliubov rotation: with |11〉=a₁†a₂†|00〉, X_pair=a₁†a₂†+a₂a₁, Y_pair=−i(a₁†a₂†−a₂a₁) up to the chosen rotation sign, and Z_pair=1−n₁−n₂ vanish on the odd sector. Choose the sign sending Z_pair to X_pair. The resulting state is faithful with anomalous magnitude |〈a₂a₁〉|=1/6. In the rotated frame the polarization is p=3/5 along logical Z, and physical number resolves logical X up to sign.
+
+Use three controlled tags exp(−iπ σ_j/2) on the even sector, identity on the odd sector, generated by the rotated pair quadratics. The common factor −i on the even sector is corrected after parity readout. These tags assume controlled pairing with a phase reference. They are not a passive number-conserving device. For parity-preserving effects refine first by parity. Odd retention is one and E gives the even optimum, so the total optimum is 1−w+w C A*. For number-preserving effects refine by number. On the even sector this is just the logical X basis with retentions (1,p²,p²), hence total worst retention 1−w+w p². Refinement is legitimate because the state and tags preserve parity and the conditional phase can be chosen after the result. This compares accessible algebras at fixed preparation and fixed controlled dynamics.
+
+## PR2247H · NUMERICAL · Decision
+[Exact bisection](checks/control.py) and [output](experiments/control.txt) give 0.543480516904 to 0.543480516905 for the polarized optimum versus 0.515151515151 to 0.515151515152 for projective mixtures. The paired example reaches 0.746378064946 to 0.746378064947 with parity access versus 0.644444444444 to 0.644444444445 with number access. Fractions are relative to the local time-informed benchmark. They are not success probabilities. The analysis assumes known tag dynamics and conditional analyzer settings. Neither global phase estimation at unknown calibration nor independent priority has been established.

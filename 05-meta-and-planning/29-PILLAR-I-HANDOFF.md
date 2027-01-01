@@ -478,3 +478,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2245](../03-research/phase-2245-loss-parity/LAW.md) A coincidence-aware raw witness rejects local strings and convex paired Gaussian states under specified assumptions, while the phase risk scales with surviving exposure. Priority open.
 
 [2246](../03-research/phase-2246-shared-bath-axis/LAW.md) A shared tag measurement has an exact preparation-variance deficit and retains one third of local phase information in the worst orthogonal sector, with a separate lossy continuum witness. Priority open.
+
+[2247](../03-research/phase-2247-polarized-record/LAW.md) Faithful shared phase recovery is lossless exactly for accessible commuting tags. Polarization separates general POVMs from projective mixtures and paired access beats number access in a controlled example. Priority open.

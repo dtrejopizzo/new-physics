@@ -4606,3 +4606,5 @@ ac7bbe00c60a7540093c258fea4dd51e7ea5b65c109f2721babe16d0e625eeed  03-research/ph
 dee310bb12d2368e8913743a3e1b1bfeb4bc903e0a420a8030df48537219920f  03-research/phase-2245-loss-parity/experiments/control.txt
 32a448423cc8d88348f51b6909748bb40e674a3a210bfcd9df84d6ba602984ca  03-research/phase-2246-shared-bath-axis/checks/control.py
 83182cbd1a58f30c4030ed2a0dc9c12527fabc13c1814b076c4dd6eafea43b17  03-research/phase-2246-shared-bath-axis/experiments/control.txt
+80ccaf0e0db874efbfe5de9bb955c15b1e43955d46a7cd89b402d0d2f3af41b5  03-research/phase-2247-polarized-record/checks/control.py
+723ffe90715d2fa2bde1d1f19f7b305bd5545314705c185d780df1c0a5095c32  03-research/phase-2247-polarized-record/experiments/control.txt
