@@ -1,0 +1,8 @@
+signal pairs 100000
+unrestricted upper ppm 936005 local lower ppm 926644
+scaled peak and slew upper 43 52000
+bank erasure upper ppb 100060
+ratio 1
+failure ppb, wrong per trillion 100060 271
+power lower and visible upper ppm 992441 991808
+physical pointers 76800000

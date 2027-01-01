@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2210-local-equalizer/checks/control.py": ("d2ec3902f33614d7fa1137d55afb272b58606942339e7834902953904559bd84", "03-research/phase-2210-local-equalizer/experiments/control.txt"),
     "03-research/phase-2209-mode-equalization/checks/control.py": ("524311606890867896793c0ec5d19077a90bdc366fd52a633d0f004d899d29d7", "03-research/phase-2209-mode-equalization/experiments/control.txt"),
     "03-research/phase-2208-role-tags/checks/control.py": ("cec0ff15f5b18c46640e76a8aeb6ca10f908b4491405f1b4740fe4cbeb347266", "03-research/phase-2208-role-tags/experiments/control.txt"),
     "03-research/phase-2207-blind-windows/checks/control.py": ("51d867033d12262fa5aec16c167d91135a6308f2415f8d1b31579e410d1e4889", "03-research/phase-2207-blind-windows/experiments/control.txt"),

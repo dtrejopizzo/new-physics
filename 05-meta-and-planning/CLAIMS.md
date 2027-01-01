@@ -10671,3 +10671,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | ME2209F | The ideal swap assumes full mode access. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2209-mode-equalization/LAW.md) |
 | ME2209G | The honest reader has a binomial erasure tail. | PROVED | DERIVED | [Proof](../03-research/phase-2209-mode-equalization/LAW.md) |
 | ME2209H | Power at least .992449 at overlap .99. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2209-mode-equalization/LAW.md) |
+| LE2210A | The model assumes a full-line vacuum bath. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2210-local-equalizer/LAW.md) |
+| LE2210B | Reachable rows form a weakly compact convex set. | PROVED | DERIVED | [Proof](../03-research/phase-2210-local-equalizer/LAW.md) |
+| LE2210C | One scalar initial value problem computes support. | PROVED | DERIVED | [Proof](../03-research/phase-2210-local-equalizer/LAW.md) |
+| LE2210D | One phase and a complex multiplier suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2210-local-equalizer/LAW.md) |
+| LE2210E | The corrected row balances both roles exactly. | PROVED | DERIVED | [Proof](../03-research/phase-2210-local-equalizer/LAW.md) |
+| LE2210F | Scaled peak 43 and slew 52000 suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2210-local-equalizer/LAW.md) |
+| LE2210G | Finite peak action forbids a positive full passive optimum. | PROVED | DERIVED | [Proof](../03-research/phase-2210-local-equalizer/LAW.md) |
+| LE2210H | Power at least .992441 under exact controls. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2210-local-equalizer/LAW.md) |

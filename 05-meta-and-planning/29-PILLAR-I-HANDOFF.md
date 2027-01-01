@@ -404,3 +404,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2208](../03-research/phase-2208-role-tags/LAW.md) Fixed-charge randomized rails induce an input-independent response table. Ordered quantum routing tags preserve the separation through ratio eight. Priority open.
 
 [2209](../03-research/phase-2209-mode-equalization/LAW.md) Exact common-filter throughput has a singular equal-shape limit for unequal losses. Randomized mode mixing can outperform fixed scattering. Priority open.
+
+[2210](../03-research/phase-2210-local-equalizer/LAW.md) A scalar support equation and phase dual give the peak-limited common transmission frontier. A bounded-slew local design transmits at least .926644. Priority open.

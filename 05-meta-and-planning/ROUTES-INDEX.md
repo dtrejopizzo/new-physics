@@ -68666,3 +68666,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Ideal reader.
 - **Reopens if** Finite aperture.
 - **Where** [Proof](../03-research/phase-2209-mode-equalization/LAW.md)
+
+### 2210-1 — Model
+- **Target** Which memory?
+- **Idea** Integrate the amplitude. Track energy balance.
+- **Outcome** CONDITIONAL. The model assumes a full-line vacuum bath.
+- **Why it stops** Ideal Markov dynamics.
+- **Reopens if** Filled lead.
+- **Where** [Proof](../03-research/phase-2210-local-equalizer/LAW.md)
+
+### 2210-2 — Rows
+- **Target** Which rows?
+- **Idea** Invert the survival factor. Bound the kernel.
+- **Outcome** PROVED. Reachable rows form a weakly compact convex set.
+- **Why it stops** Peak only.
+- **Reopens if** Hard slew.
+- **Where** [Proof](../03-research/phase-2210-local-equalizer/LAW.md)
+
+### 2210-3 — Support
+- **Target** Which support?
+- **Idea** Compare real amplitudes. Align the drive.
+- **Outcome** PROVED. One scalar initial value problem computes support.
+- **Why it stops** Phase control.
+- **Reopens if** Limited phase speed.
+- **Where** [Proof](../03-research/phase-2210-local-equalizer/LAW.md)
+
+### 2210-4 — Frontier
+- **Target** Which frontier?
+- **Idea** Fix relative phase. Separate the moment image.
+- **Outcome** PROVED. One phase and a complex multiplier suffice.
+- **Why it stops** One row.
+- **Reopens if** More memories.
+- **Where** [Proof](../03-research/phase-2210-local-equalizer/LAW.md)
+
+### 2210-5 — Design
+- **Target** Can a local row balance?
+- **Idea** Project into disjoint bands. Invert two moments.
+- **Outcome** PROVED. The corrected row balances both roles exactly.
+- **Why it stops** Calibrated moments.
+- **Reopens if** Parameter errors.
+- **Where** [Proof](../03-research/phase-2210-local-equalizer/LAW.md)
+
+### 2210-6 — Clock
+- **Target** What duration?
+- **Idea** Differentiate the inverse. Bound rotating envelopes.
+- **Outcome** PROVED. Scaled peak 43 and slew 52000 suffice.
+- **Why it stops** Loose constants.
+- **Reopens if** Tighter hardware.
+- **Where** [Proof](../03-research/phase-2210-local-equalizer/LAW.md)
+
+### 2210-7 — Limit
+- **Target** Can full transmission return?
+- **Idea** Bound row norms. Approximate in the constraint plane.
+- **Outcome** PROVED. Finite peak action forbids a positive full passive optimum.
+- **Why it stops** Passive row.
+- **Reopens if** Active inputs.
+- **Where** [Proof](../03-research/phase-2210-local-equalizer/LAW.md)
+
+### 2210-8 — Replay
+- **Target** What power?
+- **Idea** Check smooth bounds. Replay detection risk.
+- **Outcome** NUMERICAL. Power at least .992441 under exact controls.
+- **Why it stops** Ideal reader.
+- **Reopens if** Calibration error.
+- **Where** [Proof](../03-research/phase-2210-local-equalizer/LAW.md)
