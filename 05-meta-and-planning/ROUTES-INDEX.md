@@ -67514,3 +67514,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** No device timing.
 - **Reopens if** Physical interaction model.
 - **Where** [Proof](../03-research/phase-2191-heralded-write/LAW.md)
+
+### 2192-1 — Model
+- **Target** Which observable?
+- **Idea** Restrict to the time algebra. Separate number-diagonal inputs.
+- **Outcome** CONDITIONAL. Local binary access excludes tail side information.
+- **Why it stops** No prior record.
+- **Reopens if** Correlated apparatus.
+- **Where** [Proof](../03-research/phase-2192-local-number/LAW.md)
+
+### 2192-2 — Distance
+- **Target** Optimal error?
+- **Idea** Compress to two modes. Symmetrize the effects.
+- **Outcome** PROVED. For tail d below half the errors are sqrt(d(1-d)) and d.
+- **Why it stops** Binary probability.
+- **Reopens if** Instrument norm.
+- **Where** [Proof](../03-research/phase-2192-local-number/LAW.md)
+
+### 2192-3 — Exactness
+- **Target** Exact writing?
+- **Idea** Extend the inverse transform. Apply the sharp lower bound.
+- **Outcome** NO-GO. Compact bands exclude exact deterministic occupation access on the full class.
+- **Why it stops** Uniform states.
+- **Reopens if** Restricted family.
+- **Where** [Proof](../03-research/phase-2192-local-number/LAW.md)
+
+### 2192-4 — Capture
+- **Target** Causal capture?
+- **Idea** Integrate the dot equation. Invert the capture kernel.
+- **Outcome** PROVED. A matched real loader requires integrated coupling minus log residual.
+- **Why it stops** Flat contact.
+- **Reopens if** Dispersion.
+- **Where** [Proof](../03-research/phase-2192-local-number/LAW.md)
+
+### 2192-5 — Envelope
+- **Target** Finite controls?
+- **Idea** Project the sine power. Bound the logarithmic derivative.
+- **Outcome** PROVED. BD at least 160 and explicit peak and slew budgets suffice.
+- **Why it stops** Designed spectator.
+- **Reopens if** Fixed input.
+- **Where** [Proof](../03-research/phase-2192-local-number/LAW.md)
+
+### 2192-6 — Synthesis
+- **Target** Direct interaction?
+- **Idea** Diagonalize the conditional difference. Shift the density couplings.
+- **Outcome** CONDITIONAL. Positive density couplings suffice with simultaneous one-body drive.
+- **Why it stops** Assumed controls.
+- **Reopens if** Restricted geometry.
+- **Where** [Proof](../03-research/phase-2192-local-number/LAW.md)
+
+### 2192-7 — Transfer
+- **Target** Error transport?
+- **Idea** Resolve true number sectors. Relabel the output blocks.
+- **Outcome** PROVED. Variation at most twice the pair count times mode infidelity.
+- **Why it stops** Diagonal input.
+- **Reopens if** Coherence.
+- **Where** [Proof](../03-research/phase-2192-local-number/LAW.md)
+
+### 2192-8 — Finite
+- **Target** Finite guarantee?
+- **Idea** Price variation in risk. Check the frequency tail.
+- **Outcome** NUMERICAL. Scaled risk at most 3.300031 with lossless capture apparatus and imperfect transfer.
+- **Why it stops** Lossless storage.
+- **Reopens if** Dot decay.
+- **Where** [Proof](../03-research/phase-2192-local-number/LAW.md)

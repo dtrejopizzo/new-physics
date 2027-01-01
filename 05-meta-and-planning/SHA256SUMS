@@ -4496,3 +4496,5 @@ fbfbec3055a4c579f0432b6832477439afb0ee83412b756932638b6ad4fd1aa2  03-research/ph
 dd69939c45144a7f07bf2d39803607771b2dae999fa120581e9e3e8cda15f26c  03-research/phase-2190-complementary-rails/experiments/control.txt
 6227177e4b28d8921f4cdc6b2efbf1060f9ab119f96d30798abe6108bf556cae  03-research/phase-2191-heralded-write/checks/control.py
 cc760135ebb9e634729f36b440ee52f87d2b856383d875f94261675d60a624d9  03-research/phase-2191-heralded-write/experiments/control.txt
+2d42222b1f194547a740ae98d696e97a615cc104f48c76835a22768b3c21052e  03-research/phase-2192-local-number/checks/control.py
+214fecb3a18e5777582df2ef8d7ef2d7834580756c854ecb571857720ead7ea5  03-research/phase-2192-local-number/experiments/control.txt

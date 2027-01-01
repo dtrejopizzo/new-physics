@@ -10527,3 +10527,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | HW2191F | Vacancy audit and reconstruction share all pairs. | PROVED | DERIVED | [Proof](../03-research/phase-2191-heralded-write/LAW.md) |
 | HW2191G | Upstream label corruption defeats ideal pointers. | NO-GO | DERIVED | [Proof](../03-research/phase-2191-heralded-write/LAW.md) |
 | HW2191H | Joint power at least .961118 and scaled unconditional risk at most 3.299991. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2191-heralded-write/LAW.md) |
+| LN2192A | Local binary access excludes tail side information. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2192-local-number/LAW.md) |
+| LN2192B | For tail d below half the errors are sqrt(d(1-d)) and d. | PROVED | DERIVED | [Proof](../03-research/phase-2192-local-number/LAW.md) |
+| LN2192C | Compact bands exclude exact deterministic occupation access on the full class. | NO-GO | DERIVED | [Proof](../03-research/phase-2192-local-number/LAW.md) |
+| LN2192D | A matched real loader requires integrated coupling minus log residual. | PROVED | DERIVED | [Proof](../03-research/phase-2192-local-number/LAW.md) |
+| LN2192E | BD at least 160 and explicit peak and slew budgets suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2192-local-number/LAW.md) |
+| LN2192F | Positive density couplings suffice with simultaneous one-body drive. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2192-local-number/LAW.md) |
+| LN2192G | Variation at most twice the pair count times mode infidelity. | PROVED | DERIVED | [Proof](../03-research/phase-2192-local-number/LAW.md) |
+| LN2192H | Scaled risk at most 3.300031 with lossless capture apparatus and imperfect transfer. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2192-local-number/LAW.md) |
