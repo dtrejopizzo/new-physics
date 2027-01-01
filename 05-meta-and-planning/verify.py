@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2302-clock-threshold/checks/control.py": ("cffde1204ba9aaa71c680f72138fc1ca32bda2fa6664150e52bae820f354e2d0", "03-research/phase-2302-clock-threshold/experiments/control.txt"),
     "03-research/phase-2301-digital-slew/checks/control.py": ("768b678f8b8ec92efe09436aa464a38e565ea00888b703a2873e6afa0f4f2769", "03-research/phase-2301-digital-slew/experiments/control.txt"),
     "03-research/phase-2300-fixed-tone-memory/checks/control.py": ("fc3d5ad868ec63790f970912d4169784baae645dd23b4999766a19da1438ca1c", "03-research/phase-2300-fixed-tone-memory/experiments/control.txt"),
     "03-research/phase-2299-causal-split-loader/checks/control.py": ("73e35006ff95cd810896504ba780b4a05855b15dadc94d544f3f881998cd2d75", "03-research/phase-2299-causal-split-loader/experiments/control.txt"),

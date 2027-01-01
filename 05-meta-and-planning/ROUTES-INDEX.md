@@ -74954,3 +74954,75 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Sufficient design.
 - **Reopens if** Fixed update model.
 - **Where** [Proof](../03-research/phase-2301-digital-slew/LAW.md)
+
+### 2302-1 — Interface
+- **Target** Fix grid
+- **Idea** Interpolate nodes. Adapt only values.
+- **Outcome** CONDITIONAL. Uniform grid and trusted terminal model.
+- **Why it stops** No grid shifts.
+- **Reopens if** Variable timing.
+- **Where** [Proof](../03-research/phase-2302-clock-threshold/LAW.md)
+
+### 2302-2 — Threshold
+- **Target** Threshold
+- **Idea** Match constructions. Compare powers.
+- **Outcome** PROVED. Order n^(1/10) intervals necessary and sufficient.
+- **Why it stops** Fixed energy.
+- **Reopens if** Varying budgets.
+- **Where** [Proof](../03-research/phase-2302-clock-threshold/LAW.md)
+
+### 2302-3 — Grid
+- **Target** Boundary
+- **Idea** Average against hats. Copy end values.
+- **Outcome** PROVED. Grid preserves strip accuracy.
+- **Why it stops** Uniform grid.
+- **Reopens if** Other basis.
+- **Where** [Proof](../03-research/phase-2302-clock-threshold/LAW.md)
+
+### 2302-4 — Capture
+- **Target** Capture
+- **Idea** Vary strength. Cancel two Taylor terms.
+- **Outcome** PROVED. Residual order inverse sixth power of resolution.
+- **Why it stops** Trusted nodes.
+- **Reopens if** Coarse quantization.
+- **Where** [Proof](../03-research/phase-2302-clock-threshold/LAW.md)
+
+### 2302-5 — Cost
+- **Target** Cost
+- **Idea** Charge three settings. Sum bias.
+- **Outcome** PROVED. Upper power at threshold clock.
+- **Why it stops** Bit upper only.
+- **Reopens if** Precision converse.
+- **Where** [Proof](../03-research/phase-2302-clock-threshold/LAW.md)
+
+### 2302-6 — Space
+- **Target** Common space
+- **Idea** Approximate within cells. Annihilate pieces.
+- **Outcome** PROVED. Uniform overlap inverse square.
+- **Why it stops** Common grid.
+- **Reopens if** Moving knots.
+- **Where** [Proof](../03-research/phase-2302-clock-threshold/LAW.md)
+
+### 2302-7 — Necessity
+- **Target** Necessity
+- **Idea** Bound tangent sum. Integrate Haar.
+- **Outcome** PROVED. Adaptive clock lower matches.
+- **Why it stops** Threshold only.
+- **Reopens if** Subthreshold target.
+- **Where** [Proof](../03-research/phase-2302-clock-threshold/LAW.md)
+
+### 2302-8 — Fixed
+- **Target** Fixed clock
+- **Idea** Raise degree. Adjust energy.
+- **Outcome** PROVED. No positive polynomial decay.
+- **Why it stops** Constants depend on degree.
+- **Reopens if** Sharp slow rate.
+- **Where** [Proof](../03-research/phase-2302-clock-threshold/LAW.md)
+
+### 2302-9 — Precision
+- **Target** Precision
+- **Idea** Vary bit depth. Compare alphabets.
+- **Outcome** OPEN. Necessary bit depth open.
+- **Why it stops** Sufficient design.
+- **Reopens if** Quantized controller.
+- **Where** [Proof](../03-research/phase-2302-clock-threshold/LAW.md)

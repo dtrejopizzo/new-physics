@@ -11457,3 +11457,12 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | DS2301G | Per block Fisher trace at most order m to minus seven. | PROVED | DERIVED | [Proof](../03-research/phase-2301-digital-slew/LAW.md) |
 | DS2301H | Adaptive lower bound matches. | PROVED | DERIVED | [Proof](../03-research/phase-2301-digital-slew/LAW.md) |
 | DS2301I | Minimum clock growth pending. | OPEN | DERIVED | [Proof](../03-research/phase-2301-digital-slew/LAW.md) |
+| CT2302A | Uniform grid and trusted terminal model. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2302-clock-threshold/LAW.md) |
+| CT2302B | Order n^(1/10) intervals necessary and sufficient. | PROVED | DERIVED | [Proof](../03-research/phase-2302-clock-threshold/LAW.md) |
+| CT2302C | Grid preserves strip accuracy. | PROVED | DERIVED | [Proof](../03-research/phase-2302-clock-threshold/LAW.md) |
+| CT2302D | Residual order inverse sixth power of resolution. | PROVED | DERIVED | [Proof](../03-research/phase-2302-clock-threshold/LAW.md) |
+| CT2302E | Upper power at threshold clock. | PROVED | DERIVED | [Proof](../03-research/phase-2302-clock-threshold/LAW.md) |
+| CT2302F | Uniform overlap inverse square. | PROVED | DERIVED | [Proof](../03-research/phase-2302-clock-threshold/LAW.md) |
+| CT2302G | Adaptive clock lower matches. | PROVED | DERIVED | [Proof](../03-research/phase-2302-clock-threshold/LAW.md) |
+| CT2302H | No positive polynomial decay. | PROVED | DERIVED | [Proof](../03-research/phase-2302-clock-threshold/LAW.md) |
+| CT2302I | Necessary bit depth open. | OPEN | DERIVED | [Proof](../03-research/phase-2302-clock-threshold/LAW.md) |

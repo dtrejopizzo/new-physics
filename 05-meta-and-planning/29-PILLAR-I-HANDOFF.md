@@ -594,3 +594,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2300](../03-research/phase-2300-fixed-tone-memory/LAW.md) One level per rail and bounded adjustable tones give sharp log log n over log n risk. A permanently finite menu fails. Priority open.
 
 [2301](../03-research/phase-2301-digital-slew/LAW.md) Programmable bounded-slew terminal capture has sharp inverse tenth-root trace risk at fixed energy, with growing digital resolution. Priority open.
+
+[2302](../03-research/phase-2302-clock-threshold/LAW.md) The sharp terminal-bit power requires and admits order n^(1/10) uniform clock intervals. A fixed clock excludes every polynomial rate. Priority open.

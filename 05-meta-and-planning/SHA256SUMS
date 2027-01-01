@@ -4716,3 +4716,5 @@ fc3d5ad868ec63790f970912d4169784baae645dd23b4999766a19da1438ca1c  03-research/ph
 1062cab886457ceb87d44dbdf92702e29adb3d03f376a4e749bac6393ca5944d  03-research/phase-2300-fixed-tone-memory/experiments/control.txt
 768b678f8b8ec92efe09436aa464a38e565ea00888b703a2873e6afa0f4f2769  03-research/phase-2301-digital-slew/checks/control.py
 ce9bbef2002c62f2aa8253f8770689130e6e4cff942c174351c7d039bc33b119  03-research/phase-2301-digital-slew/experiments/control.txt
+cffde1204ba9aaa71c680f72138fc1ca32bda2fa6664150e52bae820f354e2d0  03-research/phase-2302-clock-threshold/checks/control.py
+8fd32499ead2341197b931201ddf302d1867b51a8bce5e3574bbc180aee0e5e4  03-research/phase-2302-clock-threshold/experiments/control.txt
