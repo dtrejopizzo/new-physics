@@ -4512,3 +4512,5 @@ f6f6e1f53543eb45ef5ec5952a3dc9f1ab8183033b5db04dba6fae4bcf9f5b2d  03-research/ph
 9b0d41d2e8ef8df4db5b112b079cb9957f855f3d65f8e12713ce23be24235967  03-research/phase-2198-unknown-support/experiments/control.txt
 7bb4d0c251a9cbf343fd265b95c031c6526071a69e7ab9e7579efa8a28a1636e  03-research/phase-2199-internal-standards/checks/control.py
 f016c51ccca87352e40bf95baebfe7507c4efafde12443809449bbceade9a031  03-research/phase-2199-internal-standards/experiments/control.txt
+73e095670c64a4e7abadfd873544fd5ae06d3d212a28e746d8f9e4c88552e17c  03-research/phase-2200-noisy-parity/checks/control.py
+2f3dd03d0d0360ea93e5929c859f5ab03c964b584a2bf029fb19245c3eda5c13  03-research/phase-2200-noisy-parity/experiments/control.txt

@@ -384,3 +384,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2198](../03-research/phase-2198-unknown-support/LAW.md) Unknown eigenvectors cost no references at known rank. Uniform size over unknown ranks has sharp asymptotic reference ratio (1-a)/a for oracle power. Priority open.
 
 [2199](../03-research/phase-2199-internal-standards/LAW.md) Sharp external ratio max(0,f/a−1) depends on pair eligibility. Paired retention can remove external training at unchanged mean access. Priority open.
+
+[2200](../03-research/phase-2200-noisy-parity/LAW.md) Honest pure-endpoint oracle detection requires vanishing total decoded sign error. Finite noisy parity beats the visible-only ceiling under explicit hardware assumptions. Priority open.

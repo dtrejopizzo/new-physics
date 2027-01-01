@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2200-noisy-parity/checks/control.py": ("73e095670c64a4e7abadfd873544fd5ae06d3d212a28e746d8f9e4c88552e17c", "03-research/phase-2200-noisy-parity/experiments/control.txt"),
     "03-research/phase-2199-internal-standards/checks/control.py": ("7bb4d0c251a9cbf343fd265b95c031c6526071a69e7ab9e7579efa8a28a1636e", "03-research/phase-2199-internal-standards/experiments/control.txt"),
     "03-research/phase-2198-unknown-support/checks/control.py": ("70ff5507c72020399ad490ec25f70165b6dad356f8eb167ee2fb1af45571c754", "03-research/phase-2198-unknown-support/experiments/control.txt"),
     "03-research/phase-2197-storage-clock/checks/control.py": ("6b26028644d20e8576dc1fb904edf6c00cf7e5c3c747d28529145b84c079733f", "03-research/phase-2197-storage-clock/experiments/control.txt"),

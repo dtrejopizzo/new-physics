@@ -68026,3 +68026,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Separate ideal experiment.
 - **Reopens if** Finite noisy counts.
 - **Where** [Proof](../03-research/phase-2199-internal-standards/LAW.md)
+
+### 2200-1 — Model
+- **Target** Which noise?
+- **Idea** Fix a binary sign channel. Contrast a repeated reader.
+- **Outcome** CONDITIONAL. Decoded symmetric errors and raw pointer faults have different scopes.
+- **Why it stops** Fixed record.
+- **Reopens if** Confidence access.
+- **Where** [Proof](../03-research/phase-2200-noisy-parity/LAW.md)
+
+### 2200-2 — Threshold
+- **Target** Is vanishing total error enough?
+- **Idea** Couple the signs. Reuse conditional randomization.
+- **Outcome** PROVED. Vanishing total sign error attains the pure oracle.
+- **Why it stops** Paired retention.
+- **Reopens if** Correlated masks.
+- **Where** [Proof](../03-research/phase-2200-noisy-parity/LAW.md)
+
+### 2200-3 — Critical
+- **Target** Critical errors?
+- **Idea** Condition on one hidden reversal. Drift the null signs.
+- **Outcome** NO-GO. Positive finite limiting error count prevents honest pure oracle attainment.
+- **Why it stops** Unknown mixture.
+- **Reopens if** Trusted null.
+- **Where** [Proof](../03-research/phase-2200-noisy-parity/LAW.md)
+
+### 2200-4 — Divergent
+- **Target** Growing error count?
+- **Idea** Condition on missing flags. Tensor Bernoulli discrepancies.
+- **Outcome** PROVED. Only visible exposure survives divergent total decoded error.
+- **Why it stops** Binary channel.
+- **Reopens if** Raw outcomes.
+- **Where** [Proof](../03-research/phase-2200-noisy-parity/LAW.md)
+
+### 2200-5 — Detector
+- **Target** How to measure?
+- **Idea** Write two X signs and the spectator bits. Vote independently.
+- **Outcome** CONDITIONAL. A six-bank schedule pays for noisy labels.
+- **Why it stops** Ideal logical controls.
+- **Reopens if** Common faults.
+- **Where** [Proof](../03-research/phase-2200-noisy-parity/LAW.md)
+
+### 2200-6 — Power
+- **Target** Can edges break the test?
+- **Idea** Charge edge flips only without decisive pairs. Count multiple jumps.
+- **Outcome** PROVED. The finite miss estimate tolerates arbitrary within-pulse outcomes.
+- **Why it stops** Independent pairs.
+- **Reopens if** Memory.
+- **Where** [Proof](../03-research/phase-2200-noisy-parity/LAW.md)
+
+### 2200-7 — Ceiling
+- **Target** How strong is the comparator?
+- **Idea** Weight masks by no-flag likelihood. Bound covariance.
+- **Outcome** PROVED. Visible-only size control includes adaptive mask use.
+- **Why it stops** No signal parity.
+- **Reopens if** Broader receiver.
+- **Where** [Proof](../03-research/phase-2200-noisy-parity/LAW.md)
+
+### 2200-8 — Replay
+- **Target** Finite gap?
+- **Idea** Bound tails by rational arithmetic. Charge every pointer.
+- **Outcome** NUMERICAL. Power at least .992166 versus visible-only ceiling .991808.
+- **Why it stops** High auxiliary cost.
+- **Reopens if** Lower-cost protocol.
+- **Where** [Proof](../03-research/phase-2200-noisy-parity/LAW.md)

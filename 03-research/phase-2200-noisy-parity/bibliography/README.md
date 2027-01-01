@@ -1,0 +1,2 @@
+# Priority screen
+2026-12-31. GS Physics quant-ph-2025.md title search on parity measurement, readout, detection and repeated or nondemolition readout. Leads include Two-Mode Bosonic State Tomography with Single-Shot Joint-Parity Measurement of a Trapped Ion and Macrorealism-based Benchmarking via Mid-Circuit Parity Measurements. Metadata only. No theorem imported. Sparse contamination, error correction, full texts and independent priority remain open.

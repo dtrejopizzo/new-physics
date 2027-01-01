@@ -10591,3 +10591,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | IS2199F | Pairwise all-or-none retention minimizes calibration at fixed mean. | PROVED | DERIVED | [Proof](../03-research/phase-2199-internal-standards/LAW.md) |
 | IS2199G | The ideal parity test needs no external training when f is at most size. | PROVED | DERIVED | [Proof](../03-research/phase-2199-internal-standards/LAW.md) |
 | IS2199H | Ideal pure parity power lies between .993598 and .993599. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2199-internal-standards/LAW.md) |
+| NP2200A | Decoded symmetric errors and raw pointer faults have different scopes. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2200-noisy-parity/LAW.md) |
+| NP2200B | Vanishing total sign error attains the pure oracle. | PROVED | DERIVED | [Proof](../03-research/phase-2200-noisy-parity/LAW.md) |
+| NP2200C | Positive finite limiting error count prevents honest pure oracle attainment. | NO-GO | DERIVED | [Proof](../03-research/phase-2200-noisy-parity/LAW.md) |
+| NP2200D | Only visible exposure survives divergent total decoded error. | PROVED | DERIVED | [Proof](../03-research/phase-2200-noisy-parity/LAW.md) |
+| NP2200E | A six-bank schedule pays for noisy labels. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2200-noisy-parity/LAW.md) |
+| NP2200F | The finite miss estimate tolerates arbitrary within-pulse outcomes. | PROVED | DERIVED | [Proof](../03-research/phase-2200-noisy-parity/LAW.md) |
+| NP2200G | Visible-only size control includes adaptive mask use. | PROVED | DERIVED | [Proof](../03-research/phase-2200-noisy-parity/LAW.md) |
+| NP2200H | Power at least .992166 versus visible-only ceiling .991808. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2200-noisy-parity/LAW.md) |
