@@ -11153,3 +11153,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | EC2269F | Tag access saves over 49 percent in worst integrated risk against collective post-contact signal readers at .010 radian tolerance and the specified timing box. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2269-equal-clock-tag/LAW.md) |
 | EC2269G | The ideal diagonal experiment admits classical phase noise. | NO-GO | DERIVED | [Proof](../03-research/phase-2269-equal-clock-tag/LAW.md) |
 | EC2269H | Hardware compatibility and coherent witnesses remain open. | OPEN | DERIVED | [Proof](../03-research/phase-2269-equal-clock-tag/LAW.md) |
+| HB2270A | The protocol requires independent inputs and no post-choice deletion. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2270-heralded-tag-bell/LAW.md) |
+| HB2270B | 49240 attempts yield the pilot guarantee B. | PROVED | DERIVED | [Proof](../03-research/phase-2270-heralded-tag-bell/LAW.md) |
+| HB2270C | The filter succeeds with probability D/6 on survival. | PROVED | DERIVED | [Proof](../03-research/phase-2270-heralded-tag-bell/LAW.md) |
+| HB2270D | Perfect alignment violates for λ(1+v)>√2 at unit radii. | PROVED | DERIVED | [Proof](../03-research/phase-2270-heralded-tag-bell/LAW.md) |
+| HB2270E | Each matching contrast exceeds .767 at the given parameters. | PROVED | DERIVED | [Proof](../03-research/phase-2270-heralded-tag-bell/LAW.md) |
+| HB2270F | A coherent tag CHSH protocol predicts at least .771178 win probability on aligned heralds under the specified model, with 100000 total preparations. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2270-heralded-tag-bell/LAW.md) |
+| HB2270G | Identical diagonal records admit a separable realization. | NO-GO | DERIVED | [Proof](../03-research/phase-2270-heralded-tag-bell/LAW.md) |
+| HB2270H | Hardware and attribution remain open. | OPEN | DERIVED | [Proof](../03-research/phase-2270-heralded-tag-bell/LAW.md) |

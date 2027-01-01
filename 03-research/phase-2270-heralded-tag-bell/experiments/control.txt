@@ -1,0 +1,4 @@
+mean herald floor 27003 wins required 19760
+contrast and win lower ppm 767011 771178
+null and miss upper ppm 5517 4107
+sufficient tag multiplier for violation ppm 820490

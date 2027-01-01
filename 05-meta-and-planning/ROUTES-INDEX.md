@@ -72522,3 +72522,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Model only.
 - **Reopens if** Device evidence.
 - **Where** [Proof](../03-research/phase-2269-equal-clock-tag/LAW.md)
+
+### 2270-1 — Access
+- **Target** Which access?
+- **Idea** Herald before settings. Retain lobe coherence.
+- **Outcome** CONDITIONAL. The protocol requires independent inputs and no post-choice deletion.
+- **Why it stops** Device assumptions.
+- **Reopens if** Readout loss.
+- **Where** [Proof](../03-research/phase-2270-heralded-tag-bell/LAW.md)
+
+### 2270-2 — Pilot
+- **Target** Can alignment be learned?
+- **Idea** Estimate lobe averages. Bound omitted integrals.
+- **Outcome** PROVED. 49240 attempts yield the pilot guarantee B.
+- **Why it stops** Static fields.
+- **Reopens if** Drift.
+- **Where** [Proof](../03-research/phase-2270-heralded-tag-bell/LAW.md)
+
+### 2270-3 — Filter
+- **Target** How to balance amplitudes?
+- **Idea** Compress spectator rails. Filter modes coherently.
+- **Outcome** PROVED. The filter succeeds with probability D/6 on survival.
+- **Why it stops** Nondestructive flag.
+- **Reopens if** Physical dilation.
+- **Where** [Proof](../03-research/phase-2270-heralded-tag-bell/LAW.md)
+
+### 2270-4 — Bell
+- **Target** Which correlations?
+- **Idea** Mix disjoint pairs. Contract Pauli blocks.
+- **Outcome** PROVED. Perfect alignment violates for λ(1+v)>√2 at unit radii.
+- **Why it stops** Fixed settings.
+- **Reopens if** Other filters.
+- **Where** [Proof](../03-research/phase-2270-heralded-tag-bell/LAW.md)
+
+### 2270-5 — Errors
+- **Target** Do perturbations matter?
+- **Idea** Bound amplitude mismatch. Control trace distance.
+- **Outcome** PROVED. Each matching contrast exceeds .767 at the given parameters.
+- **Why it stops** Noise contract.
+- **Reopens if** Additional losses.
+- **Where** [Proof](../03-research/phase-2270-heralded-tag-bell/LAW.md)
+
+### 2270-6 — Decision
+- **Target** What power?
+- **Idea** Fix a win threshold. Charge alignment and shortfalls.
+- **Outcome** NUMERICAL. A coherent tag CHSH protocol predicts at least .771178 win probability on aligned heralds under the specified model, with 100000 total preparations.
+- **Why it stops** Model prediction.
+- **Reopens if** Measured efficiencies.
+- **Where** [Proof](../03-research/phase-2270-heralded-tag-bell/LAW.md)
+
+### 2270-7 — Control
+- **Target** Does previous gain imply violation?
+- **Idea** Dephase the lobe. Resolve tag eigenstates.
+- **Outcome** NO-GO. Identical diagonal records admit a separable realization.
+- **Why it stops** Ideal mixed tag.
+- **Reopens if** Coherent test.
+- **Where** [Proof](../03-research/phase-2270-heralded-tag-bell/LAW.md)
+
+### 2270-8 — Limits
+- **Target** What remains?
+- **Idea** Audit locality. Separate tests from estimation.
+- **Outcome** OPEN. Hardware and attribution remain open.
+- **Why it stops** Preparation assumptions.
+- **Reopens if** Device audit.
+- **Where** [Proof](../03-research/phase-2270-heralded-tag-bell/LAW.md)

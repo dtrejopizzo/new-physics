@@ -524,3 +524,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2268](../03-research/phase-2268-finite-sector-risk/LAW.md) Weak orientation defeats reliable total calibration, yet two direct cuts save over 40 percent in phase minimax risk against coarse sectors at .001 timing caps. Priority open.
 
 [2269](../03-research/phase-2269-equal-clock-tag/LAW.md) Tag access saves over 49 percent in worst integrated risk against collective post-contact signal readers at .010 radian tolerance and the specified timing box. Priority open.
+
+[2270](../03-research/phase-2270-heralded-tag-bell/LAW.md) A coherent tag CHSH protocol predicts at least .771178 win probability on aligned heralds under the specified model, with 100000 total preparations. Priority open.
