@@ -11515,3 +11515,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | CS2308F | Sharp inverse tenth-root power retained. | PROVED | DERIVED | [Proof](../03-research/phase-2308-centered-sea/LAW.md) |
 | CS2308G | Unbalanced class admits exact ambiguity. | NO-GO | DERIVED | [Proof](../03-research/phase-2308-centered-sea/LAW.md) |
 | CS2308H | Occupied-port target open. | OPEN | DERIVED | [Proof](../03-research/phase-2308-centered-sea/LAW.md) |
+| HP2309A | Explicit stationary preparation contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2309-heralded-pair/LAW.md) |
+| HP2309B | One hole factor in success and two-sided filtering in contrast. | PROVED | DERIVED | [Proof](../03-research/phase-2309-heralded-pair/LAW.md) |
+| HP2309C | Strict gated excess floor. | PROVED | DERIVED | [Proof](../03-research/phase-2309-heralded-pair/LAW.md) |
+| HP2309D | Inverse tenth-root upper bound for normalized excess. | PROVED | DERIVED | [Proof](../03-research/phase-2309-heralded-pair/LAW.md) |
+| HP2309E | Matching uniform lower power and menu order. | PROVED | DERIVED | [Proof](../03-research/phase-2309-heralded-pair/LAW.md) |
+| HP2309F | Energy does not bound creation norm. | NO-GO | DERIVED | [Proof](../03-research/phase-2309-heralded-pair/LAW.md) |
+| HP2309G | 32 exact matrix entries. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2309-heralded-pair/LAW.md) |
+| HP2309H | Bare stability open. | OPEN | DERIVED | [Proof](../03-research/phase-2309-heralded-pair/LAW.md) |

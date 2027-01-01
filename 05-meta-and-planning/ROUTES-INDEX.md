@@ -75418,3 +75418,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Separate port.
 - **Reopens if** Explicit map.
 - **Where** [Proof](../03-research/phase-2308-centered-sea/LAW.md)
+
+### 2309-1 — Contract
+- **Target** Instrument
+- **Idea** Bound creation by Schmidt sums. Complete with failure.
+- **Outcome** CONDITIONAL. Explicit stationary preparation contract.
+- **Why it stops** Norm budget.
+- **Reopens if** Other injection.
+- **Where** [Proof](../03-research/phase-2309-heralded-pair/LAW.md)
+
+### 2309-2 — Kernel
+- **Target** Excess
+- **Idea** Expand four fields. Subtract independent blanks.
+- **Outcome** PROVED. One hole factor in success and two-sided filtering in contrast.
+- **Why it stops** Quasifree background.
+- **Reopens if** Cumulants.
+- **Where** [Proof](../03-research/phase-2309-heralded-pair/LAW.md)
+
+### 2309-3 — Score
+- **Target** Transmission
+- **Idea** Center the filter. Bound Hilbert-Schmidt loss.
+- **Outcome** PROVED. Strict gated excess floor.
+- **Why it stops** Half occupation cap.
+- **Reopens if** Smaller availability.
+- **Where** [Proof](../03-research/phase-2309-heralded-pair/LAW.md)
+
+### 2309-4 — Graph
+- **Target** Risk
+- **Idea** Weight by flags. Transfer calibration.
+- **Outcome** PROVED. Inverse tenth-root upper bound for normalized excess.
+- **Why it stops** Filtered target.
+- **Reopens if** Bare inversion.
+- **Where** [Proof](../03-research/phase-2309-heralded-pair/LAW.md)
+
+### 2309-5 — Shape
+- **Target** Lower
+- **Idea** Check prior ensembles. Restrict to step.
+- **Outcome** PROVED. Matching uniform lower power and menu order.
+- **Why it stops** Includes zero temperature.
+- **Reopens if** Strict temperature.
+- **Where** [Proof](../03-research/phase-2309-heralded-pair/LAW.md)
+
+### 2309-6 — Risk
+- **Target** Norm
+- **Idea** Spread a small entangled component. Test paired vectors.
+- **Outcome** NO-GO. Energy does not bound creation norm.
+- **Why it stops** This instrument.
+- **Reopens if** Alternative physical map.
+- **Where** [Proof](../03-research/phase-2309-heralded-pair/LAW.md)
+
+### 2309-7 — Shift
+- **Target** Checks
+- **Idea** Enumerate Fock transitions. Compare entries.
+- **Outcome** NUMERICAL. 32 exact matrix entries.
+- **Why it stops** Four modes.
+- **Reopens if** Other instrument.
+- **Where** [Proof](../03-research/phase-2309-heralded-pair/LAW.md)
+
+### 2309-8 — Blocking
+- **Target** Bare
+- **Idea** Inspect inverse ordering. Test aperture.
+- **Outcome** OPEN. Bare stability open.
+- **Why it stops** Noncommuting window.
+- **Reopens if** Known multiplier.
+- **Where** [Proof](../03-research/phase-2309-heralded-pair/LAW.md)

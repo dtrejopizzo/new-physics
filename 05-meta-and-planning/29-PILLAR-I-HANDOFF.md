@@ -608,3 +608,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2307](../03-research/phase-2307-sea-phase-calibration/LAW.md) A known filled edge calibrates fixed temporal gain profiles under scalar drift at the sharp rate. A movable edge admits an exact phase ambiguity. Priority open.
 
 [2308](../03-research/phase-2308-centered-sea/LAW.md) Short-lag sea calibration retains sharp gated risk under unknown balanced occupations with a separate source port. Priority open.
+
+[2309](../03-research/phase-2309-heralded-pair/LAW.md) Direct heralded addition identifies the two-sided hole-filtered excess at the sharp uniform rate with all rejected attempts charged. Priority open.

@@ -1,0 +1,1 @@
+16 flag and 16 excess matrix entries, aperture floor checked
