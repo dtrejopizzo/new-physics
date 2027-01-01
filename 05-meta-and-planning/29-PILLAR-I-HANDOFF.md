@@ -444,3 +444,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2228](../03-research/phase-2228-synchronous-charge/LAW.md) Smooth harmonic integration removes subslot handoff under a linear current model and retains the global separation at bounded pole mismatch. Priority open.
 
 [2229](../03-research/phase-2229-priced-pole/LAW.md) A 2240-slot trusted calibration and startup budget retains global half-circle separation with unknown gain and current pole. Priority open.
+
+[2230](../03-research/phase-2230-pilot-free-stream/LAW.md) A pilot-free common-gain rule tolerates shared noise and halves the single-cut worst-case half-circle risk bound on the correlated stream. Priority open.

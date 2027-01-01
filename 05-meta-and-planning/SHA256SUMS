@@ -4572,3 +4572,5 @@ d299bb2e633715557f96cf7b5ebf5ea89b6e8b36d608faa2943166dfbf92e890  03-research/ph
 e349813f898db6d335ffef27a80b1474eab712baba3d11c842f3f5836f70512a  03-research/phase-2228-synchronous-charge/experiments/control.txt
 15c96ff8390f7d6bb6657e80fa380093864a6ffcb16e074eb87c395505a74a5e  03-research/phase-2229-priced-pole/checks/control.py
 3545eb6051dc8f0c7e9a7ec90a46532bc0703344e44e87e4ed12fe37c68524dc  03-research/phase-2229-priced-pole/experiments/control.txt
+c728e86199d04d8eefc01cf23b8fea06526cdbf4346ef2339ade21bc9d33e442  03-research/phase-2230-pilot-free-stream/checks/control.py
+5ba84aef7ea2cffa336d9fb7e8c17d3ec706aa66ad63b7b00f554ba11decc793  03-research/phase-2230-pilot-free-stream/experiments/control.txt

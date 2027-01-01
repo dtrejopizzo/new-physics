@@ -10831,3 +10831,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | PP2229F | Uniform global risk includes startup and pilot error. | PROVED | DERIVED | [Proof](../03-research/phase-2229-priced-pole/LAW.md) |
 | PP2229G | Unknown pilot amplitude prevents electronics-only gain identification. | NO-GO | DERIVED | [Proof](../03-research/phase-2229-priced-pole/LAW.md) |
 | PP2229H | Worst-case risk below .002791 versus single-cut lower above .003471. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2229-priced-pole/LAW.md) |
+| PF2230A | A common current may carry shared noise. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2230-pilot-free-stream/LAW.md) |
+| PF2230B | The decoder is invariant under common complex scaling. | PROVED | DERIVED | [Proof](../03-research/phase-2230-pilot-free-stream/LAW.md) |
+| PF2230C | A joint proxy tolerates dependent channels. | PROVED | DERIVED | [Proof](../03-research/phase-2230-pilot-free-stream/LAW.md) |
+| PF2230D | 34 directions certify a family of contrast tails. | PROVED | DERIVED | [Proof](../03-research/phase-2230-pilot-free-stream/LAW.md) |
+| PF2230E | Acquisition is bounded without independent noise windows. | PROVED | DERIVED | [Proof](../03-research/phase-2230-pilot-free-stream/LAW.md) |
+| PF2230F | A fixed single cut pays an angle-dependent floor. | PROVED | DERIVED | [Proof](../03-research/phase-2230-pilot-free-stream/LAW.md) |
+| PF2230G | Unrelated phase origins force risk at least one half. | NO-GO | DERIVED | [Proof](../03-research/phase-2230-pilot-free-stream/LAW.md) |
+| PF2230H | One rule separates single cuts at 90 and 82 degrees. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2230-pilot-free-stream/LAW.md) |

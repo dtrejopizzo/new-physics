@@ -69946,3 +69946,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Model assumptions.
 - **Reopens if** Hardware validation.
 - **Where** [Proof](../03-research/phase-2229-priced-pole/LAW.md)
+
+### 2230-1 — Noise
+- **Target** Which noise?
+- **Idea** Drop the pilot. Bound arbitrary noise projections.
+- **Outcome** CONDITIONAL. A common current may carry shared noise.
+- **Why it stops** Linear filters.
+- **Reopens if** Clipping.
+- **Where** [Proof](../03-research/phase-2230-pilot-free-stream/LAW.md)
+
+### 2230-2 — Ranking
+- **Target** Which readout?
+- **Idea** Maximize the weaker length. Subtract directions.
+- **Outcome** PROVED. The decoder is invariant under common complex scaling.
+- **Why it stops** Common response.
+- **Reopens if** Relative drift.
+- **Where** [Proof](../03-research/phase-2230-pilot-free-stream/LAW.md)
+
+### 2230-3 — Proxy
+- **Target** What proxy?
+- **Idea** Combine role filters. Bound partial harmonics.
+- **Outcome** PROVED. A joint proxy tolerates dependent channels.
+- **Why it stops** Global noise envelope.
+- **Reopens if** Measured spectrum.
+- **Where** [Proof](../03-research/phase-2230-pilot-free-stream/LAW.md)
+
+### 2230-4 — Geometry
+- **Target** Which angular tail?
+- **Idea** Project onto backward and transverse directions. Combine both roles.
+- **Outcome** PROVED. 34 directions certify a family of contrast tails.
+- **Why it stops** Coarse tolerances.
+- **Reopens if** Finer geometry.
+- **Where** [Proof](../03-research/phase-2230-pilot-free-stream/LAW.md)
+
+### 2230-5 — Outages
+- **Target** Which outage?
+- **Idea** Sum forward deficits. Union over role assignments.
+- **Outcome** PROVED. Acquisition is bounded without independent noise windows.
+- **Why it stops** Independent charges given path.
+- **Reopens if** Charge memory.
+- **Where** [Proof](../03-research/phase-2230-pilot-free-stream/LAW.md)
+
+### 2230-6 — Control
+- **Target** Which comparison?
+- **Idea** Average the dark event. Scale its angular loss.
+- **Outcome** PROVED. A fixed single cut pays an angle-dependent floor.
+- **Why it stops** Predetermined cut.
+- **Reopens if** Causal cuts.
+- **Where** [Proof](../03-research/phase-2230-pilot-free-stream/LAW.md)
+
+### 2230-7 — Origins
+- **Target** Which ambiguity?
+- **Idea** Shift the origin. Preserve both laws.
+- **Outcome** NO-GO. Unrelated phase origins force risk at least one half.
+- **Why it stops** Unrestricted offsets.
+- **Reopens if** Partial synchronization.
+- **Where** [Proof](../03-research/phase-2230-pilot-free-stream/LAW.md)
+
+### 2230-8 — Replay
+- **Target** Which tails?
+- **Idea** Price both tolerances. Round outward.
+- **Outcome** NUMERICAL. One rule separates single cuts at 90 and 82 degrees.
+- **Why it stops** Model comparison.
+- **Reopens if** Hardware audit.
+- **Where** [Proof](../03-research/phase-2230-pilot-free-stream/LAW.md)
