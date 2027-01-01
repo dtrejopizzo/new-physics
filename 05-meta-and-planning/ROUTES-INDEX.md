@@ -75874,3 +75874,43 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Complex carriers used.
 - **Reopens if** Profile restrictions.
 - **Where** [Proof](../03-research/phase-2315-hidden-carrier/LAW.md)
+
+### 2316-1 — Scope
+- **Target** Scope
+- **Idea** Fix nominal hardware. Restrict to single tones.
+- **Outcome** CONDITIONAL. Unknown type allowed.
+- **Why it stops** Known scale.
+- **Reopens if** Unknown scale.
+- **Where** [Proof](../03-research/phase-2316-mirror-search/LAW.md)
+
+### 2316-2 — Comparator
+- **Target** Comparator
+- **Idea** Sweep the blank. Bound survival.
+- **Outcome** PROVED. Strict thermal comparator.
+- **Why it stops** Positive temperature.
+- **Reopens if** Different sea.
+- **Where** [Proof](../03-research/phase-2316-mirror-search/LAW.md)
+
+### 2316-3 — Resolution
+- **Target** Resolution
+- **Idea** Bisect frequencies. Price all trials.
+- **Outcome** PROVED. Uniform vanishing error before K⁵.
+- **Why it stops** Single tone.
+- **Reopens if** Dense profiles.
+- **Where** [Proof](../03-research/phase-2316-mirror-search/LAW.md)
+
+### 2316-4 — Reference
+- **Target** Reference
+- **Idea** Test the common reference. Average decoded events.
+- **Outcome** NO-GO. Average total variation tends to one.
+- **Why it stops** Frequency only.
+- **Reopens if** Different prior.
+- **Where** [Proof](../03-research/phase-2316-mirror-search/LAW.md)
+
+### 2316-5 — Checks
+- **Target** Checks
+- **Idea** Enumerate splits. Bound depth.
+- **Outcome** NUMERICAL. Exact finite tree checks.
+- **Why it stops** No noise.
+- **Reopens if** Changed tree.
+- **Where** [Proof](../03-research/phase-2316-mirror-search/LAW.md)

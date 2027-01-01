@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2316-mirror-search/checks/control.py": ("e3dd9573bf8762e5b4e4c96114e04167376da1bd5e8493c1da11f1cb0a2ee581", "03-research/phase-2316-mirror-search/experiments/control.txt"),
     "03-research/phase-2315-hidden-carrier/checks/control.py": ("546c89e1aeeab36b7fc9b0326d9abe0291a9421f1a00cd8b2dcb3ba6e26dae2a", "03-research/phase-2315-hidden-carrier/experiments/control.txt"),
     "03-research/phase-2314-detail-sketch/checks/control.py": ("81d52037bfff48cd2d54657f4c52885ba2055961395de625e6b878fe7c5ef1a5", "03-research/phase-2314-detail-sketch/experiments/control.txt"),
     "03-research/phase-2313-replica-calibration/checks/control.py": ("669988c5cb6f823a3040db4c9fc0511e9b9f4c6be141db9f7d9c6f1a14204661", "03-research/phase-2313-replica-calibration/experiments/control.txt"),

@@ -622,3 +622,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2314](../03-research/phase-2314-detail-sketch/LAW.md) Local quadratic sketches improve the Lipschitz thermal upper power to min(1/10,2α/5), matching nominal performance for α at least one quarter. Priority open.
 
 [2315](../03-research/phase-2315-hidden-carrier/LAW.md) The complex Lipschitz blind thermal power is min(1/10,2α/5) up to logarithms for adaptive terminal records. Priority open.
+
+[2316](../03-research/phase-2316-mirror-search/LAW.md) Mirrored phase or amplitude tones are identifiable from thermal blanks in O(K⁴ log⁴ K) nominal attempts. Priority open.

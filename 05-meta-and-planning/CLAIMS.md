@@ -11572,3 +11572,8 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | HC2315G | Adaptive targeting cannot improve the power. | PROVED | DERIVED | [Proof](../03-research/phase-2315-hidden-carrier/LAW.md) |
 | HC2315H | Nine exact affinity trees and carrier controls. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2315-hidden-carrier/LAW.md) |
 | HC2315I | Restricted profile powers open. | OPEN | DERIVED | [Proof](../03-research/phase-2315-hidden-carrier/LAW.md) |
+| MS2316A | Unknown type allowed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2316-mirror-search/LAW.md) |
+| MS2316B | Strict thermal comparator. | PROVED | DERIVED | [Proof](../03-research/phase-2316-mirror-search/LAW.md) |
+| MS2316C | Uniform vanishing error before K⁵. | PROVED | DERIVED | [Proof](../03-research/phase-2316-mirror-search/LAW.md) |
+| MS2316D | Average total variation tends to one. | NO-GO | DERIVED | [Proof](../03-research/phase-2316-mirror-search/LAW.md) |
+| MS2316E | Exact finite tree checks. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2316-mirror-search/LAW.md) |
