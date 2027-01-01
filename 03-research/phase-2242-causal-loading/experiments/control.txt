@@ -1,0 +1,7 @@
+incident occupation ceiling ppm 22643
+net charge floor ppm per active cell 909429
+coupling integral ceiling 63744000
+loading fault ceiling times 1e36 328
+TV ceiling times 1e33 801
+86400 upper millionths 2160018577 ratio floor ppm 1162645
+100000 upper millionths 2500000001 ratio floor ppm 1004534

@@ -10928,3 +10928,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | TC2241F | The root ceiling is sqrt(n/40) plus 10nz. | PROVED | DERIVED | [Proof](../03-research/phase-2241-thermal-comparator/LAW.md) |
 | TC2241G | An unrestricted effect breaks relative tangent domination. | NO-GO | DERIVED | [Proof](../03-research/phase-2241-thermal-comparator/LAW.md) |
 | TC2241H | With vacancy heralding and shared capture, thermal exchange certifies information at least 2510.604 versus at most 2160.018577 for fully separable compressed effects on the same schedule. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2241-thermal-comparator/LAW.md) |
+| CL2242A | A finite equilibration contract bounds loading faults. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2242-causal-loading/LAW.md) |
+| CL2242B | The cascade signal block is a positive scalar. | PROVED | DERIVED | [Proof](../03-research/phase-2242-causal-loading/LAW.md) |
+| CL2242C | The squared derivative contains a negative feedback correction. | PROVED | DERIVED | [Proof](../03-research/phase-2242-causal-loading/LAW.md) |
+| CL2242D | The derivative estimate bounds absorbed charge. | PROVED | DERIVED | [Proof](../03-research/phase-2242-causal-loading/LAW.md) |
+| CL2242E | The efficient lower certificate survives unflagged loading. | PROVED | DERIVED | [Proof](../03-research/phase-2242-causal-loading/LAW.md) |
+| CL2242F | The additive comparator penalty is at most four times n squared times fault probability. | PROVED | DERIVED | [Proof](../03-research/phase-2242-causal-loading/LAW.md) |
+| CL2242G | Compact nonzero emission precludes exact positive support. | NO-GO | DERIVED | [Proof](../03-research/phase-2242-causal-loading/LAW.md) |
+| CL2242H | Local thermal emitters remove vacancy heralding and retain information above 2511 with net charge above .909 per active cell under a full-line Markov model with spectral tails. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2242-causal-loading/LAW.md) |

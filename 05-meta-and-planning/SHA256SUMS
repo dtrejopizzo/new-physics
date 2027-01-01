@@ -4596,3 +4596,5 @@ ed6810b3bbd9451fa6abbe40b5e3d4258f56d18412fde857a44da3c970479f87  03-research/ph
 86dae132d7b5d8812bf3ba62cf56f7e750cf2fffa78192d7b1ccba5366058284  03-research/phase-2240-response-transfer/experiments/control.txt
 5a59aa047141f117d59958957a601faa24d2c8dc92d25477143412d3892583b4  03-research/phase-2241-thermal-comparator/checks/control.py
 1009b15e2530094ffa3007922bf7bc367f4954811080776c539c218fbb3a829a  03-research/phase-2241-thermal-comparator/experiments/control.txt
+1bf5b4006b7206f4921a23831373cdd9758c643c1e77e4170e9fe57e3e8ad6e2  03-research/phase-2242-causal-loading/checks/control.py
+f3a1defcbb327b5c31fe4c26f33dfd8efbe8e8d8992e48568c41c1cc3f8a2a5e  03-research/phase-2242-causal-loading/experiments/control.txt

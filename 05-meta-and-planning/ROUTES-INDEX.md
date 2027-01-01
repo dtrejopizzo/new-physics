@@ -70722,3 +70722,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Conditional source.
 - **Reopens if** No herald.
 - **Where** [Proof](../03-research/phase-2241-thermal-comparator/LAW.md)
+
+### 2242-1 — Loading
+- **Target** How are levels loaded?
+- **Idea** Use independent thermal bits. Price preparation time.
+- **Outcome** CONDITIONAL. A finite equilibration contract bounds loading faults.
+- **Why it stops** Separate baths.
+- **Reopens if** Measured loading errors.
+- **Where** [Proof](../03-research/phase-2242-causal-loading/LAW.md)
+
+### 2242-2 — Emission
+- **Target** What reaches the memory?
+- **Idea** Reverse the envelope. Compose the rows.
+- **Outcome** PROVED. The cascade signal block is a positive scalar.
+- **Why it stops** Flat propagation.
+- **Reopens if** Dispersion.
+- **Where** [Proof](../03-research/phase-2242-causal-loading/LAW.md)
+
+### 2242-3 — Absorption
+- **Target** How broad is absorption?
+- **Idea** Differentiate the backward row. Integrate a vanishing boundary term.
+- **Outcome** PROVED. The squared derivative contains a negative feedback correction.
+- **Why it stops** Real envelope.
+- **Reopens if** Chirped loading.
+- **Where** [Proof](../03-research/phase-2242-causal-loading/LAW.md)
+
+### 2242-4 — Charge
+- **Target** Does charge enter?
+- **Idea** Bound the one-sided spectral tail. Subtract memory populations.
+- **Outcome** PROVED. The derivative estimate bounds absorbed charge.
+- **Why it stops** Mean excess.
+- **Reopens if** Neutral excitations.
+- **Where** [Proof](../03-research/phase-2242-causal-loading/LAW.md)
+
+### 2242-5 — Mixture
+- **Target** Is heralding needed?
+- **Idea** Mix over hidden faults. Control derivatives separately.
+- **Outcome** PROVED. The efficient lower certificate survives unflagged loading.
+- **Why it stops** Fixed loading law.
+- **Reopens if** Unknown loading law.
+- **Where** [Proof](../03-research/phase-2242-causal-loading/LAW.md)
+
+### 2242-6 — Comparator
+- **Target** Can faults help competitors?
+- **Idea** Grant the pattern. Bound faulty generator width.
+- **Outcome** PROVED. The additive comparator penalty is at most four times n squared times fault probability.
+- **Why it stops** Fixed allocations.
+- **Reopens if** Adaptive sources.
+- **Where** [Proof](../03-research/phase-2242-causal-loading/LAW.md)
+
+### 2242-7 — Support
+- **Target** Is support strictly positive?
+- **Idea** Continue the transform. Apply uniqueness.
+- **Outcome** NO-GO. Compact nonzero emission precludes exact positive support.
+- **Why it stops** Compact windows.
+- **Reopens if** Noncompact emission.
+- **Where** [Proof](../03-research/phase-2242-causal-loading/LAW.md)
+
+### 2242-8 — Replay
+- **Target** Do both comparisons hold?
+- **Idea** Enclose exponentials. Compare both schedules.
+- **Outcome** NUMERICAL. Local thermal emitters remove vacancy heralding and retain information above 2511 with net charge above .909 per active cell under a full-line Markov model with spectral tails.
+- **Why it stops** Matched delay.
+- **Reopens if** Finite bandwidth.
+- **Where** [Proof](../03-research/phase-2242-causal-loading/LAW.md)
