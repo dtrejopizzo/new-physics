@@ -70458,3 +70458,75 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Ideal rails.
 - **Reopens if** Physical response.
 - **Where** [Proof](../03-research/phase-2237-exchange-information/LAW.md)
+
+### 2238-1 — Ports
+- **Target** Can acquisition be static?
+- **Idea** Embed two Fourier columns. Count outputs.
+- **Outcome** CONDITIONAL. Ten ideal ports implement a fixed angular law.
+- **Why it stops** Matched ports.
+- **Reopens if** Port errors.
+- **Where** [Proof](../03-research/phase-2238-static-exchange/LAW.md)
+
+### 2238-2 — Test
+- **Target** Does angle matter?
+- **Idea** Truncate the sine series. Sum roots of unity.
+- **Outcome** PROVED. Odd test moments are uniform.
+- **Why it stops** Ten outputs.
+- **Reopens if** Fewer outputs.
+- **Where** [Proof](../03-research/phase-2238-static-exchange/LAW.md)
+
+### 2238-3 — Reuse
+- **Target** Can pilots overlap?
+- **Idea** Exclude each center. Expand pair products.
+- **Outcome** PROVED. Distinct weighted tests are uncorrelated.
+- **Why it stops** Conditional independence.
+- **Reopens if** Coherent noise.
+- **Where** [Proof](../03-research/phase-2238-static-exchange/LAW.md)
+
+### 2238-4 — Moments
+- **Target** How to price brightness?
+- **Idea** Propagate two formal variables. Extract moments.
+- **Outcome** PROVED. Degree two per variable suffices.
+- **Why it stops** Reversible chain.
+- **Reopens if** Long memory.
+- **Where** [Proof](../03-research/phase-2238-static-exchange/LAW.md)
+
+### 2238-5 — Nuisance
+- **Target** Is brightness supplied?
+- **Idea** Center for every path. Project nuisance scores.
+- **Outcome** PROVED. Brightness nuisance preserves the lower bound at the specified law.
+- **Why it stops** Local information.
+- **Reopens if** Finite risk.
+- **Where** [Proof](../03-research/phase-2238-static-exchange/LAW.md)
+
+### 2238-6 — Offset
+- **Target** Can offset be priced?
+- **Idea** Reverse half the signals. Reserve one reference block.
+- **Outcome** PROVED. Balanced signs remove the common offset score and reference identifies the angle.
+- **Why it stops** Matched offset.
+- **Reopens if** Measured mismatch.
+- **Where** [Proof](../03-research/phase-2238-static-exchange/LAW.md)
+
+### 2238-7 — Mismatch
+- **Target** What breaks?
+- **Idea** Shift the true angle. Compensate both offsets.
+- **Outcome** NO-GO. Independent offsets destroy identification.
+- **Why it stops** Unrestricted offsets.
+- **Reopens if** Relative calibration.
+- **Where** [Proof](../03-research/phase-2238-static-exchange/LAW.md)
+
+### 2238-8 — Replay
+- **Target** Does the gap survive?
+- **Idea** Compute exact coefficients. Round down.
+- **Outcome** NUMERICAL. A fixed ten-output analyzer with balanced input reversal and one reference block certifies uniform efficient information at least 2779.432 versus 2500 under common offset.
+- **Why it stops** Ideal ports.
+- **Reopens if** Physical transfer.
+- **Where** [Proof](../03-research/phase-2238-static-exchange/LAW.md)
+
+### 2238-9 — Antipodes
+- **Target** Does one reference block ensure reliable one-train orientation?
+- **Idea** Shift phase and offset together. Condition on a dark reference block.
+- **Outcome** NO-GO. Worst-case error of at least a quarter turn has probability above .435.
+- **Why it stops** One contiguous reference block and unknown common offset.
+- **Reopens if** Reference slots are distributed or an external offset constraint is priced.
+- **Where** [Proof](../03-research/phase-2238-static-exchange/LAW.md)

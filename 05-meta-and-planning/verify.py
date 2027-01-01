@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2238-static-exchange/checks/control.py": ("a0b860d232e9437cb4d82ce64eae9ab5ae4fd26042e0d3e2012652791ac21625", "03-research/phase-2238-static-exchange/experiments/control.txt"),
     "03-research/phase-2237-exchange-information/checks/control.py": ("d9503ef61b849e0ecf1ca32e88f0c3b4517eb245dfc1c80ac8a814eeb82f34f9", "03-research/phase-2237-exchange-information/experiments/control.txt"),
     "03-research/phase-2236-late-rail-choice/checks/control.py": ("abba3f24389d3d52064bee3a7c320ac98c0de02bb64faf34d08e0f2f4aecd48e", "03-research/phase-2236-late-rail-choice/experiments/control.txt"),
     "03-research/phase-2235-positive-rail-train/checks/control.py": ("3674c2dd1485f23c21db757bb18d55e322e736895247cbfc84edc50aed7c4f64", "03-research/phase-2235-positive-rail-train/experiments/control.txt"),

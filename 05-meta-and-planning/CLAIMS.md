@@ -10895,3 +10895,12 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | EI2237F | Positive scale identifies the angle. | PROVED | DERIVED | [Proof](../03-research/phase-2237-exchange-information/LAW.md) |
 | EI2237G | One-cell minimax semicircle scores coincide. | NO-GO | DERIVED | [Proof](../03-research/phase-2237-exchange-information/LAW.md) |
 | EI2237H | At known lock passive exchange certifies at least 3072.172 Fisher information versus a cellwise separable ceiling of 2500 in the specified Markov model. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2237-exchange-information/LAW.md) |
+| SE2238A | Ten ideal ports implement a fixed angular law. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2238-static-exchange/LAW.md) |
+| SE2238B | Odd test moments are uniform. | PROVED | DERIVED | [Proof](../03-research/phase-2238-static-exchange/LAW.md) |
+| SE2238C | Distinct weighted tests are uncorrelated. | PROVED | DERIVED | [Proof](../03-research/phase-2238-static-exchange/LAW.md) |
+| SE2238D | Degree two per variable suffices. | PROVED | DERIVED | [Proof](../03-research/phase-2238-static-exchange/LAW.md) |
+| SE2238E | Brightness nuisance preserves the lower bound at the specified law. | PROVED | DERIVED | [Proof](../03-research/phase-2238-static-exchange/LAW.md) |
+| SE2238F | Balanced signs remove the common offset score and reference identifies the angle. | PROVED | DERIVED | [Proof](../03-research/phase-2238-static-exchange/LAW.md) |
+| SE2238G | Independent offsets destroy identification. | NO-GO | DERIVED | [Proof](../03-research/phase-2238-static-exchange/LAW.md) |
+| SE2238H | A fixed ten-output analyzer with balanced input reversal and one reference block certifies uniform efficient information at least 2779.432 versus 2500 under common offset. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2238-static-exchange/LAW.md) |
+| SE2238I | One dark reference block gives worst-case quarter-turn failure above .435 for this schedule. | NO-GO | DERIVED | [Proof](../03-research/phase-2238-static-exchange/LAW.md) |

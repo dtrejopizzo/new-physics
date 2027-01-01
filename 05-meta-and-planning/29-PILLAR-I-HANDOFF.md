@@ -460,3 +460,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2236](../03-research/phase-2236-late-rail-choice/LAW.md) Exact late quadrature access forces a four-mode product encoding at minimum dimension. One electron suffices with two phase interactions. Priority open.
 
 [2237](../03-research/phase-2237-exchange-information/LAW.md) At known lock passive exchange certifies at least 3072.172 Fisher information versus a cellwise separable ceiling of 2500 in the specified Markov model. Priority open.
+
+[2238](../03-research/phase-2238-static-exchange/LAW.md) A fixed ten-output analyzer with balanced input reversal and one reference block certifies uniform efficient information at least 2779.432 versus 2500 under common offset. Priority open.

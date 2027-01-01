@@ -1,0 +1,2 @@
+# Bibliography
+Read after design. Searched local GS quant-ph index copies /tmp/1828-physics-audit.md and /tmp/1829-earlier.md on 2027-01-01 for adaptive phase estimation, adaptive interferometric sensing and differential interferometry. Title leads M. A. Rodríguez-García and F. E. Becerra [2312.07686](https://arxiv.org/abs/2312.07686) and D. W. Gould et al. [2401.04940](https://arxiv.org/abs/2401.04940). Index only, versions and full texts unchecked. No priority inference.
