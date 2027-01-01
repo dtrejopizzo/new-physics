@@ -76570,3 +76570,59 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Finite controls.
 - **Reopens if** Changed scales.
 - **Where** [Proof](../03-research/phase-2329-dark-bin/LAW.md)
+
+### 2330-1 — Readout
+- **Target** Readout
+- **Idea** Randomize each bit. Match signal and blank channels.
+- **Outcome** CONDITIONAL. Predictable positive contrast with exact flags.
+- **Why it stops** Matched readout.
+- **Reopens if** Different readout.
+- **Where** [Proof](../03-research/phase-2330-noisy-bin/LAW.md)
+
+### 2330-2 — Power
+- **Target** Power
+- **Idea** Simulate corruption. Apply the matched mixture bound.
+- **Outcome** PROVED. Both lower powers persist.
+- **Why it stops** Positive fixed p.
+- **Reopens if** Vanishing floor.
+- **Where** [Proof](../03-research/phase-2330-noisy-bin/LAW.md)
+
+### 2330-3 — Offsets
+- **Target** Offsets
+- **Idea** Use phase cycling. Scale the anchor separately.
+- **Outcome** PROVED. Calibration variances unchanged in order.
+- **Why it stops** Private settings.
+- **Reopens if** Public phases.
+- **Where** [Proof](../03-research/phase-2330-noisy-bin/LAW.md)
+
+### 2330-4 — Scales
+- **Target** Scales
+- **Idea** Separate four row scales. Price bounded scores.
+- **Outcome** PROVED. Two sampling terms before thermal amplification.
+- **Why it stops** Fixed bin.
+- **Reopens if** Other effects.
+- **Where** [Proof](../03-research/phase-2330-noisy-bin/LAW.md)
+
+### 2330-5 — Assembly
+- **Target** Assembly
+- **Idea** Use paired cutoffs. Clip the denominator.
+- **Outcome** PROVED. Sharp power min(1/8,2α/5).
+- **Why it stops** Worst-case readout.
+- **Reopens if** Declining noise.
+- **Where** [Proof](../03-research/phase-2330-noisy-bin/LAW.md)
+
+### 2330-6 — Crossover
+- **Target** Crossover
+- **Idea** Compare ideal power. Falsify public offset cancellation.
+- **Outcome** PROVED. Threshold tan(5π/16) at fixed p.
+- **Why it stops** Asymptotic only.
+- **Reopens if** Changing p.
+- **Where** [Proof](../03-research/phase-2330-noisy-bin/LAW.md)
+
+### 2330-7 — Checks
+- **Target** Checks
+- **Idea** Test channels. Enumerate allocations.
+- **Outcome** NUMERICAL. 20736 product cases and 27216 cutoffs.
+- **Why it stops** Finite controls.
+- **Reopens if** Changed schedule.
+- **Where** [Proof](../03-research/phase-2330-noisy-bin/LAW.md)

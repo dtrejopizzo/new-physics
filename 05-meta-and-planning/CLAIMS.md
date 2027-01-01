@@ -11659,3 +11659,10 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | DB2329F | Root trial cost R^(3/2) before correction. | PROVED | DERIVED | [Proof](../03-research/phase-2329-dark-bin/LAW.md) |
 | DB2329G | Thermal power throughout. | PROVED | DERIVED | [Proof](../03-research/phase-2329-dark-bin/LAW.md) |
 | DB2329H | 7203 scale and 45750 allocation checks. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2329-dark-bin/LAW.md) |
+| NB2330A | Predictable positive contrast with exact flags. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2330-noisy-bin/LAW.md) |
+| NB2330B | Both lower powers persist. | PROVED | DERIVED | [Proof](../03-research/phase-2330-noisy-bin/LAW.md) |
+| NB2330C | Calibration variances unchanged in order. | PROVED | DERIVED | [Proof](../03-research/phase-2330-noisy-bin/LAW.md) |
+| NB2330D | Two sampling terms before thermal amplification. | PROVED | DERIVED | [Proof](../03-research/phase-2330-noisy-bin/LAW.md) |
+| NB2330E | Sharp power min(1/8,2α/5). | PROVED | DERIVED | [Proof](../03-research/phase-2330-noisy-bin/LAW.md) |
+| NB2330F | Threshold tan(5π/16) at fixed p. | PROVED | DERIVED | [Proof](../03-research/phase-2330-noisy-bin/LAW.md) |
+| NB2330G | 20736 product cases and 27216 cutoffs. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2330-noisy-bin/LAW.md) |
