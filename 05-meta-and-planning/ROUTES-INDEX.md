@@ -75954,3 +75954,43 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Sharp diagonal only.
 - **Reopens if** Changed grid.
 - **Where** [Proof](../03-research/phase-2317-dense-sweep/LAW.md)
+
+### 2318-1 — Scope
+- **Target** Scope
+- **Idea** Allow all capped commands. Keep the same dense cells.
+- **Outcome** CONDITIONAL. Nominal terminal blank experiment.
+- **Why it stops** No source record.
+- **Reopens if** Additional records.
+- **Where** [Proof](../03-research/phase-2318-dark-reference/LAW.md)
+
+### 2318-2 — Reference
+- **Target** Reference
+- **Idea** Suppress thermal noise. Mix a negative reference.
+- **Outcome** PROVED. Uniform filtered row error O(K^−2).
+- **Why it stops** Known hardware.
+- **Reopens if** Unknown drift.
+- **Where** [Proof](../03-research/phase-2318-dark-reference/LAW.md)
+
+### 2318-3 — Inversion
+- **Target** Inversion
+- **Idea** Cycle phases. Invert the plateau Gram matrix.
+- **Outcome** PROVED. Vanishing fraction within O(K⁴ log⁵ K).
+- **Why it stops** Known grid.
+- **Reopens if** Continuous profiles.
+- **Where** [Proof](../03-research/phase-2318-dark-reference/LAW.md)
+
+### 2318-4 — Converse
+- **Target** Converse
+- **Idea** Charge norm drops. Stop edge likelihood ratios.
+- **Outcome** PROVED. Half error up to o(1) for n=o(K⁴ log K).
+- **Why it stops** Blank only.
+- **Reopens if** Source records.
+- **Where** [Proof](../03-research/phase-2318-dark-reference/LAW.md)
+
+### 2318-5 — Checks
+- **Target** Checks
+- **Idea** Cycle integer pairs. Traverse stopped trees.
+- **Outcome** NUMERICAL. 49 cycles and 81 trees.
+- **Why it stops** Finite controls.
+- **Reopens if** Changed comparison.
+- **Where** [Proof](../03-research/phase-2318-dark-reference/LAW.md)

@@ -11582,3 +11582,8 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | DS2317C | Vanishing bit fraction in O(K⁷ log⁴ K). | PROVED | DERIVED | [Proof](../03-research/phase-2317-dense-sweep/LAW.md) |
 | DS2317D | Half error lower bound up to o(1) below K⁷ log² K in little-o sense. | PROVED | DERIVED | [Proof](../03-research/phase-2317-dense-sweep/LAW.md) |
 | DS2317E | Exact ideal decoding through ten cells. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2317-dense-sweep/LAW.md) |
+| DR2318A | Nominal terminal blank experiment. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2318-dark-reference/LAW.md) |
+| DR2318B | Uniform filtered row error O(K^−2). | PROVED | DERIVED | [Proof](../03-research/phase-2318-dark-reference/LAW.md) |
+| DR2318C | Vanishing fraction within O(K⁴ log⁵ K). | PROVED | DERIVED | [Proof](../03-research/phase-2318-dark-reference/LAW.md) |
+| DR2318D | Half error up to o(1) for n=o(K⁴ log K). | PROVED | DERIVED | [Proof](../03-research/phase-2318-dark-reference/LAW.md) |
+| DR2318E | 49 cycles and 81 trees. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2318-dark-reference/LAW.md) |

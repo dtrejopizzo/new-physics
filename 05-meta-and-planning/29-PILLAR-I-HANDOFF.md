@@ -626,3 +626,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2316](../03-research/phase-2316-mirror-search/LAW.md) Mirrored phase or amplitude tones are identifiable from thermal blanks in O(K⁴ log⁴ K) nominal attempts. Priority open.
 
 [2317](../03-research/phase-2317-dense-sweep/LAW.md) Dense mirrored support recovery under fixed thermal blank sweeps with a pilot costs K⁷ up to logarithms. Priority open.
+
+[2318](../03-research/phase-2318-dark-reference/LAW.md) General blank commands reduce the dense support power from seven to four up to logarithms. Priority open.
