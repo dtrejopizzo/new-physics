@@ -11507,3 +11507,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | SP2307F | Vacuum or movable edge hides phase ramp. | NO-GO | DERIVED | [Proof](../03-research/phase-2307-sea-phase-calibration/LAW.md) |
 | SP2307G | Eight exact phase cases. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2307-sea-phase-calibration/LAW.md) |
 | SP2307H | Unknown shape open. | OPEN | DERIVED | [Proof](../03-research/phase-2307-sea-phase-calibration/LAW.md) |
+| CS2308A | Centered sea with trusted splitter. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2308-centered-sea/LAW.md) |
+| CS2308B | Cubic relative phase error. | PROVED | DERIVED | [Proof](../03-research/phase-2308-centered-sea/LAW.md) |
+| CS2308C | Local residual order h to three halves. | PROVED | DERIVED | [Proof](../03-research/phase-2308-centered-sea/LAW.md) |
+| CS2308D | Order J to eighth charged blocks suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2308-centered-sea/LAW.md) |
+| CS2308E | Integrated mean square order inverse J squared. | PROVED | DERIVED | [Proof](../03-research/phase-2308-centered-sea/LAW.md) |
+| CS2308F | Sharp inverse tenth-root power retained. | PROVED | DERIVED | [Proof](../03-research/phase-2308-centered-sea/LAW.md) |
+| CS2308G | Unbalanced class admits exact ambiguity. | NO-GO | DERIVED | [Proof](../03-research/phase-2308-centered-sea/LAW.md) |
+| CS2308H | Occupied-port target open. | OPEN | DERIVED | [Proof](../03-research/phase-2308-centered-sea/LAW.md) |

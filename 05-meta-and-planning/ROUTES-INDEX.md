@@ -75354,3 +75354,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Exact edge model.
 - **Reopens if** Specified shape class.
 - **Where** [Proof](../03-research/phase-2307-sea-phase-calibration/LAW.md)
+
+### 2308-1 — Contract
+- **Target** Interface
+- **Idea** Mix independent ports. Bound occupation moments.
+- **Outcome** CONDITIONAL. Centered sea with trusted splitter.
+- **Why it stops** No injection blocking.
+- **Reopens if** Occupied source.
+- **Where** [Proof](../03-research/phase-2308-centered-sea/LAW.md)
+
+### 2308-2 — Kernel
+- **Target** Kernel
+- **Idea** Expand the deviation. Use zero integral.
+- **Outcome** PROVED. Cubic relative phase error.
+- **Why it stops** Tail bound.
+- **Reopens if** Heavy tails.
+- **Where** [Proof](../03-research/phase-2308-centered-sea/LAW.md)
+
+### 2308-3 — Score
+- **Target** Score
+- **Idea** Polarize separated hats. Retain common averages.
+- **Outcome** PROVED. Local residual order h to three halves.
+- **Why it stops** Lipschitz profiles.
+- **Reopens if** Rough gain.
+- **Where** [Proof](../03-research/phase-2308-centered-sea/LAW.md)
+
+### 2308-4 — Graph
+- **Target** Graph
+- **Idea** Interleave private edges. Bound martingale variance.
+- **Outcome** PROVED. Order J to eighth charged blocks suffice.
+- **Why it stops** Not minimal.
+- **Reopens if** Improved design.
+- **Where** [Proof](../03-research/phase-2308-centered-sea/LAW.md)
+
+### 2308-5 — Shape
+- **Target** Shape
+- **Idea** Use triangles. Chain unit phases.
+- **Outcome** PROVED. Integrated mean square order inverse J squared.
+- **Why it stops** Relative calibration only.
+- **Reopens if** External anchor.
+- **Where** [Proof](../03-research/phase-2308-centered-sea/LAW.md)
+
+### 2308-6 — Risk
+- **Target** Risk
+- **Idea** Compress splitter effects. Transfer converse.
+- **Outcome** PROVED. Sharp inverse tenth-root power retained.
+- **Why it stops** Independent ports.
+- **Reopens if** Thermal injection.
+- **Where** [Proof](../03-research/phase-2308-centered-sea/LAW.md)
+
+### 2308-7 — Shift
+- **Target** Shift
+- **Idea** Translate both inputs. Compensate gain.
+- **Outcome** NO-GO. Unbalanced class admits exact ambiguity.
+- **Why it stops** Unanchored origin.
+- **Reopens if** Other anchors.
+- **Where** [Proof](../03-research/phase-2308-centered-sea/LAW.md)
+
+### 2308-8 — Blocking
+- **Target** Blocking
+- **Idea** Specify preparation. Price rejects.
+- **Outcome** OPEN. Occupied-port target open.
+- **Why it stops** Separate port.
+- **Reopens if** Explicit map.
+- **Where** [Proof](../03-research/phase-2308-centered-sea/LAW.md)

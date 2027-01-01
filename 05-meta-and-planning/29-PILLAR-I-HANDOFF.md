@@ -606,3 +606,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2306](../03-research/phase-2306-blind-gain/LAW.md) Private interleaved signal references retain the sharp terminal rate under predictable scalar drift with a group survival floor. Priority open.
 
 [2307](../03-research/phase-2307-sea-phase-calibration/LAW.md) A known filled edge calibrates fixed temporal gain profiles under scalar drift at the sharp rate. A movable edge admits an exact phase ambiguity. Priority open.
+
+[2308](../03-research/phase-2308-centered-sea/LAW.md) Short-lag sea calibration retains sharp gated risk under unknown balanced occupations with a separate source port. Priority open.
