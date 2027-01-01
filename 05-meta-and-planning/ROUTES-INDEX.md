@@ -69690,3 +69690,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Ideal switching.
 - **Reopens if** Hardware constraints.
 - **Where** [Proof](../03-research/phase-2225-global-phase-stream/LAW.md)
+
+### 2226-1 — Dynamics
+- **Target** Which response?
+- **Idea** Drive a complex pole. Integrate rail effects.
+- **Outcome** CONDITIONAL. Finite-slew response gives normalized effects.
+- **Why it stops** Clocked trials.
+- **Reopens if** Readout memory.
+- **Where** [Proof](../03-research/phase-2226-rotating-analyzer/LAW.md)
+
+### 2226-2 — Startup
+- **Target** What startup?
+- **Idea** Bound the transient. Couple signs.
+- **Outcome** PROVED. 64 discarded cells suffice for the fast pole.
+- **Why it stops** Single pole.
+- **Reopens if** Long tails.
+- **Where** [Proof](../03-research/phase-2226-rotating-analyzer/LAW.md)
+
+### 2226-3 — Schedule
+- **Target** Which schedule?
+- **Idea** Rotate continuously. Sum outer products.
+- **Outcome** PROVED. Complete runs give isotropic weights.
+- **Why it stops** Identical envelopes.
+- **Reopens if** Pulse variation.
+- **Where** [Proof](../03-research/phase-2226-rotating-analyzer/LAW.md)
+
+### 2226-4 — Bias
+- **Target** What interrupted bias?
+- **Idea** Sum partial harmonics. Stratify path changes.
+- **Outcome** PROVED. Each transition costs at most half a cosecant.
+- **Why it stops** Binary visibility.
+- **Reopens if** Other paths.
+- **Where** [Proof](../03-research/phase-2226-rotating-analyzer/LAW.md)
+
+### 2226-5 — Risk
+- **Target** Which comparator?
+- **Idea** Propagate bright chunks. Add startup.
+- **Outcome** PROVED. All occupied and discarded cells are charged.
+- **Why it stops** One cut.
+- **Reopens if** Adaptive cuts.
+- **Where** [Proof](../03-research/phase-2226-rotating-analyzer/LAW.md)
+
+### 2226-6 — Slow
+- **Target** Can arbitrary slowing work?
+- **Idea** Bound transient mass. Cover directions.
+- **Outcome** NO-GO. At 100 cell times or slower this decoder fails above .4999 for four guards.
+- **Why it stops** Fixed decoder.
+- **Reopens if** Different threshold.
+- **Where** [Proof](../03-research/phase-2226-rotating-analyzer/LAW.md)
+
+### 2226-7 — Replay
+- **Target** What separation?
+- **Idea** Round outward. Compare three guards.
+- **Outcome** NUMERICAL. Four and five guards certify separation at fast response.
+- **Why it stops** Six unresolved.
+- **Reopens if** Sharper tails.
+- **Where** [Proof](../03-research/phase-2226-rotating-analyzer/LAW.md)
+
+### 2226-8 — Scaling
+- **Target** Which speed?
+- **Idea** Scale the clock. Separate the pole from registration.
+- **Outcome** CONDITIONAL. At 100 ps spacing a 200 ps analyzer pole suffices under the model.
+- **Why it stops** Unvalidated hardware.
+- **Reopens if** Device transfer data.
+- **Where** [Proof](../03-research/phase-2226-rotating-analyzer/LAW.md)

@@ -10799,3 +10799,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | GS2225F | Uniform bounds include unobserved failures. | PROVED | DERIVED | [Proof](../03-research/phase-2225-global-phase-stream/LAW.md) |
 | GS2225G | Ordering alone cannot beat arbitrary iid joint readout. | NO-GO | DERIVED | [Proof](../03-research/phase-2225-global-phase-stream/LAW.md) |
 | GS2225H | Failure bounds separate by a factor above 2.5. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2225-global-phase-stream/LAW.md) |
+| RA2226A | Finite-slew response gives normalized effects. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2226-rotating-analyzer/LAW.md) |
+| RA2226B | 64 discarded cells suffice for the fast pole. | PROVED | DERIVED | [Proof](../03-research/phase-2226-rotating-analyzer/LAW.md) |
+| RA2226C | Complete runs give isotropic weights. | PROVED | DERIVED | [Proof](../03-research/phase-2226-rotating-analyzer/LAW.md) |
+| RA2226D | Each transition costs at most half a cosecant. | PROVED | DERIVED | [Proof](../03-research/phase-2226-rotating-analyzer/LAW.md) |
+| RA2226E | All occupied and discarded cells are charged. | PROVED | DERIVED | [Proof](../03-research/phase-2226-rotating-analyzer/LAW.md) |
+| RA2226F | At 100 cell times or slower this decoder fails above .4999 for four guards. | NO-GO | DERIVED | [Proof](../03-research/phase-2226-rotating-analyzer/LAW.md) |
+| RA2226G | Four and five guards certify separation at fast response. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2226-rotating-analyzer/LAW.md) |
+| RA2226H | At 100 ps spacing a 200 ps analyzer pole suffices under the model. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2226-rotating-analyzer/LAW.md) |

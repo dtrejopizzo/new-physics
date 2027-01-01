@@ -1,0 +1,2 @@
+# Bibliography
+GS quant-ph 2025 title search 2027-01-01 for finite response, finite or limited bandwidth, slew rate and electron interferometry. Hits [2510.22677](https://arxiv.org/abs/2510.22677) and [2601.00078](https://arxiv.org/abs/2601.00078) concern optical processing and gain bandwidth by title. No hardware specifications or theorems imported. Full-text electronics, harmonic sensing and patent priority remain open.

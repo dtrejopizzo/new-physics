@@ -436,3 +436,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2224](../03-research/phase-2224-hidden-phase-information/LAW.md) Hidden brightness gives a conditional second-moment quantum metric. Compatible counters retain a local contrast information ratio above 4.21 against iid visibility including training. Priority open.
 
 [2225](../03-research/phase-2225-global-phase-stream/LAW.md) Interleaved counters beat every predetermined single cut for global half-circle risk on the same correlated stream without resets. Priority open.
+
+[2226](../03-research/phase-2226-rotating-analyzer/LAW.md) A rotating analyzer with pole time at most two cells and five guard cells per switch retains the global single-cut separation at 97 percent efficiency. Priority open.

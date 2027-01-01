@@ -4564,3 +4564,5 @@ ebff531dd0c6d985e3c1f17458f5fba26c0e55a40b25e259eab11df1f241f916  03-research/ph
 9acc341deeb6397da434f2f60487e9880668ccddf83a1d3de0b002aba954a7ae  03-research/phase-2224-hidden-phase-information/experiments/control.txt
 002fbcb9cb815465a6fd468d7f5279a1e9a23b6d3e72ce60109a7f7934565745  03-research/phase-2225-global-phase-stream/checks/control.py
 a032c5cadfc085ccb4a7564d2ea6e7d01b1348b68275c89b298888a6495a688f  03-research/phase-2225-global-phase-stream/experiments/control.txt
+819f48247dab9017673becde1dafba80fb30f086c87edb876123f50d7b6dcab5  03-research/phase-2226-rotating-analyzer/checks/control.py
+f2407d7ad54f05c0a7b41c27f4f269c12ffca54d4984716dbde4c4367b03ed75  03-research/phase-2226-rotating-analyzer/experiments/control.txt
