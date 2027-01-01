@@ -71562,3 +71562,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Ideal readout.
 - **Reopens if** Timing cost.
 - **Where** [Proof](../03-research/phase-2254-noisy-tag-memory/LAW.md)
+
+### 2255-1 — Clock
+- **Target** Which clock?
+- **Idea** Split outcomes by time. Charge edge noise.
+- **Outcome** CONDITIONAL. The record includes silent ticks.
+- **Why it stops** Exogenous timing.
+- **Reopens if** Endogenous arrivals.
+- **Where** [Proof](../03-research/phase-2255-causal-tag-tree/LAW.md)
+
+### 2255-2 — Budget
+- **Target** What survives filtering?
+- **Idea** Polarize the determinant. Sum branch scores.
+- **Outcome** PROVED. Classical trace plus mean residual scalar equals one.
+- **Why it stops** Qubit.
+- **Reopens if** Higher dimensions.
+- **Where** [Proof](../03-research/phase-2255-causal-tag-tree/LAW.md)
+
+### 2255-3 — Decay
+- **Target** Can bias protect?
+- **Idea** Resolve radial directions. Compare metric norms.
+- **Outcome** PROVED. Depolarizing metric transfer is at most λ.
+- **Why it stops** Isotropic.
+- **Reopens if** Anisotropic channel.
+- **Where** [Proof](../03-research/phase-2255-causal-tag-tree/LAW.md)
+
+### 2255-4 — Tree
+- **Target** Which adaptive support?
+- **Idea** Propagate tangent norms. Match by stopping.
+- **Outcome** PROVED. The tree recursion D is exact.
+- **Why it stops** Finite clock.
+- **Reopens if** Continuous control.
+- **Where** [Proof](../03-research/phase-2255-causal-tag-tree/LAW.md)
+
+### 2255-5 — Dual
+- **Target** What worst sector?
+- **Idea** Mix stops. Dualize weights.
+- **Outcome** PROVED. Least prior support is sharp.
+- **Why it stops** Local.
+- **Reopens if** Unknown axes.
+- **Where** [Proof](../03-research/phase-2255-causal-tag-tree/LAW.md)
+
+### 2255-6 — Silence
+- **Target** Does silence help?
+- **Idea** Compare two stops. Match dual mass.
+- **Outcome** PROVED. Randomized timing equalizes all three sectors.
+- **Why it stops** Known triple.
+- **Reopens if** Geometry drift.
+- **Where** [Proof](../03-research/phase-2255-causal-tag-tree/LAW.md)
+
+### 2255-7 — Fixed
+- **Target** Can final disclosure suffice?
+- **Idea** Force continuation. Use uniform weights.
+- **Outcome** NO-GO. Fixed final timing caps retention at 7/15.
+- **Why it stops** Specified delays.
+- **Reopens if** Additional messages.
+- **Where** [Proof](../03-research/phase-2255-causal-tag-tree/LAW.md)
+
+### 2255-8 — Gain
+- **Target** How large?
+- **Idea** Check minors. Match fractions.
+- **Outcome** NUMERICAL. Causal stopping raises worst local Fisher retention from 7/15 to 567/943 on the delayed minus triple with exact tree converse.
+- **Why it stops** Local model.
+- **Reopens if** Finite risk.
+- **Where** [Proof](../03-research/phase-2255-causal-tag-tree/LAW.md)

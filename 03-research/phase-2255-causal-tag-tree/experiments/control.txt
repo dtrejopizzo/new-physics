@@ -1,0 +1,2 @@
+early or fixed 7/15 adaptive 567/943 early probability 243/943 dual fast mass 133/943
+relative Fisher gain floor percent 28

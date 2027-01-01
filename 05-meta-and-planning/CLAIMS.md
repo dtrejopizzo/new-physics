@@ -11033,3 +11033,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | NM2254F | The calibrated risk obeys F. | PROVED | DERIVED | [Proof](../03-research/phase-2254-noisy-tag-memory/LAW.md) |
 | NM2254G | Equal trace gives .7 versus .6. | NO-GO | DERIVED | [Proof](../03-research/phase-2254-noisy-tag-memory/LAW.md) |
 | NM2254H | Noisy delayed storage cuts certified minus minimax risk by at least 26 percent against early individual classical readers at 100000 attempts. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2254-noisy-tag-memory/LAW.md) |
+| CT2255A | The record includes silent ticks. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2255-causal-tag-tree/LAW.md) |
+| CT2255B | Classical trace plus mean residual scalar equals one. | PROVED | DERIVED | [Proof](../03-research/phase-2255-causal-tag-tree/LAW.md) |
+| CT2255C | Depolarizing metric transfer is at most λ. | PROVED | DERIVED | [Proof](../03-research/phase-2255-causal-tag-tree/LAW.md) |
+| CT2255D | The tree recursion D is exact. | PROVED | DERIVED | [Proof](../03-research/phase-2255-causal-tag-tree/LAW.md) |
+| CT2255E | Least prior support is sharp. | PROVED | DERIVED | [Proof](../03-research/phase-2255-causal-tag-tree/LAW.md) |
+| CT2255F | Randomized timing equalizes all three sectors. | PROVED | DERIVED | [Proof](../03-research/phase-2255-causal-tag-tree/LAW.md) |
+| CT2255G | Fixed final timing caps retention at 7/15. | NO-GO | DERIVED | [Proof](../03-research/phase-2255-causal-tag-tree/LAW.md) |
+| CT2255H | Causal stopping raises worst local Fisher retention from 7/15 to 567/943 on the delayed minus triple with exact tree converse. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2255-causal-tag-tree/LAW.md) |

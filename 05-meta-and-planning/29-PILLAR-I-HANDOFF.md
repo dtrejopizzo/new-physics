@@ -494,3 +494,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2253](../03-research/phase-2253-stopped-pilot/LAW.md) At 100000 preparations the stopped source-only pilot certifies at least .7956 percent minimax savings for the exact plus triple versus individual minus readers. Priority open.
 
 [2254](../03-research/phase-2254-noisy-tag-memory/LAW.md) Noisy delayed storage cuts certified minus minimax risk by at least 26 percent against early individual classical readers at 100000 attempts. Priority open.
+
+[2255](../03-research/phase-2255-causal-tag-tree/LAW.md) Causal stopping raises worst local Fisher retention from 7/15 to 567/943 on the delayed minus triple with exact tree converse. Priority open.
