@@ -10912,3 +10912,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | DO2239F | Finite rational products enclose the tail bounds. | PROVED | DERIVED | [Proof](../03-research/phase-2239-distributed-offset/LAW.md) |
 | DO2239G | Unrestricted offsets hide the angle and dark references impose a common-offset floor. | NO-GO | DERIVED | [Proof](../03-research/phase-2239-distributed-offset/LAW.md) |
 | DO2239H | Distributed references certify quarter-turn failure at most 0.124422 and uniform local information at least 2511.535 under a common offset. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2239-distributed-offset/LAW.md) |
+| RT2240A | Parallel handoff and reset are assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2240-response-transfer/LAW.md) |
+| RT2240B | Exact adversarial decoding requires and suffices that persistence be below .8. | PROVED | DERIVED | [Proof](../03-research/phase-2240-response-transfer/LAW.md) |
+| RT2240C | A finite positive band and explicit slew suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2240-response-transfer/LAW.md) |
+| RT2240D | Bounded tests have tangent errors below 1e-23. | PROVED | DERIVED | [Proof](../03-research/phase-2240-response-transfer/LAW.md) |
+| RT2240E | Small test corrections restore exact nuisance orthogonality. | PROVED | DERIVED | [Proof](../03-research/phase-2240-response-transfer/LAW.md) |
+| RT2240F | The repaired slope gives an efficient information bound. | PROVED | DERIVED | [Proof](../03-research/phase-2240-response-transfer/LAW.md) |
+| RT2240G | Independent source offsets still hide the angle. | NO-GO | DERIVED | [Proof](../03-research/phase-2240-response-transfer/LAW.md) |
+| RT2240H | Finite-slew positive-band capture and decodable counter memory certify efficient information at least 2511.336 and quarter-turn failure below .125 under the stated contract. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2240-response-transfer/LAW.md) |

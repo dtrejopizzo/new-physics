@@ -70594,3 +70594,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Longer active runs.
 - **Reopens if** Physical transfer.
 - **Where** [Proof](../03-research/phase-2239-distributed-offset/LAW.md)
+
+### 2240-1 — Contract
+- **Target** What resources?
+- **Idea** Preload four rails. Specify memory and loss.
+- **Outcome** CONDITIONAL. Parallel handoff and reset are assumed.
+- **Why it stops** Interface model.
+- **Reopens if** Device mapping.
+- **Where** [Proof](../03-research/phase-2240-response-transfer/LAW.md)
+
+### 2240-2 — Counter
+- **Target** How slow can counters be?
+- **Idea** Decode noiseless history. Compare one-bit neighbors.
+- **Outcome** PROVED. Exact adversarial decoding requires and suffices that persistence be below .8.
+- **Why it stops** Held bits.
+- **Reopens if** Analog response.
+- **Where** [Proof](../03-research/phase-2240-response-transfer/LAW.md)
+
+### 2240-3 — Band
+- **Target** Can preparation be positive-band?
+- **Idea** Orthogonalize filtered modes. Bound capture slew.
+- **Outcome** PROVED. A finite positive band and explicit slew suffice.
+- **Why it stops** Cold sea.
+- **Reopens if** Thermal preparation.
+- **Where** [Proof](../03-research/phase-2240-response-transfer/LAW.md)
+
+### 2240-4 — Tangent
+- **Target** Do derivatives transfer?
+- **Idea** Use Jordan decomposition. Bound channel derivatives.
+- **Outcome** PROVED. Bounded tests have tangent errors below 1e-23.
+- **Why it stops** Specified parameters.
+- **Reopens if** Additional nuisance.
+- **Where** [Proof](../03-research/phase-2240-response-transfer/LAW.md)
+
+### 2240-5 — Repair
+- **Target** Can nuisance leakage be canceled?
+- **Idea** Use four reference tests. Invert the perturbed Jacobian.
+- **Outcome** PROVED. Small test corrections restore exact nuisance orthogonality.
+- **Why it stops** Local score.
+- **Reopens if** Singular reference.
+- **Where** [Proof](../03-research/phase-2240-response-transfer/LAW.md)
+
+### 2240-6 — Information
+- **Target** How much survives?
+- **Idea** Bound the second moment. Project the score.
+- **Outcome** PROVED. The repaired slope gives an efficient information bound.
+- **Why it stops** Finite nuisance family.
+- **Reopens if** Nonparametric drift.
+- **Where** [Proof](../03-research/phase-2240-response-transfer/LAW.md)
+
+### 2240-7 — Scope
+- **Target** Can memory restore offset ambiguity?
+- **Idea** Compensate phases before collection. Compare inputs.
+- **Outcome** NO-GO. Independent source offsets still hide the angle.
+- **Why it stops** Unrestricted shifts.
+- **Reopens if** Calibrated relative paths.
+- **Where** [Proof](../03-research/phase-2240-response-transfer/LAW.md)
+
+### 2240-8 — Replay
+- **Target** Do both gates pass?
+- **Idea** Check rational constants. Transfer prior risk.
+- **Outcome** NUMERICAL. Finite-slew positive-band capture and decodable counter memory certify efficient information at least 2511.336 and quarter-turn failure below .125 under the stated contract.
+- **Why it stops** Conditional model.
+- **Reopens if** Thermal preparation.
+- **Where** [Proof](../03-research/phase-2240-response-transfer/LAW.md)

@@ -1,0 +1,3 @@
+normalized slope and second moment floors times 1e15 563406259671 126387
+transfer TV ceiling times 1e33 386
+efficient information floor in thousandths 2511336

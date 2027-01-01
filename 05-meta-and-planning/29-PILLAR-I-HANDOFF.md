@@ -464,3 +464,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2238](../03-research/phase-2238-static-exchange/LAW.md) A fixed ten-output analyzer with balanced input reversal and one reference block certifies uniform efficient information at least 2779.432 versus 2500 under common offset. Priority open.
 
 [2239](../03-research/phase-2239-distributed-offset/LAW.md) Distributed references certify quarter-turn failure at most 0.124422 and uniform local information at least 2511.535 under a common offset. Priority open.
+
+[2240](../03-research/phase-2240-response-transfer/LAW.md) Finite-slew positive-band capture and decodable counter memory certify efficient information at least 2511.336 and quarter-turn failure below .125 under the stated contract. Priority open.

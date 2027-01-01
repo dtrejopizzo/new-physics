@@ -1,0 +1,2 @@
+# Bibliography
+Read after design. On 2027-01-01 searched local GS quant-ph index copies /tmp/1828-physics-audit.md and /tmp/1829-earlier.md for electron quantum optics, single-electron detection and waveguide transfer. M. Shigefuji et al., Efficient low-energy single-electron detection using a large-area superconducting microstrip (2023), [2301.11212](https://arxiv.org/abs/2301.11212), title lead only. No hardware parameters borrowed. Version, full text and priority unchecked.
