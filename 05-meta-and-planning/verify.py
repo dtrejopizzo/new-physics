@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2335-shrinking-exposure/checks/control.py": ("6675544c1941a1a07277b1e3d8acb55e8aad3a69cff9cfebcc0b174cc1cd68a8", "03-research/phase-2335-shrinking-exposure/experiments/control.txt"),
     "03-research/phase-2334-drifting-wiring/checks/control.py": ("b7b851afc2313a2013cecc63bee37213ba52884b34dfbe1e2ad7565639da4f3b", "03-research/phase-2334-drifting-wiring/experiments/control.txt"),
     "03-research/phase-2333-fixed-wiring/checks/control.py": ("3b15543504212c702f5cf218dc739ecaa624340b5a446296f8d8fb62e3b34b2c", "03-research/phase-2333-fixed-wiring/experiments/control.txt"),
     "03-research/phase-2332-correlated-masks/checks/control.py": ("dce7b063af741a7cb86d553d92ce4d59c0ec55f1446c1af0b2ac9490a2c1c694", "03-research/phase-2332-correlated-masks/experiments/control.txt"),

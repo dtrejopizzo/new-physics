@@ -11694,3 +11694,10 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | DW2334E | Root sample accuracy up to logs. | PROVED | DERIVED | [Proof](../03-research/phase-2334-drifting-wiring/LAW.md) |
 | DW2334F | Rare-count frontier preserved. | PROVED | DERIVED | [Proof](../03-research/phase-2334-drifting-wiring/LAW.md) |
 | DW2334G | 2304 basis identities, 144 weighted histories and 66 unweighted failures. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2334-drifting-wiring/LAW.md) |
+| SE2335A | Nonvanishing mask ceilings and physical slack. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2335-shrinking-exposure/LAW.md) |
+| SE2335B | Sharp consistency threshold and high-temperature power. | PROVED | DERIVED | [Proof](../03-research/phase-2335-shrinking-exposure/LAW.md) |
+| SE2335C | Full-history variation bounded at square-root exposure scale. | PROVED | DERIVED | [Proof](../03-research/phase-2335-shrinking-exposure/LAW.md) |
+| SE2335D | Effective lower powers one eighth and α/2. | PROVED | DERIVED | [Proof](../03-research/phase-2335-shrinking-exposure/LAW.md) |
+| SE2335E | Calibration transfers with effective sample count. | PROVED | DERIVED | [Proof](../03-research/phase-2335-shrinking-exposure/LAW.md) |
+| SE2335F | Upper effective power min(1/8,2α/5). | PROVED | DERIVED | [Proof](../03-research/phase-2335-shrinking-exposure/LAW.md) |
+| SE2335G | 225 masks and 625 matched mixtures. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2335-shrinking-exposure/LAW.md) |

@@ -4782,3 +4782,5 @@ d8950e6194566b08b844b57f6be24062082ccbfff1fb831c4bd3dea5e812aa9f  03-research/ph
 9ea9afffd87052794fbbd182011519108579912a01470262ccde573d45ab646f  03-research/phase-2333-fixed-wiring/experiments/control.txt
 b7b851afc2313a2013cecc63bee37213ba52884b34dfbe1e2ad7565639da4f3b  03-research/phase-2334-drifting-wiring/checks/control.py
 62062e3299b6ca98b49a7193878286e0490cf7dbc1a3d6469985dc87b29b0def  03-research/phase-2334-drifting-wiring/experiments/control.txt
+6675544c1941a1a07277b1e3d8acb55e8aad3a69cff9cfebcc0b174cc1cd68a8  03-research/phase-2335-shrinking-exposure/checks/control.py
+56f6871c3fb54d022a961da0761465783a017f69c0d67d2a0ebb11e24562a708  03-research/phase-2335-shrinking-exposure/experiments/control.txt

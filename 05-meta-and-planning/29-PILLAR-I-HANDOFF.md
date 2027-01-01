@@ -660,3 +660,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2333](../03-research/phase-2333-fixed-wiring/LAW.md) Stable vacancy ratios permit fixed wiring at positive margin. At nonpositive margin even a disclosed stationary mask can destroy consistency. Priority open.
 
 [2334](../03-research/phase-2334-drifting-wiring/LAW.md) Fixed wiring matches the routed bin rate at fixed positive margin even with arbitrary predictable vacancy-ratio drift. Priority open.
+
+[2335](../03-research/phase-2335-shrinking-exposure/LAW.md) With hidden dropout slack, fixed wiring is consistent exactly when √n g tends to positive infinity. High-temperature power uses n g² effective attempts. Priority open.

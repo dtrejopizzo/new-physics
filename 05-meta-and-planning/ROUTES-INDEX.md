@@ -76850,3 +76850,59 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Finite cases.
 - **Reopens if** Different gain law.
 - **Where** [Proof](../03-research/phase-2334-drifting-wiring/LAW.md)
+
+### 2335-1 — Scope
+- **Target** Scope
+- **Idea** Vary the margin. Permit hidden inactivity.
+- **Outcome** CONDITIONAL. Nonvanishing mask ceilings and physical slack.
+- **Why it stops** Private settings.
+- **Reopens if** Disclosed activity.
+- **Where** [Proof](../03-research/phase-2335-shrinking-exposure/LAW.md)
+
+### 2335-2 — Threshold
+- **Target** Threshold
+- **Idea** Compare effective counts. Retain routed benchmark.
+- **Outcome** PROVED. Sharp consistency threshold and high-temperature power.
+- **Why it stops** Low-temperature gap.
+- **Reopens if** Sharper calibration.
+- **Where** [Proof](../03-research/phase-2335-shrinking-exposure/LAW.md)
+
+### 2335-3 — Schedule
+- **Target** Schedule
+- **Idea** Mix active and inactive masks. Condition on both activity floors.
+- **Outcome** PROVED. Full-history variation bounded at square-root exposure scale.
+- **Why it stops** Hidden activity.
+- **Reopens if** Tagged blocks.
+- **Where** [Proof](../03-research/phase-2335-shrinking-exposure/LAW.md)
+
+### 2335-4 — Tests
+- **Target** Tests
+- **Idea** Match both single laws. Pair shifted thermal inputs.
+- **Outcome** PROVED. Effective lower powers one eighth and α/2.
+- **Why it stops** Product mixtures.
+- **Reopens if** Harder priors.
+- **Where** [Proof](../03-research/phase-2335-shrinking-exposure/LAW.md)
+
+### 2335-5 — Calibration
+- **Target** Calibration
+- **Idea** Stop at reduced exposure. Normalize quadratic sketches.
+- **Outcome** PROVED. Calibration transfers with effective sample count.
+- **Why it stops** Positive margin.
+- **Reopens if** Unknown floor.
+- **Where** [Proof](../03-research/phase-2335-shrinking-exposure/LAW.md)
+
+### 2335-6 — Signal
+- **Target** Signal
+- **Idea** Measure each cell reference. Normalize before alternating sums.
+- **Outcome** PROVED. Upper effective power min(1/8,2α/5).
+- **Why it stops** Bounded-bit cost.
+- **Reopens if** Improved variance.
+- **Where** [Proof](../03-research/phase-2335-shrinking-exposure/LAW.md)
+
+### 2335-7 — Checks
+- **Target** Checks
+- **Idea** Test mask constraints. Enumerate matched mixtures.
+- **Outcome** NUMERICAL. 225 masks and 625 matched mixtures.
+- **Why it stops** Finite checks.
+- **Reopens if** Different schedules.
+- **Where** [Proof](../03-research/phase-2335-shrinking-exposure/LAW.md)
