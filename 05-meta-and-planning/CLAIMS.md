@@ -11049,3 +11049,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | DF2256F | Causal upper is below fixed lower. | PROVED | DERIVED | [Proof](../03-research/phase-2256-decaying-phase-field/LAW.md) |
 | DF2256G | A positive aliasing floor persists. | NO-GO | DERIVED | [Proof](../03-research/phase-2256-decaying-phase-field/LAW.md) |
 | DF2256H | At 100000 attempts causal readout saves over 8.37 percent in integrated minimax risk under bounded phase variation and signal decay. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2256-decaying-phase-field/LAW.md) |
+| ST2257A | Prefixes control signal access. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2257-serial-timestamp/LAW.md) |
+| ST2257B | The capped floor is twice one minus sinc. | PROVED | DERIVED | [Proof](../03-research/phase-2257-serial-timestamp/LAW.md) |
+| ST2257C | Variance costs K divided by surviving coherent exposure up to constants. | PROVED | DERIVED | [Proof](../03-research/phase-2257-serial-timestamp/LAW.md) |
+| ST2257D | Only finer hits distinguish each sign. | PROVED | DERIVED | [Proof](../03-research/phase-2257-serial-timestamp/LAW.md) |
+| ST2257E | The crossing law E holds for arbitrary decay schedules. | PROVED | DERIVED | [Proof](../03-research/phase-2257-serial-timestamp/LAW.md) |
+| ST2257F | Serial risk exponent equals 2/(3+log₂(1/h)). | PROVED | DERIVED | [Proof](../03-research/phase-2257-serial-timestamp/LAW.md) |
+| ST2257G | Retrospective access restores the direct exponent. | NO-GO | DERIVED | [Proof](../03-research/phase-2257-serial-timestamp/LAW.md) |
+| ST2257H | Seven bits per sector cross the ten ppm floor at unit slope. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2257-serial-timestamp/LAW.md) |

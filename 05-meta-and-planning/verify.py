@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2257-serial-timestamp/checks/control.py": ("1f14b00522761b2f78af04a5145be0cb54a5da4d3b23fb3d8155fd97e7b2327a", "03-research/phase-2257-serial-timestamp/experiments/control.txt"),
     "03-research/phase-2256-decaying-phase-field/checks/control.py": ("4b775d539cca22f76482278f49c6d54ce522be23374b2bc3bed572a45e7852ee", "03-research/phase-2256-decaying-phase-field/experiments/control.txt"),
     "03-research/phase-2255-causal-tag-tree/checks/control.py": ("86518c0e3dd6acafc8641ef1b91b59ed303fa21803c088250f1432da9f590b38", "03-research/phase-2255-causal-tag-tree/experiments/control.txt"),
     "03-research/phase-2254-noisy-tag-memory/checks/control.py": ("2e38b1091dfd7f7aa96ab455cb7028a0395283696dbc1739533f717270cb5724", "03-research/phase-2254-noisy-tag-memory/experiments/control.txt"),

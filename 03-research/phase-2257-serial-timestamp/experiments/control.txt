@@ -1,0 +1,5 @@
+squared transmission 1 crossing 6 best bound depth 2 upper ppm 10911
+squared transmission 1/2 crossing 4 best bound depth 1 upper ppm 26520
+squared transmission 1/4 crossing 3 best bound depth 1 upper ppm 32271
+squared transmission 1/16 crossing 2 best bound depth 1 upper ppm 66777
+ten ppm infinite-data threshold: 7 bits per sector

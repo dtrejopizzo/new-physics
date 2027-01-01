@@ -71690,3 +71690,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Specified box.
 - **Reopens if** Physical calibration.
 - **Where** [Proof](../03-research/phase-2256-decaying-phase-field/LAW.md)
+
+### 2257-1 — Clock
+- **Target** Which access?
+- **Idea** Specify serial bits. Price retained coherence.
+- **Outcome** CONDITIONAL. Prefixes control signal access.
+- **Why it stops** Classical timing.
+- **Reopens if** Coherent clock.
+- **Where** [Proof](../03-research/phase-2257-serial-timestamp/LAW.md)
+
+### 2257-2 — Floor
+- **Target** What floor?
+- **Idea** Bound cell modulus. Reverse ramps.
+- **Outcome** PROVED. The capped floor is twice one minus sinc.
+- **Why it stops** Equal cells.
+- **Reopens if** Nonuniform cells.
+- **Where** [Proof](../03-research/phase-2257-serial-timestamp/LAW.md)
+
+### 2257-3 — Upper
+- **Target** What upper bound?
+- **Idea** Randomize parity. Normalize empirical vectors.
+- **Outcome** PROVED. Variance costs K divided by surviving coherent exposure up to constants.
+- **Why it stops** Stable gain.
+- **Reopens if** Gain drift.
+- **Where** [Proof](../03-research/phase-2257-serial-timestamp/LAW.md)
+
+### 2257-4 — Tents
+- **Target** Can adaptive depths help?
+- **Idea** Hide signed tents. Sum conditional divergence.
+- **Outcome** PROVED. Only finer hits distinguish each sign.
+- **Why it stops** Prefix clock.
+- **Reopens if** Shifted thresholds.
+- **Where** [Proof](../03-research/phase-2257-serial-timestamp/LAW.md)
+
+### 2257-5 — Crossing
+- **Target** Which rate?
+- **Idea** Pair neighbors. Match a crossing depth.
+- **Outcome** PROVED. The crossing law E holds for arbitrary decay schedules.
+- **Why it stops** Constant factors.
+- **Reopens if** Sharp constants.
+- **Where** [Proof](../03-research/phase-2257-serial-timestamp/LAW.md)
+
+### 2257-6 — Exponent
+- **Target** What latency price?
+- **Idea** Insert exponential decay. Solve the crossing.
+- **Outcome** PROVED. Serial risk exponent equals 2/(3+log₂(1/h)).
+- **Why it stops** Fixed bit duration.
+- **Reopens if** Parallel clocks.
+- **Where** [Proof](../03-research/phase-2257-serial-timestamp/LAW.md)
+
+### 2257-7 — Order
+- **Target** Is slowdown universal?
+- **Idea** Read parity early. Attach labels later.
+- **Outcome** NO-GO. Retrospective access restores the direct exponent.
+- **Why it stops** Buffer free.
+- **Reopens if** Buffer costs.
+- **Where** [Proof](../03-research/phase-2257-serial-timestamp/LAW.md)
+
+### 2257-8 — Bits
+- **Target** What resolution?
+- **Idea** Bound sine remainders. Compare adjacent depths.
+- **Outcome** NUMERICAL. Seven bits per sector cross the ten ppm floor at unit slope.
+- **Why it stops** Infinite data.
+- **Reopens if** Finite certification.
+- **Where** [Proof](../03-research/phase-2257-serial-timestamp/LAW.md)
