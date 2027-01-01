@@ -426,3 +426,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2219](../03-research/phase-2219-coherent-reset/LAW.md) The complete reset comparison costs the square of one plus the sum of accessible singular amplitudes. Bath access sets a guard-independent floor. Priority open.
 
 [2220](../03-research/phase-2220-charge-quota/LAW.md) Global fixed charge attains the full channel comparison. Local charge pinching reduces it and a classical three-control anchor has an exact selective bank law. Priority open.
+
+[2221](../03-research/phase-2221-nonorthogonal-anchors/LAW.md) Noncommuting fixed-charge anchors admit exact selective tails. Equal one-label success can coexist with opposite large-quota limits. Priority open.

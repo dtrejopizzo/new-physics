@@ -1,0 +1,19 @@
+signal pairs 100000
+orthogonal threshold ppb 16088172 16088173
+eta 3/100 risk floor per quadrillion 6084458
+eta 1/20 risk floor per quadrillion 67152313
+eta 1/2 risk floor per quadrillion 988522292639668
+eta 1 risk floor per quadrillion 1000000000000000
+tetrahedral threshold ppb 48264517 48264518
+eta 3/100 risk floor per quadrillion 437573
+eta 1/20 risk floor per quadrillion 1080442
+eta 1/2 risk floor per quadrillion 228494833454
+eta 1 risk floor per quadrillion 273056328296
+flagged threshold ppb 48264517 48264518
+eta 3/100 risk floor per quadrillion 437573
+eta 1/20 risk floor per quadrillion 1080442
+eta 1/2 risk floor per quadrillion 1413133415754
+eta 1 risk floor per quadrillion 410134773977499
+power lower and visible upper ppm 992218 991808
+pointer attempts, simultaneous rails 86800000 1736
+guard bracket in thousandths 3253 3254

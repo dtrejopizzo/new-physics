@@ -10759,3 +10759,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | CQ2220F | The bank risk threshold gives the guard in the anchor model. | PROVED | DERIVED | [Proof](../03-research/phase-2220-charge-quota/LAW.md) |
 | CQ2220G | The complete comparison can be too conservative for classical anchors. | NO-GO | DERIVED | [Proof](../03-research/phase-2220-charge-quota/LAW.md) |
 | CQ2220H | The three-control intensity threshold exceeds .016088172. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2220-charge-quota/LAW.md) |
+| NA2221A | Only a root ensemble leaves each row. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2221-nonorthogonal-anchors/LAW.md) |
+| NA2221B | Worst three-control bank risk equals selected threshold guessing. | PROVED | DERIVED | [Proof](../03-research/phase-2221-nonorthogonal-anchors/LAW.md) |
+| NA2221C | An attainable confidence cap gives an exact binomial mixture. | PROVED | DERIVED | [Proof](../03-research/phase-2221-nonorthogonal-anchors/LAW.md) |
+| NA2221D | One electron in two modes attains confidence one half. | PROVED | DERIVED | [Proof](../03-research/phase-2221-nonorthogonal-anchors/LAW.md) |
+| NA2221E | Equal forced success admits opposite threshold limits. | PROVED | DERIVED | [Proof](../03-research/phase-2221-nonorthogonal-anchors/LAW.md) |
+| NA2221F | Average success fails as a posterior bound. | NO-GO | DERIVED | [Proof](../03-research/phase-2221-nonorthogonal-anchors/LAW.md) |
+| NA2221G | Scaled guard 3.254 suffices at one percent collection. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2221-nonorthogonal-anchors/LAW.md) |
+| NA2221H | Tetrahedral threshold exceeds .048264517. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2221-nonorthogonal-anchors/LAW.md) |

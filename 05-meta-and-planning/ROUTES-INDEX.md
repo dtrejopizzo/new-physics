@@ -69370,3 +69370,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Model inputs.
 - **Reopens if** Physical verification.
 - **Where** [Proof](../03-research/phase-2220-charge-quota/LAW.md)
+
+### 2221-1 — Model
+- **Target** Which anchor?
+- **Idea** Prepare one electron. Isolate its record.
+- **Outcome** CONDITIONAL. Only a root ensemble leaves each row.
+- **Why it stops** Fresh states.
+- **Reopens if** Memory.
+- **Where** [Proof](../03-research/phase-2221-nonorthogonal-anchors/LAW.md)
+
+### 2221-2 — Reduction
+- **Target** What is the operational risk?
+- **Idea** Map votes to guesses. Match using lost controls.
+- **Outcome** PROVED. Worst three-control bank risk equals selected threshold guessing.
+- **Why it stops** Single bank.
+- **Reopens if** Joint trigger.
+- **Where** [Proof](../03-research/phase-2221-nonorthogonal-anchors/LAW.md)
+
+### 2221-3 — Confidence
+- **Target** Can collective measurements help?
+- **Idea** Condition on other labels. Couple success counts.
+- **Outcome** PROVED. An attainable confidence cap gives an exact binomial mixture.
+- **Why it stops** Forced attainment.
+- **Reopens if** Abstention.
+- **Where** [Proof](../03-research/phase-2221-nonorthogonal-anchors/LAW.md)
+
+### 2221-4 — Tetrahedron
+- **Target** Which noncommuting realization?
+- **Idea** Use four tetrahedral states. Complete the isometry.
+- **Outcome** PROVED. One electron in two modes attains confidence one half.
+- **Why it stops** Equal attenuation.
+- **Reopens if** Unequal loss.
+- **Where** [Proof](../03-research/phase-2221-nonorthogonal-anchors/LAW.md)
+
+### 2221-5 — Limits
+- **Target** What determines the limit?
+- **Idea** Compare flagged and tetrahedral records. Bound tails.
+- **Outcome** PROVED. Equal forced success admits opposite threshold limits.
+- **Why it stops** Specified ensemble.
+- **Reopens if** Equal confidence.
+- **Where** [Proof](../03-research/phase-2221-nonorthogonal-anchors/LAW.md)
+
+### 2221-6 — Average
+- **Target** Can average success replace confidence?
+- **Idea** Evaluate finite risks. Check strict inequalities.
+- **Outcome** NO-GO. Average success fails as a posterior bound.
+- **Why it stops** Selective answers.
+- **Reopens if** Predetermined answers.
+- **Where** [Proof](../03-research/phase-2221-nonorthogonal-anchors/LAW.md)
+
+### 2221-7 — Guard
+- **Target** What guard?
+- **Idea** Invert survival. Price serial guards.
+- **Outcome** CONDITIONAL. Scaled guard 3.254 suffices at one percent collection.
+- **Why it stops** Trusted encoder.
+- **Reopens if** Leakage.
+- **Where** [Proof](../03-research/phase-2221-nonorthogonal-anchors/LAW.md)
+
+### 2221-8 — Replay
+- **Target** What threshold?
+- **Idea** Convolve binomials. Bisect rationally.
+- **Outcome** NUMERICAL. Tetrahedral threshold exceeds .048264517.
+- **Why it stops** Model only.
+- **Reopens if** Physical audit.
+- **Where** [Proof](../03-research/phase-2221-nonorthogonal-anchors/LAW.md)
