@@ -71946,3 +71946,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Order only.
 - **Reopens if** Finite reconstruction.
 - **Where** [Proof](../03-research/phase-2260-response-onset/LAW.md)
+
+### 2261-1 — Access
+- **Target** Which resource?
+- **Idea** Separate interval count from position. Fix the access order.
+- **Outcome** CONDITIONAL. Programmability is across attempts.
+- **Why it stops** Exact settings.
+- **Reopens if** Position jitter.
+- **Where** [Proof](../03-research/phase-2261-programmable-clock/LAW.md)
+
+### 2261-2 — Masses
+- **Target** Can masses replace times?
+- **Idea** Fit local polynomials. Bound their rescaled norms.
+- **Outcome** PROVED. Subdensity risk obeys B.
+- **Why it stops** Smooth response.
+- **Reopens if** Unknown smoothness.
+- **Where** [Proof](../03-research/phase-2261-programmable-clock/LAW.md)
+
+### 2261-3 — Price
+- **Target** What cost per label?
+- **Idea** Subsample bins. Difference cumulative reports.
+- **Outcome** PROVED. One split incurs an extra power of grid size.
+- **Why it stops** Bounded observations.
+- **Reopens if** Additional gates.
+- **Where** [Proof](../03-research/phase-2261-programmable-clock/LAW.md)
+
+### 2261-4 — Rates
+- **Target** Which upper rates?
+- **Idea** Transfer both errors. Balance grid scales.
+- **Outcome** PROVED. D gives achievable rates with calibration.
+- **Why it stops** Asymptotic.
+- **Reopens if** Finite constants.
+- **Where** [Proof](../03-research/phase-2261-programmable-clock/LAW.md)
+
+### 2261-5 — Floor
+- **Target** Can fixed grids identify?
+- **Idea** Intersect the cube with a kernel. Reverse saturated signs.
+- **Outcome** NO-GO. Fixed B leaves risk at least order B to the minus two.
+- **Why it stops** Deterministic partitions.
+- **Reopens if** Moving boundaries.
+- **Where** [Proof](../03-research/phase-2261-programmable-clock/LAW.md)
+
+### 2261-6 — Bump
+- **Target** Can blur hide a local change?
+- **Idea** Invert the Erlang operator on a bump. Cancel the integral.
+- **Outcome** PROVED. Only boundaries cutting the changed cell see the flip.
+- **Why it stops** Erlang submodel.
+- **Reopens if** Other kernels.
+- **Where** [Proof](../03-research/phase-2261-programmable-clock/LAW.md)
+
+### 2261-7 — Converse
+- **Target** Can histories help?
+- **Idea** Sum neighbor divergences. Count cuts per history.
+- **Outcome** PROVED. D is sharp even against adaptive thresholds.
+- **Why it stops** Individual access.
+- **Reopens if** Coherent readout.
+- **Where** [Proof](../03-research/phase-2261-programmable-clock/LAW.md)
+
+### 2261-8 — Control
+- **Target** Which checks?
+- **Idea** Verify mass matrices. Check endpoint jets.
+- **Outcome** NUMERICAL. Exact controls hold through order eight.
+- **Why it stops** Algebra only.
+- **Reopens if** Implementation.
+- **Where** [Proof](../03-research/phase-2261-programmable-clock/LAW.md)

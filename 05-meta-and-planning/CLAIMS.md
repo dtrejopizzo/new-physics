@@ -11081,3 +11081,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | RO2260F | Adaptive source calibration attains minimax phase risk of order N^(−2/(2m+3)) for finite onset order m with erased late reports. | PROVED | DERIVED | [Proof](../03-research/phase-2260-response-onset/LAW.md) |
 | RO2260G | Uniform consistency can fail without a positive lower trace. | NO-GO | DERIVED | [Proof](../03-research/phase-2260-response-onset/LAW.md) |
 | RO2260H | Two restricted onset classes separate with error below 0.000016 at 25000 attempts. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2260-response-onset/LAW.md) |
+| PC2261A | Programmability is across attempts. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2261-programmable-clock/LAW.md) |
+| PC2261B | Subdensity risk obeys B. | PROVED | DERIVED | [Proof](../03-research/phase-2261-programmable-clock/LAW.md) |
+| PC2261C | One split incurs an extra power of grid size. | PROVED | DERIVED | [Proof](../03-research/phase-2261-programmable-clock/LAW.md) |
+| PC2261D | D gives achievable rates with calibration. | PROVED | DERIVED | [Proof](../03-research/phase-2261-programmable-clock/LAW.md) |
+| PC2261E | Fixed B leaves risk at least order B to the minus two. | NO-GO | DERIVED | [Proof](../03-research/phase-2261-programmable-clock/LAW.md) |
+| PC2261F | Only boundaries cutting the changed cell see the flip. | PROVED | DERIVED | [Proof](../03-research/phase-2261-programmable-clock/LAW.md) |
+| PC2261G | D is sharp even against adaptive thresholds. | PROVED | DERIVED | [Proof](../03-research/phase-2261-programmable-clock/LAW.md) |
+| PC2261H | Exact controls hold through order eight. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2261-programmable-clock/LAW.md) |

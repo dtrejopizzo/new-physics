@@ -4634,3 +4634,5 @@ a49b55f6389fbbe54ccd7b0b99c3cdf0e384c7b4c3d823766604c3b81c5012d7  03-research/ph
 68e40d1d5be604eaca958be8acdf8a24c9bb3cca9c256c212dd30f293add2a35  03-research/phase-2259-blind-causal-response/experiments/control.txt
 ae8011aad1e2c212fc3d098986a50c9b5f110e0f2e731ab3307f53e0ae7b2e48  03-research/phase-2260-response-onset/checks/control.py
 d99a4aac204dfdf73bbe1cafb62d8d88c7945d2cb71d52aed8e7375ea81972bc  03-research/phase-2260-response-onset/experiments/control.txt
+747e026d215c7fb1a5299ce289fd2e332674b0aaa638ccceb875ccac605acf1b  03-research/phase-2261-programmable-clock/checks/control.py
+1fcdaf44e9abc96e25f00c16edf0afe6f8b17ed509579cd46a9503d5762baf28  03-research/phase-2261-programmable-clock/experiments/control.txt
