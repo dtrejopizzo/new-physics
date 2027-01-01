@@ -1,0 +1,2 @@
+# Prior screen
+Read before the proof. On 2027-01-01 the local GS physics index snapshot 1828-physics-audit.md was searched for collective dephasing and decoherence-free subspace. D. Farfurnik, R. M. Pettit, Z. Luo and E. Waks, [Single-shot readout of a solid-state spin in a decoherence-free subspace](https://arxiv.org/abs/2010.12140), 2020, indexed title only, adjacent protection vocabulary. No version or theorem reliance. Full texts, fermionic linear optics, W overlap, journal and citation priority remain unaudited.

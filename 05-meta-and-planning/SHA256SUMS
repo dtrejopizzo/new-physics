@@ -4662,3 +4662,5 @@ deb6ef026d0744262fa1d2792b09cf271b7b548e68c3d33397b2b0c91b86761f  03-research/ph
 ea3ca1767d98ae52811c3704eef18a2da8776279b5c44b9cc2d7f9b974e50c5e  03-research/phase-2273-rail-bell-frontier/experiments/control.txt
 a5ab203a69a642071ddc4df0c7a003e0660b1a232de0d164019512803da712fd  03-research/phase-2274-calibrated-rail-noise/checks/control.py
 3567e25444f7e74040a63f741fe383587a15e9e2ecf01b93ffb196d21a373d50  03-research/phase-2274-calibrated-rail-noise/experiments/control.txt
+6bc316bedc47fe451ac1da15e553306d11fd25c529a7453b10fc113bdba91ef7  03-research/phase-2275-carrier-hole-code/checks/control.py
+f557feb71cf47dfdf8e9c4036038b342659b72f3006a2de0eeccc7a3f07b294d  03-research/phase-2275-carrier-hole-code/experiments/control.txt

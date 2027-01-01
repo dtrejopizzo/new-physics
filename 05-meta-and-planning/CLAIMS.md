@@ -11193,3 +11193,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | CR2274F | A charged masked rail diagnostic plus envelope delay bound gives conditional Bell miss at most .007354 at .99 efficiency and reference error at most .0006. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2274-calibrated-rail-noise/LAW.md) |
 | CR2274G | Class-dependent response defeats transfer. | NO-GO | DERIVED | [Proof](../03-research/phase-2274-calibrated-rail-noise/LAW.md) |
 | CR2274H | Carrier accuracy and ramp feasibility remain open. | OPEN | DERIVED | [Proof](../03-research/phase-2274-calibrated-rail-noise/LAW.md) |
+| CH2275A | Coherent pre-drift access suffices. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2275-carrier-hole-code/LAW.md) |
+| CH2275B | Every corrected branch is scalar identity up to normalization. | PROVED | DERIVED | [Proof](../03-research/phase-2275-carrier-hole-code/LAW.md) |
+| CH2275C | At least m electrons for m preserved rail labels. | PROVED | DERIVED | [Proof](../03-research/phase-2275-carrier-hole-code/LAW.md) |
+| CH2275D | All risks agree under free ideal controls. | PROVED | DERIVED | [Proof](../03-research/phase-2275-carrier-hole-code/LAW.md) |
+| CH2275E | Sharp squared Slater overlap 27/64. | PROVED | DERIVED | [Proof](../03-research/phase-2275-carrier-hole-code/LAW.md) |
+| CH2275F | All sixteen corrections agree. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2275-carrier-hole-code/LAW.md) |
+| CH2275G | Uniform differential phases erase rail coherence. | NO-GO | DERIVED | [Proof](../03-research/phase-2275-carrier-hole-code/LAW.md) |
+| CH2275H | Medium attribution remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2275-carrier-hole-code/LAW.md) |

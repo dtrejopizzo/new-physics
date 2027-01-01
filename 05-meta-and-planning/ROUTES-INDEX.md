@@ -72842,3 +72842,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** No physical validation.
 - **Reopens if** Carrier model.
 - **Where** [Proof](../03-research/phase-2274-calibrated-rail-noise/LAW.md)
+
+### 2275-1 — Source
+- **Target** What access is needed?
+- **Idea** Attach complementary holes. Control swaps by rail.
+- **Outcome** CONDITIONAL. Coherent pre-drift access suffices.
+- **Why it stops** Requires controlled exchange.
+- **Reopens if** Physical source model.
+- **Where** [Proof](../03-research/phase-2275-carrier-hole-code/LAW.md)
+
+### 2275-2 — Decoder
+- **Target** Can all records be retained?
+- **Idea** Mix holes. Correct by missing port.
+- **Outcome** PROVED. Every corrected branch is scalar identity up to normalization.
+- **Why it stops** Identical envelopes.
+- **Reopens if** Unequal packets.
+- **Where** [Proof](../03-research/phase-2275-carrier-hole-code/LAW.md)
+
+### 2275-3 — Charge
+- **Target** Minimum total charge?
+- **Idea** Average phases. Resolve each count sector.
+- **Outcome** PROVED. At least m electrons for m preserved rail labels.
+- **Why it stops** No bypass encoding.
+- **Reopens if** Label transfer.
+- **Where** [Proof](../03-research/phase-2275-carrier-hole-code/LAW.md)
+
+### 2275-4 — Risk
+- **Target** Does estimation survive?
+- **Idea** Simulate both experiments. Compare continuous scores.
+- **Outcome** PROVED. All risks agree under free ideal controls.
+- **Why it stops** Unpriced gates.
+- **Reopens if** Restricted controls.
+- **Where** [Proof](../03-research/phase-2275-carrier-hole-code/LAW.md)
+
+### 2275-5 — Slater
+- **Target** Can passive mixing prepare the source?
+- **Idea** Resolve principal angles. Average extremes.
+- **Outcome** PROVED. Sharp squared Slater overlap 27/64.
+- **Why it stops** Fixed particle Slaters.
+- **Reopens if** Paired inputs.
+- **Where** [Proof](../03-research/phase-2275-carrier-hole-code/LAW.md)
+
+### 2275-6 — Signs
+- **Target** Check signs?
+- **Idea** Expand minors. Enumerate charges.
+- **Outcome** NUMERICAL. All sixteen corrections agree.
+- **Why it stops** Four ports.
+- **Reopens if** Changed convention.
+- **Where** [Proof](../03-research/phase-2275-carrier-hole-code/LAW.md)
+
+### 2275-7 — Drift
+- **Target** Does independent spin drift cancel?
+- **Idea** Average residuals. Test relative phase.
+- **Outcome** NO-GO. Uniform differential phases erase rail coherence.
+- **Why it stops** Worst case drift.
+- **Reopens if** Correlated drift.
+- **Where** [Proof](../03-research/phase-2275-carrier-hole-code/LAW.md)
+
+### 2275-8 — Attribution
+- **Target** Can interactions be attributed?
+- **Idea** Audit source. Track added correlations.
+- **Outcome** OPEN. Medium attribution remains open.
+- **Why it stops** Source already correlated.
+- **Reopens if** Matched control.
+- **Where** [Proof](../03-research/phase-2275-carrier-hole-code/LAW.md)
