@@ -11250,3 +11250,9 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | RC2280M | Adaptive KL bounded by order N h¹³ plus N² h¹¹/K³ under the recursion condition. | PROVED | DERIVED | [Proof](../03-research/phase-2280-replicated-correction/ADAPTIVE.md) |
 | RC2280N | Threshold infimum at least 3/7 even for adaptive policies. | PROVED | DERIVED | [Proof](../03-research/phase-2280-replicated-correction/ADAPTIVE.md) |
 | RC2280O | Moment, coverage, predictive chi-square and exponent checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2280-replicated-correction/ADAPTIVE.md) |
+| RC2280P | Admissible Walsh reciprocal has curvature of order inverse h. | PROVED | DERIVED | [Proof](../03-research/phase-2280-replicated-correction/PROJECTION.md) |
+| RC2280Q | Both conditional second moment matrices bounded by order m/K. | PROVED | DERIVED | [Proof](../03-research/phase-2280-replicated-correction/PROJECTION.md) |
+| RC2280R | Expected squared norm bounded by order N v times m to any fixed positive power. | PROVED | DERIVED | [Proof](../03-research/phase-2280-replicated-correction/PROJECTION.md) |
+| RC2280S | Required sixth-power variance fails for curvature-sensitive length-one correction above grid exponent two. | PROVED | DERIVED | [Proof](../03-research/phase-2280-replicated-correction/PROJECTION.md) |
+| RC2280T | Four Walsh sizes, 99 moment choices and eight adaptive identities pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2280-replicated-correction/PROJECTION.md) |
+| RC2280U | Threshold still in [3/7,1/2]. | OPEN | DERIVED | [Proof](../03-research/phase-2280-replicated-correction/PROJECTION.md) |

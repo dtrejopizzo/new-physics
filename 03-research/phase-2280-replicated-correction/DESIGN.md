@@ -6,3 +6,6 @@ Retain MD2279A at equal fixed regularity. Use intermediate ratios, independent f
 
 ## Follow-up decision before the adaptive converse
 After RC2280J, test the possibility that projected measurements evade the full-grid cost. Retain the original question and all adaptive masks. Compare the fixed-field argument of MD2279G against the predictive mixture itself, using independent local signs in both time directions. Require a uniform bound on posterior learning before invoking the mixture cancellation. Target a stricter impossibility interval below 1/2. Keep the phase open unless the original criterion holds.
+
+## Compressed residual decision
+After RC2280N test whether randomized masks can estimate the missing quadratic term at smaller variance. Use a local continuum submodel with A fixed and a Walsh pattern in reciprocal visibility. Compare arbitrary adaptive length-one residual probes against full-grid variance using a second derivative of the transcript law. Require local curvature accuracy only for this correction. Do not extend the converse to biased final angle estimators or unrestricted lengths.

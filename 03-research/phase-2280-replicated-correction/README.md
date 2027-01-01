@@ -13,3 +13,5 @@ OPEN
 Sharp regular order for equal exponents at least 1/2. The proposed extension to 3/7 fails its variance test. The threshold remains open. Read [proof](LAW.md) and [failed extension](ENDPOINT.md). Routes 2280-1 through 10.
 
 [Adaptive converse](ADAPTIVE.md), routes 2280-11 through 15, narrows the threshold interval to [3/7,1/2]. The endpoint and the question above remain open.
+
+[Projection obstruction](PROJECTION.md), routes 2280-16 through 21, rules out the desired intermediate variance under a curvature condition even for adaptive length-one masks. The angle threshold remains open.

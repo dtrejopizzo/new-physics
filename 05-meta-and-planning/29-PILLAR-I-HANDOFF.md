@@ -548,3 +548,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2280](../03-research/phase-2280-replicated-correction/LAW.md) Sharp regular order for equal exponents at least 1/2. The proposed extension to 3/7 fails its variance test. The threshold remains open. Priority open.
 
 [2280 adaptive converse](../03-research/phase-2280-replicated-correction/ADAPTIVE.md) narrows the threshold interval to [3/7,1/2]. Priority open.
+
+[2280 projection](../03-research/phase-2280-replicated-correction/PROJECTION.md) gives a method-specific lower bound. Priority open.

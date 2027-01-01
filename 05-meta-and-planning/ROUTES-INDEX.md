@@ -73298,3 +73298,51 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Finite checks.
 - **Reopens if** Changed prior.
 - **Where** [Proof](../03-research/phase-2280-replicated-correction/ADAPTIVE.md)
+
+### 2280-16 — Pattern
+- **Target** Can visibility create a high rank weight?
+- **Idea** Fix A. Perturb B with tents.
+- **Outcome** PROVED. Admissible Walsh reciprocal has curvature of order inverse h.
+- **Why it stops** Local submodel.
+- **Reopens if** Other weights.
+- **Where** [Proof](../03-research/phase-2280-replicated-correction/PROJECTION.md)
+
+### 2280-17 — Score
+- **Target** How does a mask probe this field?
+- **Idea** Differentiate click and miss laws. Modulate by Walsh signs.
+- **Outcome** PROVED. Both conditional second moment matrices bounded by order m/K.
+- **Why it stops** Length one.
+- **Reopens if** Nonlinear response.
+- **Where** [Proof](../03-research/phase-2280-replicated-correction/PROJECTION.md)
+
+### 2280-18 — Moment
+- **Target** Does feedback concentrate scores?
+- **Idea** Dilate the sum. Bound trace words.
+- **Outcome** PROVED. Expected squared norm bounded by order N v times m to any fixed positive power.
+- **Why it stops** Size condition.
+- **Reopens if** Sharper concentration.
+- **Where** [Proof](../03-research/phase-2280-replicated-correction/PROJECTION.md)
+
+### 2280-19 — Projection
+- **Target** Can adaptive sketches remove product noise?
+- **Idea** Differentiate the full transcript. Apply the curvature condition.
+- **Outcome** PROVED. Required sixth-power variance fails for curvature-sensitive length-one correction above grid exponent two.
+- **Why it stops** Intermediate statistic.
+- **Reopens if** Biased estimator or joint lengths.
+- **Where** [Proof](../03-research/phase-2280-replicated-correction/PROJECTION.md)
+
+### 2280-20 — Checks
+- **Target** Do algebra controls pass?
+- **Idea** Check Walsh identities. Expand likelihoods.
+- **Outcome** NUMERICAL. Four Walsh sizes, 99 moment choices and eight adaptive identities pass.
+- **Why it stops** Finite.
+- **Reopens if** Changed score.
+- **Where** [Proof](../03-research/phase-2280-replicated-correction/PROJECTION.md)
+
+### 2280-21 — Boundary
+- **Target** Does this settle the angle rate?
+- **Idea** Inspect target. Separate fixed angle from variable angle.
+- **Outcome** OPEN. Threshold still in [3/7,1/2].
+- **Why it stops** Fixed angle submodel.
+- **Reopens if** Matched full length mixtures.
+- **Where** [Proof](../03-research/phase-2280-replicated-correction/PROJECTION.md)

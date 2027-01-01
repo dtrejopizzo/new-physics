@@ -49,3 +49,22 @@ for i in range(127):
     assert exponent*(11+3/t)>=2 and 13*exponent>=1
     assert (2*exponent<Q(2,9))==(t<Q(3,7))
 print('adaptive converse: unit moments, 40 row covers, 11 predictive chi-squares, 127 exponent checks pass')
+
+for m in (2,4,8,16):
+    D=[[0 if j==0 else (-1)**bin(i&j).count('1') for j in range(m)] for i in range(m)]
+    assert sum(map(sum,D))==0
+    assert sum(d*(1+Q(d,8)) for row in D for d in row)==Q(m*(m-1),8)
+    for i,j in product(range(m),repeat=2):
+        assert sum(D[k][i]*D[k][j] for k in range(m))==m*(i==j and i>0)
+for i in range(1,100):
+    k=2+Q(i,300)
+    q=1+floor((k-1)/(4*k-8))
+    assert 14-4*k+(k-1)/q<6 and 3*k-2<9
+# Three binary draws, conditional affine likelihoods. Compare centered
+# differences with the cross-time derivative at each transcript.
+for y in product((-1,1),repeat=3):
+    a=[Q(y[0],5),Q(y[1]*(2+y[0]),7),Q(y[2]*(1-y[1]),9)]
+    def likelihood(z):
+        return (1+a[0]*z)*(1+a[1]*z)*(1+a[2]*z)
+    assert likelihood(1)+likelihood(-1)-2==2*sum(a[j]*sum(a[:j]) for j in range(3))
+print('Walsh curvature orders 2..16, 99 moment exponents, 8 adaptive likelihood identities pass')
