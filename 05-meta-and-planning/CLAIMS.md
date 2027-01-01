@@ -11185,3 +11185,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | RF2273F | Direct rail interference gives a .760668 conditional win floor with .99 efficiency, .005 unilateral supply and .04 unitary radius. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2273-rail-bell-frontier/LAW.md) |
 | RF2273G | Port populations alone cannot determine the required contrast. | NO-GO | DERIVED | [Proof](../03-research/phase-2273-rail-bell-frontier/LAW.md) |
 | RF2273H | Phase and mode calibration remain open. | OPEN | DERIVED | [Proof](../03-research/phase-2273-rail-bell-frontier/LAW.md) |
+| CR2274A | The model uses one stationary detected observable. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2274-calibrated-rail-noise/LAW.md) |
+| CR2274B | One waveform cannot control global operator error. | PROVED | DERIVED | [Proof](../03-research/phase-2274-calibrated-rail-noise/LAW.md) |
+| CR2274C | A continuous mask localizes the temporal operator. | PROVED | DERIVED | [Proof](../03-research/phase-2274-calibrated-rail-noise/LAW.md) |
+| CR2274D | C(E) controls the occupied matrix elements. | PROVED | DERIVED | [Proof](../03-research/phase-2274-calibrated-rail-noise/LAW.md) |
+| CR2274E | The pre-ramp envelope penalty is bounded in E. | PROVED | DERIVED | [Proof](../03-research/phase-2274-calibrated-rail-noise/LAW.md) |
+| CR2274F | A charged masked rail diagnostic plus envelope delay bound gives conditional Bell miss at most .007354 at .99 efficiency and reference error at most .0006. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2274-calibrated-rail-noise/LAW.md) |
+| CR2274G | Class-dependent response defeats transfer. | NO-GO | DERIVED | [Proof](../03-research/phase-2274-calibrated-rail-noise/LAW.md) |
+| CR2274H | Carrier accuracy and ramp feasibility remain open. | OPEN | DERIVED | [Proof](../03-research/phase-2274-calibrated-rail-noise/LAW.md) |

@@ -1,0 +1,13 @@
+false pass and good rejection upper ppm 507 794
+mode and timing penalty upper ppm 14335 1543
+eff 99/100 win floor ppm 760572 miss upper ppm 7354
+eff 199/200 win floor ppm 762809 miss upper ppm 1646
+eff 1 win floor ppm 765067 miss upper ppm 1521
+null upper ppm 4595
+pilot fail ppm 727
+error 9/2000 mode cost upper ppm 14335
+eff 99/100 win floor ppm 757788 Bell tail ppm 166339
+eff 199/200 win floor ppm 759996 Bell tail ppm 13111
+error 3/5000 mode cost upper ppm 3541
+eff 99/100 win floor ppm 760572 Bell tail ppm 5835
+eff 199/200 win floor ppm 762809 Bell tail ppm 127

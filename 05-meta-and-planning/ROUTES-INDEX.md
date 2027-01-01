@@ -72778,3 +72778,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Ideal translation.
 - **Reopens if** Detector evidence.
 - **Where** [Proof](../03-research/phase-2273-rail-bell-frontier/LAW.md)
+
+### 2274-1 — Interface
+- **Target** Which apparatus?
+- **Idea** Allow temporal mixing. Charge diagnostic attempts.
+- **Outcome** CONDITIONAL. The model uses one stationary detected observable.
+- **Why it stops** Trusted reference.
+- **Reopens if** Drift.
+- **Where** [Proof](../03-research/phase-2274-calibrated-rail-noise/LAW.md)
+
+### 2274-2 — Reflection
+- **Target** Why mask?
+- **Idea** Reflect orthogonal modes. Compare reference statistics.
+- **Outcome** PROVED. One waveform cannot control global operator error.
+- **Why it stops** Unmodulated.
+- **Reopens if** Additional probes.
+- **Where** [Proof](../03-research/phase-2274-calibrated-rail-noise/LAW.md)
+
+### 2274-3 — Mask
+- **Target** Which modulation?
+- **Idea** Interpolate random phases. Average the observable.
+- **Outcome** PROVED. A continuous mask localizes the temporal operator.
+- **Why it stops** Exact controls.
+- **Reopens if** Switching error.
+- **Where** [Proof](../03-research/phase-2274-calibrated-rail-noise/LAW.md)
+
+### 2274-4 — Transfer
+- **Target** Does calibration transfer?
+- **Idea** Localize the field. Bound positive defects.
+- **Outcome** PROVED. C(E) controls the occupied matrix elements.
+- **Why it stops** Static input.
+- **Reopens if** Different pulse class.
+- **Where** [Proof](../03-research/phase-2274-calibrated-rail-noise/LAW.md)
+
+### 2274-5 — Delay
+- **Target** What delay is priced?
+- **Idea** Compare translated vectors. Bound trace loss.
+- **Outcome** PROVED. The pre-ramp envelope penalty is bounded in E.
+- **Why it stops** Carrier compensated.
+- **Reopens if** Carrier drift.
+- **Where** [Proof](../03-research/phase-2274-calibrated-rail-noise/LAW.md)
+
+### 2274-6 — Power
+- **Target** What power?
+- **Idea** Charge all slots. Bound diagnostic and Bell tails.
+- **Outcome** NUMERICAL. A charged masked rail diagnostic plus envelope delay bound gives conditional Bell miss at most .007354 at .99 efficiency and reference error at most .0006.
+- **Why it stops** Specified conditions.
+- **Reopens if** Measured hardware.
+- **Where** [Proof](../03-research/phase-2274-calibrated-rail-noise/LAW.md)
+
+### 2274-7 — Sign
+- **Target** Can the probe be substituted?
+- **Idea** Switch the analyzer sign. Compare diagnostic records.
+- **Outcome** NO-GO. Class-dependent response defeats transfer.
+- **Why it stops** Trusted station.
+- **Reopens if** Interleaved design.
+- **Where** [Proof](../03-research/phase-2274-calibrated-rail-noise/LAW.md)
+
+### 2274-8 — Costs
+- **Target** What remains?
+- **Idea** Audit timing. Separate carrier and envelope.
+- **Outcome** OPEN. Carrier accuracy and ramp feasibility remain open.
+- **Why it stops** No physical validation.
+- **Reopens if** Carrier model.
+- **Where** [Proof](../03-research/phase-2274-calibrated-rail-noise/LAW.md)

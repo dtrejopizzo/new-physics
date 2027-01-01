@@ -532,3 +532,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2272](../03-research/phase-2272-unfiltered-tag-bell/LAW.md) Reweighted preparation removes the four-mode flag and predicts at least .760870 wins with shared source absence and .98 detection. Priority open.
 
 [2273](../03-research/phase-2273-rail-bell-frontier/LAW.md) Direct rail interference gives a .760668 conditional win floor with .99 efficiency, .005 unilateral supply and .04 unitary radius. Priority open.
+
+[2274](../03-research/phase-2274-calibrated-rail-noise/LAW.md) A charged masked rail diagnostic plus envelope delay bound gives conditional Bell miss at most .007354 at .99 efficiency and reference error at most .0006. Priority open.

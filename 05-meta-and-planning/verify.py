@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2274-calibrated-rail-noise/checks/control.py": ("a5ab203a69a642071ddc4df0c7a003e0660b1a232de0d164019512803da712fd", "03-research/phase-2274-calibrated-rail-noise/experiments/control.txt"),
     "03-research/phase-2273-rail-bell-frontier/checks/control.py": ("deb6ef026d0744262fa1d2792b09cf271b7b548e68c3d33397b2b0c91b86761f", "03-research/phase-2273-rail-bell-frontier/experiments/control.txt"),
     "03-research/phase-2272-unfiltered-tag-bell/checks/control.py": ("8ee548a43dc8eb57c430958a07b8335fbe1fb128d8290e56a156b0d59faa61ba", "03-research/phase-2272-unfiltered-tag-bell/experiments/control.txt"),
     "03-research/phase-2271-lossy-tag-bell/checks/control.py": ("9050914a4338a73d9ad40ab3456b559f7a705d6e4009883e7d8e34121af3645b", "03-research/phase-2271-lossy-tag-bell/experiments/control.txt"),
