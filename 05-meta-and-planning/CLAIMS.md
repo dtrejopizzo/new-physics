@@ -11607,3 +11607,9 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | ST2321F | Directional order K^−2 with logarithmic slopes. | PROVED | DERIVED | [Proof](../03-research/phase-2321-shape-transfer/LAW.md) |
 | ST2321G | Nominal expected trace power. | PROVED | DERIVED | [Proof](../03-research/phase-2321-shape-transfer/LAW.md) |
 | ST2321H | Finite dyadic identities. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2321-shape-transfer/LAW.md) |
+| BT2322A | Stationary compact positive interval. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2322-blind-thermometry/LAW.md) |
+| BT2322B | Unique uniformly transverse temperature zero. | PROVED | DERIVED | [Proof](../03-research/phase-2322-blind-thermometry/LAW.md) |
+| BT2322C | Sharp blank temperature power one half up to logs. | PROVED | DERIVED | [Proof](../03-research/phase-2322-blind-thermometry/LAW.md) |
+| BT2322D | Both calibration bounds persist. | PROVED | DERIVED | [Proof](../03-research/phase-2322-blind-thermometry/LAW.md) |
+| BT2322E | Both fixed-temperature powers attained adaptively. | PROVED | DERIVED | [Proof](../03-research/phase-2322-blind-thermometry/LAW.md) |
+| BT2322F | 500 determinant and 3061 path controls. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2322-blind-thermometry/LAW.md) |

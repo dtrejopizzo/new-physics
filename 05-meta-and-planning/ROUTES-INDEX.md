@@ -76154,3 +76154,51 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** No continuum audit.
 - **Reopens if** Other scales.
 - **Where** [Proof](../03-research/phase-2321-shape-transfer/LAW.md)
+
+### 2322-1 — Scope
+- **Target** Scope
+- **Idea** Keep the Fermi origin fixed. Hide the common temperature.
+- **Outcome** CONDITIONAL. Stationary compact positive interval.
+- **Why it stops** Known origin.
+- **Reopens if** Unknown edge.
+- **Where** [Proof](../03-research/phase-2322-blind-thermometry/LAW.md)
+
+### 2322-2 — Zero
+- **Target** Zero
+- **Idea** Cancel the singular kernel. Compare determinants.
+- **Outcome** PROVED. Unique uniformly transverse temperature zero.
+- **Why it stops** Small fixed anchors.
+- **Reopens if** Wider anchors.
+- **Where** [Proof](../03-research/phase-2322-blind-thermometry/LAW.md)
+
+### 2322-3 — Thermometer
+- **Target** Thermometer
+- **Idea** Stop on integrated activity. Fit the determinant.
+- **Outcome** PROVED. Sharp blank temperature power one half up to logs.
+- **Why it stops** Stationary bath.
+- **Reopens if** Drifting temperature.
+- **Where** [Proof](../03-research/phase-2322-blind-thermometry/LAW.md)
+
+### 2322-4 — Calibration
+- **Target** Calibration
+- **Idea** Transfer complex oracle. Bound local errors separately.
+- **Outcome** PROVED. Both calibration bounds persist.
+- **Why it stops** Candidate close to truth.
+- **Reopens if** Unknown kernel family.
+- **Where** [Proof](../03-research/phase-2322-blind-thermometry/LAW.md)
+
+### 2322-5 — Inverse
+- **Target** Inverse
+- **Idea** Compare exact inverse multipliers. Then truncate.
+- **Outcome** PROVED. Both fixed-temperature powers attained adaptively.
+- **Why it stops** Positive temperature floor.
+- **Reopens if** Vanishing temperature.
+- **Where** [Proof](../03-research/phase-2322-blind-thermometry/LAW.md)
+
+### 2322-6 — Checks
+- **Target** Checks
+- **Idea** Check point determinants. Enumerate stops.
+- **Outcome** NUMERICAL. 500 determinant and 3061 path controls.
+- **Why it stops** Finite controls.
+- **Reopens if** Different rule.
+- **Where** [Proof](../03-research/phase-2322-blind-thermometry/LAW.md)
