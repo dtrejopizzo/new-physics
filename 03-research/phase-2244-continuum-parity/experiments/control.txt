@@ -1,0 +1,3 @@
+witness exponent 18 family error below 1e-7 per null
+integrated squared chord risk ceiling ppm 6876
+universal squared chord lower bound at 100000 1/565504

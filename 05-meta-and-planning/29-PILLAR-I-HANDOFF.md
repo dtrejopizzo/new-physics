@@ -472,3 +472,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2242](../03-research/phase-2242-causal-loading/LAW.md) Local thermal emitters remove vacancy heralding and retain information above 2511 with net charge above .909 per active cell under a full-line Markov model with spectral tails. Priority open.
 
 [2243](../03-research/phase-2243-adjoint-filter/LAW.md) A compact adjoint receiver preserves both comparison bounds for a rational link with calibrated unequal delays, but the residual timing allowance is impractically small. Priority open.
+
+[2244](../03-research/phase-2244-continuum-parity/LAW.md) A Lipschitz continuum phase has calibrated minimax squared risk of order n to the minus two thirds and admits a separate unconditional witness against local strings and convex quasifree states in the specified model. Priority open.

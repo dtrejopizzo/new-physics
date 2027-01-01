@@ -10944,3 +10944,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | AF2243F | The coupling integral remains fixed. | PROVED | DERIVED | [Proof](../03-research/phase-2243-adjoint-filter/LAW.md) |
 | AF2243G | Magnitude alone cannot ensure same-slot transfer. | NO-GO | DERIVED | [Proof](../03-research/phase-2243-adjoint-filter/LAW.md) |
 | AF2243H | A compact adjoint receiver preserves both comparison bounds for a rational link with calibrated unequal delays, but the residual timing allowance is impractically small. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2243-adjoint-filter/LAW.md) |
+| CP2244A | Stored repulsive phase gates generate a continuum phase family. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2244-continuum-parity/LAW.md) |
+| CP2244B | The restricted likelihood identifies the profile and has an explicit Fisher form. | PROVED | DERIVED | [Proof](../03-research/phase-2244-continuum-parity/LAW.md) |
+| CP2244C | Local and convex Gaussian nulls obey distinct modulus bounds. | PROVED | DERIVED | [Proof](../03-research/phase-2244-continuum-parity/LAW.md) |
+| CP2244D | Ten thousand preparations suffice at the stated visibility. | PROVED | DERIVED | [Proof](../03-research/phase-2244-continuum-parity/LAW.md) |
+| CP2244E | Calibrated disk risk decays at least as fast as n to the minus two thirds. | PROVED | DERIVED | [Proof](../03-research/phase-2244-continuum-parity/LAW.md) |
+| CP2244F | Even collective readout cannot improve the minimax exponent for state copies. | PROVED | DERIVED | [Proof](../03-research/phase-2244-continuum-parity/LAW.md) |
+| CP2244G | A single coherent temporal marginal retains nonconstant profile changes. | NO-GO | DERIVED | [Proof](../03-research/phase-2244-continuum-parity/LAW.md) |
+| CP2244H | A Lipschitz continuum phase has calibrated minimax squared risk of order n to the minus two thirds and admits a separate unconditional witness against local strings and convex quasifree states in the specified model. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2244-continuum-parity/LAW.md) |

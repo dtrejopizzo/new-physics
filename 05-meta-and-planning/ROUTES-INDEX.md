@@ -70850,3 +70850,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Tiny tolerance.
 - **Reopens if** Direct leakage model.
 - **Where** [Proof](../03-research/phase-2243-adjoint-filter/LAW.md)
+
+### 2244-1 — Source
+- **Target** What source?
+- **Idea** Apply controlled rail flips. Modulate one temporal branch.
+- **Outcome** CONDITIONAL. Stored repulsive phase gates generate a continuum phase family.
+- **Why it stops** Controlled modes.
+- **Reopens if** Propagating interaction.
+- **Where** [Proof](../03-research/phase-2244-continuum-parity/LAW.md)
+
+### 2244-2 — Fibres
+- **Target** What is identifiable?
+- **Idea** Average random settings. Resolve parity by time.
+- **Outcome** PROVED. The restricted likelihood identifies the profile and has an explicit Fisher form.
+- **Why it stops** Ideal timing.
+- **Reopens if** Timing blur.
+- **Where** [Proof](../03-research/phase-2244-continuum-parity/LAW.md)
+
+### 2244-3 — Nulls
+- **Target** What can mimic the witness?
+- **Idea** Factor deterministic responses. Bound the anomalous contraction.
+- **Outcome** PROVED. Local and convex Gaussian nulls obey distinct modulus bounds.
+- **Why it stops** Shared settings.
+- **Reopens if** Analyzer errors.
+- **Where** [Proof](../03-research/phase-2244-continuum-parity/LAW.md)
+
+### 2244-4 — Witness
+- **Target** How many trials?
+- **Idea** Test Cartesian components. Bound both tails.
+- **Outcome** PROVED. Ten thousand preparations suffice at the stated visibility.
+- **Why it stops** Independent trials.
+- **Reopens if** Drift.
+- **Where** [Proof](../03-research/phase-2244-continuum-parity/LAW.md)
+
+### 2244-5 — Risk
+- **Target** What is attainable?
+- **Idea** Bin reports. Estimate visibility independently.
+- **Outcome** PROVED. Calibrated disk risk decays at least as fast as n to the minus two thirds.
+- **Why it stops** Lipschitz profiles.
+- **Reopens if** Other smoothness.
+- **Where** [Proof](../03-research/phase-2244-continuum-parity/LAW.md)
+
+### 2244-6 — Converse
+- **Target** Can collective measurements improve the exponent?
+- **Idea** Encode local tents. Compare neighboring purifications.
+- **Outcome** PROVED. Even collective readout cannot improve the minimax exponent for state copies.
+- **Why it stops** No coherent oracle.
+- **Reopens if** Oracle access.
+- **Where** [Proof](../03-research/phase-2244-continuum-parity/LAW.md)
+
+### 2244-7 — Access
+- **Target** Is the entire phase hidden?
+- **Idea** Trace out stations. Inspect temporal coherence.
+- **Outcome** NO-GO. A single coherent temporal marginal retains nonconstant profile changes.
+- **Why it stops** Different access.
+- **Reopens if** Restricted temporal algebra.
+- **Where** [Proof](../03-research/phase-2244-continuum-parity/LAW.md)
+
+### 2244-8 — Replay
+- **Target** Do the tests fit?
+- **Idea** Price all shots. Bound risks rationally.
+- **Outcome** NUMERICAL. A Lipschitz continuum phase has calibrated minimax squared risk of order n to the minus two thirds and admits a separate unconditional witness against local strings and convex quasifree states in the specified model.
+- **Why it stops** Ideal readout.
+- **Reopens if** Finite efficiency.
+- **Where** [Proof](../03-research/phase-2244-continuum-parity/LAW.md)
