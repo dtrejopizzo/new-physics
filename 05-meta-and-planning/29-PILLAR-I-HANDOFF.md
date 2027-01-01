@@ -546,3 +546,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2279](../03-research/phase-2279-multiscale-damping/LAW.md) The regular exchange rate holds for equal damping exponents at least 3/5 and fails below 1/3 even with adaptive bounded lengths. Priority open.
 
 [2280](../03-research/phase-2280-replicated-correction/LAW.md) Sharp regular order for equal exponents at least 1/2. The proposed extension to 3/7 fails its variance test. The threshold remains open. Priority open.
+
+[2280 adaptive converse](../03-research/phase-2280-replicated-correction/ADAPTIVE.md) narrows the threshold interval to [3/7,1/2]. Priority open.

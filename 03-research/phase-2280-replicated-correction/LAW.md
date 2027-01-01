@@ -37,3 +37,5 @@ At deterministic P_i and known A_i≠0, replacing independent U_i V_i by U_i² a
 
 ## RC2280H · OPEN · Endpoint
 For t=3/7, k=7/3 and the relative fine noise guarantee at s comparable to h no longer shrinks. A fixed number of Taylor replicas is not justified there. The exact threshold in [1/3,1/2] remains open. See [endpoint budget](ENDPOINT.md) for a weaker rate.
+
+Update: [RC2280N](ADAPTIVE.md) strengthens the lower endpoint to 3/7.

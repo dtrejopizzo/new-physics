@@ -17,7 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
-    "03-research/phase-2280-replicated-correction/checks/control.py": ("3c3dd42d9c4c658aaf5d298a44043050bd8bc9323f233c528f83872ffe7beeb8", "03-research/phase-2280-replicated-correction/experiments/control.txt"),
+    "03-research/phase-2280-replicated-correction/checks/control.py": ("cb4996f939dd968449d6501c621bc157faaf7f51123cacac1066cfbfca9cc3ee", "03-research/phase-2280-replicated-correction/experiments/control.txt"),
     "03-research/phase-2279-multiscale-damping/checks/control.py": ("831be62c45d53bda903010001eafe9f95c44f2faf529d61369bec81dc43dd4f1", "03-research/phase-2279-multiscale-damping/experiments/control.txt"),
     "03-research/phase-2278-damped-exchange/checks/control.py": ("efcb264048b6f11e43374d1e8abd51fa7315bffcca86e236d9bb503e3d7340c9", "03-research/phase-2278-damped-exchange/experiments/control.txt"),
     "03-research/phase-2277-length-calibration/checks/control.py": ("805bb21565df7c1b65eedf9260d91e7337a11bd4f1d51d802a2c533ab6ab767d", "03-research/phase-2277-length-calibration/experiments/control.txt"),

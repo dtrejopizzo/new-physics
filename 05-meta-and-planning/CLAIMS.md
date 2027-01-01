@@ -11245,3 +11245,8 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | RC2280H | Infimum in [1/3,1/2]. | OPEN | DERIVED | [Proof](../03-research/phase-2280-replicated-correction/LAW.md) |
 | RC2280I | Upper exponent 2/(5+2/t) for 1/3<t<1/2. | PROVED | DERIVED | [Proof](../03-research/phase-2280-replicated-correction/ENDPOINT.md) |
 | RC2280J | Original split fails variance requirement below half toward 3/7. | NO-GO | DERIVED | [Proof](../03-research/phase-2280-replicated-correction/ENDPOINT.md) |
+| RC2280K | Continuous damping matches the mean through cubic order. | PROVED | DERIVED | [Proof](../03-research/phase-2280-replicated-correction/ADAPTIVE.md) |
+| RC2280L | Integrated predictive shift squared costs at most a constant times h⁵ H/K². | PROVED | DERIVED | [Proof](../03-research/phase-2280-replicated-correction/ADAPTIVE.md) |
+| RC2280M | Adaptive KL bounded by order N h¹³ plus N² h¹¹/K³ under the recursion condition. | PROVED | DERIVED | [Proof](../03-research/phase-2280-replicated-correction/ADAPTIVE.md) |
+| RC2280N | Threshold infimum at least 3/7 even for adaptive policies. | PROVED | DERIVED | [Proof](../03-research/phase-2280-replicated-correction/ADAPTIVE.md) |
+| RC2280O | Moment, coverage, predictive chi-square and exponent checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2280-replicated-correction/ADAPTIVE.md) |

@@ -73258,3 +73258,43 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Intermediate statistic only.
 - **Reopens if** Other design.
 - **Where** [Proof](../03-research/phase-2280-replicated-correction/ENDPOINT.md)
+
+### 2280-11 — Texture
+- **Target** Can continuous priors hide exchange?
+- **Idea** Interpolate signs on both axes. Preserve unit variance.
+- **Outcome** PROVED. Continuous damping matches the mean through cubic order.
+- **Why it stops** Only average contrast.
+- **Reopens if** Predictive comparison in 2280-12.
+- **Where** [Proof](../03-research/phase-2280-replicated-correction/ADAPTIVE.md)
+
+### 2280-12 — Prediction
+- **Target** What can the record predict?
+- **Idea** Partition vertex pairs by parity. Bound posterior shifts by entropy.
+- **Outcome** PROVED. Integrated predictive shift squared costs at most a constant times h⁵ H/K².
+- **Why it stops** Independent prior signs.
+- **Reopens if** Dependent textures.
+- **Where** [Proof](../03-research/phase-2280-replicated-correction/ADAPTIVE.md)
+
+### 2280-13 — Information
+- **Target** Can adaptive masks learn the texture?
+- **Idea** Track information increments. Compare predictive laws.
+- **Outcome** PROVED. Adaptive KL bounded by order N h¹³ plus N² h¹¹/K³ under the recursion condition.
+- **Why it stops** Integrated v.
+- **Reopens if** Extra time resolution.
+- **Where** [Proof](../03-research/phase-2280-replicated-correction/ADAPTIVE.md)
+
+### 2280-14 — Threshold
+- **Target** Where must regular scaling fail?
+- **Idea** Pair local hypotheses. Balance mesh sizes.
+- **Outcome** PROVED. Threshold infimum at least 3/7 even for adaptive policies.
+- **Why it stops** Endpoint unknown.
+- **Reopens if** Matching estimator or stronger prior.
+- **Where** [Proof](../03-research/phase-2280-replicated-correction/ADAPTIVE.md)
+
+### 2280-15 — Checks
+- **Target** Are control identities consistent?
+- **Idea** Enumerate signs. Test rational exponents.
+- **Outcome** NUMERICAL. Moment, coverage, predictive chi-square and exponent checks pass.
+- **Why it stops** Finite checks.
+- **Reopens if** Changed prior.
+- **Where** [Proof](../03-research/phase-2280-replicated-correction/ADAPTIVE.md)

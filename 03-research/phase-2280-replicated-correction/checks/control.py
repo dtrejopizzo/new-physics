@@ -23,3 +23,29 @@ for a in (Q(-1,6),Q(1,7)):
         assert sum((1-a/den)**j for j in range(m))/den==(1-(1-a/den)**m)/a
 
 print('200 scale checks, failed extension regression, signed square and reciprocal identities pass')
+
+from itertools import product
+# Rational unit-circle weight pairs stand for two fractional coordinates.
+for c,d in [(Q(3,5),Q(4,5)),(Q(5,13),Q(12,13))]:
+    weights=[i*j for i in (c,d) for j in (Q(8,17),Q(15,17))]
+    values=[sum(x*y for x,y in zip(row,weights)) for row in product((-1,1),repeat=4)]
+    assert sum(values)==sum(z**3 for z in values)==0
+    assert sum(z*z for z in values)==16 and max(map(abs,values))<=2
+for n in range(1,41):
+    for parity in (0,1):
+        rows=[i for j in range(parity,n,2) for i in (j,j+1)]
+        assert len(rows)==len(set(rows))
+# Exact chi-square for posterior predictive Bernoulli versus fair baseline.
+for b in range(11):
+    prob=Q(b,10)
+    eps=Q(1,32)
+    click=prob*(Q(1,2)+eps)+(1-prob)*(Q(1,2)-eps)
+    chi=4*(click-Q(1,2))**2
+    assert chi==4*(2*prob-1)**2*eps**2
+for i in range(127):
+    t=Q(1,3)+Q(i,756)
+    exponent=max(Q(1,13),2/(11+3/t))
+    assert exponent*(5+2/t)>1
+    assert exponent*(11+3/t)>=2 and 13*exponent>=1
+    assert (2*exponent<Q(2,9))==(t<Q(3,7))
+print('adaptive converse: unit moments, 40 row covers, 11 predictive chi-squares, 127 exponent checks pass')

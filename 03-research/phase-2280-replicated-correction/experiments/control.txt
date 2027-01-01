@@ -1,1 +1,2 @@
 200 scale checks, failed extension regression, signed square and reciprocal identities pass
+adaptive converse: unit moments, 40 row covers, 11 predictive chi-squares, 127 exponent checks pass
