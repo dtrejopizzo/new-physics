@@ -76202,3 +76202,51 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Finite controls.
 - **Reopens if** Different rule.
 - **Where** [Proof](../03-research/phase-2322-blind-thermometry/LAW.md)
+
+### 2323-1 — Scope
+- **Target** Scope
+- **Idea** Translate the preparation with the sea. Compare two targets.
+- **Outcome** CONDITIONAL. Energy budget relative to the common edge.
+- **Why it stops** Stationary baths.
+- **Reopens if** Independent edges.
+- **Where** [Proof](../03-research/phase-2323-edge-gauge/LAW.md)
+
+### 2323-2 — Equivalence
+- **Target** Equivalence
+- **Idea** Conjugate all CAR modes. Include failures and survival.
+- **Outcome** PROVED. Exact effective profile reduction.
+- **Why it stops** Common edge.
+- **Reopens if** Other detector outputs.
+- **Where** [Proof](../03-research/phase-2323-edge-gauge/LAW.md)
+
+### 2323-3 — Lab consistency
+- **Target** Lab consistency
+- **Idea** Cancel a common ramp. Separate pure targets.
+- **Outcome** NO-GO. No uniform lab consistency for fixed positive width and two flexible phases.
+- **Why it stops** Relative density survives.
+- **Reopens if** Phase reference.
+- **Where** [Proof](../03-research/phase-2323-edge-gauge/LAW.md)
+
+### 2323-4 — Reference
+- **Target** Reference
+- **Idea** Order two anchors. Fit the imaginary zero.
+- **Outcome** PROVED. One real rail recovers the common edge at root sample scale up to logs.
+- **Why it stops** Positive amplitude.
+- **Reopens if** Phase drift.
+- **Where** [Proof](../03-research/phase-2323-edge-gauge/LAW.md)
+
+### 2323-5 — Transfer
+- **Target** Transfer
+- **Idea** Remove fitted ramp. Bound dark and signal errors.
+- **Outcome** PROVED. Both targets recover nominal separate-shape power.
+- **Why it stops** Common edge.
+- **Reopens if** Independent edges.
+- **Where** [Proof](../03-research/phase-2323-edge-gauge/LAW.md)
+
+### 2323-6 — Checks
+- **Target** Checks
+- **Idea** Enumerate phase tuples. Compare pure overlaps.
+- **Outcome** NUMERICAL. 1024 tuples and four exact gaps.
+- **Why it stops** Finite cycles.
+- **Reopens if** Changed reference group.
+- **Where** [Proof](../03-research/phase-2323-edge-gauge/LAW.md)

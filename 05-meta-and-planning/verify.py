@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2323-edge-gauge/checks/control.py": ("9bf04e7f1716643570522798707582a813592bbf6f27ad57a58fc96dc5f771a2", "03-research/phase-2323-edge-gauge/experiments/control.txt"),
     "03-research/phase-2322-blind-thermometry/checks/control.py": ("1c3648dd1b4687cedd1d69e3867a1970faf99b189b444d06d5077762c3b80f29", "03-research/phase-2322-blind-thermometry/experiments/control.txt"),
     "03-research/phase-2321-shape-transfer/checks/control.py": ("ccfb00cacdbf96ef11459a489eaaff8ace01ff7123abe20c6d977fbef9e9f4f2", "03-research/phase-2321-shape-transfer/experiments/control.txt"),
     "03-research/phase-2320-drift-calibration/checks/control.py": ("ee0cbbdbc832802bcd98b370715c0b00b6ec7ae1860dad1afebae7a4f19ddd6e", "03-research/phase-2320-drift-calibration/experiments/control.txt"),

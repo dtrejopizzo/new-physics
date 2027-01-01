@@ -636,3 +636,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2321](../03-research/phase-2321-shape-transfer/LAW.md) Separate amplitude or phase uncertainty preserves the nominal bare pair power min(1/10,α/2) up to logarithms under predictable drift. Priority open.
 
 [2322](../03-research/phase-2322-blind-thermometry/LAW.md) Unknown stationary temperature on a compact positive interval preserves both bare pair powers under private settings. Priority open.
+
+[2323](../03-research/phase-2323-edge-gauge/LAW.md) A common unknown Fermi edge leaves relative recovery intact but imposes a laboratory error floor with two free phases. One phase-calibrated rail restores the separate-shape power. Priority open.

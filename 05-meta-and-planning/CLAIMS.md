@@ -11613,3 +11613,9 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | BT2322D | Both calibration bounds persist. | PROVED | DERIVED | [Proof](../03-research/phase-2322-blind-thermometry/LAW.md) |
 | BT2322E | Both fixed-temperature powers attained adaptively. | PROVED | DERIVED | [Proof](../03-research/phase-2322-blind-thermometry/LAW.md) |
 | BT2322F | 500 determinant and 3061 path controls. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2322-blind-thermometry/LAW.md) |
+| EG2323A | Energy budget relative to the common edge. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2323-edge-gauge/LAW.md) |
+| EG2323B | Exact effective profile reduction. | PROVED | DERIVED | [Proof](../03-research/phase-2323-edge-gauge/LAW.md) |
+| EG2323C | No uniform lab consistency for fixed positive width and two flexible phases. | NO-GO | DERIVED | [Proof](../03-research/phase-2323-edge-gauge/LAW.md) |
+| EG2323D | One real rail recovers the common edge at root sample scale up to logs. | PROVED | DERIVED | [Proof](../03-research/phase-2323-edge-gauge/LAW.md) |
+| EG2323E | Both targets recover nominal separate-shape power. | PROVED | DERIVED | [Proof](../03-research/phase-2323-edge-gauge/LAW.md) |
+| EG2323F | 1024 tuples and four exact gaps. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2323-edge-gauge/LAW.md) |
