@@ -11638,3 +11638,10 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | SC2326C | Both rails jointly admit the common history comparison. | PROVED | DERIVED | [Proof](../03-research/phase-2326-common-carrier/LAW.md) |
 | SC2326D | Fixed bin gap of order at least K^(−2α) divided by log cubed. | PROVED | DERIVED | [Proof](../03-research/phase-2326-common-carrier/LAW.md) |
 | SC2326E | 625 product and 625 reflection controls. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2326-common-carrier/LAW.md) |
+| BC2327A | Normalized bare late bin. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2327-bin-contraction/LAW.md) |
+| BC2327B | Strict power separation above one. | PROVED | DERIVED | [Proof](../03-research/phase-2327-bin-contraction/LAW.md) |
+| BC2327C | O(m²) product labels per separated term. | PROVED | DERIVED | [Proof](../03-research/phase-2327-bin-contraction/LAW.md) |
+| BC2327D | Sampling costs P²/√n plus P n^(−2/5) before thermal factors. | PROVED | DERIVED | [Proof](../03-research/phase-2327-bin-contraction/LAW.md) |
+| BC2327E | Single correction error P n^(−2/5) up to logs. | PROVED | DERIVED | [Proof](../03-research/phase-2327-bin-contraction/LAW.md) |
+| BC2327F | Achievable exponent min(1/6,2α/5). | PROVED | DERIVED | [Proof](../03-research/phase-2327-bin-contraction/LAW.md) |
+| BC2327G | 128 projections and 56730 allocation checks. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2327-bin-contraction/LAW.md) |

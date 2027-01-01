@@ -644,3 +644,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2325](../03-research/phase-2325-phase-moment/LAW.md) Distinct unknown amplitudes preserve the differential shift power one half up to logs and the proportional phase mismatch floor. Priority open.
 
 [2326](../03-research/phase-2326-common-carrier/LAW.md) Exact profile sharing preserves the complex state penalty. A fixed late-bin probability has the same power for 0 < θ ≤ 1. Priority open.
+
+[2327](../03-research/phase-2327-bin-contraction/LAW.md) Direct late-bin recovery beats full-state power for θ above one and matches the thermal converse through 2+√3. Priority open.

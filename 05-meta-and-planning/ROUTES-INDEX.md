@@ -76402,3 +76402,59 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Finite checks.
 - **Reopens if** Changed comparison.
 - **Where** [Proof](../03-research/phase-2326-common-carrier/LAW.md)
+
+### 2327-1 — Scope
+- **Target** Scope
+- **Idea** Keep the aperture. Estimate one event.
+- **Outcome** CONDITIONAL. Normalized bare late bin.
+- **Why it stops** Known temperature interval.
+- **Reopens if** Other bath.
+- **Where** [Proof](../03-research/phase-2327-bin-contraction/LAW.md)
+
+### 2327-2 — Separation
+- **Target** Separation
+- **Idea** Compare scalar and state rates. Use the fixed-event converse.
+- **Outcome** PROVED. Strict power separation above one.
+- **Why it stops** Optimal scalar exponent above 2+√3 open.
+- **Reopens if** Sharper bounds.
+- **Where** [Proof](../03-research/phase-2327-bin-contraction/LAW.md)
+
+### 2327-3 — Contraction
+- **Target** Contraction
+- **Idea** Expand smaller side. Pull projection through adjoint.
+- **Outcome** PROVED. O(m²) product labels per separated term.
+- **Why it stops** Product effects.
+- **Reopens if** Entangled effects.
+- **Where** [Proof](../03-research/phase-2327-bin-contraction/LAW.md)
+
+### 2327-4 — Slope
+- **Target** Slope
+- **Idea** Adapt mesh to smaller scale. Price rough terms.
+- **Outcome** PROVED. Sampling costs P²/√n plus P n^(−2/5) before thermal factors.
+- **Why it stops** Capped commands.
+- **Reopens if** Other control constraints.
+- **Where** [Proof](../03-research/phase-2327-bin-contraction/LAW.md)
+
+### 2327-5 — Bias
+- **Target** Bias
+- **Idea** Contract the mean first. Test one residual at a time.
+- **Outcome** PROVED. Single correction error P n^(−2/5) up to logs.
+- **Why it stops** Pilot conditioning.
+- **Reopens if** Other norms.
+- **Where** [Proof](../03-research/phase-2327-bin-contraction/LAW.md)
+
+### 2327-6 — Allocation
+- **Target** Allocation
+- **Idea** Truncate twice. Normalize both estimates.
+- **Outcome** PROVED. Achievable exponent min(1/6,2α/5).
+- **Why it stops** Upper bound.
+- **Reopens if** Matching scalar converse.
+- **Where** [Proof](../03-research/phase-2327-bin-contraction/LAW.md)
+
+### 2327-7 — Checks
+- **Target** Checks
+- **Idea** Compare rectangular contractions. Check rational grids.
+- **Outcome** NUMERICAL. 128 projections and 56730 allocation checks.
+- **Why it stops** Finite checks.
+- **Reopens if** Changed allocation.
+- **Where** [Proof](../03-research/phase-2327-bin-contraction/LAW.md)

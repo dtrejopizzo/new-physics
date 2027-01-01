@@ -4766,3 +4766,5 @@ fbd6755ef67f3795527acc2b88a7ba2eb903cae74cfd3c38228782910fc38a17  03-research/ph
 cf6b729ab21a9cd47803f07be300b46a69d22e2d8753005bb77785bd5bd52031  03-research/phase-2325-phase-moment/experiments/control.txt
 240d10b55af949b705362315b889ddd11c3fcc16270261849e412b30d14fd6f1  03-research/phase-2326-common-carrier/checks/control.py
 936fde5865be69fafaa0e8e68eee64692b58a207d9482d534600fb32dce7b145  03-research/phase-2326-common-carrier/experiments/control.txt
+44ede798f0850c1138c89ca80cd7281bdbce148fa106344a085073ff08435d08  03-research/phase-2327-bin-contraction/checks/control.py
+7f18e529e81d5f7c5cfa327bf50e99aa4b6315d52137d2d49c26cb34d0fa592d  03-research/phase-2327-bin-contraction/experiments/control.txt
