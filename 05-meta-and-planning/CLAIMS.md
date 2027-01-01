@@ -10976,3 +10976,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | PR2247F | General qubit POVMs strictly improve on projective mixtures at interior polarization. | PROVED | DERIVED | [Proof](../03-research/phase-2247-polarized-record/LAW.md) |
 | PR2247G | Number restriction lowers guaranteed retention in the paired example. | NO-GO | DERIVED | [Proof](../03-research/phase-2247-polarized-record/LAW.md) |
 | PR2247H | Faithful shared phase recovery is lossless exactly for accessible commuting tags. Polarization separates general POVMs from projective mixtures and paired access beats number access in a controlled example. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2247-polarized-record/LAW.md) |
+| CG2248A | The comparison requires later signal quadrature access. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2248-central-gram/LAW.md) |
+| CG2248B | Grid certificates have width at most one over twice the squared grid resolution for finite families. | PROVED | DERIVED | [Proof](../03-research/phase-2248-central-gram/LAW.md) |
+| CG2248C | The central Gram support averaged in the reference state gives the minimax law after prior minimization. | PROVED | DERIVED | [Proof](../03-research/phase-2248-central-gram/LAW.md) |
+| CG2248D | The absolute commutator fixes the loss for two accessible centralizer symmetries with the state specified. | PROVED | DERIVED | [Proof](../03-research/phase-2248-central-gram/LAW.md) |
+| CG2248E | Reading central sectors gives one half versus a premature average of one quarter. | PROVED | DERIVED | [Proof](../03-research/phase-2248-central-gram/LAW.md) |
+| CG2248F | Equal pair spectra allow a triple gap of two fifteenths. | PROVED | DERIVED | [Proof](../03-research/phase-2248-central-gram/LAW.md) |
+| CG2248G | Anticommutation permits retention above one half outside the centralizer. | NO-GO | DERIVED | [Proof](../03-research/phase-2248-central-gram/LAW.md) |
+| CG2248H | A central Gram formula gives the shared phase value. Equal pairwise commutator spectra allow triple retention 3/5 versus 7/15. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2248-central-gram/LAW.md) |

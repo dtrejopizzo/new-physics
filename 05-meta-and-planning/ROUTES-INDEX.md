@@ -71106,3 +71106,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Local sensitivity.
 - **Reopens if** Global recovery.
 - **Where** [Proof](../03-research/phase-2247-polarized-record/LAW.md)
+
+### 2248-1 — Access
+- **Target** What is optimized?
+- **Idea** Delay the sector label. Minimize local retention across tags.
+- **Outcome** CONDITIONAL. The comparison requires later signal quadrature access.
+- **Why it stops** Local sensitivity.
+- **Reopens if** Global estimation.
+- **Where** [Proof](../03-research/phase-2248-central-gram/LAW.md)
+
+### 2248-2 — Dual
+- **Target** Can arbitrary tags be bounded?
+- **Idea** Quantize complex estimators. Construct a normal majorant.
+- **Outcome** PROVED. Grid certificates have width at most one over twice the squared grid resolution for finite families.
+- **Why it stops** Infinite order constraints.
+- **Reopens if** Computable compressions.
+- **Where** [Proof](../03-research/phase-2248-central-gram/LAW.md)
+
+### 2248-3 — Gram
+- **Target** Which geometry suffices?
+- **Idea** Bound weighted scores by a central eigenvalue. Measure a conditional maximizing direction.
+- **Outcome** PROVED. The central Gram support averaged in the reference state gives the minimax law after prior minimization.
+- **Why it stops** Central moments.
+- **Reopens if** Noncentral tags.
+- **Where** [Proof](../03-research/phase-2248-central-gram/LAW.md)
+
+### 2248-4 — Pair
+- **Target** Do two tags have an exact formula?
+- **Idea** Diagonalize the weighted pair. Minimize in every sector.
+- **Outcome** PROVED. The absolute commutator fixes the loss for two accessible centralizer symmetries with the state specified.
+- **Why it stops** Centralizer required.
+- **Reopens if** Nontracial correction.
+- **Where** [Proof](../03-research/phase-2248-central-gram/LAW.md)
+
+### 2248-5 — Centre
+- **Target** Can the centre be averaged first?
+- **Idea** Hide one fair sign. Reveal the sector.
+- **Outcome** PROVED. Reading central sectors gives one half versus a premature average of one quarter.
+- **Why it stops** Sector access.
+- **Reopens if** Restricted centre.
+- **Where** [Proof](../03-research/phase-2248-central-gram/LAW.md)
+
+### 2248-6 — Triple
+- **Target** Are pairwise spectra sufficient?
+- **Idea** Compare opposite signed triples. Symmetrize the prior.
+- **Outcome** PROVED. Equal pair spectra allow a triple gap of two fifteenths.
+- **Why it stops** Spectra alone.
+- **Reopens if** Joint orientation data.
+- **Where** [Proof](../03-research/phase-2248-central-gram/LAW.md)
+
+### 2248-7 — State
+- **Target** Can state invariance be dropped?
+- **Idea** Polarize along the third axis. Measure the bisector.
+- **Outcome** NO-GO. Anticommutation permits retention above one half outside the centralizer.
+- **Why it stops** Specific extension.
+- **Reopens if** State-dependent law.
+- **Where** [Proof](../03-research/phase-2248-central-gram/LAW.md)
+
+### 2248-8 — Replay
+- **Target** Are constants exact?
+- **Idea** Check rational polynomial identities. Compare eigenvalues.
+- **Outcome** NUMERICAL. A central Gram formula gives the shared phase value. Equal pairwise commutator spectra allow triple retention 3/5 versus 7/15.
+- **Why it stops** Known geometry.
+- **Reopens if** Calibration.
+- **Where** [Proof](../03-research/phase-2248-central-gram/LAW.md)

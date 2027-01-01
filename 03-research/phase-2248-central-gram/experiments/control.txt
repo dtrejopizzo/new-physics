@@ -1,0 +1,6 @@
+correlation 2/5 squared commutator 84/25 retention 3/5
+correlation -2/5 squared commutator 84/25 retention 7/15
+retention gap 2/15
+grid 4 maximum squared rounding penalty 1/32
+grid 16 maximum squared rounding penalty 1/512
+grid 64 maximum squared rounding penalty 1/8192
