@@ -10952,3 +10952,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | CP2244F | Even collective readout cannot improve the minimax exponent for state copies. | PROVED | DERIVED | [Proof](../03-research/phase-2244-continuum-parity/LAW.md) |
 | CP2244G | A single coherent temporal marginal retains nonconstant profile changes. | NO-GO | DERIVED | [Proof](../03-research/phase-2244-continuum-parity/LAW.md) |
 | CP2244H | A Lipschitz continuum phase has calibrated minimax squared risk of order n to the minus two thirds and admits a separate unconditional witness against local strings and convex quasifree states in the specified model. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2244-continuum-parity/LAW.md) |
+| LP2245A | The time arm permits unknown time-dependent losses independent of signs. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2245-loss-parity/LAW.md) |
+| LP2245B | The coincidence and complex score projection is an explicit convex hull. | PROVED | DERIVED | [Proof](../03-research/phase-2245-loss-parity/LAW.md) |
+| LP2245C | Trusted Gaussian analysis gives modulus at most 1/32. | PROVED | DERIVED | [Proof](../03-research/phase-2245-loss-parity/LAW.md) |
+| LP2245D | A 40000-shot unconditional test separates both nulls at the stated floor. | PROVED | DERIVED | [Proof](../03-research/phase-2245-loss-parity/LAW.md) |
+| LP2245E | The profile is identified on the closed survival support. | PROVED | DERIVED | [Proof](../03-research/phase-2245-loss-parity/LAW.md) |
+| LP2245F | The minimax squared chord order is capped inverse two-thirds power of surviving exposure. | PROVED | DERIVED | [Proof](../03-research/phase-2245-loss-parity/LAW.md) |
+| LP2245G | A local model reproduces the high-loss table and sign selection hides distinct profiles. | NO-GO | DERIVED | [Proof](../03-research/phase-2245-loss-parity/LAW.md) |
+| LP2245H | A coincidence-aware raw witness rejects local strings and convex paired Gaussian states under specified assumptions, while the phase risk scales with surviving exposure. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2245-loss-parity/LAW.md) |

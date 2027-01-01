@@ -1,0 +1,4 @@
+witness false alarm upper ppb 59627
+witness miss upper ppb 3727
+bins 19 squared chord risk upper ppm 32192
+local simulation: 64 settings x 16 masks verified

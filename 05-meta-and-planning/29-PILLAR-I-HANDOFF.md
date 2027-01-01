@@ -474,3 +474,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2243](../03-research/phase-2243-adjoint-filter/LAW.md) A compact adjoint receiver preserves both comparison bounds for a rational link with calibrated unequal delays, but the residual timing allowance is impractically small. Priority open.
 
 [2244](../03-research/phase-2244-continuum-parity/LAW.md) A Lipschitz continuum phase has calibrated minimax squared risk of order n to the minus two thirds and admits a separate unconditional witness against local strings and convex quasifree states in the specified model. Priority open.
+
+[2245](../03-research/phase-2245-loss-parity/LAW.md) A coincidence-aware raw witness rejects local strings and convex paired Gaussian states under specified assumptions, while the phase risk scales with surviving exposure. Priority open.

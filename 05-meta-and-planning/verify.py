@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2245-loss-parity/checks/control.py": ("34366f10b9de426bc9146cb6d2283f7b0bc5e7c4df6082d66fdb9a5ddc9849c3", "03-research/phase-2245-loss-parity/experiments/control.txt"),
     "03-research/phase-2244-continuum-parity/checks/control.py": ("41322090a93da320e2bb5c89369c37516a792f383509abf865382ba6356a8687", "03-research/phase-2244-continuum-parity/experiments/control.txt"),
     "03-research/phase-2243-adjoint-filter/checks/control.py": ("73d544e615c92d421bf3f8a7de1d256a12125b896b6fc8863e23ee654fd782ec", "03-research/phase-2243-adjoint-filter/experiments/control.txt"),
     "03-research/phase-2242-causal-loading/checks/control.py": ("1bf5b4006b7206f4921a23831373cdd9758c643c1e77e4170e9fe57e3e8ad6e2", "03-research/phase-2242-causal-loading/experiments/control.txt"),

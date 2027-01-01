@@ -1,0 +1,2 @@
+# Bibliography
+Read after design. Local GS quant-ph index copies /tmp/1828-physics-audit.md and /tmp/1829-earlier.md searched on 2027-01-01 for detection loophole, GHZ detection and multipartite efficiency. Thomas Cope, The Binary-Outcome Detection Loophole (2020), [2005.03344](https://arxiv.org/abs/2005.03344), and Kornikar Sen et al., Detection loophole in measurement-device-independent entanglement witness (2020), [2004.09101](https://arxiv.org/abs/2004.09101). Titles only, versions, full texts and equivalence unchecked. No priority claim.

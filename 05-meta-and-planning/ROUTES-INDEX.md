@@ -70914,3 +70914,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Ideal readout.
 - **Reopens if** Finite efficiency.
 - **Where** [Proof](../03-research/phase-2244-continuum-parity/LAW.md)
+
+### 2245-1 — Masks
+- **Target** What is lost?
+- **Idea** Specify two masks. Retain zeros.
+- **Outcome** CONDITIONAL. The time arm permits unknown time-dependent losses independent of signs.
+- **Why it stops** Readout contract.
+- **Reopens if** Capture model.
+- **Where** [Proof](../03-research/phase-2245-loss-parity/LAW.md)
+
+### 2245-2 — Hull
+- **Target** Which scores are local?
+- **Idea** Count double responses. Mix deterministic vertices.
+- **Outcome** PROVED. The coincidence and complex score projection is an explicit convex hull.
+- **Why it stops** Projected table.
+- **Reopens if** Additional observables.
+- **Where** [Proof](../03-research/phase-2245-loss-parity/LAW.md)
+
+### 2245-3 — Gaussian
+- **Target** Does pairing evade the bound?
+- **Idea** Propagate Gaussian instruments. Bound the Wick product.
+- **Outcome** PROVED. Trusted Gaussian analysis gives modulus at most 1/32.
+- **Why it stops** Trusted settings.
+- **Reopens if** Interacting preprocessing.
+- **Where** [Proof](../03-research/phase-2245-loss-parity/LAW.md)
+
+### 2245-4 — Test
+- **Target** Can all attempts count?
+- **Idea** Subtract the coincidence penalty. Scan fixed axes.
+- **Outcome** PROVED. A 40000-shot unconditional test separates both nulls at the stated floor.
+- **Why it stops** Independent target.
+- **Reopens if** Drift.
+- **Where** [Proof](../03-research/phase-2245-loss-parity/LAW.md)
+
+### 2245-5 — Fibres
+- **Target** Can efficiency be unknown?
+- **Idea** Divide population densities. Project nuisance scores.
+- **Outcome** PROVED. The profile is identified on the closed survival support.
+- **Why it stops** Setting-blind losses.
+- **Reopens if** Sign bias.
+- **Where** [Proof](../03-research/phase-2245-loss-parity/LAW.md)
+
+### 2245-6 — Rate
+- **Target** How many shots matter?
+- **Idea** Normalize directions. Hide reflected tents from matched data.
+- **Outcome** PROVED. The minimax squared chord order is capped inverse two-thirds power of surviving exposure.
+- **Why it stops** Two arms.
+- **Reopens if** Coherent access.
+- **Where** [Proof](../03-research/phase-2245-loss-parity/LAW.md)
+
+### 2245-7 — Rivals
+- **Target** What defeats inference?
+- **Idea** Guess local settings. Construct outcome selection.
+- **Outcome** NO-GO. A local model reproduces the high-loss table and sign selection hides distinct profiles.
+- **Why it stops** Specified failures.
+- **Reopens if** Monitored selection.
+- **Where** [Proof](../03-research/phase-2245-loss-parity/LAW.md)
+
+### 2245-8 — Replay
+- **Target** Do both tasks fit?
+- **Idea** Bound tails exactly. Enumerate masks.
+- **Outcome** NUMERICAL. A coincidence-aware raw witness rejects local strings and convex paired Gaussian states under specified assumptions, while the phase risk scales with surviving exposure.
+- **Why it stops** Model dependent.
+- **Reopens if** Physical loss model.
+- **Where** [Proof](../03-research/phase-2245-loss-parity/LAW.md)
