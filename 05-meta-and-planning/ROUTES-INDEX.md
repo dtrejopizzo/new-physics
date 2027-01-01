@@ -70202,3 +70202,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Ideal local controls.
 - **Reopens if** Electronic validation.
 - **Where** [Proof](../03-research/phase-2233-passive-phase-kernel/LAW.md)
+
+### 2234-1 — Clock
+- **Target** Which resources?
+- **Idea** Blank switches. Count clock slots.
+- **Outcome** CONDITIONAL. Two layouts retain 68 active cells per group.
+- **Why it stops** Ideal blanking.
+- **Reopens if** Source tails.
+- **Where** [Proof](../03-research/phase-2234-gated-phase-counts/LAW.md)
+
+### 2234-2 — Slew
+- **Target** How fast?
+- **Idea** Interpolate angles. Precompensate the actuator.
+- **Outcome** PROVED. A bounded continuous command realizes the schedule.
+- **Why it stops** Known actuator.
+- **Reopens if** Model error.
+- **Where** [Proof](../03-research/phase-2234-gated-phase-counts/LAW.md)
+
+### 2234-3 — Totals
+- **Target** Which record?
+- **Idea** Sum both ports. Fill losses by run.
+- **Outcome** PROVED. Integrated totals preserve the grouped phase kernel.
+- **Why it stops** Known trials.
+- **Reopens if** Injection faults.
+- **Where** [Proof](../03-research/phase-2234-gated-phase-counts/LAW.md)
+
+### 2234-4 — Rounding
+- **Target** What spill?
+- **Idea** Differentiate the gate. Round accumulated charge.
+- **Outcome** PROVED. A deterministic margin controls digitization.
+- **Why it stops** Linear response.
+- **Reopens if** Saturation.
+- **Where** [Proof](../03-research/phase-2234-gated-phase-counts/LAW.md)
+
+### 2234-5 — Factory
+- **Target** Which tolerances?
+- **Idea** Fix nominal settings. Charge noise.
+- **Outcome** CONDITIONAL. Specified factory tolerances suffice.
+- **Why it stops** External calibration.
+- **Reopens if** Measured noise.
+- **Where** [Proof](../03-research/phase-2234-gated-phase-counts/LAW.md)
+
+### 2234-6 — Training
+- **Target** Can training fit?
+- **Idea** Inject two tones. Invert their transfers.
+- **Outcome** CONDITIONAL. A simultaneous port calibration uses 364 slots including startup.
+- **Why it stops** Trusted standard.
+- **Reopens if** Input uncertainty.
+- **Where** [Proof](../03-research/phase-2234-gated-phase-counts/LAW.md)
+
+### 2234-7 — Replay
+- **Target** Which risks?
+- **Idea** Replay both layouts. Include all faults.
+- **Outcome** NUMERICAL. All four risks are within fourfold of the ideal floor.
+- **Why it stops** Model.
+- **Reopens if** Positive-energy embedding.
+- **Where** [Proof](../03-research/phase-2234-gated-phase-counts/LAW.md)
+
+### 2234-8 — Ordering
+- **Target** Which design dominates?
+- **Idea** Compare angular tails. Check interval separation.
+- **Outcome** NO-GO. Neither trained design dominates at both 45 and 90 degrees.
+- **Why it stops** Specified pair.
+- **Reopens if** Different decoder.
+- **Where** [Proof](../03-research/phase-2234-gated-phase-counts/LAW.md)

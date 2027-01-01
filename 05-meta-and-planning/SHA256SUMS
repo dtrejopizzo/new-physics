@@ -4580,3 +4580,5 @@ a944057d56f0fa8ed5c7ec8135fc49e0392948dd47ee1b60c64afc0a888baeef  03-research/ph
 e3f841f76d59a195dc6f60f9f259e30f9d4d5263b31a5a6f65a9061d3c46b54b  03-research/phase-2232-causal-phase-value/experiments/control.txt
 c815c0e4841b72ce015a94b3d5d3332c0cf27d17f180efa0a9c74dee82b61c01  03-research/phase-2233-passive-phase-kernel/checks/control.py
 19fd05c1d02c975b288ee68058d3cb76c40443218b0d340be29af6c92e25e8c6  03-research/phase-2233-passive-phase-kernel/experiments/control.txt
+6376c3fdf4e8eebf9af236f62ace7acc7927bedddb6ee511639f07bccb9accb3  03-research/phase-2234-gated-phase-counts/checks/control.py
+6804bc646523afcef6f8035bdd0b33edf74e8e660038d4bff4780d481232694b  03-research/phase-2234-gated-phase-counts/experiments/control.txt

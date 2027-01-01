@@ -10863,3 +10863,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | PK2233F | Half-circle risk is within fourfold of the ideal optimum. | PROVED | DERIVED | [Proof](../03-research/phase-2233-passive-phase-kernel/LAW.md) |
 | PK2233G | Absolute padding of 1e-9 suffices. | PROVED | DERIVED | [Proof](../03-research/phase-2233-passive-phase-kernel/LAW.md) |
 | PK2233H | At .97 efficiency half-circle risk is below .000071303. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2233-passive-phase-kernel/LAW.md) |
+| GC2234A | Two layouts retain 68 active cells per group. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2234-gated-phase-counts/LAW.md) |
+| GC2234B | A bounded continuous command realizes the schedule. | PROVED | DERIVED | [Proof](../03-research/phase-2234-gated-phase-counts/LAW.md) |
+| GC2234C | Integrated totals preserve the grouped phase kernel. | PROVED | DERIVED | [Proof](../03-research/phase-2234-gated-phase-counts/LAW.md) |
+| GC2234D | A deterministic margin controls digitization. | PROVED | DERIVED | [Proof](../03-research/phase-2234-gated-phase-counts/LAW.md) |
+| GC2234E | Specified factory tolerances suffice. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2234-gated-phase-counts/LAW.md) |
+| GC2234F | A simultaneous port calibration uses 364 slots including startup. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2234-gated-phase-counts/LAW.md) |
+| GC2234G | All four risks are within fourfold of the ideal floor. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2234-gated-phase-counts/LAW.md) |
+| GC2234H | Neither trained design dominates at both 45 and 90 degrees. | NO-GO | DERIVED | [Proof](../03-research/phase-2234-gated-phase-counts/LAW.md) |

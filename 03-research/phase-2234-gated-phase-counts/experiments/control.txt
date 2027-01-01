@@ -1,0 +1,28 @@
+runs blocks 2 333 fault upper units 1e-12 68
+half fallback endpoints units 1e-10 607159 607181
+cosine loss endpoints units 1e-10 273144456 273144480
+11.25 endpoints units 1e-10 3878295343 3878295365
+22.5 endpoints units 1e-10 915117069 915117091
+45 endpoints units 1e-10 29529449 29529471
+90 endpoints units 1e-10 708783 708805
+runs blocks 2 332 fault upper units 1e-12 1
+half fallback endpoints units 1e-10 624509 624530
+cosine loss endpoints units 1e-10 273178135 273178156
+11.25 endpoints units 1e-10 3878313949 3878313970
+22.5 endpoints units 1e-10 915143853 915143874
+45 endpoints units 1e-10 29555322 29555343
+90 endpoints units 1e-10 726133 726154
+runs blocks 3 333 fault upper units 1e-12 220643
+half fallback endpoints units 1e-10 634550 638984
+cosine loss endpoints units 1e-10 243303779 243312626
+11.25 endpoints units 1e-10 3707311696 3707316130
+22.5 endpoints units 1e-10 762063725 762068159
+45 endpoints units 1e-10 7599405 7603839
+90 endpoints units 1e-10 707235 711669
+runs blocks 3 332 fault upper units 1e-12 1
+half fallback endpoints units 1e-10 654852 654873
+cosine loss endpoints units 1e-10 243343481 243343502
+11.25 endpoints units 1e-10 3707334214 3707334235
+22.5 endpoints units 1e-10 762094698 762094719
+45 endpoints units 1e-10 7628722 7628744
+90 endpoints units 1e-10 727536 727557
