@@ -76362,3 +76362,43 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Finite checks.
 - **Reopens if** Changed projection.
 - **Where** [Proof](../03-research/phase-2325-phase-moment/LAW.md)
+
+### 2326-1 — Experiment
+- **Target** Experiment
+- **Idea** Keep amplitude and phase slack. Fix one late event.
+- **Outcome** CONDITIONAL. Bare gated time probability is shift invariant.
+- **Why it stops** Terminal records.
+- **Reopens if** New instrument.
+- **Where** [Proof](../03-research/phase-2326-common-carrier/LAW.md)
+
+### 2326-2 — Powers
+- **Target** Powers
+- **Idea** Combine upper and lower slices. Price mismatch.
+- **Outcome** PROVED. Sharp common-frame power and thermal bin regime.
+- **Why it stops** Fixed temperature slice.
+- **Reopens if** Other baths.
+- **Where** [Proof](../03-research/phase-2326-common-carrier/LAW.md)
+
+### 2326-3 — Shared carrier
+- **Target** Shared carrier
+- **Idea** Repeat the same carrier. Bound conditional Hellinger costs before mixing.
+- **Outcome** PROVED. Both rails jointly admit the common history comparison.
+- **Why it stops** Product subfamily.
+- **Reopens if** Correlated background.
+- **Where** [Proof](../03-research/phase-2326-common-carrier/LAW.md)
+
+### 2326-4 — Late bin
+- **Target** Late bin
+- **Idea** Integrate near the shifted endpoint. Tune the bounded phase offset.
+- **Outcome** PROVED. Fixed bin gap of order at least K^(−2α) divided by log cubed.
+- **Why it stops** High-temperature upper gap.
+- **Reopens if** Direct scalar estimator.
+- **Where** [Proof](../03-research/phase-2326-common-carrier/LAW.md)
+
+### 2326-5 — Checks
+- **Target** Checks
+- **Idea** Check affinity products. Verify reflection signs.
+- **Outcome** NUMERICAL. 625 product and 625 reflection controls.
+- **Why it stops** Finite checks.
+- **Reopens if** Changed comparison.
+- **Where** [Proof](../03-research/phase-2326-common-carrier/LAW.md)

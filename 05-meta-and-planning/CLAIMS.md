@@ -11633,3 +11633,8 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | PM2325F | Root sample local log phase accuracy up to logs. | PROVED | DERIVED | [Proof](../03-research/phase-2325-phase-moment/LAW.md) |
 | PM2325G | Common-frame upper and lower powers may differ. | PROVED | DERIVED | [Proof](../03-research/phase-2325-phase-moment/LAW.md) |
 | PM2325H | 8748 tails and 1089 identities. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2325-phase-moment/LAW.md) |
+| SC2326A | Bare gated time probability is shift invariant. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2326-common-carrier/LAW.md) |
+| SC2326B | Sharp common-frame power and thermal bin regime. | PROVED | DERIVED | [Proof](../03-research/phase-2326-common-carrier/LAW.md) |
+| SC2326C | Both rails jointly admit the common history comparison. | PROVED | DERIVED | [Proof](../03-research/phase-2326-common-carrier/LAW.md) |
+| SC2326D | Fixed bin gap of order at least K^(−2α) divided by log cubed. | PROVED | DERIVED | [Proof](../03-research/phase-2326-common-carrier/LAW.md) |
+| SC2326E | 625 product and 625 reflection controls. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2326-common-carrier/LAW.md) |

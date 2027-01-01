@@ -642,3 +642,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2324](../03-research/phase-2324-shared-phase/LAW.md) Shared phase identifies differential Fermi shifts at root sample power up to logs. Phase slope mismatch imposes a proportional floor. Priority open.
 
 [2325](../03-research/phase-2325-phase-moment/LAW.md) Distinct unknown amplitudes preserve the differential shift power one half up to logs and the proportional phase mismatch floor. Priority open.
+
+[2326](../03-research/phase-2326-common-carrier/LAW.md) Exact profile sharing preserves the complex state penalty. A fixed late-bin probability has the same power for 0 < θ ≤ 1. Priority open.

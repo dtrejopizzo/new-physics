@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2326-common-carrier/checks/control.py": ("240d10b55af949b705362315b889ddd11c3fcc16270261849e412b30d14fd6f1", "03-research/phase-2326-common-carrier/experiments/control.txt"),
     "03-research/phase-2325-phase-moment/checks/control.py": ("fbd6755ef67f3795527acc2b88a7ba2eb903cae74cfd3c38228782910fc38a17", "03-research/phase-2325-phase-moment/experiments/control.txt"),
     "03-research/phase-2324-shared-phase/checks/control.py": ("528123ff4f250b2dd4d5f0dca497a5fc801f213944da7bdbe68231ee51be83ba", "03-research/phase-2324-shared-phase/experiments/control.txt"),
     "03-research/phase-2323-edge-gauge/checks/control.py": ("9bf04e7f1716643570522798707582a813592bbf6f27ad57a58fc96dc5f771a2", "03-research/phase-2323-edge-gauge/experiments/control.txt"),
