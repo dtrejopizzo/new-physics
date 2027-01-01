@@ -1,0 +1,2 @@
+# Index screen
+2026-12-31. GS Physics quant-ph 2025 index searched for soft decoding, likelihood and readout, soft information. Leads include Reducing quantum error correction overhead using soft information and Error Mitigation of Fault-Tolerant Quantum Circuits with Soft Information. Index only. Full text, sparse detection boundaries, critical likelihood limits and independent priority remain open.

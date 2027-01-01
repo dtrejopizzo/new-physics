@@ -1,0 +1,7 @@
+2 1 power floor millionths -74800 miss upper ppb 14058850 wrong upper per trillion 664050001
+3 2 power floor millionths -48629 miss upper ppb 26593458 wrong upper per trillion 4917876
+4 3 power floor millionths 766624 miss upper ppb 42081821 wrong upper per trillion 32578
+5 4 power floor millionths 979811 miss upper ppb 60057369 wrong upper per trillion 203
+6 4 power floor millionths 990467 miss upper ppb 13069828 wrong upper per trillion 57
+7 4 power floor millionths 992099 miss upper ppb 2774021 wrong upper per trillion 14
+visible ceiling millionths 991808 pointers 4200000

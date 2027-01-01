@@ -68090,3 +68090,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** High auxiliary cost.
 - **Reopens if** Lower-cost protocol.
 - **Where** [Proof](../03-research/phase-2200-noisy-parity/LAW.md)
+
+### 2201-1 — Model
+- **Target** Which information?
+- **Idea** Retain the sign record. Distinguish a compressed bit.
+- **Outcome** CONDITIONAL. The likelihood model has symmetric orientation and independent pairs.
+- **Why it stops** Fixed channel.
+- **Reopens if** Memory.
+- **Where** [Proof](../03-research/phase-2201-raw-signs/LAW.md)
+
+### 2201-2 — Ceiling
+- **Target** What remains hidden?
+- **Idea** Truncate likelihoods. Bound the residual second moment.
+- **Outcome** PROVED. The strong-tail fraction sets the additional exponent.
+- **Why it stops** No boundary mass.
+- **Reopens if** Critical atoms.
+- **Where** [Proof](../03-research/phase-2201-raw-signs/LAW.md)
+
+### 2201-3 — Attainment
+- **Target** Can the ceiling be reached?
+- **Idea** Select the pilot sign. Mark unusually strong reversals.
+- **Outcome** PROVED. Uniform null size and endpoint attainment require no external training here.
+- **Why it stops** Known likelihoods.
+- **Reopens if** Calibration errors.
+- **Where** [Proof](../03-research/phase-2201-raw-signs/LAW.md)
+
+### 2201-4 — Votes
+- **Target** What does majority cost?
+- **Idea** Evaluate the likelihood mean and variance. Compare binomial tails.
+- **Outcome** PROVED. The selective leading read threshold is less than half the compulsory majority threshold.
+- **Why it stops** Binary repetition.
+- **Reopens if** Adaptive length.
+- **Where** [Proof](../03-research/phase-2201-raw-signs/LAW.md)
+
+### 2201-5 — Faults
+- **Target** Can repetition undo upstream faults?
+- **Idea** Grant the corrupted bit. Apply the binary obstruction.
+- **Outcome** NO-GO. Vanishing total upstream sign error remains necessary.
+- **Why it stops** No other record.
+- **Reopens if** Side information.
+- **Where** [Proof](../03-research/phase-2201-raw-signs/LAW.md)
+
+### 2201-6 — Selection
+- **Target** Which votes enter?
+- **Idea** Ignore low margins. Keep parity selection independent of masks.
+- **Outcome** PROVED. Seven votes admit a size-controlled selective test.
+- **Why it stops** Trusted independent routing.
+- **Reopens if** Misrouting correlations.
+- **Where** [Proof](../03-research/phase-2201-raw-signs/LAW.md)
+
+### 2201-7 — Power
+- **Target** Do abstentions destroy power?
+- **Idea** Charge decisive pairs. Bound the usable count.
+- **Outcome** PROVED. Only consequential abstentions require a switch penalty.
+- **Why it stops** Independent trials.
+- **Reopens if** Clustered switches.
+- **Where** [Proof](../03-research/phase-2201-raw-signs/LAW.md)
+
+### 2201-8 — Replay
+- **Target** Finite comparison?
+- **Idea** Search widths and margins. Compare the visible ceiling.
+- **Outcome** NUMERICAL. Power at least .992099 with 4200000 pointers.
+- **Why it stops** No hardware optimality.
+- **Reopens if** Adaptive costs.
+- **Where** [Proof](../03-research/phase-2201-raw-signs/LAW.md)

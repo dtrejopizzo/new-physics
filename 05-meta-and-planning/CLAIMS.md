@@ -10599,3 +10599,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | NP2200F | The finite miss estimate tolerates arbitrary within-pulse outcomes. | PROVED | DERIVED | [Proof](../03-research/phase-2200-noisy-parity/LAW.md) |
 | NP2200G | Visible-only size control includes adaptive mask use. | PROVED | DERIVED | [Proof](../03-research/phase-2200-noisy-parity/LAW.md) |
 | NP2200H | Power at least .992166 versus visible-only ceiling .991808. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2200-noisy-parity/LAW.md) |
+| RS2201A | The likelihood model has symmetric orientation and independent pairs. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2201-raw-signs/LAW.md) |
+| RS2201B | The strong-tail fraction sets the additional exponent. | PROVED | DERIVED | [Proof](../03-research/phase-2201-raw-signs/LAW.md) |
+| RS2201C | Uniform null size and endpoint attainment require no external training here. | PROVED | DERIVED | [Proof](../03-research/phase-2201-raw-signs/LAW.md) |
+| RS2201D | The selective leading read threshold is less than half the compulsory majority threshold. | PROVED | DERIVED | [Proof](../03-research/phase-2201-raw-signs/LAW.md) |
+| RS2201E | Vanishing total upstream sign error remains necessary. | NO-GO | DERIVED | [Proof](../03-research/phase-2201-raw-signs/LAW.md) |
+| RS2201F | Seven votes admit a size-controlled selective test. | PROVED | DERIVED | [Proof](../03-research/phase-2201-raw-signs/LAW.md) |
+| RS2201G | Only consequential abstentions require a switch penalty. | PROVED | DERIVED | [Proof](../03-research/phase-2201-raw-signs/LAW.md) |
+| RS2201H | Power at least .992099 with 4200000 pointers. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2201-raw-signs/LAW.md) |

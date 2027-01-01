@@ -4514,3 +4514,5 @@ f6f6e1f53543eb45ef5ec5952a3dc9f1ab8183033b5db04dba6fae4bcf9f5b2d  03-research/ph
 f016c51ccca87352e40bf95baebfe7507c4efafde12443809449bbceade9a031  03-research/phase-2199-internal-standards/experiments/control.txt
 73e095670c64a4e7abadfd873544fd5ae06d3d212a28e746d8f9e4c88552e17c  03-research/phase-2200-noisy-parity/checks/control.py
 2f3dd03d0d0360ea93e5929c859f5ab03c964b584a2bf029fb19245c3eda5c13  03-research/phase-2200-noisy-parity/experiments/control.txt
+4317ca346da5e540980c0fa573f52e8b81b7615bc668c34b00a0e5751220922d  03-research/phase-2201-raw-signs/checks/control.py
+72d0fbdfd24964d51fd8b9f740437215ce80e85fe17a04af55b8df09da6ebcb0  03-research/phase-2201-raw-signs/experiments/control.txt
