@@ -72266,3 +72266,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** No phase simulation.
 - **Reopens if** Finite reconstruction.
 - **Where** [Proof](../03-research/phase-2265-cascade-calibration/LAW.md)
+
+### 2266-1 — Access
+- **Target** Which access?
+- **Idea** Select distinct banks. Hold routing losses fixed across ports.
+- **Outcome** CONDITIONAL. Each stage is traversed at most once per transaction.
+- **Why it stops** Full rank.
+- **Reopens if** Redundant banks.
+- **Where** [Proof](../03-research/phase-2266-heterogeneous-ports/LAW.md)
+
+### 2266-2 — Prefix
+- **Target** Do prefix counts suffice?
+- **Idea** Perturb the last stage. Preserve its weighted integral.
+- **Outcome** NO-GO. Heterogeneous profiles need not be determined.
+- **Why it stops** Totals only.
+- **Reopens if** Complementary ports.
+- **Where** [Proof](../03-research/phase-2266-heterogeneous-ports/LAW.md)
+
+### 2266-3 — Loss
+- **Target** Can route loss be removed?
+- **Idea** Sum port probabilities. Divide forward hits.
+- **Outcome** PROVED. The resulting moments use known uniform measure.
+- **Why it stops** Matched port loss.
+- **Reopens if** Differential loss.
+- **Where** [Proof](../03-research/phase-2266-heterogeneous-ports/LAW.md)
+
+### 2266-4 — Products
+- **Target** What ambiguity remains?
+- **Idea** Match mixed tensors. Preserve products in the harmonic space.
+- **Outcome** PROVED. Named orientation fixes the profiles.
+- **Why it stops** Degree bound.
+- **Reopens if** Other spaces.
+- **Where** [Proof](../03-research/phase-2266-heterogeneous-ports/LAW.md)
+
+### 2266-5 — Stability
+- **Target** Is inversion stable?
+- **Idea** Linearize the product rule. Restrict extreme frequencies.
+- **Outcome** PROVED. The inverse is Lipschitz on the compact class.
+- **Why it stops** Unknown constant.
+- **Reopens if** Quantitative conditioning.
+- **Where** [Proof](../03-research/phase-2266-heterogeneous-ports/LAW.md)
+
+### 2266-6 — Risk
+- **Target** Which rate survives?
+- **Idea** Fit mixed moments. Combine scanned rows.
+- **Outcome** PROVED. Complementary ports and four full-rank harmonic banks identify unequal stages with port-independent route losses and retain the fixed-architecture phase rate.
+- **Why it stops** Fixed size only.
+- **Reopens if** Finite design.
+- **Where** [Proof](../03-research/phase-2266-heterogeneous-ports/LAW.md)
+
+### 2266-7 — Reflection
+- **Target** Is orientation needed?
+- **Idea** Reflect all profiles. Compare total laws.
+- **Outcome** NO-GO. All port totals are reflection blind.
+- **Why it stops** Totals.
+- **Reopens if** Resolved data.
+- **Where** [Proof](../03-research/phase-2266-heterogeneous-ports/LAW.md)
+
+### 2266-8 — Control
+- **Target** What is checked?
+- **Idea** Count settings. Test Laurent support.
+- **Outcome** NUMERICAL. Four degree-three banks use 2400 nonempty routes.
+- **Why it stops** No full fit.
+- **Reopens if** Sparse design.
+- **Where** [Proof](../03-research/phase-2266-heterogeneous-ports/LAW.md)

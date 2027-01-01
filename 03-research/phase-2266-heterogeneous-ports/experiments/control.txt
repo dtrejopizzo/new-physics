@@ -1,0 +1,9 @@
+degree 1 four-bank nonempty routes 80 port settings 624
+degree 2 four-bank nonempty routes 624 port settings 6560
+degree 3 four-bank nonempty routes 2400 port settings 28560
+degree 4 four-bank nonempty routes 6560 port settings 83520
+degree 5 four-bank nonempty routes 14640 port settings 194480
+degree 6 four-bank nonempty routes 28560 port settings 390624
+degree 7 four-bank nonempty routes 50624 port settings 707280
+degree 8 four-bank nonempty routes 83520 port settings 1185920
+complement sums, Laurent support and prefix collision OK

@@ -4644,3 +4644,5 @@ f027ad8394581eb6bac60c69b45d8c0e7e6e8c7e1837e02df682940bc7774f17  03-research/ph
 84bfe12345f66f4b40d2a4d771409ec4207d4159c444ddbf29501a5836fedba4  03-research/phase-2264-stampless-calibration/experiments/control.txt
 a938597c955e60774eecbf416e1101f322bf457818514f7c507a4273249acb8c  03-research/phase-2265-cascade-calibration/checks/control.py
 4133bb0d1489bcc32c90f5cd847f8513f6eff2cb2353f368bc4fd6a9ca205e2b  03-research/phase-2265-cascade-calibration/experiments/control.txt
+945b4a56b23b4f8dd81251802ddab4a0017a19e711045c02d11da70081d31b66  03-research/phase-2266-heterogeneous-ports/checks/control.py
+554c608d37f76c6ecd4cb870a6e8b79d14c5366adb234327bc3977f5b8c1ad04  03-research/phase-2266-heterogeneous-ports/experiments/control.txt

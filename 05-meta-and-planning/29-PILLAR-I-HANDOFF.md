@@ -516,3 +516,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2264](../03-research/phase-2264-stampless-calibration/LAW.md) Fixed reference profiles without per-event auxiliary timestamps retain the sharp jitter rate under bounded global fitting. Priority open.
 
 [2265](../03-research/phase-2265-cascade-calibration/LAW.md) Cascade totals calibrate unknown increasing harmonic distortions at parametric squared risk without changing the sharp phase rate. Priority open.
+
+[2266](../03-research/phase-2266-heterogeneous-ports/LAW.md) Complementary ports and four full-rank harmonic banks identify unequal stages with port-independent route losses and retain the fixed-architecture phase rate. Priority open.

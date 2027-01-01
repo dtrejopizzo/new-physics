@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2266-heterogeneous-ports/checks/control.py": ("945b4a56b23b4f8dd81251802ddab4a0017a19e711045c02d11da70081d31b66", "03-research/phase-2266-heterogeneous-ports/experiments/control.txt"),
     "03-research/phase-2265-cascade-calibration/checks/control.py": ("a938597c955e60774eecbf416e1101f322bf457818514f7c507a4273249acb8c", "03-research/phase-2265-cascade-calibration/experiments/control.txt"),
     "03-research/phase-2264-stampless-calibration/checks/control.py": ("1e6a9cf66f66d7d3b194356dd9b5bfecb43553b71659906c85b54f4c700bec55", "03-research/phase-2264-stampless-calibration/experiments/control.txt"),
     "03-research/phase-2263-jitter-calibration/checks/control.py": ("2fcc7fa673d79fac913717b0cceea2222e5d5c7004dbd521a54f23a2b3a353fb", "03-research/phase-2263-jitter-calibration/experiments/control.txt"),

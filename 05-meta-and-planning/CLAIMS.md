@@ -11121,3 +11121,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | CC2265F | Orientation ambiguity and unrestricted smooth shape defeat total calibration. | NO-GO | DERIVED | [Proof](../03-research/phase-2265-cascade-calibration/LAW.md) |
 | CC2265G | A 40000-attempt calibration has a uniform exponential bound. | PROVED | DERIVED | [Proof](../03-research/phase-2265-cascade-calibration/LAW.md) |
 | CC2265H | Calibration error is below .000077 for the stated two slopes. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2265-cascade-calibration/LAW.md) |
+| HP2266A | Each stage is traversed at most once per transaction. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2266-heterogeneous-ports/LAW.md) |
+| HP2266B | Heterogeneous profiles need not be determined. | NO-GO | DERIVED | [Proof](../03-research/phase-2266-heterogeneous-ports/LAW.md) |
+| HP2266C | The resulting moments use known uniform measure. | PROVED | DERIVED | [Proof](../03-research/phase-2266-heterogeneous-ports/LAW.md) |
+| HP2266D | Named orientation fixes the profiles. | PROVED | DERIVED | [Proof](../03-research/phase-2266-heterogeneous-ports/LAW.md) |
+| HP2266E | The inverse is Lipschitz on the compact class. | PROVED | DERIVED | [Proof](../03-research/phase-2266-heterogeneous-ports/LAW.md) |
+| HP2266F | Complementary ports and four full-rank harmonic banks identify unequal stages with port-independent route losses and retain the fixed-architecture phase rate. | PROVED | DERIVED | [Proof](../03-research/phase-2266-heterogeneous-ports/LAW.md) |
+| HP2266G | All port totals are reflection blind. | NO-GO | DERIVED | [Proof](../03-research/phase-2266-heterogeneous-ports/LAW.md) |
+| HP2266H | Four degree-three banks use 2400 nonempty routes. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2266-heterogeneous-ports/LAW.md) |
