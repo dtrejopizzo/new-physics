@@ -11547,3 +11547,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | WC2312F | Entry error linear in slope times weak error. | PROVED | DERIVED | [Proof](../03-research/phase-2312-weak-calibration/LAW.md) |
 | WC2312G | Upper exponent min of one tenth and alpha gamma. | PROVED | DERIVED | [Proof](../03-research/phase-2312-weak-calibration/LAW.md) |
 | WC2312H | Low-temperature Lipschitz power open. | OPEN | DERIVED | [Proof](../03-research/phase-2312-weak-calibration/LAW.md) |
+| RC2313A | Improved upper exponent min of one tenth and four alpha over eleven. | PROVED | DERIVED | [Proof](../03-research/phase-2313-replica-calibration/LAW.md) |
+| RC2313B | Weak second-order approximation. | PROVED | DERIVED | [Proof](../03-research/phase-2313-replica-calibration/LAW.md) |
+| RC2313C | Interior synthesis has zero mass. | PROVED | DERIVED | [Proof](../03-research/phase-2313-replica-calibration/LAW.md) |
+| RC2313D | Directional and weak bounds. | PROVED | DERIVED | [Proof](../03-research/phase-2313-replica-calibration/LAW.md) |
+| RC2313E | Weak quadratic noise order K to seven halves over n up to logs. | PROVED | DERIVED | [Proof](../03-research/phase-2313-replica-calibration/LAW.md) |
+| RC2313F | Directional bias order n to minus four elevenths up to logs. | PROVED | DERIVED | [Proof](../03-research/phase-2313-replica-calibration/LAW.md) |
+| RC2313G | Nominal exponent at alpha at least 11/40. | PROVED | DERIVED | [Proof](../03-research/phase-2313-replica-calibration/LAW.md) |
+| RC2313H | Remaining power gap open. | OPEN | DERIVED | [Proof](../03-research/phase-2313-replica-calibration/LAW.md) |

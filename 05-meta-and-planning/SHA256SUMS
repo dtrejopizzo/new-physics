@@ -4738,3 +4738,5 @@ b4d03fa775d6cc0490af93598478cb87d3d970ed43718044154a70f60524c909  03-research/ph
 8c081213dc17a1f30944dccb7fb3dc7cf6690b145cda4945a52d7961594f30d6  03-research/phase-2311-thermal-power/experiments/control.txt
 3639c12809deb35c765dc31f29767bf088c225acc8914d5d9e4059c2ca73a085  03-research/phase-2312-weak-calibration/checks/control.py
 6020eb2d79cc844b9a0556a4f94d00d459a4aa442bb3d6476da1aacf77ec8414  03-research/phase-2312-weak-calibration/experiments/control.txt
+669988c5cb6f823a3040db4c9fc0511e9b9f4c6be141db9f7d9c6f1a14204661  03-research/phase-2313-replica-calibration/checks/control.py
+09d8a6d6c0ea89ed1460933d9bc721858a3c29d51e31d5f6cb2c2554796283c6  03-research/phase-2313-replica-calibration/experiments/control.txt

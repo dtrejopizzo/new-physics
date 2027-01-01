@@ -75674,3 +75674,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Global norm.
 - **Reopens if** Directional calibration.
 - **Where** [Proof](../03-research/phase-2312-weak-calibration/LAW.md)
+
+### 2313-1 — Scope
+- **Target** Scope
+- **Idea** Retain two epochs. Compare powers.
+- **Outcome** PROVED. Improved upper exponent min of one tenth and four alpha over eleven.
+- **Why it stops** Low temperature gap.
+- **Reopens if** New estimator.
+- **Where** [Proof](../03-research/phase-2313-replica-calibration/LAW.md)
+
+### 2313-2 — Local
+- **Target** Local
+- **Idea** Pair differences. Bound endpoint terms.
+- **Outcome** PROVED. Weak second-order approximation.
+- **Why it stops** Regular grid.
+- **Reopens if** Other grids.
+- **Where** [Proof](../03-research/phase-2313-replica-calibration/LAW.md)
+
+### 2313-3 — Refine
+- **Target** Refine
+- **Idea** Reuse fine averages. Rotate both lists.
+- **Outcome** PROVED. Interior synthesis has zero mass.
+- **Why it stops** Dyadic grids.
+- **Reopens if** Other bases.
+- **Where** [Proof](../03-research/phase-2313-replica-calibration/LAW.md)
+
+### 2313-4 — Calibrate
+- **Target** Calibrate
+- **Idea** Thin trials privately. Sum martingales.
+- **Outcome** PROVED. Directional and weak bounds.
+- **Why it stops** Private roles.
+- **Reopens if** Leak.
+- **Where** [Proof](../03-research/phase-2313-replica-calibration/LAW.md)
+
+### 2313-5 — Product
+- **Target** Product
+- **Idea** Order distinct trials. Isolate shared times.
+- **Outcome** PROVED. Weak quadratic noise order K to seven halves over n up to logs.
+- **Why it stops** Simultaneous control.
+- **Reopens if** Sketches.
+- **Where** [Proof](../03-research/phase-2313-replica-calibration/LAW.md)
+
+### 2313-6 — Inverse
+- **Target** Inverse
+- **Idea** Cancel replica squares. Clip singular fits.
+- **Outcome** PROVED. Directional bias order n to minus four elevenths up to logs.
+- **Why it stops** Lipschitz.
+- **Reopens if** Other smoothness.
+- **Where** [Proof](../03-research/phase-2313-replica-calibration/LAW.md)
+
+### 2313-7 — Allocation
+- **Target** Allocation
+- **Idea** Pay additive slope. Threshold two costs.
+- **Outcome** PROVED. Nominal exponent at alpha at least 11/40.
+- **Why it stops** No converse below.
+- **Reopens if** Better correction.
+- **Where** [Proof](../03-research/phase-2313-replica-calibration/LAW.md)
+
+### 2313-8 — Gap
+- **Target** Gap
+- **Idea** Sketch products. Compare variance.
+- **Outcome** OPEN. Remaining power gap open.
+- **Why it stops** No sharp lower.
+- **Reopens if** Sketch design.
+- **Where** [Proof](../03-research/phase-2313-replica-calibration/LAW.md)

@@ -616,3 +616,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2311](../03-research/phase-2311-thermal-power/LAW.md) Calibrated bare thermal minimax power is min(1/10,arctan(θ)/(2π)) up to logarithms at every fixed positive temperature. Priority open.
 
 [2312](../03-research/phase-2312-weak-calibration/LAW.md) Weak thermal calibration matches the nominal power for Lipschitz profiles at alpha at least 0.3 and gives a smoothness-dependent bound below. Priority open.
+
+[2313](../03-research/phase-2313-replica-calibration/LAW.md) Second-order replica correction matches the nominal thermal power for Lipschitz profiles at alpha at least 11/40. Priority open.
