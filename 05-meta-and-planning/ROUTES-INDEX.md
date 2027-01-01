@@ -70010,3 +70010,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Model comparison.
 - **Reopens if** Hardware audit.
 - **Where** [Proof](../03-research/phase-2230-pilot-free-stream/LAW.md)
+
+### 2231-1 — Cut
+- **Target** What feedback?
+- **Idea** Wait for a strong signal. Change roles once.
+- **Outcome** CONDITIONAL. 333 blocks include four decision slots each.
+- **Why it stops** Feedback assumed.
+- **Reopens if** Latency change.
+- **Where** [Proof](../03-research/phase-2231-adaptive-phase-cut/LAW.md)
+
+### 2231-2 — Drift
+- **Target** What drift budget?
+- **Idea** Project phase errors. Bound gate residuals.
+- **Outcome** PROVED. Block perturbation is at most .52 plus 1.415mδ.
+- **Why it stops** Preassigned angles.
+- **Reopens if** Outcome dependence.
+- **Where** [Proof](../03-research/phase-2231-adaptive-phase-cut/LAW.md)
+
+### 2231-3 — Stopping
+- **Target** What stopping bias?
+- **Idea** Generate potential reports. Union over roles.
+- **Outcome** PROVED. Directional control needs no conditional stopping tail.
+- **Why it stops** Role-independent path.
+- **Reopens if** Backaction.
+- **Where** [Proof](../03-research/phase-2231-adaptive-phase-cut/LAW.md)
+
+### 2231-4 — Deficits
+- **Target** Which deficits?
+- **Idea** Sum fixed assignments. Use joint noise bounds.
+- **Outcome** PROVED. Joint bright deficits cost at most e to their count.
+- **Why it stops** Noise envelope.
+- **Reopens if** Shared charge fluctuations.
+- **Where** [Proof](../03-research/phase-2231-adaptive-phase-cut/LAW.md)
+
+### 2231-5 — Acquisition
+- **Target** What acquisition law?
+- **Idea** Omit one bright block. Propagate two counts.
+- **Outcome** PROVED. P0 plus P1/(1−e) bounds nonacquisition.
+- **Why it stops** Single switch.
+- **Reopens if** Several switches.
+- **Where** [Proof](../03-research/phase-2231-adaptive-phase-cut/LAW.md)
+
+### 2231-6 — Oracle
+- **Target** Which adaptive converse?
+- **Idea** Count sparse paths. Give exact phases.
+- **Outcome** PROVED. The exact-phase oracle pays half the zero-or-one-bright probability.
+- **Why it stops** Oracle access.
+- **Reopens if** Unflagged control.
+- **Where** [Proof](../03-research/phase-2231-adaptive-phase-cut/LAW.md)
+
+### 2231-7 — Extension
+- **Target** Does the fixed floor extend?
+- **Idea** Compare uniform bounds. Keep zero drift.
+- **Outcome** NO-GO. Feedback invalidates the predetermined-cut extension.
+- **Why it stops** No ordering of actual risks.
+- **Reopens if** Matching lower bound.
+- **Where** [Proof](../03-research/phase-2231-adaptive-phase-cut/LAW.md)
+
+### 2231-8 — Replay
+- **Target** What tolerance?
+- **Idea** Replay drift envelopes. Enclose both signs.
+- **Outcome** NUMERICAL. At .015 radian drift risk is below .003216.
+- **Why it stops** Model.
+- **Reopens if** Measured response.
+- **Where** [Proof](../03-research/phase-2231-adaptive-phase-cut/LAW.md)

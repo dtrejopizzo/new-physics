@@ -10839,3 +10839,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | PF2230F | A fixed single cut pays an angle-dependent floor. | PROVED | DERIVED | [Proof](../03-research/phase-2230-pilot-free-stream/LAW.md) |
 | PF2230G | Unrelated phase origins force risk at least one half. | NO-GO | DERIVED | [Proof](../03-research/phase-2230-pilot-free-stream/LAW.md) |
 | PF2230H | One rule separates single cuts at 90 and 82 degrees. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2230-pilot-free-stream/LAW.md) |
+| AC2231A | 333 blocks include four decision slots each. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2231-adaptive-phase-cut/LAW.md) |
+| AC2231B | Block perturbation is at most .52 plus 1.415mδ. | PROVED | DERIVED | [Proof](../03-research/phase-2231-adaptive-phase-cut/LAW.md) |
+| AC2231C | Directional control needs no conditional stopping tail. | PROVED | DERIVED | [Proof](../03-research/phase-2231-adaptive-phase-cut/LAW.md) |
+| AC2231D | Joint bright deficits cost at most e to their count. | PROVED | DERIVED | [Proof](../03-research/phase-2231-adaptive-phase-cut/LAW.md) |
+| AC2231E | P0 plus P1/(1−e) bounds nonacquisition. | PROVED | DERIVED | [Proof](../03-research/phase-2231-adaptive-phase-cut/LAW.md) |
+| AC2231F | The exact-phase oracle pays half the zero-or-one-bright probability. | PROVED | DERIVED | [Proof](../03-research/phase-2231-adaptive-phase-cut/LAW.md) |
+| AC2231G | Feedback invalidates the predetermined-cut extension. | NO-GO | DERIVED | [Proof](../03-research/phase-2231-adaptive-phase-cut/LAW.md) |
+| AC2231H | At .015 radian drift risk is below .003216. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2231-adaptive-phase-cut/LAW.md) |

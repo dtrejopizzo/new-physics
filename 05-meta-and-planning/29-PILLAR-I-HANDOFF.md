@@ -446,3 +446,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2229](../03-research/phase-2229-priced-pole/LAW.md) A 2240-slot trusted calibration and startup budget retains global half-circle separation with unknown gain and current pole. Priority open.
 
 [2230](../03-research/phase-2230-pilot-free-stream/LAW.md) A pilot-free common-gain rule tolerates shared noise and halves the single-cut worst-case half-circle risk bound on the correlated stream. Priority open.
+
+[2231](../03-research/phase-2231-adaptive-phase-cut/LAW.md) One causal role change beats the predetermined-cut floor even with bounded phase drift. Repeated interleaving versus feedback remains unresolved. Priority open.
