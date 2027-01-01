@@ -476,3 +476,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2244](../03-research/phase-2244-continuum-parity/LAW.md) A Lipschitz continuum phase has calibrated minimax squared risk of order n to the minus two thirds and admits a separate unconditional witness against local strings and convex quasifree states in the specified model. Priority open.
 
 [2245](../03-research/phase-2245-loss-parity/LAW.md) A coincidence-aware raw witness rejects local strings and convex paired Gaussian states under specified assumptions, while the phase risk scales with surviving exposure. Priority open.
+
+[2246](../03-research/phase-2246-shared-bath-axis/LAW.md) A shared tag measurement has an exact preparation-variance deficit and retains one third of local phase information in the worst orthogonal sector, with a separate lossy continuum witness. Priority open.

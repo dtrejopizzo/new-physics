@@ -10960,3 +10960,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | LP2245F | The minimax squared chord order is capped inverse two-thirds power of surviving exposure. | PROVED | DERIVED | [Proof](../03-research/phase-2245-loss-parity/LAW.md) |
 | LP2245G | A local model reproduces the high-loss table and sign selection hides distinct profiles. | NO-GO | DERIVED | [Proof](../03-research/phase-2245-loss-parity/LAW.md) |
 | LP2245H | A coincidence-aware raw witness rejects local strings and convex paired Gaussian states under specified assumptions, while the phase risk scales with surviving exposure. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2245-loss-parity/LAW.md) |
+| SB2246A | A repulsive contact implements conditional Pauli tags under the stated assumptions. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2246-shared-bath-axis/LAW.md) |
+| SB2246B | One shared gate implements exact all-or-none survival. | PROVED | DERIVED | [Proof](../03-research/phase-2246-shared-bath-axis/LAW.md) |
+| SB2246C | The phase contrast is the tag Bloch projection. | PROVED | DERIVED | [Proof](../03-research/phase-2246-shared-bath-axis/LAW.md) |
+| SB2246D | The fraction lost equals an average normalized-effect preparation variance. | PROVED | DERIVED | [Proof](../03-research/phase-2246-shared-bath-axis/LAW.md) |
+| SB2246E | The worst-direction optimum equals a minimum spectral radius over axis moments. | PROVED | DERIVED | [Proof](../03-research/phase-2246-shared-bath-axis/LAW.md) |
+| SB2246F | The two null bounds persist for the signed record. | PROVED | DERIVED | [Proof](../03-research/phase-2246-shared-bath-axis/LAW.md) |
+| SB2246G | Identical survival permits full or zero unassisted contrast. | NO-GO | DERIVED | [Proof](../03-research/phase-2246-shared-bath-axis/LAW.md) |
+| SB2246H | A shared tag measurement has an exact preparation-variance deficit and retains one third of local phase information in the worst orthogonal sector, with a separate lossy continuum witness. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2246-shared-bath-axis/LAW.md) |

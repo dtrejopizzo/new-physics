@@ -70978,3 +70978,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Model dependent.
 - **Reopens if** Physical loss model.
 - **Where** [Proof](../03-research/phase-2245-loss-parity/LAW.md)
+
+### 2246-1 — Tag
+- **Target** What interacts?
+- **Idea** Store dual rails. Apply a positive conditional density generator.
+- **Outcome** CONDITIONAL. A repulsive contact implements conditional Pauli tags under the stated assumptions.
+- **Why it stops** Synchronized storage.
+- **Reopens if** Smooth contacts.
+- **Where** [Proof](../03-research/phase-2246-shared-bath-axis/LAW.md)
+
+### 2246-2 — Gate
+- **Target** What is lost?
+- **Idea** Square the detuned tunneling generator. Average occupations.
+- **Outcome** PROVED. One shared gate implements exact all-or-none survival.
+- **Why it stops** Conserved gate.
+- **Reopens if** Coherent exchange.
+- **Where** [Proof](../03-research/phase-2246-shared-bath-axis/LAW.md)
+
+### 2246-3 — Contrast
+- **Target** What remains visible?
+- **Idea** Condition on a tag effect. Expand the two branches.
+- **Outcome** PROVED. The phase contrast is the tag Bloch projection.
+- **Why it stops** Mixed tag.
+- **Reopens if** Polarization.
+- **Where** [Proof](../03-research/phase-2246-shared-bath-axis/LAW.md)
+
+### 2246-4 — Variance
+- **Target** Which uncertainty?
+- **Idea** Calculate local Fisher information. Characterize the moment matrix.
+- **Outcome** PROVED. The fraction lost equals an average normalized-effect preparation variance.
+- **Why it stops** Specified local analyzer.
+- **Reopens if** Other states.
+- **Where** [Proof](../03-research/phase-2246-shared-bath-axis/LAW.md)
+
+### 2246-5 — Optimum
+- **Target** What is optimal?
+- **Idea** Localize tangents. Separate convex sets.
+- **Outcome** PROVED. The worst-direction optimum equals a minimum spectral radius over axis moments.
+- **Why it stops** Single fixed record.
+- **Reopens if** Quantum storage.
+- **Where** [Proof](../03-research/phase-2246-shared-bath-axis/LAW.md)
+
+### 2246-6 — Witness
+- **Target** Do nulls survive assistance?
+- **Idea** Multiply by the tag sign. Condition Wick products.
+- **Outcome** PROVED. The two null bounds persist for the signed record.
+- **Why it stops** Trusted Gaussian analyzer.
+- **Reopens if** Analyzer interactions.
+- **Where** [Proof](../03-research/phase-2246-shared-bath-axis/LAW.md)
+
+### 2246-7 — Limits
+- **Target** Is survival sufficient?
+- **Idea** Keep routing fixed. Toggle the tag coupling.
+- **Outcome** NO-GO. Identical survival permits full or zero unassisted contrast.
+- **Why it stops** Time-diagonal record.
+- **Reopens if** Coherent access.
+- **Where** [Proof](../03-research/phase-2246-shared-bath-axis/LAW.md)
+
+### 2246-8 — Replay
+- **Target** Does the protocol fit?
+- **Idea** Bound the gap. Evaluate the estimator risk.
+- **Outcome** NUMERICAL. A shared tag measurement has an exact preparation-variance deficit and retains one third of local phase information in the worst orthogonal sector, with a separate lossy continuum witness.
+- **Why it stops** Model dependent.
+- **Reopens if** Polarized bath.
+- **Where** [Proof](../03-research/phase-2246-shared-bath-axis/LAW.md)

@@ -4604,3 +4604,5 @@ f3a1defcbb327b5c31fe4c26f33dfd8efbe8e8d8992e48568c41c1cc3f8a2a5e  03-research/ph
 ac7bbe00c60a7540093c258fea4dd51e7ea5b65c109f2721babe16d0e625eeed  03-research/phase-2244-continuum-parity/experiments/control.txt
 34366f10b9de426bc9146cb6d2283f7b0bc5e7c4df6082d66fdb9a5ddc9849c3  03-research/phase-2245-loss-parity/checks/control.py
 dee310bb12d2368e8913743a3e1b1bfeb4bc903e0a420a8030df48537219920f  03-research/phase-2245-loss-parity/experiments/control.txt
+32a448423cc8d88348f51b6909748bb40e674a3a210bfcd9df84d6ba602984ca  03-research/phase-2246-shared-bath-axis/checks/control.py
+83182cbd1a58f30c4030ed2a0dc9c12527fabc13c1814b076c4dd6eafea43b17  03-research/phase-2246-shared-bath-axis/experiments/control.txt
