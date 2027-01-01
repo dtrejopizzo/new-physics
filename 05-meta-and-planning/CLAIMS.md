@@ -11466,3 +11466,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | CT2302G | Adaptive clock lower matches. | PROVED | DERIVED | [Proof](../03-research/phase-2302-clock-threshold/LAW.md) |
 | CT2302H | No positive polynomial decay. | PROVED | DERIVED | [Proof](../03-research/phase-2302-clock-threshold/LAW.md) |
 | CT2302I | Necessary bit depth open. | OPEN | DERIVED | [Proof](../03-research/phase-2302-clock-threshold/LAW.md) |
+| AT2303A | Exact DAC interpolation assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2303-amplitude-threshold/LAW.md) |
+| AT2303B | Minimum word length one tenth log base two n plus bounded overhead. | PROVED | DERIVED | [Proof](../03-research/phase-2303-amplitude-threshold/LAW.md) |
+| AT2303C | Unbiased vector does not ensure unbiased projector. | NO-GO | DERIVED | [Proof](../03-research/phase-2303-amplitude-threshold/LAW.md) |
+| AT2303D | All commands respect slew. | PROVED | DERIVED | [Proof](../03-research/phase-2303-amplitude-threshold/LAW.md) |
+| AT2303E | Bias within strip allowance. | PROVED | DERIVED | [Proof](../03-research/phase-2303-amplitude-threshold/LAW.md) |
+| AT2303F | Sharp power with constant increment alphabet. | PROVED | DERIVED | [Proof](../03-research/phase-2303-amplitude-threshold/LAW.md) |
+| AT2303G | 49 identities and reuse control. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2303-amplitude-threshold/LAW.md) |
+| AT2303H | Fixed output alphabet open. | OPEN | DERIVED | [Proof](../03-research/phase-2303-amplitude-threshold/LAW.md) |

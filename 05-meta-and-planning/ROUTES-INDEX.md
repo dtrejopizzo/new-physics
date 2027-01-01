@@ -75026,3 +75026,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Sufficient design.
 - **Reopens if** Quantized controller.
 - **Where** [Proof](../03-research/phase-2302-clock-threshold/LAW.md)
+
+### 2303-1 — Interface
+- **Target** Fix scale
+- **Idea** Use a uniform lattice. Fix full range.
+- **Outcome** CONDITIONAL. Exact DAC interpolation assumed.
+- **Why it stops** No drift.
+- **Reopens if** Calibration law.
+- **Where** [Proof](../03-research/phase-2303-amplitude-threshold/LAW.md)
+
+### 2303-2 — Resolution
+- **Target** Threshold
+- **Idea** Bound first step. Match coarse grid.
+- **Outcome** PROVED. Minimum word length one tenth log base two n plus bounded overhead.
+- **Why it stops** Fixed range.
+- **Reopens if** Variable gain.
+- **Where** [Proof](../03-research/phase-2303-amplitude-threshold/LAW.md)
+
+### 2303-3 — Naive
+- **Target** Naive rounding
+- **Idea** Round a midpoint. Compare moments.
+- **Outcome** NO-GO. Unbiased vector does not ensure unbiased projector.
+- **Why it stops** Direct substitution.
+- **Reopens if** Cross terms.
+- **Where** [Proof](../03-research/phase-2303-amplitude-threshold/LAW.md)
+
+### 2303-4 — Command
+- **Target** Command
+- **Idea** Share thresholds within replicas. Add signed copies.
+- **Outcome** PROVED. All commands respect slew.
+- **Why it stops** Trusted synthesis.
+- **Reopens if** Perturbation.
+- **Where** [Proof](../03-research/phase-2303-amplitude-threshold/LAW.md)
+
+### 2303-5 — Debias
+- **Target** Debias
+- **Idea** Extrapolate integer strengths. Average signed products.
+- **Outcome** PROVED. Bias within strip allowance.
+- **Why it stops** Independent replicas.
+- **Reopens if** Shared seeds.
+- **Where** [Proof](../03-research/phase-2303-amplitude-threshold/LAW.md)
+
+### 2303-6 — Cost
+- **Target** Cost
+- **Idea** Charge all settings. Bound variance.
+- **Outcome** PROVED. Sharp power with constant increment alphabet.
+- **Why it stops** Uses accumulator.
+- **Reopens if** Output levels constrained.
+- **Where** [Proof](../03-research/phase-2303-amplitude-threshold/LAW.md)
+
+### 2303-7 — Check
+- **Target** Checks
+- **Idea** Enumerate thresholds. Check moments.
+- **Outcome** NUMERICAL. 49 identities and reuse control.
+- **Why it stops** Finite checks.
+- **Reopens if** Other lattice.
+- **Where** [Proof](../03-research/phase-2303-amplitude-threshold/LAW.md)
+
+### 2303-8 — Range
+- **Target** Range
+- **Idea** Shrink full scale. Price weaker capture.
+- **Outcome** OPEN. Fixed output alphabet open.
+- **Why it stops** No estimator yet.
+- **Reopens if** Variable scale model.
+- **Where** [Proof](../03-research/phase-2303-amplitude-threshold/LAW.md)

@@ -4718,3 +4718,5 @@ fc3d5ad868ec63790f970912d4169784baae645dd23b4999766a19da1438ca1c  03-research/ph
 ce9bbef2002c62f2aa8253f8770689130e6e4cff942c174351c7d039bc33b119  03-research/phase-2301-digital-slew/experiments/control.txt
 cffde1204ba9aaa71c680f72138fc1ca32bda2fa6664150e52bae820f354e2d0  03-research/phase-2302-clock-threshold/checks/control.py
 8fd32499ead2341197b931201ddf302d1867b51a8bce5e3574bbc180aee0e5e4  03-research/phase-2302-clock-threshold/experiments/control.txt
+5894bdbe6cd987d52076d5bb64db603f704065d615ac9266d10087542b99d2d0  03-research/phase-2303-amplitude-threshold/checks/control.py
+30d464cd34fc02f94454c1cf7d1cc1dbe37fd96f797a0fdd0575da14ae9e062b  03-research/phase-2303-amplitude-threshold/experiments/control.txt
