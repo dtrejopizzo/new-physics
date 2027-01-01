@@ -1,0 +1,21 @@
+# Sharp rate with unrestricted damping texture
+## Record check
+Post-design strengthening of [DE2278E](LAW.md) after its compactness proof. [Earlier logarithmic inverse](../phase-2017-calibrated-rate/LAW.md) concerns a different experiment. Here the obstruction uses positive damping laws and an unknown visibility band. No priority claim.
+
+## DE2278I · PROVED · Quantitative separation
+For LC2277A modified as in DE2278A with arbitrary measurable damping and visibility in [1/2,1], the minimax integrated squared risk for x is
+    Θ((log log N / log N)²).
+For the upper bound consider two curves in E whose angles differ by at least ε, 0<ε<1/8. There is a real length t≤5/ε where their difference has magnitude at least ε exp(−5/ε)/8. For opposite signs take t=1 and use sin y≥y/2 for 0≤y≤1/4. For the same sign reflect both if needed and write a>b≥0 for their magnitudes. Take t=(π+ε)/a. Then bt≤π since (a−b)t≥ε. The first sine is negative with magnitude ≥ε/2 and the second nonnegative. Use the positive mass lower bound and damping ≤1.
+Use m=ceil(100/ε) equally spaced nodes including 0 and 2. The m-th derivative of the difference on the positive real axis has magnitude ≤2(5/4)^m by taking imaginary parts of complex exponentials. Polynomial interpolation remainder at t is at most
+    2(5/4)^m (5/ε)^m / m! ≤ 2(1/5)^m
+by m!≥(m/e)^m. The remainder follows also outside the grid by subtracting a multiple of the nodal polynomial to force an extra zero at t and applying Rolle m times. This error is below half the separation above (use exp(1/ε)≥1/ε). The sum of absolute cardinal weights is ≤(5e/ε)^(m−1) by bounding each numerator by (5/ε)^(m−1), dividing by (2/(m−1))^(m−1) j!(m−1−j)! and summing. Thus the maximum observed node separation is at least
+    δ = ε exp(−5/ε) (ε/(5e))^(m−1)/16.
+Choose ε=10000 log log N/log N for sufficiently large N. Then log(1/δ)/log N tends to 1/100 and δ≥N^(−1/20) eventually. Use the estimator of E on precisely these m lengths with J comparable to N^(1/10). Bias and fit slack are o(δ), and the per-cell probability of error ≥ε at the center is O(m²J³/(Nδ²))=o(ε²). This proves the upper rate using only bounded physical lengths. Constants are asymptotic.
+
+## DE2278J · PROVED · Positive mixtures matching many moments
+Take n=ceil(2 log N/log log N), a=1/(4n). The first world has constant x=a, w=1, d=1/2. The second has x=2a, w=1/2 and a distribution of damping values. Both have η=1. To cancel the visible difference we want a factor sec(al) since sin(2al)/2=sin(al)cos(al).
+Let H be the real symmetric n by n tridiagonal matrix with zero diagonal and entries k on edges (k−1,k), k=1,...,n−1. Its eigenvalues have magnitude ≤2n by the largest coordinate of an eigenvector. Use the spectral probabilities at coordinate zero (squared overlaps in an orthonormal eigenbasis) for d=1/2−a times the eigenvalue, meaning d=1/2−aλ. All d lie in [0,1].
+As formal series, the semi-infinite tridiagonal array with the same edge rule has exponential column at zero given by
+    v_k(s)=sec(s) tan(s)^k.
+Indeed v_k'=k v_(k−1)+(k+1)v_(k+1) with initial column e₀, omitting the first term at k=0. Coefficients are determined recursively with finitely many neighbors. A closed walk from zero touching index n has length ≥2n. Hence the finite (0,0) exponential entry agrees with sec through degree 2n−1. The two averaged contrasts therefore agree in Taylor coefficients through that degree. This construction uses only finite spectral measures, without an unbounded operator exponential.
+For l≤2 the derivative bound from I and Taylor remainder give contrast difference at most D=2(5/2)^(2n)/(2n)!. Thus ND tends to zero since log D≤−2n log n+O(n). In the fresh-mixture experiment of D, click density and miss mass differences are each ≤D/2 for any one mask and length. Coupling sequentially until histories diverge bounds total variation by ND, even for arbitrary adaptive lengths in [0,2]. Replace fresh damping in world two by independent draws on K=N³ strips held fixed. The collision cost from D is O(1/N). The resulting prior records have total variation below 1/2 eventually. Nearest-angle testing gives worst integrated squared risk ≥a²/16. This proves the matching lower order. The adversarial fields can vary on increasingly fine scales. Uniform Lipschitz bounds on damping exclude this construction.

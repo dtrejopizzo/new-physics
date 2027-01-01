@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-2278-damped-exchange/checks/control.py": ("efcb264048b6f11e43374d1e8abd51fa7315bffcca86e236d9bb503e3d7340c9", "03-research/phase-2278-damped-exchange/experiments/control.txt"),
     "03-research/phase-2277-length-calibration/checks/control.py": ("805bb21565df7c1b65eedf9260d91e7337a11bd4f1d51d802a2c533ab6ab767d", "03-research/phase-2277-length-calibration/experiments/control.txt"),
     "03-research/phase-2276-four-sign-transfer/checks/control.py": ("f5ed8ef19b7aa46cc985c934fc66e5542263eaeeaf272bd7de3a985a5e9c6329", "03-research/phase-2276-four-sign-transfer/experiments/control.txt"),
     "03-research/phase-2275-carrier-hole-code/checks/control.py": ("6bc316bedc47fe451ac1da15e553306d11fd25c529a7453b10fc113bdba91ef7", "03-research/phase-2275-carrier-hole-code/experiments/control.txt"),

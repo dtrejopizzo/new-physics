@@ -540,3 +540,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2276](../03-research/phase-2276-four-sign-transfer/LAW.md) Four signs isolate higher-order transfer despite source correlations. Calibrated integrated-time exchange reconstruction has sharp squared risk order N^(−2/5). Priority open.
 
 [2277](../03-research/phase-2277-length-calibration/LAW.md) Two lengths replace the swap standard under stable visibility. Fixed visibility uncertainty slows weak-exchange squared risk to order N^(−2/9). Priority open.
+
+[2278](../03-research/phase-2278-damped-exchange/LAW.md) Three lengths retain squared risk order N^(−2/9) for Lipschitz damping. Arbitrary measurable damping requires growing menus and gives sharp order (log log N/log N)². Priority open.

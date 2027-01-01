@@ -73034,3 +73034,83 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** No shared contrast.
 - **Reopens if** Damping model.
 - **Where** [Proof](../03-research/phase-2277-length-calibration/LAW.md)
+
+### 2278-1 — Semigroup
+- **Target** Model attenuation?
+- **Idea** Flip exchange eigenphases. Average Poisson parity.
+- **Outcome** CONDITIONAL. Random unitary semigroup realizes damping.
+- **Why it stops** Effective model.
+- **Reopens if** Microscopic channel.
+- **Where** [Proof](../03-research/phase-2278-damped-exchange/LAW.md)
+
+### 2278-2 — Triple
+- **Target** Identify exchange?
+- **Idea** Compare triples. Recover signed quadratures.
+- **Outcome** PROVED. Three lengths identify angle almost everywhere.
+- **Why it stops** No stability implied.
+- **Reopens if** Other attenuation law.
+- **Where** [Proof](../03-research/phase-2278-damped-exchange/LAW.md)
+
+### 2278-3 — Regular
+- **Target** Does regular damping slow recovery?
+- **Idea** Invert weighted averages. Control variance bias.
+- **Outcome** PROVED. Sharp squared risk order N^(−2/9) for Lipschitz damping.
+- **Why it stops** Fixed modulus.
+- **Reopens if** Weaker modulus.
+- **Where** [Proof](../03-research/phase-2278-damped-exchange/LAW.md)
+
+### 2278-4 — Menu
+- **Target** Is a fixed menu enough?
+- **Idea** Match Vandermonde moments. Hide damping on fine strips.
+- **Outcome** PROVED. No uniform consistency for any fixed finite menu under arbitrary damping.
+- **Why it stops** Rough fields.
+- **Reopens if** Growing menu.
+- **Where** [Proof](../03-research/phase-2278-damped-exchange/LAW.md)
+
+### 2278-5 — Consistency
+- **Target** Does consistency return?
+- **Idea** Separate curves by zeros. Fit averaged mixtures.
+- **Outcome** PROVED. Growing menus restore uniform consistency.
+- **Why it stops** Qualitative.
+- **Reopens if** Quantified in 2278-9.
+- **Where** [Proof](../03-research/phase-2278-damped-exchange/LAW.md)
+
+### 2278-6 — Control
+- **Target** Check algebra?
+- **Idea** Match rational moments. Multiply truncated series.
+- **Outcome** NUMERICAL. Mixture collision and eleven tridiagonal orders verified.
+- **Why it stops** Finite controls.
+- **Reopens if** Different menu.
+- **Where** [Proof](../03-research/phase-2278-damped-exchange/LAW.md)
+
+### 2278-7 — Zero
+- **Target** Recover damping at zero?
+- **Idea** Set angle zero. Vary damping.
+- **Outcome** NO-GO. Damping invisible at zero.
+- **Why it stops** No signal.
+- **Reopens if** Independent probe.
+- **Where** [Proof](../03-research/phase-2278-damped-exchange/LAW.md)
+
+### 2278-8 — Boundary
+- **Target** What remains?
+- **Idea** Compare regularity extremes. Audit budget.
+- **Outcome** OPEN. Intermediate regularity and shot costs open.
+- **Why it stops** Asymptotic.
+- **Reopens if** Hölder controls.
+- **Where** [Proof](../03-research/phase-2278-damped-exchange/LAW.md)
+
+### 2278-9 — Interpolation
+- **Target** Quantify upper risk?
+- **Idea** Separate beyond measured interval. Interpolate back.
+- **Outcome** PROVED. Squared risk at most order (log log N/log N)².
+- **Why it stops** Asymptotic constants.
+- **Reopens if** Finite budget.
+- **Where** [Proof](../03-research/phase-2278-damped-exchange/RATE.md)
+
+### 2278-10 — Secant
+- **Target** Can adaptive lengths improve it?
+- **Idea** Match secant series with positive measures. Couple strips.
+- **Outcome** PROVED. Matching logarithmic lower order for arbitrary bounded adaptive lengths.
+- **Why it stops** No smoothness bound.
+- **Reopens if** Regularity constraints.
+- **Where** [Proof](../03-research/phase-2278-damped-exchange/RATE.md)

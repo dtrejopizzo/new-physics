@@ -11217,3 +11217,13 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | LC2277F | 21 scale checks and contrast separation pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2277-length-calibration/LAW.md) |
 | LC2277G | Length drift can erase all identification. | NO-GO | DERIVED | [Proof](../03-research/phase-2277-length-calibration/LAW.md) |
 | LC2277H | Unknown semigroup damping remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2277-length-calibration/LAW.md) |
+| DE2278A | Random unitary semigroup realizes damping. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2278-damped-exchange/LAW.md) |
+| DE2278B | Three lengths identify angle almost everywhere. | PROVED | DERIVED | [Proof](../03-research/phase-2278-damped-exchange/LAW.md) |
+| DE2278C | Sharp squared risk order N^(−2/9) for Lipschitz damping. | PROVED | DERIVED | [Proof](../03-research/phase-2278-damped-exchange/LAW.md) |
+| DE2278D | No uniform consistency for any fixed finite menu under arbitrary damping. | PROVED | DERIVED | [Proof](../03-research/phase-2278-damped-exchange/LAW.md) |
+| DE2278E | Growing menus restore uniform consistency. | PROVED | DERIVED | [Proof](../03-research/phase-2278-damped-exchange/LAW.md) |
+| DE2278F | Mixture collision and eleven tridiagonal orders verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2278-damped-exchange/LAW.md) |
+| DE2278G | Damping invisible at zero. | NO-GO | DERIVED | [Proof](../03-research/phase-2278-damped-exchange/LAW.md) |
+| DE2278H | Intermediate regularity and shot costs open. | OPEN | DERIVED | [Proof](../03-research/phase-2278-damped-exchange/LAW.md) |
+| DE2278I | Squared risk at most order (log log N/log N)². | PROVED | DERIVED | [Proof](../03-research/phase-2278-damped-exchange/RATE.md) |
+| DE2278J | Matching logarithmic lower order for arbitrary bounded adaptive lengths. | PROVED | DERIVED | [Proof](../03-research/phase-2278-damped-exchange/RATE.md) |

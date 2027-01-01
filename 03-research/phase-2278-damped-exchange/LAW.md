@@ -1,0 +1,39 @@
+# Damped exchange and unresolved mixtures
+## Record check
+[Design](DESIGN.md), [screen](bibliography/), [LC2277](../phase-2277-length-calibration/LAW.md). The growing-menu extension was added during analysis to test the scope of the finite-menu obstruction.
+
+## DE2278A · CONDITIONAL · Semigroup
+Use LC2277A with ρ=1/2 and replace the signed field by
+    F(l) = w exp(−d l) sin(l x),   0≤d≤1, 0≤l≤2.
+All fields depend on the two time quantiles. The same d applies at every length. This follows in the FS2276 exchange sector by adding independent phase flips in the exchange eigenbasis at Poisson rate d/2 per unit length. Conjugation by the spin swap X commutes with the exchange rotation and flips both measured population difference and imaginary coherence. The parity mean from the Poisson series is exp(−dl). For varying d the time-diagonal model can be realized by rate 1/2 candidate events with independent uniform marks and multiplication by X where mark≤d, identity elsewhere. Composition has independent stationary increments and preserves the temporal density. This is a random unitary model, without a microscopic Coulomb interpretation.
+
+## DE2278B · PROVED · Exact triples
+At lengths k/2 for k=1,2,3 write A=F(1/2), B=F(1)/2, C=F(3/2), p=r cos(x/2), q=r sin(x/2), r=exp(−d/2). The sine identities give
+    A=wq, B=Ap, C=A(3p²−q²).
+Signed dyadic tests recover the fields almost everywhere as in FS2276D. At A≠0 recover p=B/A, q=sign(A)√(3p²−C/A), x=2 arctan(q/p), d=−log(p²+q²), w=A/q. At A=0 exactly x=0, and neither d nor w enters any signed signal. Unsigned data give only integrated efficiency. These conditions suffice for equality under all adaptive histories. No smoothness of d was used.
+
+## DE2278C · PROVED · Sharp rate under Lipschitz damping
+Assume Lip(d)≤1 as well as Lip(x)≤1, leaving w arbitrary in [1/2,1]. For N trials the minimax integrated squared risk for x is Θ(N^(−2/9)), including against adaptive lengths. The lower bound is LC2277D restricted to d=0. For the upper bound use J dyadic bins per axis with J a power of two comparable to N^(1/9), and floor(N/(3J)) copies per Walsh row per length. FS2276E gives unbiased cell averages of A,B,C with sum e of absolute estimation errors satisfying E e²=O(J³/N) per cell.
+Write h=√2/J. From the estimated averages a,b,c, if a=0 return zero. Otherwise set P=clip(b/a,[1/2,1]), Q=sign(a)√max(0,3P²−c/a). Return 2 arctan(Q/P) clipped symmetrically at min(1/4,32(|a|+h)). We show error O(h+e^(1/3)) everywhere in the cell.
+Indeed |x|/16≤|A|≤|x| and p≥1/2. At any point with |x|≤64(h+e^(1/3)) the amplitude cap proves the estimate by |a|≤|x|+h+e (for e≥1 use bounded loss). Otherwise the whole cell has one sign and |a|≥|x|/32 by the lower bound and e<(|x|/64)^3. The cap therefore contains the target. Write brackets for averaging weighted by |A| on the cell. The noiseless ratios are [p] and 3[p²]−[q²]. Both are bounded by four in modulus. Perturbing ratios costs O(e/|x|) by the denominator bound and clipping P cannot increase its error. Hence
+    3P²−c/a = [q²]−3 Var(p)+O(e/|x|).
+The variance is O(h²) since p is Lipschitz. The square root of [q²] lies between the extreme absolute q values, within O(h) of the pointwise one. Positive-part square root is 1/2-Hölder, so Q differs from q by O(h+√(e/|x|)), with correct sign or zero. P differs from p by O(h+e/|x|). The arctangent map has bounded derivatives on P≥1/2. This proves the bound. Jensen gives risk O(J⁻²+(J³/N)^(1/3)), as claimed. The variance term explains why treating averaged triples as exact point samples is unsafe.
+
+## DE2278D · PROVED · No fixed finite menu suffices uniformly for rough damping
+Allow all measurable d. Fix any m distinct positive lengths in [0,2], plus optional zero. Take η=1, w=3/4. Choose m+1 damping levels d_j=j/m, j=0,...,m. (An empty positive menu is trivial.) Their vectors (1,exp(−l_i d_j) for i=1,...,m) as columns form a Vandermonde matrix on distinct nodes 1 and exp(−l_i/m). For any constant interior x₀>0 the uniform mixture has strictly positive weights. For x₁ sufficiently close but distinct and positive, change the mixture moments at each length by the factor sin(l_i x₀)/sin(l_i x₁), retaining mass one. Invertibility and continuity give strictly positive weights again. Thus the averaged contrasts agree at every menu length.
+To convert this into a lower bound on deterministic fields, put independent draws from the respective mixtures on K equal v strips, held fixed across trials. Under the prior, couple to an experiment drawing a fresh damping level on every trial. Latent v is uniform independently on each copy before detection, even for history-dependent masks. Until a repeated strip the two laws agree by deferred sampling. Each prior predictive law is within N(N−1)/(2K) in total variation of its fresh version. The fresh versions agree exactly by linearity in the contrasts. Take K≥4N². Total variation between priors' records is ≤1/4. Testing by nearest constant field as in LC2277D forces maximum risk at least 3|x₁−x₀|²/32. This holds at every N, including for the triple in B. The pair depends on the fixed menu. It does not contradict pointwise identification.
+
+## DE2278E · PROVED · Growing menus restore uniform consistency
+For arbitrary measurable damping consider the compact family of curves
+    G(l)=sin(l z) ∫ exp(−ld) μ(dd),
+where |z|≤1/4 and μ is positive on [0,1] with mass in [1/2,1]. Compactness follows from weak compactness of bounded positive measures on a compact interval and uniform equicontinuity in l (or extract convergent moments diagonally, then use polynomial density and positive functional representation). Equality on a dense length set gives equality on [0,2], then on the real line by the entire exponential and sine series. The Laplace factor is strictly positive for every real l. A zero curve determines z=0, otherwise the first positive zero π/|z| and initial sign determine z. This is solely an injectivity argument, never a prescription to measure beyond length two.
+For any ε>0, compactness of pairs with |z−z'|≥ε and continuity imply a finite prefix of any fixed dense list with maximum coordinate separation at least some δ>0, by a finite subcover. In each J-grid cell take z at its center and μ the pushforward of w times normalized area by d. True averaged contrasts deviate from the corresponding curve by at most 2√2/J. Use the first M lengths and equal Walsh budgets floor(N/(MJ)). Set both M and dyadic J comparable to N^(1/10). Per coordinate mean square noise is O(MJ³/N). The expected squared maximum noise per cell is ≤O(M²J³/N), tending uniformly to zero. Fit a curve minimizing maximum discrepancy on the prefix within 1/J, for instance the first qualifying element of a countable dense family of rational atomic measures and rational angles (use the countable infimum). Triangle inequality and Markov now make the probability of center error ≥ε tend uniformly to zero. Bounded loss and shrinking cells give uniform integrated consistency. No quantitative modulus follows from this compactness proof.
+
+## DE2278F · NUMERICAL · Algebra controls
+[Checks](checks/control.py) verify the normalized triple identity, a nontrivial three-length mixture collision and sampling exponents in rational arithmetic. The example uses r in [2/3,1], hence d=−2 log r≤1 since exp(1/2)>3/2.
+
+## DE2278G · NO-GO · Damping itself
+At x identically zero all damping surfaces give identical records at every length, even for fixed unit efficiency and visibility. Uniform recovery of both fields without a signal condition is impossible.
+
+## DE2278H · OPEN · Quantitative boundary
+The subsequent [rate proof](RATE.md) resolves the separation question. Next locate the regularity threshold between the two sharp rates. The rough case has no certified laboratory budget. Neither the random-unitary mechanism nor the counts imply contextuality.

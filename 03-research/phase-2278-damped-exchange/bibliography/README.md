@@ -1,0 +1,2 @@
+# Prior screen
+2027-01-01. Local GS physics snapshot 1828-physics-audit.md. Title queries Prony, damped sinusoid and damped oscillation. Zi-Hao Chen, Yao Wang, Xiao Zheng, Rui-Xue Xu and YiJing Yan, [Universal Prony fitting decomposition for optimized hierarchical quantum master equations](https://arxiv.org/abs/2204.06875), 2022, adjacent exponential fitting, title only. No result borrowed. Read before proof. Full versions, statistical inverse problems, Laplace mixtures and independent priority remain open.

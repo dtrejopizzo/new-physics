@@ -4668,3 +4668,5 @@ f5ed8ef19b7aa46cc985c934fc66e5542263eaeeaf272bd7de3a985a5e9c6329  03-research/ph
 a9aa48d3c5b5c13658da9bc0efabfa84fcf9de78c9b1ca4d327dfd03b27f3a11  03-research/phase-2276-four-sign-transfer/experiments/control.txt
 805bb21565df7c1b65eedf9260d91e7337a11bd4f1d51d802a2c533ab6ab767d  03-research/phase-2277-length-calibration/checks/control.py
 3b01fac00cf296013e4b6a10e88d1625918f4c880789c459607a567af3e354f5  03-research/phase-2277-length-calibration/experiments/control.txt
+efcb264048b6f11e43374d1e8abd51fa7315bffcca86e236d9bb503e3d7340c9  03-research/phase-2278-damped-exchange/checks/control.py
+e57f10dd8fb171436353f417e8c648ec3b1f411f41292de81848e7dc2f48777e  03-research/phase-2278-damped-exchange/experiments/control.txt
