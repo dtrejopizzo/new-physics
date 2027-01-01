@@ -1,0 +1,2 @@
+# Search
+Read after design. Searched local GS quant-ph copies /tmp/1828-physics-audit.md and /tmp/1829-earlier.md on 2027-01-01 for post-measurement information, noisy quantum memory and measurement compression. Title lead Donghoon Ha, Jeong San Kim and Younghun Kwon, Qubit State Discrimination using Post-measurement Information (2021), [2109.03581](https://arxiv.org/abs/2109.03581). Versions, full texts and equivalent noisy storage or channel estimation laws unchecked. No priority claim.

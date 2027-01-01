@@ -3,11 +3,12 @@ from math import isqrt,comb,factorial
 def sqrt(x):
     return F(isqrt(int(x*10**30))+1,10**15)
 def root(x,k):
-    if k==6:
+    if k not in (2,4,8,16):
+        assert 0<=x<=1
         a,b=0,10**15
         while a+1<b:
             m=(a+b)//2
-            if F(m,10**15)**6>=x:b=m
+            if F(m,10**15)**k>=x:b=m
             else:a=m
         return F(b,10**15)
     while k>1:
@@ -31,7 +32,9 @@ def costs(n,T):
         x=P[k]/(n*v)**k
         for i in range(0,k,2):
             x*=F(dim+i,1+i)
-        return root(x,k)
+        u=root(x,k)
+        assert u**k>=x
+        return u
     def angle(k):
         return norm(k)+F(13,10)*norm(2*k,6)**2
     # average vector correction

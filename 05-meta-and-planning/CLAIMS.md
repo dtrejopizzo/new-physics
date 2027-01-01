@@ -11025,3 +11025,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | SP2253F | At 100000 preparations the stopped source-only pilot certifies at least .7956 percent minimax savings for the exact plus triple versus individual minus readers. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2253-stopped-pilot/LAW.md) |
 | SP2253G | Known-axis early access equalizes the experiments. | NO-GO | DERIVED | [Proof](../03-research/phase-2253-stopped-pilot/LAW.md) |
 | SP2253H | The collective and macroscopic comparisons remain open. | OPEN | DERIVED | [Proof](../03-research/phase-2253-stopped-pilot/LAW.md) |
+| NM2254A | Tag scores reduce to synthetic qubit information. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2254-noisy-tag-memory/LAW.md) |
+| NM2254B | Each branch contributes H of B. | PROVED | DERIVED | [Proof](../03-research/phase-2254-noisy-tag-memory/LAW.md) |
+| NM2254C | Randomized sharp and intact readings dominate. | PROVED | DERIVED | [Proof](../03-research/phase-2254-noisy-tag-memory/LAW.md) |
+| NM2254D | The minimum support in D is exact. | PROVED | DERIVED | [Proof](../03-research/phase-2254-noisy-tag-memory/LAW.md) |
+| NM2254E | Isotropic retention equals max of classical and squared multiplier. | PROVED | DERIVED | [Proof](../03-research/phase-2254-noisy-tag-memory/LAW.md) |
+| NM2254F | The calibrated risk obeys F. | PROVED | DERIVED | [Proof](../03-research/phase-2254-noisy-tag-memory/LAW.md) |
+| NM2254G | Equal trace gives .7 versus .6. | NO-GO | DERIVED | [Proof](../03-research/phase-2254-noisy-tag-memory/LAW.md) |
+| NM2254H | Noisy delayed storage cuts certified minus minimax risk by at least 26 percent against early individual classical readers at 100000 attempts. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2254-noisy-tag-memory/LAW.md) |

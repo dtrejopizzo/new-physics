@@ -492,3 +492,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2252](../03-research/phase-2252-finite-chiral-risk/LAW.md) Source-only risk bounds separate at 200000 preparations. At 100000 the bias allowance leaves the comparison open. Priority open.
 
 [2253](../03-research/phase-2253-stopped-pilot/LAW.md) At 100000 preparations the stopped source-only pilot certifies at least .7956 percent minimax savings for the exact plus triple versus individual minus readers. Priority open.
+
+[2254](../03-research/phase-2254-noisy-tag-memory/LAW.md) Noisy delayed storage cuts certified minus minimax risk by at least 26 percent against early individual classical readers at 100000 attempts. Priority open.

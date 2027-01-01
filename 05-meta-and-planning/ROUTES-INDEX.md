@@ -71498,3 +71498,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Ideal model.
 - **Reopens if** Memory price.
 - **Where** [Proof](../03-research/phase-2253-stopped-pilot/LAW.md)
+
+### 2254-1 — Access
+- **Target** Which access?
+- **Idea** Condition on each effect. Match local derivatives.
+- **Outcome** CONDITIONAL. Tag scores reduce to synthetic qubit information.
+- **Why it stops** Sequential access.
+- **Reopens if** Joint gates.
+- **Where** [Proof](../03-research/phase-2254-noisy-tag-memory/LAW.md)
+
+### 2254-2 — Metric
+- **Target** Which metric?
+- **Idea** Refine Kraus labels. Compute the SLD.
+- **Outcome** PROVED. Each branch contributes H of B.
+- **Why it stops** Unital noise.
+- **Reopens if** Affine noise.
+- **Where** [Proof](../03-research/phase-2254-noisy-tag-memory/LAW.md)
+
+### 2254-3 — Dominance
+- **Target** Can partial readings help?
+- **Idea** Invert F. Order eigenvalues.
+- **Outcome** PROVED. Randomized sharp and intact readings dominate.
+- **Why it stops** One qubit.
+- **Reopens if** Larger memory.
+- **Where** [Proof](../03-research/phase-2254-noisy-tag-memory/LAW.md)
+
+### 2254-4 — Value
+- **Target** What worst value?
+- **Idea** Dualize over axes. Align spectra.
+- **Outcome** PROVED. The minimum support in D is exact.
+- **Why it stops** Local lock.
+- **Reopens if** Global loss.
+- **Where** [Proof](../03-research/phase-2254-noisy-tag-memory/LAW.md)
+
+### 2254-5 — Noise
+- **Target** Which noise helps?
+- **Idea** Average permutations. Compare spectra.
+- **Outcome** PROVED. Isotropic retention equals max of classical and squared multiplier.
+- **Why it stops** Static memory.
+- **Reopens if** Decay varies.
+- **Where** [Proof](../03-research/phase-2254-noisy-tag-memory/LAW.md)
+
+### 2254-6 — Pilot
+- **Target** Can unknown axes work?
+- **Idea** Fit signs. Correct parity.
+- **Outcome** PROVED. The calibrated risk obeys F.
+- **Why it stops** Exact shape.
+- **Reopens if** Shape drift.
+- **Where** [Proof](../03-research/phase-2254-noisy-tag-memory/LAW.md)
+
+### 2254-7 — Trace
+- **Target** Does trace suffice?
+- **Idea** Match transmission. Evaluate plus.
+- **Outcome** NO-GO. Equal trace gives .7 versus .6.
+- **Why it stops** Unital class.
+- **Reopens if** Additional spectral data.
+- **Where** [Proof](../03-research/phase-2254-noisy-tag-memory/LAW.md)
+
+### 2254-8 — Risk
+- **Target** How large?
+- **Idea** Enclose moments. Compare converse.
+- **Outcome** NUMERICAL. Noisy delayed storage cuts certified minus minimax risk by at least 26 percent against early individual classical readers at 100000 attempts.
+- **Why it stops** Ideal readout.
+- **Reopens if** Timing cost.
+- **Where** [Proof](../03-research/phase-2254-noisy-tag-memory/LAW.md)
