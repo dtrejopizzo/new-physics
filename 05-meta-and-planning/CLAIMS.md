@@ -11423,3 +11423,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | MM2297F | Full sea upper power one fifth up to logs. | PROVED | DERIVED | [Proof](../03-research/phase-2297-modular-memory/LAW.md) |
 | MM2297G | 945 finite equalities. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2297-modular-memory/LAW.md) |
 | MM2297H | Logarithmic risk penalty open. | OPEN | DERIVED | [Proof](../03-research/phase-2297-modular-memory/LAW.md) |
+| SR2298A | Ideal conversion required. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2298-sparse-sea-readout/LAW.md) |
+| SR2298B | Inverse fifth-root upper power without logs and vanishing mean sea. | PROVED | DERIVED | [Proof](../03-research/phase-2298-sparse-sea-readout/LAW.md) |
+| SR2298C | Complement sea trace at most order inverse N. | PROVED | DERIVED | [Proof](../03-research/phase-2298-sparse-sea-readout/LAW.md) |
+| SR2298D | Two settings cover mixed blocks. | PROVED | DERIVED | [Proof](../03-research/phase-2298-sparse-sea-readout/LAW.md) |
+| SR2298E | Rare correction asymptotically negligible. | PROVED | DERIVED | [Proof](../03-research/phase-2298-sparse-sea-readout/LAW.md) |
+| SR2298F | Sector dephasing loses general memory coherence. | NO-GO | DERIVED | [Proof](../03-research/phase-2298-sparse-sea-readout/LAW.md) |
+| SR2298G | 9315 dimension checks. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2298-sparse-sea-readout/LAW.md) |
+| SR2298H | Physical cost open. | OPEN | DERIVED | [Proof](../03-research/phase-2298-sparse-sea-readout/LAW.md) |

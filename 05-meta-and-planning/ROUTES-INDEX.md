@@ -74682,3 +74682,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Single projection argument.
 - **Reopens if** Alternative schedule.
 - **Where** [Proof](../03-research/phase-2297-modular-memory/LAW.md)
+
+### 2298-1 — Contract
+- **Target** Set resources
+- **Idea** Allow two projections. Encode modes coherently.
+- **Outcome** CONDITIONAL. Ideal conversion required.
+- **Why it stops** No energy price.
+- **Reopens if** Control model.
+- **Where** [Proof](../03-research/phase-2298-sparse-sea-readout/LAW.md)
+
+### 2298-2 — Guarantee
+- **Target** Joint guarantee
+- **Idea** Split leakage. Recover coherences.
+- **Outcome** PROVED. Inverse fifth-root upper power without logs and vanishing mean sea.
+- **Why it stops** No converse.
+- **Reopens if** Lower bound.
+- **Where** [Proof](../03-research/phase-2298-sparse-sea-readout/LAW.md)
+
+### 2298-3 — Leakage
+- **Target** Bound leakage
+- **Idea** Expand Cauchy columns. Discard polynomial span frequently.
+- **Outcome** PROVED. Complement sea trace at most order inverse N.
+- **Why it stops** Ideal basis.
+- **Reopens if** Approximate projection.
+- **Where** [Proof](../03-research/phase-2298-sparse-sea-readout/LAW.md)
+
+### 2298-4 — Encode
+- **Target** Encode
+- **Idea** Orthogonalize prefixes. Use disjoint output cosines.
+- **Outcome** PROVED. Two settings cover mixed blocks.
+- **Why it stops** Mode costs.
+- **Reopens if** Finite response.
+- **Where** [Proof](../03-research/phase-2298-sparse-sea-readout/LAW.md)
+
+### 2298-5 — Risk
+- **Target** Risk
+- **Idea** Charge rare blocks. Sum shell errors.
+- **Outcome** PROVED. Rare correction asymptotically negligible.
+- **Why it stops** No useful finite crossover.
+- **Reopens if** Tighter constants.
+- **Where** [Proof](../03-research/phase-2298-sparse-sea-readout/LAW.md)
+
+### 2298-6 — Dephase
+- **Target** Dephase
+- **Idea** Change relative sign. Compare outputs.
+- **Outcome** NO-GO. Sector dephasing loses general memory coherence.
+- **Why it stops** Abstract inputs.
+- **Reopens if** Source restriction.
+- **Where** [Proof](../03-research/phase-2298-sparse-sea-readout/LAW.md)
+
+### 2298-7 — Checks
+- **Target** Check
+- **Idea** Enumerate mixed patterns. Verify exponents.
+- **Outcome** NUMERICAL. 9315 dimension checks.
+- **Why it stops** Finite grid.
+- **Reopens if** Changed retention.
+- **Where** [Proof](../03-research/phase-2298-sparse-sea-readout/LAW.md)
+
+### 2298-8 — Boundary
+- **Target** Energy
+- **Idea** Price conversion. Bound response.
+- **Outcome** OPEN. Physical cost open.
+- **Why it stops** Formal isometries.
+- **Reopens if** Control budget.
+- **Where** [Proof](../03-research/phase-2298-sparse-sea-readout/LAW.md)
