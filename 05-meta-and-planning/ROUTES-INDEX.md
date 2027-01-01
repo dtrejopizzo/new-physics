@@ -76794,3 +76794,59 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Finite controls.
 - **Reopens if** Other noise.
 - **Where** [Proof](../03-research/phase-2333-fixed-wiring/LAW.md)
+
+### 2334-1 — Scope
+- **Target** Scope
+- **Idea** Fix assignments. Remove ratio stability.
+- **Outcome** CONDITIONAL. Predictable masks and physical gain drift.
+- **Why it stops** Private commands.
+- **Reopens if** Setting leakage.
+- **Where** [Proof](../03-research/phase-2334-drifting-wiring/LAW.md)
+
+### 2334-2 — Threshold
+- **Target** Threshold
+- **Idea** Transfer stationary lower families. Test full drift.
+- **Outcome** PROVED. Routed power at positive slack and erasure at nonpositive margin.
+- **Why it stops** Fixed margin.
+- **Reopens if** Shrinking slack.
+- **Where** [Proof](../03-research/phase-2334-drifting-wiring/LAW.md)
+
+### 2334-3 — Exposure
+- **Target** Exposure
+- **Idea** Separate cell means. Weight exposure by gain.
+- **Outcome** PROVED. Integrated ratios suffice for the means.
+- **Why it stops** Stationary input.
+- **Reopens if** Changing input.
+- **Where** [Proof](../03-research/phase-2334-drifting-wiring/LAW.md)
+
+### 2334-4 — Leakage
+- **Target** Leakage
+- **Idea** Control pilot primitive error. Use negative modulation.
+- **Outcome** PROVED. Reference overlap amplitude O(n^−1/3) up to logs.
+- **Why it stops** Positive support.
+- **Reopens if** Subedge excitations.
+- **Where** [Proof](../03-research/phase-2334-drifting-wiring/LAW.md)
+
+### 2334-5 — Meter
+- **Target** Meter
+- **Idea** Interleave reference settings. Fit four cell ratios.
+- **Outcome** PROVED. Root sample accuracy up to logs.
+- **Why it stops** Paired blank protocol.
+- **Reopens if** No blank slot.
+- **Where** [Proof](../03-research/phase-2334-drifting-wiring/LAW.md)
+
+### 2334-6 — Fluctuations
+- **Target** Fluctuations
+- **Idea** Center deterministic bases. Bound weights after acquisition.
+- **Outcome** PROVED. Rare-count frontier preserved.
+- **Why it stops** Exposure floor.
+- **Reopens if** Vanishing floor.
+- **Where** [Proof](../03-research/phase-2334-drifting-wiring/LAW.md)
+
+### 2334-7 — Checks
+- **Target** Checks
+- **Idea** Test weighted histories. Compare unweighted ratios.
+- **Outcome** NUMERICAL. 2304 basis identities, 144 weighted histories and 66 unweighted failures.
+- **Why it stops** Finite cases.
+- **Reopens if** Different gain law.
+- **Where** [Proof](../03-research/phase-2334-drifting-wiring/LAW.md)

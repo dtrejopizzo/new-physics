@@ -11687,3 +11687,10 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | FW2333E | Mean perturbation fits clean budget. | PROVED | DERIVED | [Proof](../03-research/phase-2333-fixed-wiring/LAW.md) |
 | FW2333F | Routed rate without swaps at fixed positive margin. | PROVED | DERIVED | [Proof](../03-research/phase-2333-fixed-wiring/LAW.md) |
 | FW2333G | 64 pair bounds, 144 score identities and 9 erasure laws. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2333-fixed-wiring/LAW.md) |
+| DW2334A | Predictable masks and physical gain drift. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2334-drifting-wiring/LAW.md) |
+| DW2334B | Routed power at positive slack and erasure at nonpositive margin. | PROVED | DERIVED | [Proof](../03-research/phase-2334-drifting-wiring/LAW.md) |
+| DW2334C | Integrated ratios suffice for the means. | PROVED | DERIVED | [Proof](../03-research/phase-2334-drifting-wiring/LAW.md) |
+| DW2334D | Reference overlap amplitude O(n^−1/3) up to logs. | PROVED | DERIVED | [Proof](../03-research/phase-2334-drifting-wiring/LAW.md) |
+| DW2334E | Root sample accuracy up to logs. | PROVED | DERIVED | [Proof](../03-research/phase-2334-drifting-wiring/LAW.md) |
+| DW2334F | Rare-count frontier preserved. | PROVED | DERIVED | [Proof](../03-research/phase-2334-drifting-wiring/LAW.md) |
+| DW2334G | 2304 basis identities, 144 weighted histories and 66 unweighted failures. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2334-drifting-wiring/LAW.md) |

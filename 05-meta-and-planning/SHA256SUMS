@@ -4780,3 +4780,5 @@ dce7b063af741a7cb86d553d92ce4d59c0ec55f1446c1af0b2ac9490a2c1c694  03-research/ph
 d8950e6194566b08b844b57f6be24062082ccbfff1fb831c4bd3dea5e812aa9f  03-research/phase-2332-correlated-masks/experiments/control.txt
 3b15543504212c702f5cf218dc739ecaa624340b5a446296f8d8fb62e3b34b2c  03-research/phase-2333-fixed-wiring/checks/control.py
 9ea9afffd87052794fbbd182011519108579912a01470262ccde573d45ab646f  03-research/phase-2333-fixed-wiring/experiments/control.txt
+b7b851afc2313a2013cecc63bee37213ba52884b34dfbe1e2ad7565639da4f3b  03-research/phase-2334-drifting-wiring/checks/control.py
+62062e3299b6ca98b49a7193878286e0490cf7dbc1a3d6469985dc87b29b0def  03-research/phase-2334-drifting-wiring/experiments/control.txt

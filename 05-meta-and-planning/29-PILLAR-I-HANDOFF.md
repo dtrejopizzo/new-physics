@@ -658,3 +658,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2332](../03-research/phase-2332-correlated-masks/LAW.md) Private within-rail routing yields sharp bin risk max(n^(−2α/5),(v/n)^(1/8)) up to logs under split ceilings √v and v. Priority open.
 
 [2333](../03-research/phase-2333-fixed-wiring/LAW.md) Stable vacancy ratios permit fixed wiring at positive margin. At nonpositive margin even a disclosed stationary mask can destroy consistency. Priority open.
+
+[2334](../03-research/phase-2334-drifting-wiring/LAW.md) Fixed wiring matches the routed bin rate at fixed positive margin even with arbitrary predictable vacancy-ratio drift. Priority open.
