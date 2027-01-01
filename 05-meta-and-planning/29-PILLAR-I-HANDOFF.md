@@ -462,3 +462,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2237](../03-research/phase-2237-exchange-information/LAW.md) At known lock passive exchange certifies at least 3072.172 Fisher information versus a cellwise separable ceiling of 2500 in the specified Markov model. Priority open.
 
 [2238](../03-research/phase-2238-static-exchange/LAW.md) A fixed ten-output analyzer with balanced input reversal and one reference block certifies uniform efficient information at least 2779.432 versus 2500 under common offset. Priority open.
+
+[2239](../03-research/phase-2239-distributed-offset/LAW.md) Distributed references certify quarter-turn failure at most 0.124422 and uniform local information at least 2511.535 under a common offset. Priority open.

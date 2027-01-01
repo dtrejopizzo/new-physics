@@ -70530,3 +70530,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** One contiguous reference block and unknown common offset.
 - **Reopens if** Reference slots are distributed or an external offset constraint is priced.
 - **Where** [Proof](../03-research/phase-2238-static-exchange/LAW.md)
+
+### 2239-1 — Resources
+- **Target** What changes?
+- **Idea** Distribute reference blocks. Charge every gap.
+- **Outcome** CONDITIONAL. The schedule fits 100000 slots assuming twelve-slot switching.
+- **Why it stops** Ideal ports.
+- **Reopens if** Finite response.
+- **Where** [Proof](../03-research/phase-2239-distributed-offset/LAW.md)
+
+### 2239-2 — Sensitivity
+- **Target** Does sensitivity survive?
+- **Idea** Reuse neighboring data. Balance the signs.
+- **Outcome** PROVED. The projected bound scales over 86400 signal slots.
+- **Why it stops** Local metric.
+- **Reopens if** Unknown port imbalance.
+- **Where** [Proof](../03-research/phase-2239-distributed-offset/LAW.md)
+
+### 2239-3 — Decision
+- **Target** What is estimated?
+- **Idea** Combine conjugate sums. Project conditionally.
+- **Outcome** PROVED. Positive projection suffices for a quarter-turn decision.
+- **Why it stops** Coarse loss.
+- **Reopens if** Finer loss.
+- **Where** [Proof](../03-research/phase-2239-distributed-offset/LAW.md)
+
+### 2239-4 — Reference
+- **Target** How to price a reference?
+- **Idea** Intersect two half-planes. Bound each tail.
+- **Outcome** PROVED. Two directional failures cover reference error.
+- **Why it stops** Union slack.
+- **Reopens if** Joint integration.
+- **Where** [Proof](../03-research/phase-2239-distributed-offset/LAW.md)
+
+### 2239-5 — Memory
+- **Target** Can memory be retained?
+- **Idea** Condition on path and reference. Multiply tilted transitions.
+- **Outcome** PROVED. The path average bounds joint risk without independent blocks.
+- **Why it stops** Specified path.
+- **Reopens if** Calibration uncertainty.
+- **Where** [Proof](../03-research/phase-2239-distributed-offset/LAW.md)
+
+### 2239-6 — Arithmetic
+- **Target** Are tilts certified?
+- **Idea** Round matrices upward. Bound sines below.
+- **Outcome** PROVED. Finite rational products enclose the tail bounds.
+- **Why it stops** Chosen tilts.
+- **Reopens if** Tighter risk needed.
+- **Where** [Proof](../03-research/phase-2239-distributed-offset/LAW.md)
+
+### 2239-7 — Limits
+- **Target** What remains ambiguous?
+- **Idea** Shift offsets. Condition on dark references.
+- **Outcome** NO-GO. Unrestricted offsets hide the angle and dark references impose a common-offset floor.
+- **Why it stops** Offset model.
+- **Reopens if** Additional references.
+- **Where** [Proof](../03-research/phase-2239-distributed-offset/LAW.md)
+
+### 2239-8 — Replay
+- **Target** Are both gates met?
+- **Idea** Compare exact moments. Add directional tails.
+- **Outcome** NUMERICAL. Distributed references certify quarter-turn failure at most 0.124422 and uniform local information at least 2511.535 under a common offset.
+- **Why it stops** Longer active runs.
+- **Reopens if** Physical transfer.
+- **Where** [Proof](../03-research/phase-2239-distributed-offset/LAW.md)

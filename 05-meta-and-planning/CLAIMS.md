@@ -10904,3 +10904,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | SE2238G | Independent offsets destroy identification. | NO-GO | DERIVED | [Proof](../03-research/phase-2238-static-exchange/LAW.md) |
 | SE2238H | A fixed ten-output analyzer with balanced input reversal and one reference block certifies uniform efficient information at least 2779.432 versus 2500 under common offset. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2238-static-exchange/LAW.md) |
 | SE2238I | One dark reference block gives worst-case quarter-turn failure above .435 for this schedule. | NO-GO | DERIVED | [Proof](../03-research/phase-2238-static-exchange/LAW.md) |
+| DO2239A | The schedule fits 100000 slots assuming twelve-slot switching. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2239-distributed-offset/LAW.md) |
+| DO2239B | The projected bound scales over 86400 signal slots. | PROVED | DERIVED | [Proof](../03-research/phase-2239-distributed-offset/LAW.md) |
+| DO2239C | Positive projection suffices for a quarter-turn decision. | PROVED | DERIVED | [Proof](../03-research/phase-2239-distributed-offset/LAW.md) |
+| DO2239D | Two directional failures cover reference error. | PROVED | DERIVED | [Proof](../03-research/phase-2239-distributed-offset/LAW.md) |
+| DO2239E | The path average bounds joint risk without independent blocks. | PROVED | DERIVED | [Proof](../03-research/phase-2239-distributed-offset/LAW.md) |
+| DO2239F | Finite rational products enclose the tail bounds. | PROVED | DERIVED | [Proof](../03-research/phase-2239-distributed-offset/LAW.md) |
+| DO2239G | Unrestricted offsets hide the angle and dark references impose a common-offset floor. | NO-GO | DERIVED | [Proof](../03-research/phase-2239-distributed-offset/LAW.md) |
+| DO2239H | Distributed references certify quarter-turn failure at most 0.124422 and uniform local information at least 2511.535 under a common offset. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2239-distributed-offset/LAW.md) |
