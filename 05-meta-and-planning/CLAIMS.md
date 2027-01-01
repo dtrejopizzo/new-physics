@@ -10887,3 +10887,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | LC2236F | Transfer uses four columns per active electron. | PROVED | DERIVED | [Proof](../03-research/phase-2236-late-rail-choice/LAW.md) |
 | LC2236G | Full access beats the one-cell single-role uniform bound. | NO-GO | DERIVED | [Proof](../03-research/phase-2236-late-rail-choice/LAW.md) |
 | LC2236H | All restricted risks are below .000072757. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2236-late-rail-choice/LAW.md) |
+| EI2237A | Only exchange coherence survives among off-diagonals. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2237-exchange-information/LAW.md) |
+| EI2237B | Posterior squares give exact local information. | PROVED | DERIVED | [Proof](../03-research/phase-2237-exchange-information/LAW.md) |
+| EI2237C | Posterior projection gives the stable advantage at unit efficiency. | PROVED | DERIVED | [Proof](../03-research/phase-2237-exchange-information/LAW.md) |
+| EI2237D | Cellwise separable information is at most Np/4. | PROVED | DERIVED | [Proof](../03-research/phase-2237-exchange-information/LAW.md) |
+| EI2237E | Score variance lower bounds information across dependent blocks. | PROVED | DERIVED | [Proof](../03-research/phase-2237-exchange-information/LAW.md) |
+| EI2237F | Positive scale identifies the angle. | PROVED | DERIVED | [Proof](../03-research/phase-2237-exchange-information/LAW.md) |
+| EI2237G | One-cell minimax semicircle scores coincide. | NO-GO | DERIVED | [Proof](../03-research/phase-2237-exchange-information/LAW.md) |
+| EI2237H | At known lock passive exchange certifies at least 3072.172 Fisher information versus a cellwise separable ceiling of 2500 in the specified Markov model. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2237-exchange-information/LAW.md) |

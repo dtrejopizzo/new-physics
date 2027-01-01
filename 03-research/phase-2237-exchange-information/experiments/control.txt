@@ -1,0 +1,3 @@
+pass probability floor in millionths 104983
+information lower bound floor in thousandths 3072172
+separable upper 2500

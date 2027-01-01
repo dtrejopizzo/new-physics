@@ -1,0 +1,2 @@
+# Bibliography
+GS quant-ph 2025 title search 2027-01-01 on differential interferometry, differential phase, common-mode noise, phase references and correlated dephasing. Preprint leads [2503.18166](https://arxiv.org/abs/2503.18166), [2506.10151](https://arxiv.org/abs/2506.10151), [2511.07211](https://arxiv.org/abs/2511.07211). Title only. No priority claimed for differential sensing or common-phase cancellation. Full theorem equivalence, separability bounds and adaptive sensing need review.

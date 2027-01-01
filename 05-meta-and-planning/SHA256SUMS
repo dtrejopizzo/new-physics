@@ -4586,3 +4586,5 @@ c815c0e4841b72ce015a94b3d5d3332c0cf27d17f180efa0a9c74dee82b61c01  03-research/ph
 9ee539f0da9adf7ef77108f32d6c559076ff2750e584ede61b395c7b599384e5  03-research/phase-2235-positive-rail-train/experiments/control.txt
 abba3f24389d3d52064bee3a7c320ac98c0de02bb64faf34d08e0f2f4aecd48e  03-research/phase-2236-late-rail-choice/checks/control.py
 81c6e34263532cf97927918e94a1d6151013cb84f2fbe60a04ffd596b21413dc  03-research/phase-2236-late-rail-choice/experiments/control.txt
+d9503ef61b849e0ecf1ca32e88f0c3b4517eb245dfc1c80ac8a814eeb82f34f9  03-research/phase-2237-exchange-information/checks/control.py
+fa6d49f45d34d7b8ef28c9573cd78fc9a22f613b9f82e40876a548a0d51be5a3  03-research/phase-2237-exchange-information/experiments/control.txt

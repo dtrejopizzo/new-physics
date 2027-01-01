@@ -458,3 +458,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2235](../03-research/phase-2235-positive-rail-train/LAW.md) Positive-band preloaded alternating blocks retain the single-cut advantage with a common sea. Fourfold causal certification remains open. Priority open.
 
 [2236](../03-research/phase-2236-late-rail-choice/LAW.md) Exact late quadrature access forces a four-mode product encoding at minimum dimension. One electron suffices with two phase interactions. Priority open.
+
+[2237](../03-research/phase-2237-exchange-information/LAW.md) At known lock passive exchange certifies at least 3072.172 Fisher information versus a cellwise separable ceiling of 2500 in the specified Markov model. Priority open.

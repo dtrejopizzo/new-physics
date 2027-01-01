@@ -70394,3 +70394,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Extra phase resources.
 - **Reopens if** Equal-access comparison.
 - **Where** [Proof](../03-research/phase-2236-late-rail-choice/LAW.md)
+
+### 2237-1 — Model
+- **Target** What survives?
+- **Idea** Twirl each cell. Resolve exchange rails.
+- **Outcome** CONDITIONAL. Only exchange coherence survives among off-diagonals.
+- **Why it stops** Uniform rotations.
+- **Reopens if** Nonuniform prior.
+- **Where** [Proof](../03-research/phase-2237-exchange-information/LAW.md)
+
+### 2237-2 — Optimum
+- **Target** What is optimal?
+- **Idea** Condition on other signs. Solve the SLD.
+- **Outcome** PROVED. Posterior squares give exact local information.
+- **Why it stops** Collective effects allowed.
+- **Reopens if** Passive implementation.
+- **Where** [Proof](../03-research/phase-2237-exchange-information/LAW.md)
+
+### 2237-3 — Origin
+- **Target** What does stability buy?
+- **Idea** Rotate both labels. Thin other signs.
+- **Outcome** PROVED. Posterior projection gives the stable advantage at unit efficiency.
+- **Why it stops** Local nuisance.
+- **Reopens if** Global risk.
+- **Where** [Proof](../03-research/phase-2237-exchange-information/LAW.md)
+
+### 2237-4 — Separable
+- **Target** Can product effects match?
+- **Idea** Bound the exchange entry. Reveal the path.
+- **Outcome** PROVED. Cellwise separable information is at most Np/4.
+- **Why it stops** Classical memory.
+- **Reopens if** Quantum memory.
+- **Where** [Proof](../03-research/phase-2237-exchange-information/LAW.md)
+
+### 2237-5 — Schedule
+- **Target** Can passive rails win?
+- **Idea** Gate probes offline. Weight by joint brightness.
+- **Outcome** PROVED. Score variance lower bounds information across dependent blocks.
+- **Why it stops** Known lock.
+- **Reopens if** Price calibration.
+- **Where** [Proof](../03-research/phase-2237-exchange-information/LAW.md)
+
+### 2237-6 — Identification
+- **Target** Is phase identified?
+- **Idea** Use unconditional means. Normalize jointly.
+- **Outcome** PROVED. Positive scale identifies the angle.
+- **Why it stops** Population means.
+- **Reopens if** Finite risk.
+- **Where** [Proof](../03-research/phase-2237-exchange-information/LAW.md)
+
+### 2237-7 — Loss
+- **Target** Does every loss separate?
+- **Idea** Integrate over a semicircle. Align product guesses.
+- **Outcome** NO-GO. One-cell minimax semicircle scores coincide.
+- **Why it stops** Single cell.
+- **Reopens if** Multiple cells.
+- **Where** [Proof](../03-research/phase-2237-exchange-information/LAW.md)
+
+### 2237-8 — Replay
+- **Target** How large is the gap?
+- **Idea** Propagate rational masses. Round down once.
+- **Outcome** NUMERICAL. At known lock passive exchange certifies at least 3072.172 Fisher information versus a cellwise separable ceiling of 2500 in the specified Markov model.
+- **Why it stops** Ideal rails.
+- **Reopens if** Physical response.
+- **Where** [Proof](../03-research/phase-2237-exchange-information/LAW.md)
