@@ -11209,3 +11209,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | FS2276F | At gap 1/5 each error below 1/70000000000 in the stated design. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2276-four-sign-transfer/LAW.md) |
 | FS2276G | Untrusted boxes mimic response. | NO-GO | DERIVED | [Proof](../03-research/phase-2276-four-sign-transfer/LAW.md) |
 | FS2276H | Self-calibration remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2276-four-sign-transfer/LAW.md) |
+| LC2277A | Requires common contrast and known length scaling. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2277-length-calibration/LAW.md) |
+| LC2277B | Angle identified even at zero. | PROVED | DERIVED | [Proof](../03-research/phase-2277-length-calibration/LAW.md) |
+| LC2277C | Squared risk order at most N^(−2/5) plus rho^(8/9) N^(−2/9). | PROVED | DERIVED | [Proof](../03-research/phase-2277-length-calibration/LAW.md) |
+| LC2277D | Matching lower bound for arbitrary adaptive bounded lengths. | PROVED | DERIVED | [Proof](../03-research/phase-2277-length-calibration/LAW.md) |
+| LC2277E | Rate N^(−2/5) away from zero. | PROVED | DERIVED | [Proof](../03-research/phase-2277-length-calibration/LAW.md) |
+| LC2277F | 21 scale checks and contrast separation pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2277-length-calibration/LAW.md) |
+| LC2277G | Length drift can erase all identification. | NO-GO | DERIVED | [Proof](../03-research/phase-2277-length-calibration/LAW.md) |
+| LC2277H | Unknown semigroup damping remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2277-length-calibration/LAW.md) |

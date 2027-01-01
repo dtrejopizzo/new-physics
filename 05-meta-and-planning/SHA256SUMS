@@ -4666,3 +4666,5 @@ a5ab203a69a642071ddc4df0c7a003e0660b1a232de0d164019512803da712fd  03-research/ph
 f557feb71cf47dfdf8e9c4036038b342659b72f3006a2de0eeccc7a3f07b294d  03-research/phase-2275-carrier-hole-code/experiments/control.txt
 f5ed8ef19b7aa46cc985c934fc66e5542263eaeeaf272bd7de3a985a5e9c6329  03-research/phase-2276-four-sign-transfer/checks/control.py
 a9aa48d3c5b5c13658da9bc0efabfa84fcf9de78c9b1ca4d327dfd03b27f3a11  03-research/phase-2276-four-sign-transfer/experiments/control.txt
+805bb21565df7c1b65eedf9260d91e7337a11bd4f1d51d802a2c533ab6ab767d  03-research/phase-2277-length-calibration/checks/control.py
+3b01fac00cf296013e4b6a10e88d1625918f4c880789c459607a567af3e354f5  03-research/phase-2277-length-calibration/experiments/control.txt

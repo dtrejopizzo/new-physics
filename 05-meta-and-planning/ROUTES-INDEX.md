@@ -72970,3 +72970,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Unknown visibility.
 - **Reopens if** Length sweep.
 - **Where** [Proof](../03-research/phase-2276-four-sign-transfer/LAW.md)
+
+### 2277-1 — Length
+- **Target** Which resource replaces the standard?
+- **Idea** Vary length. Hold visibility fixed.
+- **Outcome** CONDITIONAL. Requires common contrast and known length scaling.
+- **Why it stops** Model assumption.
+- **Reopens if** Propagation law.
+- **Where** [Proof](../03-research/phase-2277-length-calibration/LAW.md)
+
+### 2277-2 — Identification
+- **Target** Is exchange identified?
+- **Idea** Measure two harmonics. Invert their ratio.
+- **Outcome** PROVED. Angle identified even at zero.
+- **Why it stops** Small angle range.
+- **Reopens if** Wider range.
+- **Where** [Proof](../03-research/phase-2277-length-calibration/LAW.md)
+
+### 2277-3 — Upper
+- **Target** What is the upper rate?
+- **Idea** Estimate Walsh cells. Switch at weak contrast.
+- **Outcome** PROVED. Squared risk order at most N^(−2/5) plus rho^(8/9) N^(−2/9).
+- **Why it stops** Positive band.
+- **Reopens if** Different nuisance.
+- **Where** [Proof](../03-research/phase-2277-length-calibration/LAW.md)
+
+### 2277-4 — Lower
+- **Target** Can adaptation improve it?
+- **Idea** Match first derivatives. Flip local tents.
+- **Outcome** PROVED. Matching lower bound for arbitrary adaptive bounded lengths.
+- **Why it stops** One resolved time.
+- **Reopens if** More outputs.
+- **Where** [Proof](../03-research/phase-2277-length-calibration/LAW.md)
+
+### 2277-5 — Gap
+- **Target** Where is the penalty?
+- **Idea** Exclude small angles. Translate tents.
+- **Outcome** PROVED. Rate N^(−2/5) away from zero.
+- **Why it stops** Fixed gap.
+- **Reopens if** Shrinking gap.
+- **Where** [Proof](../03-research/phase-2277-length-calibration/LAW.md)
+
+### 2277-6 — Control
+- **Target** Check exponents?
+- **Idea** Balance rational powers. Test circle points.
+- **Outcome** NUMERICAL. 21 scale checks and contrast separation pass.
+- **Why it stops** Algebra only.
+- **Reopens if** Revised constants.
+- **Where** [Proof](../03-research/phase-2277-length-calibration/LAW.md)
+
+### 2277-7 — Drift
+- **Target** Can visibility vary freely?
+- **Idea** Match sine ratios. Bound with sinc.
+- **Outcome** NO-GO. Length drift can erase all identification.
+- **Why it stops** Arbitrary drift.
+- **Reopens if** Structured drift.
+- **Where** [Proof](../03-research/phase-2277-length-calibration/LAW.md)
+
+### 2277-8 — Damping
+- **Target** What remains?
+- **Idea** Inspect length dependence. Isolate dephasing.
+- **Outcome** OPEN. Unknown semigroup damping remains open.
+- **Why it stops** No shared contrast.
+- **Reopens if** Damping model.
+- **Where** [Proof](../03-research/phase-2277-length-calibration/LAW.md)

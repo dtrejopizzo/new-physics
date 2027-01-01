@@ -1,0 +1,2 @@
+# Search record
+2027-01-01. Local GS physics index snapshot 1828-physics-audit.md, title search self-calibration with tomography or quantum. Weiyuan Gong and Hong-Ye Hu, [Provably Efficient Self-Calibrating Quantum Fault Tolerance](https://arxiv.org/abs/2608.05686), indexed 2026, title screen only, different target. No result invoked. Full texts, versions, inverse problems, variable flip angle methods, journal citations and independent priority remain open. Read before proof.
