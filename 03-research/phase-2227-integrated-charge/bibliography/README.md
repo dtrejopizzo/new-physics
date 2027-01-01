@@ -1,0 +1,2 @@
+# Bibliography
+GS quant-ph 2025 title filter, 2027-01-01, dead time, charge sensing/readout, number resolving detectors and time-binned detection. Leads [multiplexed photon counting](https://arxiv.org/abs/2507.05554) and [SPAD recovery](https://arxiv.org/abs/2507.10361), titles only. No electron-device parameters inferred. Priority open for analog integration, lock-in measurements, multiplexing and hardware patents.

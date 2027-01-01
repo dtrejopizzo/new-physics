@@ -438,3 +438,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2225](../03-research/phase-2225-global-phase-stream/LAW.md) Interleaved counters beat every predetermined single cut for global half-circle risk on the same correlated stream without resets. Priority open.
 
 [2226](../03-research/phase-2226-rotating-analyzer/LAW.md) A rotating analyzer with pole time at most two cells and five guard cells per switch retains the global single-cut separation at 97 percent efficiency. Priority open.
+
+[2227](../03-research/phase-2227-integrated-charge/LAW.md) Two alternating charge integrators retain the global single-cut separation with eight unresolved arrivals per bin under explicit noise and routing assumptions. Priority open.

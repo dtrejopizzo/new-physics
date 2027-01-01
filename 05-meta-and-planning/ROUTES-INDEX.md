@@ -69754,3 +69754,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Unvalidated hardware.
 - **Reopens if** Device transfer data.
 - **Where** [Proof](../03-research/phase-2226-rotating-analyzer/LAW.md)
+
+### 2227-1 — Banks
+- **Target** Which electronics?
+- **Idea** Sum signed charges. Alternate banks.
+- **Outcome** CONDITIONAL. Two banks allow recovery for one bin.
+- **Why it stops** Clean routing.
+- **Reopens if** Spill.
+- **Where** [Proof](../03-research/phase-2227-integrated-charge/LAW.md)
+
+### 2227-2 — Transfer
+- **Target** What contrast?
+- **Idea** Average directions. Add readout noise.
+- **Outcome** PROVED. Binning attenuates the harmonic by a cosine average.
+- **Why it stops** Aligned bins.
+- **Reopens if** Jitter.
+- **Where** [Proof](../03-research/phase-2227-integrated-charge/LAW.md)
+
+### 2227-3 — Prefix
+- **Target** How to bound interruptions?
+- **Idea** Interpolate prefixes. Sum by parts.
+- **Outcome** PROVED. Each role transition costs at most D.
+- **Why it stops** Binary visibility.
+- **Reopens if** Multilevel path.
+- **Where** [Proof](../03-research/phase-2227-integrated-charge/LAW.md)
+
+### 2227-4 — Risk
+- **Target** What risk?
+- **Idea** Split transition locations. Propagate bright runs.
+- **Outcome** PROVED. The risk includes interrupted bins and startup.
+- **Why it stops** Independent noise.
+- **Reopens if** Memory.
+- **Where** [Proof](../03-research/phase-2227-integrated-charge/LAW.md)
+
+### 2227-5 — Darkness
+- **Target** Can adaptation avoid darkness?
+- **Idea** Simulate a dark transcript. Balance gaps.
+- **Outcome** PROVED. Balanced sampling minimizes the all-dark term.
+- **Why it stops** No side channel.
+- **Reopens if** Triggers.
+- **Where** [Proof](../03-research/phase-2227-integrated-charge/LAW.md)
+
+### 2227-6 — Blind
+- **Target** What fails?
+- **Idea** Limit sample count. Use the outage factor.
+- **Outcome** NO-GO. Spacing 2000 forces risk above .00451 for blind readers.
+- **Why it stops** Individual samples.
+- **Reopens if** Integrated charge.
+- **Where** [Proof](../03-research/phase-2227-integrated-charge/LAW.md)
+
+### 2227-7 — Replay
+- **Target** What survives?
+- **Idea** Round both bounds. Compare matched budgets.
+- **Outcome** NUMERICAL. Eight-slot risk is below .003395.
+- **Why it stops** Sixteen unresolved.
+- **Reopens if** Sharper estimates.
+- **Where** [Proof](../03-research/phase-2227-integrated-charge/LAW.md)
+
+### 2227-8 — Selector
+- **Target** What cost moves?
+- **Idea** Scale the clock. Count routing.
+- **Outcome** CONDITIONAL. An 800 ps reset is compatible with a 50 ps selector assumption.
+- **Why it stops** Hypothetical.
+- **Reopens if** Measured electronics.
+- **Where** [Proof](../03-research/phase-2227-integrated-charge/LAW.md)

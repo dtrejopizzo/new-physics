@@ -4566,3 +4566,5 @@ ebff531dd0c6d985e3c1f17458f5fba26c0e55a40b25e259eab11df1f241f916  03-research/ph
 a032c5cadfc085ccb4a7564d2ea6e7d01b1348b68275c89b298888a6495a688f  03-research/phase-2225-global-phase-stream/experiments/control.txt
 819f48247dab9017673becde1dafba80fb30f086c87edb876123f50d7b6dcab5  03-research/phase-2226-rotating-analyzer/checks/control.py
 f2407d7ad54f05c0a7b41c27f4f269c12ffca54d4984716dbde4c4367b03ed75  03-research/phase-2226-rotating-analyzer/experiments/control.txt
+3bfbe1ecae807b2099846ff1da64ebd0d09096aa0dbfb1892deb09d17f73cd58  03-research/phase-2227-integrated-charge/checks/control.py
+d299bb2e633715557f96cf7b5ebf5ea89b6e8b36d608faa2943166dfbf92e890  03-research/phase-2227-integrated-charge/experiments/control.txt

@@ -10807,3 +10807,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | RA2226F | At 100 cell times or slower this decoder fails above .4999 for four guards. | NO-GO | DERIVED | [Proof](../03-research/phase-2226-rotating-analyzer/LAW.md) |
 | RA2226G | Four and five guards certify separation at fast response. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2226-rotating-analyzer/LAW.md) |
 | RA2226H | At 100 ps spacing a 200 ps analyzer pole suffices under the model. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2226-rotating-analyzer/LAW.md) |
+| IC2227A | Two banks allow recovery for one bin. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2227-integrated-charge/LAW.md) |
+| IC2227B | Binning attenuates the harmonic by a cosine average. | PROVED | DERIVED | [Proof](../03-research/phase-2227-integrated-charge/LAW.md) |
+| IC2227C | Each role transition costs at most D. | PROVED | DERIVED | [Proof](../03-research/phase-2227-integrated-charge/LAW.md) |
+| IC2227D | The risk includes interrupted bins and startup. | PROVED | DERIVED | [Proof](../03-research/phase-2227-integrated-charge/LAW.md) |
+| IC2227E | Balanced sampling minimizes the all-dark term. | PROVED | DERIVED | [Proof](../03-research/phase-2227-integrated-charge/LAW.md) |
+| IC2227F | Spacing 2000 forces risk above .00451 for blind readers. | NO-GO | DERIVED | [Proof](../03-research/phase-2227-integrated-charge/LAW.md) |
+| IC2227G | Eight-slot risk is below .003395. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2227-integrated-charge/LAW.md) |
+| IC2227H | An 800 ps reset is compatible with a 50 ps selector assumption. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2227-integrated-charge/LAW.md) |
