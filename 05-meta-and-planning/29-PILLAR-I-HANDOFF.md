@@ -382,3 +382,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2197](../03-research/phase-2197-storage-clock/LAW.md) Accessible support fixes rare-contamination power on general von Neumann algebras. The finite triple decision survives bounded pointer loss. Priority open.
 
 [2198](../03-research/phase-2198-unknown-support/LAW.md) Unknown eigenvectors cost no references at known rank. Uniform size over unknown ranks has sharp asymptotic reference ratio (1-a)/a for oracle power. Priority open.
+
+[2199](../03-research/phase-2199-internal-standards/LAW.md) Sharp external ratio max(0,f/a−1) depends on pair eligibility. Paired retention can remove external training at unchanged mean access. Priority open.

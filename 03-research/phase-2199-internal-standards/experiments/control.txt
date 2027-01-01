@@ -1,0 +1,5 @@
+paired eligible 1/20 external per test 0
+independent eligible 39/400 external per test 19/20
+disjoint misses eligible 1/10 external per test 1
+conditional size cases 152
+ideal parity power millionths lower, oracle upper 993598 993599

@@ -67962,3 +67962,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** No finite power guarantee.
 - **Reopens if** Finite calibrated risk.
 - **Where** [Proof](../03-research/phase-2198-unknown-support/LAW.md)
+
+### 2199-1 — Model
+- **Target** Which references?
+- **Idea** Use fair occupancy labels. Allow coupled erasures.
+- **Outcome** CONDITIONAL. The experiment distinguishes pairs by early loss.
+- **Why it stops** Independent masks across trials.
+- **Reopens if** Memory.
+- **Where** [Proof](../03-research/phase-2199-internal-standards/LAW.md)
+
+### 2199-2 — Oracle
+- **Target** What changes?
+- **Idea** Average site exposure. Contrast eligible counts.
+- **Outcome** PROVED. The oracle depends on marginal retention while calibration depends on the joint mask.
+- **Why it stops** Equal marginal access.
+- **Reopens if** Unequal sites.
+- **Where** [Proof](../03-research/phase-2199-internal-standards/LAW.md)
+
+### 2199-3 — Training
+- **Target** Can null pairs train?
+- **Idea** Pool complete pairs with references. Apply nested kernels.
+- **Outcome** PROVED. Uniform size is protected conditional on masks.
+- **Why it stops** Trusted flags.
+- **Reopens if** False alarms.
+- **Where** [Proof](../03-research/phase-2199-internal-standards/LAW.md)
+
+### 2199-4 — Power
+- **Target** Heterogeneous flips?
+- **Idea** Separate affected registers in the proof. Average hidden leakage.
+- **Outcome** PROVED. The structured reference condition suffices for oracle power.
+- **Why it stops** Finite signal register.
+- **Reopens if** Infinite rank.
+- **Where** [Proof](../03-research/phase-2199-internal-standards/LAW.md)
+
+### 2199-5 — Converse
+- **Target** Necessary ratio?
+- **Idea** Embed orbital parity partners. Tilt the drifting null masks.
+- **Outcome** PROVED. External reference ratio at least max(0,f/a−1) is necessary.
+- **Why it stops** Parity boundary present.
+- **Reopens if** Known rank.
+- **Where** [Proof](../03-research/phase-2199-internal-standards/LAW.md)
+
+### 2199-6 — Schedule
+- **Target** Best schedule?
+- **Idea** Optimize joint retention. Transfer growing count banks.
+- **Outcome** PROVED. Pairwise all-or-none retention minimizes calibration at fixed mean.
+- **Why it stops** Controllable retention.
+- **Reopens if** Hardware losses.
+- **Where** [Proof](../03-research/phase-2199-internal-standards/LAW.md)
+
+### 2199-7 — Parity
+- **Target** Finite parity?
+- **Idea** Condition on minority locations. Randomize to exact size.
+- **Outcome** PROVED. The ideal parity test needs no external training when f is at most size.
+- **Why it stops** Exact labels.
+- **Reopens if** Noisy labels.
+- **Where** [Proof](../03-research/phase-2199-internal-standards/LAW.md)
+
+### 2199-8 — Replay
+- **Target** Numerical bound?
+- **Idea** Enclose even parity probabilities. Bound the factorial tail.
+- **Outcome** NUMERICAL. Ideal pure parity power lies between .993598 and .993599.
+- **Why it stops** Separate ideal experiment.
+- **Reopens if** Finite noisy counts.
+- **Where** [Proof](../03-research/phase-2199-internal-standards/LAW.md)

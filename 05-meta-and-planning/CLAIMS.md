@@ -10583,3 +10583,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | US2198F | The lower reference ratio is attainable asymptotically. | PROVED | DERIVED | [Proof](../03-research/phase-2198-unknown-support/LAW.md) |
 | US2198G | The support exponent is attainable with collective orbital access. | PROVED | DERIVED | [Proof](../03-research/phase-2198-unknown-support/LAW.md) |
 | US2198H | Nominal universal ratio 19 at size .05. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2198-unknown-support/LAW.md) |
+| IS2199A | The experiment distinguishes pairs by early loss. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2199-internal-standards/LAW.md) |
+| IS2199B | The oracle depends on marginal retention while calibration depends on the joint mask. | PROVED | DERIVED | [Proof](../03-research/phase-2199-internal-standards/LAW.md) |
+| IS2199C | Uniform size is protected conditional on masks. | PROVED | DERIVED | [Proof](../03-research/phase-2199-internal-standards/LAW.md) |
+| IS2199D | The structured reference condition suffices for oracle power. | PROVED | DERIVED | [Proof](../03-research/phase-2199-internal-standards/LAW.md) |
+| IS2199E | External reference ratio at least max(0,f/a−1) is necessary. | PROVED | DERIVED | [Proof](../03-research/phase-2199-internal-standards/LAW.md) |
+| IS2199F | Pairwise all-or-none retention minimizes calibration at fixed mean. | PROVED | DERIVED | [Proof](../03-research/phase-2199-internal-standards/LAW.md) |
+| IS2199G | The ideal parity test needs no external training when f is at most size. | PROVED | DERIVED | [Proof](../03-research/phase-2199-internal-standards/LAW.md) |
+| IS2199H | Ideal pure parity power lies between .993598 and .993599. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2199-internal-standards/LAW.md) |
