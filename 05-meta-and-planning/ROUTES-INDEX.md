@@ -70266,3 +70266,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Specified pair.
 - **Reopens if** Different decoder.
 - **Where** [Proof](../03-research/phase-2234-gated-phase-counts/LAW.md)
+
+### 2235-1 — Tails
+- **Target** Can earlier tails be replaced?
+- **Idea** Compress past kernels. Continue analytically.
+- **Outcome** NO-GO. Distinct unconditional compact-band kernels cannot agree throughout the past.
+- **Why it stops** Unconditional choices.
+- **Reopens if** Late operations.
+- **Where** [Proof](../03-research/phase-2235-positive-rail-train/LAW.md)
+
+### 2235-2 — Inputs
+- **Target** Which resources?
+- **Idea** Preload both roles. Fix all slots.
+- **Outcome** CONDITIONAL. Alternating blocks need at most 90576 excitations.
+- **Why it stops** Fresh memories.
+- **Reopens if** Reuse.
+- **Where** [Proof](../03-research/phase-2235-positive-rail-train/LAW.md)
+
+### 2235-3 — Band
+- **Target** Which band?
+- **Idea** Bound weak derivatives. Polar-repair the train.
+- **Outcome** PROVED. One common band from 1/T to 49/T suffices.
+- **Why it stops** Ideal spectral synthesis.
+- **Reopens if** Other waveforms.
+- **Where** [Proof](../03-research/phase-2235-positive-rail-train/LAW.md)
+
+### 2235-4 — Memory
+- **Target** What coupling?
+- **Idea** Shape a passive memory. Bound its slew.
+- **Outcome** CONDITIONAL. Dimensionless peak below 19 and drive derivative below 9500 suffice.
+- **Why it stops** Markov coupling.
+- **Reopens if** Finite dispersion.
+- **Where** [Proof](../03-research/phase-2235-positive-rail-train/LAW.md)
+
+### 2235-5 — Sea
+- **Target** What sea error?
+- **Idea** Compress all columns. Apply CS1559B.
+- **Outcome** PROVED. Record transfer costs less than 3e-10.
+- **Why it stops** Common sharp sea.
+- **Reopens if** Thermal sea.
+- **Where** [Proof](../03-research/phase-2235-positive-rail-train/LAW.md)
+
+### 2235-6 — Floor
+- **Target** What floor?
+- **Idea** Combine the two spacing lists. Apply convexity.
+- **Outcome** PROVED. Fixed schedules have a dark-event floor above .0000251101.
+- **Why it stops** Exogenous schedules.
+- **Reopens if** Causal choices.
+- **Where** [Proof](../03-research/phase-2235-positive-rail-train/LAW.md)
+
+### 2235-7 — Kernel
+- **Target** Which kernel?
+- **Idea** Track four progress states. Advance unused blocks.
+- **Outcome** PROVED. Both role arrival orders enter the angular law.
+- **Why it stops** Alternating roles.
+- **Reopens if** Other decisions.
+- **Where** [Proof](../03-research/phase-2235-positive-rail-train/LAW.md)
+
+### 2235-8 — Replay
+- **Target** What risk?
+- **Idea** Price leakage and faults. Compare floors.
+- **Outcome** NUMERICAL. All four half-circle bounds fall below .000103701.
+- **Why it stops** No fourfold causal certificate.
+- **Reopens if** New causal source.
+- **Where** [Proof](../03-research/phase-2235-positive-rail-train/LAW.md)

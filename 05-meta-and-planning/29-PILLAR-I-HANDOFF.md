@@ -454,3 +454,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2233](../03-research/phase-2233-passive-phase-kernel/LAW.md) Local occupation measurements place half-circle risk within four times the ideal causal optimum at 97 percent efficiency on the block clock. Priority open.
 
 [2234](../03-research/phase-2234-gated-phase-counts/LAW.md) Two finite-slew integrated charge designs retain the fourfold half-circle certificate. Their trained angular tails cross. Priority open.
+
+[2235](../03-research/phase-2235-positive-rail-train/LAW.md) Positive-band preloaded alternating blocks retain the single-cut advantage with a common sea. Fourfold causal certification remains open. Priority open.

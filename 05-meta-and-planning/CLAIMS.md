@@ -10871,3 +10871,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | GC2234F | A simultaneous port calibration uses 364 slots including startup. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2234-gated-phase-counts/LAW.md) |
 | GC2234G | All four risks are within fourfold of the ideal floor. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2234-gated-phase-counts/LAW.md) |
 | GC2234H | Neither trained design dominates at both 45 and 90 degrees. | NO-GO | DERIVED | [Proof](../03-research/phase-2234-gated-phase-counts/LAW.md) |
+| PT2235A | Distinct unconditional compact-band kernels cannot agree throughout the past. | NO-GO | DERIVED | [Proof](../03-research/phase-2235-positive-rail-train/LAW.md) |
+| PT2235B | Alternating blocks need at most 90576 excitations. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2235-positive-rail-train/LAW.md) |
+| PT2235C | One common band from 1/T to 49/T suffices. | PROVED | DERIVED | [Proof](../03-research/phase-2235-positive-rail-train/LAW.md) |
+| PT2235D | Dimensionless peak below 19 and drive derivative below 9500 suffice. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2235-positive-rail-train/LAW.md) |
+| PT2235E | Record transfer costs less than 3e-10. | PROVED | DERIVED | [Proof](../03-research/phase-2235-positive-rail-train/LAW.md) |
+| PT2235F | Fixed schedules have a dark-event floor above .0000251101. | PROVED | DERIVED | [Proof](../03-research/phase-2235-positive-rail-train/LAW.md) |
+| PT2235G | Both role arrival orders enter the angular law. | PROVED | DERIVED | [Proof](../03-research/phase-2235-positive-rail-train/LAW.md) |
+| PT2235H | All four half-circle bounds fall below .000103701. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2235-positive-rail-train/LAW.md) |

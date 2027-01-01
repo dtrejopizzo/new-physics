@@ -1,0 +1,53 @@
+# Positive-band phase trains without retrospective preparation
+## Record check
+[Design](DESIGN.md), [screen](bibliography/), [train lemma](../phase-1559-common-sea/FINAL-MEMO.md), [capture](../phase-1558-band-collection/FINAL-MEMO.md), [integrated counts](../phase-2234-gated-phase-counts/LAW.md). This uses an earlier capture method with a different taper, a fixed-role schedule and a separate converse. The alternating pattern and constants were chosen during analysis.
+
+## PT2235A · NO-GO · Feedback cannot simply be spliced into a bandlimited source
+In the linear chiral model use frequency ν in cycles per time and synthesis exp(−2πiνt), so energy relative to the occupied edge is hν. A compact-band L² waveform extends to an entire function by integration over the bounded band (Cauchy–Schwarz and differentiation on compact subsets). Two such packets agreeing before the cut agree everywhere by continuity and the identity theorem. More directly, the finite excess one-body kernels of two compact-band trains are separately analytic in their two real time arguments, by the same argument on each factor. If every earlier local observation has the same unconditional law under two externally selectable future settings, the earlier compressed kernels agree by polarization of smeared occupation expectations. Applying the identity theorem in each variable makes the excess kernels identical. A common sea cancels in this comparison. Thus an arbitrary fresh choice cannot causally replace one such unconditional kernel by another while leaving the entire past unchanged. This does not rule out conditional state updates, noncompact sidebands or preloaded resources. We do not prepare packets in response to measurements below.
+
+## PT2235B · CONDITIONAL · Resource contract
+Use the zero-temperature gauge-invariant sea filling ν≤0 on each of two rails. Above it preload the fixed phase inputs of CV2232A. Use GC2234 schedules, bridge gaps, mixer controls, 97 percent efficiency and electronics. Choose signal on odd data blocks and reference on even ones before preparing any waveforms. In a block keep the first qualifying group as before. Independently retain the first reporting block of each role in chronological order, allowing the reference to come first. No report of one role changes the preparation or schedule of the other. Use uniform fallback if either is absent. The hidden stationary chain advances even in unused cells. Load one electron per active cell, 272 per block, at most 90576 in total. The joint state is a mixture over the path with independent rail qubits conditional on that path. Dark active qubits are maximally mixed, not empty. Blank slots have no assigned excitation mode. The presence of nonzero tails in blank slots is allowed.
+
+The additional interface is a pair of fresh empty capture memories for each active slot. Only captured modes feed the port counters. No direct detection of the uncollected sea or a measurement of full local field density is assumed. Use the central T=.8Δ of each slot for capture and allow the rest for the explicitly assumed local handoff. Perform the preprogrammed rail mixing on the captured pair and release counts within that same plateau slot. A number-conserving mixer can equivalently precede capture on the plateau since the two capture rows have identical temporal shape. This ideal memory-to-port interface, reset capacity and source preloading are substantial new assumptions. The 100000 slots price observation, guards and the specified electronics pilot, not the preparation time of an infinite-tail input.
+
+## PT2235C · PROVED · Finite positive energy with orthogonality
+Let G synthesize normalized capture columns on active intervals on both rails. In local time u in (0,1) a column is
+
+    T^(−1/2) f(u) exp(−2πi 25u),   f=C sin^16(πu),   C²=2^32/binom(32,16)<8,
+
+extended by zero. The normalization follows by extracting the constant Fourier coefficient. G is isometric by disjoint supports and orthogonal rails. Write B for spectral projection to [1,49]/T, H=G*BG. Then
+
+    (1−ε)I ≤ H ≤ I,      ε=(8/24)^32.
+
+After common carrier removal the weak derivatives through order 16 are ordinary interior derivatives extended by zero, since traces through order 15 vanish. On each interval the integer harmonics have |j|≤8. Parseval bounds the squared norm of the sixteenth derivative by (2π·8/T)^32 times the input norm squared. The bound adds across disjoint intervals for arbitrary coefficients. Dividing by (2π·24/T)^32 outside the band proves the operator inequality. Thus F=BG H^(−1/2) is isometric, G*F=√H, and every prepared excitation has energy between h/T and 49h/T. In particular total excitation energy is at most 90576×49h/T. This is relative energy, with no finite-energy assertion about the infinite sea. F is chosen for the entire known slot set and is independent of the unknown rail phases and hidden brightness path.
+
+## PT2235D · CONDITIONAL · Capture speed
+Assume the passive Markov input-output dilation of BC1558B in the carrier frame, dc/dt=−κ²c/2+κψ_in(t), interpreted through its smeared solution. For r=10^−15 put
+
+    D(u)=r+(1−r)∫₀ᵘ f²,    K=√(1−r) f/√D,    κ=K/√T.
+
+Since D′/D=K², direct integration gives c_out=√r c_in+√(1−r) a(g) for the capture column g. This row is normalized. By concavity on [0,π], D≥(1−r)u f(u)²/33. Hence K²≤330 for u≥.1. At smaller u use sin(πu)≤π/10 and D≥r to get K<19. The derivative is √(1−r) f′/√D−K³/2. The first term has magnitude at most 160×19 on [.1,.9] by the cotangent bound; on the two ends it is at most 16πC(π/10)^15/√r<3040. Hence |K′|<6500 and the complex drive including the carrier has derivative below 9500/T^(3/2). These finite bounds can be demanding. They are not hard spectral cutoffs on the drive. At 100 ps spacing the source band spans 12.5 to 612.5 GHz relative to the sea and the memory carrier is 312.5 GHz.
+
+## PT2235E · PROVED · One error charge for all records
+The collected modes have one-particle signal block √(1−r)√H. The F modes lie in the kernel of the sea projection. Their complement together with fresh memories is independent as a group and gauge invariant. It may have arbitrary interslot sea correlations. Apply [CS1559B](../phase-1559-common-sea/FINAL-MEMO.md) once with dimension m=2×272×blocks and d=r+ε. Its hypotheses hold since (1−r)H≥(1−d)I. In brief, diagonalize the positive block and rotate each signal mode into a residual mode through angle θ_i. The environmental mean of the rotation generator vanishes and its compressed second moment is bounded by Σθ_i² by gauge invariance and CAR. The purification projection and its complement in CS1559B then give trace distance at most Σθ_i²≤md/(1−d). The [replay](checks/control.py) bounds this by 2.78913×10^−10. This controls every event on the entire acquired record after any fixed downstream channel, including losses, gate noise and decoder randomness. Expected cosine loss requires twice this allowance. There is no independence assumption for errors after collection. On physically anomalous counts the classical procedure may return a uniform angle, defining a channel on the whole Fock space.
+
+## PT2235F · PROVED · Fixed scheduling converse
+Consider all predetermined block assignments on n=333 data-capable blocks, including randomized schedules independent of the hidden path. Grant access to the full 288 nominal active inputs of every block. A fixed preloaded encoding independent of unknown angles given these inputs, optional omissions, a common sea and subsequent processing do not evade this comparison. Let x=8999/9000, f(t)=.9+.1(899/900)^t. If one role occupies k≥1 blocks at index spacings d_j, its all-dark probability is
+
+    .9 x^(287k) Π_j f(300 d_j−287).
+
+This follows by conditioning on the last active state in each block. With both roles present the two lists of spacings contain n−2 terms. Their sum is at most 2n−4 because their first indices are distinct and their last indices are distinct. The combined mean spacing is at most two. Since log f is convex and decreasing (a log sum of exponentials), the product of both role probabilities is at least .9² x^(287n) f(313)^(n−2). Arithmetic-geometric means and subtraction of the joint all-dark probability now give a uniform-prior half-circle risk floor
+
+    .9 [√(x^(287n) f(313)^(n−2)) − x^(287n) f(13)^(n−1)/2].
+
+Indeed if either role is dark the missing phase is independent uniform under independent uniform phases. An absent role gives at least one half. At even n alternating roles attain the two inequalities for the outage term. No optimality for the complete risk is inferred. The bound applies also when the first block is spent on a pilot by assigning it an arbitrary role and discarding its input. The stronger single-cut floor in GS2225B applies separately to the restricted class of predetermined single cuts.
+
+## PT2235G · PROVED · Phase risk with no retrospective switching
+Keep the per-block rejection matrix Z and accepted harmonic transfer A_k of PK2233D with the actual 72-slot groups. Track matrices U,V,R,W for neither, signal only, reference only and both. Start at I,0,0,0. On a signal block update simultaneously
+
+    U ← U Z,   V ← U A_k + V T₀^300,   R ← R Z,   W ← W + R A_k,
+
+where T₀ is the chain transition matrix. Swap V and R before and after this update on reference blocks. Reflection makes both accepted coefficients real. A role already acquired consumes its next block unconditionally, so the hidden endpoint advances without changing its stored direction. The both-reported mass freezes. This proves the recursion by conditioning on the prior endpoint. PK2233E then applies unchanged. The row-contraction error audit in PK2233G still applies: the extra progress state has at most two nonzero transitions per row and the unconditional power is rounded directly to within one grid unit per entry. Add E to the GC2234 noise and arithmetic bounds.
+
+## PT2235H · NUMERICAL · Result
+[Output](experiments/control.txt) gives angular and cosine endpoints in units of 10^−10. The fixed-schedule lower bound exceeds .0000251101. All four half-circle upper bounds are below .000103701 and within five times that floor. They remain below the predetermined single-cut lower bound .003471. All four lower endpoints exceed four times the previously certified causal floor .000018929. Thus the earlier fourfold certificate does not transfer by this construction. This does not show a ratio above four to the actual optimum. The material change is the schedule. The spectral transfer error alone is below three parts in ten billion. Source synthesis, electronics and microwave control resources remain unvalidated.
