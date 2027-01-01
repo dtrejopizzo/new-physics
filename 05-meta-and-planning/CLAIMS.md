@@ -11129,3 +11129,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | HP2266F | Complementary ports and four full-rank harmonic banks identify unequal stages with port-independent route losses and retain the fixed-architecture phase rate. | PROVED | DERIVED | [Proof](../03-research/phase-2266-heterogeneous-ports/LAW.md) |
 | HP2266G | All port totals are reflection blind. | NO-GO | DERIVED | [Proof](../03-research/phase-2266-heterogeneous-ports/LAW.md) |
 | HP2266H | Four degree-three banks use 2400 nonempty routes. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2266-heterogeneous-ports/LAW.md) |
+| SP2267A | Two architectures have distinct calibration targets. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2267-sparse-port-calibration/LAW.md) |
+| SP2267B | One route yields all subset moments and the Fisher law B. | PROVED | DERIVED | [Proof](../03-research/phase-2267-sparse-port-calibration/LAW.md) |
+| SP2267C | The pair pilot uses d squared routes. | PROVED | DERIVED | [Proof](../03-research/phase-2267-sparse-port-calibration/LAW.md) |
+| SP2267D | One basis supplies all lower symmetric moments. | PROVED | DERIVED | [Proof](../03-research/phase-2267-sparse-port-calibration/LAW.md) |
+| SP2267E | A high harmonic anchor suffices for stable recovery. | PROVED | DERIVED | [Proof](../03-research/phase-2267-sparse-port-calibration/LAW.md) |
+| SP2267F | At degree three, 372 routes identify four banks and 92 identify three banks plus a high harmonic anchor. | PROVED | DERIVED | [Proof](../03-research/phase-2267-sparse-port-calibration/LAW.md) |
+| SP2267G | A low-degree anchor fails the spanning test. | NO-GO | DERIVED | [Proof](../03-research/phase-2267-sparse-port-calibration/LAW.md) |
+| SP2267H | 50760 attempts leave 49240 with a 43 ppm shortfall bound for ten clicks. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2267-sparse-port-calibration/LAW.md) |

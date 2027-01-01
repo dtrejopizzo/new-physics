@@ -1,0 +1,10 @@
+D 1 pilot 4 cube 4 total cap 8 full fourth cap 12
+D 2 pilot 16 cube 20 total cap 36 full fourth cap 96
+D 3 pilot 36 cube 56 total cap 92 full fourth cap 372
+D 4 pilot 64 cube 120 total cap 184 full fourth cap 1024
+D 5 pilot 100 cube 220 total cap 320 full fourth cap 2300
+D 6 pilot 144 cube 364 total cap 508 full fourth cap 4512
+D 7 pilot 196 cube 560 total cap 756 full fourth cap 8036
+D 8 pilot 256 cube 816 total cap 1072 full fourth cap 13312
+calibration attempts 50760 remaining 49240
+probability some block below ten clicks, upper ppm 43

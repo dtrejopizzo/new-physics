@@ -518,3 +518,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2265](../03-research/phase-2265-cascade-calibration/LAW.md) Cascade totals calibrate unknown increasing harmonic distortions at parametric squared risk without changing the sharp phase rate. Priority open.
 
 [2266](../03-research/phase-2266-heterogeneous-ports/LAW.md) Complementary ports and four full-rank harmonic banks identify unequal stages with port-independent route losses and retain the fixed-architecture phase rate. Priority open.
+
+[2267](../03-research/phase-2267-sparse-port-calibration/LAW.md) At degree three, 372 routes identify four banks and 92 identify three banks plus a high harmonic anchor. Priority open.

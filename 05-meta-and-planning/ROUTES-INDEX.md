@@ -72330,3 +72330,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** No full fit.
 - **Reopens if** Sparse design.
 - **Where** [Proof](../03-research/phase-2266-heterogeneous-ports/LAW.md)
+
+### 2267-1 — Budget
+- **Target** What is counted?
+- **Idea** Separate settings from ports. Specify the anchor.
+- **Outcome** CONDITIONAL. Two architectures have distinct calibration targets.
+- **Why it stops** Fixed rank.
+- **Reopens if** Unknown degree.
+- **Where** [Proof](../03-research/phase-2267-sparse-port-calibration/LAW.md)
+
+### 2267-2 — Information
+- **Target** Which statistics survive?
+- **Idea** Condition on hits. Sum complementary bits.
+- **Outcome** PROVED. One route yields all subset moments and the Fisher law B.
+- **Why it stops** Uniform ports.
+- **Reopens if** Biased selection.
+- **Where** [Proof](../03-research/phase-2267-sparse-port-calibration/LAW.md)
+
+### 2267-3 — Pairs
+- **Target** Can pairs be covered?
+- **Idea** Use Latin triples. Match coordinates.
+- **Outcome** PROVED. The pair pilot uses d squared routes.
+- **Why it stops** Three bases.
+- **Reopens if** Rank loss.
+- **Where** [Proof](../03-research/phase-2267-sparse-port-calibration/LAW.md)
+
+### 2267-4 — Triples
+- **Target** Can triples be reduced?
+- **Idea** Pivot symmetric columns. Contract the basis.
+- **Outcome** PROVED. One basis supplies all lower symmetric moments.
+- **Why it stops** Finite conditioning.
+- **Reopens if** Finite errors.
+- **Where** [Proof](../03-research/phase-2267-sparse-port-calibration/LAW.md)
+
+### 2267-5 — Anchor
+- **Target** Can one anchor work?
+- **Idea** Pair defects with shifted frequencies. Linearize the constraints.
+- **Outcome** PROVED. A high harmonic anchor suffices for stable recovery.
+- **Why it stops** Known lower amplitude.
+- **Reopens if** Missing harmonic.
+- **Where** [Proof](../03-research/phase-2267-sparse-port-calibration/LAW.md)
+
+### 2267-6 — Rates
+- **Target** What rate survives?
+- **Idea** Split data. Fit completed moments.
+- **Outcome** PROVED. At degree three, 372 routes identify four banks and 92 identify three banks plus a high harmonic anchor.
+- **Why it stops** Asymptotic risk.
+- **Reopens if** Finite amplification.
+- **Where** [Proof](../03-research/phase-2267-sparse-port-calibration/LAW.md)
+
+### 2267-7 — Missing tests
+- **Target** What breaks the argument?
+- **Idea** Bound product frequencies. Exhibit missing tests.
+- **Outcome** NO-GO. A low-degree anchor fails the spanning test.
+- **Why it stops** Proof only.
+- **Reopens if** Different invariants.
+- **Where** [Proof](../03-research/phase-2267-sparse-port-calibration/LAW.md)
+
+### 2267-8 — Clicks
+- **Target** Which budget?
+- **Idea** Allocate by route length. Sum binomial tails.
+- **Outcome** NUMERICAL. 50760 attempts leave 49240 with a 43 ppm shortfall bound for ten clicks.
+- **Why it stops** No conditioning certificate.
+- **Reopens if** Finite design.
+- **Where** [Proof](../03-research/phase-2267-sparse-port-calibration/LAW.md)
