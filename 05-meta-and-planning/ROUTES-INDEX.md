@@ -73706,3 +73706,75 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Asymptotic only.
 - **Reopens if** Measured device law.
 - **Where** [Proof](../03-research/phase-2284-spin-replacement/STORAGE.md)
+
+### 2285-1 — Interface
+- **Target** Which transfer is trusted?
+- **Idea** Keep the same readout. Charge controls.
+- **Outcome** CONDITIONAL. Requires shared spin-independent survival and within-branch transfer.
+- **Why it stops** No sector validation.
+- **Reopens if** Leakage model.
+- **Where** [Proof](../03-research/phase-2285-sector-certificate/LAW.md)
+
+### 2285-2 — Sector
+- **Target** Can source dependence cancel?
+- **Idea** Use opposite-spin parity. Replace both control spins on D.
+- **Outcome** PROVED. Unconditional flag probability is half the branch defect.
+- **Why it stops** Trusted controls.
+- **Reopens if** Noisy rotations.
+- **Where** [Proof](../03-research/phase-2285-sector-certificate/LAW.md)
+
+### 2285-3 — Upper
+- **Target** Can aggregate error suffice?
+- **Idea** Invert cell scores. Project on Lipschitz angles.
+- **Outcome** PROVED. Risk upper order N^(−2/5) plus b^(4/3).
+- **Why it stops** Saturation-based.
+- **Reopens if** Other controls.
+- **Where** [Proof](../03-research/phase-2285-sector-certificate/LAW.md)
+
+### 2285-4 — Mixture
+- **Target** Can adaptive pilots beat the power?
+- **Idea** Hide gain coherence correlation. Couple visits to narrow strips.
+- **Outcome** PROVED. Matching aggregate lower risk via indistinguishable mixtures.
+- **Why it stops** No extra raw access.
+- **Reopens if** Paired probes.
+- **Where** [Proof](../03-research/phase-2285-sector-certificate/LAW.md)
+
+### 2285-5 — Gate
+- **Target** What is the test cost?
+- **Idea** Count flags. Apply exponential moments.
+- **Outcome** PROVED. Order log(1/delta)/b diagnostic shots suffice.
+- **Why it stops** Indifference interval.
+- **Reopens if** Other loss model.
+- **Where** [Proof](../03-research/phase-2285-sector-certificate/LAW.md)
+
+### 2285-6 — Controls
+- **Target** Finite check?
+- **Idea** Test rational mixture identities. Bound exponential tail.
+- **Outcome** NUMERICAL. 11000 diagnostic shots give wrong-side tails below 1/200 at specified cutoffs.
+- **Why it stops** No angle power.
+- **Reopens if** Other budget.
+- **Where** [Proof](../03-research/phase-2285-sector-certificate/LAW.md)
+
+### 2285-7 — Floor
+- **Target** Can the floor be tested?
+- **Idea** Hide a strip. Bound visitation.
+- **Outcome** NO-GO. No uniform finite essential-floor test.
+- **Why it stops** Uniform incident times.
+- **Reopens if** Localized pilots.
+- **Where** [Proof](../03-research/phase-2285-sector-certificate/LAW.md)
+
+### 2285-8 — Cost
+- **Target** Is diagnostic cost sharp?
+- **Idea** Couple all perfect flags. Compare degraded parity.
+- **Outcome** PROVED. Matching diagnostic-only cost lower bound.
+- **Why it stops** Specific test.
+- **Reopens if** Other diagnostics.
+- **Where** [Proof](../03-research/phase-2285-sector-certificate/LAW.md)
+
+### 2285-9 — Limits
+- **Target** What remains?
+- **Idea** Audit attenuation. Compare matched low gains.
+- **Outcome** OPEN. Away-from-saturation certification open.
+- **Why it stops** Mean comparison insufficient.
+- **Reopens if** Common-time paired gain measurements.
+- **Where** [Proof](../03-research/phase-2285-sector-certificate/LAW.md)

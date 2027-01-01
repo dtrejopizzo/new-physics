@@ -1,0 +1,2 @@
+# Prior screen
+2027-01-01. GS physics snapshot 1828-physics-audit.md, self-testing measurement and detector calibration title search. Ananda G. Maity, Shiladitya Mal, Chellasamy Jebarathinam and A. S. Majumdar, [Self-testing of binary Pauli measurements requiring neither entanglement nor any dimensional restriction](https://arxiv.org/abs/2012.07593), indexed 2020, adjacent title only. No self-testing theorem used. Read before proof. Full texts, inverse problems with contamination, certification literature and priority remain open.

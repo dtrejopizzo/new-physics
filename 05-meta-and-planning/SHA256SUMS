@@ -4682,3 +4682,5 @@ a0fdbbb6a6101b4d2c3283f119a39a15652d181c6660738fba1aa8251bf48ad3  03-research/ph
 eed265f6ab5b870759905fcbeb2c8c39ccabf2dca401b6b1fad5d6c56bd49500  03-research/phase-2283-spin-axis-swap/experiments/control.txt
 27b158154ee53dc683a6424f054d3652b2d97ea34f79c8a9d8327096bc3f78be  03-research/phase-2284-spin-replacement/checks/control.py
 a62529b39c42726b3664f03e1a1bb5fb11eca4e5d2b568aecce4633e46400636  03-research/phase-2284-spin-replacement/experiments/control.txt
+ac131cb799c932ffaa843a5af7406e7ab8604ef74a4a0e3afe8710817e09564b  03-research/phase-2285-sector-certificate/checks/control.py
+4b1d6c7de76849a4857b6f8c3d27e9d3148f9406a02bd6ed3b430e4684a8af02  03-research/phase-2285-sector-certificate/experiments/control.txt

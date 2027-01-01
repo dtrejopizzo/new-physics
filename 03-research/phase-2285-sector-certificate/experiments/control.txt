@@ -1,0 +1,2 @@
+101 mixture balances, defect exponent and two tail coefficients pass
+b=1/32, n=5500 per branch, accept <=42, either wrong-side tail <1/200, remaining 89000

@@ -11301,3 +11301,12 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | SR2284H | Realization and floor certification remain open. | OPEN | DERIVED | [Proof](../03-research/phase-2284-spin-replacement/LAW.md) |
 | SR2284I | Exponential storage prices effective replacement count. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2284-spin-replacement/STORAGE.md) |
 | SR2284J | Logarithmic time coefficient one half is critical in the stated class. | PROVED | DERIVED | [Proof](../03-research/phase-2284-spin-replacement/STORAGE.md) |
+| SC2285A | Requires shared spin-independent survival and within-branch transfer. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2285-sector-certificate/LAW.md) |
+| SC2285B | Unconditional flag probability is half the branch defect. | PROVED | DERIVED | [Proof](../03-research/phase-2285-sector-certificate/LAW.md) |
+| SC2285C | Risk upper order N^(−2/5) plus b^(4/3). | PROVED | DERIVED | [Proof](../03-research/phase-2285-sector-certificate/LAW.md) |
+| SC2285D | Matching aggregate lower risk via indistinguishable mixtures. | PROVED | DERIVED | [Proof](../03-research/phase-2285-sector-certificate/LAW.md) |
+| SC2285E | Order log(1/delta)/b diagnostic shots suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2285-sector-certificate/LAW.md) |
+| SC2285F | 11000 diagnostic shots give wrong-side tails below 1/200 at specified cutoffs. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2285-sector-certificate/LAW.md) |
+| SC2285G | No uniform finite essential-floor test. | NO-GO | DERIVED | [Proof](../03-research/phase-2285-sector-certificate/LAW.md) |
+| SC2285H | Matching diagnostic-only cost lower bound. | PROVED | DERIVED | [Proof](../03-research/phase-2285-sector-certificate/LAW.md) |
+| SC2285I | Away-from-saturation certification open. | OPEN | DERIVED | [Proof](../03-research/phase-2285-sector-certificate/LAW.md) |
