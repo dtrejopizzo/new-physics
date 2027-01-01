@@ -10920,3 +10920,11 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | RT2240F | The repaired slope gives an efficient information bound. | PROVED | DERIVED | [Proof](../03-research/phase-2240-response-transfer/LAW.md) |
 | RT2240G | Independent source offsets still hide the angle. | NO-GO | DERIVED | [Proof](../03-research/phase-2240-response-transfer/LAW.md) |
 | RT2240H | Finite-slew positive-band capture and decodable counter memory certify efficient information at least 2511.336 and quarter-turn failure below .125 under the stated contract. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2240-response-transfer/LAW.md) |
+| TC2241A | Both readers use the same preloaded register and capture. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2241-thermal-comparator/LAW.md) |
+| TC2241B | The rejection charge is at most 384000 exp(−21). | PROVED | DERIVED | [Proof](../03-research/phase-2241-thermal-comparator/LAW.md) |
+| TC2241C | Ideal conditional information is at most b/4 for b bright signals. | PROVED | DERIVED | [Proof](../03-research/phase-2241-thermal-comparator/LAW.md) |
+| TC2241D | The purified tangent norm is at most root two times b times the outcome norm. | PROVED | DERIVED | [Proof](../03-research/phase-2241-thermal-comparator/LAW.md) |
+| TC2241E | The root information penalty is at most ten times b times the isometry error. | PROVED | DERIVED | [Proof](../03-research/phase-2241-thermal-comparator/LAW.md) |
+| TC2241F | The root ceiling is sqrt(n/40) plus 10nz. | PROVED | DERIVED | [Proof](../03-research/phase-2241-thermal-comparator/LAW.md) |
+| TC2241G | An unrestricted effect breaks relative tangent domination. | NO-GO | DERIVED | [Proof](../03-research/phase-2241-thermal-comparator/LAW.md) |
+| TC2241H | With vacancy heralding and shared capture, thermal exchange certifies information at least 2510.604 versus at most 2160.018577 for fully separable compressed effects on the same schedule. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2241-thermal-comparator/LAW.md) |

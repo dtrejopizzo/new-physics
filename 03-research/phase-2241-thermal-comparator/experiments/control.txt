@@ -1,0 +1,5 @@
+preparation failure ceiling ppb 291171
+quarter-turn failure ceiling ppb 124713171
+efficient information floor in thousandths 2510604
+86400 comparator ceiling millionths 2160018577 ratio floor millionths 1162307
+100000 comparator ceiling millionths 2500000001 ratio floor millionths 1004241

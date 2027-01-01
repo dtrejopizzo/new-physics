@@ -70658,3 +70658,67 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Conditional model.
 - **Reopens if** Thermal preparation.
 - **Where** [Proof](../03-research/phase-2240-response-transfer/LAW.md)
+
+### 2241-1 — Resources
+- **Target** What is shared?
+- **Idea** Shift the source band. Charge thermal preparation.
+- **Outcome** CONDITIONAL. Both readers use the same preloaded register and capture.
+- **Why it stops** Ideal vacancy test.
+- **Reopens if** Local preparation.
+- **Where** [Proof](../03-research/phase-2241-thermal-comparator/LAW.md)
+
+### 2241-2 — Temperature
+- **Target** How often is preparation lost?
+- **Idea** Bound selected occupation. Condition on vacuum.
+- **Outcome** PROVED. The rejection charge is at most 384000 exp(−21).
+- **Why it stops** Certified temperature range.
+- **Reopens if** Hotter bath.
+- **Where** [Proof](../03-research/phase-2241-thermal-comparator/LAW.md)
+
+### 2241-3 — Code
+- **Target** What about separable effects?
+- **Idea** Refine on the ideal code. Cancel mixed derivatives.
+- **Outcome** PROVED. Ideal conditional information is at most b/4 for b bright signals.
+- **Why it stops** Full label separability.
+- **Reopens if** Entangled effects.
+- **Where** [Proof](../03-research/phase-2241-thermal-comparator/LAW.md)
+
+### 2241-4 — Tangent
+- **Target** What controls rare outcomes?
+- **Idea** Differentiate one cell. Sum relative norm bounds.
+- **Outcome** PROVED. The purified tangent norm is at most root two times b times the outcome norm.
+- **Why it stops** Fixed path.
+- **Reopens if** Different source.
+- **Where** [Proof](../03-research/phase-2241-thermal-comparator/LAW.md)
+
+### 2241-5 — Amplitude
+- **Target** Does mixing matter?
+- **Idea** Compare dilations. Bound radial velocities.
+- **Outcome** PROVED. The root information penalty is at most ten times b times the isometry error.
+- **Why it stops** Positive collection block.
+- **Reopens if** Uncompensated rotation.
+- **Where** [Proof](../03-research/phase-2241-thermal-comparator/LAW.md)
+
+### 2241-6 — Budget
+- **Target** Which budget?
+- **Idea** Average conditional bounds. Enlarge signal allocation.
+- **Outcome** PROVED. The root ceiling is sqrt(n/40) plus 10nz.
+- **Why it stops** Fixed schedule.
+- **Reopens if** Path-adaptive allocation.
+- **Where** [Proof](../03-research/phase-2241-thermal-comparator/LAW.md)
+
+### 2241-7 — Scope
+- **Target** Can separability be dropped?
+- **Idea** Project on the antisymmetric vector. Inspect the tangent.
+- **Outcome** NO-GO. An unrestricted effect breaks relative tangent domination.
+- **Why it stops** Specific proof obstruction.
+- **Reopens if** Different domination hypothesis.
+- **Where** [Proof](../03-research/phase-2241-thermal-comparator/LAW.md)
+
+### 2241-8 — Replay
+- **Target** Does strict separation hold?
+- **Idea** Enclose thermal rejection. Compare finite certificates.
+- **Outcome** NUMERICAL. With vacancy heralding and shared capture, thermal exchange certifies information at least 2510.604 versus at most 2160.018577 for fully separable compressed effects on the same schedule.
+- **Why it stops** Conditional source.
+- **Reopens if** No herald.
+- **Where** [Proof](../03-research/phase-2241-thermal-comparator/LAW.md)

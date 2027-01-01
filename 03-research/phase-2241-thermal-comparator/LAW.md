@@ -1,0 +1,45 @@
+# Fisher comparison after a shared imperfect collection
+## Record check
+[Design](DESIGN.md), [search](bibliography/), [capture](../phase-2240-response-transfer/LAW.md), [ideal cell](../phase-2237-exchange-information/LAW.md), [dilation](../phase-1559-common-sea/FINAL-MEMO.md). Route 2240-8 reopens for thermal loading. The comparison below constrains effects on the output code, without assuming the pulled-back effects remain separable.
+
+## TC2241A · CONDITIONAL · Shared resources
+Retain the 100000-slot distributed program, four rails, 96000 loaded cells including 86400 signals, preloading, fresh memories and held-bit response of RT2240. Shift the dimensionless carrier from 65 to 69 and band from [1,129] to [5,133] in units 1/T. The half-width, attenuation estimate and all envelope bounds are unchanged. Including the carrier now costs complex slew below 37000/T^(3/2). Assume a calibrated positive bath temperature Θ with 5h/(T k_B Θ)≥21 and initial gauge-invariant thermal sea of occupation (1+exp(hν/(k_B Θ)))^−1. Temperature is fixed, not an additional projected nuisance.
+
+Assume an ideal pre-acquisition two-outcome measurement of vacancy of the entire selected mode span. On vacancy load the path mixture in that span without changing the conditional complement. Otherwise issue a failure flag, spend the train and return no θ-dependent data. This is a preparation resource on delocalized modes, not a causal test inside a slot. No access to the complement or individual thermal occupations is granted. A deterministic alternative swaps in the full prepared register by a parity-preserving mode permutation and discards the old modes. That requires an active replacement resource. Both sides use the same preparation in each comparison.
+
+## TC2241B · PROVED · Thermal charge
+Each selected mode has occupation at most exp(−21) by its band support. The nonvacuum indicator is dominated by the selected number operator, hence rejection probability q≤384000 exp(−21), even with correlated occupations. Projecting on the rank-one vacuum sector factors it from the remaining state. Gauge invariance survives conditioning. Replacement likewise leaves the incoming register independent of the reduced complement. The capture proof uses precisely this independence and gauge invariance, not a sharp Fermi projector on the complement.
+
+Conditionally on success RT2240D–H apply with the same d=10^−36+4^−64 and e=384000d/(1−d). The distribution of the flag is independent of θ and the four fitted nuisances. Extending the repaired centered test by zero on rejection multiplies slope and variance by 1−q, giving efficient information ≥(1−q)2511.336. Charging every rejection as an angular error gives failure ≤q+.124422+e. Replacement has q=0. These conclusions do not describe adding a particle blindly to a partially occupied mode.
+
+## TC2241C · PROVED · Comparator on the code
+Give the competing receiver the entire brightness path and calibration, even lossless readout after the same collection. On the code with exactly one electron per loaded cell, identify each cell with two logical qubits by the ordered wedge map. Require only that the compression of each output POVM effect be fully separable across these individual labels. Off-code blocks including cross terms are unrestricted subject to positivity and completeness. This covers adaptive cellwise separable readout and need not have a sequential implementation. Reference factors can be contracted against their known conditional states, producing nonnegative scalar weights. For calculation at the ideal embedding refine the compressed effects into products of positive label effects. This refinement need not extend to a physical measurement after collection.
+
+At fixed path with b bright signal cells, each nonzero product term has probability P equal to the product of cell probabilities, absorbing the scalar weight. For bright cells write p_i=t_i(1+x_i)/4 with trace t_i and x_i a sinusoid of amplitude ≤1/2 by EI2237D. In particular p_i≥t_i/8. The refined information is the sum of P times the squared sum of local log slopes. Every mixed term sums to zero by completeness applied to the product state with the two corresponding factors replaced by derivatives of trace zero. For a diagonal term, (p_i′)²/p_i≤t_i(1−x_i)/16 by the same sinusoidal bound. This equals one quarter of the probability at that cell with phase shifted by π. Summing with all other factors fixed gives at most 1/4 by completeness. Thus ideal information ≤b/4, including after coarse graining by Schwarz. The calculation holds also for outcome densities using the finite-dimensional trace measure, since separability is a closed cone. A measurable refinement can be avoided by applying the summed diagonal bound and mixed-term identity pointwise to each effect before integration, as all bounding terms are linear in the effect.
+
+## TC2241D · PROVED · Relative tangent bound
+Purify the conditional product state using a phase-independent ancilla basis and implement each bright signal phase by a signed rotation generated by the projector onto rail 10. For the ideal vector ψ, ||ψ′||≤b. Let u_y be its outcome vector obtained by applying the square root of the physical effect to the ideal embedded purification, leaving purifying systems untouched. The component of u_y′ from a single differentiated bright cell has squared norm computed by replacing that cell density by |10><10|/4. On each product term its expectation is ≤t_i/4≤2p_i. Summation and the triangle inequality imply
+||u_y′||≤√2 b ||u_y||.
+This controls even arbitrarily small probabilities. A zero compressed effect gives both vectors zero. The derivative stays in the code. No differentiation of the measurement setting is taken.
+
+## TC2241E · PROVED · Amplitude transfer
+Use the common environment purification and the rotation of CS1559B. Denote by V the ideal embedding appending that purification and by U the physical embedding after the rotation. The signal block is positive √(1−r)√H. The generator D there satisfies ||DV||²≤e and therefore ||U−V||≤√e by integrating the unitary group. In particular z=10^−15 suffices. Applying the same physical POVM to Uψ gives vectors v_y with
+||v−u||₂≤z,  ||v′−u′||₂≤bz
+in the direct sum over outcomes, by completeness. The embeddings are independent of θ given the path. This argument uses no small-eigenvalue cutoff.
+
+For a vector w let h(w) be its unit direction or zero at zero. The radial velocity Re〈h(w),w′〉 has squared integral equal to one quarter of classical information, using the score convention on positive probabilities. At zero probability, assigning radial speed ||w′|| instead for a quadratic onset also obeys the upper bound below. For nonzero v and u,
+||h(v)−h(u)|| ≤ 2||v−u||/||u||
+by the reverse triangle inequality. Hence the absolute physical radial velocity is at most the absolute ideal one plus
+||v′−u′||+2√2 b ||v−u||.
+At u=0 use u′=0, and at v=0 use ||v′||≤||v′−u′||+||u′||. Taking L² norms gives √I_physical≤√(b/4)+10bz. The constant rounds 2(1+2√2) upward. Thus leakage to rare outcomes cannot invalidate this comparison.
+
+## TC2241F · PROVED · Same schedule and enlarged benchmark
+Averaging the squared bound over the path and using Minkowski, E b=.1n and b≤n gives
+√I ≤ √(n/40)+10nz
+for n signal cells. Hiding the path or the preparation flag cannot increase information by score projection. A shared successful preparation uses n=86400. As a separate relaxation allow up to 100000 preassigned signals with no reference or guard cost, the same stationary brightness and identical collection construction on at most 400000 modes. The amplitude bound still holds since 400000d/(1−d)<10^−30. This relaxation does not authorize path-dependent source allocation or additional independent phase queries.
+
+## TC2241G · NO-GO · Boundary of the result
+Dropping separability breaks the relative tangent argument. At θ=0 a bright exchange state has support on the symmetric exchange vector and spectators. Projection on the antisymmetric exchange vector gives zero probability yet a differentiated purification component of squared norm 1/8. Perturbing the projector toward the symmetric direction makes the relative norm arbitrarily large. The exchange receiver itself uses such nonseparable logical effects. The comparison is neither a universal measurement ceiling nor a witness of entangled inputs or contextuality.
+
+## TC2241H · NUMERICAL · Decision
+[Exact replay](checks/control.py) uses the [prior lower certificate](../phase-2240-response-transfer/checks/control.py) and a positive Taylor partial sum for exp(21). [Results](experiments/control.txt) give unconditional efficient information ≥2510.604 versus ≤2160.018577 at equal schedule, ratio ≥1.162307, and ≤2500.000001 under the enlarged benchmark. Worst-case quarter-turn error is below .124714. The larger equal-schedule ratio comes from charging identical reference and guard slots. It is not an improvement in the exchange device itself. No comparison of minimax angular errors between receivers follows. Next remove global vacancy access or quantify its physical implementation cost.

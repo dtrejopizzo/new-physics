@@ -1,0 +1,2 @@
+# Bibliography
+Read after design. On 2027-01-01 searched local GS quant-ph index copies /tmp/1828-physics-audit.md and /tmp/1829-earlier.md for thermal fermions, continuity of Fisher information, electron coherence and noise. W. L. Ribeiro, Thermalization and entropy production of a 1D bipartite fermionic lattice under influence of a dephasing noise (2020), [2002.09557](https://arxiv.org/abs/2002.09557), title-level adjacent lead only. No matching theorem inferred. Full sources, other categories and priority remain unchecked.

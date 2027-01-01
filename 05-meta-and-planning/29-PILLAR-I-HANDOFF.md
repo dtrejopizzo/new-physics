@@ -466,3 +466,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [2239](../03-research/phase-2239-distributed-offset/LAW.md) Distributed references certify quarter-turn failure at most 0.124422 and uniform local information at least 2511.535 under a common offset. Priority open.
 
 [2240](../03-research/phase-2240-response-transfer/LAW.md) Finite-slew positive-band capture and decodable counter memory certify efficient information at least 2511.336 and quarter-turn failure below .125 under the stated contract. Priority open.
+
+[2241](../03-research/phase-2241-thermal-comparator/LAW.md) With vacancy heralding and shared capture, thermal exchange certifies information at least 2510.604 versus at most 2160.018577 for fully separable compressed effects on the same schedule. Priority open.
