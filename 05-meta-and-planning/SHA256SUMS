@@ -4144,8 +4144,8 @@ c12f5e5ad37025470743fdd6176474b2a32a10ec339109943068e8893386bca3  03-research/ph
 f06b3dbf3c49c600e9757e98d10814b78cd7f7558fe29296705ed9026a8b7bd1  03-research/phase-2015-thermal-subsets/experiments/control.txt
 21c6b3fbb851d5686a293aec3abd29f74c2199dbf88bedbed38ff46e0f5bf653  03-research/phase-2016-paired-fibres/checks/control.py
 3a459a78969153695f1f6762dd2c47e9dae1922e730e92bdfb685cdd796fa532  03-research/phase-2016-paired-fibres/experiments/control.txt
-1dbb38e88817c922911a9b851f383c38f3e6d2bbbe14ecf2651a64e4522ae1db  04-papers/04-shared-records/main.tex
-630cb9abeecf453f388d8de37697068c9d882376dc872ff63aed2366825ddaf1  04-papers/04-shared-records/main.pdf
+bf53879a49d340f2c74204f57ebee4e685500d714cc3fddcebfe15e8c9996a94  04-papers/04-shared-records/main.tex
+5b8e9b8c49d8f317f60ff43196aa6afeae8c62689bb123a8087f856b09cbf7cb  04-papers/04-shared-records/main.pdf
 97dce6f49d07151247bc574574eceb60e2327120f098ea061ef412b2a24f618c  03-research/phase-2017-calibrated-rate/checks/control.py
 7b6e6aa2fb7d29be9caf6c23a204e369f57493d2c5e5cd254cdbe2f0dd858974  03-research/phase-2017-calibrated-rate/experiments/control.txt
 936e009e09aad2d0a1412b1ed202d80d09decde31fe78cd74620421d93b63edf  03-research/phase-2018-bandwidth-threshold/checks/control.py
@@ -6194,3 +6194,5 @@ ad06dcfb4ad4e5523093df3cd9d59a08ed0870acdddb745053badc978134af30  03-research/ph
 3e95d879d7e08dde64f5ce59341bfe5e4eeb9724af01f7ddf374f732ccb2d4af  03-research/phase-3032-charge-motion/experiments/control.txt
 964ef58328f5067309de824928d5d9a783a1ddb44fd4da75975c7c064e0442ed  03-research/phase-3033-passive-reset/checks/control.py
 7c9d447877e4f4051823e01fd78baf232c8d22ed01aa0a081bf016398e86d1cc  03-research/phase-3033-passive-reset/experiments/control.txt
+4023ff18e4c8ad416a8bd220b650152159857ce063bf7b3c9a12c34822b8d1b7  03-research/phase-3034-global-record/checks/control.py
+875372bba5bff134a28ca5d1bd9fbd4b5f4238f1b214211dfdcf23dc03ec22a9  03-research/phase-3034-global-record/experiments/control.txt

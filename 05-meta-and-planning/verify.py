@@ -17,6 +17,7 @@ IGNORE = {".git", ".venv", "venv", ".vscode", ".idea", "__pycache__",
 LABELS = {"PROVED", "CITED", "CONDITIONAL", "ARGUED", "NUMERICAL", "NO-GO", "OPEN", "RETRACTED"}
 # Explicitly reviewed, self-contained local code only. Never auto-discover executables.
 REPLAYS = {
+    "03-research/phase-3034-global-record/checks/control.py": ("4023ff18e4c8ad416a8bd220b650152159857ce063bf7b3c9a12c34822b8d1b7", "03-research/phase-3034-global-record/experiments/control.txt"),
     "03-research/phase-3033-passive-reset/checks/control.py": ("964ef58328f5067309de824928d5d9a783a1ddb44fd4da75975c7c064e0442ed", "03-research/phase-3033-passive-reset/experiments/control.txt"),
     "03-research/phase-3032-charge-motion/checks/control.py": ("ad06dcfb4ad4e5523093df3cd9d59a08ed0870acdddb745053badc978134af30", "03-research/phase-3032-charge-motion/experiments/control.txt"),
     "03-research/phase-3031-harmonic-loading/checks/control.py": ("9bd12b64a8f56b1fc049895ed01d61a39f4b853d02ae99d6e4e70c564e985e39", "03-research/phase-3031-harmonic-loading/experiments/control.txt"),

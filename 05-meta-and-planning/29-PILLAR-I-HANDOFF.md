@@ -2058,3 +2058,5 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [3032](../03-research/phase-3032-charge-motion/LAW.md) The reciprocal motion bound excludes a passive advantage at heights at least 3 micrometers and pitch at least twice height without assuming a density cap. Priority open.
 
 [3033](../03-research/phase-3033-passive-reset/LAW.md) A reciprocal Gibbs reset excludes a sine-pulse advantage over the known-channel oracle at all heights under the activity cap. Priority open.
+
+[3034](../03-research/phase-3034-global-record/LAW.md) One-sided finite entropy preservation is equivalent to zero shared local loss, with sharp square-root boundary exponent. Priority open.

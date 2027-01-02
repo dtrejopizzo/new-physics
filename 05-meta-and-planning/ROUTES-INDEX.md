@@ -114796,3 +114796,59 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Oracle
 - **Reopens if** Physical comparator
 - **Where** [Proof](../03-research/phase-3033-passive-reset/LAW.md)
+
+### 3034-1 — Family
+- **Target** Family
+- **Idea** Fix the reference. Share storage across alternatives.
+- **Outcome** CONDITIONAL. One-sided experiment defined.
+- **Why it stops** Finite dominated list
+- **Reopens if** Undominated list
+- **Where** [Proof](../03-research/phase-3034-global-record/LAW.md)
+
+### 3034-2 — Profiles
+- **Target** Profiles
+- **Idea** Split testing signs. Integrate to the endpoint.
+- **Outcome** PROVED. Exact one-sided loss formula.
+- **Why it stops** Common reference
+- **Reopens if** Different reference
+- **Where** [Proof](../03-research/phase-3034-global-record/LAW.md)
+
+### 3034-3 — Transfer
+- **Target** Transfer
+- **Idea** Rearrange the singular layer. Average across labels.
+- **Outcome** PROVED. Two-sided finite loss transfer.
+- **Why it stops** Relative entropy
+- **Reopens if** Other costs
+- **Where** [Proof](../03-research/phase-3034-global-record/LAW.md)
+
+### 3034-4 — Saturation
+- **Target** Saturation
+- **Idea** Apply shared attainment. Restore all directions.
+- **Outcome** PROVED. Zero criteria coincide.
+- **Why it stops** Faithful baseline
+- **Reopens if** Singular baseline
+- **Where** [Proof](../03-research/phase-3034-global-record/LAW.md)
+
+### 3034-5 — Endpoint
+- **Target** Endpoint
+- **Idea** Merge rare likelihood ratios. Compare loss scales.
+- **Outcome** NO-GO. No larger uniform exponent than one half.
+- **Why it stops** No likelihood floor
+- **Reopens if** Positive floor
+- **Where** [Proof](../03-research/phase-3034-global-record/LAW.md)
+
+### 3034-6 — Simulation
+- **Target** Simulation
+- **Idea** Copy the decoder. Integrate bounded loss.
+- **Outcome** PROVED. Matched simulation controls disk risk.
+- **Why it stops** Feasible simulator
+- **Reopens if** Unpriced pullback
+- **Where** [Proof](../03-research/phase-3034-global-record/LAW.md)
+
+### 3034-7 — Device
+- **Target** Device
+- **Idea** Match upstream controls. Require a uniform simulation.
+- **Outcome** OPEN. Physical verdict open.
+- **Why it stops** Unrestricted measurement
+- **Reopens if** Costed simulation
+- **Where** [Proof](../03-research/phase-3034-global-record/LAW.md)

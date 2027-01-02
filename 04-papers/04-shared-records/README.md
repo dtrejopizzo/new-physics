@@ -1,6 +1,6 @@
 # Quantum Uncertainty and Electron Phase Reconstruction from Shared Measurement Records
 
-Read the [27-page working paper](main.pdf), its [standalone source](main.tex), then the [complete question and outcome register for phases 001–3018](../../03-research/README.md). Working synthesis, independent proof and priority review pending. This synthesis is an exception requested before the four publication gates have passed. It is not a journal submission.
+Read the [29-page working paper](main.pdf), its [standalone source](main.tex), then the [complete question and outcome register for phases 001–3034](../../03-research/README.md). Working synthesis, independent proof and priority review pending. This synthesis is an exception requested before the four publication gates have passed. It is not a journal submission.
 
 ## Result and provenance
 
@@ -13,6 +13,10 @@ Theorem 6.1 states the finite-curvature equality test for one common delayed ins
 * Finite transfer, collective comparison, decision sufficiency and paired packets — [1954](../../03-research/phase-1954-testing-profile/), [1999](../../03-research/phase-1999-attainable-orientation/), [2000](../../03-research/phase-2000-restriction-equality/), [2001](../../03-research/phase-2001-common-return/), [2016](../../03-research/phase-2016-paired-fibres/).
 
 See [audit](../../05-meta-and-planning/27-PILLAR-I-AUDIT.md), [handoff](../../05-meta-and-planning/29-PILLAR-I-HANDOFF.md), [claim ledger](../../05-meta-and-planning/CLAIMS.md) and [attempts](../../05-meta-and-planning/ROUTES-INDEX.md). The earlier handoff's GS access note is historical.
+
+## Revision 3 · 2 January 2027
+
+[Phase 3034](../../03-research/phase-3034-global-record/) supplies Theorem 7.1 in Section 7.6 (pp. 13–14) including a singular endpoint control. Section 10.5 (p. 27) specifies the matched device target and a sufficient simulation test. Read [3027](../../03-research/phase-3027-finite-probe/), [3031](../../03-research/phase-3031-harmonic-loading/) and [3033](../../03-research/phase-3033-passive-reset/) for the scope of the downstream models. Independent priority and proof audit pending.
 
 ## Revision 2 · 2 January 2027
 

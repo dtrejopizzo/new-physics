@@ -23,6 +23,7 @@
 \begin{abstract}
 \normalsize
 How much phase information remains when a detector must store its output before the question is known? For finitely many finite-curvature directions at a faithful normal state, we separate restriction loss, modular mismatch and the cost of a shared record. Equality requires common recovery and a dimension bound on a sufficient algebra of scores in the accessible centralizer. The ambient algebra may be type III. We then distinguish two explanations of fermionic count correlations by sharp unconditional bounds and derive a calibrated inverse for a partially occupied band. A sequential electron reference exhibits a different obstruction. Two phases give identical stopped records, yet measuring the register on failure restores identifiability. For a close pair separated by $\gamma$, the distinguishability after $N$ independent blocks is still bounded by $\sqrt N\,\gamma^2$ under the original stopping instrument. Finally we bound the error of a finite-mode approximation under a derivative budget. For a prescribed downstream experiment, the ratio of signal-only to joint squared risks exceeds $51$ under ideal extended access. A matched hardware advantage remains unestablished.
+For finitely many states dominated by a faithful reference, we show that the same zero-loss condition governs finite relative entropy after delayed classical readout. At singular endpoints a square-root loss is unavoidable in general.
 \end{abstract}
 \medskip
 \noindent\textbf{Three ways to read the results.}
@@ -292,6 +293,95 @@ A common classical record from one copy has a different constraint. Write its ef
  \le\int(1-rv_z)\,d\mu=1,
 \]
 since $1-v_z^2\le1-r^2v_z^2$. For nonsingular $J$, $\tr J^{-1}\ge4/\tr J$. Randomly measuring $X$ or $Y$ with equal probabilities gives $J=I/2$ and attains cost four: report twice the signed result in the measured coordinate and zero in the other. This also follows directly from projecting any locally unbiased estimator onto the scores. At $r=0$ the expected commutator vanishes, yet the classical simultaneous cost is twice the collective functional. The distinction persists even when the observer has the full algebra.
+
+\subsection{A single record for finite changes of state}\label{globalrecord}
+The reference can be the average of a finite ensemble. An individual
+alternative may even be pure. The operational question is whether one
+memory, written before the label is announced, preserves each
+alternative's relative entropy against that reference after a
+label-dependent classical readout. The label specifies a binary experiment,
+not the answer to it. The decoder must serve both hypotheses.
+
+\begin{theorem}[One-sided transfer to the boundary, phase 3034]
+Let $s$ be faithful and normal, and let $\rho_i$ be finitely many normal
+states with $\rho_i\le M s$, $1\le M<\infty$. Set $h_i=\rho_i-s$ and
+use positive weights $w_i$ summing to one. Write $g=K_\M-F_d$ for the
+weighted list of velocities, with the access and storage rules of
+Theorem~\ref{main}. Let
+\[
+ L=\inf_{(E_i)}\sum_i w_i
+ \big[D(\rho_i\Vert s)-D(\rho_i E_i\Vert s E_i)\big],
+\]
+where the effective measurements share one storage instrument and
+$\rho E$ denotes the resulting probability law. Then
+\[
+ \boxed{\quad g/(2M)\le L\le g/2+\sqrt g .\quad}
+\]
+In particular, exact simultaneous preservation is equivalent to the
+two conditions of Theorem~\ref{main}. The exponent $1/2$ cannot be
+increased uniformly even for $M=2$ and commuting states.
+\end{theorem}
+\begin{proof}
+Fix the entire procedure. For one alternative suppress the index and
+write $P(f)=\sup_{0\le e\le1}f(e)$. Let $l_\pm(z)$ be the drop in
+$P(\pm h-zs)$ under the effective measurement. They are nonnegative
+by pullback of effects and vanish above $M-1$ and $1$, respectively.
+The individual entropy and curvature drops $b,c$ satisfy
+\[
+ b=\int_0^{M-1}\frac{l_+(z)}{1+z}\,dz+
+   \int_0^1\frac{l_-(z)}{1-z}\,dz,\qquad
+ c=2\int_0^\infty(l_++l_-)(z)\,dz .
+\]
+Here the output curvature is classical Fisher information.
+For clarity, these are the two separate sides of the binary integral
+formula \cite{frenkel}. In a finite tracial algebra with bounded
+densities $S,H$ for $s,h$ and invertible $S$, put
+$B_t=(S+t)^{-1/2}H(S+t)^{-1/2}$. Differentiating the entropy at
+$s+xh$ against $s$ gives by the log resolvent formula
+$\int_0^\infty\tr[xB_t^2(1+xB_t)^{-1}]\,dt$.
+Integration to $0<u<1$ gives the trace integral of
+$uB_t-\log(1+uB_t)$. The positive and negative spectral layers have
+weights $u^2z/(1\pm uz)$. The integrated trace of the layer
+$\pm B_t>z$ is $P(\pm h-zs)/z$ by congruence with
+$\pm H-zS-zt$ and spectral integration. Congruence preserves positive
+projection trace by the variational characterization of positive
+subspaces and polar decomposition. All layers are nonnegative.
+The finite algebra reduction in Section 7.2 applies separately to
+each sign at interior $u$, since the testing functions are bounded
+and compactly supported. At $u\uparrow1$ the entropy converges by
+convexity and lower semicontinuity, including at a singular endpoint.
+At zero, taking twice the quadratic coefficient gives the curvature
+by the dominated-direction formula. Subtraction gives the identities.
+
+Both denominators are at most $M$, proving the lower bound.
+The positive part costs at most $c/2$. Set $f(y)=l_-(1-y)$ on
+$[0,1]$. Since $-h\le s$, $0\le f(y)\le y$. For
+$A=\int f>0$ and $r=\sqrt{2A}\le1$,
+\[
+ \int_0^1 f(y)/y\,dy\le A/r+\int_0^r(1-y/r)\,dy
+ =\sqrt{2A}\le\sqrt c .
+\]
+The zero case is immediate. Average using concavity of the square root,
+then take infima using a sequence approaching the local optimum.
+No interchange of optimization and integration is required. At $g=0$
+the attained local optimum gives exact preservation for every label.
+
+For sharpness take $s=(1/4,1/4,1/2)$ and likelihood ratios
+$(0,\epsilon,2-\epsilon/2)$, $0<\epsilon<1$. Restrict access to
+the partition merging the first two atoms. Reading that partition
+attains both optima by data processing. The lost score variance is
+$\epsilon^2/8$ and the entropy drop is $\epsilon\log(2)/4$.
+\end{proof}
+
+If $s=\sum_i w_i\rho_i$ is faithful one may take
+$M=1/\min_i w_i$. If also $\rho_i\ge m s$ with $0<m\le1$,
+the negative denominator is at least $m$ on its support, improving
+the upper bound to $g/(2m)$. For a single faithful matrix pair with
+unrestricted access the commutation criterion is classical prior
+work \cite{bft}. Here different alternatives may require different
+decoders on the same stored system. This result does not preserve
+all decision costs, identify a universal preparation constant, or
+license changing the encoder with the unknown state.
 
 \section{Pillar II. What carries phase in a many-body input?}
 \subsection{Counting, pairing and the limits of a witness}
@@ -598,6 +688,45 @@ This is a large separation for a fixed downstream boundary, including every sign
 \subsection{What would decide the device question?}
 For a matched design specify the incident state family, the temperature and chemical potential entering $F$, losses, allowed memory, calibration budget, pulse caps and cost of failures before comparing instruments. Compare minimax risks for the same target, or information on the same identifiable tangent space. The local Fisher ratio can diverge along a direction to which one receiver is blind. Such a ratio alone does not establish a useful finite-sample improvement. A positive device verdict requires a feasible implementation and a bound against every allowed marginal and signal-subspace receiver at the same resources. Conversely a limitation of one exchange circuit cannot establish a ceiling for all causal receivers. Neither verdict follows from the present analysis.
 
+\paragraph{A matched target and a simulation test.}
+Let $B$ fix the source, nuisance set, deadline, $D_B,D_H$, temperature,
+efficiencies, reset work, memory, ancillary carriers and total shots
+(including pilots and failures). Require a common unknown disk parameter
+$z$, allow upstream access, and let $D$ be the union of all allowed
+direct, marginal and signal-subspace procedures. Let $A$ allow the
+additional local probe. Write
+\[
+ R_j(B)=\inf_{P\in j(B)}\sup_{z,\nu}
+       {\mathbb E}_{z,\nu}|\widehat z_P-z|^2,\qquad j\in\{D,A\}.
+\]
+One concrete positive target is an explicit implementable $P\in A(B)$
+with certified worst risk $U$ and an all-direct lower bound $L>0$
+such that $U\le(1-\delta)L$, with a preset substantial $\delta$
+and at most $10^5$ injected electrons. A useful converse would
+simulate every assisted record by a direct procedure within budget.
+If the total variation error is uniformly at most $\epsilon(B)$ for
+all parameters, then
+\[
+ 0\le R_D(B)-R_A(B)\le4\epsilon(B)
+\]
+when the assisted class includes the direct one. Indeed project
+estimates into the unit disk, copy the decision rule and integrate
+the level sets of a loss bounded by four. Take the worst case and
+then an optimizing sequence. A relative ceiling additionally requires
+control of the risk scale. Pulling back a POVM proves exact simulation
+only if the resulting measurement is admissible at the same costs and
+does not depend on the unknown nuisance. An unrestricted input POVM
+is therefore a control experiment, not a device certificate.
+
+Phases 3019--3033 expose the importance of this qualification.
+A timed probe can cancel a shared random phase after a compulsory
+coupling. A direct electrostatic source need not supply that field.
+In particular a grounded slab imposes an integrated potential limit
+even with segmented electrodes. Keeping a repulsive charging energy
+during thermal preparation changes the passivity argument compared
+with switching it on suddenly. These comparisons retain a known-channel
+oracle and do not settle the matched target.
+
 \section{Conclusions and audit boundary}
 \begin{center}
 \small
@@ -615,7 +744,7 @@ The clearest conclusion is operational. A single apparatus may lose information 
 
 The same information boundary appears at three levels. Theorem~\ref{main} asks whether one stored system suffices for several local questions. Theorem~\ref{th:null} shows why a count test depends on which preparations and settings the apparatus shares. Theorems~\ref{th:alias} and~\ref{th:rare} exhibit an exact change of identifiable parameters when a single register is retained, together with a quantitative obstruction to exploiting it. Theorem~\ref{th:band} controls a continuum truncation. Theorem~\ref{th:downstream} makes the benefit of a bath port quantitative under an imposed transit. None of these reductions assumes that time gating creates a relativistic horizon or that a measurement of phase assigns simultaneous sharp values to position and momentum.
 
-The accompanying proof register covers phases 001--3018. Individual antecedents include minimax theory \cite{tanaka}, instrument simulation \cite{ioannou}, metrological filtering \cite{salvati}, recovery inequalities \cite{hollands} and entropy integral formulas \cite{frenkel}. Independent verification of the synthesis and comparison with sufficient subalgebras and compression theory remain open. The matched device comparison remains open.
+The accompanying proof register runs through phase 3034. Section~\ref{globalrecord} treats finite alternatives. Individual antecedents include minimax theory \cite{tanaka}, instrument simulation \cite{ioannou}, metrological filtering \cite{salvati}, recovery inequalities \cite{hollands} and entropy integral formulas \cite{frenkel}. Independent verification of the synthesis and comparison with sufficient subalgebras and compression theory remain open. The matched device comparison remains open.
 
 \begin{thebibliography}{12}\raggedright
 \bibitem{kd} J. Kołodyński and R. Demkowicz-Dobrzański, Phase estimation without a priori knowledge in the presence of loss, preprint \href{https://doi.org/10.48550/arXiv.1006.0734}{1006.0734} (2010), minimum-cost matrix and distinguishability appendix.
@@ -628,6 +757,7 @@ The accompanying proof register covers phases 001--3018. Individual antecedents 
 \bibitem{ioannou} M. Ioannou et al., Simulability of high-dimensional quantum measurements, preprint 2202.12980 (2022), instrument simulation and continuous settings.
 \bibitem{salvati} F. Salvati et al., Compression of metrological quantum information in the presence of noise, preprint 2307.08648 (2023), probability-weighted filtering.
 \bibitem{hollands} S. Hollands, Trace- and improved data processing inequalities for von Neumann algebras, preprint 2102.07479 (2021).
+\bibitem{bft} M. Berta, O. Fawzi and M. Tomamichel, On Variational Expressions for Quantum Relative Entropies, preprint \href{https://doi.org/10.48550/arXiv.1512.02615}{1512.02615}, measured relative entropy and equality.
 \bibitem{frenkel} P. E. Frenkel, Integral formula for quantum relative entropy implies data processing inequality, preprint 2208.12194 (2022).
 \bibitem{hjx} U. Haagerup, M. Junge and Q. Xu, A reduction method for noncommutative $L_p$-spaces and applications, preprint 0806.3635 (2008), Theorem 2.1.
 \end{thebibliography}

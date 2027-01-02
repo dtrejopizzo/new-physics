@@ -16437,3 +16437,10 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | PR3033E | Sine ratio below .952426. | NUMERICAL | DERIVED | [Proof](../03-research/phase-3033-passive-reset/LAW.md) |
 | PR3033F | Sudden reset need not be passive. | NO-GO | DERIVED | [Proof](../03-research/phase-3033-passive-reset/LAW.md) |
 | PR3033G | Matched verdict open. | OPEN | DERIVED | [Proof](../03-research/phase-3033-passive-reset/LAW.md) |
+| GR3034A | One-sided experiment defined. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-3034-global-record/LAW.md) |
+| GR3034B | Exact one-sided loss formula. | PROVED | DERIVED | [Proof](../03-research/phase-3034-global-record/LAW.md) |
+| GR3034C | Two-sided finite loss transfer. | PROVED | DERIVED | [Proof](../03-research/phase-3034-global-record/LAW.md) |
+| GR3034D | Zero criteria coincide. | PROVED | DERIVED | [Proof](../03-research/phase-3034-global-record/LAW.md) |
+| GR3034E | No larger uniform exponent than one half. | NO-GO | DERIVED | [Proof](../03-research/phase-3034-global-record/LAW.md) |
+| GR3034F | Matched simulation controls disk risk. | PROVED | DERIVED | [Proof](../03-research/phase-3034-global-record/LAW.md) |
+| GR3034G | Physical verdict open. | OPEN | DERIVED | [Proof](../03-research/phase-3034-global-record/LAW.md) |
