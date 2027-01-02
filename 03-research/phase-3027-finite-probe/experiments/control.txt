@@ -1,0 +1,3 @@
+ppm upper A B direct cost 8977 25438 381573 51930
+rings 2 gain lower ppm 604836 signal lower ppm 918 joint upper ppm 786 ratio lower hundredths 116
+rings 6 gain lower ppm 464639 signal lower ppm 523683 joint upper ppm 1331 ratio lower hundredths 39349

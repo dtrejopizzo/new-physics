@@ -16332,3 +16332,108 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | FR3018E | 200 blocks fail on the close pair. | NUMERICAL | DERIVED | [Proof](../03-research/phase-3018-failure-register/LAW.md) |
 | FR3018F | Parametric upper rate for fixed calibrated inputs. | PROVED | DERIVED | [Proof](../03-research/phase-3018-failure-register/LAW.md) |
 | FR3018G | Useful finite-shot diagnostic open. | OPEN | DERIVED | [Proof](../03-research/phase-3018-failure-register/LAW.md) |
+| LG3019A | Two local guide pairs per rail. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-3019-local-transit-ports/LAW.md) |
+| LG3019B | Error at most 24 beta D/a² on the packet. | PROVED | DERIVED | [Proof](../03-research/phase-3019-local-transit-ports/LAW.md) |
+| LG3019C | All downstream signal measurements obey the endpoint bound. | PROVED | DERIVED | [Proof](../03-research/phase-3019-local-transit-ports/LAW.md) |
+| LG3019D | One compact interval suffices. | PROVED | DERIVED | [Proof](../03-research/phase-3019-local-transit-ports/LAW.md) |
+| LG3019E | Risk ratio above 54 at 100000 attempts. | NUMERICAL | DERIVED | [Proof](../03-research/phase-3019-local-transit-ports/LAW.md) |
+| LG3019F | No uniform swap on all translates. | NO-GO | DERIVED | [Proof](../03-research/phase-3019-local-transit-ports/LAW.md) |
+| LG3019G | Carrier and source remain open. | OPEN | DERIVED | [Proof](../03-research/phase-3019-local-transit-ports/LAW.md) |
+| DC3020A | Fixed downstream experiment. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-3020-delay-covariance/LAW.md) |
+| DC3020B | Two ordered insertions cost below 15. | PROVED | DERIVED | [Proof](../03-research/phase-3020-delay-covariance/LAW.md) |
+| DC3020C | Uniform vector comparison. | PROVED | DERIVED | [Proof](../03-research/phase-3020-delay-covariance/LAW.md) |
+| DC3020D | Delay cost independent of the full bath derivative. | PROVED | DERIVED | [Proof](../03-research/phase-3020-delay-covariance/LAW.md) |
+| DC3020E | Carrier reduced by 40000000 with ratio above 53. | NUMERICAL | DERIVED | [Proof](../03-research/phase-3020-delay-covariance/LAW.md) |
+| DC3020F | No uniform delay stability on unrestricted modes. | NO-GO | DERIVED | [Proof](../03-research/phase-3020-delay-covariance/LAW.md) |
+| DC3020G | Absolute carrier remains extreme. | OPEN | DERIVED | [Proof](../03-research/phase-3020-delay-covariance/LAW.md) |
+| PT3021A | 50000 pairs including standards. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-3021-parallel-transit/LAW.md) |
+| PT3021B | Squared single-line return plus encoder error. | PROVED | DERIVED | [Proof](../03-research/phase-3021-parallel-transit/LAW.md) |
+| PT3021C | Complex gain survives the physical losses in the model. | PROVED | DERIVED | [Proof](../03-research/phase-3021-parallel-transit/LAW.md) |
+| PT3021D | All collective signal measurements obey directional and risk bounds. | PROVED | DERIVED | [Proof](../03-research/phase-3021-parallel-transit/LAW.md) |
+| PT3021E | Risk factor above 59 and Fisher factor above 1411. | NUMERICAL | DERIVED | [Proof](../03-research/phase-3021-parallel-transit/LAW.md) |
+| PT3021F | Marginal estimates alone fail. | NO-GO | DERIVED | [Proof](../03-research/phase-3021-parallel-transit/LAW.md) |
+| PT3021G | Energy and temperature remain open. | OPEN | DERIVED | [Proof](../03-research/phase-3021-parallel-transit/LAW.md) |
+| TS3022A | Physical scale test specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-3022-thermal-scale/LAW.md) |
+| TS3022B | Every passive mode has occupation below .005946 on the free arm. | PROVED | DERIVED | [Proof](../03-research/phase-3022-thermal-scale/LAW.md) |
+| TS3022C | Direct and assisted gain envelopes. | PROVED | DERIVED | [Proof](../03-research/phase-3022-thermal-scale/LAW.md) |
+| TS3022D | Finite risk envelope with paid calibration. | PROVED | DERIVED | [Proof](../03-research/phase-3022-thermal-scale/LAW.md) |
+| TS3022E | Ratio below 20.466. | NUMERICAL | DERIVED | [Proof](../03-research/phase-3022-thermal-scale/LAW.md) |
+| TS3022F | The high signed ratio cannot survive this benchmark. | NO-GO | DERIVED | [Proof](../03-research/phase-3022-thermal-scale/LAW.md) |
+| TS3022G | Full readout remains open. | OPEN | DERIVED | [Proof](../03-research/phase-3022-thermal-scale/LAW.md) |
+| RL3023A | Raw experiment fixed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-3023-raw-likelihood/LAW.md) |
+| RL3023B | Local count below .87. | PROVED | DERIVED | [Proof](../03-research/phase-3023-raw-likelihood/LAW.md) |
+| RL3023C | Occupied cross term below .008. | PROVED | DERIVED | [Proof](../03-research/phase-3023-raw-likelihood/LAW.md) |
+| RL3023D | Weighted interference norm bounded by W. | PROVED | DERIVED | [Proof](../03-research/phase-3023-raw-likelihood/LAW.md) |
+| RL3023E | Raw risk at least 4/(24+82500 W²). | PROVED | DERIVED | [Proof](../03-research/phase-3023-raw-likelihood/LAW.md) |
+| RL3023F | Ratio below 8.605. | NUMERICAL | DERIVED | [Proof](../03-research/phase-3023-raw-likelihood/LAW.md) |
+| RL3023G | Raw clicks cannot restore 59. | NO-GO | DERIVED | [Proof](../03-research/phase-3023-raw-likelihood/LAW.md) |
+| SF3024A | Fixed resource comparison. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-3024-scale-frontier/LAW.md) |
+| SF3024B | Cold certificate forces dimensionless temperature above 72900. | PROVED | DERIVED | [Proof](../03-research/phase-3024-scale-frontier/LAW.md) |
+| SF3024C | Two uniform error boxes. | PROVED | DERIVED | [Proof](../03-research/phase-3024-scale-frontier/LAW.md) |
+| SF3024D | Weighted excess equals the normalized squared centered amplitude. | PROVED | DERIVED | [Proof](../03-research/phase-3024-scale-frontier/LAW.md) |
+| SF3024E | Uniform risk envelope. | PROVED | DERIVED | [Proof](../03-research/phase-3024-scale-frontier/LAW.md) |
+| SF3024F | Upper bounds 32.240 and 7.995. | NUMERICAL | DERIVED | [Proof](../03-research/phase-3024-scale-frontier/LAW.md) |
+| SF3024G | Matched rescaling cannot restore 59. | NO-GO | DERIVED | [Proof](../03-research/phase-3024-scale-frontier/LAW.md) |
+| FW3025A | Two nested parameter classes. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-3025-free-width/LAW.md) |
+| FW3025B | Dimensionless temperature above 25000. | PROVED | DERIVED | [Proof](../03-research/phase-3025-free-width/LAW.md) |
+| FW3025C | Transit plus launch error below .046. | PROVED | DERIVED | [Proof](../03-research/phase-3025-free-width/LAW.md) |
+| FW3025D | Weighted error at most twice launch allowance. | PROVED | DERIVED | [Proof](../03-research/phase-3025-free-width/LAW.md) |
+| FW3025E | Launch allowance below .0008 under both tests. | PROVED | DERIVED | [Proof](../03-research/phase-3025-free-width/LAW.md) |
+| FW3025F | Ratios below 37.637 and 13.961. | NUMERICAL | DERIVED | [Proof](../03-research/phase-3025-free-width/LAW.md) |
+| FW3025G | Aspect ratio alone cannot restore 59 under these tests. | NO-GO | DERIVED | [Proof](../03-research/phase-3025-free-width/LAW.md) |
+| TP3026A | Conditional reference model. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-3026-thermal-parity/LAW.md) |
+| TP3026B | Exact optimal sharp contrast for k local modes. | PROVED | DERIVED | [Proof](../03-research/phase-3026-thermal-parity/LAW.md) |
+| TP3026C | One percent independent flips remove sharp signed improvement. | NO-GO | DERIVED | [Proof](../03-research/phase-3026-thermal-parity/LAW.md) |
+| TP3026D | Aggregate tag modulus above .91. | PROVED | DERIVED | [Proof](../03-research/phase-3026-thermal-parity/LAW.md) |
+| TP3026E | Worst risk separation on the disk. | PROVED | DERIVED | [Proof](../03-research/phase-3026-thermal-parity/LAW.md) |
+| TP3026F | Ratio above 2.94. | NUMERICAL | DERIVED | [Proof](../03-research/phase-3026-thermal-parity/LAW.md) |
+| TP3026G | Finite-duration aggregation remains open. | OPEN | DERIVED | [Proof](../03-research/phase-3026-thermal-parity/LAW.md) |
+| FP3027A | Two finite conditional pulses specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-3027-finite-probe/LAW.md) |
+| FP3027B | Volume-independent kinetic control. | PROVED | DERIVED | [Proof](../03-research/phase-3027-finite-probe/LAW.md) |
+| FP3027C | Joint amplitude lower bound. | PROVED | DERIVED | [Proof](../03-research/phase-3027-finite-probe/LAW.md) |
+| FP3027D | Disk bounds at fixed budget. | PROVED | DERIVED | [Proof](../03-research/phase-3027-finite-probe/LAW.md) |
+| FP3027E | Ratios above 1.16 and 393 for distinct channels. | NUMERICAL | DERIVED | [Proof](../03-research/phase-3027-finite-probe/LAW.md) |
+| FP3027F | No such advantage over upstream access. | NO-GO | DERIVED | [Proof](../03-research/phase-3027-finite-probe/LAW.md) |
+| FP3027G | Electrostatic feasibility open. | OPEN | DERIVED | [Proof](../03-research/phase-3027-finite-probe/LAW.md) |
+| SF3028A | Explicit kernel assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-3028-screened-field/LAW.md) |
+| SF3028B | Screened area shortfall exceeds 2300. | NO-GO | DERIVED | [Proof](../03-research/phase-3028-screened-field/LAW.md) |
+| SF3028C | Signal coherence exceeds one minus half D. | PROVED | DERIVED | [Proof](../03-research/phase-3028-screened-field/LAW.md) |
+| SF3028D | Detector-independent budget comparison. | PROVED | DERIVED | [Proof](../03-research/phase-3028-screened-field/LAW.md) |
+| SF3028E | Screened ratio below .580995 at original split. | NUMERICAL | DERIVED | [Proof](../03-research/phase-3028-screened-field/LAW.md) |
+| SF3028F | Neither direct model reproduces 393. | NO-GO | DERIVED | [Proof](../03-research/phase-3028-screened-field/LAW.md) |
+| SF3028G | Scale redesign open. | OPEN | DERIVED | [Proof](../03-research/phase-3028-screened-field/LAW.md) |
+| CA3029A | Clock comparison specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-3029-clock-area/LAW.md) |
+| CA3029B | Screened field requires thermal product above .24. | PROVED | DERIVED | [Proof](../03-research/phase-3029-clock-area/LAW.md) |
+| CA3029C | The original kinetic allowance exceeds one for a matched screened field. | PROVED | DERIVED | [Proof](../03-research/phase-3029-clock-area/LAW.md) |
+| CA3029D | Cost grows at most as deadline to power 3/2. | PROVED | DERIVED | [Proof](../03-research/phase-3029-clock-area/LAW.md) |
+| CA3029E | Uniform screened ratio below .583259 at original split. | NUMERICAL | DERIVED | [Proof](../03-research/phase-3029-clock-area/LAW.md) |
+| CA3029F | At unit strength an advantage requires over 97 ps. | NO-GO | DERIVED | [Proof](../03-research/phase-3029-clock-area/LAW.md) |
+| CA3029G | Passive mediation open. | OPEN | DERIVED | [Proof](../03-research/phase-3029-clock-area/LAW.md) |
+| FN3030A | Reciprocal energy specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-3030-floating-network/LAW.md) |
+| FN3030B | Area shortfall above 270 for the example load. | PROVED | DERIVED | [Proof](../03-research/phase-3030-floating-network/LAW.md) |
+| FN3030C | Channel bound with common backaction. | PROVED | DERIVED | [Proof](../03-research/phase-3030-floating-network/LAW.md) |
+| FN3030D | Exact common phase cancellation. | PROVED | DERIVED | [Proof](../03-research/phase-3030-floating-network/LAW.md) |
+| FN3030E | Loaded voltage ratio below .683263 and ideal control above 1585. | NUMERICAL | DERIVED | [Proof](../03-research/phase-3030-floating-network/LAW.md) |
+| FN3030F | Ideal bus violates the example load floor. | NO-GO | DERIVED | [Proof](../03-research/phase-3030-floating-network/LAW.md) |
+| FN3030G | Geometric floor unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-3030-floating-network/LAW.md) |
+| HL3031A | Quasi-static geometry fixed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-3031-harmonic-loading/LAW.md) |
+| HL3031B | Horizontal integral bounded by twice height times shunt over permittivity. | PROVED | DERIVED | [Proof](../03-research/phase-3031-harmonic-loading/LAW.md) |
+| HL3031C | Load floor twice permittivity over overlap factor. | PROVED | DERIVED | [Proof](../03-research/phase-3031-harmonic-loading/LAW.md) |
+| HL3031D | Coherence controlled by weighted density. | PROVED | DERIVED | [Proof](../03-research/phase-3031-harmonic-loading/LAW.md) |
+| HL3031E | At pitch 2h advantage needs concentration above 3.006. | NUMERICAL | DERIVED | [Proof](../03-research/phase-3031-harmonic-loading/LAW.md) |
+| HL3031F | Neither prescribed shape is feasible. | NO-GO | DERIVED | [Proof](../03-research/phase-3031-harmonic-loading/LAW.md) |
+| HL3031G | Density enhancement remains open. | OPEN | DERIVED | [Proof](../03-research/phase-3031-harmonic-loading/LAW.md) |
+| CM3032A | Straight sampling specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-3032-charge-motion/LAW.md) |
+| CM3032B | Majorant and gradient bounds. | PROVED | DERIVED | [Proof](../03-research/phase-3032-charge-motion/LAW.md) |
+| CM3032C | Quadratic time bound per mode. | PROVED | DERIVED | [Proof](../03-research/phase-3032-charge-motion/LAW.md) |
+| CM3032D | Dynamic correction bounded by a cubic time term. | PROVED | DERIVED | [Proof](../03-research/phase-3032-charge-motion/LAW.md) |
+| CM3032E | Ratio below .828044 for heights at least 3 micrometers. | NUMERICAL | DERIVED | [Proof](../03-research/phase-3032-charge-motion/LAW.md) |
+| CM3032F | No advantage under the specified comparison. | NO-GO | DERIVED | [Proof](../03-research/phase-3032-charge-motion/LAW.md) |
+| CM3032G | Small-gap regime open. | OPEN | DERIVED | [Proof](../03-research/phase-3032-charge-motion/LAW.md) |
+| PR3033A | Changed preparation specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-3033-passive-reset/LAW.md) |
+| PR3033B | Local density majorant. | PROVED | DERIVED | [Proof](../03-research/phase-3033-passive-reset/LAW.md) |
+| PR3033C | Density factor below 1.522843. | PROVED | DERIVED | [Proof](../03-research/phase-3033-passive-reset/LAW.md) |
+| PR3033D | Pulse factor at most one. | PROVED | DERIVED | [Proof](../03-research/phase-3033-passive-reset/LAW.md) |
+| PR3033E | Sine ratio below .952426. | NUMERICAL | DERIVED | [Proof](../03-research/phase-3033-passive-reset/LAW.md) |
+| PR3033F | Sudden reset need not be passive. | NO-GO | DERIVED | [Proof](../03-research/phase-3033-passive-reset/LAW.md) |
+| PR3033G | Matched verdict open. | OPEN | DERIVED | [Proof](../03-research/phase-3033-passive-reset/LAW.md) |

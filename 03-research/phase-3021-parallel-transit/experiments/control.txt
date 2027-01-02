@@ -1,0 +1,4 @@
+e p c v upper ppb 15166860 144001 288001 2526318
+gain lower ppm 181456 risk lower upper ppm 527148 8811
+risk ratio above 59 Fisher factor above 1411
+carrier per pair 25000000000/3 energy excess upper 16

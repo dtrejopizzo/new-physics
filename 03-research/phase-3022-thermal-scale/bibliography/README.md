@@ -1,0 +1,10 @@
+# bibliography
+Phase 3022 local bibliography for thermal scale. Read after design.
+
+2027-01-02. GS quant-ph and cond-mat.mes-hall title catalogues from this session screened for hot electron transport, single electron emission and GaAs spectroscopy. Located full sources via gs://arxiv-kb-tex/idx/YYMM/arXiv_src_YYMM_NNN.jsonl and tex/YYMM/arXiv_src_YYMM_NNN.tex.tar.xz. Read the relevant parameter passages in the complete TeX downloads, revisions unspecified.
+
+* N. Johnson, C. Emary, S. Ryu, H.-S. Sim, P. See, J.D. Fletcher, J.P. Griffiths, G.A.C. Jones, I. Farrer, D.A. Ritchie, M. Pepper, T.J.B.M. Janssen and M. Kataoka (2017), [LO-phonon emission rate of hot electrons from an on-demand single-electron source in a GaAs/AlGaAs heterostructure](https://doi.org/10.48550/arXiv.1712.09031), 1712_024, phonons_2nd.tex line 125 (base temperature), lines 67 and 149 (phonon energy). SHA-256 9503e813d89f2fc4b8d68273c0c2778a1f9a9c1916c0bd7ba60499998b8099fc.
+* Shunya Akiyama, Taichi Hirasawa, Yuya Sato, Takafumi Akiho, Koji Muraki and Toshimasa Fujisawa (2019), [Ballistic hot-electron transport in a quantum Hall edge channel defined by a double gate](https://doi.org/10.48550/arXiv.1912.03497), 1912_012, BallisticHotElectron2019.tex lines 136–138 and 263, hot-electron and bias scales. SHA-256 4e279a477078a424fefd53d76522b239c44a897337bb56e78ca3e99cbb32a9dd.
+* BIPM, [SI defining constants](https://www.bipm.org/en/measurement-units/si-defining-constants), online SI definition, Planck constant, Boltzmann constant and elementary charge. Exact decimals in the replay.
+
+The two experiments motivate separate scale choices. Neither reports this ring experiment. A refrigerator temperature is not a measurement of the ring distribution and energy relative to a reservoir need not be the total kinetic energy from a band minimum. Project and context search included fugacity, thermal return, parity and thermal visibility. Priority OPEN for the occupation and risk bounds. No hardware inference from the literature screen alone.

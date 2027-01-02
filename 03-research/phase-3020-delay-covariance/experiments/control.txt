@@ -1,0 +1,3 @@
+curvature and port upper ppb 185952 15361
+gain lower ppm 107578 risk lower and upper ppm 722263 13616
+ratio above 53 carrier 625000000000

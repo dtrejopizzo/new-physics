@@ -2028,3 +2028,33 @@ Keep the proof and literature checks in [27](27-PILLAR-I-AUDIT.md) open for inde
 [3017](../03-research/phase-3017-waiting-identifiability/LAW.md) Two immediate probes fail to anchor the ideal compressed phase even with first failure times. Bounded idle drift retains nominal separation. Priority open.
 
 [3018](../03-research/phase-3018-failure-register/LAW.md) Reading the rejected register restores ideal phase identifiability, but spontaneous failures cannot resolve the close alias at the shot budget. Priority open.
+
+[3019](../03-research/phase-3019-local-transit-ports/LAW.md) Pointwise guide swaps and an interval count preserve the imposed-transit separation above 54 under the stated source assumptions. Priority open.
+
+[3020](../03-research/phase-3020-delay-covariance/LAW.md) A local current estimate and a delay bound on the parity observable reduce the sufficient carrier by 40000000 while retaining a downstream risk ratio above 53. Priority open.
+
+[3021](../03-research/phase-3021-parallel-transit/LAW.md) Two independent conditional transits retain a downstream disk risk ratio above 59 and a center Fisher factor above 1411 with 100000 incident electrons. Priority open.
+
+[3022](../03-research/phase-3022-thermal-scale/LAW.md) At 30 mK or above and carrier energy at most 100 meV the 3021 signed-record risk advantage is bounded above by 20.466 at fixed density. Priority open.
+
+[3023](../03-research/phase-3023-raw-likelihood/LAW.md) The full four-click thermal record has risk advantage below 8.605 for the imposed 3021 dynamics. Priority open.
+
+[3024](../03-research/phase-3024-scale-frontier/LAW.md) All matched rescalings retaining the 3021 gain certificate of .181 have thermal raw risk ratio below 7.995. Priority open.
+
+[3025](../03-research/phase-3025-free-width/LAW.md) Arbitrary aspect ratios preserving the original 3021 cold risk and gain certificates give thermal raw advantage below 13.961. Priority open.
+
+[3026](../03-research/phase-3026-thermal-parity/LAW.md) In the smooth spatial impulse model two aggregate parity tags give a calibrated disk risk advantage above 2.94 with 100000 injected electrons. Priority open.
+
+[3027](../03-research/phase-3027-finite-probe/LAW.md) A timed probe gives conditional disk risk ratios above 1.16 on two rings and 393 on six under compulsory dephasing. Priority open.
+
+[3028](../03-research/phase-3028-screened-field/LAW.md) Direct screened single-charge coupling excludes any advantage over the known-channel oracle at the 3027 calibration split. Priority open.
+
+[3029](../03-research/phase-3029-clock-area/LAW.md) All lengths under both pulse clocks exclude a screened risk advantage at the original split, with a necessary deadline above 97 ps at unit strength. Priority open.
+
+[3030](../03-research/phase-3030-floating-network/LAW.md) Reciprocal floating networks obey a conditional area bound and a distinct voltage exclusion, while passivity alone admits exact thermal parity recovery. Priority open.
+
+[3031](../03-research/phase-3031-harmonic-loading/LAW.md) A grounded slab enforces a pitch-dependent loading floor under finite electrode subdivision and excludes the ideal uniform bus. Priority open.
+
+[3032](../03-research/phase-3032-charge-motion/LAW.md) The reciprocal motion bound excludes a passive advantage at heights at least 3 micrometers and pitch at least twice height without assuming a density cap. Priority open.
+
+[3033](../03-research/phase-3033-passive-reset/LAW.md) A reciprocal Gibbs reset excludes a sine-pulse advantage over the known-channel oracle at all heights under the activity cap. Priority open.

@@ -1,0 +1,3 @@
+missing occupation ppm below 722
+tag above ppm 910725 gain above ppm 559804
+risk signal above ppm 2801 joint below ppm 950 ratio above 2

@@ -1,0 +1,2 @@
+transfer lower ppm 107136 p 3/50000 v 577/500000
+risk lower ppm 751391 upper ppm 13825 ratio above 54

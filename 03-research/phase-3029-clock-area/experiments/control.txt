@@ -1,0 +1,9 @@
+coherence ppm above 992109
+targets 27500 ratio ppm below 583259
+targets 50000 ratio ppm below 1047702
+coherence ppm above 495008
+targets 27500 ratio ppm below 2342909
+targets 50000 ratio ppm below 4208547
+length mm above 378
+goal 1 requires amplitude above 11/2 or unamplified deadline ps above 97
+goal 393 requires amplitude above 11 or unamplified deadline ps above 245

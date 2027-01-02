@@ -1,0 +1,3 @@
+E0 cap eV 3/125000000000 theta above 107716 time unit lower ns 27414
+occupation below ppm 5946
+ratio below 20466 /1000

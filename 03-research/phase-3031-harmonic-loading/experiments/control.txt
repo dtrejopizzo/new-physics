@@ -1,0 +1,5 @@
+spacing 0 kappa above micro 33333 shortfall above 90 loss ppm below 258314 concentration necessary above milli 936
+spacing 2 kappa above micro 106961 shortfall above 291 loss ppm below 80501 concentration necessary above milli 3006
+risk ratio below ppm 815562
+spacing 4 kappa above micro 170436 shortfall above 464 loss ppm below 50521 concentration necessary above milli 4790
+risk ratio below ppm 710395

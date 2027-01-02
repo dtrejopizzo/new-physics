@@ -1,0 +1,2 @@
+# Passivity screen
+Read after design. On 2027-01-02 searched the cached GS quantum index for mixed-state speed limits, passivity, work and thermal states and the mesoscopic index for fermion loop and cluster expansions. M. Frey, K. Funo and M. Hotta, Strong Local Passivity in Finite Quantum Systems, arXiv 1404.5081 v2 (2015 revision), abstract opening, distinguishes Gibbs passivity from local operations. Metadata only. The trace estimate below needs a separate audit in repulsive quantum gas and permutation-cycle literature. No priority clearance.

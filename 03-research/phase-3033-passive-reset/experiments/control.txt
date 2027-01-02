@@ -1,0 +1,4 @@
+pitch 0 fugacity multiplier 1 density factor ppm below 1012146 s ppm above 851372 ratio ppm below 792028
+pitch 0 fugacity multiplier 3/2 density factor ppm below 1522843 s ppm above 776380 ratio ppm below 952426
+pitch 2 fugacity multiplier 1 density factor ppm below 1012146 s ppm above 918522 ratio ppm below 680458
+pitch 2 fugacity multiplier 3/2 density factor ppm below 1522843 s ppm above 877410 ratio ppm below 745718

@@ -113956,3 +113956,843 @@ Read before each proposal. Search the entire project including [context](../01-c
 - **Why it stops** Rare sampling
 - **Reopens if** Matched frontier
 - **Where** [Proof](../03-research/phase-3018-failure-register/LAW.md)
+
+### 3019-1 — Access
+- **Target** Access
+- **Idea** Keep all outgoing paths. Specify the launch packet.
+- **Outcome** CONDITIONAL. Two local guide pairs per rail.
+- **Why it stops** Prepared packet
+- **Reopens if** Changed source
+- **Where** [Proof](../03-research/phase-3019-local-transit-ports/LAW.md)
+
+### 3019-2 — Swap
+- **Target** Swap
+- **Idea** Drive a spatial plateau. Bound the curved residual.
+- **Outcome** PROVED. Error at most 24 beta D/a² on the packet.
+- **Why it stops** Matched guides
+- **Reopens if** Velocity mismatch
+- **Where** [Proof](../03-research/phase-3019-local-transit-ports/LAW.md)
+
+### 3019-3 — Comparator
+- **Target** Comparator
+- **Idea** Retain missed launches. Reflect the bath.
+- **Outcome** PROVED. All downstream signal measurements obey the endpoint bound.
+- **Why it stops** Mandatory transit
+- **Reopens if** Bypass
+- **Where** [Proof](../03-research/phase-3019-local-transit-ports/LAW.md)
+
+### 3019-4 — Interval
+- **Target** Interval
+- **Idea** Move the count effect to the free bra. Bound the tag.
+- **Outcome** PROVED. One compact interval suffices.
+- **Why it stops** Rail-independent counts
+- **Reopens if** Mode-dependent efficiency
+- **Where** [Proof](../03-research/phase-3019-local-transit-ports/LAW.md)
+
+### 3019-5 — Risk
+- **Target** Risk
+- **Idea** Pay for references. Enclose the response.
+- **Outcome** NUMERICAL. Risk ratio above 54 at 100000 attempts.
+- **Why it stops** Dimensionless model
+- **Reopens if** Physical units
+- **Where** [Proof](../03-research/phase-3019-local-transit-ports/LAW.md)
+
+### 3019-6 — Uniformity
+- **Target** Uniformity
+- **Idea** Translate a packet. Compare free propagation.
+- **Outcome** NO-GO. No uniform swap on all translates.
+- **Why it stops** Fixed compact port
+- **Reopens if** Restricted launch
+- **Where** [Proof](../03-research/phase-3019-local-transit-ports/LAW.md)
+
+### 3019-7 — Energy
+- **Target** Energy
+- **Idea** Price source energy. Compare alternate preparations.
+- **Outcome** OPEN. Carrier and source remain open.
+- **Why it stops** Ideal launch
+- **Reopens if** Bounded carrier
+- **Where** [Proof](../03-research/phase-3019-local-transit-ports/LAW.md)
+
+### 3020-1 — Access
+- **Target** Access
+- **Idea** Widen the packet. Keep the guide timing.
+- **Outcome** CONDITIONAL. Fixed downstream experiment.
+- **Why it stops** Scaled dispersion
+- **Reopens if** Physical dispersion
+- **Where** [Proof](../03-research/phase-3020-delay-covariance/LAW.md)
+
+### 3020-2 — Current
+- **Target** Current
+- **Idea** Localize the mass. Bound the gradient source.
+- **Outcome** PROVED. Two ordered insertions cost below 15.
+- **Why it stops** Smooth profile
+- **Reopens if** Different edges
+- **Where** [Proof](../03-research/phase-3020-delay-covariance/LAW.md)
+
+### 3020-3 — Curvature
+- **Target** Curvature
+- **Idea** Differentiate along paths. Price the residual.
+- **Outcome** PROVED. Uniform vector comparison.
+- **Why it stops** Quadratic kinetic term
+- **Reopens if** Projection estimate
+- **Where** [Proof](../03-research/phase-3020-delay-covariance/LAW.md)
+
+### 3020-4 — Delay
+- **Target** Delay
+- **Idea** Move free propagation to the parity. Average complex products.
+- **Outcome** PROVED. Delay cost independent of the full bath derivative.
+- **Why it stops** Complete pulses
+- **Reopens if** Partial traversal
+- **Where** [Proof](../03-research/phase-3020-delay-covariance/LAW.md)
+
+### 3020-5 — Risk
+- **Target** Risk
+- **Idea** Include launch and capture. Price references.
+- **Outcome** NUMERICAL. Carrier reduced by 40000000 with ratio above 53.
+- **Why it stops** Scaled model
+- **Reopens if** Device scale
+- **Where** [Proof](../03-research/phase-3020-delay-covariance/LAW.md)
+
+### 3020-6 — Limits
+- **Target** Limits
+- **Idea** Increase the frequency. Rotate the parity.
+- **Outcome** NO-GO. No uniform delay stability on unrestricted modes.
+- **Why it stops** Unbounded kinetic norm
+- **Reopens if** Bounded orbit
+- **Where** [Proof](../03-research/phase-3020-delay-covariance/LAW.md)
+
+### 3020-7 — Device
+- **Target** Device
+- **Idea** Test projected scattering. Price the source.
+- **Outcome** OPEN. Absolute carrier remains extreme.
+- **Why it stops** Sufficient design
+- **Reopens if** Energy bound
+- **Where** [Proof](../03-research/phase-3020-delay-covariance/LAW.md)
+
+### 3021-1 — Budget
+- **Target** Budget
+- **Idea** Pair the signal with an added carrier. Count every pair.
+- **Outcome** CONDITIONAL. 50000 pairs including standards.
+- **Why it stops** Mandatory interaction
+- **Reopens if** Bypass
+- **Where** [Proof](../03-research/phase-3021-parallel-transit/LAW.md)
+
+### 3021-2 — Encoding
+- **Target** Encoding
+- **Idea** Bound the controlled flip residual. Project two baths.
+- **Outcome** PROVED. Squared single-line return plus encoder error.
+- **Why it stops** Independent reference branches
+- **Reopens if** Common bath
+- **Where** [Proof](../03-research/phase-3021-parallel-transit/LAW.md)
+
+### 3021-3 — Detector
+- **Target** Detector
+- **Idea** Use two local signed counts. Include both bath signs.
+- **Outcome** PROVED. Complex gain survives the physical losses in the model.
+- **Why it stops** Rail routing
+- **Reopens if** Unequal losses
+- **Where** [Proof](../03-research/phase-3021-parallel-transit/LAW.md)
+
+### 3021-4 — Information
+- **Target** Information
+- **Idea** Reflect the endpoints. Bound the purified score.
+- **Outcome** PROVED. All collective signal measurements obey directional and risk bounds.
+- **Why it stops** Center Fisher comparison
+- **Reopens if** Additional access
+- **Where** [Proof](../03-research/phase-3021-parallel-transit/LAW.md)
+
+### 3021-5 — Energy
+- **Target** Energy
+- **Idea** Enclose the gain. Price both packets.
+- **Outcome** NUMERICAL. Risk factor above 59 and Fisher factor above 1411.
+- **Why it stops** Dimensionless model
+- **Reopens if** Measured scales
+- **Where** [Proof](../03-research/phase-3021-parallel-transit/LAW.md)
+
+### 3021-6 — Independence
+- **Target** Independence
+- **Idea** Correlate two returns. Compare joint mass.
+- **Outcome** NO-GO. Marginal estimates alone fail.
+- **Why it stops** Shared cause
+- **Reopens if** Decoupling
+- **Where** [Proof](../03-research/phase-3021-parallel-transit/LAW.md)
+
+### 3021-7 — Hardware
+- **Target** Hardware
+- **Idea** Convert units. Check spatial design.
+- **Outcome** OPEN. Energy and temperature remain open.
+- **Why it stops** Assumed dispersion
+- **Reopens if** Device inputs
+- **Where** [Proof](../03-research/phase-3021-parallel-transit/LAW.md)
+
+### 3022-1 — Scale
+- **Target** Scale
+- **Idea** Set an energy cap. Require a bath temperature floor.
+- **Outcome** CONDITIONAL. Physical scale test specified.
+- **Why it stops** Assumed benchmark
+- **Reopens if** Other dispersion
+- **Where** [Proof](../03-research/phase-3022-thermal-scale/LAW.md)
+
+### 3022-2 — Occupation
+- **Target** Occupation
+- **Idea** Bound the Gaussian sum. Price the carrier.
+- **Outcome** PROVED. Every passive mode has occupation below .005946 on the free arm.
+- **Why it stops** Spinless equilibrium
+- **Reopens if** Filled ancillas
+- **Where** [Proof](../03-research/phase-3022-thermal-scale/LAW.md)
+
+### 3022-3 — Contrast
+- **Target** Contrast
+- **Idea** Compare parity with identity. Use the free arm norm.
+- **Outcome** PROVED. Direct and assisted gain envelopes.
+- **Why it stops** Independent lines
+- **Reopens if** Shared bath
+- **Where** [Proof](../03-research/phase-3022-thermal-scale/LAW.md)
+
+### 3022-4 — Risk
+- **Target** Risk
+- **Idea** Shrink the direct mean. Bound signed information.
+- **Outcome** PROVED. Finite risk envelope with paid calibration.
+- **Why it stops** Compressed sign
+- **Reopens if** Raw outcomes
+- **Where** [Proof](../03-research/phase-3022-thermal-scale/LAW.md)
+
+### 3022-5 — Interval
+- **Target** Interval
+- **Idea** Partition the modulus. Enclose both endpoints.
+- **Outcome** NUMERICAL. Ratio below 20.466.
+- **Why it stops** Specified scale
+- **Reopens if** Different costs
+- **Where** [Proof](../03-research/phase-3022-thermal-scale/LAW.md)
+
+### 3022-6 — Extrapolation
+- **Target** Extrapolation
+- **Idea** Compare against 59. Check the temperature limit.
+- **Outcome** NO-GO. The high signed ratio cannot survive this benchmark.
+- **Why it stops** Fixed density
+- **Reopens if** Different state
+- **Where** [Proof](../03-research/phase-3022-thermal-scale/LAW.md)
+
+### 3022-7 — Raw
+- **Target** Raw
+- **Idea** Keep the bath bits. Test the full likelihood.
+- **Outcome** OPEN. Full readout remains open.
+- **Why it stops** Product sign
+- **Reopens if** Raw record
+- **Where** [Proof](../03-research/phase-3022-thermal-scale/LAW.md)
+
+### 3023-1 — Record
+- **Target** Record
+- **Idea** Keep all bits. Condition on settings.
+- **Outcome** CONDITIONAL. Raw experiment fixed.
+- **Why it stops** Fixed ports
+- **Reopens if** Other ports
+- **Where** [Proof](../03-research/phase-3023-raw-likelihood/LAW.md)
+
+### 3023-2 — Density
+- **Target** Density
+- **Idea** Telescope momentum shifts. Transport the square root.
+- **Outcome** PROVED. Local count below .87.
+- **Why it stops** Linear paths
+- **Reopens if** Other profiles
+- **Where** [Proof](../03-research/phase-3023-raw-likelihood/LAW.md)
+
+### 3023-3 — Return
+- **Target** Return
+- **Idea** Purify the thermal gas. Bound recoil.
+- **Outcome** PROVED. Occupied cross term below .008.
+- **Why it stops** Prescribed curvature
+- **Reopens if** Changed curvature
+- **Where** [Proof](../03-research/phase-3023-raw-likelihood/LAW.md)
+
+### 3023-4 — Likelihood
+- **Target** Likelihood
+- **Idea** Factor ideal outcomes. Price encoder errors.
+- **Outcome** PROVED. Weighted interference norm bounded by W.
+- **Why it stops** Independent arms
+- **Reopens if** Shared baths
+- **Where** [Proof](../03-research/phase-3023-raw-likelihood/LAW.md)
+
+### 3023-5 — Information
+- **Target** Information
+- **Idea** Average antipodal scores. Integrate by parts.
+- **Outcome** PROVED. Raw risk at least 4/(24+82500 W²).
+- **Why it stops** Disk
+- **Reopens if** Other targets
+- **Where** [Proof](../03-research/phase-3023-raw-likelihood/LAW.md)
+
+### 3023-6 — Envelope
+- **Target** Envelope
+- **Idea** Cover the modulus. Bound both endpoints.
+- **Outcome** NUMERICAL. Ratio below 8.605.
+- **Why it stops** Fixed scale
+- **Reopens if** Other scale
+- **Where** [Proof](../03-research/phase-3023-raw-likelihood/LAW.md)
+
+### 3023-7 — Recovery
+- **Target** Recovery
+- **Idea** Retain every click. Compare against 59.
+- **Outcome** NO-GO. Raw clicks cannot restore 59.
+- **Why it stops** Fixed transit
+- **Reopens if** Changed curvature
+- **Where** [Proof](../03-research/phase-3023-raw-likelihood/LAW.md)
+
+### 3024-1 — Family
+- **Target** Family
+- **Idea** Rescale duration and curvature. Match the packet width.
+- **Outcome** CONDITIONAL. Fixed resource comparison.
+- **Why it stops** Same ports
+- **Reopens if** Other hardware
+- **Where** [Proof](../03-research/phase-3024-scale-frontier/LAW.md)
+
+### 3024-2 — Product
+- **Target** Product
+- **Idea** Bound the positive tag. Maximize the curvature product.
+- **Outcome** PROVED. Cold certificate forces dimensionless temperature above 72900.
+- **Why it stops** Matched width
+- **Reopens if** Unmatched width
+- **Where** [Proof](../03-research/phase-3024-scale-frontier/LAW.md)
+
+### 3024-3 — Recoil
+- **Target** Recoil
+- **Idea** Transport the covariance. Bound both insertions.
+- **Outcome** PROVED. Two uniform error boxes.
+- **Why it stops** Small recoil
+- **Reopens if** Larger curvature
+- **Where** [Proof](../03-research/phase-3024-scale-frontier/LAW.md)
+
+### 3024-4 — Variance
+- **Target** Variance
+- **Idea** Center the two bath amplitudes. Keep the true free probability.
+- **Outcome** PROVED. Weighted excess equals the normalized squared centered amplitude.
+- **Why it stops** Binary bath
+- **Reopens if** More outcomes
+- **Where** [Proof](../03-research/phase-3024-scale-frontier/LAW.md)
+
+### 3024-5 — Risk
+- **Target** Risk
+- **Idea** Price the encoder. Integrate the disk prior.
+- **Outcome** PROVED. Uniform risk envelope.
+- **Why it stops** Original split
+- **Reopens if** New allocation
+- **Where** [Proof](../03-research/phase-3024-scale-frontier/LAW.md)
+
+### 3024-6 — Boxes
+- **Target** Boxes
+- **Idea** Cover the modulus. Round both endpoints outwards.
+- **Outcome** NUMERICAL. Upper bounds 32.240 and 7.995.
+- **Why it stops** Specified boxes
+- **Reopens if** Different bounds
+- **Where** [Proof](../03-research/phase-3024-scale-frontier/LAW.md)
+
+### 3024-7 — Rescaling
+- **Target** Rescaling
+- **Idea** Preserve cold gain. Compare at finite temperature.
+- **Outcome** NO-GO. Matched rescaling cannot restore 59.
+- **Why it stops** Matched widths
+- **Reopens if** Unmatched widths
+- **Where** [Proof](../03-research/phase-3024-scale-frontier/LAW.md)
+
+### 3025-1 — Tests
+- **Target** Tests
+- **Idea** Separate timing from recoil. Keep the old algebraic screens.
+- **Outcome** CONDITIONAL. Two nested parameter classes.
+- **Why it stops** Original certificate
+- **Reopens if** Changed proof
+- **Where** [Proof](../03-research/phase-3025-free-width/LAW.md)
+
+### 3025-2 — Aspect
+- **Target** Aspect
+- **Idea** Bound all positive aspect ratios. Eliminate width by a quadratic maximum.
+- **Outcome** PROVED. Dimensionless temperature above 25000.
+- **Why it stops** Fixed carrier price
+- **Reopens if** Other dispersion
+- **Where** [Proof](../03-research/phase-3025-free-width/LAW.md)
+
+### 3025-3 — Transit
+- **Target** Transit
+- **Idea** Transport thermal covariance. Compare polynomial coefficients.
+- **Outcome** PROVED. Transit plus launch error below .046.
+- **Why it stops** Same potential
+- **Reopens if** Other interaction
+- **Where** [Proof](../03-research/phase-3025-free-width/LAW.md)
+
+### 3025-4 — Bra
+- **Target** Bra
+- **Idea** Keep the exact free branch. Perturb only the selected ket.
+- **Outcome** PROVED. Weighted error at most twice launch allowance.
+- **Why it stops** Separated lines
+- **Reopens if** Shared reservoirs
+- **Where** [Proof](../03-research/phase-3025-free-width/LAW.md)
+
+### 3025-5 — Risk
+- **Target** Risk
+- **Idea** Discard the positive tail term. Invert the grouped lower certificate.
+- **Outcome** PROVED. Launch allowance below .0008 under both tests.
+- **Why it stops** Fixed cold bound
+- **Reopens if** Reoptimized gain
+- **Where** [Proof](../03-research/phase-3025-free-width/LAW.md)
+
+### 3025-6 — Cells
+- **Target** Cells
+- **Idea** Bound the disk envelope. Cover the modulus by closed intervals.
+- **Outcome** NUMERICAL. Ratios below 37.637 and 13.961.
+- **Why it stops** Original shot split
+- **Reopens if** Other allocation
+- **Where** [Proof](../03-research/phase-3025-free-width/LAW.md)
+
+### 3025-7 — Widths
+- **Target** Widths
+- **Idea** Allow independent widths. Compare to 59.
+- **Outcome** NO-GO. Aspect ratio alone cannot restore 59 under these tests.
+- **Why it stops** Single bath mode per line
+- **Reopens if** Spatial bath counts
+- **Where** [Proof](../03-research/phase-3025-free-width/LAW.md)
+
+### 3026-1 — Impulse
+- **Target** Impulse
+- **Idea** Replace transit by a controlled impulse. Keep two independent thermal rings.
+- **Outcome** CONDITIONAL. Conditional reference model.
+- **Why it stops** Ideal timing
+- **Reopens if** Finite switching
+- **Where** [Proof](../03-research/phase-3026-thermal-parity/LAW.md)
+
+### 3026-2 — Decoder
+- **Target** Decoder
+- **Idea** Weight by parity. Diagonalize the signed occupation law.
+- **Outcome** PROVED. Exact optimal sharp contrast for k local modes.
+- **Why it stops** Uniform noise
+- **Reopens if** Unequal noise
+- **Where** [Proof](../03-research/phase-3026-thermal-parity/LAW.md)
+
+### 3026-3 — Flips
+- **Target** Flips
+- **Idea** Compare flip probability with occupation. Test the full raw decoder.
+- **Outcome** NO-GO. One percent independent flips remove sharp signed improvement.
+- **Why it stops** Signed contrast
+- **Reopens if** Fisher objective
+- **Where** [Proof](../03-research/phase-3026-thermal-parity/LAW.md)
+
+### 3026-4 — Resolution
+- **Target** Resolution
+- **Idea** Truncate in Dirichlet sines. Bound the edge mass.
+- **Outcome** PROVED. Aggregate tag modulus above .91.
+- **Why it stops** 1500 modes per line
+- **Reopens if** Finite duration
+- **Where** [Proof](../03-research/phase-3026-thermal-parity/LAW.md)
+
+### 3026-5 — Disk
+- **Target** Disk
+- **Idea** Calibrate complex gain. Integrate the oracle information.
+- **Outcome** PROVED. Worst risk separation on the disk.
+- **Why it stops** Fixed resets
+- **Reopens if** Nuisance drift
+- **Where** [Proof](../03-research/phase-3026-thermal-parity/LAW.md)
+
+### 3026-6 — Ratio
+- **Target** Ratio
+- **Idea** Enclose exponential tails. Compare both risks.
+- **Outcome** NUMERICAL. Ratio above 2.94.
+- **Why it stops** Impulse
+- **Reopens if** Moving transit
+- **Where** [Proof](../03-research/phase-3026-thermal-parity/LAW.md)
+
+### 3026-7 — Device
+- **Target** Device
+- **Idea** Price spatial resolution. Identify timing requirements.
+- **Outcome** OPEN. Finite-duration aggregation remains open.
+- **Why it stops** Instantaneous kick
+- **Reopens if** Finite switching
+- **Where** [Proof](../03-research/phase-3026-thermal-parity/LAW.md)
+
+### 3027-1 — Fields
+- **Target** Fields
+- **Idea** Hold rail labels stationary. Price a second electron.
+- **Outcome** CONDITIONAL. Two finite conditional pulses specified.
+- **Why it stops** Ideal geometry
+- **Reopens if** Spatial coupling
+- **Where** [Proof](../03-research/phase-3027-finite-probe/LAW.md)
+
+### 3027-2 — Residual
+- **Target** Residual
+- **Idea** Average the differential residual. Bound the thermal current.
+- **Outcome** PROVED. Volume-independent kinetic control.
+- **Why it stops** Thermal rings
+- **Reopens if** Different bath
+- **Where** [Proof](../03-research/phase-3027-finite-probe/LAW.md)
+
+### 3027-3 — Paths
+- **Target** Paths
+- **Idea** Compare two cumulative phases. Average products for one probe.
+- **Outcome** PROVED. Joint amplitude lower bound.
+- **Why it stops** Fixed angle range
+- **Reopens if** Drift
+- **Where** [Proof](../03-research/phase-3027-finite-probe/LAW.md)
+
+### 3027-4 — Disk
+- **Target** Disk
+- **Idea** Pay calibration. Grant full downstream signal data.
+- **Outcome** PROVED. Disk bounds at fixed budget.
+- **Why it stops** Mandatory interaction
+- **Reopens if** Input access
+- **Where** [Proof](../03-research/phase-3027-finite-probe/LAW.md)
+
+### 3027-5 — Scale
+- **Target** Scale
+- **Idea** Convert pulse time. Enclose risk and slew.
+- **Outcome** NUMERICAL. Ratios above 1.16 and 393 for distinct channels.
+- **Why it stops** Prescribed fields
+- **Reopens if** Screening
+- **Where** [Proof](../03-research/phase-3027-finite-probe/LAW.md)
+
+### 3027-6 — Bypass
+- **Target** Bypass
+- **Idea** Pull back the measurement. Simulate the reference law.
+- **Outcome** NO-GO. No such advantage over upstream access.
+- **Why it stops** Known channel
+- **Reopens if** Restricted access
+- **Where** [Proof](../03-research/phase-3027-finite-probe/LAW.md)
+
+### 3027-7 — Geometry
+- **Target** Geometry
+- **Idea** Price the common drive. Check spatial extent.
+- **Outcome** OPEN. Electrostatic feasibility open.
+- **Why it stops** Ideal field
+- **Reopens if** Screened kernel
+- **Where** [Proof](../03-research/phase-3027-finite-probe/LAW.md)
+
+### 3028-1 — Geometry
+- **Target** Geometry
+- **Idea** Normalize a single charge. Include a grounded plane.
+- **Outcome** CONDITIONAL. Explicit kernel assumed.
+- **Why it stops** Static screening
+- **Reopens if** Dynamic circuit
+- **Where** [Proof](../03-research/phase-3028-screened-field/LAW.md)
+
+### 3028-2 — Area
+- **Target** Area
+- **Idea** Integrate the required plateau. Maximize over source profiles.
+- **Outcome** NO-GO. Screened area shortfall exceeds 2300.
+- **Why it stops** Straight segment
+- **Reopens if** Folded paths
+- **Where** [Proof](../03-research/phase-3028-screened-field/LAW.md)
+
+### 3028-3 — Channel
+- **Target** Channel
+- **Idea** Center the interaction. Transport the free purification.
+- **Outcome** PROVED. Signal coherence exceeds one minus half D.
+- **Why it stops** Free reservoirs
+- **Reopens if** Correlated reservoirs
+- **Where** [Proof](../03-research/phase-3028-screened-field/LAW.md)
+
+### 3028-4 — Risk
+- **Target** Risk
+- **Idea** Estimate both axes. Bound joint information at the input.
+- **Outcome** PROVED. Detector-independent budget comparison.
+- **Why it stops** Known signal channel
+- **Reopens if** Unknown signal response
+- **Where** [Proof](../03-research/phase-3028-screened-field/LAW.md)
+
+### 3028-5 — Costs
+- **Target** Costs
+- **Idea** Enclose the variance. Price references and probes.
+- **Outcome** NUMERICAL. Screened ratio below .580995 at original split.
+- **Why it stops** Specified split
+- **Reopens if** Changed budget
+- **Where** [Proof](../03-research/phase-3028-screened-field/LAW.md)
+
+### 3028-6 — Transfer
+- **Target** Transfer
+- **Idea** Remove screening. Compare against 393.
+- **Outcome** NO-GO. Neither direct model reproduces 393.
+- **Why it stops** Prescribed density
+- **Reopens if** Active gate
+- **Where** [Proof](../03-research/phase-3028-screened-field/LAW.md)
+
+### 3028-7 — Scale
+- **Target** Scale
+- **Idea** Link kinetic and spatial units. Require thermal consistency.
+- **Outcome** OPEN. Scale redesign open.
+- **Why it stops** Fixed unit
+- **Reopens if** Changed units
+- **Where** [Proof](../03-research/phase-3028-screened-field/LAW.md)
+
+### 3029-1 — Units
+- **Target** Units
+- **Idea** Separate dimensionless and physical clocks. Vary the kinetic length.
+- **Outcome** CONDITIONAL. Clock comparison specified.
+- **Why it stops** Stationary rail
+- **Reopens if** Mobile rail
+- **Where** [Proof](../03-research/phase-3029-clock-area/LAW.md)
+
+### 3029-2 — Plateau
+- **Target** Plateau
+- **Idea** Integrate the field. Eliminate length.
+- **Outcome** PROVED. Screened field requires thermal product above .24.
+- **Why it stops** Straight segment
+- **Reopens if** Mediated coupling
+- **Where** [Proof](../03-research/phase-3029-clock-area/LAW.md)
+
+### 3029-3 — Motion
+- **Target** Motion
+- **Idea** Order the Gaussian and Fermi moments. Price the residual.
+- **Outcome** PROVED. The original kinetic allowance exceeds one for a matched screened field.
+- **Why it stops** Certificate only
+- **Reopens if** Sharper dynamics
+- **Where** [Proof](../03-research/phase-3029-clock-area/LAW.md)
+
+### 3029-4 — Scale
+- **Target** Scale
+- **Idea** Split at the square-root length. Bound centered variance.
+- **Outcome** PROVED. Cost grows at most as deadline to power 3/2.
+- **Why it stops** Fixed dimensionless cap
+- **Reopens if** Other clocks
+- **Where** [Proof](../03-research/phase-3029-clock-area/LAW.md)
+
+### 3029-5 — Enclosure
+- **Target** Enclosure
+- **Idea** Cover both length rays. Price the references.
+- **Outcome** NUMERICAL. Uniform screened ratio below .583259 at original split.
+- **Why it stops** Original price
+- **Reopens if** Stronger coupling
+- **Where** [Proof](../03-research/phase-3029-clock-area/LAW.md)
+
+### 3029-6 — Inverse
+- **Target** Inverse
+- **Idea** Invert the ratio bound. Fix one resource at a time.
+- **Outcome** NO-GO. At unit strength an advantage requires over 97 ps.
+- **Why it stops** Necessary only
+- **Reopens if** Mediated gate
+- **Where** [Proof](../03-research/phase-3029-clock-area/LAW.md)
+
+### 3029-7 — Conductor
+- **Target** Conductor
+- **Idea** Add a floating node. Price the reciprocal terms.
+- **Outcome** OPEN. Passive mediation open.
+- **Why it stops** Direct field
+- **Reopens if** Capacitance model
+- **Where** [Proof](../03-research/phase-3029-clock-area/LAW.md)
+
+### 3030-1 — Network
+- **Target** Network
+- **Idea** Include the quadratic bath term. Keep the conditional cross term.
+- **Outcome** CONDITIONAL. Reciprocal energy specified.
+- **Why it stops** Quasi-static circuit
+- **Reopens if** Distributed response
+- **Where** [Proof](../03-research/phase-3030-floating-network/LAW.md)
+
+### 3030-2 — Area
+- **Target** Area
+- **Idea** Sum shunt charges. Bound spatial participation.
+- **Outcome** PROVED. Area shortfall above 270 for the example load.
+- **Why it stops** Load per length
+- **Reopens if** Other geometry
+- **Where** [Proof](../03-research/phase-3030-floating-network/LAW.md)
+
+### 3030-3 — Voltage
+- **Target** Voltage
+- **Idea** Conserve total number. Price number-dependent response.
+- **Outcome** PROVED. Channel bound with common backaction.
+- **Why it stops** Peak limit
+- **Reopens if** Higher voltage
+- **Where** [Proof](../03-research/phase-3030-floating-network/LAW.md)
+
+### 3030-4 — Control
+- **Target** Control
+- **Idea** Use total number. Apply two controlled parity phases.
+- **Outcome** PROVED. Exact common phase cancellation.
+- **Why it stops** Ideal bus
+- **Reopens if** Nonuniform participation
+- **Where** [Proof](../03-research/phase-3030-floating-network/LAW.md)
+
+### 3030-5 — Replay
+- **Target** Replay
+- **Idea** Count references. Check both circuits.
+- **Outcome** NUMERICAL. Loaded voltage ratio below .683263 and ideal control above 1585.
+- **Why it stops** Distinct circuits
+- **Reopens if** Physical layout
+- **Where** [Proof](../03-research/phase-3030-floating-network/LAW.md)
+
+### 3030-6 — Loading
+- **Target** Loading
+- **Idea** Integrate all ring lengths. Compare capacitance.
+- **Outcome** NO-GO. Ideal bus violates the example load floor.
+- **Why it stops** Uniform participation
+- **Reopens if** Segmented array
+- **Where** [Proof](../03-research/phase-3030-floating-network/LAW.md)
+
+### 3030-7 — Boundary
+- **Target** Boundary
+- **Idea** Solve for spatial participation. Bound gate capacitance.
+- **Outcome** OPEN. Geometric floor unresolved.
+- **Why it stops** Circuit assumption
+- **Reopens if** Electrostatic geometry
+- **Where** [Proof](../03-research/phase-3030-floating-network/LAW.md)
+
+### 3031-1 — Boundary
+- **Target** Boundary
+- **Idea** Set unit electrode potentials. Use reciprocity.
+- **Outcome** CONDITIONAL. Quasi-static geometry fixed.
+- **Why it stops** Uniform dielectric
+- **Reopens if** Interfaces
+- **Where** [Proof](../03-research/phase-3031-harmonic-loading/LAW.md)
+
+### 3031-2 — Flux
+- **Target** Flux
+- **Idea** Integrate the slab equation. Bound top data by ground flux.
+- **Outcome** PROVED. Horizontal integral bounded by twice height times shunt over permittivity.
+- **Why it stops** Grounded enclosure
+- **Reopens if** Open return
+- **Where** [Proof](../03-research/phase-3031-harmonic-loading/LAW.md)
+
+### 3031-3 — Pitch
+- **Target** Pitch
+- **Idea** Compare with an infinite strip. Sum the kernel over wires.
+- **Outcome** PROVED. Load floor twice permittivity over overlap factor.
+- **Why it stops** Parallel lines
+- **Reopens if** Folded lines
+- **Where** [Proof](../03-research/phase-3031-harmonic-loading/LAW.md)
+
+### 3031-4 — Response
+- **Target** Response
+- **Idea** Differentiate branch overlap. Bound local transition density.
+- **Outcome** PROVED. Coherence controlled by weighted density.
+- **Why it stops** Conditional densities
+- **Reopens if** Dynamic density estimate
+- **Where** [Proof](../03-research/phase-3031-harmonic-loading/LAW.md)
+
+### 3031-5 — Costs
+- **Target** Costs
+- **Idea** Enclose the pitch sum. Compare the disk risk.
+- **Outcome** NUMERICAL. At pitch 2h advantage needs concentration above 3.006.
+- **Why it stops** Original split
+- **Reopens if** Other split
+- **Where** [Proof](../03-research/phase-3031-harmonic-loading/LAW.md)
+
+### 3031-6 — Segmentation
+- **Target** Segmentation
+- **Idea** Test the plateau and bus. Allow all finite subdivisions.
+- **Outcome** NO-GO. Neither prescribed shape is feasible.
+- **Why it stops** Empty slab
+- **Reopens if** Internal metal
+- **Where** [Proof](../03-research/phase-3031-harmonic-loading/LAW.md)
+
+### 3031-7 — Dynamics
+- **Target** Dynamics
+- **Idea** Test high local fields. Control concentration.
+- **Outcome** OPEN. Density enhancement remains open.
+- **Why it stops** Static load
+- **Reopens if** Reciprocal dynamics
+- **Where** [Proof](../03-research/phase-3031-harmonic-loading/LAW.md)
+
+### 3032-1 — Seam
+- **Target** Seam
+- **Idea** Match walls to the kinetic period. Keep the full common energy.
+- **Outcome** CONDITIONAL. Straight sampling specified.
+- **Why it stops** Periodic kinetic seam
+- **Reopens if** Finite bends
+- **Where** [Proof](../03-research/phase-3032-charge-motion/LAW.md)
+
+### 3032-2 — Field
+- **Target** Field
+- **Idea** Periodize the upper boundary. Compare the actual sine series.
+- **Outcome** PROVED. Majorant and gradient bounds.
+- **Why it stops** Harmonic slab
+- **Reopens if** Interior metal
+- **Where** [Proof](../03-research/phase-3032-charge-motion/LAW.md)
+
+### 3032-3 — Transport
+- **Target** Transport
+- **Idea** Translate free Fourier modes. Price the commutator.
+- **Outcome** PROVED. Quadratic time bound per mode.
+- **Why it stops** Lipschitz force
+- **Reopens if** Singular interaction
+- **Where** [Proof](../03-research/phase-3032-charge-motion/LAW.md)
+
+### 3032-4 — Motion
+- **Target** Motion
+- **Idea** Sum over thermal sectors. Integrate the overlap derivative.
+- **Outcome** PROVED. Dynamic correction bounded by a cubic time term.
+- **Why it stops** Free initial gas
+- **Reopens if** Correlated preparation
+- **Where** [Proof](../03-research/phase-3032-charge-motion/LAW.md)
+
+### 3032-5 — Enclosure
+- **Target** Enclosure
+- **Idea** Use the worst pitch. Price references.
+- **Outcome** NUMERICAL. Ratio below .828044 for heights at least 3 micrometers.
+- **Why it stops** Specified budgets
+- **Reopens if** New split
+- **Where** [Proof](../03-research/phase-3032-charge-motion/LAW.md)
+
+### 3032-6 — Receiver
+- **Target** Receiver
+- **Idea** Grant all downstream processing. Compare against direct access.
+- **Outcome** NO-GO. No advantage under the specified comparison.
+- **Why it stops** Large gaps
+- **Reopens if** Small gaps
+- **Where** [Proof](../03-research/phase-3032-charge-motion/LAW.md)
+
+### 3032-7 — Locality
+- **Target** Locality
+- **Idea** Price the exposed fraction. Avoid a global force maximum.
+- **Outcome** OPEN. Small-gap regime open.
+- **Why it stops** Uniform gradients
+- **Reopens if** Localized estimates
+- **Where** [Proof](../03-research/phase-3032-charge-motion/LAW.md)
+
+### 3033-1 — Reset
+- **Target** Reset
+- **Idea** Retain common energy. Fix activity.
+- **Outcome** CONDITIONAL. Changed preparation specified.
+- **Why it stops** Gibbs reset
+- **Reopens if** Sudden reset
+- **Where** [Proof](../03-research/phase-3033-passive-reset/LAW.md)
+
+### 3033-2 — Density
+- **Target** Density
+- **Idea** Mark a permutation cycle. Bound the remaining thermal trace.
+- **Outcome** PROVED. Local density majorant.
+- **Why it stops** Repulsion
+- **Reopens if** Attraction
+- **Where** [Proof](../03-research/phase-3033-passive-reset/LAW.md)
+
+### 3033-3 — Activity
+- **Target** Activity
+- **Idea** Compare free heat kernels. Price activity.
+- **Outcome** PROVED. Density factor below 1.522843.
+- **Why it stops** Activity cap
+- **Reopens if** Density retuning
+- **Where** [Proof](../03-research/phase-3033-passive-reset/LAW.md)
+
+### 3033-4 — Passivity
+- **Target** Passivity
+- **Idea** Integrate work. Bound branch overlap.
+- **Outcome** PROVED. Pulse factor at most one.
+- **Why it stops** Unimodal drive
+- **Reopens if** Moving address
+- **Where** [Proof](../03-research/phase-3033-passive-reset/LAW.md)
+
+### 3033-5 — Budget
+- **Target** Budget
+- **Idea** Price the references. Evaluate both pitches.
+- **Outcome** NUMERICAL. Sine ratio below .952426.
+- **Why it stops** Known-channel oracle
+- **Reopens if** Matched nuisance
+- **Where** [Proof](../03-research/phase-3033-passive-reset/LAW.md)
+
+### 3033-6 — Scope
+- **Target** Scope
+- **Idea** Reverse two levels. Test passive ordering.
+- **Outcome** NO-GO. Sudden reset need not be passive.
+- **Why it stops** General implication
+- **Reopens if** Commuting ordered perturbation
+- **Where** [Proof](../03-research/phase-3033-passive-reset/LAW.md)
+
+### 3033-7 — Comparison
+- **Target** Comparison
+- **Idea** Match both budgets. Include upstream access.
+- **Outcome** OPEN. Matched verdict open.
+- **Why it stops** Oracle
+- **Reopens if** Physical comparator
+- **Where** [Proof](../03-research/phase-3033-passive-reset/LAW.md)

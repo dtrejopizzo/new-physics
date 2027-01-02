@@ -1,0 +1,6 @@
+screened s lower ppm 994040 Fisher factor upper ppm 1012026
+27500 risk ratio upper ppm 580995
+50000 risk ratio upper ppm 1043635
+bare s lower ppm 618606 Fisher factor upper ppm 2613187
+27500 risk ratio upper ppm 1500205
+50000 risk ratio upper ppm 2694805

@@ -1,0 +1,2 @@
+p cap 11/2000 ratio below thousandths 37637
+p cap 1/1250 ratio below thousandths 13961

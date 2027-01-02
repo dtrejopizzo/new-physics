@@ -1,0 +1,3 @@
+height um 3 static and dynamic loss ppm below 80501 86848 coherence ppm above 832651 ratio ppm below 828044
+height um 4 static and dynamic loss ppm below 80501 15458 coherence ppm above 904042 ratio ppm below 702429
+height um 5 static and dynamic loss ppm below 80501 4052 coherence ppm above 915447 ratio ppm below 685036
