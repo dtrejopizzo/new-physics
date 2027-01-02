@@ -1,0 +1,2 @@
+duration upper 1287314285715 drive norm upper ppm 8852
+mean lower ppm 961555

@@ -1,0 +1,2 @@
+# bibliography
+Phase 2382. After design. 2027-01-01 local GS physics snapshot 1828-physics-audit.md. Phase synchronization search. Ma, Zheng and Zhang (2020), [2002.09156](https://arxiv.org/abs/2002.09156), continuous variable synchronization title only. Routes, project and context searched for same-lane products and lane self calibration. No live refresh or external full text comparison. Priority open.

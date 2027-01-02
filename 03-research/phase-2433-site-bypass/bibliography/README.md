@@ -1,0 +1,2 @@
+# bibliography
+Phase 2433. After design. 2027-01-01 GS physics snapshot /tmp/1828-physics-audit.md screened for fermionic beam splitter and two-site Hubbard. Tornow, Gehrke and Helmbrecht (2020) [Non-Equilibrium Dynamics of a Dissipative Two-Site Hubbard Model Simulated on IBM Quantum Computers](https://arxiv.org/abs/2011.11059), title lead only. Project including routes and context searched for site imbalance, onsite bypass and interaction bypass. Priority and full texts open.

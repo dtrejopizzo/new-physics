@@ -1,0 +1,2 @@
+# bibliography
+Phase 2408. After design. 2027-01-01 local GS physics index /tmp/1828-physics-audit.md searched for quantum Zeno dynamics and strong monitoring titles. Chen, Fang and Xiong (2020) Quantum Zeno dynamics induced atomic entanglement in a hybrid atom-cavity-fiber system [preprint](https://arxiv.org/abs/2008.00982), title only. Local routes, context and project searched for Zeno dynamics, Zeno scaling and Zeno limit. Full text, priority and adjacent harmonic analysis searches pending.

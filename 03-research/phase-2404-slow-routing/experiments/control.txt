@@ -1,0 +1,1 @@
+clock 1554 score upper scaled by 1e9 rounded upward 3321231

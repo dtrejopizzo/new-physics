@@ -1,0 +1,28 @@
+# Pillar III · internal mathematical handoff through 2766 · 2027-01-01
+
+**Internal development closed for the stated experiments. Independent proof, priority and experimental audit OPEN.** This is a scope decision under [the mandate](25-GRAND-GOAL.md), following [35](35-PILLAR-III-AUDIT.md) and [36](36-CLOSURE-AUDIT.md). It does not release a manuscript or establish full Grand Goal completion.
+
+## Record check
+
+Reviewed the phase laws below, routes for totals, drift and calibration, and the cached GS physics index 1828 for quantum tomography. Abstract matches did not settle equivalence. No external theorem added or fresh full-text priority clearance. Labels below refer to internal claims, all DERIVED unless the linked ledger specifies otherwise.
+
+## Evidence by requirement
+
+| Requirement | Internal result and scope | Falsification or limit |
+|---|---|---|
+| Continuous fibres | PROVED [2634 B,F](../03-research/phase-2634-packet-windows/LAW.md) gives normalized effect tests and recovery by polarization and analytic continuation on positive compact bands with sharp or thermal occupation, paid off and pilot access. | NO-GO every fixed finite menu has identical-marginal rivals on the stated smooth class. A continuum of settings is a resource even with one counter per copy. |
+| Background coupling | NO-GO specialize 2634 F to the sharp window and identity screen. The finite Hilbert transform has no eigenvectors as used in Paper 01. A nonzero finite signal plane reducing that self-adjoint compression would supply one by finite-dimensional diagonalization. Thus coupling can coexist with identical finite records. | [056](../03-research/phase-056-blind-calibration/FINAL-MEMO.md) cancels finite bath tests by Hobby–Rice. This separate alias uses measurable occupations and does not imply a smooth-bath alias. |
+| Interacting observations | PROVED [2635 B,C,E,F](../03-research/phase-2635-dressed-inversion/LAW.md) supplies conditional coherence transfer and the reciprocal polynomial degree test for arbitrary incoming states. [2763 B,C](../03-research/phase-2763-shared-tangents/LAW.md) gives the calibrated target quotient on the shared square. | The general-state necessity is not necessity on a packet manifold. The four corner standards determine the target, not every background parameter. |
+| Causal schedules | PROVED [2632 B,C,E](../03-research/phase-2632-sea-frontier/LAW.md) contrasts ordered adaptive slots and stored access. [2734 D](../03-research/phase-2734-shared-sea/LAW.md) charges current standards in feedback. | A buffered union of windows in 2634 does not implement a zero-memory causal receiver. No universal optimal schedule claimed. |
+| Local information | PROVED [2638 E](../03-research/phase-2638-packet-tangents/LAW.md) projects pilot nuisance for the reported menu. [2730 B–E](../03-research/phase-2730-count-deficit/LAW.md) and [2763 D–E](../03-research/phase-2763-shared-tangents/LAW.md) compare Fisher and Holevo costs on matched blocks. [2764 C–F](../03-research/phase-2764-sector-frame/LAW.md) excludes equality for faithful ideal random X/Y counts. | The one-per-arm sector proves rank. Every sector enters the likelihood. Strictness is local under regularity, with ten accepted additions per block. No gap against all passive designs follows. |
+| Full packet risk | PROVED [2634 C,E](../03-research/phase-2634-packet-windows/LAW.md) and [2637 E](../03-research/phase-2637-blind-blocking/LAW.md) give matching logarithmic order in expected half trace norm under the stated floors and smoothness. [2638 C](../03-research/phase-2638-packet-tangents/LAW.md) separates a finite chart. | Do not quote a parametric squared error for the unrestricted packet class. Clean calibration and contaminated signal trials have different roles. |
+| Drift and interacting lower bounds | PROVED [2765 B–F](../03-research/phase-2765-interacting-drift/LAW.md) matches squared risk order min(1,(1/n+δ²)/γ²) with a repulsive non-Wick orbital preparation in a continuum aperture. | The lower instance needs equalized capture and permits offsets tied to both label and latent rotation. No claim of a local Coulomb implementation. |
+| Order of operations | PROVED [2766 B–F](../03-research/phase-2766-before-drift/LAW.md) restores inverse-sample squared risk by trusted cross-arm mixing before diagonal noise. | Phase noise upstream can defeat every later mixer. The pre-noise design consumes a stable phase relation. It is not a free improvement under an identical control model. |
+
+## Resource reconciliation
+
+For the last comparison fix n accepted pairs including standards, four counts per pair, ideal efficiency and the same equalized aperture. With a fixed nonzero admissible label offset and fixed positive coherence floor, 2765 D gives a positive worst-case floor before any downstream processing. Moving the Fourier mixer upstream gives vanishing risk by 2766 D. The changed resource is access before the channel. Unknown static efficiencies in 2766 E cost another 4n trusted pilot electrons. Neither price includes rejected attempts. These are ensemble reconstructions without an external active local oscillator. None assigns sharp joint canonical values to one electron.
+
+## Handoff
+
+Return to II. Audit the parity and classical nulls of [2633](../03-research/phase-2633-repulsive-witness/LAW.md) against the paired optimization in [36](36-CLOSURE-AUDIT.md). Reopen III on a failed hypothesis, a conflicting proof or a concrete priority conflict. Carry stable mixer realization, herald rates, bandwidth and finite-shot advantage to IV. Independent review must check the actual local attainment proof, spectral assumptions and resource accounting before publication.

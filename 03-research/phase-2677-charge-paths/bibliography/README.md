@@ -1,0 +1,2 @@
+# Charge decomposition
+Read after design. 2027-01-01 GS physics index cache search for fermionic Gaussian states. Rechecked the SHA-256 of the full GS TeX against [archive and version](../../phase-2640-neutral-exchange/bibliography/). CITED / KNOWN · Lucas Hackl and Eugenio Bianchi, Bosonic and fermionic Gaussian states from Kähler structures (2020 preprint [2010.15518](https://arxiv.org/abs/2010.15518)), lines 920–926, linear Bogoliubov decomposition. The screen does not settle priority for charge interference or passive simulation.

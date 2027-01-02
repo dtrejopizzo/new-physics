@@ -1,0 +1,34 @@
+# Distinct chiral collectors and the price of residual mixing
+## Record check
+[AI2672](../phase-2672-action-information/LAW.md), [SQ2668](../phase-2668-sea-quadrature/LAW.md), [earlier cascade](../phase-1560-thermal-cascade/FINAL-MEMO.md), [hardware](bibliography/). Reopen 2672-6 with a spatial realization and finite storage survival. Priority open.
+
+## CB2673A · CONDITIONAL · Device model
+Keep the disk, heralded preparation, shot budget and real signal competitor of AI2672. Replace the common point port by two serial collectors on one lossless dispersionless unidirectional channel with known delay and constant carrier phase removed by a fixed choice of downstream basis. Local clocks are offset by the propagation delay. Read each level at the end of its own local aperture and retain its classical bit. Assume real signed tunnel envelopes, independent half-filled resets, matched independent half-filled Markov loss ports at common population decay Γ, and no unpriced coherent controllers. The channel sea temperature is distinct from the loss-port state. We assume these ports, not a microscopic derivation of them. Set dimensionless aperture length W=1024 and ΓW≤0.04. Exclude feedback from downstream to upstream. A residual bounded Hamiltonian is allowed in physical time as specified below.
+
+## CB2673B · PROVED · Real synthesis with propagation
+Use the scalar input-output convention dc_i=−k_i² c_i dt/2+k_i dA_i before storage loss, dA_out,i=dA_i−k_i c_i dt. In retarded time the second input equals the first output. Substitution gives the real triangular drift −M with diagonal k_i²/2, lower entry k₂k₁ and zero upper entry. It obeys M+Mᵀ=kkᵀ. Retarded ordering is legitimate for the unperturbed model: discretize the input into successive cells, each meeting collector one then two. Operations on different cells and different collectors commute as even local unitaries on disjoint modes. Thus the locally ordered interactions may be reordered by cell without changing the terminal record. Passing to the Markov limit gives the stated equations. The antisymmetric part of M generates a real rotation. Counting its norm as an independently controllable complex mixer would change the resource model.
+
+Let w be any requested SQ2668 or signal row column. Without loss synthesize v(t)=exp(Γ(t_end−t)/2)w(t) by solving backward U′=UM, U(end)=I, k=U⁻¹v. Then UUᵀ=I−∫_t^end vvᵀ≥(1−η exp(ΓW))I, η=0.8, by the drift identity and the integrated row contraction. This bounds the inverse and ensures existence on the entire aperture as in SQ2668C. Scalar loss adds −ΓI/2 to drift and independent noise √Γ dB. It commutes with the propagation, so the actual field row is precisely w. All auxiliary contributions together have covariance (I−∫wwᵀ)/2 by CAR and half filling. They are independent quasifree inputs. Thus the undriven word laws, including the sea interference and signal blindness, agree with the common-port laws. This construction tolerates population replacement by the specified noise, not arbitrary pure dephasing.
+
+## CB2673C · PROVED · Capture caps
+The union of the three detuning bands has total length 6 and maximum absolute frequency 5. Bessel on that union bounds the untapered unit-row evaluation vector by √(3/π), its derivative by five times that value. Use exp(−ΓW)≥0.96. The norm of k is bounded by K=√(η/(0.96−η))√(3/π)<2.25. The triangular matrix has Frobenius norm at most √(3/8)||k||² by maximizing k₁²k₂² at fixed sum. Differentiating k gives
+
+    ||k′|| ≤ K(5+1/256+Γ/2)+√(3/8)K³ <19.
+
+Both bounds fit the earlier 2.6 and 22 caps. They are sufficient for ideal analog waveforms. The taper does not give hard spectral support after programming.
+
+## CB2673D · PROVED · Residual action and calibrated risk
+Assume the entire extra coherent dynamics in physical time, including controllable and stray exchange or residual detuning, has integrated many-body operator norm in units of ℏ at most A=0.005 per copy (scalar identity terms removed). Only bounded perturbations are covered. It may act across the propagation delay. Use the actual laboratory interaction picture of the undriven circuit. The time integral of the norm bounds the displacement of every purified input by A via the integral equation, so AI2672B–D still apply without reordering the perturbation. Consequently the signal worst RMS exceeds 0.088. The assumption is a cap on all competing protocols, not a bound inferred from operating one chosen device quietly.
+
+Allow a stable unwanted perturbation of the same size for the sea device. Each parity expectation changes by ≤2A by the vector norm bound. Each coordinate derivative is a difference of two subnormalized addition responses divided by the common disk acceptance, so its change is ≤4A/(1−ε), ε=10⁻¹⁰. Hence the symmetric gain floor exceeds 0.636−8A/(1−ε)>0.595. The fitted risk argument of AI2672E with this floor gives RMS below 0.049 in 100000 attempts. This presumes fixed apparatus per setting and no phase-dependent preparation error. Unmatched drift is not absorbed into a fitted constant.
+
+## CB2673E · NUMERICAL · Device requirements
+[Checks](checks/), [output](experiments/control.txt). Choose incident cyclic half-bandwidth f=3 GHz as a design point, not a measured value. The angular scale is B=2πf. Time unit 1/B, energy unit hf, physical k=√B k_scaled and physical slew B^(3/2) times scaled slew. Then
+
+* W/B is 54–55 ns. The programmed reference before taper occupies offsets of magnitude 9–15 GHz. The frequency origin is the carrier, two half-bandwidths above the chemical potential.
+* The sufficient electron temperature ceiling hf/(24 k_B) is between 5.99 and 6 mK. A population lifetime of 1.36 microseconds suffices for ΓW≤0.04.
+* For pure exchange acting only over this aperture, mean absolute J/(2π) must be at most Af/W, between 14.6 and 14.7 kHz. When interaction also acts during transfer or readout the same integrated allowance must cover that time. A constant cap must then be reduced accordingly.
+* At least 5.4 ms of aperture time is required for 100000 serial slots, excluding propagation, loading and readout. This is not an achievable cycle-time estimate.
+
+## CB2673F · OPEN · Hardware verdict
+The cascade proves coexistence inside the assumed chiral model. The [hardware screen](bibliography/) does not establish the joint device requirements. In particular the ratio of a tolerated continuous exchange frequency to a detuning bandwidth is not a waveform generator's spectral dynamic range. A phase-programmable tunnel contact or a reconfigurable carrier can invalidate the comparator even with negligible direct hopping. Need measurements of signed coupling transfer, extra phase degrees of freedom, loss-port occupation, integrated parasitic dynamics and reset fidelity on the same platform. No experimental closure.

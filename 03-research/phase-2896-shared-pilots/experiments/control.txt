@@ -1,0 +1,3 @@
+boxes 4000 ratio ppm 263328 276200
+center ratio ppb 269738378 269740023
+pilots 21580 21580

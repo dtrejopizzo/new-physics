@@ -1,0 +1,2 @@
+fixed floor and adaptive upper in trillionths 9723101077 9722523831
+improvement lower in trillionths 577247

@@ -1,0 +1,4 @@
+# bibliography
+Phase 2932 local bibliography for direct twirl. Read after design.
+
+2027-01-02. Queried cached GS physics titles for charge sensing, charge readout and single-shot dot measurements. GS idx/2101 located Wonjin Jang et al., [Single-shot readout of a driven hybrid qubit in a GaAs double quantum dot](https://doi.org/10.48550/arXiv.2101.11864), 2021 preprint. The archive tex/2101/arXiv_src_2101_065.tex.tar.xz returned no matching regular .tex member to the extractor. Title lead only. Reopened the GS source of [Nachman and Geller](../../phase-2928-robust-readout/bibliography/), 2104.04607 manuscript lines 78–83. Measurement covariances on a fixed input do not specify the full conditional response used here. See also [Smith et al.](../../phase-2929-flagged-record/bibliography/) for bit symmetrization. Targeted comparison only, no priority clearance.

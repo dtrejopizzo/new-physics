@@ -1,0 +1,2 @@
+# bibliography
+Phase 2443. After design. 2027-01-01 GS physics snapshot /tmp/1828-physics-audit.md searched for quantum eraser and environment-assisted titles. Qureshi (2020) [The Delayed-Choice Quantum Eraser Leaves No Choice](https://arxiv.org/abs/2010.00049), Pirandola et al. (2020) [Environment-assisted bosonic quantum communications](https://arxiv.org/abs/2003.09246), title leads only. Project including context and routes screened for coherent branch, quantum eraser and environment-assisted. No full-text priority clearance.

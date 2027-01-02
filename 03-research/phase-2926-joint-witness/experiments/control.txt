@@ -1,0 +1,1 @@
+gain lower ppm 82 miss upper ppm 40721

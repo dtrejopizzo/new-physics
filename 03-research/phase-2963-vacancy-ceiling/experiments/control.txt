@@ -1,0 +1,4 @@
+t 1/10 full directional info 125/4590656 tagged info 2401/3689113600
+t 1/2 full directional info 25/103232 tagged info 49/1689600
+t 99/100 full directional info 61875/6494528 tagged info 480249/212070400
+t 1 full directional info 1/64 tagged info 2401/640000

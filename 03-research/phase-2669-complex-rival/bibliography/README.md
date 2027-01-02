@@ -1,0 +1,3 @@
+# Quadrature comparison
+Read after design. 2027-01-01. GS physics index 1828-physics-audit, non-interacting fermion tomography and fermionic partial tomography. Rechecked full cached fermion.tex from gs://arxiv-kb-tex/tex/2102/arXiv_src_2102_058.tex.tar.xz SHA256 4df9a849c1bfbaab6865daa5f3ed82b670a22099e91bb1afde4197a526980fbd.
+CITED / KNOWN — Scott Aaronson and Sabee Grewal, Efficient Tomography of Non-Interacting Fermion States (2021 preprint [2102.10458](https://arxiv.org/abs/2102.10458), GS revision unspecified), lines 444–452. Imaginary beamsplitter readout is known. See [2658](../../phase-2658-passive-contrast/LAW.md). Independent priority audit for the comparison of experiments remains open.

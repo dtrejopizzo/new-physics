@@ -1,0 +1,1 @@
+intensity floor 19701/20000 peak upper 71/10 slew upper 39755/112 16929027/14000

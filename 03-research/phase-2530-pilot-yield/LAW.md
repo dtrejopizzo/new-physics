@@ -1,0 +1,28 @@
+# The cost of asking for an empty spectator register
+## Record check
+[Design](DESIGN.md), [screen](bibliography/), [PS2529](../phase-2529-paid-scores/LAW.md), [DS2528](../phase-2528-direct-scores/LAW.md). The twelve-pair setting was selected after checking the single-triple yields. Confidence is for fresh independent model trials, not fitted data.
+
+## PY2530A · CONDITIONAL · Finite target
+Keep the iid equalized bundles of PS2529 with z≥39/40, a₀≥19/20, known η and ideal number-preserving control. Count one eight-rail bundle per trial. Require simultaneous angular confidence for ψ and 2μ+ψ, with no supplied drift law. Compare the specified two-word slow pilot (one chosen pair per bundle) with an alternative setting. The target concerns the slow fit only. ν, fast nuisance parameters and final estimation risk are separate.
+
+## PY2530B · NO-GO · The literal pilot is too sparse
+Put p=[1+2(1−η)²+3(1−η)⁴]/6 and w=1/6. For either selected pair X,Y in PS2529D, the sign is available with probability
+    Q=η⁸(w²p⁶+w³p⁵).
+Indeed X requires two complete C determinants and six vacua, Y two B words, one A and five vacua. This event does not depend on quadrature, phases or previous settings. The [rational enclosure](checks/control.py) partitions [0,1] into 2000 equal intervals, bounding η by each right endpoint and decreasing p by its value at the left. It gives 100000 Q<.12 uniformly. Even spending all shots on such slow projections, the probability of any accepted sign is below .12 by the union bound. This concerns the specified marginal pilot statistic. Other outcomes could be used by a different estimator.
+
+Also the split fraction max((nη⁸)^(−1/4),η) is ≥n^(−1/12) by balancing its two terms. For n≤100000 it exceeds .38, and at η=1 it leaves no main trials. For η≤.01 even nη⁸≤10⁻¹¹, outside the asymptotic theorem. In the sample-split variance accounting, discarding the pilot from the fresh average multiplies its variance by 1/(1−r) before rounding. Making this surcharge o(η²) requires r=o(η²), incompatible with r≥η. This is a failure of the split as a second-order guarantee, not a lower bound on all calibrations. Nor does it invalidate PS2529's leading-order limit.
+
+## PY2530C · PROVED · Read both groups in the unused sectors
+In each four-rail group choose all six unordered rail pairs i<j and both assignments of unlike species. For each choose k the first remaining rail. Use X=CC with the other two rails empty and Y=BB A_k with the fourth rail empty. These 24 words are distinct, so the twelve real (or twelve imaginary) pair measurements form a single orthogonal measurement with a complement. Assign signs after the known ordering correction. The signal phase is always 2μ+ψ because the species are unlike. The reference phase is ψ. No relative drift enters because both words have the same charge within the group.
+
+Use this setting only in total number above eight, with the tensor product of the two group bases there. In total six and eight one may instead use the chosen main sector bases. This is a single direct-sum basis followed by counting as in DS2528E. It does not assume prior nondestructive knowledge of the total. Within a group the two-word acceptance weight is η⁸(w²p²+w³p), and the signed difference is the chosen quadrature of 2η⁸w³p z a₀ times the phase factor. For a hit in one group the other must be nonempty. Its probability 1−p⁴ factors since the independent rail inputs are correlated across groups only by rotations, which leave these effects invariant. Thus for each group
+    Q'=12 η⁸(w²p²+w³p)(1−p⁴),   v=2 z a₀/(6p+1),
+where v is the conditional complex visibility. Cross-group independence of hits is unnecessary. Relative to a single original sign, Q'/Q=12(1−p⁴)/p⁴. This design counts rejected bundles too. As η tends to zero the ratio tends to zero, so this replacement is not uniformly preferable.
+
+## PY2530D · PROVED · A finite confidence certificate
+At η=.90 allocate 25000 fresh bundles to each quadrature, measuring both groups concurrently. Each of the four marginal hit counts has binomial mean above 205, and v>.91. The probability any count is below 150 is ≤4 exp(−55²/410). Indeed for mean m use the negative exponential moment bounded by exp(m(exp(−t)−1)), then exp(−t)≤1−t+t²/2 and optimize at t=(m−150)/m. The bound decreases for m≥205.
+
+For each marginal conditional on its own hit indices the signs are independent in [−1,1]. The centered log moment generating function has second derivative equal to tilted variance ≤1 and vanishes with its first derivative at zero. Thus a mean of at least 150 signs misses its conditional mean by more than .27 with probability ≤2 exp(−150·.27²/2). Union bound over the four marginals, without conditioning on the other group's record. The combined failure bound is below .036274 by degree-40 lower partial sums for the positive exponentials in the denominators. On success the complex error is ≤√2·.27 < v sin(.44) using sin x≥x−x³/6 here. Tangency to the error disk gives both argument errors ≤.44 radians and the half-difference μ error ≤.44 modulo π. The remaining 50000 trials are unallocated. This is a coarse initialization at one assumed efficiency, not demonstration that the quadratic information deficit can be resolved. Access to the other number sectors during calibration does not allow retrospective retuning of their bases.
+
+## PY2530E · NUMERICAL · Controls
+[Output](experiments/control.txt) lists accepted-count means rounded down, not observed data. [Code](checks/control.py) checks word disjointness, rational probabilities and confidence. Calibration of the other coordinates and useful information beyond the sparse six- and eight-sector readout remain open. No experimental or priority claim.

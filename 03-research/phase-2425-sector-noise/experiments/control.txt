@@ -1,0 +1,1 @@
+81 channel weights, 1980 split trace checks, 101 exponent tests passed

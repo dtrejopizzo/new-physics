@@ -1,0 +1,24 @@
+128 20 22 1817 586
+Bernstein peak and slew below 19 915
+cap 31 feasible billionths (25467121, 126, 6) endpoint (26112380, 125, 20)
+cap 2482 feasible billionths (10992601, 127, 19) endpoint (10992601, 127, 19)
+1/1250 25526128
+3/2500 13897342
+1/625 12665350
+1/500 12421828
+1/400 12477656
+3/1000 12683524
+1/250 13296354
+1/200 14087002
+rms upper 9 208
+frequency GHz at 2ps, millionth bounds 10992601 7239184827 7239185058
+frequency GHz at 2ps, millionth bounds 10992602 7239184168 7239184400
+frequency GHz at 2ps, millionth bounds 12421828 6406260847 6406261052
+residual trillionths 567 886 919 1042
+end millionths 2815736 1 10938 329557 24076 24358
+5 70 guard trillionths 38648 3531351
+21 0 guard trillionths 6880975 6958024
+0 400 guard trillionths 8479514 11920485
+after drift risk upper billionths 2020803
+real cross millionths -3199
+50 400 guard trillionths 3770325 29179674

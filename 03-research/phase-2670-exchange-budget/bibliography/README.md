@@ -1,0 +1,3 @@
+# Statistical comparison
+Read after design. GS physics index 1828-physics-audit, 2027-01-01, Blackwell, statistical experiments and non-interacting fermion tomography. Rechecked cached full fermion.tex from gs://arxiv-kb-tex/tex/2102/arXiv_src_2102_058.tex.tar.xz SHA256 4df9a849c1bfbaab6865daa5f3ed82b670a22099e91bb1afde4197a526980fbd.
+CITED / KNOWN — Scott Aaronson and Sabee Grewal, Efficient Tomography of Non-Interacting Fermion States (2021 preprint [2102.10458](https://arxiv.org/abs/2102.10458), GS revision unspecified), lines 444–452 for imaginary mixing. No independent priority clearance for comparison of experiments or constrained synthesis.

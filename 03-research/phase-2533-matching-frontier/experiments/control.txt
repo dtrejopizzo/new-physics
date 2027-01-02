@@ -1,0 +1,5 @@
+profiles 733 maximizer (3, 3, 3, 3, 3, 3, 3, 3)
+passive upper millionths 34026
+fixed axes lower millionths 50043
+aligned lower millionths 100086
+ratio floors / 1000 1470 2941

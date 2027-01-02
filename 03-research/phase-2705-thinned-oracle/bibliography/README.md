@@ -1,0 +1,2 @@
+# Bayesian comparison
+Read after design. 2027-01-01 GS physics index cache 1828-physics-audit.md searched for Bayesian quantum estimation. Lukas J. Fiderer, Jonas Schuff and Daniel Braun, [Neural-Network Heuristics for Adaptive Bayesian Quantum Estimation](https://arxiv.org/abs/2003.02183), 2020 preprint metadata only. No external result imported. Local posterior harmonic and coincidence slope search including context located 2679–2681. Priority for binary experiment domination and adaptive circle estimation open.

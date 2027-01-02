@@ -1,0 +1,4 @@
+200 microkelvin floor 2399 success ppm 667308 664973 attempt gap ppm 2336 blocked ppb 1
+100 microkelvin floor 4799 success ppm 666994 665326 attempt gap ppm 1668 blocked ppb 216
+80 microkelvin floor 5999 success ppm 666745 665710 attempt gap ppm 1036 blocked ppb 1145
+75 microkelvin floor 6398 success ppm 666646 665893 attempt gap ppm 754 blocked ppb 1784

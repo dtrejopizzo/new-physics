@@ -1,0 +1,4 @@
+relative discrepancy upper millionths 7112
+31 6 ppm retained 992515 risk upper millionths 19820
+flag-normalized risk upper millionths 19824
+aperture risk penalty upper trillionths 1

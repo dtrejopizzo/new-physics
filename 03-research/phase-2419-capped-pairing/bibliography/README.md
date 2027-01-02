@@ -1,0 +1,2 @@
+# bibliography
+Phase 2419. After design. 2027-01-01 GS physics snapshot /tmp/1828-physics-audit.md searched for fermionic tomography and fermion pairing. Bryan O’Gorman (2022) [Fermionic tomography and learning](https://arxiv.org/abs/2207.14787), title only. Project, routes and context searched for bounded particle number, star pairing and particle cap. [919](../../phase-919-many-electron-aperture-rate/) concerns gauge invariant time moments. Priority and full texts open.

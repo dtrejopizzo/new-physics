@@ -1,0 +1,2 @@
+# bibliography
+Phase 2390. After design. 2027-01-01 GS local physics snapshot /tmp/1828-physics-audit.md searched for differential interferometry and phase reference. Fanizza et al. (2020) Squeezing-enhanced communication without a phase reference [preprint](https://arxiv.org/abs/2006.06522), title only, adjacent communication task. Local routes, project and context searched for reference drift, switchable reference and paired reference. Phase 1562 already uses pilots. Full texts and priority pending.

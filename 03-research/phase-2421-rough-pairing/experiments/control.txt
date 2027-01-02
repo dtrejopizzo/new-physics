@@ -1,0 +1,4 @@
+4 16 passed
+6 64 passed
+8 256 passed
+10 1024 passed

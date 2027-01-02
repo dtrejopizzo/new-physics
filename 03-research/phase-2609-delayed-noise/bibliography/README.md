@@ -1,0 +1,2 @@
+# Bibliography
+2027-01-01. Project/context delayed axis and postmeasurement information search found [1829](../../phase-1829-delayed-estimation/FINAL-MEMO.md), [2064](../../phase-2064-score-messages/LAW.md) and [024](../../phase-024-delayed-axis/FINAL-MEMO.md). Cached GS physics index 1828-physics-audit.md postmeasurement information and delayed choice title queries found no direct theorem. Quantum discord title hit 2004.11668. No outside theorem used. Full text and priority open. Read after design.

@@ -1,0 +1,4 @@
+gram,sea,one,I ppm [970094, 149442, -45742, 9057, 51168, 9774, 513384, 178119]
+polygon labels ppm [[48434, 523521, 42230, 385813], [91914, 188693, 248058, 471333]]
+polygon FI ppm 162676
+warm information ppm lower signal, upper polygon, ratio floor x1000 177318 167282 1059

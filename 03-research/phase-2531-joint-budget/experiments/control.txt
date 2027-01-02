@@ -1,0 +1,4 @@
+Matched words [192, 616] floor expected hits 2975 10291
+argument MSE upper / 10^6 595
+argument MSE upper / 10^6 142
+joint failure upper / 10^6 37848

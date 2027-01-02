@@ -1,0 +1,6 @@
+2 1 8 passed
+3 3 24 passed
+4 6 96 passed
+5 10 320 passed
+6 15 1280 passed
+7 21 4480 passed

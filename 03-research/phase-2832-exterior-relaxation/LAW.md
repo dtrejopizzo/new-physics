@@ -1,0 +1,36 @@
+# A plane-independent information ceiling
+## Record check
+[Screen](bibliography/), [2831 witness](../phase-2831-loss-planes/LAW.md), [loss scores](../phase-2830-loss-readout/LAW.md), [finite terminal metric](../phase-2829-terminal-loss/LAW.md), [feedback](../phase-2812-tail-design/LAW.md). Reopen 2831-7. The first basis generator omitted the final parity coefficient. The endpoint assertion caught this. Discard all preliminary bounds from that generator. The corrected replay checks all jets through order two. Numerical pads chosen after inspection.
+
+## EX2832A · CONDITIONAL · Scope
+Use the 28 free real coordinates of LP2831C, with four dependent endpoint coefficients and the same fixed carrier. Take every real two-plane in this family, including planes never reached by alternating search. For the ideal comparison normalize in the unpadded H of LP2831B. For finite storage allow all terminal contractions on the two corresponding free-test rows of the 23601-slot bank with independent .8 transmission. Compare single-copy quantum Fisher information in y at zero on the sharp member. For the upper bound drop the guard constraint. The lower witness meets it. Complex rotations after selecting the plane are free. Genuinely complex planes, other profiles, nonzero y and calibrated finite risk are outside this ceiling.
+
+## EX2832B · PROVED · Exterior quotient
+Use H,M,W of LP2831B. For any independent real columns x,y set z=x∧y with coordinates x_i y_j−x_j y_i for i<j. Let N=.64 det([x,y]ᵀW), a linear functional of z. Set
+
+    Q = M_xx H_yy + M_yy H_xx − 2 M_xy H_xy − 2 det([x,y]ᵀ M [x,y]).
+
+Subscripts denote bilinear evaluations. Under a change of basis of the plane Q and N² both scale by the squared determinant. LP2831B therefore gives information r/(1+r/2), r=N²/Q. In coordinates with H=I and M diagonal with entries d_i, Q is the sum of (d_i+d_j−2d_i d_j) z_ij² by expansion. Ignoring all relations between the z_ij yields a global upper bound on r by weighted Cauchy: sum the squares of the coefficients of N divided by these weights. No claim that the maximizing array is decomposable.
+
+## EX2832C · PROVED · Small eigenvalues
+For H-orthonormal columns let t be the compressed M trace. Since H≥.83G and the physical midpoint is a contraction before .64 attenuation, M≤.8H. Thus Q≥.2t. Also M≥.32 WWᵀ by positivity of the sea, so N²≤4 det(compressed M)≤t². Hence r≤25Q. These inequalities refer to H-normalized coordinates only. In the replay coordinates below, use Euclidean orthonormal columns. Their compressed H determinant exceeds .99, so Q<.0001 implies r<.0026 after normalization. Otherwise additive errors can safely be charged to Q.
+
+## EX2832D · NUMERICAL · Rational congruence
+The [replay](checks/control.py) proposes a coordinate change by two binary64 Jacobi diagonalizations and rounds it to a rational matrix Z on a 10⁻¹⁴ grid. Only the following checked inequalities are used. The transformed H differs from identity by less than 10⁻¹¹ in maximum absolute row sum, proving invertibility. The transformed M differs from the computed diagonal D (floored at 10⁻¹⁰) by less than 2·10⁻¹⁰ in that norm. The transformed Legendre coefficient absolute sums are below 12. Hence the TD2812 profile error below 10⁻¹⁹ gives each overlap error below 2·10⁻¹⁸. The π truncation in the sea formula costs less than 10⁻³⁵ per transformed entry. The replay includes 10⁻¹⁵ per entry for M.
+
+For Euclidean orthonormal columns Q is the expectation of M⊗H+H⊗M−2M⊗M on the unit antisymmetric tensor. The stated errors and norms below .81 for M,D give absolute Q error below 2·10⁻⁹ by telescoping. Each computed overlap coordinate has magnitude below 2, so the two 28-component vectors have norms below 11 and errors below 2·10⁻¹⁷. The wedge norm bound by the product of lengths gives N² error below 10⁻¹³. In the large-Q case C, multiply the diagonal relaxation by 1+2·10⁻⁵ and add 10⁻⁹. The [result](experiments/control.txt) bounds ideal information by .032096, compared with about .031966 for the previous ideal witness.
+
+## EX2832E · NUMERICAL · Finite row budget
+Use all 28 transformed columns jointly in TD2812C and TL2829D. The Euclidean lengths of their endpoint derivative vectors bound every unit coefficient combination by Cauchy. The unweighted tail estimate is below .000023973 and the weighted estimate before the √1.02 factor is below .057233610. Thus the actual finite terminal Gram F satisfies F≥(1−δ)H with δ=.000013 by TL2829D and the H floor in D. This bound does not require the Gram to be real.
+
+For each plane it suffices to grant the two finite rows normalized by (1−δ)H as an upper experiment, if the resulting effective field map is contractive. Indeed every physical terminal contraction on these rows factors through that pair: its coefficient matrix T obeys TFT*≤I and hence T(1−δ)HT*≤I on the plane. To see the granted experiment is physical as a field channel, F≤H/τ and the squared attenuation multiplier .8/[(1−δ)τ] is below one. Blank ancillas realize the missing vacuum. This comparison does not require implementing the enlarged rows as a terminal contraction on the original bank.
+
+## EX2832F · PROVED · Transfer to the bank
+Put k=1/(1−δ). For the enlarged ideal pair M becomes kM and N becomes kN in H-normalized coordinates. Q becomes k[Q−2(k−1)det M] using the plane compression. Since 2 det M≤.8t≤4Q, ideal information grows by at most k/[1−4(k−1)] using monotonicity and sublinear scaling of r/(1+r/2).
+
+For the same enlarged pair, conversion from the replay coordinates has norm below 1.001. Before final amplitude .8 the two rotated profiles have combined norm below 1.6 by H≥.83G, combined first derivative norm below 24 by the derivative metric, and second derivative norm below 15000 by the checked unrotated curvature and carrier product rule. The omitted free multiplier including the .8 and coordinate conversion is below .81. TD2812C–D with first derivative 24, second derivative 15000, clock factor 1.42 and image allowance 3·10⁻⁹ then gives joint error ε<.000028816. The image allowance follows from PS2810E by the combined profile norm bound. This bound only prices the comparison and does not assert guard feasibility for every plane.
+
+Each effective pair has Hilbert–Schmidt norm at most √1.6 for the ideal pair. For the enlarged finite pair the crude attenuation bound gives squared norm at most 1.6k/τ. For the trace-distance calculation use instead the ideal norm twice plus the error, or the tighter ideal squared norm 2·.64k/.83 and the triangle inequality, which puts both norms below √1.6. Expanding the covariance difference and applying the two-mode trace inequality bounds endpoint state trace distance by 2√1.6 ε. LR2830E adds six times that distance at the midpoint.
+
+## EX2832G · NUMERICAL · Verdict
+The rational upper bound for the finite experiment is .032535. The [previous signed count](../phase-2831-loss-planes/LAW.md) exceeds .0319524 under the same loss and meets the guard cap. Thus it achieves over 98 percent of the supremum even against arbitrary measurements on each permitted pair. The conclusion is specific to this family and the local sharp midpoint. No global calibrated risk floor follows. OPEN — extend the exterior bound beyond the degree cutoff by controlling the omitted Sobolev directions or construct a separating higher-order plane.

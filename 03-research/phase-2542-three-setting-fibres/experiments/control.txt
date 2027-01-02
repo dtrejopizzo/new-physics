@@ -1,0 +1,5 @@
+radius 29/100 population radius 7/2000
+radius 3/20 population radius 1/1000
+joint ppm upper 3868
+alias radius microradians floor 699
+alias radius microradians floor 194

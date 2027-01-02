@@ -1,0 +1,2 @@
+75 exact sign, ratio and cancellation cases including repeated and endpoint blocks
+low < .983 and high < .899

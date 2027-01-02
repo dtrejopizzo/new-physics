@@ -1,0 +1,3 @@
+aligned ratio ppm floor 1042105
+paid ratio ppm ceiling 998179
+excluded through 104942

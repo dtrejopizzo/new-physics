@@ -1,0 +1,2 @@
+# Bibliography
+2027-01-01. Project and context search for shared reset and common phase drift found [778](../../phase-778-drift-quotient/FINAL-MEMO.md) and [2088](../../phase-2088-pilot-triangle/FINAL-MEMO.md). Cached GS physics index 1828-physics-audit.md differential interferometry and correlated phase noise search surfaced 2401.04940 by title. No full text relied upon. Priority open. Read after design.

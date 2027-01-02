@@ -1,0 +1,2 @@
+# bibliography
+Phase 2411. After design. 2027-01-01 GS local physics index /tmp/1828-physics-audit.md searched for coarse-grained measurement and quantum titles. Xie and E (2020), Coarse-grained spectral projection (CGSP): a deep learning-assisted approach to quantum unitary dynamics [preprint](https://arxiv.org/abs/2007.09788), terminology only. Local context, project and routes searched for local binning, quantized score and parity bins. No priority clearance or full text review.

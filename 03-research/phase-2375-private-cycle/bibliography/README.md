@@ -1,0 +1,2 @@
+# bibliography
+Phase 2375. After design. 2027-01-01 GS local physics snapshot 1828-physics-audit.md. Phase calibration and phase estimation title searches. Parker and Joseph (2020), [2002.08497](https://arxiv.org/abs/2002.08497), eigenvalue algorithms, unrelated to apparatus drift. Routes and project searched for complex gain and phase cycling. Compare phases 090 and 1301. No live refresh, full text comparison or independent priority clearance.

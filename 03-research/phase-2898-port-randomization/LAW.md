@@ -1,0 +1,28 @@
+# Two independent exchanges isolate one detector coefficient
+## Record check
+[Design](DESIGN.md), [screen](bibliography/), [audit](../../05-meta-and-planning/42-MATCHED-AUDIT.md), [weighted score](../phase-2767-weighted-nulls/LAW.md), [continuum preparation](../phase-2633-repulsive-witness/LAW.md), [conditional map](../phase-2763-shared-tangents/LAW.md). Replace ideal final number readout only. The private controls change the interface. Priority OPEN.
+
+## PR2898A · CONDITIONAL · Readout contract
+After the two local analyzers let a,b each be two ideal occupation bits. Assume diagonal readout in that basis, including on superpositions. Each station independently exchanges its two physical ports with probability half after analysis. The exchanges i,j are private fair bits independent of the incoming record, settings and detector response table. A joint classical kernel on the resulting four bits may lose particles, add counts or correlate errors. Its returned product Z lies in [−1,1]. Keep all events. The kernel cannot additionally read the settings, exchange commands or source label. Conditional on past and pretrial hidden variables it may vary. For a local source assume local pre-readout responses under WN2767A, with all shared variables included in its conditional setting floor.
+
+## PR2898B · PROVED · Projection
+Write S for port exchange, D(a)=a₁−a₂, K for the conditional mean of Z. The mean of Y=(−1)^(i+j) Z given a,b equals
+
+    Σ_{i,j=0,1} (−1)^(i+j) K(S^i a,S^j b)/4 = γ D(a)D(b).
+
+Indeed the sum vanishes if either input is fixed by S. Otherwise each input is an exchange of e=(1,0), and changing variables extracts both signs. γ is the sum at e,e and lies in [−1,1]. Thus a double occupation misread as a single cannot bias this mean. For independent pure thinning with port efficiencies α₁,α₂ and β₁,β₂ and ordinary signed count differences, γ=(α₁+α₂)(β₁+β₂)/4 by averaging the two possible paths. Equal 80 percent efficiencies give .64.
+
+## PR2898C · PROVED · Two nulls
+Score signals by H=(−1)^(xy)Y. Conditional on the hidden variables the ideal weighted score is multiplied by the same γ in every setting. Both ideal extrema in WN2767B–C are symmetric by reversing one station's signs (a mode rotation reversing both axes in the trusted case). Thus absolute ceilings are |γ|(1−2 min p) and |γ| times the top singular value of the signed setting matrix respectively. They are sharp for fixed known kernel and axes by the original saturators. Without calibration drop |γ|. At conditional setting floor .24 the resulting upper bounds are .52 and .40. This concerns local inputs followed by the restricted kernel. It is not a device-independent test against arbitrary communication.
+
+## PR2898D · NO-GO · Shared coins and side channels
+With i=j a constant Z=1 survives demasking even on vacuum. Under uniform settings it gives mean 1/2, above the trusted Gaussian ceiling. Even independent exchanges fail if the readout receives both settings: on a constant e,e source it can infer i,j from the port inputs and return (−1)^(xy+i+j), giving unit score. These failures are distinct from ordinary correlated readout errors.
+
+## PR2898E · PROVED · Calibration under block drift
+Use n blocks of two attempts. Freeze both response tables before independently randomizing which slot receives a known e,e port input and which receives signal. Require no within-block carryover, indistinguishable readout paths, fresh exchanges and a common ideal signal expectation θ conditional on past, tables and slot (averaging settings and source). This last assumption is only for inversion. A pilot measures Y without the setting sign. Signal H and pilot Y have conditional means θg_l and g_l where g_l averages the two slot coefficients. Let s,t be sample means and g the realized average of predictable g_l. Each centered block variable has conditional range length two. The conditional log moment generating function has second derivative at most one by tilted variance, hence is at most λ²/2. Iteration and optimization give simultaneous errors ≤ε around θg,g except with probability ≤4 exp(−nε²/2). Even using the looser range four gives 4 exp(−nε²/8). No independence between the two means is needed. For t>ε and s≥ε intersect [(s−ε)/(t+ε),(s+ε)/(t−ε)] with [−1,1]. More generally retain all θ admitting a common g in both bands. If g vanishes, inversion need not be possible. The same procedure applies to a fixed axis product by omitting the setting sign. It does not recover a full conditional probability table or replace the standards of ST2763.
+
+## PR2898F · NUMERICAL · Paid example
+[Control](checks/control.py) checks all 256 kernel basis coefficients and positive exponential partial sums. With 50000 blocks and ε=.03 the conservative simultaneous failure bound is below .02. Hypothetical means s=.56,t=.80 give [53/83,59/77]. Separately, even without stable θ, a signal threshold .55 under either null at floor .24 has false alarm probability below 10⁻⁹ by the one-sided range-two bound exp(−50000·.03²/2), provided the conditional floor holds on signal trials. [Output](experiments/control.txt) contains no laboratory observations. The budget counts port attempts, excluding any upstream heralding or preparation overhead.
+
+## PR2898G · OPEN · Experimental limit
+With uniform settings, equal .8 thinning and ideal CHSH score 1/√2 the raw mean .64/√2 is below .5. Scaling alone does not clear the uncalibrated local ceiling. Next test whether a paid pilot contrast can certify both nulls under hidden-variable drift without assuming constant signal or giving a malicious device advance pilot labels. Separately price rejected preparations in continuous reconstruction.

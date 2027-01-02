@@ -1,0 +1,3 @@
+eta 1/10 triple, hidden, visible 1/8000000 1/400000 1/40000
+eta 1/2 triple, hidden, visible 1/512 1/128 1/64
+eta 1 triple, hidden, visible 1/8 1/4 1/4

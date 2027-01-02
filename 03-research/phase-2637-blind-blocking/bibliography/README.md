@@ -1,0 +1,3 @@
+# Detector comparison
+Read after design. On 2027-01-01 searched the local GS physics index 1828-physics-audit for blind tomography, detector tomography and calibration. Retrieved full OAQDT.tex from gs://arxiv-kb-tex/tex/2106/arXiv_src_2106_058.tex.tar.xz, SHA256 0fd277deb66b0e9d8461aad847152703ee1f9a03ca0839055a6b816a3adbf56d (revision unspecified).
+CITED / KNOWN — Shuixin Xiao, Yuanlong Wang, Daoyi Dong and Jun Zhang, Optimal and two-step adaptive quantum detector tomography, 2021 [preprint](https://arxiv.org/abs/2106.09255), Problem formulation of QDT, Problem 1. The least squares prediction uses known input density matrices. Here even normalization after addition is unknown. Targeted comparison only. Rational inverse problems and citation chains remain unaudited.

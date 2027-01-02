@@ -1,0 +1,2 @@
+# Bibliography
+2027-01-01. Project and context search for hidden matching and hidden pairing found [447](../../phase-447-unpaired-counts/FINAL-MEMO.md) and [2460](../../phase-2460-feedback-depth/LAW.md). Cached GS physics index 1828-physics-audit.md hidden matching and phase correlation title screen surfaced Boolean Hidden Matching 2001.05553. No outside theorem used. Priority and full text open. Read after design.

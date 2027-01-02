@@ -1,0 +1,9 @@
+Loss coefficients [(0, 2), (2, 12), (4, 16)] Walsh checks 2048
+P floor millionths 44649
+visibility floor millionths 914686
+two axes floor millionths 37355
+aligned floor millionths 74711
+parity two axes at zero floor millionths 54915
+aligned contrast floor millionths 74711
+two axes ratio to ceiling floor millionths 1097860
+eight axes floor millionths 52188

@@ -1,0 +1,6 @@
+relative discrepancy upper millionths 7112
+15 10 ppm retained 964728 risk upper millionths 20404
+31 4 ppm retained 944966 risk upper millionths 20841
+31 6 ppm retained 992515 risk upper millionths 19820
+31 8 ppm retained 989802 risk upper millionths 19875
+63 4 ppm retained 997854 risk upper millionths 19711

@@ -1,0 +1,3 @@
+# Limited-resource estimation
+Read after design. On 2027-01-01 searched GS physics index (1828-physics-audit cache) for qubit tomography and state estimation. Retrieved full main.tex from gs://arxiv-kb-tex/tex/2308/arXiv_src_2308_057.tex.tar.xz, SHA256 4df26da777b43997450949a44486bee810c26dfeeb05ba79366178203de9bb03.
+CITED / KNOWN — Cristian A. Galvis-Florez, Daniel Reitzner and Simo Särkkä, Single Qubit State Estimation on NISQ Devices with Limited Resources and SIC-POVMs, 2023 [preprint](https://arxiv.org/abs/2308.07664), Measurement model and Qubit state estimator. Compare bounded-resource qubit estimation. Here paired samples retain two signed differences and a shared vacancy statistic with a learned response. Targeted section check only. Priority open.

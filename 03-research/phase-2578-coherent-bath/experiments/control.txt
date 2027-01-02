@@ -1,0 +1,1 @@
+contrast lower ppm 302461 upper ppm 2810 local lower ppm 3987 ratio ppm upper 704567

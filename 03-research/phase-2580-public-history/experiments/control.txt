@@ -1,0 +1,1 @@
+det -23/625 upper ppm 1997 local lower ppm 3987 ratio upper ppm 500529

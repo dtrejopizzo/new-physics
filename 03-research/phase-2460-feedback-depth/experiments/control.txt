@@ -1,0 +1,1 @@
+7 sign cubes and 980 depth comparisons verified

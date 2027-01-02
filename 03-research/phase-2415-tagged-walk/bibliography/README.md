@@ -1,0 +1,2 @@
+# bibliography
+Phase 2415. After design. 2027-01-01 GS local physics index /tmp/1828-physics-audit.md, heralded transfer and routing title searches. Ran et al. (2026) Heralded Entanglement Transfer from Entangled Atomic Pair to Free Electrons [preprint](https://arxiv.org/abs/2604.22974), title only. Local context, project and routes searched for flagged routing, guard layer and heralded routing. Priority and full texts pending.

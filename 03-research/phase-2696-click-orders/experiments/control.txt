@@ -1,0 +1,1 @@
+lower divisor 32768, upper multiplier 28224, density phases <=190

@@ -1,0 +1,2 @@
+# bibliography
+Phase 2393. After design. 2027-01-01 GS local physics snapshot /tmp/1828-physics-audit.md. Title searches for indirect measurement, entanglement probes and mediators. Namkung and Loubenets (2021) Two-sequential Conclusive Discrimination between Binary Coherent States via Indirect Measurements [preprint](https://arxiv.org/abs/2103.12539), adjacent terminology only. Local routes, context and project searched for probe-only and indirect CHSH. Standard CHSH and protected encoding not claimed original. Full text and priority open.

@@ -1,0 +1,2 @@
+# bibliography
+Phase 2410. After design. 2027-01-01 local GS physics snapshot /tmp/1828-physics-audit.md, correlated dephasing and Zeno dynamics title checks. Chen et al. (2020) Quantum Zeno dynamics induced atomic entanglement in a hybrid atom-cavity-fiber system [preprint](https://arxiv.org/abs/2008.00982), title only. Local records, routes and context searched for coincidence weight, positive renewal and no-jump lower bounds. Full text and priority pending.

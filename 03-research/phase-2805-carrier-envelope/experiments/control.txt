@@ -1,0 +1,5 @@
+trace and derivative ceilings 249 18579
+gram 992 1494 -499
+grid upper units 1e-15 135240310092715 190409954140382
+information upper millionths 30471 risk lower billionths 1362999
+information upper millionths 59599 risk lower billionths 736595

@@ -1,0 +1,1 @@
+192 mask-address checks, 704 scale identities and 199 exponents passed

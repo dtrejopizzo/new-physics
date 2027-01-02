@@ -1,0 +1,2 @@
+Bounds per million 17344 3820 1372 31801 38908
+Tetrahedral lifts 12

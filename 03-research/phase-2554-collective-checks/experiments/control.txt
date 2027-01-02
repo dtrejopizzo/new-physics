@@ -1,0 +1,11 @@
+mean upper milli 71957 cap 75
+mean upper milli 310760 cap 325
+overflow ppm upper 59
+bias upper ppm 12705
+short ppm upper 267
+alignment ppm upper 10526
+angles ppm upper 822
+miss ppm upper 4026
+false ppm upper 21003
+combined ppm upper 15698
+ideal bank ppb upper 27 cost milli upper 18756

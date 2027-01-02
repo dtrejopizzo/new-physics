@@ -1,0 +1,3 @@
+# Passive tomography comparison
+Read after design. Searched GS physics index 1828-physics-audit for fermionic tomography on 2027-01-01. Retrieved full fermion.tex from gs://arxiv-kb-tex/tex/2102/arXiv_src_2102_058.tex.tar.xz, SHA256 4df9a849c1bfbaab6865daa5f3ed82b670a22099e91bb1afde4197a526980fbd.
+CITED / KNOWN — Scott Aaronson and Sabee Grewal, Efficient Tomography of Non-Interacting Fermion States, 2021 preprint [2102.10458](https://arxiv.org/abs/2102.10458), GS snapshot revision unspecified, lines 419–452. The imaginary beamsplitter readout is known. Here the aperture trace supplies the other coordinate and the fixed unknown response is calibrated. No independent priority clearance.

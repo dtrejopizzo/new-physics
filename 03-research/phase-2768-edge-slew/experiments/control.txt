@@ -1,0 +1,1 @@
+synthetic Gram determinant 9/25 scaled squared distance floor 9/16000

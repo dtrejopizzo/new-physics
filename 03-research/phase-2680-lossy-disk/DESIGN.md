@@ -1,0 +1,3 @@
+# Design
+## Record check
+[Prior calibration](../phase-2679-rotation-calibration/LAW.md), [comparison](bibliography/). Test independent vacuum losses after conversion before classical flips, identical channels for passive counts. Price fixed source phase errors on each setting, jitter and imperfect standards. Keep the earlier allocation. Target transmission 0.8 and up to 4 percent flips. Compare uniform bounds with passive oracle settings and evaluate the rival that parity discards useful data at very low transmission. Initial approximate endpoint arithmetic guided the range. Certify with rational inequalities.

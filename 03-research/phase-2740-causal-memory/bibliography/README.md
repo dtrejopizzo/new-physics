@@ -1,0 +1,4 @@
+# Bibliography
+Read after design. Phase 2740 bibliography for local memory.
+
+2027-01-01. GS physics index cache 1828-physics-audit.md, flying qubit transfer. Full source retrieved via idx/2011 from gs://arxiv-kb-tex/tex/2011/arXiv_src_2011_032.tex.tar.xz, Input-to-Cavity-Paper.tex SHA256 ceec145b9e58d935847950d4fdcf0a0c9afca62d8a17868022537e693933bca3, revision unspecified. CITED / KNOWN Eric Chatterjee, Daniel Soh and Matt Eichenfield, Optimal Quantum Transfer from Input Flying Qubit to Lossy Quantum Memory (2020 preprint 2011.05667), lines 73–105, 120 onward, time-dependent resonator coupling and reflection. This is background on capture, not a thermal CAR displacement theorem. Local Volterra and thermal memory searches include [2242](../../phase-2242-causal-loading/LAW.md). No priority clearance.

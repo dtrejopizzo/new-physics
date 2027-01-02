@@ -1,0 +1,3 @@
+pilot 201549 min c 891967
+upper A,B and lower in billionths (floors) 1299023 1360470 1604472
+margin per expected sign in millionths of k 490

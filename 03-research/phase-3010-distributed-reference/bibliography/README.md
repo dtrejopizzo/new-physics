@@ -1,0 +1,4 @@
+# bibliography
+Phase 3010 local bibliography for distributed reference. Read after design.
+
+2027-01-02. GS live lookup failed reauthentication. Cached GS physics index search for phase estimation with loss, Dicke states and lossy interferometry: Jun Tang, Dong-Qing Wang, Wei Zhong, Lan Zhou and Yu-Bo Sheng, Phase estimation in lossy optical interferometry without a reference beam (2025 [preprint](https://doi.org/10.48550/arXiv.2505.24770), cached abstract sentences 1–2, revision unspecified), entangled coherent probes and Fisher information. Other title leads 2401.09734 and 2312.01684. No complete text review. Local searches included hypergeometric and Dicke routes and the [unary calculation](../../../05-meta-and-planning/42-MATCHED-AUDIT.md). Priority OPEN. Check covariant lossy two-arm interferometry, permutation-invariant clocks and erasure metrology for equivalent tridiagonal optimizations before any novelty claim.

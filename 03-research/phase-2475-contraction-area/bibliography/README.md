@@ -1,0 +1,3 @@
+# bibliography
+Phase 2475 local bibliography. Read after design.
+2027-01-01. Routes reviewed. Repository and 01-context searched for neutral deflation, row conditioning, contraction determinant, two bivectors and contracted bivectors. RF2473 and NP2469 supply row and column scores. GS physics snapshot /tmp/1828-physics-audit.md queried for rank.*tomography and fermionic.*tomography. Gang Zhang, Mingxia Huo and Ying Li, [Quantum operation of fermionic systems and process tomography using Majorana fermion gates](https://arxiv.org/abs/2102.00620), preprint title lead only. No theorem imported. Full readings and priority open.

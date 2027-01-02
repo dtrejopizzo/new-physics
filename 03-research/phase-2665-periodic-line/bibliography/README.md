@@ -1,0 +1,3 @@
+# Pulse trains
+Read after design. GS physics index 1828-physics-audit searched 2027-01-01 for pulse trains, waveform control and switching. Checked cached full PWM_20220916.tex, gs://arxiv-kb-tex/tex/2209/arXiv_src_2209_068.tex.tar.xz, SHA256 b8a117fd7e5582b98a5245d87db6494ad54f5e8642b8ddbdb2022cabbc3785e8.
+CITED / KNOWN — Qi-Ming Chen, Herschel Rabitz and Re-Bing Wu, Quantum Optimal Control without Arbitrary Waveform Generators (2022 preprint [2209.09869](https://arxiv.org/abs/2209.09869), GS snapshot revision unspecified), lines 39–60 and 81–89. Pulse trains and imperfect switching. No independent comparison yet with periodic optimal control and robust input shaping.

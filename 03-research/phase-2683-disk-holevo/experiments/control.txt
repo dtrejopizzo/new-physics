@@ -1,0 +1,2 @@
+2100 quadratic controls; aperture ratio > 1.997
+four-phase pair control; scaled trace risk < 3.004

@@ -1,0 +1,28 @@
+# A thermal continuum outside the prepared modes
+## Record check
+[Screen](bibliography/), [PI2735](../phase-2735-parity-information/LAW.md). Reopen 2735-5 for a nonempty exterior. The full minus oracle is deliberately stronger than matched aperture access.
+
+## TE2736A · CONDITIONAL · State and cost
+Use the incident four-plane U and the window of PI2735E with equal transmission τ=99/100. Take the two parity densities (I±Π/2)/16 on U. On its orthogonal complement take any independent even state, in particular the gauge invariant quasifree state with covariance QFQ restricted to Q=I−UU*, F the Fermi–Dirac multiplier at any fixed positive temperature. This is a prepared non-Gaussian insertion into a thermal background. It is not global equilibrium. Perform the two additions and hidden uniform common rotation on U alone as in PI2735. Fix a planar direction at the origin and compare Fisher information per accepted pair for independent repeats, with the bath fixed and specified.
+
+## TE2736B · PROVED · Four thermal ports
+The normalized restrictions P of U have U*P=√τ I. Write P=√τ U+√(1−τ)E with E four orthonormal exterior columns by the Gram identity. All passive counts on P therefore involve just these four environmental ports, regardless of correlations of E with the rest. By contrast the entire field is available to the minus oracle. Its directional information is exactly 1/16 because the whole exterior is an independent parameter-free tensor factor and PI2735C applies. No density matrix on the infinite thermal complement is needed.
+
+## TE2736C · PROVED · Signed moment
+After a relative phase choice consider direction X. Define S as minus the product over orbital indices 0,1 of the difference of occupancies in the two splitter outputs. It is zero unless exactly one electron of each index is detected. In the P basis it is minus the product of two hoppings a*(P_Aj)a(P_Bj)+h.c. for j=0,1. On the ideal logical block this measures logical X by PI2735D. Reversal of output convention only changes its sign.
+
+The input derivative is (3/32)(|01〉〈10|+|10〉〈01|) in the logical two-electron block, zero elsewhere. Those configurations differ on all four incident occupations. Every term of S with even one exterior factor acts on fewer than four incident modes and has zero derivative by the occupation selection rule. The all-incident term has coefficient τ². Hence the absolute slope is exactly τ²·3/16 even if the exterior has internal coherences. No claim of a known zero intercept is required for Fisher information.
+
+## TE2736D · PROVED · Worst second moment
+S² is the projector onto one particle per index, invariant under the splitter. At the center U is diagonal in occupation order A0,A1,B0,B1. For each word x its mass is 3/32 for one per arm, 1/16 for a triple, 3/8 for the full word and zero otherwise. The diagonal measurement on P can ignore off-diagonal E entries: each local rotation and count commutes with the total number of U_i and E_i for every i. With identical incident bra and ket, the exterior words must match. For fixed words x,u each observed bit therefore equals x_i with probability τ and u_i otherwise, independently, by the two-port rotation in each fixed local number sector. Fermionic ordering signs do not affect these probabilities.
+
+Thus the second moment is a convex average over 16 exterior words. [Exhaustive rational enumeration](checks/) gives maximum 37763253/200000000, attained by vacuum. Since Fisher information dominates squared slope divided by variance by score Cauchy–Schwarz, the plus passive record has information at least 88209/493184. Relative to the entire minus field this is a factor at least 88209/30824 > 2.86. The lower bound is sharp for this passive setting with vacuum by PI2735E.
+
+## TE2736E · PROVED · Correlated admixture
+Post-design robustness test. Allow each pre-addition state to be a fixed mixture of the product model and an arbitrary extension of the same four-mode marginal, with extension fraction at most ε. Keep the same parameter-independent preparation rules. The success probability 1/4 is identical on both branches, so the fraction is unchanged. The extension need not factor. The outgoing state for any incident density is a positive linear trace-preserving image of that density because the inserted functional is linear before a constant normalization. For the scalar direction it can be simulated using the two eigenstates of that axis with probabilities (1±x)/2. Hence its information at zero is ≤1 and its signed slope has magnitude ≤1. Revealing the mixture flag bounds minus information above by (1−ε)/16+ε, also per copy for collective readout by simulating the product branch with the directional erasure label. On plus the second moment is ≤(1−ε)37763253/200000000+ε and the slope magnitude ≥(1−ε)τ²·3/16−ε when positive. At ε=1/50 their ratio of information bounds exceeds 1.53. This is a mixture condition, not a trace distance neighborhood.
+
+## TE2736F · PROVED · Scope
+The two product preparations agree on every restriction using at most three incident modes and the whole common exterior, by their parity marginals. The information gap persists despite thermal occupation outside U. It requires a preparation that separates the incident plane from the thermal state before the controlled additions. It does not prove that a local interaction produces this parity contrast or that uncalibrated exterior changes can be ignored. Arbitrary different extensions in E need not retain the matched exterior data.
+
+## TE2736G · NUMERICAL · Replay
+[Checks](checks/) evaluate the finite maximization and mixture margins. B–F DERIVED. Priority open.

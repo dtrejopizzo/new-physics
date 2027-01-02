@@ -1,0 +1,7 @@
+22 ppm d2 one info 5728 78118 46928 gram 999 peak2 146 slew2 301429
+hull bounds [3, 99544]
+gram,sea,one,I ppm [99267, 149442, -49966, 2477, 51168, -9585, 363488, 21724]
+d2 ppm 12338
+100 upper ceil, lower floor in billionths 1737609 2044570 ratio floor 1176 per mille
+with 10000 off attempts upper billionths 1930677
+85 upper ceil, lower floor in billionths 1746651 1816527 ratio floor 1040 per mille

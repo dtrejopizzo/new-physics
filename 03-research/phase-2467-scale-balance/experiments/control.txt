@@ -1,0 +1,1 @@
+49 powers, 100 allocations and 400 product inequalities

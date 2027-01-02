@@ -1,0 +1,3 @@
+null, alternative lower, threshold 8/25 1531/4000 351/1000
+false alarm and joint failure upper ppm 7 445
+control caps 7 and 460 in scaled units

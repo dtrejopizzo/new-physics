@@ -1,0 +1,1 @@
+loss 42987/25 null exponent > 7, coordinate exponents > 11, wedge exponents > 4.4

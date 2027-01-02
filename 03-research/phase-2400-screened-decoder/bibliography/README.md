@@ -1,0 +1,2 @@
+# bibliography
+Phase 2400. After design. 2027-01-01 local GS physics index /tmp/1828-physics-audit.md searched for composite pulses and screened Coulomb titles. Dridi et al. (2020) Robust control of a NOT gate by composite pulses [preprint](https://arxiv.org/abs/2001.05441), related control title only. Local context, routes and project searched for screened interaction, Yukawa and composite pulse, including [2158](../../phase-2158-positive-loops/DESIGN.md). Randomized compiling treated as standard. Full texts and priority open.

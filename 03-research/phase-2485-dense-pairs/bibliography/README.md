@@ -1,0 +1,3 @@
+# bibliography
+Phase 2485 local bibliography. Read after design.
+2027-01-01. Reviewed routes. Repository and 01-context searched for dense signs, clique converse, clique signs, random skew and sign matrix. FD2460 supplies the feedback and quotient method. AW2459D uses one diffuse alternative for loss calibration. GS physics snapshot /tmp/1828-physics-audit.md screened for fermionic.*tomography. Andrew Zhao, Nicholas C. Rubin and Akimasa Miyake, [Fermionic partial tomography via classical shadows](https://arxiv.org/abs/2010.16094), 2020 preprint title lead only. No external theorem imported. Full text, citation comparison and independent priority remain open.

@@ -1,0 +1,3 @@
+# bibliography
+Local phase 2491 bibliography. Read after design.
+2027-01-01. Routes reviewed. Repository and 01-context searched for critical charge, phase bispectrum, replica visibility and high harmonic pilots. CR2490D and RD2417 are direct comparators. GS physics snapshot /tmp/1828-physics-audit.md screened for superselection. Asmita Kumari and Ujjwal Sen, Steering inequality for pairs of particle-number-superselection-rule restricted states (arXiv 2112.10452), preprint title lead only. Full texts and independent priority open, especially multi-copy phase references and lossy interferometry. No external theorem imported.

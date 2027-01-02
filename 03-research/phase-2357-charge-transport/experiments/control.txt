@@ -1,0 +1,1 @@
+4096 basis states; local, total six, lost local flags (64, 924, 16)

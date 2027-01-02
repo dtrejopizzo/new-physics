@@ -1,0 +1,4 @@
+# bibliography
+Phase 2929 local bibliography for flagged record. Read after design.
+
+2027-01-02. GS cached physics index query bit-flip averaging. Retrieved idx/2106 and tex/2106/arXiv_src_2106_036.tex.tar.xz, 2106.05800/Measurement_Error_Smoothing_Paper.tex SHA256 0ab8f7c5322672d276adccdca73855af47ba54db4c858051af719f092ec09de3 and supplement.tex 848e42f979d5f47d6e134af2f3156b6ff7048a9be8f95eeb6644bb0d62c947b6. Alistair W. R. Smith, Kiran E. Khosla, Chris N. Self and M. S. Kim, [Qubit Readout Error Mitigation with Bit-flip Averaging](https://doi.org/10.48550/arXiv.2106.05800), 2021 preprint, revision unspecified. CITED / KNOWN — main lines 57, 68 and figure caption 89 randomize before measurement to symmetrize readout. Here a trusted classical encoder acts after occupation reporting. Targeted comparison of full downloaded source. No priority claim for random error detection or the statistical combination.

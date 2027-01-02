@@ -1,0 +1,38 @@
+# Advance information about both the basis and the sign
+## Record check
+[Design](DESIGN.md), [screen](bibliography/), [axis frontier](../phase-2944-leakage-frontier/LAW.md), [sphere](../phase-2943-spherical-challenge/LAW.md). Reopen 2944-7 with the joint constraint. Reallocate tasks after screening bounds, before data. No priority claim.
+
+## JL2945A · CONDITIONAL · Interface
+At each past history K is fresh and uniform, ξ an independent fair sign. Allow a classical message L generated from the whole label X=(K,ξ) and public history only, with I(X;L)≤I₀ nats under that history. This permits sign bias conditional on both L and K. No additional quantum input, parameter-dependent leakage kernel, intertrial quantum memory or early command. Retain the timed order, omission score and physical noise model of LF2944. The parity counterexample there costs log 2 nats jointly. Grant the immediate reader the perfect encoded qubit on validation. A common intervening channel can be absorbed into its POVM.
+
+## JL2945B · PROVED · Continuous variational formula
+For ideal spherical inputs and 0<c<1 let a strategy S consist of an immediate POVM and responses after the direction is announced. Let q_S(k,ξ) be its expected score ξB−c|B| at the given label, averaging quantum outcome randomness before exponentiating. Define
+
+    Z*(β)=sup_S E_X exp(β q_S(X)),     β>0.
+
+The optimal mean under joint budget I₀>0 is inf_{β>0}(I₀+log Z*(β))/β. To see the upper bound apply the entropy inequality conditional on each L with its strategy. For the reverse penalized bound take a fixed S and rotate it by a uniform group element g. Use ordinary rotations and the simultaneous reversal (k,ξ)↦(−k,−ξ), which leaves the state unchanged and reverses the answer sign. This group is transitive on labels and preserves their law. Draw the message g with density proportional to exp(β q_S(g⁻¹X)) relative to Haar measure. The denominator is the same for every X and the message marginal is Haar. Applying the transformed strategy makes β times reward minus information exactly log E exp(β q_S). Taking suprema proves the penalized identity. The constrained value is finite, nondecreasing and concave by time sharing with an independent public selector. At a positive budget any positive supporting slope gives the formula by its reciprocal. For zero slope the value equals the unrestricted supremum, which is 1−c by sending ξ. Taking β to infinity then gives equality by the upper bound on scores.
+
+This optimization only needs at most four POVM outcomes. Write effects as weights times I+m·σ, with mean vector zero. For finitely many vectors and fixed response functions the objective is convex in the weights, hence maximized at a vertex with at most four positive weights by the four equality constraints. General POVMs can first be binned by Bloch vectors into sets of diameter ε, replacing each vector by its conditional mean and averaging response probabilities within the bin with half-trace weights. Score changes by at most (1+c)ε uniformly by the Born formula. This proves the supremum reduction by continuity. For fixed effects the response at each direction can be chosen by maximizing the two-sign exponential average over finitely many deterministic response lists by convexity. This formula does not presume optimality of projective measurements.
+
+## JL2945C · PROVED · Strict cost of joint leakage
+Fix a projective axis m and x=|m·k|. Ordinary symmetric reporting realizes both conditional means equal to f(x)=(x−c)₊. Alternatively report +1 only on the outcome pointing towards k, abstaining otherwise. Its two conditional means are (1−c)(1+x)/2 and −(1+c)(1−x)/2. At x=c the exponential average for this alternative is cosh(β(1−c²)/2)>1. Choosing the larger of the symmetric and one-sided averages improves the moment on an interval for every β>0. Hence Z* strictly exceeds LF2944B's moment. Strictness survives minimization for finite positive budgets: the axis objective diverges at zero, tends to 1−c at infinity and has minimum strictly below 1−c. Any sequence approaching that minimum lies in a compact interior interval, where the continuous improved projective moment has a uniformly positive gap. This establishes a strict comparison of optimal continuous scores, not a finite grid attack.
+
+## JL2945D · PROVED · Explicit converse for the grid
+Put a=1−c. At a fixed direction each conditional mean is at most a and the mean of the two is at most the POVM half-trace average of f(|m·k|), by optimizing the equal-prior sign decision at each outcome. Call that upper bound F. Convexity and monotonicity imply the average exponential is at most
+
+    h(F)=[exp(βa)+exp(β(2F−a))]/2.
+
+Indeed maximize by raising the sum to 2F and taking the most unequal allowed pair. Jensen bounds h(F) by the average of h(f). For uniform k a unit m maximizes this integral, giving
+
+    Z_bar=[exp(βa)+c exp(−βa)+sinh(βa)/β]/2.
+
+For the finite challenge, h composed with f of the absolute projection is convex and β exp(βa)-Lipschitz on the unit ball. Thus the centroid proof SC2943D increases the moment by at most β exp(βa) times its rounding allowance plus the same coefficient times .001 of antipodal preparation error. This argument works for every fixed strategy under the original uniform prior, before applying conditional relative entropy. Therefore an immediate score bound is (I₀+Z_bar−1)/β plus exp(βa) times the total direction allowance. No posterior independence of sign was used.
+
+## JL2945E · PROVED · Estimation with biased labels
+At the hard estimation point grant survival and include the revealed full label in the classical record. Conditional on the message, fix the POVM. For each label its successful Fisher trace is the half-trace average of m_K²/(1+ξ θ_j m_K), in [0,1/(1−R)]. Under the uniform label average it is ≤.5/(1−R²) by LA2941B. Replacing uniform by the posterior costs at most the range times TV, hence on averaging at most √(I₀/2)/(1−R) by Pinsker. Message and label probabilities themselves do not depend on θ at fixed history. Multiply by survival and sum over targets as in LA2941C. The honest receiver ignores L and uses the unchanged signed-pilot procedure.
+
+## JL2945F · NUMERICAL · Priced allocation
+[Exact replay](checks/control.py) and [output](experiments/control.txt) use I₀=.00032 nats per history, β=.13, c=.8 and stake .09. The moment calculation uses a geometric remainder for the positive exponential, alternating upper sum for the negative exponential and reciprocal bound in sinh. With 512 by 128 directions, the validation ceiling is below .027542. Use the product proof of SC2943F with this ceiling. The original 12500 validation slots gave an uninformative miss bound above one. Instead spend 30500 on validation, 10000 on pilot and 32000 on targets split equally. The same .948 honest contrast and LF2944D–E gate and delay conditions give false certification below .010009 and miss below .030976. Immediate continuous minimax risk exceeds .000736 and stored risk is below .000652 using LA2941D with 16000 targets per coordinate. All comparisons include thermal transfer and 72500 attempts, at most 290000 occupation readings. These are fixed-schedule bounds, not a guarantee for a device conditional on passing.
+
+## JL2945G · OPEN · Physical meaning
+The joint information bound is imposed, not learned from the outcomes. It also does not describe an arbitrary coherent side register interacting with the incoming pair. Test whether energy-limited physical side modes suffice to give a conditional certificate while allowing joint pre-deadline measurements. The continuous variational formula does not solve the finite optimal design problem.

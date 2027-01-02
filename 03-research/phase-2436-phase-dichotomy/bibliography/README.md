@@ -1,0 +1,2 @@
+# bibliography
+Phase 2436. After design. 2027-01-01 GS physics snapshot /tmp/1828-physics-audit.md searched for correlated dephasing and rank-one subspace titles. Qi and Ng (2020) [Randomized benchmarking in the presence of time-correlated dephasing noise](https://arxiv.org/abs/2010.11498), adjacent title only. Project including routes and context screened for passive conic, reducible quadric and factorable relation. No mathematical priority or full-text clearance.

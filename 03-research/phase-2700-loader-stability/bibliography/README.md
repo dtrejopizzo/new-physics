@@ -1,0 +1,2 @@
+# Storage noise
+Read after design. 2027-01-01 GS physics index cache 1828-physics-audit.md searched for electron dephasing and decoherence. Nahid Talebi and Iva Březinová, [Exchange-Mediated Mutual Correlation and Dephasing in Free-Electron and Light Interactions](https://arxiv.org/abs/2102.07439), 2021 preprint metadata only. Different interaction, no storage parameter inferred. Local waveform and second harmonic search including context found 2679 on phase schedules. No outside theorem imported. Priority on adaptive Bayesian risk and passive storage stability remains open.

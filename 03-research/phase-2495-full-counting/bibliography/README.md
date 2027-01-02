@@ -1,0 +1,3 @@
+# bibliography
+Phase 2495 local bibliography. Read after design.
+2027-01-01. Local GS physics index snapshot /tmp/1828-physics-audit.md screened for linear optics and discrimination. Tomohiro Yamazaki, Rikizo Ikuta and Takashi Yamamoto, Stabilizer formalism in linear optics and application to Bell-state discrimination (2023, arXiv 2301.06551), title lead only. No borrowed theorem. Full text, first-order photodetection criteria and independent priority remain open. Phase 1456 design uses decomposable effects and feedback for a different source. Here use only first occupation moments of a fixed output basis.

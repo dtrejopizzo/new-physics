@@ -1,0 +1,6 @@
+null ppm upper 24311
+miss ppm upper 223
+angles ppm upper 6490
+miss or angles ppm upper 6712
+small transfer null ppm upper 28321
+strong miss or angles ppm upper 33528

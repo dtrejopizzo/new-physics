@@ -1,0 +1,2 @@
+# Bibliography
+2027-01-01. Project and context search for weak reference, unequal visibilities and weak anchor surfaced [2100](../../phase-2100-priced-filters/LAW.md) on different gains. GS cached physics index 1828-physics-audit.md quantum phase reference and reference frame with phase queries returned no matching titles. Broader quantum reference frame hit 2004.14292. No external theorem used. Full text and priority open. Read after design.

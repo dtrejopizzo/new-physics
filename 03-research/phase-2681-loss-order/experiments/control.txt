@@ -1,0 +1,3 @@
+paired upstream < passive optimum < paired downstream at 1/4
+placement factor 256/49
+820 exact transmission pairs OK

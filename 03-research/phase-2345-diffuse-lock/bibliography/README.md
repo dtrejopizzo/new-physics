@@ -1,0 +1,2 @@
+# bibliography
+Phase 2345. After design. 2027-01-01 GS local physics snapshot 1828-physics-audit.md screened for random subspaces. Benoît Collins and Félix Parraud, [Concentration estimates for random subspaces of a tensor product, and application to Quantum Information Theory](https://arxiv.org/abs/2012.00159), 2020, metadata only. Different objective. Live refresh, full texts and priority pending.

@@ -1,0 +1,2 @@
+boundary ratio 289/49
+conservative Fisher ratio exceeds 5: 30861875/5625296

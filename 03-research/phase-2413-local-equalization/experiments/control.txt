@@ -1,0 +1,2 @@
+reflection checked for all 1025 inputs, 2050 stopping times
+risk surcharge below 1e-8, upstream risk above .999999

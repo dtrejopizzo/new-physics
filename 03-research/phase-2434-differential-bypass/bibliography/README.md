@@ -1,0 +1,2 @@
+# bibliography
+Phase 2434. After design. 2027-01-01 GS physics snapshot /tmp/1828-physics-audit.md searched for extended Hubbard model. Yoshida, Takemori and Mizukami (2024) [Ab initio extended Hubbard model of short polyenes for efficient quantum computing](https://arxiv.org/abs/2404.01623), distant title only. Project including routes and context screened for idle path, residual bypass and site bypass. Priority and full texts open.

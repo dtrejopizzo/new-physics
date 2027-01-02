@@ -1,0 +1,1 @@
+16 columns verified: filtered operator maps 1100 to 0011 with sign +1 only

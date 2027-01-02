@@ -1,0 +1,2 @@
+count identities OK, necessary threshold in (.917,.918)
+risk < .024, local errors < .00004, expected ancillary number <= 120

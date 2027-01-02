@@ -1,0 +1,2 @@
+# bibliography
+Phase 2439. After design. 2027-01-01 GS physics snapshot /tmp/1828-physics-audit.md searched for adaptive tomography. Moiseevskiy et al. (2020) [Experimental adaptive quantum state tomography based on rank-preserving transformations](https://arxiv.org/abs/2008.01691), adjacent title only. Project, context and routes searched for adaptive Gram, rare frames and relative Gram. Priority and full texts open.

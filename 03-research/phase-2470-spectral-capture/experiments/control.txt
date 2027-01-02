@@ -1,0 +1,1 @@
+4200 spectral fits, 1000 Schur costs and 49 powers

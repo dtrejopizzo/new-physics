@@ -1,0 +1,7 @@
+third hit grid 262144 273815
+last hit caps verified
+one-hit continuation upper in millionths 92376
+one-hit continuation upper in millionths 181541
+one-hit continuation upper in millionths 275729
+one-hit continuation upper in millionths 395751
+price lower in millionths 398596

@@ -1,0 +1,2 @@
+decoder time 516 score error upper in millionths 5284
+tilted monitor risk > .999, protected conditional risk < .026

@@ -1,0 +1,3 @@
+gain lower (millionths) 913065 radius upper (millionths) 233320
+gain lower (millionths) 838356 radius upper (millionths) 284163
+gain lower (millionths) 741787 radius upper (millionths) 380979

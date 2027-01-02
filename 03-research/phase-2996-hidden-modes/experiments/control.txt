@@ -1,0 +1,1 @@
+15625 pairing tests, angular tolerance .22, mean > .579, miss exponent > 2.6

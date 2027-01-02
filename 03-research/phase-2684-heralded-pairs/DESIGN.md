@@ -1,0 +1,3 @@
+# Design
+## Record check
+[Local model](../phase-2683-disk-holevo/LAW.md), [references](bibliography/). Test the rival that separate adaptive strategies catch up when every attempt and standard is charged. Equal incident transmission 0.8 through 1, radius 0.1, WT=2000, 92000 unknown and 8000 reference copies. Preliminary arithmetic selected this split and a common source phase jitter floor of 0.995. Use a number flag and pair consecutive successes, including zero and odd counts in the risk. Control spectator contamination via a finite-rank rotation. Compare by rational bounds. Ideal number flag and quantum memory.

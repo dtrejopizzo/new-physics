@@ -1,0 +1,4 @@
+# bibliography
+Phase 3001 local bibliography for global design. Read after design.
+
+2027-01-02. GS live index 2610 listing failed reauthentication. Rechecked the cached GS physics index, exact ID and abstract of Juan Sumaya-Martínez, Omar Olmos-López and Jorge Mulia Rodríguez, Fisher-Information Certification from Bell Statistics: CHSH Bounds, Information Loss, and Finite-Data Guarantees (2026 [preprint](https://doi.org/10.48550/arXiv.2610.16702), revision unspecified). Abstract sentences 3–5 cover information inequalities, compression hierarchy and the metrological cost of maximal violation. No full-text file under the ID found in the top two temporary directory levels. The abstract cannot settle equivalence to this constrained two-parameter design. Local route and context search for Fisher and Bernstein. Priority OPEN including optimal experimental design literature.

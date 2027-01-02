@@ -1,0 +1,2 @@
+efficiency 4/5 upper as fraction of eta squared times p, scaled up by 10000 3695
+efficiency 1 upper as fraction of eta squared times p, scaled up by 10000 4432

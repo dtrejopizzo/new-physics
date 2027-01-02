@@ -1,0 +1,2 @@
+# bibliography
+Phase 2401. After design. 2027-01-01 local GS physics index /tmp/1828-physics-audit.md title searches for randomized compiling and Pauli twirl. Hashim et al. (2020), Randomized compiling for scalable quantum computing on a noisy superconducting quantum processor [preprint](https://arxiv.org/abs/2010.00215), related title only. Local routes, project and context searched for fixed coupler, Pauli twirl and randomized compiling. Standard twirling not claimed original. Full text and priority open.

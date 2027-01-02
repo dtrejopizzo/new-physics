@@ -1,0 +1,3 @@
+# Detuning sequences
+Read after design. 2027-01-01, GS physics index 1828-physics-audit, pulse trains and polychromatic control. Retrieved full Ivanov.Torosov.Vitanov.tex from gs://arxiv-kb-tex/tex/2204/arXiv_src_2204_015.tex.tar.xz SHA256 ad27fc23f5cae267cd2986e5cc8ced0020d439e953bb27e82373d3e0aed1e1fd.
+CITED / KNOWN — Svetoslav S. Ivanov, Boyan T. Torosov and Nikolay V. Vitanov, High-fidelity quantum control by polychromatic pulse trains (2022 preprint [2204.02147](https://arxiv.org/abs/2204.02147), GS revision unspecified), lines 114 and 144. Detuning used to control composite sequences. Priority for the endpoint-constrained robust design remains open.

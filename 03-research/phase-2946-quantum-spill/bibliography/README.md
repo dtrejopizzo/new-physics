@@ -1,0 +1,4 @@
+# bibliography
+Phase 2946 local bibliography for quantum spill. Read after design.
+
+2027-01-02. GS cached physics index searches energy constraint, prepare and measure, semi-device energy. Queried idx/2608, retrieved tex/2608/arXiv_src_2608_165.tex.tar.xz, 2608.27357/main.tex SHA256 17deae8e07919a7b2ab134bad75412cab3898d28ac7336c4db83192d916c9e3d. Shashank Kumar Ranu, Lewis Wooltorton, Alastair A. Abbott and Omar Fawzi, [Randomness can be certified in energy-constrained semi-device-independent scenarios](https://doi.org/10.48550/arXiv.2608.27357), 2026 preprint, revision unspecified. CITED / KNOWN — lines 84–90 impose a common ground-state overlap and relate it to mean photon number. Here the constraint concerns auxiliary modes only. Full source retrieved, targeted comparison. No randomness or security conclusion transferred. Independent priority review open.

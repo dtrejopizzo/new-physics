@@ -1,0 +1,7 @@
+risk lower floor and upper ceiling in 1e-12 201123571 200524337
+phase chord upper in 1e-9 812527
+terminal bounds grid passed
+transmission and eight-leaf optimum 1/5 7/225
+transmission and eight-leaf optimum 1/2 5/24
+transmission and eight-leaf optimum 4/5 44/75
+transmission and eight-leaf optimum 1 1

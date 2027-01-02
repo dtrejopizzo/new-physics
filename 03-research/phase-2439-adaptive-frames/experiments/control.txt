@@ -1,0 +1,1 @@
+25 coordinates, 1001 elimination margins and 49 exponent tests passed

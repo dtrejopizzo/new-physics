@@ -1,0 +1,3 @@
+u times 10^15 between 984501525611180 984501525611181
+joint capacity 725/39 prefix action ceiling 1521/2000
+uniform intensity ceiling ppm 983640

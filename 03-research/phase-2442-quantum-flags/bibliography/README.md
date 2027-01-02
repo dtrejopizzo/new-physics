@@ -1,0 +1,2 @@
+# bibliography
+Phase 2442. After design. 2027-01-01 GS physics snapshot /tmp/1828-physics-audit.md searched for symmetric logarithmic derivatives and quantum state discrimination. Bullock and Heinosaari (2020) [Quantum State Discrimination via Repeated Measurements and the Rule of Three](https://arxiv.org/abs/2001.10559), adjacent title only. Project, context and routes screened for quantum flags and collective environment records. Full texts and priority open.

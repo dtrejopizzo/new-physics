@@ -1,0 +1,2 @@
+# bibliography
+Phase 2407. After design. 2027-01-01 local GS physics index /tmp/1828-physics-audit.md searched for doublon and repulsively bound titles. Paul and Mishra (2024) Realizing non-trivial doublon formation using a quantum computer [preprint](https://arxiv.org/abs/2403.02229), title only. Local routes, context and project searched for doublon, superexchange and repulsively bound. Standard dimer revival and Zeno effects not claimed original. Priority and full texts pending.

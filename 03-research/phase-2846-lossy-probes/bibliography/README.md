@@ -1,0 +1,2 @@
+# Bibliography
+2027-01-02 GS cached physics index /tmp/1828-physics-audit.md title screen for unitary discrimination, noisy and lossy quantum metrology. Xiaowei Huang and Lvzhou Li, Query complexity of unitary operation discrimination, preprint 2012.02944 (2020), neighboring lossless problem. Noisy quantum metrology enhanced by continuous nondemolition measurement was another title hit. No external theorem imported. Versions, full TeX, channel-extension literature and priority remain open. Read after design.

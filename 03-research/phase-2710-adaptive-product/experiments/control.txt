@@ -1,0 +1,1 @@
+adaptive to fixed leading gain ratio at least 31703699/31190400

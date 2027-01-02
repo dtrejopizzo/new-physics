@@ -1,0 +1,8 @@
+visibility milli 640 arm cosine ppb floor 996844016
+visibility milli 642 arm cosine ppb floor 996867944
+visibility milli 644 arm cosine ppb floor 996891451
+visibility milli 646 arm cosine ppb floor 996914547
+visibility milli 648 arm cosine ppb floor 996937245
+visibility milli 650 arm cosine ppb floor 996959554
+upper ppb 25341060 lower ppb 25861024
+unit drift upper ppb 25581070

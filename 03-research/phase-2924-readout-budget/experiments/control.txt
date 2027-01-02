@@ -1,0 +1,5 @@
+16 strings and 64 ordering controls passed
+cap 290000 mean ceiling 3601/1250 tail upper ppb 10
+upper ceiling, lower floor times 1e12 200524479 201123571
+cap 267000 mean ceiling 3307/1250 tail upper ppb 1
+upper ceiling, lower floor times 1e12 200524337 201123571

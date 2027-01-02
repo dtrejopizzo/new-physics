@@ -1,0 +1,4 @@
+# bibliography
+Phase 2925 local bibliography for thermal emitter. Read after design.
+
+2027-01-02. GS cached physics index 1828-physics-audit.md, queries single electron pump, leviton, flying qubits, waveguide state transfer. Retrieved GS tex/2011/arXiv_src_2011_032.tex.tar.xz, 2011.05667/Input-to-Cavity-Paper.tex SHA256 ceec145b9e58d935847950d4fdcf0a0c9afca62d8a17868022537e693933bca3. Eric Chatterjee, Daniel Soh and Matt Eichenfield, [Optimal Quantum Transfer from Input Flying Qubit to Lossy Quantum Memory](https://doi.org/10.48550/arXiv.2011.05667), 2020 preprint, revision unspecified. Lines 196–209 express coupling in terms of incident flux and memory amplitude in a resonator model. Retrieved full source and inspected targeted equations. No transfer of experimental capabilities to fermions or claim of priority. Compare [2740 B–D](../../phase-2740-causal-memory/LAW.md).

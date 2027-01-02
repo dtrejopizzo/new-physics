@@ -1,0 +1,1 @@
+frequency upper / W 32444/2625 imaginary magnitude lower 43664803/100000000 gain lower / D 20434116/244140625

@@ -1,0 +1,1 @@
+16 CAR columns, both squares, 294 factorizations and exponent gap passed

@@ -1,0 +1,3 @@
+overlap upper 8943/200000 signal risk lower 9603639642391999/16000000000000000 joint risk < .014
+peak < 665000 slew < 209000000000 latency 350001/50000
+full box center information ratio > 1017 /1000

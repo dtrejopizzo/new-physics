@@ -1,0 +1,2 @@
+# bibliography
+Phase 2368. After design. 2027-01-01 GS local physics snapshot 1828-physics-audit.md. Reeh-Schlieder and modular Hamiltonian fermion title queries. Pachon (2026), [Galilean Reeh-Schlieder obstruction in the vacuum and the thermal Reeh-Schlieder property](https://arxiv.org/abs/2604.26271), title only, different setting. Paper 02 Appendix A eq:lambda used for sign and normalization. No live refresh or full external source comparison. Priority open in finite Hilbert transforms, quantitative localization and energy inequalities.

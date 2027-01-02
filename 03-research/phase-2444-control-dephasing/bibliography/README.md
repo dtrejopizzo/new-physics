@@ -1,0 +1,2 @@
+# bibliography
+Phase 2444. After design. 2027-01-01 GS physics snapshot /tmp/1828-physics-audit.md searched for partial dephasing and dephasing noise. Ribeiro (2020) [Thermalization and entropy production of a 1D bipartite fermionic lattice under influence of a dephasing noise](https://arxiv.org/abs/2002.09557), adjacent title only. Project including routes and context searched for partial decoherence, control dephasing and dephased herald. Priority and full texts open.

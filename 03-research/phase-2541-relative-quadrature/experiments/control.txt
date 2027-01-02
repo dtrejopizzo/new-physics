@@ -1,0 +1,3 @@
+hit ppm floor 58329 tail exponent floor x100 808
+hit ppm floor 201713 tail exponent floor x100 1043
+joint ppm upper 1346

@@ -1,0 +1,3 @@
+attempts 100000 zero events 20000
+coordinate residual 23/250 radius below .163 at coverage at least .95
+proxy within one percent of optimum

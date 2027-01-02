@@ -1,0 +1,2 @@
+# bibliography
+Phase 2348. After design. 2027-01-01 local GS physics snapshot 1828-physics-audit.md screened for quantum eraser, which-path electron and electronic eraser titles. Tabish Qureshi, [The Delayed-Choice Quantum Eraser Leaves No Choice](https://arxiv.org/abs/2010.00049), 2020, metadata only. Erasure is established context. Live refresh, full texts, trace-norm priority and independent audit pending.

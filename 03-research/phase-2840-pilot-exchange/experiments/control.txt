@@ -1,0 +1,6 @@
+base trillionths floor 2050119290
+diagonal trillionths floor 5857953
+off diagonal trillionths floor 1944103
+cross trillionths floor 827278
+clipping trillionths floor 5946895
+risk trillionths floor 2035543059

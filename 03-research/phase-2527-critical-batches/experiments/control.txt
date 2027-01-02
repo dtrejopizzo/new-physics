@@ -1,0 +1,6 @@
+1 3 fibres OK
+2 14 fibres OK
+3 53 fibres OK
+4 188 fibres OK
+5 647 fibres OK
+19 sparse ratios OK

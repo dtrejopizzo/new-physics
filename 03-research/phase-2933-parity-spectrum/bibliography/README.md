@@ -1,0 +1,4 @@
+# bibliography
+Phase 2933 local bibliography for parity spectrum. Read after design.
+
+2027-01-02. GS cached physics index searches Johnson graph, association scheme, harmonic multilinear, Boolean slice. Read idx/2112 and retrieved tex/2112/arXiv_src_2112_026.tex.tar.xz, 2112.03744/main.tex SHA256 4c3b2e18b3402dc56f6e97e5b0a1ca5f8608d53091300f21e571550f28f97dab. Hajime Tanaka, Mohamed Sabri and Renato Portugal, [Spatial Search on Johnson Graphs by Discrete-Time Quantum Walk](https://doi.org/10.48550/arXiv.2112.03744), 2021 preprint, revision unspecified. CITED / KNOWN — lines 222–227, eigenvalues equation, give adjacency eigenvalue −k at index k. The distance-one factor below divides by degree k² at n=2k. Retrieved full text, inspected spectral passage. The combinatorics should be presumed prior. Dedicated statistics and priority review outstanding.

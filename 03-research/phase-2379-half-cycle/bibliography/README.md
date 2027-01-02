@@ -1,0 +1,2 @@
+# bibliography
+Phase 2379. After design. 2027-01-01 GS local physics snapshot 1828-physics-audit.md. Multiparameter interferometry title query. Li et al. (2024), [2404.07509](https://arxiv.org/abs/2404.07509), cascaded interferometer title only. Routes and project searched for cycle parallelism and simultaneous routes. Compare [2206](../../phase-2206-lane-pooling/LAW.md) on lane pooling. No live refresh or full text comparison. Priority in closure interferometry, truncated moments and synchronization open.

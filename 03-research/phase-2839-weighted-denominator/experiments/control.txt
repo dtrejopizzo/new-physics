@@ -1,0 +1,11 @@
+curvature 771
+combined error upper trillionths 5319300
+midpoint ideal information millionths 31966
+risk upper billionths 2330558
+midpoint signed lower billionths 31952424
+weighted denominator upper billionths 36272155
+clip upper trillionths 114560
+actual center risk lower trillionths 2033233297
+threshold millionths 35850 lower trillionths 2029263732
+threshold millionths 35860 lower trillionths 2028454011
+threshold millionths 35870 lower trillionths 2027641960

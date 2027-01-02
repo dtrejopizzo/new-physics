@@ -1,0 +1,4 @@
+degree 1 Gram entries 16 common weight 9/25
+degree 2 Gram entries 36 common weight 81/625
+degree 3 Gram entries 16 common weight 729/15625
+degree 4 Gram entries 1 common weight 6561/390625

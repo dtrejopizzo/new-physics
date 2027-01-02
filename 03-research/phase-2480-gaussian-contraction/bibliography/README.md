@@ -1,0 +1,3 @@
+# bibliography
+Phase 2480 local bibliography. Read after design.
+2027-01-01. Routes reviewed. Repository and 01-context searched for directional contraction, single weighted column, decoupled Gaussian and regularized contraction. RL2464, OB2477 and BE2479 supply the precursor methods. GS physics snapshot /tmp/1828-physics-audit.md screened for adaptive.*tomography and matrix concentration. Piotr Dulian and Adam Sawicki, [Matrix concentration inequalities and efficiency of random universal sets of quantum gates](https://arxiv.org/abs/2202.05371), preprint title lead only. No external theorem imported. Independent priority and full-text comparison open.

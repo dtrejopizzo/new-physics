@@ -1,0 +1,6 @@
+bundles 1 max preimages [1]
+bundles 2 max preimages [1, 2]
+bundles 3 max preimages [1, 2, 3]
+bundles 4 max preimages [1, 2, 3, 4]
+bundles 5 max preimages [1, 2, 3, 4, 5]
+bundles 6 max preimages [1, 2, 3, 4, 5, 6]

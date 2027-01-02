@@ -1,0 +1,4 @@
+# bibliography
+Phase 2938 local bibliography for transition law. Read after design.
+
+2027-01-02. GS cached physics searches hidden Markov, spectral Markov and nonreversible chains. Retrieved idx/2501 and tex/2501/arXiv_src_2501_048.tex.tar.xz, 2501.05868/paper_main.tex SHA256 e889a4d3b50f05f325eae31ec65c68ca1c392404945a9640d7450ce3787972c4. Baptiste Claudon, Jean-Philip Piquemal and Pierre Monmarché, [Quantum Speedup for Nonreversible Markov Chains](https://doi.org/10.48550/arXiv.2501.05868), 2025 preprint, revision unspecified. CITED / KNOWN — lines 129–133 discuss singular values of a nonreversible transition operator in a quantum algorithm. Different access model. Full source retrieved, targeted comparison only. See also [hidden readout](../../phase-2937-memory-rate/bibliography/). Statistical priority remains open.

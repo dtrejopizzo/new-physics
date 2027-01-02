@@ -1,0 +1,3 @@
+# bibliography
+Phase 2452 local bibliography. Read after design.
+2027-01-01. Searched routes, project and 01-context for unmatched efficiency, unmatched pilot and loss ambiguity. LC2451F is the zero-angle predecessor. GS physics snapshot /tmp/1828-physics-audit.md searched for calibration and detector in titles. Sujeet Pani, Duncan Earl and Francisco Elohim Becerra, [Effects of multi-photon states in the calibration of single-photon detectors based on a portable bi-photon source](https://arxiv.org/abs/2412.02566), 2024 preprint title lead only. No theorem imported. Full texts and priority open.

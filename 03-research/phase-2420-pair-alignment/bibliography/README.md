@@ -1,0 +1,2 @@
+# bibliography
+Phase 2420. After design. 2027-01-01 GS physics snapshot /tmp/1828-physics-audit.md searched for phase synchronization. Ma, Zheng and Zhang (2020) [Criterion of Quantum Phase Synchronization in Continuous Variable Systems by Local Measurement](https://arxiv.org/abs/2002.09156), title only, different setting. Project including routes and context screened for pairing alignment, star clique and replica alignment. Priority and full texts open.

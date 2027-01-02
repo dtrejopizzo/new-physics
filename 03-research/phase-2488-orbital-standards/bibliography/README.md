@@ -1,0 +1,3 @@
+# bibliography
+Local phase 2488 bibliography. Read after design.
+2027-01-01. Routes reviewed. Repository and 01-context searched for signal-side standard, diagonal attenuation, orbital calibration and loss standards. Phase 632 is an earlier standards lead. CP2487F supplies the source collision. GS physics snapshot /tmp/1828-physics-audit.md queried for loss.*estimation and estimation.*loss.*channel. N. Samantaray, J. C. F. Matthews and J. G. Rarity, [Poissonian twin beam states and the effect of symmetrical photon subtraction in loss estimations](https://arxiv.org/abs/2009.11586), preprint title lead only. Full texts and priority open. No external theorem used.

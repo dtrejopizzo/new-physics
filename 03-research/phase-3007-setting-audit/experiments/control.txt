@@ -1,0 +1,2 @@
+21 signed bits, partition identity n=2..6, clean expected checks < 1210
+oracle ratio upper millionths 962501

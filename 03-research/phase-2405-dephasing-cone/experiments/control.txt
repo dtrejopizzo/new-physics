@@ -1,0 +1,2 @@
+opposite phase TV upper per trial in billionths 51
+slow score error < .0064 at 5e-8; minimax risk > .999 at .12

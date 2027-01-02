@@ -1,0 +1,2 @@
+# bibliography
+Phase 2389. Read after design. GS local physics index /tmp/1828-physics-audit.md, 2027-01-01, correlated noise and collective dephasing titles. Kukita, Matsuzaki & Kondo (2021) Heisenberg-limited quantum metrology using collective dephasing [preprint](https://arxiv.org/abs/2103.11612), title match only. Local routes, context and project searched for partial common noise, logical visibility and memory attenuation. No full text or priority clearance.

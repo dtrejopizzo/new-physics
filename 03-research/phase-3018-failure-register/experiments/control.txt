@@ -1,0 +1,3 @@
+positive determinant margin through 500, total drift 869757/20000000
+200-block trace distance below 2e-12 conditional on M>=4
+even 10^24 blocks below 1/2 including rare flags by union bound

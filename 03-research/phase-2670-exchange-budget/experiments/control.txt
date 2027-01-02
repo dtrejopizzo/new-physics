@@ -1,0 +1,2 @@
+necessary sine above 0.463, sufficient 0.472
+short hold RMS exceeds 0.12

@@ -1,0 +1,3 @@
+# bibliography
+Phase 2487 local bibliography. Read after design.
+2027-01-01. Reviewed routes. Repository and 01-context searched for detector permutation, unequal efficiencies, mode-dependent loss, counter efficiencies, correlated erasure and joint survival. LE2413A–B already treats randomized routing under joint survival. PL2486 is the uniform comparator. GS physics snapshot /tmp/1828-physics-audit.md screened for detector.*efficien. Dario Gatto, Paolo Facchi and Vincenzo Tamma, [Heisenberg-limited estimation robust to detector inefficiency in a multi-parameter Mach-Zehnder network with squeezed light](https://arxiv.org/abs/2104.02417), preprint title lead only. No external theorem imported. Full texts and independent priority open.

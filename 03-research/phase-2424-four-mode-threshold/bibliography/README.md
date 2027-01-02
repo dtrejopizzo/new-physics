@@ -1,0 +1,2 @@
+# bibliography
+Phase 2424. After design. 2027-01-01 GS physics snapshot /tmp/1828-physics-audit.md searched for Slater rank, fermionic entanglement and two-fermion titles. Figueiredo and Roditi (2025) [Squeezed states for Frenkel-like two-fermion composite bosons](https://arxiv.org/abs/2512.23867) is a distant title lead only. Project, context and routes searched for nondecomposable effects, four-mode pair exchange and Slater rank. See also [1062](../../phase-1062-passive-readout-obstruction/). Full texts, priority and hardware open.

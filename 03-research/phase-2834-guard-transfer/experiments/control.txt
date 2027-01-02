@@ -1,0 +1,5 @@
+impulse derivatives 406 839557
+boundary millionths 1736 56904098
+energy millionths 180402270
+scale error and ceiling billionths 1003807407 19427 34118061
+zero defect cap billionths 34011809

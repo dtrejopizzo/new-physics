@@ -1,0 +1,5 @@
+exact affine maximum 4 1
+exact affine maximum 8 2
+exact affine maximum 12 3
+affine information factors 25000 20833333325000/3333333333
+normalized joint cost gap exceeds 59071/250000

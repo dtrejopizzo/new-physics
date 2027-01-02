@@ -1,0 +1,3 @@
+axes 44/575 48/575
+gain relative to price ppm floor 886
+modified uniform ratio ppm ceiling 523881

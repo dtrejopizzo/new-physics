@@ -1,0 +1,2 @@
+# bibliography
+Phase 2421. After design. 2027-01-01 GS physics snapshot /tmp/1828-physics-audit.md searched for low-rank tomography. Qin, Jameson, Gong, Wakin and Zhu (2024) [Optimal Allocation of Pauli Measurements for Low-rank Quantum State Tomography](https://arxiv.org/abs/2411.04452), title lead only. Project including routes and context searched for rough profiles and neutral or pairing spikes. Full texts and priority open.

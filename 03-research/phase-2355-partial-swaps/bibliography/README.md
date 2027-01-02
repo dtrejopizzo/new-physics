@@ -1,0 +1,2 @@
+# bibliography
+Phase 2355. After design. 2027-01-01 GS local physics snapshot 1828-physics-audit.md screened for coherent errors and randomized compiling. Akel Hashim et al., [Randomized compiling for scalable quantum computing on a noisy superconducting quantum processor](https://arxiv.org/abs/2010.00215), 2020, metadata only. Random sign averaging is not claimed novel. Full texts, live refresh and priority pending.

@@ -1,0 +1,2 @@
+# bibliography
+Phase 2357. After design. 2027-01-01 local GS physics snapshot 1828-physics-audit.md screened for fermionic interferometry. Michael G. Jabbour and Nicolas J. Cerf, [Boson-fermion complementarity in a linear interferometer: An identity relating the determinant and permanent of a matrix](https://arxiv.org/abs/2312.17709), 2023, metadata only. Determinant action treated as standard. Full texts, live refresh and priority pending.

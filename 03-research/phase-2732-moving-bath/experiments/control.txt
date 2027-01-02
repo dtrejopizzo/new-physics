@@ -1,0 +1,1 @@
+moments 1 0 0 0 | harmonic 27/10054 | slope and recursion constants OK

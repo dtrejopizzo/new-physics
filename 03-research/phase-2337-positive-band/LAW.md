@@ -1,0 +1,32 @@
+# Spectral price of a simultaneous record
+## Record check
+[Design](DESIGN.md), [screen](bibliography/), [SS](../phase-2336-single-stream/LAW.md), [CP](../phase-2244-continuum-parity/LAW.md). Routes and project including context searched for carrier, positive energy, odd harmonics and superalgebraic decay. Unlike [2326](../phase-2326-common-carrier/LAW.md), price the source band of a six-group phase experiment. Post-design choices include square-root histograms, oscillatory alternatives and constants.
+
+## PB2337A · CONDITIONAL · Encoding
+Scale time x=t/T. Use CP2244A and SS2336A with f=√2 sin(πx) on (0,1), zero elsewhere, u'=f². Modulate all orbitals to angular carrier 2W/T and orthogonally project onto [W/T,3W/T] in frequency above the Fermi edge, normalizing each orbital separately with positive normalization. W≥12. The unknown is the preprojection phase z(u), not the pointwise phase after filtering. Assume the source supplies these normalized branches with original weights and visibility; no access to preparation failures. Rail labels ensure orthogonality. In a sharp filled sea these band modes are empty before injection. Route the band by an ideal spectral swap into empty auxiliary rails (pointwise unitary exchange on the band, identity outside). Thus the measured output has vacuum complement and the projected excitations. Restrict detection to the aperture after routing. The spectral swap is nonlocal in time. No finite slew or local extraction from an unfiltered sea is claimed. Keep the SS loss channel fixed given the ideal record, with q≥3/8 on full target reports; define the same channel on incomplete reports in both comparisons.
+
+## PB2337B · PROVED · Uniform perturbation
+Demodulate. Both f and fz have weak derivative norm ≤π+2<6 by endpoint zeros and the Lipschitz bound. Plancherel bounds the discarded norm by 6/W. Each normalized overlap with its original is at least √(1−36/W²). For either coherent sign the six-body overlap is at least (1−36/W²)^3 by rail orthogonality. The norm distance is at most δ=15/W since 2[1−(1−36/W²)^3]≤216/W². The same bound holds for purifications storing the mixture sign. For any POVM the squared distance of square-root probabilities is ≤δ² by applying the reverse triangle inequality to each effect square root and summing. Total variation is ≤δ by Cauchy–Schwarz. This compares per-shot laws with the unprojected modulated ideal, whose common carrier cancels in rotated signs and is included in matched modes.
+
+## PB2337C · PROVED · Exclusion
+The SS null bounds still hold on the trusted output. For W≥5000 the score range four costs at most 4δ in expectation. The nearest of 16 directions therefore has mean at least
+    (3/8)(.7(1−(22/112)²/2)−5/24)−4δ > 1/8+.04.
+At 40000 independent trials threshold 1/8 retains false rejection ≤16 exp(−12.5) and miss ≤exp(−8) by the SS bounded-score argument. This is a sufficient width only.
+
+## PB2337D · PROVED · Stable reconstruction
+Bin u equally into B cells and keep the four possible nonzero R values from SS, plus one pooled zero category. Let a,b,c be square-root vectors for ideal, projected and empirical frequencies. Then E||c−a||²≤2δ²+8B/N since each positive category contributes at most 1/N to E||c−b||² by dividing the variance by its probability (zero category count included via K−1 for K positive categories).
+
+Within bin j normalize each square-root subvector to unit norm, using any fixed unit probability root if empty. The distance of normalized c and a is ≤2||c_j−a_j||/||a_j|| by triangle inequality. Here ||a_j||²≥3/(8B). The conditional R means differ by at most four times that normalized distance by Cauchy–Schwarz. The ideal mean is v times the q-weighted bin average of z, of modulus ≥.8 cos(.5)≥.7. Take the direction of the empirical mean (one if zero). Its distance to the ideal direction is ≤2/.7 times the mean error. The ideal direction lies in the bin phase arc of length ≤1/B. Squaring and integrating gives risk at most
+    2/B² + 2(16/.7)²(8/3)(2δ²+8B/N).
+Hence W≥c₀ N^(1/3) and B=ceil(N^(1/3)) suffice for order N^(−2/3). The constants are loose; the earlier .044 guarantee is not inferred here.
+
+## PB2337E · PROVED · Sampling floor
+Even collective measurements cannot improve the exponent. Divide u into M=ceil(10 N^(1/3)) bins with independently signed triangular phases of slope magnitude one, zero at bin edges. Neighbors differ in orbital norm by at most M^(−3/2) from the bin height and mass. Projection contracts and normalization costs at most 2/√(1−36/W²)<3. Only one orbital changes, so purified single-copy distance is at most 3 M^(−3/2). For N copies the distance after aligning global phases is at most √N times that by 1−s^N≤N(1−s) for absolute overlap s. Thus neighboring total variation is below 1/2. Squared bin separation is ≥1/(12 M³) since 2 sin h≥h for tent height h. Nearest bin decoding incurs at least one quarter this loss on error; pairwise averaging over signs forces error ≥1/4 per bit. Summation gives risk ≥1/(192 M²).
+
+## PB2337F · PROVED · Bandwidth obstruction
+For any 0≤a<1/3 and W=O(N^a), choose a<b<1/3 and L=N^b. Take phases ±χ(x) sin(Lx)/L with a nonzero smooth bump supported inside (1/4,3/4), scaled so ||χ'||∞+||χ||∞≤1. These are 1-Lipschitz in u since u'≥1 there. Squared phasor separation is at least a constant times L^(−2) by 2|sin h|≥|h| for small h and averaging sin²(Lx) against χ²f² (integrate the double frequency by parts).
+
+The demodulated orbital difference is 2i f sin(χ sin(Lx)/L). For every fixed integer D its Fourier transform on |ξ|≤W is uniformly O_D(L^(−D)). Indeed Taylor-expand the outer sine through degree D with integrated remainder O_D(L^(−D−1)). Each odd power of the inner sine has only nonzero harmonics jL, separated from ξ by ≥L/2 eventually. Integrate the compact smooth coefficient against each harmonic by parts D times. Thus projected distance is O_D(√W L^(−D)); normalization costs at most three. Choose bD>(1+a)/2. By E the N-copy variation tends to zero. Nearest decoding forces worst risk at least a constant times N^(−2b), ruling out N^(−2/3). This matches the polynomial exponent only, not logarithmic factors or other source encodings.
+
+## PB2337G · NUMERICAL · Scope
+[Checks](checks/control.py) verify constants and odd harmonic exclusion for finite orders. This prices a source bandwidth, not detector slew. A finite causal realization and independent priority remain open.

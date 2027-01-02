@@ -1,0 +1,2 @@
+# bibliography
+Phase 2417. After design. 2027-01-01 GS physics snapshot /tmp/1828-physics-audit.md searched for superselection and reference frames. Kumari and Sen (2021), [Steering inequality for pairs of particle-number-superselection-rule restricted states](https://arxiv.org/abs/2112.10452), title lead only. Project including routes and context screened for replica visibility and replica phase drift. Full-text comparison and independent priority open.

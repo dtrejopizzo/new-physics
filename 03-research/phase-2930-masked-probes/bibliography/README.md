@@ -1,0 +1,4 @@
+# bibliography
+Phase 2930 local bibliography for masked probes. Read after design.
+
+2027-01-02. Searched GS cached physics index for nondemolition measurement and repetitive readout. Read idx/2307, retrieved tex/2307/arXiv_src_2307_099.tex.tar.xz, 2307.14103/main.tex, SHA256 916472c1a2459ed0a5c0a32a6a60b89eff1c4743d24bec7b1ac3f3c3586b4fef. Benjamin Joecker, Holly G. Stemp, Irene Fernández de Fuentes, Mark A. I. Johnson and Andrea Morello, [Error channels in quantum nondemolition measurements on spin systems](https://doi.org/10.48550/arXiv.2307.14103), 2023 preprint, version unspecified. CITED / KNOWN — lines 70–79 and 132–155 compare ideal conserved coupling with exchange-induced mixing. Full source downloaded, targeted comparison. This motivates checking commutation explicitly. Spin-device tolerances are not transferred. See also [capacitive projector](../../phase-2927-charge-loader/bibliography/). Priority open.

@@ -1,0 +1,4 @@
+# bibliography
+Phase 2964 local bibliography for drain access. Read after design.
+
+2027-01-02. GS cached physics index /tmp/1828-physics-audit.md queried environment-assisted metrology, monitoring and environment-assisted communication. GS idx/2003 to tex/2003/arXiv_src_2003_033.tex.tar.xz, 2003.09246/Reactivation_arXiv.tex SHA256 1314958bbb32fac58ce2481bf1b830b91c23c568ef3eee00863ee32f3e400db7. Stefano Pirandola, Carlo Ottaviani, Christian S. Jacobsen, Gaetana Spedalieri, Samuel L. Braunstein, Tobias Gehring and Ulrik L. Andersen, [Environment-assisted bosonic quantum communications](https://doi.org/10.48550/arXiv.2003.09246), 2020 preprint, revision unspecified. CITED abstract lines 18–23 concerns a relay and correlated bosonic noise. This is adjacent background only. Full source retrieved, targeted comparison. No transfer of a fermion result or priority clearance.

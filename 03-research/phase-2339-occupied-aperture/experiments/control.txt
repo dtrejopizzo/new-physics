@@ -1,0 +1,1 @@
+guard, thermal trace, root distance OK; score gap at least 68653/1792000

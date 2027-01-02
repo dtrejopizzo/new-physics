@@ -1,0 +1,7 @@
+mean upper milli 53177 cap 57
+mean upper milli 273182 cap 288
+overflow ppm upper 1
+gain floor ppm 911945
+bias upper ppm 11722
+radius 9/100 joint risk ppm upper 35853
+signal-only success ppm upper 4819

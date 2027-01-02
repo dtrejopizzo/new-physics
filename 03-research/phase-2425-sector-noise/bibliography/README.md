@@ -1,0 +1,2 @@
+# bibliography
+Phase 2425. After design. 2027-01-01 GS physics snapshot /tmp/1828-physics-audit.md screened for noisy POVMs and depolarizing titles. Takahashi, Takeuchi and Tani (2020) [Classically Simulating Quantum Circuits with Local Depolarizing Noise](https://arxiv.org/abs/2001.08373), distant title only. Project including routes and context searched for split-event leakage, leaky pair and sector depolarization. Full texts and priority open.

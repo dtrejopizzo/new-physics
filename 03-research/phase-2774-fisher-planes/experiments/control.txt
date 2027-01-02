@@ -1,0 +1,8 @@
+18 ppm d2 one info 137600 498482 176665 gram 999 peak2 102 slew2 302216
+24 ppm d2 one info 138963 499097 178194 gram 999 peak2 108 slew2 873038
+32 ppm d2 one info 139769 499452 179100 gram 999 peak2 112 slew2 2589612
+hull bounds [8, 1392448]
+150 info ppm lower and oracle upper 179027 178195
+100 info ppm lower and oracle upper 178931 178355
+85 info ppm lower and oracle upper 178847 178576
+75 info ppm lower and oracle upper 178741 178922

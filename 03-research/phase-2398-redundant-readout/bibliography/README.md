@@ -1,0 +1,2 @@
+# bibliography
+Phase 2398. After design. 2027-01-01 local GS physics index /tmp/1828-physics-audit.md searched for detection efficiency, detection loophole and loss-tolerant Bell titles. Sen et al. (2020) Detection loophole in measurement-device-independent entanglement witness [preprint](https://arxiv.org/abs/2004.09101), title only. Local routes, context and project searched for Eberhard, erasure handling and parity mapping. Standard detection thresholds and repetition coding not claimed original. Full text and priority open.

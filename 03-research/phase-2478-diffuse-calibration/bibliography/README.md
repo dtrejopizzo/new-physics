@@ -1,0 +1,3 @@
+# bibliography
+Local phase 2478 bibliography. Read after design.
+2027-01-01. Reviewed routes and searched project including 01-context for isotropic pair, neutral floor, diffuse neutral operator and template calibration. OB2477 supplies block training. GS physics snapshot /tmp/1828-physics-audit.md queried for low.rank.*tomography. Zhen Qin, Casey Jameson, Zhexuan Gong, Michael B. Wakin and Zhihui Zhu, [Optimal Allocation of Pauli Measurements for Low-rank Quantum State Tomography](https://arxiv.org/abs/2411.04452), preprint title lead only. No external theorem used. Full-text comparison and priority open.

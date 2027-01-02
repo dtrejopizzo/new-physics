@@ -1,0 +1,15 @@
+curvature 771
+combined error upper trillionths 5319300
+midpoint ideal information millionths 31966
+risk upper billionths 2330558
+midpoint signed lower billionths 31952424
+0 1995435
+1 1956618
+2 1984572
+3 1990434
+4 1986793
+5 1950760
+6 1880144
+7 1792071
+8 1692389
+nodes 567

@@ -1,0 +1,5 @@
+curvature 771
+combined error upper trillionths 5319300
+midpoint ideal information millionths 31966
+risk upper billionths 2330558
+midpoint signed lower billionths 31952424

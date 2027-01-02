@@ -1,0 +1,3 @@
+discrete phase derivative optimum 42/5
+discrete phase derivative optimum 84/25
+risk times squared response floor <= 2/525

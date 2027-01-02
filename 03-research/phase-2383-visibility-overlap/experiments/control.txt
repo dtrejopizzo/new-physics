@@ -1,0 +1,3 @@
+exponent lower thousandths 9826
+exponent lower thousandths 9287
+variance upper millionths 99429

@@ -1,0 +1,7 @@
+slots 5 cancelled oriented rows 24 capture exponent 10
+slots 7 cancelled oriented rows 120 capture exponent 14
+slots 9 cancelled oriented rows 560 capture exponent 18
+slots 11 cancelled oriented rows 2520 capture exponent 22
+occupation 1/2 odd weight 1/2
+occupation 3/4 odd weight 5/8
+occupation 99/100 odd weight 4901/5000

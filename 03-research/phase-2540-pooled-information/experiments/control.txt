@@ -1,0 +1,36 @@
+frequencies [(-2, 0), (-2, 2), (-1, -1), (-1, 1), (0, -2), (0, 0), (0, 2), (1, -1), (1, 1), (2, -2), (2, 0)]
+dark per axis, total pair probes 40 62502400
+Parity mean 42982 133959
+Parity contrast 161916 504634
+Walsh mean 24532 93904
+Walsh contrast 12266 46952
+crossover 0 457723 5460517
+crossover 2 3448563 41140401
+dark per axis, total pair probes 256 231258880
+Parity mean 59742 98529
+Parity contrast 225054 371164
+Walsh mean 34098 69068
+Walsh contrast 17049 34534
+crossover 0 864988 2889528
+crossover 2 6516961 21770161
+dark per axis, total pair probes 512 431266560
+Parity mean 63335 93127
+Parity contrast 238591 350817
+Walsh mean 36149 65282
+Walsh contrast 18074 32641
+crossover 0 970202 2576173
+crossover 2 7309657 19409296
+dark per axis, total pair probes 1024 831281920
+Parity mean 65954 89521
+Parity contrast 248455 337231
+Walsh mean 37643 62753
+Walsh contrast 18821 31377
+crossover 0 1051017 2378085
+crossover 2 7918532 17916867
+dark per axis, total pair probes 2048 1631312640
+Parity mean 67845 87070
+Parity contrast 255578 327998
+Walsh mean 38723 61035
+Walsh contrast 19361 30518
+crossover 0 1111581 2248516
+crossover 2 8374831 16940674

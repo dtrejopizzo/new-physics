@@ -1,0 +1,7 @@
+22 ppm d2 one info 5728 78118 46928 gram 999 peak2 146 slew2 301429
+hull bounds [3, 99544]
+gram,sea,one,I ppm [99267, 149442, -49966, 2477, 51168, -9585, 363488, 21724]
+d2 ppm 12338
+100 paid lower, upper 1048 494 ratio floor x1000 2124
+85 paid lower, upper 1042 503 ratio floor x1000 2076
+75 paid lower, upper 1034 519 ratio floor x1000 1995

@@ -1,0 +1,34 @@
+# Counting the price of a four-history certificate
+## Record check
+[Design](DESIGN.md), [screen](bibliography/), [PM2497E](../phase-2497-phase-mixtures/LAW.md), [SP2492](../phase-2492-shared-phase/LAW.md). Price the continuous family's nominated ten-particle block only.
+
+## CH2498A · CONDITIONAL · Statistical experiment
+Fix one C/B species on each of four rails (the choices may differ). Keep the four strings with one full C and three full B and replace everything else by a single erasure flag. This defines the comparison experiment even for collective measurements. Under uniform pre-interaction survival η the success probability is p=4w⁴η^10, w=1/(2d+2), d≥2. The conditional density has diagonal 1/4 and off-diagonal
+    z exp(i(φ_j−φ_k)) G_jk /4
+where 0<z=B₀²≤1/16. The bypass has G all ones. Indeed only exchanges of complete C and B strings occur among these strings and thinning cannot populate a full label from a disjoint label. Assume fresh independent preparations, matched phases and z, ideal downstream counters, diagonal conditional couplings, and fixed budgets N signal and M bypass. Allow different survival in the bypass, denoting its flag probability by p_b. The signal null is PM2497A and the alternative PM2497D at n=50. The source floor z≥z_min>0 is specified for power, not the value of z.
+
+## CH2498B · PROVED · Exact passive reduction
+For a chosen pair j,k require the two other rails in their exact B patterns. Mix corresponding C orbitals across j,k by four balanced splitters and corresponding B orbitals by two more. Require one electron per splitter and vacuum in unused modes. Before mixing, each rail contains a subset of only one determinant. A surviving pattern must put all four C particles on one rail and both B particles on the other, since neither rail can hold both labels. The accepted subspace on the source support is exactly the selected pair, with probability p/2 independent of phase. The product of six output signs swaps the two input patterns up to a known phase: each output difference conjugates to an off-diagonal Pauli matrix on its one-particle pair, and reordering the wedges contributes a fixed sign. Adjust one splitter phase to measure either quadrature. Thus the conditional sign mean is the real or imaginary part of s_jk=z exp(i(φ_j−φ_k))G_jk. Bypass gives b_jk with G_jk=1. Rejections are counted. This implements the pair statistics without a prior coherent flag instrument.
+
+## CH2498C · PROVED · A paid test
+Use 12 equally sized groups per arm for six pairs and two quadratures. Set ε=1/400, t=ε z_min/2. For target error α take m≥24/(α t²) accepted signs per group and at least 4m/p_min raw trials per group with a promised lower flag probability in that arm. Round upward. If any group falls short return inconclusive (count as a failure for power). Its expected count μ≥2m and variance ≤μ give shortage probability ≤4/μ≤2/m. Conditional on sufficient accepts the first m signs have mean error exceeding t with probability ≤1/(mt²) by variance. To keep the total error ≤α use twice the indicated m, since 2t²≤1. These variance bounds follow by applying Markov to squared deviations. The same estimates hold with independent fixed settings and nonselective retention of all acceptances up to m.
+
+Except with probability α all complex errors are at most ε z_min. Divide the two estimates on each pair, setting the diagonal to one and completing by conjugation. A zero denominator gives inconclusive. Since |G_jk|≤1 the entry errors are at most 2ε/(1−ε). In PM2497C each residual row has squared one-norm (1+√2)²<6. Thus the W error is below 12·2/399<0.061. Exclude the null if estimated W<0.08. The true floor exceeds 0.16 under the null and the sea value is below 6/2500. This gives sufficient budgets of order 1/(p_min z_min²) per arm at fixed error. Constants are deliberately conservative. Conditioning on counts also controls false exclusion without an efficiency floor when z≥z_min, but power then need not hold.
+
+## CH2498D · PROVED · A classical neighbour and a testing bound
+For any four-history G choose one of the three perfect matchings uniformly. Independently on each matched edge draw a common uniform sign and a relative unit phase with expectation G_jk (use opposite points on the circle with the required weights). This realizes a classical matrix with off-diagonal G_jk/3 and unit diagonal.
+
+For the same source the normalized signal states therefore have form (Id+zH)/4 and (Id+zH/3)/4, H the phase-conjugated G minus Id. They commute, H≥−Id and tr H²≤12. The sum of squared differences of square roots of the flagged eigenprobabilities is at most
+    p (2z/3)² tr H² / [16(1−z)] ≤ p z²/[3(1−z)].
+Indeed rationalize each square root and use the common lower eigenvalue (1−z)/4 in the normalized block. For N independent trials the squared distance is at most N times this quantity since the square-root affinity multiplies and 1−a^N≤N(1−a). Total variation is at most the square-root distance by Cauchy applied to the product of the sum and difference of square roots. Any measurement is a stochastic map on this common eigenbasis, so the bound holds even for joint readout. Identical bypass data cannot help for this pair. The two error probabilities sum to at least one minus total variation by the definition of a test.
+
+## CH2498E · PROVED · Independent calibration price
+For z≤1/48 compare the alternative at z to the same matching null at 3z with equal phases and survival. Signal densities now coincide exactly. Bypass densities commute as above, with off-diagonal change 2z instead of 2z/3 and minimum normalized eigenvalue (1−3z)/4. Thus total variation is at most
+    √(3 M p_b z²/(1−3z)).
+Both magnitudes are allowed by the independent harmonic construction of SP2492. Hence for any fixed sum of errors strictly below one both budgets in C have necessary matching powers on classes allowing z_min and 3z_min and attaining their survival floors. No lower bound on bypass cost for a source known exactly is asserted.
+
+## CH2498F · NO-GO · The single block misses the shot target
+Even at η=1, d=2 and z=1/16 the squared bound in D for 100000 signal trials is below 0.44. Thus the sum of errors exceeds 0.33 for at least one classical neighbour, even with perfect calibration. All smaller visibilities and efficiencies and larger d only worsen this guarantee. This rules out two errors of 5 percent or less uniformly for the flagged experiment. It does not bound the other sectors, joint use of all species, or the distinct single-electron probe of PM2497. No experimental efficiency or hardware claim follows.
+
+## CH2498G · NUMERICAL · Controls
+[Exact checks](checks/control.py) exhaust accepted pair support patterns, matching incidences, error margins and rational budget bounds. Priority and beyond-block performance remain open.

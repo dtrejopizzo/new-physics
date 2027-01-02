@@ -1,0 +1,2 @@
+ratio upper 25000/30799 160 terms error below 3e-14 per pair
+400 derivative identities

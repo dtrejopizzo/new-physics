@@ -1,0 +1,3 @@
+# bibliography
+Phase 2486 local bibliography. Read after design.
+2027-01-01. Routes reviewed. Repository and 01-context searched for paid calibration, unknown efficiency, calibration dominates and visibility pilots. AW2459 and RD2417 supply distinct lower families. GS physics snapshot /tmp/1828-physics-audit.md screened for detector.*calibration and calibration. M. Bilkis, M. Rosati, R. Morral Yepes and J. Calsamiglia, [Real-time calibration of coherent-state receivers: learning by trial and error](https://arxiv.org/abs/2001.10283), preprint title lead only. Full texts and priority open. No external theorem imported.

@@ -1,0 +1,1 @@
+256 history pairs and both trial bounds OK

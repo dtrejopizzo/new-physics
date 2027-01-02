@@ -1,0 +1,4 @@
+# Bibliography
+2027-01-01. Context and project search repulsive Bell, graph phase Bell, sea CHSH found 091, 2549, 2550, 2629. GS physics index Bell fermionic titles returned 2606.05066. Read after design.
+
+Live GS 2027-01-01. Located Poetri Sonya Tarabunga, [Fermionic non-Gaussianity via Bell sampling: monotones and efficient quantum algorithms](https://doi.org/10.48550/arXiv.2606.05066), 2026 preprint, via idx/2606 block 036. Read complete source member 2606/2606.05066/Lambda_bell_sampling_v2.tex from gs://arxiv-kb-tex/tex/2606/arXiv_src_2606_036.tex.tar.xz as data, SHA-256 e74d3f7d9a7bafcaf602eb5b0f49cd632d4c8c384c046bcea23691cd977934e0. Examined lines 186–207, 365–375 and section headings 602–852. The pure Gaussian test uses two-copy Bell basis sampling. Our Bell statistic uses separated setting choices and tests a mixed convex null. Do not conflate these or claim novelty. Source revision suffix not established by archive.

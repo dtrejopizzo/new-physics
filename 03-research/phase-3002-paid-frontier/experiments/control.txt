@@ -1,0 +1,7 @@
+m,r,c min 988603617 977606580 930049051
+1984365
+2116003
+2258247
+2103692
+shrunken B billionths 1978427
+certified full < .001985 vs restricted compressed > .002103

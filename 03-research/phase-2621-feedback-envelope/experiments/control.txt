@@ -1,0 +1,5 @@
+[Fraction(0, 1), Fraction(0, 1), Fraction(510806107, 1205078125000), Fraction(0, 1), Fraction(55506840187, 37658691406250), Fraction(0, 1), Fraction(-816750662, 18829345703125), Fraction(0, 1), Fraction(6792, 30517578125)]
+oracle units ppm 1 1000001 1857375 2622582 3298917 3905998
+10000 upper ppm 892291
+100000 upper ppm 1013377
+excluded through 65667

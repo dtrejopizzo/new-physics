@@ -1,0 +1,2 @@
+# bibliography
+Phase 2366. After design. 2027-01-01 GS local physics snapshot 1828-physics-audit.md, local quantum field search. Daniel R. E. Hodgson (2023), [A theory of local photons with applications in quantum field theory](https://arxiv.org/abs/2303.04706), title only. Adjacent field localization. No live refresh or full text audit. Local operation energy bounds and channel dilation priority unresolved.

@@ -1,0 +1,34 @@
+# A local alternative with a priced acceptance test
+## Record check
+[Design](DESIGN.md), [screen](bibliography/), [SH](../phase-2359-shuffled-loss/LAW.md), [CT](../phase-2357-charge-transport/LAW.md), [CO](../phase-2356-collective-drive/LAW.md), [SL](../phase-2352-shared-lead/LAW.md). Routes and local project including context searched for pilot records and routing overhead. [774](../phase-774-symmetrized-analyzers/) uses local flips. Here their failure to equalize all six-sets is priced by leakage from protected strings. Threshold, quota and constants are post-design.
+
+## LC2360A · CONDITIONAL · Device promise
+Keep SH's blind deletion model with no false clicks, but replace the mean-port condition by a stable conditional probability p≤.01 that at least one of twelve ports is disabled. The pattern given a failure may vary predictably. This implies the earlier mean bound but not conversely. Use six fresh independent fair exchanges within analyzer pairs, undoing labels classically. No inter-station routing. Retain the separate whole-report flag and command leakage assumptions on signal trials. Allow a trusted pilot filling all twelve detector inputs directly with known unit occupations, bypassing the external flag. Assume no mode-dependent pilot response or pilot backaction on subsequent source preparation. A pilot fits a single slot. The stability and trust assumptions are not themselves tested by these counts.
+
+## LC2360B · PROVED · Local moment and charge defect
+For a mask with k_j enabled ports in pair j, averaging the local flip gives signed occupation difference times k_j/2. Independence of flips gives harmonic multiplier s=E∏(k_j/2) in [.99,1]. For total-six probability the averaged effect depends only on the local occupation counts: a pair with one particle is seen with probability k_j/2; an empty or double pair gives zero or k_j counts respectively. The effect therefore commutes with analyzer rotations. It equals s on the local coincidence space C, zero below total six, and lies in [1−p,1] on every total-six string. Its difference from s on that sector is bounded by p and supported on Q−C. Do not replace it by sQ on arbitrary states.
+
+On the vacuum second-port good-reset reference before protected transport, the all-lower and all-upper source populations sum to at least A²+S²−2|AS| in CO notation. Hence the remaining population is ≤6·.09²+2·.09⁶<.049. Complete collection is diagonal in strings and cannot increase the absolute weight of that remainder. CT transport preserves the two extreme rays. Therefore the total-six probability after losses differs from s times the reference coincidence probability c₀ by at most .049p: on the reference there are at most six particles and the extremes stay in C. This argument uses the command average before survival leakage, with the mask independent. For the occupied second port the pulled-back effect is a positive contraction preserving signal number on the signal-only space. CC's rotation argument costs another .0005, including higher charge sectors. The resulting good probability before external survival is s c₀+e with |e|≤.00099. For a lower bound use (1−p)c₀−.0005 directly.
+
+## LC2360C · PROVED · Pilot operating characteristics
+Spend 4000 slots and accept when at most 14 full-port trials miss any report. Conditional failure probability p constant for each history gives a binomial sum by the chain rule. The acceptance probability decreases in p by coupling common uniforms. Thus for p>.01 false acceptance is below .000002. For p≤.002 acceptance exceeds .982. Exact integer sums are in G. Rejecting gives no research estimate. These are repeated-experiment operating characteristics, not a posterior probability of compliance given acceptance. Under the good promise every bound below holds after any accepted pilot history. The pilot uses 48000 reference occupations, not 4000 single electrons.
+
+## LC2360D · PROVED · Conditional margins
+Keep seven 800-slot transitions. With 11300 live rows per probe let λ=1.75/1.36, x the FC scalar contrast and a=v/.875 for the current effective visibility v∈[.85,.95]. For good resets, conditioned on odd complete total-six selection, the signal factor on the corrected imaginary overlap divided by λ is
+    a·1.36d/(d²+|b|²+δ),  |δ|≤2·.00099/(.99·.999^10)<.0021.
+This follows from B and the odd parity identity since only nonzero parity contributes to the numerator, which scales by s. The denominator before external survival exceeds .65. The multiplier after a lies in [.9875,1.0125]. Therefore replacing the signal slope by a costs at most .014|x|. The physical overlap error costs ≤1.10·.00069, and CO's mixed harmonic contributes ≤.000015/(.65λ). These are conditional on the nominal survival law. Including reset and command leakage, the selection floor is
+    (1−.00001)(3/16)[.99·.999^10(.999²+.59²)/2−.0005]−.00005 > .123.
+The additional scalar bias is at most 2(.00001+.00005)/(.123λ) by conditional variation as in PS2355E. The total allowance is .014|x|+.00155. No iid assumption on the signal outcomes is used.
+
+## LC2360E · PROVED · Priced verdict
+Stop at K=1220 selected trials per block with SL's fallback. The shortage exponent (11300·.123−K)²/(2·11300·.123)>10 gives probability below 1/20000 per block. The EM midpoint design bias radius is b=.06(.014+.05/1.75)+2.5·.00155. With t=.42 and V=(1/2.88+4/1.28)/(Kλ²) the tagged risk is at most
+    [(√(((1−t·1.8/1.75)·.04)²+t²V)+t b)²+(8/20000)·.04²]/(1−.12²)<.001.
+The hidden floor above .001576 persists since the pilots carry no parameter information and the original bound granted all 100000 copies. The raw mean is at least
+    (3/8)[.99(.85·.999^11·.59−.000015)−(5/24)((1+.61²)/2+.00099)]−.00024 > .12.
+The local null permits individual losses, and the Gaussian harmonic scales by s. The original .023 margin fails the .002 tail check at the reduced sample size. After that check, set the threshold to .09645. Conditional gaps exceed .0235, so each error is below .002 at 90400 live trials by the range-four argument. The slot sum is 4000+5600+90400=100000. The architecture uses 64 possible local permutations, not the universal equalization of SH. Switch latency and pilot preparation remain assumed.
+
+## LC2360F · NO-GO · What the pilot cannot test
+A device that always passes pilot shots and disables every port on signal shots has the same pilot distribution as an ideal detector and makes the signal record identically zero. Thus pilot identity leakage or unrestricted temporal drift invalidates transfer. The scalar p also does not identify which ports fail together: always losing a fixed pair on a fault or always losing just one channel yields identical binary pilot counts.
+
+## LC2360G · NUMERICAL · Controls
+[Checks](checks/control.py) compare binomial numerators as integers and bound the score and risk using rational arithmetic. No experimental pilot was run. Priority and independent proof review pending.

@@ -1,0 +1,3 @@
+# bibliography
+Phase 2496 local bibliography. Read after design.
+2027-01-01. GS physics local index /tmp/1828-physics-audit.md screened for Fermi dephasing and orthogonality catastrophe. Mark T. Mitchison et al., In situ thermometry of a cold Fermi gas via dephasing impurities (2020, arXiv 2004.02911), title lead only. Version, full text, echo literature and independent priority unresolved. Local [ILS1](../../phase-624-intralead-sea/FINAL-MEMO.md) uses even gates, [DI1810](../../phase-1810-contour-influence/FINAL-MEMO.md) orders histories. Here a spectator controls a noncommuting intermediate operation.

@@ -1,0 +1,3 @@
+# bibliography
+Phase 2450 local bibliography. Read after design.
+2027-01-01. Searched routes, project and 01-context for electronic calibration records, self-calibrating tomography and star center calibration. Earlier internal reference work includes phase 426. GS physics index snapshot /tmp/1828-physics-audit.md searched for self-calibration stems. E. Onorati, J. Kitzinger, J. Helsen, M. Ioannou, A. H. Werner, I. Roth and J. Eisert, [Noise-mitigated randomized measurements and self-calibrating shadow estimation](https://arxiv.org/abs/2403.04751), 2024 preprint title only. Full texts and independent priority open.

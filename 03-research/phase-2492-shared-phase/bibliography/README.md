@@ -1,0 +1,3 @@
+# bibliography
+Local phase 2492 bibliography. Read after design.
+2027-01-01. Reviewed routes and searched repository including 01-context for critical harmonic, shared phase pilot, common transverse and charge relation information. CV2491 is the single-angle comparison. GS physics snapshot /tmp/1828-physics-audit.md screened for multiparameter.*phase and Holevo.*bound. Jamie Friel, Pantita Palittapongarnpim, Francesco Albarelli and Animesh Datta, Attainability of the Holevo-Cramér-Rao bound for two-qubit 3D magnetometry (arXiv 2008.01502), title lead only. No external theorem imported. Full texts and independent priority open.

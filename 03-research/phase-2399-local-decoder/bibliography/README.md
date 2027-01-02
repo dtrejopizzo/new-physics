@@ -1,0 +1,2 @@
+# bibliography
+Phase 2399. After design. 2027-01-01 local GS physics index /tmp/1828-physics-audit.md searched for flying qubit and electron gate titles. Dong, Calderon-Vargas and Economou (2020) Precise high-fidelity electron-nuclear spin entangling gates in NV centers via hybrid dynamical decoupling sequences [preprint](https://arxiv.org/abs/2002.01480), different platform, title only. Routes, context and project searched for finite-range decoder, plateau interaction and finite-range gate. Full texts and priority pending.

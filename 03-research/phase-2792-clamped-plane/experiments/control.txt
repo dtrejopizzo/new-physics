@@ -1,0 +1,5 @@
+32 ppm d2 one info 5436 76937 45225 gram 999 peak2 142 slew2 129472
+scaled derivative squares ceilings 9 32453 4260404389
+peak squared ceiling 8068
+risk upper billionths 2003071
+peak <90, slew <236000 in normalized time

@@ -1,0 +1,2 @@
+# Bibliography
+2027-01-01. Project and context search for unknown visibility and sequential calibration found [1168](../../phase-1168-internal-visibility-pilot/FINAL-MEMO.md) and [2382](../../phase-2382-lane-products/LAW.md). GS cached physics index 1828-physics-audit.md interferometry and visibility title search surfaced 2004.13773. No outside result used. Priority and full text open. Read after design.

@@ -1,0 +1,3 @@
+port squared, peak, slew upper thousandths 5937 19997 3513505
+primitive trillionths upper 2859701
+post-loss HS billionths upper 335444

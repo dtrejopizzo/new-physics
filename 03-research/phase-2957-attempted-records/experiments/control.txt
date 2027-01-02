@@ -1,0 +1,2 @@
+256 pattern tests, four affine vertices OK
+q=.24 Gaussian <.38, local .52, illustrative attenuated mean >.572

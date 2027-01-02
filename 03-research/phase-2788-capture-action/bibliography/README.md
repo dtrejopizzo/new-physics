@@ -1,0 +1,4 @@
+# Bibliography
+Phase 2788 local bibliography for the continuous input comparison. Read after design.
+
+2027-01-01. GS physics cache 1828-physics-audit.md screened for fermionic Gaussian states and trace distance. [Full author and archive record](../../phase-2743-reduced-loss/bibliography/). CITED / KNOWN. Bittel, Mele, Eisert and Leone, Optimal trace-distance bounds for free-fermionic states: Testing and improved tomography (2024 preprint 2409.17953, revision unspecified). Rechecked cached complete PRXQ_V2_Testing.tex SHA256 94caaa76293db1a605635c6e9dd355a96d88712e44875210b752c7f7f5de58be, lines 250–255 and 306–318 for covariance convention and mixed theorem. Independent elementary proof below. [Device assumptions](../../phase-2786-thermal-clock/bibliography/). Priority on the combined bound open.

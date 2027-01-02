@@ -1,0 +1,3 @@
+# bibliography
+Phase 2474 local bibliography. Read after design.
+2027-01-01. Read routes and searched repository including 01-context for residual directions after deflation, neutral row whitening, asymmetric splitter and unbalanced exchange. RP2416B supplies the harmonic and BT2468 supplies training. GS physics snapshot /tmp/1828-physics-audit.md screened for beam.splitter. Wei Zhong, Fan Wang, Lan Zhou, Peng Xu and Yu-Bo Sheng, [Quantum-enhanced interferometry with asymmetric beam splitters](https://arxiv.org/abs/2001.00302), 2020 preprint title lead only. No external theorem used. Full texts and independent priority open.

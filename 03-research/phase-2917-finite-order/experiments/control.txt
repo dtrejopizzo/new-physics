@@ -1,0 +1,2 @@
+lower floor and upper ceiling in billionths 1964009 1883576
+calibration exponent floor 34

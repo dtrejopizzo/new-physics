@@ -1,0 +1,5 @@
+signals pilots 80000 20000 ppm target floor, pilot ceiling, error floor 448364 272678 87843
+extra arbitrary weak signal rows needed at least 80
+coupled-path lower bound 124
+signals pilots 80000 55000 ppm target floor, pilot ceiling, error floor 448364 436891 5737
+signals pilots 60000 40000 ppm target floor, pilot ceiling, error floor 393858 378065 7897

@@ -1,0 +1,4 @@
+# Bibliography
+2027-01-01. Project and context equatorial phase and unknown phase with depolarization search found [1272](../../phase-1272-stopped-phase-cost/FINAL-MEMO.md) and [1564](../../phase-1564-relational-counter/FINAL-MEMO.md). GS cached physics index 1828-physics-audit.md phase estimation with depolarization title search found R. S. Piera, S. P. Walborn and G. H. Aguilar (2020), Experimental demonstration of phase estimation advantage in presence of depolarizing noise by using coherent measurements, preprint 2006.08455. Title lead only as in [2572](../../phase-2572-paid-exchange/bibliography/). Full-text comparison and priority open. Read after design.
+
+Live gs://arxiv-kb-tex/idx/2006/ listing failed on 2027-01-01 because gcloud required interactive reauthentication. No full text verified.

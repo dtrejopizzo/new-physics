@@ -1,0 +1,7 @@
+mean upper milli 53177 cap 57
+mean upper milli 273182 cap 288
+overflow ppm upper 1
+bias upper ppm 11722
+radius 9/100 joint risk ppm upper 9727
+radius 11/100 joint risk ppm upper 286
+ideal FI multiplier ceiling ppm bracket 935229 935418

@@ -1,0 +1,2 @@
+spacing 29/20 11/5 contrast deviation <= 3532631/22338000 slope > .597
+radius < .089, joint failure < .05, shots 100000

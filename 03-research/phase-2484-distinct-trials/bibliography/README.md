@@ -1,0 +1,3 @@
+# bibliography
+Phase 2484 local bibliography. Read after design.
+2027-01-01. Routes reviewed. Repository and 01-context searched for inverse estimation bias, Neumann.*statistic, distinct.*indices.*inverse and permutation.*variance. DR2483D supplies the independent-split comparator. GS physics snapshot /tmp/1828-physics-audit.md screened for matrix concentration. Piotr Dulian and Adam Sawicki, [Matrix concentration inequalities and efficiency of random universal sets of quantum gates](https://arxiv.org/abs/2202.05371), preprint title lead only. Full-text and independent priority open. No external theorem imported.

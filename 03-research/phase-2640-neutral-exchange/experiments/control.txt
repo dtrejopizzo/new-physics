@@ -1,0 +1,1 @@
+256 entries and both unitaries checked; visibility >= 10149/10240 ; FR4 threshold passes

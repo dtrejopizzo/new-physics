@@ -1,0 +1,1 @@
+signed term, 800 recurrence steps and endpoint passed

@@ -1,0 +1,2 @@
+# bibliography
+Phase 2384. After design. 2027-01-01 GS local physics snapshot 1828-physics-audit.md. Visibility estimation title query. Kim et al. (2022), [2203.01101](https://arxiv.org/abs/2203.01101), spin readout title only. Local routes, project and context searched for visibility and overlap certification. No live refresh, full external text or independent priority audit. Binary statistical comparison treated as standard.

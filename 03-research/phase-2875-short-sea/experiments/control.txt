@@ -1,0 +1,3 @@
+trace and derivative ceilings 249 18579
+gram 992 1494 -499
+formal square identities 810

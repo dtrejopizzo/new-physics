@@ -1,0 +1,2 @@
+Accepted pairs [(15, 48), (48, 15)] matchings 3
+Squared TV upper bound 625/1458

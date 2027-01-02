@@ -1,0 +1,29 @@
+# A certified operating rectangle and a validation barrier
+## Record check
+[Design](DESIGN.md), [screen](bibliography/), [positive zero](../phase-2980-positive-zero/LAW.md), [smooth zero](../phase-2979-smooth-zero/LAW.md). Reopen 2980-7. The provisional rational bisection determined the location before selecting the final rounded box. Only endpoint inequalities certify the result.
+
+## OB2981A · CONDITIONAL · Explicit profile
+Use PZ2980A. In normalized position on [−1/2,1/2] let each edge have width h=4·10⁻⁶. On the rising edge use the integral from zero to the fractional edge coordinate of the unit-mass convolution of the density 2 on [1/4,3/4] with the normalized bump exp(−1/(1−16s²)) on |s|<1/4, zero elsewhere. Reflect for the falling edge, joining to a unit plateau and zero exterior. The smooth ramp derivative in edge units is ≤2. Use phase θ times this profile. The proposed operating rectangle is
+
+    .540200 ≤ w=BT ≤ .540220,     |θ−π| ≤ .000030.
+
+The kinetic functional J satisfies 2θ²/h ≤ TJ ≤ 4θ²/h by Cauchy–Schwarz on each edge and total variation times peak slope. This is an expensive construction and assumes ideal instantaneous switching.
+
+## OB2981B · PROVED · Spectral certificate
+Rescale the local operator to [−1,1] with probability measure dx/2. The kernel is w sinc(πw(x−y)/2). Use its Taylor polynomial through degree 14. The integral cosine representation bounds the pointwise remainder by 2¹⁶/17! since πw<2. The rational π approximation changes the exact kernel by less than 10⁻¹⁰ by the same representation and the Machin alternating-series check. Thus operator error is below 10⁻⁸. On the even monomials x^(2i), i=0,…,7, the Gram matrix G has entries 1/(2i+2j+1). Expanding the polynomial gives coefficient matrix A coded in E. The test for the top even polynomial eigenvalue below t is positivity of tG−GAG by the quadratic form, since the orthogonal complement is annihilated. Exact positive pivots certify positivity and a first nonpositive pivot refutes it. The exact leading eigenvalue is even by the constant trial lower bound above .49 throughout this box and the trace below .541, which leave insufficient mass for an odd competitor. The leading eigenvalue increases with w by LP2978D.
+
+## OB2981C · PROVED · Winding and uniform guarantee
+By E, at the left and right boundaries the leading eigenvalue is respectively below and above half by at least 6.99·10⁻⁶, and everywhere within 10.01·10⁻⁶ of half. The remaining sharp factors have product modulus above .88 by PZ2980B. At angular boundaries the leading modulus is at least sin(.000015)>.000014. Replacing sharp by smooth changes the overlap by at most 4wh (twice expected edge population), strictly below the sharp boundary minimum. Therefore PZ2980B's winding argument certifies at least one exact zero inside, necessarily θ>π. No uniqueness is inferred.
+At every point the modulus is bounded by twice the leading deviation from half plus w|θ−π| plus 4wh, by comparison with sharp parity and expected phase change. Thus even the midpoint (.540210,π), where exact cancellation is excluded, works for small residual. For two identical independent lines, SZ2979F gives TV ≤2√200000·.000045<.041 for any two opposite inputs under at most two passive counters per fresh trial and 100000 attempts. Equal-prior success is below .5205. PZ2980D–E still give three-counter recovery at radius .27 and confidence above .95 since the edge fraction and phase deviation are smaller. These are separate performance statements, not an extra calibration data set.
+
+## OB2981D · PROVED · Direct validation limit
+Compare γ=0 with |γ|=.0002 on each of m independent identical lines, granting the tester the alternative phase. Both moduli occur in the model: from an exact zero vary θ continuously to π+.001 at the same w. The sharp lower bound .88 sin(.0005) minus 4wh exceeds .0002. Restrict to independent known disk inputs and arbitrary measurements of the outgoing signal alone. Under zero the signal is I/4. Under the alternative its blocks have eigenvalues (1±v|z|)/4 with v=.0002^m. Thus the second moment of the likelihood ratio in the common eigenbasis under zero is ≤1+v². Any collective measurement is a stochastic processing of the product eigenbasis on these commuting alternatives. For feedback between individual attempts the same moment bound iterates conditional on the past. Cauchy–Schwarz bounds TV by half the square root of (1+v²)^N−1. For Nv²<1 the radicand is at most Nv²/(1−Nv²) by the binomial expansion. Hence 95 percent equal-prior accuracy requires Nv²>1/2. This is a necessary condition, not a sufficient budget. It excludes validation via the direct record, not independent drive metrology or auxiliary bath probes.
+
+## OB2981E · NUMERICAL · Replay
+[Rational replay](checks/control.py), [output](experiments/control.txt). Units for l,r in the first output row are millionths for the polynomial search only. The endpoint tests bracket the leading polynomial eigenvalue between .499990 and .499993 at left and .500007 and .500010 at right. The uniform overlap bound is 1121753/25000000000. At N=100000 the equal-prior validation accuracy is below .516 for one line and .50000325 for two. Necessary counts for .95 accuracy exceed 12500000 and 312500000000000 respectively.
+
+## OB2981F · NO-GO · What the box cannot certify
+A large tagged contrast cannot convert the rectangle into empirical evidence of an exact zero. The midpoint has nonzero overlap by SZ2979B and still satisfies the same contrast and residual bounds. Width and angle must be controlled by means other than a null result in the stated direct test.
+
+## OB2981G · OPEN · Remaining physical test
+Replace the impulse by a finite duration density potential with free kinetic evolution present. Bound overlap error and temporal slew together, retaining the distinction between model certification and physical calibration. No device feasibility or priority claim.

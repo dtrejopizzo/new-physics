@@ -1,0 +1,2 @@
+# bibliography
+Phase 2394. After design. 2027-01-01 GS local physics index /tmp/1828-physics-audit.md searched for self-calibration and detector tomography. Unternährer and Stefanov (2020) Self-calibrating Optical Low-Coherence Reflectometry with Energy-Time Entangled Photons for Absolute Distance Measurements [preprint](https://arxiv.org/abs/2004.01772), title only, adjacent optical application. Local project, routes and context searched for affine calibration, pilot triangle and three pilots. Priority and full texts pending.

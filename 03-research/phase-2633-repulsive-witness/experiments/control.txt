@@ -1,0 +1,6 @@
+mean floor ppm 596801
+false alarm ppb ceiling 3
+joint failure ppb ceiling 44197
+transfer 0 0
+transfer 49/100 4901/10000
+transfer 4901/5000 0

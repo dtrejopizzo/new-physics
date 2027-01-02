@@ -1,0 +1,4 @@
+0 1/2 gain 0 erasure 0
+1/8 64/127 gain 158083/83394550 erasure 158083/41855358
+1/5 25/49 gain 1483/301840 erasure 1483/152403
+uniform variance certificate gap 72886787/54331200000

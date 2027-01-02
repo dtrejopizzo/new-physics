@@ -1,0 +1,1 @@
+3995 bin checks, 495 rank comparisons and 49 power and 49 wedge checks

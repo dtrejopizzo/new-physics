@@ -1,0 +1,3 @@
+fixed transverse upper ppm 29576
+random slack lower ppm 5074
+random slack lower ppm 4497

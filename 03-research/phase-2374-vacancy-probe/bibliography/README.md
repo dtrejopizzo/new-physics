@@ -1,0 +1,2 @@
+# bibliography
+Phase 2374. After design. 2027-01-01 GS local physics snapshot 1828-physics-audit.md, electron-hole pair and electron-hole. Chen and Zhu (2022), [2203.05183](https://arxiv.org/abs/2203.05183), collision topic only. Local project and routes searched for vacancy preparation, hole assistance and empty pair. No live refresh or full text review. Priority in electronic mode replacement and channel causality open.

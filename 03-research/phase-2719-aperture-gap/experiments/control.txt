@@ -1,0 +1,1 @@
+99 compression and strict oracle comparisons OK

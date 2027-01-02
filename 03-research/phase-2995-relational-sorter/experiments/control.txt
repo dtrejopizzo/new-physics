@@ -1,0 +1,2 @@
+4 rail paths, one-station herald 9991/20000 visibility floor 46113509/53045000
+11900 required, score > .595, shortage exponent >12, training >9, test tails >6

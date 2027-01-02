@@ -1,0 +1,2 @@
+balanced compression and simulation probabilities OK
+passive upper 3925951187/5909328691200 fixed interacting lower 1591953531614902328125/1938254674369733168781048 ratio below 0.81

@@ -1,0 +1,2 @@
+risk lower floor and upper ceiling ppm 691 652
+null mean upper ppm 26306 size and miss upper ppm 10009 6925

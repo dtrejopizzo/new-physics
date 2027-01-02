@@ -1,0 +1,5 @@
+p, lower fourth overlap, lower visibility 99/100 912673/1500000 30118209/50000000
+null upper, alternative lower, threshold 2073/12800 12163/64000 22/125
+false alarm and miss each below 1/10000
+joint failure upper millionths 3592
+disk radius below .23, wT 8192

@@ -1,0 +1,4 @@
+# bibliography
+Phase 2994 local bibliography for sector confusion. Read after design.
+
+2027-01-02. GS live index failed at reauthentication. Cached GS physics index search readout error found Benjamin Nachman and Michael R. Geller, Categorizing Readout Error Correlations on Near Term Quantum Computers (2021 [preprint](https://doi.org/10.48550/arXiv.2104.04607), manuscript.tex 63–71, revision unspecified), correlated readout diagnostics. Also rechecked Jamal Slim, Genuine Multipartite Nonlocality Is Fermionic Magic (2026 [preprint](https://doi.org/10.48550/arXiv.2609.39411), fermionic_magic_SM.tex 81–88, revision unspecified), complementary probability inequality. Targeted passages only. Neither passage supplies a matched nine-sector calibration protocol. Priority OPEN including Gaussian fidelity and concurrence formulations.

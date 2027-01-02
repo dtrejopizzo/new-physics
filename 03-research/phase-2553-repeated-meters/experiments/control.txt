@@ -1,0 +1,9 @@
+per bit ppb upper 144 cost milli upper 3125
+bias upper ppm 14728
+short ppm upper 314
+alignment ppm upper 12109
+angles ppm upper 1259
+miss ppm upper 6435
+false ppm upper 21003
+combined ppm upper 20116
+isolated meter lower micro 3119412

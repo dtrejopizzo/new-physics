@@ -1,0 +1,2 @@
+# bibliography
+Phase 2381. After design. 2027-01-01 GS local physics snapshot 1828-physics-audit.md. Detector calibration and quantum calibration title queries. Avesani et al. (2020), [2004.11877](https://arxiv.org/abs/2004.11877), polarization encoder, adjacent title only. Local routes and project searched for lane reassignment and bank offsets. Live refresh, external full text comparison and priority open.

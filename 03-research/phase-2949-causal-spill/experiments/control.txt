@@ -1,0 +1,3 @@
+extra TV upper ppb 130
+gain ppb 419451 size and miss upper ppm 10009 6360
+priced lower floor and upper ceiling ppm 717 665

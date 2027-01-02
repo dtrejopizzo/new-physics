@@ -1,0 +1,2 @@
+625 spectral tuples checked
+necessary squared budget > 10.5, absolute budget > 21, RMS action > 0.0102

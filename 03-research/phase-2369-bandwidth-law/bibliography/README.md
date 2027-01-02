@@ -1,0 +1,2 @@
+# bibliography
+Phase 2369. After design. 2027-01-01 GS local physics snapshot 1828-physics-audit.md, bandwidth control. Varga et al. (2021), [Bandwidth control of the biphoton wavefunction exploiting spatio-temporal correlations](https://arxiv.org/abs/2104.13750), title only, distinct optics setting. No live refresh, full text or independent priority audit. Check truncated Fourier inequalities and fermionic local operations.

@@ -1,0 +1,3 @@
+mismatch 0 risk below .0107
+mismatch 1/10 risk below .0152
+joint coverage > .994, each Bell error < .000004

@@ -1,0 +1,2 @@
+# bibliography
+Phase 2422. After design. 2027-01-01 GS physics snapshot /tmp/1828-physics-audit.md searched for subspace tomography. Sen and Mukhopadhyay (2026) [SSP-QST: Spectral Subspace Purification for Photonic Quantum State Tomography](https://arxiv.org/abs/2607.21836), title only. Project including routes and context screened for hidden neutral, hidden pairing subspace and replica subspace. Priority and full texts open.

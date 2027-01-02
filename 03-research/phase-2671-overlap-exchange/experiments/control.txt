@@ -1,0 +1,3 @@
+kernel correction below 0.00129
+action 0.005 excluded, 0.25 sufficient
+two-unit overlap RMS below 0.0183

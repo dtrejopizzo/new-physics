@@ -1,0 +1,2 @@
+# bibliography
+Phase 2396. After design. 2027-01-01 local GS physics index /tmp/1828-physics-audit.md searched for electron capture and control speed limits. Nie et al. (2021) Control cost and quantum speed limit time in controlled almost exact state transmission in open systems [preprint](https://arxiv.org/abs/2106.09298), adjacent title only. Local project, routes and context searched for moving coupler, capture rail and finite-duration capture. No priority or full text clearance.

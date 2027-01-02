@@ -1,0 +1,4 @@
+total TV upper ppb 8286
+reader residual upper ppb 39543 peak rate times T upper 599
+gain ppb 441704 size and miss upper ppm 10009 6223
+priced lower floor and upper ceiling ppm 694 665

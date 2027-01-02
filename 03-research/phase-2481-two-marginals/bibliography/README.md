@@ -1,0 +1,3 @@
+# bibliography
+Phase 2481 local bibliography. Read after design.
+2027-01-01. Routes reviewed. Repository and 01-context searched for directional ridge, Gaussian integration by parts, stacked ridge and directional resolvent. GC2480F is the direct negative control. GS physics snapshot /tmp/1828-physics-audit.md screened for random.*matrix and matrix concentration. Piotr Dulian and Adam Sawicki, [Matrix concentration inequalities and efficiency of random universal sets of quantum gates](https://arxiv.org/abs/2202.05371), preprint title lead only. Full-text and independent priority review open. All estimates derived here.

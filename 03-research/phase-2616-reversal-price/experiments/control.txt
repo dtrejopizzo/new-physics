@@ -1,0 +1,3 @@
+reversal saving in millionths 197656 197657
+standard saving in millionths 99317 99318
+fast reset ratio 10752/64375

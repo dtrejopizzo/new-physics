@@ -1,0 +1,1 @@
+820 reciprocal identities, 99 pure flag cases and exponent gap passed

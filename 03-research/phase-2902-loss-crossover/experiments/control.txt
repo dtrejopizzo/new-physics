@@ -1,0 +1,6 @@
+24 parameter triples and both testing powers checked
+upper coefficient 133120/3
+power 1 vacancy 1/64 risk scale at 100000 attempts 69/6250
+power 1 vacancy 1/640 risk scale at 100000 attempts 129/125
+power 2 vacancy 1/64 risk scale at 100000 attempts 69/5000
+power 2 vacancy 1/640 risk scale at 100000 attempts 129/100

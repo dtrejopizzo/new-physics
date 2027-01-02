@@ -1,0 +1,3 @@
+# bibliography
+Phase 2469 local bibliography. Read after design.
+2027-01-01. Searched project, routes and 01-context for pair contamination and neutral pair spike. BT2468 and AO2462 supply the comparison. GS physics snapshot /tmp/1828-physics-audit.md searched for fermionic measurement. Seonghoon Choi, Ignacio Loaiza and Artur F. Izmaylov, [Fluid fermionic fragments for optimizing quantum measurements of electronic Hamiltonians in the variational quantum eigensolver](https://arxiv.org/abs/2208.14490), 2022 title lead only. No theorem imported. Full-text and independent priority review pending.

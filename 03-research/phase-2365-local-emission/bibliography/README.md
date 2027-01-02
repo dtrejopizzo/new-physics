@@ -1,0 +1,2 @@
+# bibliography
+Phase 2365. After design. 2027-01-01 GS local physics snapshot 1828-physics-audit.md, strictly localized and Bekenstein bound. Ryen, Gulla and Skaar (2021), [Strictly localized three-dimensional states close to single photons](https://arxiv.org/abs/2109.07998), title only. Adjacent localization problem. No live refresh or full text review. Priority in local energy bounds and conformal nets unresolved.

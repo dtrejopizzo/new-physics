@@ -1,0 +1,2 @@
+# bibliography
+Phase 2362. After design. 2027-01-01. Routes, context and research searched for pilot secrecy, leakage and forced output. Local GS physics title snapshot 1828-physics-audit.md, quantum.*calibration, Gupta, Govia and Biercuk (2020), Integration of spectator qubits into quantum computer architectures for hardware tuneup and calibration, [2004.13059](https://arxiv.org/abs/2004.13059), title only. Adjacent hardware calibration. No theorem comparison. Live refresh, full texts, hypothesis testing literature and independent priority pending.

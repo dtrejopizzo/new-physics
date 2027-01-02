@@ -1,0 +1,11 @@
+terminal norm millionths lower 65778
+bank cap 3 peak hundredths lower 1648
+bank cap 8 peak hundredths lower 1646
+bank cap 12 peak hundredths lower 1597
+bank cap 14 peak hundredths lower 1425
+bank cap 15 peak hundredths lower 1185
+bank cap 16 peak hundredths lower 691
+generator cap 10 peak hundredths lower 1635 order 5 spacing units 48
+generator cap 20 peak hundredths lower 1598 order 6 spacing units 20
+generator cap 30 peak hundredths lower 1481 order 7 spacing units 11
+generator cap 40 peak hundredths lower 1085 order 8 spacing units 6

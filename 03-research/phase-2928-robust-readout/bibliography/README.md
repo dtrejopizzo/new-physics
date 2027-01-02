@@ -1,0 +1,4 @@
+# bibliography
+Phase 2928 local bibliography for robust readout. Read after design.
+
+2027-01-02. Queried cached GS physics titles for readout errors and mitigation. Read GS idx/2104 and retrieved tex/2104/arXiv_src_2104_030.tex.tar.xz, 2104.04607/manuscript.tex SHA256 c4c4bd297826305e53a30c7f73b55a8ac2ea7e652d39a52d5237a8dccfec3579. Benjamin Nachman and Michael R. Geller, [Categorizing Readout Error Correlations on Near Term Quantum Computers](https://doi.org/10.48550/arXiv.2104.04607), 2021 preprint, revision unspecified. CITED / KNOWN — lines 71–83 separate correlators including measurement covariances with ground and single-flip preparations. Full source retrieved, targeted comparison only. Such moments alone do not supply the uniform conditional fault promise used here. No priority clearance.

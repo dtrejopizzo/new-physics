@@ -1,0 +1,2 @@
+# bibliography
+Phase 2403. After design. 2027-01-01 GS local physics snapshot /tmp/1828-physics-audit.md, state transfer chain titles. Wang, Sarandy and Wu (2020), Almost exact state transfer in a spin chain via pulse control [preprint](https://arxiv.org/abs/2005.01311), title only. Local routes, project and context searched for transport speed, local hopping and nearest-neighbor transport; [030](../../phase-030-local-readout/NECESSITY.md) already investigates local depth. Mirror chains treated as standard. No full texts or priority clearance.

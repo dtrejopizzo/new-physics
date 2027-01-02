@@ -1,0 +1,2 @@
+256 swap coefficients, signal > .578, Gaussian penalized mean < .04 on calibration event
+100000 trials, calibration exponents 20/12, training 16, local 32/18, Gaussian 50/200

@@ -1,0 +1,2 @@
+# bibliography
+Phase 2440. After design. 2027-01-01 GS physics snapshot /tmp/1828-physics-audit.md searched for correlated dephasing. Qi and Ng (2020) [Randomized benchmarking in the presence of time-correlated dephasing noise](https://arxiv.org/abs/2010.11498), title lead only. Project including context and routes searched for common null, singular contamination and mixture pencil. Full texts and priority open.

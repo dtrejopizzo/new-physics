@@ -1,0 +1,4 @@
+# bibliography
+Phase 2957 local bibliography for attempted records. Read after design.
+
+2027-01-02. GS cached physics index /tmp/1828-physics-audit.md searched detection loophole, readout errors and Bell detection efficiency. GS idx/2004 to tex/2004/arXiv_src_2004_031.tex.tar.xz, 2004.09101/natun-parichay.tex SHA256 01ceeeb6995bf23019b69cb38bc0ad83b10aa6e8c78485c4c6f1f555932bfb41. Kornikar Sen, Chirag Srivastava, Shiladitya Mal, Aditi Sen(De), Ujjwal Sen, [Detection loophole in measurement-device-independent entanglement witness](https://doi.org/10.48550/arXiv.2004.09101), 2020 preprint, revision unspecified. CITED lines 148–150 compare recorded and ideal counts. Our result assumes trusted randomized swaps for the Gaussian comparison. Full source retrieved, targeted comparison. Independent proof and priority audits OPEN.

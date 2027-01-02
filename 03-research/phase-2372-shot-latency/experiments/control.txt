@@ -1,0 +1,2 @@
+vacancy upper 5452663488899/790091366400000000
+cross 18364/78125 per hypothesis error below 1/1000

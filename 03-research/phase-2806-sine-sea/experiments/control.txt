@@ -1,0 +1,4 @@
+trace and derivative ceilings 249 18579
+gram 992 1494 -499
+[26241739, 26626152, 36933890]
+path Fisher below 434, worst squared risk above .002060

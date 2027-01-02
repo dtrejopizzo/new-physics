@@ -1,0 +1,41 @@
+# Global reconstruction from the first surviving balanced order
+## Record check
+[Design](DESIGN.md), [screen](bibliography/), [LC2627](../phase-2627-loop-calibration/LAW.md), [PT2587](../phase-2587-phase-triangle/LAW.md). Reopen 2627-6 by varying slot count and the physically prepared phase distribution. Priority open.
+
+## IP2628A · CONDITIONAL · Meaning of order
+Keep LC2627A with an anchored phase vector and independent repetitions of the finite-aperture continuum exchange source. Each block costs 2d incident electrons. Use s=2k≥4. A harmonic is a difference of equal-weight binary words, hence has entries 0,±1 and sum zero. Order counts nonzero slots. All nonconstant harmonics below order s are assumed absent. This concerns observable balanced harmonics on distinct slots, not arbitrary repeated powers or all correlations of the incident field. The unknown common background is shared by standard and signal arms as in LC2627. Equal target phases are understood modulo 2π.
+
+## IP2628B · PROVED · Exact minimum d=s+1
+For d<s no nonconstant phase dependence remains. At d=s all active rows use every slot. Adding π on any two unanchored slots fixes every character, whatever its signs. The anchored alias group contains at least 2^(s−2) elements. This holds even for joint measurements of arbitrarily many independent retained blocks.
+
+At d=s+1 use signs Z_i=exp(iξ_i). Draw Y uniformly reweighted on the product-one sign group by the density
+
+    1 + τ Σ_i Y_i,       0<τ≤1/(d−2).
+
+The minimum sum is 2−d since d is odd. Take Z=Y. For even nonempty supports A the expectation of the product of their signs vanishes except when A omits exactly one slot, when it equals τ. Indeed the product-one subgroup averages a sign monomial to zero unless its index set is empty or full, by flipping one index inside and one outside. Apply this identity also after multiplication by each Y_i. The fresh common uniform phase kills all unbalanced terms. Thus every balanced order-s row survives and every smaller retained subsystem is phase independent.
+
+For each j≠0 choose k−1 positive and k negative sites on the d−2 sites outside {0,j}. Complete this common list once by +1 at j and once by +1 at 0. The two active rows differ by e_j−e₀. Their characters divide to give the desired relative phasor. The full anchored integer lattice is generated. This uses classical correlated phase preparation, implementable in the model by sampling spectator occupations with that distribution and applying a π shift on occupied sites. No sign record is given to the receiver. It is not a witness against classical hidden phase models.
+
+## IP2628C · PROVED · Sharp binary visibility constraint
+For arbitrary signs set Y_i=∏_{j≠i} Z_j. Their product is one, and every even monomial is unchanged. On this group each character has a unique even representative because d is odd and complements agree. Hence the lower-order vanishing assumption forces the entire density relative to uniform to be 1+Σ τ_i Y_i by character orthogonality, where τ_i=E Y_i. Positivity implies Σ|τ_i|−2 min|τ_i|≤1: choose signs opposing every coefficient and if necessary reverse the smallest one for parity. Consequently even the second-smallest magnitude is at most 1/(d−2) since the sum over the largest d−1 minus the smallest is at least d−2 times the second-smallest. B attains this bound.
+
+Full reconstruction requires at least d−1 nonzero omission classes: modulo two each class supplies just one row. This is also sufficient. With at least d−1 classes any two indices belong to a common active support. Swapping their opposite signs generates twice their difference. Modulo two the rows of all ones except one zero have only the full-set dependence (a relation requires every coefficient equal to the sum). Thus they span the anchored lattice modulo two, and the doubled lattice already lies in the span over integers. This visibility extremum is for binary phase laws only.
+
+## IP2628D · NUMERICAL · Checks
+[Exact enumeration](checks/control.py) tests the boundary densities, all lower even monomials and every anchored difference at d=5,7,9,11. [Output](experiments/control.txt) includes the five-slot weak-capture coefficient. These checks illustrate B and C without replacing their proofs.
+
+## IP2628E · PROVED · Compatible inversion and cost
+Take the symmetric law in B with arbitrary common deterministic slot offsets, unknown τ and radius a, and put c=a^s τ≥c₀>0. For any signed row h choose independent fair equatorial X or Y axes on its support, offsets α_i=0 or −π/2 in PT2587B. On capture of this support record the product of port signs multiplied by exp(−i h·α); otherwise record zero. All statistics can be taken from the same compatible slot counts per block. Expanding the product of cosines, the random axes annihilate every other sign choice because E exp(±2iα_i)=0. The expectation is w^s c exp(i h·θ)/2^s, including the appropriate offsets. The second absolute moment is w^s. Divide empirical phasors by their moduli with arbitrary zero tie. Unit normalization incurs at most twice the absolute estimation error divided by the true modulus by the triangle inequality.
+
+For each j divide the two phasors in B in each arm and then divide signal by standard. Write N=mn/(m+n) for the harmonic block count. Each normalized row has expected squared error at most 4·4^s/(arm size × w^s c₀²). Telescoping four unit factors and Cauchy give total chord risk at most min(4s,32s·4^s/(N w^s c₀²)) at zero drift. No independence across rows is needed. Under LC2627 drift a conservative bound doubles the latter term and adds 2r²/N, still capped at 4s.
+
+For fixed d the capture and sample powers are unavoidable even under collective access. In the symmetric subfamily with c=c₀ and a fixed below one, only flags of size s or d carry phase. Their total probability is at most d w^s by union bound. A normalized l-slot flag has eigenvalues at least ((1−a)/2)^d and each single-coordinate derivative entry has modulus at most c₀/2^l. Its quantum information is therefore at most c₀²(2/(1−a))^d by the eigenbasis SLD formula and squared Hilbert–Schmidt norm. Rotate the standard coordinate by −nt/(m+n) and the signal by mt/(m+n). The scalar information for t is at most B=N d w^s c₀²(2/(1−a))^d. The periodic score argument of CS2624C gives risk at least 1/(1+B) in this coordinate, using a periodic path equivalently by independent uniform arm coordinates and this constant velocity field on their torus. The bound applies when this endpoint is admissible. Thus the zero-drift minimax rate is of order min(1,1/(N w^s c₀²)) at fixed d,a. For s=4, w=η²/2, the sample cost scales as η^(-8).
+
+The full leading quantum metric is more explicit. For a flag of exactly s slots the weight-k words come in complementary pairs with coherence c/2^s up to phase. Each such block has probability 2^(1−s) and conditional angular information c² times the row outer product. All other words are diagonal. Summing both orientations with weight 2^(−s), then over missing slots, gives
+
+    G = w^s(1−w)c² choose(s,k) 2^(−s) (d Id_s − 11ᵀ) + w^(s+1) G_all.
+
+Here 1 is the all-ones column and G_all the conditional all-slot metric. Indeed the signed row sum of outer products is permutation invariant with zero row sums and trace d s choose(s,k) before anchoring. The last term is bounded by the preceding eigenvalue estimate in each coordinate. Both access classes of LC2627 have this same metric since pair flags carry no phase. At s=4, τ=1/3 the graph coefficient to leading order is a⁸ w⁴/24. LC2627 concerns the large-sample limit at fixed w. The finite inequalities above do not interchange that limit with gate shrinkage.
+
+## IP2628F · NO-GO · Interpretation
+Even at d=s+1 deleting two omission classes makes full recovery impossible in the binary family by C. A nonzero mod-two kernel gives a π shift leaving every supported character invariant. No receiver can correct this ambiguity with more repetitions. Conversely full recovery in B is reconstruction from repeated compatible records with calibrated orientations, not simultaneous sharp observables or a device-level demonstration. Unknown noncommuting bath dynamics remain outside the proof.

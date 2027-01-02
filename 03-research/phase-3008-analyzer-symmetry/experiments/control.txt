@@ -1,0 +1,8 @@
+1 [103525378, 123887185]
+2 [3292226, 4725447]
+3 [178788, 308803]
+4 [13939, 29105]
+credit 200
+A,B max and margin min millionths 930944 841713 97
+reference false numerator over 2^20 21700 nominal pass floor millionths 938857
+all 16 signed tensor coefficients checked

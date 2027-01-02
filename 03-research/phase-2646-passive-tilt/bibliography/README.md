@@ -1,0 +1,3 @@
+# Optimal design comparator
+Read after design. On 2027-01-01 searched the GS physics index (1828-physics-audit cache) for quantum optimal experimental design. Retrieved full doe_state_arxiv.tex from gs://arxiv-kb-tex/tex/2012/arXiv_src_2012_074.tex.tar.xz, SHA256 e27918a6ce7427dd85eda290e5f60ff93fa6e7a86ec8f4a43738bc39cc209281 (revision unspecified).
+CITED / KNOWN — Jun Suzuki, Quantum-state estimation problem via optimal design of experiments, 2020 [preprint](https://arxiv.org/abs/2012.11949), E-optimal design discussion around TeX lines 606–612 and Analytical forms of optimal designs. Compare smallest-eigenvalue criteria. Here changing capture plane changes both sector information and the conditional qubit. Targeted comparison only. Electronic receiver priority open.

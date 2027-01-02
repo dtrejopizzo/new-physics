@@ -1,0 +1,2 @@
+Acceptance coefficients [(0, 4), (2, 24), (4, 36), (6, 16)]
+Upper bounds per million, false rejection and miss: 2534 17849

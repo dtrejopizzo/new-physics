@@ -1,0 +1,2 @@
+# bibliography
+Phase 2339. After design. 2027-01-01 local GS physics snapshot 1828-physics-audit.md screened for prolate and finite temperature Fermi titles. Stanislaw Kowalski et al., [Machine-learned, finite temperature Fermi-operator expansions suitable for GPUs and AI-hardware](https://arxiv.org/abs/2605.08523), 2026, metadata only, unrelated computation. No theorem imported. Live refresh, full texts and priority pending.

@@ -1,0 +1,1 @@
+15246 filter and Gram checks, exponent gap 1/144

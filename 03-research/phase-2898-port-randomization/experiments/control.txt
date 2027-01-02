@@ -1,0 +1,4 @@
+joint kernel basis identities 256
+constant joint output under common exchange 1
+attempts 100000 joint error below 1/50, one-sided null below 1e-9
+illustrative identified interval 53/83 59/77

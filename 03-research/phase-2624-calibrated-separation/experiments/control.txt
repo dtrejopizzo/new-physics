@@ -1,0 +1,5 @@
+separate metric 3936256/322265625 scaled risk 107421875/984064 unit drift 108405939/984064
+joint metric 6234112/322265625 scaled risk 107421875/1558528 unit drift 108980403/1558528
+risk reduction ppm floor 368593
+zero drift finite lower 214843750/8307627187
+zero drift finite lower 214843750/13094635699

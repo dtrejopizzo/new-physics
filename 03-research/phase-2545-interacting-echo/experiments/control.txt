@@ -1,0 +1,7 @@
+flip 0 sign -1 gain 1
+mean radius x100 15 joint ppm upper 7687
+flip 0 sign 1 gain 0
+flip 1/4 sign -1 gain 3/4
+mean radius x100 20 joint ppm upper 7882
+flip 1/4 sign 1 gain 1/4
+mean radius x100 62 joint ppm upper 9997

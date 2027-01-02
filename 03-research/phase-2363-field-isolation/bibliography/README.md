@@ -1,0 +1,2 @@
+# bibliography
+Phase 2363. After design. 2027-01-01. GS local physics index 1828-physics-audit.md, coherent state discrimination. Sidhu, Bullock, Guha and Lupo (2021), Linear optics and photodetection achieve near-optimal unambiguous coherent state discrimination, [2109.00008](https://arxiv.org/abs/2109.00008), title only. Different unambiguous task. No live refresh or full text comparison. Weighted binary testing and energy-constrained communication priority open.

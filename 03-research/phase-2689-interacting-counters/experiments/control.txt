@@ -1,0 +1,1 @@
+18 eight-mode CAR checks; coherent slope 1536/15625

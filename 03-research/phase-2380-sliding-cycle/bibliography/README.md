@@ -1,0 +1,2 @@
+# bibliography
+Phase 2380. After design. 2027-01-01 GS local physics snapshot 1828-physics-audit.md, phase estimation noise. Piera et al. (2020), [2006.08455](https://arxiv.org/abs/2006.08455), coherent measurement title only. Local record and routes searched for paired permutations, adjacent pooling and overlapping windows. No live refresh or source audit. Priority open for moving averages of cycle estimators.

@@ -1,0 +1,1 @@
+16 weight vertices, 41 splitter settings x 143 local sectors, null exponent > 6

@@ -1,0 +1,3 @@
+# bibliography
+Local signal bibliography from phase 2868. Read after design.
+2027-01-02. GS physics title cache 1828, free fermion trace distance and triangular discrimination. CITED / KNOWN. Lennart Bittel, Antonio Anna Mele, Jens Eisert and Lorenzo Leone, Optimal trace-distance bounds for free-fermionic states: Testing and improved tomography, 2024 preprint [2409.17953](https://doi.org/10.48550/arXiv.2409.17953), GS cached full source PRXQ_V2_Testing.tex SHA256 94caaa76293db1a605635c6e9dd355a96d88712e44875210b752c7f7f5de58be, lines 306–320, eq:upperboundmixed. Targeted theorem review. Revision unconfirmed. Liu 2303.01952 is a title lead only. Priority audit incomplete.

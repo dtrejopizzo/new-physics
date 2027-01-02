@@ -1,0 +1,3 @@
+tag lower 2496437/2949000 radius upper thousandths 324
+tag lower 1137631/1474500 radius upper thousandths 408
+tag lower 1989209/2949000 radius upper thousandths 580

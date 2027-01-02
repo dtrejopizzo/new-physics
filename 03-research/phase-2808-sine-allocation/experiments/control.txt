@@ -1,0 +1,4 @@
+trace and derivative ceilings 249 18579
+gram 992 1494 -499
+[25990564, 26443871, 35963650, 43578134]
+steps 3468 bias lower in 1e-15 45078099276247

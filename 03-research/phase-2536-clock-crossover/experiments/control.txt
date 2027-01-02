@@ -1,0 +1,15 @@
+parity mean 77290 77291
+parity contrast 291158 291159
+Walsh mean 48721 48722
+Walsh contrast 24360 24361
+mean crossover 1586365 1586366
+mean ratio at 5/4 1269092 1269093
+mean ratio at 2 793182 793183
+contrast crossover 11951933 11951934
+contrast ratio at 5/4 9561546 9561547
+contrast ratio at 2 5975966 5975967
+contrast linked crossover 5975966 5975967
+contrast linked ratio at 5/4 4780773 4780774
+contrast linked ratio at 2 2987983 2987984
+parity failure upper millionths 20901
+Walsh failure upper millionths 21110

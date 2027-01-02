@@ -1,0 +1,2 @@
+edge failure upper in 1e-17 units 853
+edge heat upper thousandths 1168 clock 77981

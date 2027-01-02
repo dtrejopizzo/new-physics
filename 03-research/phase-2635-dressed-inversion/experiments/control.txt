@@ -1,0 +1,3 @@
+sea 4/5 minimum modulus 21/125 first reciprocal difference -160/21
+sea 9/10 minimum modulus 28/125 first reciprocal difference -40/7
+parity inverse degrees 1 through 8

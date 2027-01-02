@@ -1,0 +1,34 @@
+> **Correction 2027-01-01** · [Physical derivative audit](../phase-2791-priced-response/LAW.md). RETRACTED original control certificates in 2787D, 2787E, 2787F. Historical text below. Use the revised assumptions in PC2791B–C.
+
+# Delayed transfer with a shared exterior allowance
+## Record check
+[Screen](bibliography/), [clock](../phase-2786-thermal-clock/LAW.md), [pole](../phase-2782-pole-tails/LAW.md), [passive sensitivity](../phase-2781-transfer-budget/LAW.md), [hybrid](../phase-2780-local-coincidences/LAW.md), [prior](../phase-2778-paid-visibility/LAW.md). Reopen 2786-7. Tolerances selected after estimating stability costs.
+
+## WT2787A · CONDITIONAL · Resources
+Use PV2778 at θ≤.01. Example T=2 ps and 221 mK. Each trial has a fresh line. Extend access from T to T+80 ps with a two-row exterior Hilbert–Schmidt cap l=.0000065. The comparator retains all LC2780F options. On signal-plane trials add arbitrary exterior rows to its attenuated plane rows provided the combined map is contractive and obeys l, with vacuum completion. Allow arbitrary joint readout of retained outputs. Local and marginal options retain their original definitions. No extra exterior counter, postselection or direct drain access. The cap applies to field response, not to the duration of a fictitious rectangle. This is not unrestricted access to the entire longer aperture.
+
+## WT2787B · PROVED · Endpoint stability
+For either successful endpoint let K be the full line covariance. Its interior/exterior block has norm at most 1/2 by subtracting I/2. Thus adding exterior rows E to an interior contraction R changes the two-mode covariance by trace norm at most D=1.42l+l²: each cross term costs ≤√2 l/2 by rank and the quadratic term costs ≤l².
+
+For two gauge-invariant quasifree modes state trace distance is at most the covariance trace norm difference. Along the covariance segment differentiate the vacuum, single and double blocks. For direction uu* with unit u the derivatives are −1+b, uu*−bI, b where b is the adjugate expectation in [0,1]. Half the sum of trace norms equals one. Spectrally decompose any Hermitian direction and integrate. This proof requires only quasifree endpoints, not a quasifree mixture. Common herald failures do not increase D.
+
+## WT2787C · PROVED · Information stability
+For a fixed measurement on the binary affine family at y, Fisher information is the maximum over outcome scores s of the expectation of twice score against the derivative minus score squared against the law. Completing squares restricts s to [−1/(1−y),1/(1+y)] including zero-probability outcomes. Endpoint coefficients are ±s−(1±y)s²/2. Each parabola ranges over an interval of length 2/[(1±y)(1∓y)²] by evaluating its vertex and opposite endpoint. Their sum is 4/(1−y²)². The objective therefore changes by at most 4D/(1−y²)² by total variation. Taking suprema includes the local symmetric logarithmic derivative measurement. This bound works for arbitrary affine endpoint pairs with the same distance control.
+
+Use |y|≤.78 on PV2778E's path. LC2780F and PV2778F already bound the prior plus data information by 1/.002044. Add at most 16000 times the preceding increment by the same conditional information argument, including adaptive trial choices.
+
+## WT2787D · PROVED · Delayed receiver
+Keep PT2782 input, gain and final port assumptions but tighten the common normalized pole error to .000001. Start exact triangular exchange at T, duration 80 ps, into empty isolated memories. The peak coefficient divided by h is 6.25 GHz and the ramp takes 40 ps. Compare with the unwarped pulse followed by the same exchange. As in GC2783D the Hamiltonian cancels in TB2781B. The PT2782D exponential tail costs at most 1.00007·62·.000001√(.020001/2)<l over all future time. Thus e=.0007 and d=.0001 suffice by the [arithmetic](checks/control.py). The entire exterior, including correlations with earlier fields, is charged by PT2782E.
+
+## WT2787E · PROVED · Reuse
+After exchange, simultaneously swap the bright pair and the isolated memory pair into four fresh empty drain slots with the same exact 80 ps triangular schedule. Retain only the memory drains for the prescribed measurement. Memory transfer is exact since isolated. Discard bright drains. Start the next fresh line at reset completion, assuming lossless routing, no feedback and fixed commands. The active clock costs T+160 ps per shot plus source preparation and downstream readout, with 400000 blank drain modes for 100000 shots. Additional waiting with the residual drive off only extends its exponential decay.
+
+Here is an explicit error bound for reuse. Put δ=10⁻³⁰. After 80 ps the exponential factor is below δ. Since the fresh terminal amplitude is below .001, geometric summation bounds the inherited initial amplitude by δ, and the entire residual coupling on reset by δ in normalized L² norm (also for longer idle intervals). Comparing the reset propagator with zero coupling costs ≤δ²/2 on initial bright vectors by Duhamel. The row from the reset field has operator norm ≤δ by contraction and Cauchy–Schwarz. The ideal final bright rows see only blank drains. Even with correlations across time, the joint input covariance is a contraction annihilating the blank subspace. Hence expected final bright number is ≤2(δ+δ²/2)². Replacing bright by vacuum while keeping all other reduced states costs trace distance ≤2√[2(δ+δ²/2)²] by projecting a purification onto bright vacuum, normalizing and applying the triangle inequality with its reduced state. This is unconditional, with measurement deferred.
+
+Telescope these replacements by contractivity. In each blank-start trial the inherited actuator residual adds ≤δ in L², hence ≤2.13δ in row Hilbert–Schmidt norm. The covariance difference has trace norm ≤2√2·2.13δ by telescoping contractions, so B controls the recorded distance. Total variation is below 100·100000δ. Clipping to ±.35 gives loss below one, so the risk correction is below 10⁻⁹. This accounts for residual access during reset without assigning any reset observation to the estimator. It assumes independent incoming lines, not successive pieces of one correlated sea.
+
+## WT2787F · NUMERICAL · Comparison
+[Replay](experiments/control.txt) gives receiver risk below .002009006 including reuse versus comparator risk above .002028031. At T=2 ps active sequential time is 16.2 µs for the batch. Neither source generation nor drain detection throughput is certified.
+
+## WT2787G · OPEN · Front end
+The exchange coefficient and ramp now fit TC2786's proxy. Its measured generator is not evidence of exact hopping control. The input pole would be 40 fs with ±.002 fs tolerance, and the smoothing strip just 3.2 fs. No common 40 ps front end has been achieved. Next bound information with the same rise constraint on field capture, allowing the long readout. This gap is not a macroscopic gain.

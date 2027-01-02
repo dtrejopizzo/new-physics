@@ -1,0 +1,6 @@
+36 ppm d2 one info 3872 67296 36828 gram 1012 peak2 140 slew2 41371
+curvature 657
+combined error upper trillionths 6430408
+finite risk upper billionths 2026550
+tail nanounits, threshold lower and upper trillionths 11716054 999994060215 999994557926
+dual upper millionths, gap lower billionths 36252989 2912016

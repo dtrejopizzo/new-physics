@@ -1,0 +1,5 @@
+micro success 667413
+Gram lower x1000 979
+peak squared x100 419
+slope squared 167859
+verified dimensionless peak below 4.15, slew below 866

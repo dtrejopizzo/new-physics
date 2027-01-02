@@ -1,0 +1,3 @@
+# Design
+## Record check
+Reopen 2629-6 and 2550-5 using positive projected occupation couplings and no herald. Compare grouped and interleaved pulse orders. Use one two-path electron per station. Keep two unknown equatorial phases and paid standard offsets. Local null permits arbitrary shared variables, parity, prior history and local losses, with fresh independent setting bits and no communication after settings. Trusted analyzer null allows any convex mixture of even quasifree inputs before settings. No filtering on successful trials. Score CHSH after angular training and require a uniform false-alarm and failure bound under independent alternative blocks. Model control: a direct two-body phase may mimic the source.

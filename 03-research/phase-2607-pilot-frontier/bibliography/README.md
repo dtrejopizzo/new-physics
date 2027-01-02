@@ -1,0 +1,2 @@
+# Bibliography
+2027-01-01. Project/context pilot allocation and pilot lower bound search found [1609](../../phase-1609-shared-standard/FINAL-MEMO.md) and [1290](../../phase-1290-drift-coherence/FINAL-MEMO.md). Cached GS physics index 1828-physics-audit.md phase calibration and reference calibration had no exact title hit. Broader calibration title screen found 2001.10283. Full text and priority open. Read after design.

@@ -1,0 +1,4 @@
+# bibliography
+Phase 2945 local bibliography for joint leakage. Read after design.
+
+2027-01-02. GS cached physics titles searched for post-measurement information, joint labels and measurement dependence. Queried idx/2109 and retrieved tex/2109/arXiv_src_2109_020.tex.tar.xz, 2109.03581/MEPI.tex SHA256 d84327a410a37605b1d0b7aa808b9c3b8c139efb456a8c3a9f850681d251038a. Donghoon Ha, Jeong San Kim and Younghun Kwon, [Qubit State Discrimination using Post-measurement Information](https://doi.org/10.48550/arXiv.2109.03581), 2021 preprint, revision unspecified. CITED / KNOWN — abstract lines 30–34 discusses optimal measurements and guessing with later information. Full source retrieved, targeted reading. This does not clear priority for selective reporting, information-constrained decision theory or group symmetrization.

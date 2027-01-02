@@ -1,0 +1,1 @@
+routing and Fourier residues OK; score > 0.9992 versus < 0.867

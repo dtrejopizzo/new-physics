@@ -1,0 +1,4 @@
+joint error upper ppm 5914
+low vacancy power below .18 at 100000, below .99 through 400000
+high vacancy information floor ppm 4177
+synthetic full and dropped quadrature decisions OK

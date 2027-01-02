@@ -1,0 +1,3 @@
+at 3 GHz: 54-55 ns; temperature ceiling 5.99-6 mK
+sufficient lifetime 1.36 microseconds; average exchange ceiling 14.6-14.7 kHz
+peak < 2.25, slew < 19, RMS < 0.049

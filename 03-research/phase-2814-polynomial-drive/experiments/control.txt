@@ -1,0 +1,6 @@
+18 ppm d2 one info 4487 75355 38116 gram 999 peak2 134 slew2 40466
+peak and slew below 31 2482
+risk upper billionths 1976011
+164 (8, 2, 587) 7
+degrees 38 48 signed words 36560 bytes 292480
+polynomial drive risk upper billionths 1976938

@@ -1,0 +1,2 @@
+# bibliography
+Phase 2395. After design. 2027-01-01 local GS physics index /tmp/1828-physics-audit.md, electron wave packet and interferometry titles. Goetz and Bartschat (2020), Quantum control of entangled photon-pair generation in electron-atom collisions driven by laser-synthesized free-electron wave packets [preprint](https://arxiv.org/abs/2011.09649), adjacent terminology only. Local project, routes and context searched for spectral mismatch, common physical path and eikonal methods. No full texts or priority clearance.

@@ -1,0 +1,8 @@
+mean upper milli 53177 cap 57
+mean upper milli 273182 cap 288
+overflow ppm upper 1
+bias upper ppm 15922
+radius 9/100 joint risk ppm upper 20511
+radius 11/100 joint risk ppm upper 623
+residues [0, 2, 2, 2, 4, 4, 4, 4, 6, 6, 6]
+signal-only success ppm upper 130461

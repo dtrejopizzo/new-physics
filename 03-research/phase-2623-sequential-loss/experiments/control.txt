@@ -1,0 +1,6 @@
+positive pivots and local projections 3
+positive pivots and local projections 4
+positive pivots and local projections 5
+allocation floor 0 upper ppb 999605052
+allocation floor 8903 upper ppb 999770605
+allocation floor 100000 upper ppb 999500630

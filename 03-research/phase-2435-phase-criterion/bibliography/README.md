@@ -1,0 +1,2 @@
+# bibliography
+Phase 2435. After design. 2027-01-01 GS physics snapshot /tmp/1828-physics-audit.md searched for correlated dephasing. Qi and Ng (2020) [Randomized benchmarking in the presence of time-correlated dephasing noise](https://arxiv.org/abs/2010.11498), adjacent title only. Project including routes and context searched for phase Gram, correlated phase laws and passive torus. Priority and full texts open.

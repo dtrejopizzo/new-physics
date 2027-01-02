@@ -1,0 +1,5 @@
+gram sea ppm 99267 149442 -49966 2477 51168 -9585
+exploratory hundredths 49 48
+0 100 score factor upper ppm 124072
+49 48 score factor upper ppm 100729
+path 8/25 risk lower billionths 405050

@@ -1,0 +1,4 @@
+# bibliography
+Phase 2939 local bibliography for memory witness. Read after design.
+
+2027-01-02. GS cached physics index queries hidden Markov models and automata equivalence. Retrieved idx/2212 and tex/2212/arXiv_src_2212_028.tex.tar.xz, 2212.03796/main.tex SHA256 963bc980d287705e2f0fd0afadc91982c003cee638afbac03f3a2296eb46a063. Vanio Markov, Vladimir Rastunkov, Amol Deshmukh, Daniel Fry and Charlee Stefanski, [Implementation and Learning of Quantum Hidden Markov Models](https://doi.org/10.48550/arXiv.2212.03796), 2022 preprint, revision unspecified. CITED / KNOWN — lines 660–669 display the unitary-to-Kraus representation. Full source retrieved, targeted inspection. Treat finite linear realization bounds as potential prior art. The physics index does not settle weighted automata, quantum transducer or Hankel realization priority.

@@ -1,0 +1,4 @@
+bundles 99328 synthetic doubled phasors [(0, 144), (0, -144)]
+radius 3/20 exponent floor x100 669
+radius 2/25 exponent floor x100 728
+joint ppm upper 7687

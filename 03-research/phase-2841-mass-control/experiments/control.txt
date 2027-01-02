@@ -1,0 +1,11 @@
+curvature 771
+combined error upper trillionths 5319300
+midpoint ideal information millionths 31966
+risk upper billionths 2330558
+midpoint signed lower billionths 31952424
+lower trillionths 1678629604
+0 1887206044
+15 1953768179
+20 1994854245
+23 2024041569
+35 2174808502

@@ -1,0 +1,5 @@
+trace and derivative ceilings 249 18579
+gram 992 1494 -499
+trials, lower risk billionths 90000 3822924
+trials, lower risk billionths 100000 3550064
+necessary unrestricted shots among 90000 570

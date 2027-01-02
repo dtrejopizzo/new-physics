@@ -1,0 +1,1 @@
+378 determinant identities and 99 powers passed

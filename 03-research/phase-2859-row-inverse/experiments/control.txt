@@ -1,0 +1,2 @@
+ideal lower millionths 18626 point upper millionths 3886 remaining lower millionths 9681
+inverse norm below 12, cutoff command and slew below one billionth

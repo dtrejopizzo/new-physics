@@ -1,0 +1,6 @@
+squared energy bound below 832630
+squared energy bound below 578202
+raw overlap floor millionths 26334
+gain floor in 1e-10 units 23581
+upper error in 1e-8 units 4363184
+upper error in 1e-8 units 4362073

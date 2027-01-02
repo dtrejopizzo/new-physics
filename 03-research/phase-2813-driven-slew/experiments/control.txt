@@ -1,0 +1,4 @@
+18 ppm d2 one info 4487 75355 38116 gram 999 peak2 134 slew2 40466
+peak and slew below 31 2482
+risk upper billionths 1976011
+linear interpolation risk upper billionths 1979849

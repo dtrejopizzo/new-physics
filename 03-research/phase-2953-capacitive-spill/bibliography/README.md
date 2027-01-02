@@ -1,0 +1,4 @@
+# bibliography
+Phase 2953 local bibliography for capacitive spill. Read after design.
+
+2027-01-02. GS cached physics index /tmp/1828-physics-audit.md searched for capacitively mediated charge qubits and Coulomb coupled dots. GS idx/2003 to tex/2003/arXiv_src_2003_024.tex.tar.xz, 2003.06768/main.tex SHA256 be2cbba4d26c771109e4226e4dccf6e384d0cdc158a74ac2a80b20b29a5384be. E. R. MacQuarrie, Samuel F. Neyens, J. P. Dodson, J. Corrigan, Brandur Thorgrimsson, Nathan Holman, M. Palma, L. F. Edge, Mark Friesen, S. N. Coppersmith and M. A. Eriksson, [Progress Towards a Capacitively Mediated CNOT Between Two Charge Qubits in Si/SiGe](https://doi.org/10.48550/arXiv.2003.06768), 2020 preprint, revision unspecified. CITED lines 113–118 give a projector product g(I−Z)⊗(I−Z)/4. This motivates the interaction only. Full source retrieved, targeted comparison. No pulse, accuracy or priority claim transferred.

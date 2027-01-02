@@ -1,0 +1,7 @@
+peak millionths 126000 necessary slots 145
+peak millionths 10000 necessary slots 1453
+peak millionths 1000 necessary slots 3881
+peak millionths 100 necessary slots 6106
+peak millionths 10 necessary slots 6678
+peak millionths 1 necessary slots 6745
+peak millionths 0 necessary slots 6753

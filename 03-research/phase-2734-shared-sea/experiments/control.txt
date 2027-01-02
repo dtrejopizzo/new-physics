@@ -1,0 +1,2 @@
+four creation pairs, vacuum support, exchange and slope margins OK
+matched three-mode marginals and parity vacancies OK

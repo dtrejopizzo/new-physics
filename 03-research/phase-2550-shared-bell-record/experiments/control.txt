@@ -1,0 +1,6 @@
+short ppm upper 300
+alignment ppm upper 114
+angles ppm upper 40
+miss ppm upper 1472
+false ppm upper 7214
+combined ppm upper 1925

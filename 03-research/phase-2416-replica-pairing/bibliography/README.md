@@ -1,0 +1,2 @@
+# bibliography
+Phase 2416. Read after design. 2027-01-01 GS physics snapshot /tmp/1828-physics-audit.md searched for fermionic tomography and Gaussian tomography. Bryan O’Gorman (2022) [Fermionic tomography and learning](https://arxiv.org/abs/2207.14787), title lead only. Routes, context and project screened for anomalous tomography and phase twirls, routes for two-copy pairing. No full-text or priority clearance.

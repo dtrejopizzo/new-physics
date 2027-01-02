@@ -1,0 +1,33 @@
+# Direct rail readout versus the complete noisy pair record
+## Record check
+[Design](DESIGN.md), [screen](bibliography/), [fixed trine](../phase-2974-fixed-trine/LAW.md), [thermal comparison](../phase-2925-thermal-emitter/LAW.md), [audit](../../05-meta-and-planning/42-MATCHED-AUDIT.md). Reopen 2974-7. The earlier 1240 and 2273 controls do not price this same two-coordinate experiment. Trace stability was added after the ideal comparison.
+
+## DC2975A · CONDITIONAL · Equal access
+Use FT2974A with a public enable flag before settings, independent attempts in the vacuum comparison, and the same 55000 targets and 45000 references. Both receive the same two electrons on success. Direct control keeps the interaction off for the same dwell, omits the phase corrections, measures the first arm along either of the two orthogonal directions (1,±1)/√2 uniformly and keeps the second arm as an independent dummy with the same link and readout. This requires selectable Coulomb modulation down to zero and the same local rotation capabilities. TC2973B gives idle error at most twice its residual e times dwell by Duhamel, within the same source budget. The second arm may still aid common noise calibration. Compare classical Fisher information per target attempt at disk center in the independent vacuum experiment. Use the entire detected word and settings. Transfer only finite event probabilities through the thermal TV guarantee.
+
+## DC2975B · PROVED · Single-arm channel
+Conditional on an ideal analyzer eigenvalue ±1, write the probabilities of the two one-click labels ± as (q±k)/2 for input +, interchanging for input −. Here q denotes the total one-click probability and k=.995³·.98. Indeed the two identical independent rail channels commute with the preceding description in the measured basis, the equal thermal offsets cancel in the difference and flips multiply it by .98. The diagonal occupation effects give the classical channel even on entangled inputs. No-click and double-click probabilities do not depend on sign by symmetry. Thus k≤q≤1. The output effect is w(I+xσ) in analyzer direction σ, where w is its fair-input probability, x=±k/q on single clicks and zero otherwise. Under w, x has mean zero and second moment J=k²/q. Averaging two orthogonal axes gives direct Fisher matrix dJ I/2 with d=.97. All common smooth channel nuisance scores are orthogonal to the target scores at zero because the conditional sign is then fair for every nuisance value. Independent references add no target derivative and the efficient center matrix is unchanged for these nuisance parameters.
+
+## DC2975C · PROVED · Complete pair likelihood
+Use the two normalized ancilla states t₀=(c,d′), t₁=(−d′,c) of FT2974C, where d′ denotes its amplitude d. At either ancilla setting β, their equatorial means coincide at m=−sin(δ) sin(β), by direct substitution. Hence the ancilla word has probability w(1+xm) independent of the disk coordinate. The first arm conditioned on that word retains the original populations and its complex coherence is multiplied by
+
+    L(x)=(h+xu)/(1+xm),    h=⟨t₀,t₁⟩,    u=⟨t₀,σβ t₁⟩.
+
+Here |h|²=sin²δ. For ideal signs x=±1 the rank-one effects and equal diagonal expectations give |L|=1. The fair-weighted variance identity then gives |u−mh|²=(1−m²)(1−|h|²), by summing the two squared deviations from h. Using the actual symmetric three values of x instead yields
+
+    R = E|L|² = |h|² + (1−|h|²) J (1−m²)/(1−(k/q)²m²).
+
+Indeed L−h=x(u−mh)/(1+xm). Both settings have the same m². The two independent orthogonal first axes therefore give full Fisher matrix R dJ I/2. At the center, conditional first signs are fair, so nuisance derivatives of the ancilla distribution and first sign-independent masses have zero cross term with target scores. This includes unknown static δ. The ratio is at most 1−(1−k) cos²δ since J≤k. This comparison includes the words with zero signed score.
+
+## DC2975D · PROVED · Stability and finite risk
+For any fixed affine disk likelihood p_y+v_y·z, positivity gives ‖v_y‖≤p_y. Its center Fisher trace is the maximum over vectors ‖a_y‖≤1 of Σ(2a_y·v_y−p_y‖a_y‖²), by completing squares and ignoring identically zero labels. If two such experiments are within TV ε uniformly on the disk, the sum of absolute changes to p is ≤2ε. Each coordinate of v has the same bound in summed absolute value by subtracting opposite endpoint distributions and halving. Thus the trace changes by at most 10ε. Apply separately with ε=.001 to both full experiments by TC2973E and A. This compares ordinary fixed-channel traces, not efficient information with arbitrary unknown offsets. Affinity requires a common physical input channel across the disk.
+For finite recovery direct control uses the two scores (a,±a), with a the measured first occupation difference and ± determined by the chosen direction. Their mean is d k z/√2. Both lie in [−1,1]. FT2974D applies verbatim with the same independent-attempt bias budget and thermal transfer, including reference costs. These confidence bounds need no Fisher approximation.
+
+## DC2975E · NUMERICAL · Negative comparison
+[Rational replay](checks/control.py), [output](experiments/control.txt). With |δ|≤.16π the nominal full pair to direct center ratio is below .975. Even subtracting .020 from d k²(1−R), the fixed-channel trace gap exceeds .003. The direct disk radius is below .080 at joint coverage above .95 versus the sufficient .089 from FT2974. Comparing two upper bounds alone would not order optimal risks. The strict local ordering follows from the likelihood calculation.
+
+## DC2975F · NO-GO · Scope of the witness
+The signed apparatus cannot establish a uniform information improvement over matched direct access on this disk. At known channel parameters even a centralized simulator can sample the ancilla word first, rotate the first analyzer by the conditional phase and randomly reverse its sign with probability (1−|L|)/2, keeping the original setting label. Positivity gives |L|≤1. This reproduces the idealized noisy pair law using a programmable direct analyzer. It requires the remote setting, channel knowledge and potentially different analyzer angles. It is not a local hidden-variable implementation or a parameter-free garbling of the fixed two-axis benchmark. The witness remains a distinct task.
+
+## DC2975G · OPEN · Access obstruction
+Test a continuous packet family whose phase is absent from the directly accessible rail algebra before processing. Match the incident source, reference states, windows and allowed transformations. Neither this center result nor the trine certificate resolves a general passive Pauli advantage.

@@ -1,0 +1,2 @@
+# Bibliography
+2027-01-01. Project and context search for sparse standards and pilot budget found [911](../../phase-911-pilot-budget-converse/FINAL-MEMO.md) and [2090](../../phase-2090-drift-geometry/LAW.md). Cached GS physics index 1828-physics-audit.md phase and pilot title screen surfaced 2008.07824 on optical phase compensation. No outside result used. Full text and priority audit open. Read after design.

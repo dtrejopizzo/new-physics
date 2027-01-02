@@ -1,0 +1,4 @@
+# Collective benchmark
+Read after design. GS physics index 1828-physics-audit searched 2027-01-01 for Holevo Cramér–Rao, multiparameter, separable. Retrieved full NH_bound.tex from gs://arxiv-kb-tex/tex/2008/arXiv_src_2008_014.tex.tar.xz, SHA256 3108e2fda00dab15c7ba3419e3cde4615918681b77958a6d3966006f252f69c4.
+CITED / KNOWN — Lorcán Conlon, Jun Suzuki, Ping Koy Lam and Syed M. Assad, Efficient computation of the Nagaoka–Hayashi bound for multi-parameter estimation with separable measurements (2020 preprint [2008.02612](https://arxiv.org/abs/2008.02612), GS snapshot, revision unspecified), lines 137–145 and 248–264. Collective versus separable bounds and real majorant formulation. No independent priority clearance for the packet comparison. No citation-chain audit here.
+Re-screened the GS index and checked cached full source SHA256 and lines 248–264 for 2655. The real majorant applies after rescaling. This does not establish priority for the fourth residual.

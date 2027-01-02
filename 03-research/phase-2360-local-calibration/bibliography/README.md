@@ -1,0 +1,2 @@
+# bibliography
+Phase 2360. After design. 2027-01-01 GS local physics snapshot 1828-physics-audit.md screened for detector calibration and efficiency. Dario Gatto et al., [Heisenberg-limited estimation robust to detector inefficiency in a multi-parameter Mach-Zehnder network with squeezed light](https://arxiv.org/abs/2104.02417), 2021, metadata only. Different protocol. Live refresh, full texts and independent priority pending.

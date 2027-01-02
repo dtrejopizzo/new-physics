@@ -1,0 +1,1 @@
+variance bound 227393/18150000 duration upper 51/7 vector bound 1516630806917/1814409000000000

@@ -1,0 +1,3 @@
+rank success above ppm 999999
+72500 size and miss ceiling ppm 49746 44623 sensor bits 1740000
+100000 size and miss ceiling ppm 49768 35787 sensor bits 2400000

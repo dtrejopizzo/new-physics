@@ -1,0 +1,4 @@
+# Bibliography
+Read after design. Phase 2725 bibliography for consecutive pairs.
+
+2027-01-01. GS physics index cache 1828-physics-audit.md searched for collective qubit measurements and two-copy estimation. CITED / KNOWN [GS provenance](../../phase-2688-passive-trine/bibliography/), Arman Mansouri, Kyle M. Jordan, Raphael A. Abrahao and Jeff S. Lundeen, Experimental demonstration of a multi-particle collective measurement for optimal quantum state estimation (2025 preprint 2505.04607), main TeX lines 130 and 177, photonic two-copy fidelity benchmark. Project/context searches included Fourier triplets, adjacent pairs and deadlines. [2685](../../phase-2685-memory-timeout/LAW.md) prices a stored successful qubit with expiry. Here the two entire inputs are committed before learning either sector. No priority clearance.

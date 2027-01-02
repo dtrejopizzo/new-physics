@@ -1,0 +1,4 @@
+critical tolerance coefficient 1/48
+at c=1/96 immediate 1/64 delay log(2) 1/48
+gap 1/10000 scaled immediate optimum in 311489/20220000 1263/80000
+gap 1/100000 scaled immediate optimum in 31239989/2002200000 12513/800000

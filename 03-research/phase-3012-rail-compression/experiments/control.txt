@@ -1,0 +1,4 @@
+phase gates 380239
+0 195 microrad, total strictly below 1603809673 / 10^12
+5000 110 microrad, total strictly below 1602936767 / 10^12
+6160 13 microrad, total strictly below 1603975328 / 10^12

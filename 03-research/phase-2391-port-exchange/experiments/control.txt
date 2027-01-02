@@ -1,0 +1,1 @@
+exchange upper 160/21609 fixed lower 22201/562500

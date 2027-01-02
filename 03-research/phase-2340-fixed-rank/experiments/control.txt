@@ -1,0 +1,2 @@
+score gap bound 1215699/44800000
+100 structured kernels

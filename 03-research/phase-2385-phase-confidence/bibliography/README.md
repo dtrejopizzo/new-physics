@@ -1,0 +1,2 @@
+# bibliography
+Phase 2385. After design. 2027-01-01 GS local physics snapshot 1828-physics-audit.md. Phase estimation confidence search. Kristjuhan and Berry (2026), [2601.16474](https://arxiv.org/abs/2601.16474), control qubits title only. Local project and routes searched for phase confidence and angular confidence. No live refresh or full text comparison. Priority open in robust mean tests, phase inference and e-values.

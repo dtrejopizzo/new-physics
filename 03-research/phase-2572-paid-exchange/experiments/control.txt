@@ -1,0 +1,1 @@
+paid upper < 0.001563, rail lower 1/501 ratio < 0.784, tail exponent 40

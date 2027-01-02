@@ -1,0 +1,30 @@
+# Paying for detector checks without an ideal electron standard
+## Record check
+[Design](DESIGN.md), [screen](bibliography/), [LR2503](../phase-2503-local-readout/LAW.md), [RB2502](../phase-2502-response-budget/LAW.md). The detector model is changed. Thresholds were selected after rational tail comparisons, before any data. No experimental rates were used.
+
+## PR2504A · CONDITIONAL · Transfer assumptions
+Keep LR2503's four-rail state, phase null, storage and response bounds, including s≥.95 and jump probability ≤.002. Retain uniform independent thinning at capture η and readout r but drop their numerical floors. Set e=ηr. Replace arbitrary setting-dependent false reports by a fresh stationary random 64-bit mask applied by logical OR after misses. It is independent of the input and other randomness, drawn once before feedback. Allow arbitrary correlations among its bits. D denotes the probability of a nonempty mask. Pad schedules and interrogate all 64 positions on monitoring trials. Require the same mask law and loss paths in every arm. Calibration does not prove these structural assumptions.
+
+On blank attempts count any reported bit as a hit. The input may be contaminated. On bright attempts a designated orbital is occupied with unknown probability at most one, with vacuum otherwise. Route it through the same capture and reporting losses without extra gain or injection into that port. Count failure to report this port as a miss. Let β and ν denote the respective population hit and miss probabilities. Independent stationary attempts are required. Neither population probability is given to the decision rule.
+
+## PR2504B · PROVED · One-sided monitoring
+The mask cannot erase a hit, so β≥D. The bright success probability is at most e+D by a union bound, so e≥1−ν−D. No perfect vacuum or deterministic loading is needed. Set D₀=.0002, e₀=.98. Accept the monitor only for at most one hit in 30000 blanks and at most eight misses in 1000 bright attempts. If D>D₀, acceptance is bounded by the binomial lower tail through one at D₀. Otherwise if e<e₀ it is bounded by the lower tail through eight at 1−e₀−D₀. These disjoint parameter cases require the maximum, below .017344, rather than the sum. This is a bound on passing with out-of-spec parameters, not a posterior confidence probability.
+
+## PR2504C · PROVED · Replacement for the detector floors
+For D≤D₀ and e≥e₀, use LR2503C with x≤(1−e₀)(1−.95e₀), p=4e₀^10·.95/81. Since r≥e, the hidden-mark correction is at most 3(1−e₀)(1−.95e₀). The per-bundle variation bound D₀ applies to the complete adaptive record by conditioning on an empty mask. Therefore conditional null probability is at least .066·.998−D₀/p>.060. Under good calibration, the alternative probability is at most
+    1/2 + (.0237−1/2)/(1+4x) + 3(1−e₀)(1−.95e₀) + .002 + D₀/p < .038.
+The signal acceptance is at least p−D₀. In the bypass, acceptance is at least e₀^6/18−D₀ and sign bias at most 2D₀/(e₀^6/18)<.01. This replacement permits a larger aggregate false-report probability than LR2503 but requires higher joint survival.
+
+## PR2504D · PROVED · A closed trial budget
+Count the monitoring attempts as 31000 whole slots. Run 9000 bypass attempts per quadrature and use the first 350 accepted signs in each. Sampling tolerance .19 plus bias gives the .2 coordinate tolerance of RB2502E. The two-coordinate failure bound is 4 exp(−175·.19²). Use the remaining 51000 signal attempts, retaining the first 1800 successes. Exclude the phase null only if monitoring passes, no sample shortage occurs and fewer than 88 complementary events occur. Charge every inconclusive outcome as a miss under the alternative. The total is 100000 slots, including all failed preparations. A signal or bypass slot uses four rails, a monitoring slot uses at most one intended input electron and the full readout bank.
+
+## PR2504E · PROVED · Conditional guarantees
+Under the phase null for arbitrary η,r,D the false exclusion probability is below .035873 by adding B's bad-monitor bound and the binomial lower tail through 87 at .060 for 1800 accepts. This conservative sum covers both parameter regimes. The bound holds for arbitrary phase estimates under the null.
+
+For power assume CT2500's sea coupling and z≥.975, with β≤.000003 and ν≤.0025. These margins imply C's good regime by B. They describe a high-quality operating point, not a guarantee for every detector that can pass the monitor. Imperfect references are compatible, for example η=r=.9995, bright loading .999, blank contamination probability .000001 and D=.000001 give ν≤1−.999·.9995² and β≤.000002. The missed exclusion probability is below .028257. Sum the two monitor upper tails at the stated margins, D's phase error, the three CT2500E shortage bounds at C's lower acceptances, and the binomial upper tail from 88 at .038. Conditioning on acceptance does not alter the accepted sign or event law for independent identical trials within each fixed arm. See [certificate](checks/control.py).
+
+## PR2504F · NO-GO · What is not certified
+Even granting exact blanks, consider one fixed port with independent spontaneous hits of probability 1.1·10^−6 against zero hits. On at most 100000 interrogations of that port the two records can be coupled with disagreement probability ≤.11, including adaptive settings by sharing randomness until the first fault. Thus no test can certify the old per-port ceiling of 10^−6 uniformly with both errors ≤.05 and high acceptance at zero noise. The new test instead controls an aggregate probability. Moreover if mask laws can change between blank and signal settings then identical monitor laws allow arbitrary signal corruption. The transfer assumption is essential. Coherence, storage and timing are still conditional inputs.
+
+## PR2504G · NUMERICAL · Verification
+[Output](experiments/control.txt) records outward rounded upper bounds using exact binomial sums and rational exponential bounds. For positive x, the reciprocal of the degree-60 Taylor sum for exp(x) bounds exp(−x) above. No hardware measurements or priority verdict.

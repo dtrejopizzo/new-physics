@@ -1,0 +1,2 @@
+# bibliography
+Phase 2383. After design. 2027-01-01 GS local physics snapshot 1828-physics-audit.md. Visibility interferometry search. Lustosa et al. (2020), [2004.13773](https://arxiv.org/abs/2004.13773), visibility title only. Local routes and record searched for unknown lane visibility and blind contrast. No live refresh or external source comparison. Priority open for synchronization with missing edges and nuisance gains.

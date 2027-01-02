@@ -1,0 +1,2 @@
+# Bibliography
+2027-01-02 GS cached physics index /tmp/1828-physics-audit.md title search for coherent error, quantum memory control and time rescaling. Hits include Time rescaling of nonadiabatic transitions and Benchmarking Coherent Errors in Controlled-Phase Gates due to Spectator Qubits. The record derives the passive port estimate directly. No theorem imported. Full text and priority open. Read after design.

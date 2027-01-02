@@ -1,0 +1,4 @@
+# Bibliography
+Read after design. Phase 2743 bibliography for reduced loss.
+
+2027-01-01. GS physics title index 1828-physics-audit.md, trace distance and free fermions. Retrieved via idx/2409 from gs://arxiv-kb-tex/tex/2409/arXiv_src_2409_151.tex.tar.xz, PRXQ_V2_Testing.tex SHA256 94caaa76293db1a605635c6e9dd355a96d88712e44875210b752c7f7f5de58be (revision unspecified). CITED / KNOWN Lennart Bittel, Antonio Anna Mele, Jens Eisert and Lorenzo Leone, Optimal trace-distance bounds for free-fermionic states: Testing and improved tomography (2024 preprint [2409.17953](https://arxiv.org/abs/2409.17953)), TeX line 253 for the Majorana convention and 306–318, Perturbation bounds, eq:upperboundmixed. This supersedes the [metadata-only lead](../../phase-307-joint-slope/bibliography/). Local search included covariance and trace distance. Priority of the release application open.

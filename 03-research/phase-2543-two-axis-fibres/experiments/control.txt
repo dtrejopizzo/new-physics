@@ -1,0 +1,5 @@
+retained [(1, -1)]
+retained [(1, 1)]
+contrast at double resonance [(-2, 2), (1, -1)]
+minimum coefficient floor 1/40
+grid 24 filter l1 upper 512

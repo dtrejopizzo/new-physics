@@ -1,0 +1,15 @@
+fixed floor 364239/400000 radius in 1e-5 17939
+rho 3/10 contrast gap in 1e-5 252 relative gain floor in 1e-5 99449
+paid bank fraction in 1e-5 70219
+rho 0 contrast gap in 1e-5 248 relative gain floor in 1e-5 99458
+paid bank fraction in 1e-5 70225
+fixed floor 25707/31250 radius in 1e-5 22435
+rho 3/10 contrast gap in 1e-5 10354 relative gain floor in 1e-5 78892
+paid bank fraction in 1e-5 52109
+rho 0 contrast gap in 1e-5 7391 relative gain floor in 1e-5 84192
+paid bank fraction in 1e-5 55610
+fixed floor 2865017/4000000 radius in 1e-5 30691
+rho 3/10 contrast gap in 1e-5 25764 relative gain floor in 1e-5 54089
+paid bank fraction in 1e-5 30590
+rho 0 contrast gap in 1e-5 19098 relative gain floor in 1e-5 62330
+paid bank fraction in 1e-5 35250

@@ -1,0 +1,8 @@
+Old expected count grid upper in millionths 119076
+1/2 floor mean per setting 4 visibility lower floor / 1000 689
+3/5 floor mean per setting 12 visibility lower floor / 1000 772
+7/10 floor mean per setting 35 visibility lower floor / 1000 840
+4/5 floor mean per setting 87 visibility lower floor / 1000 888
+9/10 floor mean per setting 205 visibility lower floor / 1000 916
+1 floor mean per setting 462 visibility lower floor / 1000 926
+Joint failure upper in millionths 36274

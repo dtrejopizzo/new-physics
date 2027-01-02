@@ -1,0 +1,1 @@
+201 chord checks and 780 scale comparisons OK

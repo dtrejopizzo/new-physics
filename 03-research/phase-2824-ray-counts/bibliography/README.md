@@ -1,0 +1,2 @@
+# Bibliography
+Local 2824 bibliography for counts. Read after design. 2027-01-02 cached GS physics title screen for single electron detector, electron tomography and quantum dot readout. Multi-module silicon-on-insulator chip assembly with cryogenic radio-frequency readout is hardware context only. Reuse [GS clock](../../phase-2823-command-clock/bibliography/). No external theorem imported. Priority open.

@@ -1,0 +1,3 @@
+relative correction millionths upper 228592
+finite ceiling millionths upper 42465
+achieved percent lower 75

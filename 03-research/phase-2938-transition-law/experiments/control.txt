@@ -1,0 +1,3 @@
+signed decoder: all six input cases exact
+P^2 uniform; repeat 1/3; row discrepancy 2/3; squared Frobenius contrast 1/3
+filter and moment constants OK

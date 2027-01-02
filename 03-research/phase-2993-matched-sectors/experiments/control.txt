@@ -1,0 +1,1 @@
+81 local tables, 1771 activation tables, both margins > .077, tail exponent > 32

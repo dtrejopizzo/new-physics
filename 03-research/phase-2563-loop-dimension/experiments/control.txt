@@ -1,0 +1,1 @@
+signed qutrit OK; clock grids 2..32 OK; one-sided risk <340 ppm

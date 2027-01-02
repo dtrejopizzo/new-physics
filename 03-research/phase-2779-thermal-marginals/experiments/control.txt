@@ -1,0 +1,4 @@
+100 Fisher upper billionths (mid, full, path) 7763 194054 35283 risk floor millionths 12315
+marginal-only two-point risk exceeds .062
+85 Fisher upper billionths (mid, full, path) 26758 668940 121626 risk floor millionths 12109
+marginal-only two-point risk exceeds .062

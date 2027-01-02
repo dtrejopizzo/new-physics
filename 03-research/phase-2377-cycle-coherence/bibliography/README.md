@@ -1,0 +1,2 @@
+# bibliography
+Phase 2377. After design. 2027-01-01 GS local physics snapshot 1828-physics-audit.md. Phase noise and phase diffusion searches. Carrara et al. (2020), [2008.03161](https://arxiv.org/abs/2008.03161), optical squeezing title only. Project and routes searched for coherence blocks, cycle products and Haar phases. No live refresh or full text review. Priority open in synchronization, invariant estimation and interferometry.

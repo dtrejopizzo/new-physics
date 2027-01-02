@@ -1,0 +1,2 @@
+# bibliography
+Phase 2386. After design. 2027-01-01 local GS physics snapshot 1828-physics-audit.md. Phase estimation confidence query found Kristjuhan and Berry (2026), [2601.16474](https://arxiv.org/abs/2601.16474), control qubit title. Multi-reference alignment query yielded no direct title hit. Project and routes searched for random bridges, finite range phases and moving terminals. No live refresh or full-text priority audit. Check hidden Markov filters and group orbit recovery.

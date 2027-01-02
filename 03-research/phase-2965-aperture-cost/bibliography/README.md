@@ -1,0 +1,4 @@
+# bibliography
+Phase 2965 local bibliography for aperture cost. Read after design.
+
+2027-01-02. GS cached physics index /tmp/1828-physics-audit.md searched prolate spheroidal, Slepian, bandlimited metrology and time bandwidth. GS idx/2402 to tex/2402/arXiv_src_2402_098.tex.tar.xz, 2402.12995/main.tex SHA256 172556e1a9a8e12bd3eb3d349537fa0cb2639ec69aa816a7cd7b7c9f5bb4d563. Łukasz Rudnicki and Tomasz Linowski, [Spectral and temporal metrology with bandlimited functions and finite-time measurements](https://doi.org/10.48550/arXiv.2402.12995), 2024 preprint, revision unspecified. CITED section Prolate spheroidal wave functions, source lines 91–96, integral equation Slep: their T is a half-duration and Ω an angular half-band. Full file retrieved, targeted comparison. Prolate concentration is established theory. No independent priority clearance for its application here.

@@ -1,0 +1,6 @@
+u times 10^15 between 984501525611180 984501525611181
+BT 5.9 threshold .990 shift sign 1 count 4
+BT 6 threshold .994 shift sign 1 count 4
+BT 6 threshold .995 shift sign -1 count 3
+BT 6 threshold .999 shift sign 1 count 3
+action infimum (17,17.5); finite ramp action <21.2, rate <1200, slew <26000

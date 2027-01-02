@@ -1,0 +1,2 @@
+floor(10^6 times squared commutator norm) 964003
+Masks through six spectators OK

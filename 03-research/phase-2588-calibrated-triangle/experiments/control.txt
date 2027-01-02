@@ -1,0 +1,1 @@
+incident 99996 effective 8333/2 F coefficient 860065596/46015625 J coefficient 171593136/2421875

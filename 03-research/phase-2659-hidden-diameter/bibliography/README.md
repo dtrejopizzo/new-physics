@@ -1,0 +1,3 @@
+# Comparison
+Read after design. GS physics index 1828-physics-audit searched 2027-01-01 for fermionic tomography. Retrieved gs://arxiv-kb-tex/tex/2010/arXiv_src_2010_090.tex.tar.xz, full ms.tex SHA256 a19d817e5b7686077325e522be89d56b628dd7773c0f9479c12ac7fa7e29c893 and appendices.
+CITED / KNOWN — Andrew Zhao, Nicholas C. Rubin and Akimasa Miyake, Fermionic partial tomography via classical shadows (2020 preprint [2010.16094](https://arxiv.org/abs/2010.16094), GS revision unspecified), ms.tex lines 52 and 163 onward. Finite-mode reduced density estimation and number symmetry. Different from exact finite-menu invisibility on a continuum. Spectral width and phase retrieval priority still open.

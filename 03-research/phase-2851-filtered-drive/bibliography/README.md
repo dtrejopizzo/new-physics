@@ -1,0 +1,2 @@
+# Bibliography
+2027-01-02 GS cached physics index /tmp/1828-physics-audit.md title search for predistortion and pulse distortion. Jiheng Duan, Fernando Torres-Leal and John M. Nichol, Measuring and correcting nanosecond pulse distortions in quantum-dot spin qubits, preprint 2602.17899 (2026), title-level neighboring measurement problem. No device parameters imported. Full text, version and priority open. Read after design.

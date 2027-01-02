@@ -1,0 +1,25 @@
+# Two retained electrons and a bath parity record
+## Record check
+[Design](DESIGN.md), [screen](bibliography/), [2548](../phase-2548-delayed-basis/LAW.md), [091](../phase-091-paired-mixture-witness/FINAL-MEMO.md), [1014](../phase-1014-continuous-pair-witness/FINAL-MEMO.md). The pilot changes the preparation and terminal record. The initial 1696 pilots gave a miss upper bound .054562. Increase to 2720 before any data.
+
+## CE2549A · CONDITIONAL · Interface
+Use DB2548C's tracial aperture bath, independent tail X uniform on [0,1], J the marked path bit and r the spectator occupation bit on two distinct dual rails. Prepare both electrons in balanced plus states. Apply the same two controlled Z kicks with W between them. Measure B=i(a+a*)(d+d*) after the second kick, retaining every outcome β=±1. This is an even observable: for f=((a+a*)+i(d+d*))/2 one has B=2f* f−1. Assume a trusted Bogoliubov analyzer and a pair reservoir. Apply a local phase iβ to the occupied r branch. Send the two dual rails to independent analyzers. Only after all common processing choose fresh independent fair settings x,y, with no interstation communication until outcomes are fixed. No heralded selection.
+
+## CE2549B · PROVED · Conditional graph state
+For J=j the two kicks conjugate W by Z^j. Since ZBZ=−B, the resulting bath unitary is exp(−i(−1)^j(πr/2+X/6)B). The B outcome is fair and leaves the tail distribution unchanged since each branch commutes with its projectors. At X=u the branch amplitude after correction is
+    (1/2)(−1)^(jr) exp(−iβ(−1)^j u/6).
+Indeed (iβ)^r cancels exp(−iβπr/2). Averaging both signs and the tail therefore gives a controlled-Z graph state on two plus inputs with path off-diagonals multiplied by g=∫ cos(u/3)du=3 sin(1/3)>.98 on the unit interval. A spectator Hadamard converts it into a dephased Φ+ pair with ZZ correlation one and XX correlation g. If β is discarded and no correction applied, the two branches at fixed j and opposite r lose their coherence by the average of exp(±iβπ/2). In particular the graph stabilizer Z_path X_spectator then has zero expectation, so the same two-axis score cannot exceed the local ceiling.
+
+## CE2549C · PROVED · Two distinct controls
+After the Hadamard measure A₀=Z,A₁=X and B₀=(Z+X)/√2,B₁=(Z−X)/√2 on the dual rails. Use number difference, zero outside local single occupancy. Score (−1)^(xy)ab on every trial. The ideal mean is (1+g)/(2√2). A shared classical variable with arbitrary local responses, including a late occupation measurement followed by classical communication before settings, gives mean ≤1/2. Condition on all shared randomness. For bounded local means the numerator is at most |b₀+b₁|+|b₀−b₁|≤2 before division by four. This permits positively correlated mixtures and independent Bernoulli strategies. It assumes setting independence and locality, not trusted measurement axes.
+
+Separately, with trusted analyzers the score operator on the full four modes is (ZZ+XX)/(2√2) on the two-qubit sector and zero elsewhere. Its nonzero eigenvalues are ±1/√2 on Φ+ and Ψ−. GW1 (091), with a local sign change, bounds the unconditional Φ+ overlap of any convex mixture of parity-invariant fermionic Gaussian states by 1/2, including pairing. Thus the Gaussian score is ≤1/(2√2). Common setting-independent loss can be absorbed in the input for independent passive thinning. This test concerns the state at the analyzers, not the initial bath.
+
+## CE2549D · NUMERICAL · Statistical contract
+Assume independent pilots, per-electron independent survival .97 in the alternative and additional conditional TV ≤.01 relative to each ideal scored model, including parity record faults. The mean under either null is at most .52. Under the alternative it is at least .97²·.707·.99−.02. Reject at average ≥.58. Hoeffding for [−1,1] with 2720 pilots gives false rejection ≤.007477 and miss ≤.009425. Keep DB2548 science unchanged except replication 95, giving 97280 bundles. Joint pilot miss or angular failure at radii (.15,.08) is ≤.019961. This consumes 100000 trials of different types, 197280 spectator electrons, 2720 pilot path electrons and 2720 bath parity measurements beyond the science sources. The pilot survival differs from science capture. No physical implementation or observed rejection is asserted.
+
+## CE2549E · NO-GO · Attribution
+A direct controlled-Z gate between the two input electrons followed by a local random phase with the same β,u distribution reproduces the corrected pair and classical parity flag. Thus the test rules out local classical feedback and convex Gaussian analyzer inputs under their respective assumptions, but cannot identify a unique mediator or exclude a hidden entangling gate. A controller allowed joint state preparation after reading occupation could discard the input and prepare this pair. Nor does the pilot certify that the unknown science input used the same dynamics.
+
+## CE2549F · NUMERICAL · Replay
+[Control](checks/control.py) tests score orientation and retained zero outcomes and encloses concentration bounds by rational arithmetic. [Output](experiments/control.txt) rounds upward to ppm. Priority open.

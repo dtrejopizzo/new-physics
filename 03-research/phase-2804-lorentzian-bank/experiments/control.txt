@@ -1,0 +1,4 @@
+clamped minimum b in (5, 5.3), upper witness omega=15
+Dirichlet b=3.5 feasible
+7/2 100000000000000000000000
+53/10 100000000000000000000000

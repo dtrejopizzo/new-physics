@@ -1,0 +1,4 @@
+# experiments
+Phase 2889 local counts experiments. Read after design.
+
+[Output](control.txt) from [script](../checks/control.py). No sampled data.

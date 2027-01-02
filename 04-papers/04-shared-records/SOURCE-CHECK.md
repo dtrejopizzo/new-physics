@@ -1,0 +1,11 @@
+# Source comparison and scope, 2 January 2027
+
+## Record check
+
+Read after the [revision map](README.md). GS access restored this round. The live gs://arxiv-kb-tex/jsonl/physics/quant-ph.jsonl title search included lossy interferometry, phase estimation with losses, Bayesian phase estimation and estimation without a prior. Followed IDs through idx/YYMM/arXiv_src_YYMM_001.jsonl to tex/YYMM/arXiv_src_YYMM_001.tex.tar.xz. Retrieved the complete TeX files and compared the relevant model and optimization passages. Version labels unavailable in the shard index. SHA-256 below identifies the consulted text. No source archive is included in the repository.
+
+* KNOWN · J. Kołodyński and R. Demkowicz-Dobrzański (2010), [Phase estimation without a priori knowledge in the presence of loss](https://doi.org/10.48550/arXiv.1006.0734), 1006/1006.0734/Final_paper.tex, lines 156–160, 232–263, 503–612 and 644–661. SHA-256 6235023ebeb1e7aab4c2ea8d0eb3ccb9514a1710c9bfbd210704f3426cf30c3f. Equal independent arm losses give exactly the adjacent affinities and the same eigenvalue problem as [3010](../../03-research/phase-3010-distributed-reference/LAW.md), Theorem 9.3 here. The distinguishable time-bin comparison is present too. Claim no novelty for that specialization.
+* R. Demkowicz-Dobrzański et al. (2009), [Quantum phase estimation with lossy interferometers](https://doi.org/10.48550/arXiv.0904.0456), 0904/0904.0456/articlelong.tex, lines 1126–1232, distinguishable photons and local precision. SHA-256 1316d91fc3f5947adcbf079671ec00e8d98b6c94d69884d04c0b97ea63b70cfe.
+* A. B. Klimov et al. (2017), [Optimal lossy quantum interferometry in phase space](https://doi.org/10.48550/arXiv.1705.00065), 1705/1705.00065/interf_20170313.tex, lines 153–232, Fisher criterion. SHA-256 98ff458bf3615fbbabd8ad516b995e815a31e630f306231fb774940896bfb0ed.
+
+Other inputs include [four-mode antecedents](../../03-research/phase-091-paired-mixture-witness/bibliography/) and [phase diffusion, entry 10](../../00-references/finite-reference/README.md). This is a targeted source comparison. Independent priority remains unresolved for exchangeable erasure laws, rejected-register readout, the shared algebra criterion and the physical comparison. No patent or complete citation audit was conducted.

@@ -1,0 +1,2 @@
+Q=d=2 fractional loss lower bound in limit 1/2709504
+Row inequalities 65536 parameter pairs 361

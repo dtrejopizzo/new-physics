@@ -1,0 +1,2 @@
+# bibliography
+Phase 2412. After design. 2027-01-01 local GS physics index /tmp/1828-physics-audit.md searched for detector calibration and quantum detector tomography. Schapeler, Hoepker and Bartley (2020) Quantum detector tomography of a 2x2 multi-pixel array of superconducting nanowire single photon detectors [preprint](https://arxiv.org/abs/2007.16048), optical title match only. Local routes, project and context searched for grouped collection, erasure calibration and capture flag. Full texts and priority pending.

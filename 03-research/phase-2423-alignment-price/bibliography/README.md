@@ -1,0 +1,2 @@
+# bibliography
+Phase 2423. After design. 2027-01-01 GS physics snapshot /tmp/1828-physics-audit.md searched for fermionic shadows. Zhao, Rubin and Miyake (2020) [Fermionic partial tomography via classical shadows](https://arxiv.org/abs/2010.16094), title only. Project, context and routes screened for Plücker and neutral wedge terms, including prior minor obstruction [1211](../../phase-1211-minor-saturation-obstruction/). Full text and priority open.

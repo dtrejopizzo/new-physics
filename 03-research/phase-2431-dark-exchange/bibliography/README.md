@@ -1,0 +1,2 @@
+# bibliography
+Phase 2431. After design. 2027-01-01 GS physics snapshot /tmp/1828-physics-audit.md searched for two-site Hubbard. Tornow, Gehrke and Helmbrecht (2020) [Non-Equilibrium Dynamics of a Dissipative Two-Site Hubbard Model Simulated on IBM Quantum Computers](https://arxiv.org/abs/2011.11059), title lead only. Project including routes and context screened for hopping-dark, tunneling-dark, dark singlet and dark triplet. Full texts and priority open.

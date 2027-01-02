@@ -1,0 +1,2 @@
+# Bibliography
+2027-01-01. Project/context phase graph and effective resistance search located [599](../../phase-599-phase-information-loop/FINAL-MEMO.md). Cached GS physics index 1828-physics-audit.md relative phase estimation and phase synchronization title screen surfaced 2002.09156. No outside theorem used. Live GS required reauthentication in 2613. Full-text audit including optimal experimental design open. Read after design.

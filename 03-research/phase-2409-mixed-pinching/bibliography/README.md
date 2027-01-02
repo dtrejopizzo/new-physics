@@ -1,0 +1,2 @@
+# bibliography
+Phase 2409. After design. 2027-01-01 GS local physics index /tmp/1828-physics-audit.md searched for correlated dephasing and correlated noise metrology. Qi and Ng (2020) Randomized benchmarking in the presence of time-correlated dephasing noise [preprint](https://arxiv.org/abs/2010.11498), adjacent title only. Local routes, project and context searched for partial correlation and independent pinching. Full texts and priority open.

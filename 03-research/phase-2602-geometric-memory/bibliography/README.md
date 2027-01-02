@@ -1,0 +1,2 @@
+# Bibliography
+2027-01-01. Project and context search for Markov reset, geometric resets and sticky Markov found no exact matches. See [2601](../../phase-2601-recurrence-memory/LAW.md). Cached GS physics index 1828-physics-audit.md hidden Markov title screen surfaced Improving Qubit Readout with Hidden Markov Models, 2006.00109. No external theorem used. Priority and full text open. Read after design.

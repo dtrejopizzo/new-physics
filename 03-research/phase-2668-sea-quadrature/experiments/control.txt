@@ -1,0 +1,3 @@
+slope floor > 19/50 coupling caps 13/5 22
+RMS below 0.077, ideal disk radius 0.3
+signal-only risk fraction above 499/500

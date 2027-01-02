@@ -1,0 +1,2 @@
+# bibliography
+Phase 2370. After design. 2027-01-01 GS local physics snapshot 1828-physics-audit.md, quantum pulse gate. Serino et al. (2022), [Realization of a multi-output quantum pulse gate for decoding high-dimensional temporal modes of single-photon states](https://arxiv.org/abs/2211.05693), title only, adjacent optics. No live refresh or source-text check. Semicausal channels and delay-line priority unresolved.

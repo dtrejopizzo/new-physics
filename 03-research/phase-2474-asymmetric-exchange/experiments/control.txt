@@ -1,0 +1,1 @@
+289 ratio pairs, 51 common-ratio components and 100 scales passed

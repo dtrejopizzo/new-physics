@@ -1,0 +1,2 @@
+# Protected storage
+Read after design. 2027-01-01 GS physics index cache 1828-physics-audit.md searched for decoherence-free subspaces. D. Farfurnik, R. M. Pettit, Z. Luo and E. Waks, [Single-shot readout of a solid-state spin in a decoherence-free subspace](https://arxiv.org/abs/2010.12140), 2020 preprint metadata only. Different encoding. Local search including context for Hodge star and storage basis located 2075 and 2502. No external theorem imported. Priority open for exterior-power pinching and fermionic noise protection.

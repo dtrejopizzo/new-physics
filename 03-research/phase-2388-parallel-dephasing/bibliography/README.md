@@ -1,0 +1,2 @@
+# bibliography
+Phase 2388. After design. 2027-01-01 GS local physics snapshot 1828-physics-audit.md. Collective phase estimation and dephasing metrology title searches. Kukita, Matsuzaki and Kondo (2021), [2103.11612](https://arxiv.org/abs/2103.11612), collective dephasing title only. Routes and project searched for growing capacity, equatorial simulation and classical simulation. Collective noise protection and random unitary simulation treated as standard. Full sources, live refresh and priority pending.

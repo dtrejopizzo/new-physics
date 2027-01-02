@@ -1,0 +1,1 @@
+upper ppm 2246 local lower ppm 3987 ratio upper ppm 563189

@@ -1,0 +1,2 @@
+target floor 0.17111608983888463 allocation 769 or 770
+36 Gaussian integer identities

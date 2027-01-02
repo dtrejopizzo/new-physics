@@ -1,0 +1,2 @@
+# bibliography
+Phase 2441. After design. 2027-01-01 GS physics snapshot /tmp/1828-physics-audit.md screened for quantum side information. Renes (2022) [Achievable error exponents of data compression with quantum side information and communication over symmetric classical-quantum channels](https://arxiv.org/abs/2207.08899), adjacent title only. Project, context and routes searched for posterior dispersion, partial environmental information and erasure versus binary symmetric channels. Full texts and priority open.

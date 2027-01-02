@@ -1,0 +1,2 @@
+# Calibration comparison
+Read after design. 2027-01-01 GS physics index cache 1828-physics-audit.md searched for quantum calibration. Riddhi S. Gupta, Luke C. G. Govia and Michael J. Biercuk, [Integration of spectator qubits into quantum computer architectures for hardware tuneup and calibration](https://arxiv.org/abs/2004.13059), 2020 preprint metadata only. Separate pilots here, no spectator sensor. Local search including context for pilot radius and strong pilots. No outside theorem used. Priority on resource-priced calibration and hidden storage noise open.

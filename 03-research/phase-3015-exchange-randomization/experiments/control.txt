@@ -1,0 +1,7 @@
+nominal 1565864196
+ideal_folds 8215200
+fourier 2141193
+frame_diffusion 1209577
+averaged 19960001
+residual 1996001
+upper risk in 1e-12 units 1599386164

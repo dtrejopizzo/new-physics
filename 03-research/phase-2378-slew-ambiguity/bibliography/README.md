@@ -1,0 +1,2 @@
+# bibliography
+Phase 2378. After design. 2027-01-01 local GS physics snapshot 1828-physics-audit.md. Phase tracking title query. DiMario and Becerra (2020), [2007.02796](https://arxiv.org/abs/2007.02796), tracking receiver title only. Local routes and project searched for skew phase, cubic drift and terminal drift. Live refresh, full texts and priority in closure phase bias, random design and partial identification pending.

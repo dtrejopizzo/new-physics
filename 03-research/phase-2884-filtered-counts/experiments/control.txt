@@ -1,0 +1,2 @@
+PSD vertices 32
+rotation and coherence margins OK

@@ -1,0 +1,4 @@
+# bibliography
+Phase 2968 local bibliography for temporal dual. Read after design.
+
+2027-01-02. GS cached physics index /tmp/1828-physics-audit.md searched Slepian and bandlimited time measurements. GS idx/2605 to tex/2605/arXiv_src_2605_196.tex.tar.xz, 2605.26586/main_arXiv.tex SHA256 01a3d41fdaff9d2dc1ed6ccf814452c5b9005e1aaa83ec20c186c4675b2097ad. Masayuki Ohzeki, [Analytical Singular-Value Structure of Analytic-Continuation Kernels from Slepian Information Theory](https://doi.org/10.48550/arXiv.2605.26586), 2026 preprint, revision unspecified. CITED source lines 42–46 review the classical finite Fourier problem. Also see the [earlier GS screen](../../phase-2965-aperture-cost/bibliography/). Full file retrieved, targeted comparison. Classical prolate properties are not priority claims. The coupled bounds need independent review.

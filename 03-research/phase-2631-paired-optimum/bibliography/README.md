@@ -1,0 +1,2 @@
+# Bibliography
+2027-01-01. Searches of context, routes and research for paired optimization, essential numerical range, Pfaffian optimization and spectral bins located 079–081. GS physics index fermionic Gaussian, discrimination and trace distance screen. Live TeX comparison of Lyu and Bu in [2630](../../phase-2630-capture-support/bibliography/) concerns a specific convolution test. No priority clearance. Read after design.

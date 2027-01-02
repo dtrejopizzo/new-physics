@@ -1,0 +1,5 @@
+1/a 1 m 9 BT 80
+1/a 64 m 12 BT 104
+1/a 640 m 14 BT 120
+1/a 6400 m 16 BT 136
+vacancy 729/15625 success 81/625 all coherences erased

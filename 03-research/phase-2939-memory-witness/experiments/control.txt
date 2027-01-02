@@ -1,0 +1,8 @@
+memory 1 first length 1 marked returns 1
+memory 2 first length 7 marked returns 1
+memory 3 first length 17 marked returns 1
+memory 4 first length 31 marked returns 1
+memory 5 first length 49 marked returns 1
+binary signed paths through length 7 checked
+seven-shot block product TV below 54 ppm at 100000 shots
+unreset adaptive TV below 0.00172 at 100000 shots

@@ -1,0 +1,6 @@
+relative discrepancy upper millionths 7112
+31 6 ppm retained 992515 risk upper millionths 19820
+7 edge upper billionths 911882 risk upper millionths 20446
+8 edge upper billionths 335463 risk upper millionths 20030
+9 edge upper billionths 123410 risk upper millionths 19897
+10 edge upper billionths 45400 risk upper millionths 19850

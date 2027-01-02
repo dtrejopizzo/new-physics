@@ -1,0 +1,4 @@
+shift squared norm / pi^2 43691/256
+differential multiplier 21042167/1000
+100 6 in 1e-10 units, sufficient risk bound rounded up / 1e12 1601111904
+0 9 in 1e-10 units, sufficient risk bound rounded up / 1e12 1603736989

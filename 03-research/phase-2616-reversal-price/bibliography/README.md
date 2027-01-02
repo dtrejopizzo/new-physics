@@ -1,0 +1,2 @@
+# Bibliography
+2027-01-01. Project/context phase reversal and reversal calibration search found [2394](../../phase-2394-affine-probe-calibration/LAW.md) and [1648](../../phase-1648-persistent-drift/FINAL-MEMO.md). GS cached physics index 1828-physics-audit.md phase drift and reversal title query surfaced 2208.06301. Live access required reauthentication in 2613. Full text and priority open. No outside theorem used. Read after design.

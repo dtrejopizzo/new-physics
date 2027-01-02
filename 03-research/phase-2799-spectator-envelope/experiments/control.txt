@@ -1,0 +1,1 @@
+trace upper 1959/4000 contrast factor 35247/20000 risk billionths lower 210924

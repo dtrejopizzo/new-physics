@@ -1,0 +1,2 @@
+# bibliography
+Phase 2406. After design. 2027-01-01 local GS physics index /tmp/1828-physics-audit.md searched for correlated hopping, pair hopping and dipole conservation. Chu, Piñeiro Orioli, Barberena, Thompson and Rey (2022), Photon-mediated correlated hopping in a synthetic ladder [preprint](https://arxiv.org/abs/2208.01896), title only. Local context, routes and project searched for pair hopping, counterflow and correlated hopping. No claim to priority for protected subspaces or mirror transfer. Full texts pending.

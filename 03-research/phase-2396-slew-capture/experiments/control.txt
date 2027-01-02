@@ -1,0 +1,2 @@
+pilot score error below .027, mismatch below .163, risk below .024
+audit false acceptance below .009 for p >= .003, electrons 99600

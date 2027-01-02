@@ -1,0 +1,2 @@
+72500 66000 gain ppb floor 86679 joint miss ppm ceiling 44566
+100000 70000 gain ppb floor 86679 joint miss ppm ceiling 35709

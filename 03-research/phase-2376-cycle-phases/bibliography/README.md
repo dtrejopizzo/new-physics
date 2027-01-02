@@ -1,0 +1,2 @@
+# bibliography
+Phase 2376. After design. 2027-01-01 GS local physics snapshot 1828-physics-audit.md. Closure phase and interferometric phase title searches. Slaoui et al. (2023), [2306.02702](https://arxiv.org/abs/2306.02702), adjacent interferometry title only. Local routes and record searched for crossed routing, cycle gcd and phase synchronization. No live refresh or source-text audit. Graph synchronization, closure quantities, integer estimability and experimental design priority open. Treat the graph tools as standard.

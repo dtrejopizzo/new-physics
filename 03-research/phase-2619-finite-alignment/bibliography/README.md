@@ -1,0 +1,2 @@
+# Bibliography
+2027-01-01. Project/context finite phase risk and finite chord risk search found [271](../../phase-271-phase-risk/FINAL-MEMO.md) and [2263](../../phase-2263-jitter-calibration/LAW.md). Cached GS physics index 1828-physics-audit.md finite phase estimation title query returned 2009.04117 on matrix definiteness, outside this experiment. Earlier live GS required reauthentication. Priority open. Read after design.

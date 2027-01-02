@@ -1,0 +1,2 @@
+# bibliography
+Phase 2413. After design. 2027-01-01 GS local physics snapshot /tmp/1828-physics-audit.md searched for detector mismatch and calibration titles. Khmelev et al. (2023) Eurasian-Scale Experimental Satellite-based Quantum Key Distribution with Detector Efficiency Mismatch Analysis [preprint](https://arxiv.org/abs/2310.17476), title match only. Local routes, context and project searched for detector permutation, detector scrambling and random cyclic shift. Phase 2173 already uses randomized routing. No priority clearance or full-text review.

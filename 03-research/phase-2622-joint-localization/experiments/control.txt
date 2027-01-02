@@ -1,0 +1,2 @@
+100000 upper ppm 1004268
+excluded through 88599

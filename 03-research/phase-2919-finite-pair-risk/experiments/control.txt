@@ -1,0 +1,4 @@
+lower floor, upper ceiling times 1e9 227250 221109
+phase chord risk ceiling ppm 1619
+normalized width 328
+amplitude and derivative caps 18 38000

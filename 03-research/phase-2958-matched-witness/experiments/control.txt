@@ -1,0 +1,2 @@
+conditional lower ppm 572159 gap floor ppm 50073
+size training miss upper ppm 5606 45 2247

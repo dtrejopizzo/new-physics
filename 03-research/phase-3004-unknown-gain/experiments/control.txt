@@ -1,0 +1,2 @@
+moment bounds in billionths (floors) 988358575 988861039 977133977 978103478 281361
+max upper A,B, max ratio, min score slack in millionths (floors) 1434 1504 896260 651

@@ -1,0 +1,2 @@
+# Bibliography
+2027-01-01. Project and context search for iterated logarithm and unknown contrast found [616](../../phase-616-calibrated-circle/FINAL-MEMO.md) and [1195](../../phase-1195-paired-reference-normalization/FINAL-MEMO.md). Cached GS physics index 1828-physics-audit.md sequential estimation and confidence sequences, no exact hit. Broader sequential title hit 2001.04400. Standard sequential testing ideas may have priority. No external result used. Read after design.

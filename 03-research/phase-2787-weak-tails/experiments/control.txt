@@ -1,0 +1,2 @@
+slope floor ppm 48003 risk upper billionths 2009005
+oracle floor billionths 2028031

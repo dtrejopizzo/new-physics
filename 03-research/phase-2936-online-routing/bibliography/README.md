@@ -1,0 +1,4 @@
+# bibliography
+Phase 2936 local bibliography for online routing. Read after design.
+
+2027-01-02. GS cached physics titles searched for quantum drift, online learning and expert advice. Queried idx/2406 and retrieved tex/2406/arXiv_src_2406_034.tex.tar.xz, 2406.04245/arXiv.tex SHA256 afa051638d85c2c21372de4811baad34eef1515973dadb932d658faeaf7c86d5. Akshay Bansal, Ian George, Soumik Ghosh, Jamie Sikora and Alice Zheng, [Online learning of a panoply of quantum objects](https://doi.org/10.48550/arXiv.2406.04245), 2024 preprint, revision unspecified. CITED / KNOWN — abstract lines 165–169 describes regret bounds using regularized follow-the-leader over positive semidefinite matrix sets. Full source retrieved, targeted comparison. This phase uses classical finite exponential weights, not an originality claim for online learning. Independent priority review open.

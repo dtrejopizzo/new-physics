@@ -1,0 +1,3 @@
+weight 398211639/843006047 lower 9001282333/100000000000 upper 1800256467/20000000000
+bidegree 5 7 positive leaves and maximum depth (87, 34)
+gain vs compressed 80.4 to 80.5 percent, vs symmetric full 17.7 to 17.8 percent

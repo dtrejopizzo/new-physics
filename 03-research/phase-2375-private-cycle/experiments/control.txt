@@ -1,0 +1,1 @@
+contrast 719/4096 exponent 2025/128 risk upper 170609/4000000

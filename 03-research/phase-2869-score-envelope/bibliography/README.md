@@ -1,0 +1,3 @@
+# bibliography
+Local score envelope bibliography from phase 2869. Read after design.
+2027-01-02. GS physics index 1828 title search for triangular discrimination and qubit Fisher information. CITED / KNOWN. Yupan Liu, Quantum state testing beyond the polarizing regime and quantum triangular discrimination (2023 preprint [2303.01952](https://doi.org/10.48550/arXiv.2303.01952)), GS idx/2303, tex/2303/arXiv_src_2303_016.tex.tar.xz, arXiv-version.tex SHA256 a6a7967d61e0a38c473c7d59a3520b791cdd5d9c8e358a6bae3d6b57ac9c8ec3, line 706 footnote:measQTD-explicit-formula for full-rank midpoint, lines 864–870 Bures comparison. Full source retrieved, targeted reading. Revision unconfirmed. Joint f-divergence ranges and classical comparison inequalities still need priority review.

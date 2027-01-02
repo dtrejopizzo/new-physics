@@ -1,0 +1,1 @@
+three isolated-corner choices, identical full laws, risk floor >= 1/3528

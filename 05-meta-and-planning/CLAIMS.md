@@ -11701,3 +11701,4634 @@ Snapshot on 2026-12-13. One evidence classification and one independent priority
 | SE2335E | Calibration transfers with effective sample count. | PROVED | DERIVED | [Proof](../03-research/phase-2335-shrinking-exposure/LAW.md) |
 | SE2335F | Upper effective power min(1/8,2α/5). | PROVED | DERIVED | [Proof](../03-research/phase-2335-shrinking-exposure/LAW.md) |
 | SE2335G | 225 masks and 625 matched mixtures. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2335-shrinking-exposure/LAW.md) |
+| SS2336A | Normal Fock null and trusted settings. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2336-single-stream/LAW.md) |
+| SS2336B | Fine occupation conditioning preserves Wick. | PROVED | DERIVED | [Proof](../03-research/phase-2336-single-stream/LAW.md) |
+| SS2336C | Gaussian modulus at most 1/16. | PROVED | DERIVED | [Proof](../03-research/phase-2336-single-stream/LAW.md) |
+| SS2336D | 40000 shots suffice under specified margins. | PROVED | DERIVED | [Proof](../03-research/phase-2336-single-stream/LAW.md) |
+| SS2336E | Risk order N^(−2/3). | PROVED | DERIVED | [Proof](../03-research/phase-2336-single-stream/LAW.md) |
+| SS2336F | Unrestricted classical simulation remains possible. | PROVED | DERIVED | [Proof](../03-research/phase-2336-single-stream/LAW.md) |
+| SS2336G | Seven radii and risk bound 643/14700. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2336-single-stream/LAW.md) |
+| PB2337A | Normalized inputs and ideal spectral routing. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2337-positive-band/LAW.md) |
+| PB2337B | Root probability distance at most 15/W. | PROVED | DERIVED | [Proof](../03-research/phase-2337-positive-band/LAW.md) |
+| PB2337C | W at least 5000 suffices at 40000 trials. | PROVED | DERIVED | [Proof](../03-research/phase-2337-positive-band/LAW.md) |
+| PB2337D | Width of order N^(1/3) suffices. | PROVED | DERIVED | [Proof](../03-research/phase-2337-positive-band/LAW.md) |
+| PB2337E | Collective risk floor of order N^(−2/3). | PROVED | DERIVED | [Proof](../03-research/phase-2337-positive-band/LAW.md) |
+| PB2337F | Smaller polynomial powers fail even collectively. | PROVED | DERIVED | [Proof](../03-research/phase-2337-positive-band/LAW.md) |
+| PB2337G | 51 odd orders and margins. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2337-positive-band/LAW.md) |
+| CB2338A | Stationary two-port contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2338-causal-band/LAW.md) |
+| CB2338B | Integrated sea transmission at most 3Wε. | PROVED | DERIVED | [Proof](../03-research/phase-2338-causal-band/LAW.md) |
+| CB2338C | Both rows have memory 2D. | PROVED | DERIVED | [Proof](../03-research/phase-2338-causal-band/LAW.md) |
+| CB2338D | Record variation at most 24Wε. | PROVED | DERIVED | [Proof](../03-research/phase-2338-causal-band/LAW.md) |
+| CB2338E | Width exponent 1/3 survives. | PROVED | DERIVED | [Proof](../03-research/phase-2338-causal-band/LAW.md) |
+| CB2338F | 40000 shots suffice at W=5000 with memory .16T. | PROVED | DERIVED | [Proof](../03-research/phase-2338-causal-band/LAW.md) |
+| CB2338G | Six widths and finite score margin. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2338-causal-band/LAW.md) |
+| OA2339A | Thermal occupation outside the encoding. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2339-occupied-aperture/LAW.md) |
+| OA2339B | Infinite depth defeats raw one-particle selection. | NO-GO | DERIVED | [Proof](../03-research/phase-2339-occupied-aperture/LAW.md) |
+| OA2339C | Rank below W per rail and bounded thermal trace. | PROVED | DERIVED | [Proof](../03-research/phase-2339-occupied-aperture/LAW.md) |
+| OA2339D | Discarded norm at most 400/W. | PROVED | DERIVED | [Proof](../03-research/phase-2339-occupied-aperture/LAW.md) |
+| OA2339E | Root distance at most 4000/W. | PROVED | DERIVED | [Proof](../03-research/phase-2339-occupied-aperture/LAW.md) |
+| OA2339F | Optimal rate and 40000-shot witness above sufficient width. | PROVED | DERIVED | [Proof](../03-research/phase-2339-occupied-aperture/LAW.md) |
+| OA2339G | Rational margin above .038. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2339-occupied-aperture/LAW.md) |
+| FR2340A | Deterministic aperture subspace. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2340-fixed-rank/LAW.md) |
+| FR2340B | Identical restricted states force risk at least 1/(1536 r²). | PROVED | DERIVED | [Proof](../03-research/phase-2340-fixed-rank/LAW.md) |
+| FR2340C | Residual at most 409/W plus 1/(2b). | PROVED | DERIVED | [Proof](../03-research/phase-2340-fixed-rank/LAW.md) |
+| FR2340D | Root distance at most 4030/W plus 1.415/b. | PROVED | DERIVED | [Proof](../03-research/phase-2340-fixed-rank/LAW.md) |
+| FR2340E | Risk order N^(−2/3) plus r^(−2). | PROVED | DERIVED | [Proof](../03-research/phase-2340-fixed-rank/LAW.md) |
+| FR2340F | 1024 first modes suffice at 40000 trials. | PROVED | DERIVED | [Proof](../03-research/phase-2340-fixed-rank/LAW.md) |
+| FR2340G | 100 structured kernel checks. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2340-fixed-rank/LAW.md) |
+| SR2341A | Classical feedback and trusted bin losses. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2341-switching-rank/LAW.md) |
+| SR2341B | Derivative trace at most (2r+1)/(3M³). | PROVED | DERIVED | [Proof](../03-research/phase-2341-switching-rank/LAW.md) |
+| SR2341C | Fisher trace at most 4Nr/M³. | PROVED | DERIVED | [Proof](../03-research/phase-2341-switching-rank/LAW.md) |
+| SR2341D | Risk floor of order (Nr)^(−1/2). | PROVED | DERIVED | [Proof](../03-research/phase-2341-switching-rank/LAW.md) |
+| SR2341E | Root distance at most 4001/W. | PROVED | DERIVED | [Proof](../03-research/phase-2341-switching-rank/LAW.md) |
+| SR2341F | Matching order with two modes sufficient for consistency. | PROVED | DERIVED | [Proof](../03-research/phase-2341-switching-rank/LAW.md) |
+| SR2341G | 10000 schedule checks. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2341-switching-rank/LAW.md) |
+| ST2342A | Independent settings with probe-dependent survival. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2342-shared-tilts/LAW.md) |
+| ST2342B | Uniform background-free mean above .24. | PROVED | DERIVED | [Proof](../03-research/phase-2342-shared-tilts/LAW.md) |
+| ST2342C | Direction inverse has error at most eight times maximum chord discrepancy. | PROVED | DERIVED | [Proof](../03-research/phase-2342-shared-tilts/LAW.md) |
+| ST2342D | Minimax order N^(−1/2). | PROVED | DERIVED | [Proof](../03-research/phase-2342-shared-tilts/LAW.md) |
+| ST2342E | Both test gaps exceed .047. | PROVED | DERIVED | [Proof](../03-research/phase-2342-shared-tilts/LAW.md) |
+| ST2342F | 52 probes at 40000 shots. | PROVED | DERIVED | [Proof](../03-research/phase-2342-shared-tilts/LAW.md) |
+| ST2342G | 36 integer cases and score constants. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2342-shared-tilts/LAW.md) |
+| FC2343A | Radius .04 phasor family with unknown loss. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2343-finite-comparison/LAW.md) |
+| FC2343B | Worst fixed risk at least .0016. | PROVED | DERIVED | [Proof](../03-research/phase-2343-finite-comparison/LAW.md) |
+| FC2343C | Complex amplitude error below .00042. | PROVED | DERIVED | [Proof](../03-research/phase-2343-finite-comparison/LAW.md) |
+| FC2343D | Risk below .001 including thermal perturbation. | PROVED | DERIVED | [Proof](../03-research/phase-2343-finite-comparison/LAW.md) |
+| FC2343E | Each error below .002. | PROVED | DERIVED | [Proof](../03-research/phase-2343-finite-comparison/LAW.md) |
+| FC2343F | Seven probe changes beyond fixed access. | PROVED | DERIVED | [Proof](../03-research/phase-2343-finite-comparison/LAW.md) |
+| FC2343G | Rational score and risk bounds. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2343-finite-comparison/LAW.md) |
+| RL2344A | Common eight-probe menu. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2344-random-lock/LAW.md) |
+| RL2344B | Uniform lottery risk below .00145 refutes the .0016 extension. | NO-GO | DERIVED | [Proof](../03-research/phase-2344-random-lock/LAW.md) |
+| RL2344C | Lottery risk at least .0012. | PROVED | DERIVED | [Proof](../03-research/phase-2344-random-lock/LAW.md) |
+| RL2344D | Speed below .006 per slot leaves 94400 trials. | PROVED | DERIVED | [Proof](../03-research/phase-2344-random-lock/LAW.md) |
+| RL2344E | Switched risk below .001 and each test error below .002. | PROVED | DERIVED | [Proof](../03-research/phase-2344-random-lock/LAW.md) |
+| RL2344F | Event mass times .0016 for joint rank below five. | PROVED | DERIVED | [Proof](../03-research/phase-2344-random-lock/LAW.md) |
+| RL2344G | Rational risk and score controls. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2344-random-lock/LAW.md) |
+| DL2345A | Common prior and sufficient width scaling. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2345-diffuse-lock/LAW.md) |
+| DL2345B | Orbital error controlled by squared-phase variation and 1700/W². | PROVED | DERIVED | [Proof](../03-research/phase-2345-diffuse-lock/LAW.md) |
+| DL2345C | Purification squared distance bounded by summed squared errors. | PROVED | DERIVED | [Proof](../03-research/phase-2345-diffuse-lock/LAW.md) |
+| DL2345D | Risk above .00023 times sqrt(100000/N). | PROVED | DERIVED | [Proof](../03-research/phase-2345-diffuse-lock/LAW.md) |
+| DL2345E | Scheduled risk O(1/N). | PROVED | DERIVED | [Proof](../03-research/phase-2345-diffuse-lock/LAW.md) |
+| DL2345F | Asymptotic separation only. | PROVED | DERIVED | [Proof](../03-research/phase-2345-diffuse-lock/LAW.md) |
+| DL2345G | Rational direction and risk controls. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2345-diffuse-lock/LAW.md) |
+| FB2346A | Known fixed bandwidth and thermal complement. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2346-fixed-band/LAW.md) |
+| FB2346B | Physical surrogate error has no additive floor. | PROVED | DERIVED | [Proof](../03-research/phase-2346-fixed-band/LAW.md) |
+| FB2346C | Lottery floor above .00023 times sqrt(100000/N). | PROVED | DERIVED | [Proof](../03-research/phase-2346-fixed-band/LAW.md) |
+| FB2346D | Only the full complement harmonic survives alongside signal. Total charge alone fails. | PROVED | DERIVED | [Proof](../03-research/phase-2346-fixed-band/LAW.md) |
+| FB2346E | Direction separation factor above 1.7. | PROVED | DERIVED | [Proof](../03-research/phase-2346-fixed-band/LAW.md) |
+| FB2346F | Scheduled risk O(1/N) at fixed W. | PROVED | DERIVED | [Proof](../03-research/phase-2346-fixed-band/LAW.md) |
+| FB2346G | Rational bounds verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2346-fixed-band/LAW.md) |
+| CD2347A | Even complement independent of band. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2347-coherent-drift/LAW.md) |
+| CD2347B | Scheduled risk O(1/N) under predictable drift. | PROVED | DERIVED | [Proof](../03-research/phase-2347-coherent-drift/LAW.md) |
+| CD2347C | Complete probability changes by less than .0005. | PROVED | DERIVED | [Proof](../03-research/phase-2347-coherent-drift/LAW.md) |
+| CD2347D | Each error below .002. | PROVED | DERIVED | [Proof](../03-research/phase-2347-coherent-drift/LAW.md) |
+| CD2347E | Risk below .001 under independent drift. | PROVED | DERIVED | [Proof](../03-research/phase-2347-coherent-drift/LAW.md) |
+| CD2347F | Disclosed reversal fails exact cancellation. | NO-GO | DERIVED | [Proof](../03-research/phase-2347-coherent-drift/LAW.md) |
+| CD2347G | Rational finite bounds certified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2347-coherent-drift/LAW.md) |
+| BR2348A | Balanced populations and calibrated commands. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2348-branch-recovery/LAW.md) |
+| BR2348B | Optimal visibility equals the restricted norm. | PROVED | DERIVED | [Proof](../03-research/phase-2348-branch-recovery/LAW.md) |
+| BR2348C | Mixed terms vanish and count error stays below .0005. | PROVED | DERIVED | [Proof](../03-research/phase-2348-branch-recovery/LAW.md) |
+| BR2348D | Finite guarantees transfer under specified nulls. | PROVED | DERIVED | [Proof](../03-research/phase-2348-branch-recovery/LAW.md) |
+| BR2348E | Hidden global phase floor .0016 and exact visibility recovery. | PROVED | DERIVED | [Proof](../03-research/phase-2348-branch-recovery/LAW.md) |
+| BR2348F | Risk below .001 with an additional tag. | PROVED | DERIVED | [Proof](../03-research/phase-2348-branch-recovery/LAW.md) |
+| BR2348G | 16 visibility cases. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2348-branch-recovery/LAW.md) |
+| DT2349A | Independent scattering and perfect tag detection. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2349-dispersive-tag/LAW.md) |
+| DT2349B | Norm error below .00025 for κ at least 50000. | PROVED | DERIVED | [Proof](../03-research/phase-2349-dispersive-tag/LAW.md) |
+| DT2349C | Hidden risk above .001599 at 100000 copies. | PROVED | DERIVED | [Proof](../03-research/phase-2349-dispersive-tag/LAW.md) |
+| DT2349D | Risk below .001 and each witness error below .002. | PROVED | DERIVED | [Proof](../03-research/phase-2349-dispersive-tag/LAW.md) |
+| DT2349E | Tagged upper below 63 percent of hidden lower. | PROVED | DERIVED | [Proof](../03-research/phase-2349-dispersive-tag/LAW.md) |
+| DT2349F | Maximum exactly parallel amplitude is inverse square root of two. | NO-GO | DERIVED | [Proof](../03-research/phase-2349-dispersive-tag/LAW.md) |
+| DT2349G | Rational floor and bias margins. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2349-dispersive-tag/LAW.md) |
+| DR2350A | Ideal spectral sorting retained. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2350-delay-reset/LAW.md) |
+| DR2350B | Cavity cycle 1.022T. | PROVED | DERIVED | [Proof](../03-research/phase-2350-delay-reset/LAW.md) |
+| DR2350C | Amplitude error below .00069. | PROVED | DERIVED | [Proof](../03-research/phase-2350-delay-reset/LAW.md) |
+| DR2350D | Risk above .00158 at 100000 copies. | PROVED | DERIVED | [Proof](../03-research/phase-2350-delay-reset/LAW.md) |
+| DR2350E | Risk below .001 and each test error below .002. | PROVED | DERIVED | [Proof](../03-research/phase-2350-delay-reset/LAW.md) |
+| DR2350F | Sufficient decay time T/1000. | PROVED | DERIVED | [Proof](../03-research/phase-2350-delay-reset/LAW.md) |
+| DR2350G | Rational overlap and floor verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2350-delay-reset/LAW.md) |
+| CC2351A | Independent mixed reset modes. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2351-causal-combiner/LAW.md) |
+| CC2351B | Memory .00128T at W=10^6. | PROVED | DERIVED | [Proof](../03-research/phase-2351-causal-combiner/LAW.md) |
+| CC2351C | Good selection above .124. | PROVED | DERIVED | [Proof](../03-research/phase-2351-causal-combiner/LAW.md) |
+| CC2351D | Risk below .001 and test errors below .002. | PROVED | DERIVED | [Proof](../03-research/phase-2351-causal-combiner/LAW.md) |
+| CC2351E | Hidden risk above .001576. | PROVED | DERIVED | [Proof](../03-research/phase-2351-causal-combiner/LAW.md) |
+| CC2351F | Dimensionless gap 12 suffices for reset occupancy. | PROVED | DERIVED | [Proof](../03-research/phase-2351-causal-combiner/LAW.md) |
+| CC2351G | Rational margins verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2351-causal-combiner/LAW.md) |
+| SL2352A | Arbitrary even background independent of source. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2352-shared-lead/LAW.md) |
+| SL2352B | Future background remains even and independent of fresh inputs. | PROVED | DERIVED | [Proof](../03-research/phase-2352-shared-lead/LAW.md) |
+| SL2352C | Selection at least .124. | PROVED | DERIVED | [Proof](../03-research/phase-2352-shared-lead/LAW.md) |
+| SL2352D | Shortage below 1/20000 per block. | PROVED | DERIVED | [Proof](../03-research/phase-2352-shared-lead/LAW.md) |
+| SL2352E | Risk below .001 without independent background shots. | PROVED | DERIVED | [Proof](../03-research/phase-2352-shared-lead/LAW.md) |
+| SL2352F | Hidden floor .001576 and both error probabilities below .002. | PROVED | DERIVED | [Proof](../03-research/phase-2352-shared-lead/LAW.md) |
+| SL2352G | Quota tail and risk verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2352-shared-lead/LAW.md) |
+| EM2353A | Parameter-independent memory maps. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2353-emitter-memory/LAW.md) |
+| EM2353B | Hermitian overlap interval equivalent to uniform real visibility. | PROVED | DERIVED | [Proof](../03-research/phase-2353-emitter-memory/LAW.md) |
+| EM2353C | Adjacent covariance .0015. | PROVED | DERIVED | [Proof](../03-research/phase-2353-emitter-memory/LAW.md) |
+| EM2353D | Conditional bounds survive memory and lead correlations. | PROVED | DERIVED | [Proof](../03-research/phase-2353-emitter-memory/LAW.md) |
+| EM2353E | Risk below .00106 or .001 for stated floors. | PROVED | DERIVED | [Proof](../03-research/phase-2353-emitter-memory/LAW.md) |
+| EM2353F | Hidden floor .001576 without product emissions. | PROVED | DERIVED | [Proof](../03-research/phase-2353-emitter-memory/LAW.md) |
+| EM2353G | Marginal .90 permits miss above .049. | NO-GO | DERIVED | [Proof](../03-research/phase-2353-emitter-memory/LAW.md) |
+| EM2353H | Rational margins verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2353-emitter-memory/LAW.md) |
+| BT2354A | Independent hidden control seeds. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2354-branch-twirl/LAW.md) |
+| BT2354B | Optimal floor equals distance to zero before capping. | PROVED | DERIVED | [Proof](../03-research/phase-2354-branch-twirl/LAW.md) |
+| BT2354C | Capped criterion recovers EM bounds. | PROVED | DERIVED | [Proof](../03-research/phase-2354-branch-twirl/LAW.md) |
+| BT2354D | Hidden risk above .001576 after disclosure. | PROVED | DERIVED | [Proof](../03-research/phase-2354-branch-twirl/LAW.md) |
+| BT2354E | Raw conditional probability .548 and corrected visibility .9. | PROVED | DERIVED | [Proof](../03-research/phase-2354-branch-twirl/LAW.md) |
+| BT2354F | Seed averaging can erase the phase. | NO-GO | DERIVED | [Proof](../03-research/phase-2354-branch-twirl/LAW.md) |
+| BT2354G | 5050 real intervals. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2354-branch-twirl/LAW.md) |
+| PS2355A | Private independent signs and calibrated areas. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2355-partial-swaps/LAW.md) |
+| PS2355B | Only uniform patterns contribute to the band harmonic. | PROVED | DERIVED | [Proof](../03-research/phase-2355-partial-swaps/LAW.md) |
+| PS2355C | Visibility remains above .85 for stated offsets. | PROVED | DERIVED | [Proof](../03-research/phase-2355-partial-swaps/LAW.md) |
+| PS2355D | Hidden risk above .001576 including disclosed classical seeds. | PROVED | DERIVED | [Proof](../03-research/phase-2355-partial-swaps/LAW.md) |
+| PS2355E | Tagged risk below .001 with survival leakage .00005. | PROVED | DERIVED | [Proof](../03-research/phase-2355-partial-swaps/LAW.md) |
+| PS2355F | Identical local channels can give different harmonic response. | NO-GO | DERIVED | [Proof](../03-research/phase-2355-partial-swaps/LAW.md) |
+| PS2355G | 64 patterns and exact margins. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2355-partial-swaps/LAW.md) |
+| CO2356A | Matched residual rotations. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2356-collective-drive/LAW.md) |
+| CO2356B | Signal coefficient V(A²+S²)−2AS above .85. | PROVED | DERIVED | [Proof](../03-research/phase-2356-collective-drive/LAW.md) |
+| CO2356C | Residual below .000015. | PROVED | DERIVED | [Proof](../03-research/phase-2356-collective-drive/LAW.md) |
+| CO2356D | Hidden risk above .001576. | PROVED | DERIVED | [Proof](../03-research/phase-2356-collective-drive/LAW.md) |
+| CO2356E | Tagged risk below .001 without local signs. | PROVED | DERIVED | [Proof](../03-research/phase-2356-collective-drive/LAW.md) |
+| CO2356F | Seven phases necessary and sufficient in the universal scalar cycle. | PROVED | DERIVED | [Proof](../03-research/phase-2356-collective-drive/LAW.md) |
+| CO2356G | Risk and harmonic controls verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2356-collective-drive/LAW.md) |
+| CT2357A | Flagged whole-record survival. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2357-charge-transport/LAW.md) |
+| CT2357B | Extreme rays and their relative phase characterize preservation. | PROVED | DERIVED | [Proof](../03-research/phase-2357-charge-transport/LAW.md) |
+| CT2357C | Total six is the least invariant dominating effect. | PROVED | DERIVED | [Proof](../03-research/phase-2357-charge-transport/LAW.md) |
+| CT2357D | Charge moves while the harmonic survives; charge alone is insufficient. | PROVED | DERIVED | [Proof](../03-research/phase-2357-charge-transport/LAW.md) |
+| CT2357E | Count perturbation below .0005 on good cycles. | PROVED | DERIVED | [Proof](../03-research/phase-2357-charge-transport/LAW.md) |
+| CT2357F | Tagged risk below .001 versus hidden above .001576. | PROVED | DERIVED | [Proof](../03-research/phase-2357-charge-transport/LAW.md) |
+| CT2357G | 4096 states and 16 lost local flags. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2357-charge-transport/LAW.md) |
+| OT2358A | Vacuum loss ports and number resolution. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2358-open-transport/LAW.md) |
+| OT2358B | Common environment and orthogonal remainder ranges characterize joint scaling. | PROVED | DERIVED | [Proof](../03-research/phase-2358-open-transport/LAW.md) |
+| OT2358C | Normalized count effect is contractive exactly above or at 6/7. | PROVED | DERIVED | [Proof](../03-research/phase-2358-open-transport/LAW.md) |
+| OT2358D | Conditional scalar transfer includes higher-sector inflow. | PROVED | DERIVED | [Proof](../03-research/phase-2358-open-transport/LAW.md) |
+| OT2358E | Tagged risk below .001 versus hidden above .001576. | PROVED | DERIVED | [Proof](../03-research/phase-2358-open-transport/LAW.md) |
+| OT2358F | Each error below .002. | PROVED | DERIVED | [Proof](../03-research/phase-2358-open-transport/LAW.md) |
+| OT2358G | Rational charge and risk checks. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2358-open-transport/LAW.md) |
+| SH2359A | Independent blind masks with predictable mean budget. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2359-shuffled-loss/LAW.md) |
+| SH2359B | Harmonic and charge-six scale identically. | PROVED | DERIVED | [Proof](../03-research/phase-2359-shuffled-loss/LAW.md) |
+| SH2359C | Sharp budget 12/13 for universal effect contraction. | PROVED | DERIVED | [Proof](../03-research/phase-2359-shuffled-loss/LAW.md) |
+| SH2359D | A shared bit fails and exact universal equalization needs at least 924 permutations. | NO-GO | DERIVED | [Proof](../03-research/phase-2359-shuffled-loss/LAW.md) |
+| SH2359E | Tagged risk below .001 versus hidden above .001576. | PROVED | DERIVED | [Proof](../03-research/phase-2359-shuffled-loss/LAW.md) |
+| SH2359F | Both errors below .002. | PROVED | DERIVED | [Proof](../03-research/phase-2359-shuffled-loss/LAW.md) |
+| SH2359G | 13 charges and 4096 masks each. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2359-shuffled-loss/LAW.md) |
+| LC2360A | Stable conditional fault probability. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2360-local-calibration/LAW.md) |
+| LC2360B | Count perturbation at most .00099. | PROVED | DERIVED | [Proof](../03-research/phase-2360-local-calibration/LAW.md) |
+| LC2360C | False acceptance below .000002. | PROVED | DERIVED | [Proof](../03-research/phase-2360-local-calibration/LAW.md) |
+| LC2360D | Selection above .123. | PROVED | DERIVED | [Proof](../03-research/phase-2360-local-calibration/LAW.md) |
+| LC2360E | Risk below .001 and both test errors below .002. | PROVED | DERIVED | [Proof](../03-research/phase-2360-local-calibration/LAW.md) |
+| LC2360F | Unrestricted drift defeats pilot transfer. | NO-GO | DERIVED | [Proof](../03-research/phase-2360-local-calibration/LAW.md) |
+| LC2360G | Pilot and risk bounds verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2360-local-calibration/LAW.md) |
+| HP2361A | Predictable blind faults. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2361-hidden-pilots/LAW.md) |
+| HP2361B | Acceptance with an overloaded block below .000104. | PROVED | DERIVED | [Proof](../03-research/phase-2361-hidden-pilots/LAW.md) |
+| HP2361C | Per-fault selection error at most .026. | PROVED | DERIVED | [Proof](../03-research/phase-2361-hidden-pilots/LAW.md) |
+| HP2361D | Accepted loss expectation below .00105. | PROVED | DERIVED | [Proof](../03-research/phase-2361-hidden-pilots/LAW.md) |
+| HP2361E | Joint wrong acceptance below .0013. | PROVED | DERIVED | [Proof](../03-research/phase-2361-hidden-pilots/LAW.md) |
+| HP2361F | Disclosure defeats calibration. | NO-GO | DERIVED | [Proof](../03-research/phase-2361-hidden-pilots/LAW.md) |
+| HP2361G | Rational risk and score bounds. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2361-hidden-pilots/LAW.md) |
+| PL2362A | Conditional mask model. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2362-pilot-leakage/LAW.md) |
+| PL2362B | Sharp one-step defect. | PROVED | DERIVED | [Proof](../03-research/phase-2362-pilot-leakage/LAW.md) |
+| PL2362C | Accepted overload below .0008. | PROVED | DERIVED | [Proof](../03-research/phase-2362-pilot-leakage/LAW.md) |
+| PL2362D | Forced risk below .0011 under contract. | PROVED | DERIVED | [Proof](../03-research/phase-2362-pilot-leakage/LAW.md) |
+| PL2362E | Joint error below .0015. | PROVED | DERIVED | [Proof](../03-research/phase-2362-pilot-leakage/LAW.md) |
+| PL2362F | Neither promise implies the other. | NO-GO | DERIVED | [Proof](../03-research/phase-2362-pilot-leakage/LAW.md) |
+| PL2362G | Rational margins certified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2362-pilot-leakage/LAW.md) |
+| FI2363A | Radiation-only model. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2363-field-isolation/LAW.md) |
+| FI2363B | Exact pure overlap cap. | PROVED | DERIVED | [Proof](../03-research/phase-2363-field-isolation/LAW.md) |
+| FI2363C | Sharp symmetric photon cap. | PROVED | DERIVED | [Proof](../03-research/phase-2363-field-isolation/LAW.md) |
+| FI2363D | Sharp gapped cap. | PROVED | DERIVED | [Proof](../03-research/phase-2363-field-isolation/LAW.md) |
+| FI2363E | Sufficient duration-energy cap. | PROVED | DERIVED | [Proof](../03-research/phase-2363-field-isolation/LAW.md) |
+| FI2363F | Energy alone fails. | NO-GO | DERIVED | [Proof](../03-research/phase-2363-field-isolation/LAW.md) |
+| FI2363G | Threshold brackets certified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2363-field-isolation/LAW.md) |
+| DG2364A | Passive output model. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2364-deadline-gate/LAW.md) |
+| DG2364B | Exact constant rejection criterion. | PROVED | DERIVED | [Proof](../03-research/phase-2364-deadline-gate/LAW.md) |
+| DG2364C | Transfer below .357 T. | PROVED | DERIVED | [Proof](../03-research/phase-2364-deadline-gate/LAW.md) |
+| DG2364D | Dimensionless energy .00001 suffices with rejection. | PROVED | DERIVED | [Proof](../03-research/phase-2364-deadline-gate/LAW.md) |
+| DG2364E | Exact coherent frontier for bounded transfer. | PROVED | DERIVED | [Proof](../03-research/phase-2364-deadline-gate/LAW.md) |
+| DG2364F | Deadline alone fails. | NO-GO | DERIVED | [Proof](../03-research/phase-2364-deadline-gate/LAW.md) |
+| DG2364G | Sufficient margins certified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2364-deadline-gate/LAW.md) |
+| LE2365A | Unique vacuum and disjoint translates. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2365-local-emission/LAW.md) |
+| LE2365B | Density cap proportional to excited mass. | PROVED | DERIVED | [Proof](../03-research/phase-2365-local-emission/LAW.md) |
+| LE2365C | Vacuum deficit bounded by 4TE over pi hbar. | PROVED | DERIVED | [Proof](../03-research/phase-2365-local-emission/LAW.md) |
+| LE2365D | Dimensionless energy 0.0000028 suffices. | PROVED | DERIVED | [Proof](../03-research/phase-2365-local-emission/LAW.md) |
+| LE2365E | Noncoherent continuum realization. | PROVED | DERIVED | [Proof](../03-research/phase-2365-local-emission/LAW.md) |
+| LE2365F | Scalar criterion fails with degenerate vacuum. | NO-GO | DERIVED | [Proof](../03-research/phase-2365-local-emission/LAW.md) |
+| LE2365G | Decision margins certified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2365-local-emission/LAW.md) |
+| DC2366A | Finite controller contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2366-discarded-control/LAW.md) |
+| DC2366B | Energy lower bound with adjoint mass. | PROVED | DERIVED | [Proof](../03-research/phase-2366-discarded-control/LAW.md) |
+| DC2366C | Linear full-rank and cubic general inequality. | PROVED | DERIVED | [Proof](../03-research/phase-2366-discarded-control/LAW.md) |
+| DC2366D | Qubit thresholds suffice under PL. | PROVED | DERIVED | [Proof](../03-research/phase-2366-discarded-control/LAW.md) |
+| DC2366E | Strict adjoint excess for mixed output. | PROVED | DERIVED | [Proof](../03-research/phase-2366-discarded-control/LAW.md) |
+| DC2366F | Zero field energy fails with bypass. | NO-GO | DERIVED | [Proof](../03-research/phase-2366-discarded-control/LAW.md) |
+| DC2366G | Threshold margins certified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2366-discarded-control/LAW.md) |
+| LC2367A | Countable local operations. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2367-local-car/LAW.md) |
+| LC2367B | Uniform decay under energy nuclearity. | PROVED | DERIVED | [Proof](../03-research/phase-2367-local-car/LAW.md) |
+| LC2367C | Particle-hole count density at most 4sT over pi. | PROVED | DERIVED | [Proof](../03-research/phase-2367-local-car/LAW.md) |
+| LC2367D | Controller-independent square-root bound. | PROVED | DERIVED | [Proof](../03-research/phase-2367-local-car/LAW.md) |
+| LC2367E | Sufficient margins and non-Gaussian example. | PROVED | DERIVED | [Proof](../03-research/phase-2367-local-car/LAW.md) |
+| LC2367F | Parity alone fails. | NO-GO | DERIVED | [Proof](../03-research/phase-2367-local-car/LAW.md) |
+| LC2367G | PL thresholds certified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2367-local-car/LAW.md) |
+| LL2368A | Dimensionless frontier. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2368-log-law/LAW.md) |
+| LL2368B | Uniform exponential remainder. | PROVED | DERIVED | [Proof](../03-research/phase-2368-log-law/LAW.md) |
+| LL2368C | Logarithmic upper order. | PROVED | DERIVED | [Proof](../03-research/phase-2368-log-law/LAW.md) |
+| LL2368D | Soft positive two-plane. | PROVED | DERIVED | [Proof](../03-research/phase-2368-log-law/LAW.md) |
+| LL2368E | Matching even lower order. | PROVED | DERIVED | [Proof](../03-research/phase-2368-log-law/LAW.md) |
+| LL2368F | Linear upper and sharp square root both excluded. | NO-GO | DERIVED | [Proof](../03-research/phase-2368-log-law/LAW.md) |
+| LL2368G | Even budget 6e-9 sufficient. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2368-log-law/LAW.md) |
+| BW2369A | RMS constraint. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2369-bandwidth-law/LAW.md) |
+| BW2369B | One-body floor of inverse bandwidth order. | PROVED | DERIVED | [Proof](../03-research/phase-2369-bandwidth-law/LAW.md) |
+| BW2369C | Uniform crossover upper bound. | PROVED | DERIVED | [Proof](../03-research/phase-2369-bandwidth-law/LAW.md) |
+| BW2369D | Exact variational slope including one-line parity. | PROVED | DERIVED | [Proof](../03-research/phase-2369-bandwidth-law/LAW.md) |
+| BW2369E | Matching joint order. | PROVED | DERIVED | [Proof](../03-research/phase-2369-bandwidth-law/LAW.md) |
+| BW2369F | Absolute pair slope alone preserves log order. | NO-GO | DERIVED | [Proof](../03-research/phase-2369-bandwidth-law/LAW.md) |
+| BW2369G | Absorption margins certified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2369-bandwidth-law/LAW.md) |
+| PL2370A | Universal delayed channel. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2370-pair-latency/LAW.md) |
+| PL2370B | Coherence contracts by one minus cP. | PROVED | DERIVED | [Proof](../03-research/phase-2370-pair-latency/LAW.md) |
+| PL2370C | Cross norm lower bound. | PROVED | DERIVED | [Proof](../03-research/phase-2370-pair-latency/LAW.md) |
+| PL2370D | Error at least 135 p delta cubed over 1024. | PROVED | DERIVED | [Proof](../03-research/phase-2370-pair-latency/LAW.md) |
+| PL2370E | One aperture sufficient ideally. | PROVED | DERIVED | [Proof](../03-research/phase-2370-pair-latency/LAW.md) |
+| PL2370F | Memory dimension at least success times label count. | NO-GO | DERIVED | [Proof](../03-research/phase-2370-pair-latency/LAW.md) |
+| PL2370G | Rational constants certified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2370-pair-latency/LAW.md) |
+| BL2371A | Local pullback model. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2371-band-latency/LAW.md) |
+| BL2371B | Bounded prefix response. | PROVED | DERIVED | [Proof](../03-research/phase-2371-band-latency/LAW.md) |
+| BL2371C | Nonzero late coefficient. | PROVED | DERIVED | [Proof](../03-research/phase-2371-band-latency/LAW.md) |
+| BL2371D | Dense orthogonal probe construction. | PROVED | DERIVED | [Proof](../03-research/phase-2371-band-latency/LAW.md) |
+| BL2371E | Positive two-probe gap for shorter delay. | PROVED | DERIVED | [Proof](../03-research/phase-2371-band-latency/LAW.md) |
+| BL2371F | No uniform narrow-band floor. | NO-GO | DERIVED | [Proof](../03-research/phase-2371-band-latency/LAW.md) |
+| BL2371G | Arithmetic margins verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2371-band-latency/LAW.md) |
+| SL2372A | Ideal single-electron trials. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2372-shot-latency/LAW.md) |
+| SL2372B | Vacancy below seven millionths for n≥2. | PROVED | DERIVED | [Proof](../03-research/phase-2372-shot-latency/LAW.md) |
+| SL2372C | Success below .72 at 100000 shots for n≥2. | NO-GO | DERIVED | [Proof](../03-research/phase-2372-shot-latency/LAW.md) |
+| SL2372D | Auxiliary response above .117. | PROVED | DERIVED | [Proof](../03-research/phase-2372-shot-latency/LAW.md) |
+| SL2372E | Positive band packets within .0066 norm. | PROVED | DERIVED | [Proof](../03-research/phase-2372-shot-latency/LAW.md) |
+| SL2372F | Each error below .001 in 4000 shifted trials. | PROVED | DERIVED | [Proof](../03-research/phase-2372-shot-latency/LAW.md) |
+| SL2372G | Rational checks passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2372-shot-latency/LAW.md) |
+| UC2373A | Two ideal experiments. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2373-unshifted-counts/LAW.md) |
+| UC2373B | Vacancy between .0014158539 and .0014158540. | PROVED | DERIVED | [Proof](../03-research/phase-2373-unshifted-counts/LAW.md) |
+| UC2373C | Exact equal-prior pair error and 3251 trial zero-target-error threshold. | PROVED | DERIVED | [Proof](../03-research/phase-2373-unshifted-counts/LAW.md) |
+| UC2373D | Isometry error bounded by square root of 20z. | PROVED | DERIVED | [Proof](../03-research/phase-2373-unshifted-counts/LAW.md) |
+| UC2373E | Latency .99925T defeats 1% target at 100000 trials. | NO-GO | DERIVED | [Proof](../03-research/phase-2373-unshifted-counts/LAW.md) |
+| UC2373F | Empty event cannot certify latency. | NO-GO | DERIVED | [Proof](../03-research/phase-2373-unshifted-counts/LAW.md) |
+| UC2373G | Thresholds certified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2373-unshifted-counts/LAW.md) |
+| VP2374A | Expanded input class. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2374-vacancy-probe/LAW.md) |
+| VP2374B | Contrast .0244718. | PROVED | DERIVED | [Proof](../03-research/phase-2374-vacancy-probe/LAW.md) |
+| VP2374C | Field energy below 838 hbar over T. | PROVED | DERIVED | [Proof](../03-research/phase-2374-vacancy-probe/LAW.md) |
+| VP2374D | Known-axis phasor risk below .067. | PROVED | DERIVED | [Proof](../03-research/phase-2374-vacancy-probe/LAW.md) |
+| VP2374E | Each error below .006 at 100000 trials under score contract. | PROVED | DERIVED | [Proof](../03-research/phase-2374-vacancy-probe/LAW.md) |
+| VP2374F | Single positive addition cannot prepare this state. | NO-GO | DERIVED | [Proof](../03-research/phase-2374-vacancy-probe/LAW.md) |
+| VP2374G | Rational margins verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2374-vacancy-probe/LAW.md) |
+| PC2375A | Single 100000-shot contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2375-private-cycle/LAW.md) |
+| PC2375B | Predictable first harmonic. | PROVED | DERIVED | [Proof](../03-research/phase-2375-private-cycle/LAW.md) |
+| PC2375C | Gain radius .044 except below .00001 probability. | PROVED | DERIVED | [Proof](../03-research/phase-2375-private-cycle/LAW.md) |
+| PC2375D | Each error below .00001 under contract. | PROVED | DERIVED | [Proof](../03-research/phase-2375-private-cycle/LAW.md) |
+| PC2375E | Forced risk below .043. | PROVED | DERIVED | [Proof](../03-research/phase-2375-private-cycle/LAW.md) |
+| PC2375F | Free differential phase destroys identification. | NO-GO | DERIVED | [Proof](../03-research/phase-2375-private-cycle/LAW.md) |
+| PC2375G | Rational margins verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2375-private-cycle/LAW.md) |
+| CP2376A | Static route law. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2376-cycle-phases/LAW.md) |
+| CP2376B | Exact identifiable characters. | PROVED | DERIVED | [Proof](../03-research/phase-2376-cycle-phases/LAW.md) |
+| CP2376C | Efficient classical information. | PROVED | DERIVED | [Proof](../03-research/phase-2376-cycle-phases/LAW.md) |
+| CP2376D | Diagonal exposure has minimax disk risk one. | NO-GO | DERIVED | [Proof](../03-research/phase-2376-cycle-phases/LAW.md) |
+| CP2376E | Each latency test error below .000004 at d up to .30. | PROVED | DERIVED | [Proof](../03-research/phase-2376-cycle-phases/LAW.md) |
+| CP2376F | Forced risk below .039. | PROVED | DERIVED | [Proof](../03-research/phase-2376-cycle-phases/LAW.md) |
+| CP2376G | Arithmetic margins certified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2376-cycle-phases/LAW.md) |
+| CC2377A | Adaptive sign experiment. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2377-cycle-coherence/LAW.md) |
+| CC2377B | Achievable cycle rate. | PROVED | DERIVED | [Proof](../03-research/phase-2377-cycle-coherence/LAW.md) |
+| CC2377C | Matching minimax order for quarter turns. | PROVED | DERIVED | [Proof](../03-research/phase-2377-cycle-coherence/LAW.md) |
+| CC2377D | Four-shot blocks force risk above .90. | NO-GO | DERIVED | [Proof](../03-research/phase-2377-cycle-coherence/LAW.md) |
+| CC2377E | Shared risk below .043 and each latency error below .00001. | PROVED | DERIVED | [Proof](../03-research/phase-2377-cycle-coherence/LAW.md) |
+| CC2377F | No phase information under free refresh. | NO-GO | DERIVED | [Proof](../03-research/phase-2377-cycle-coherence/LAW.md) |
+| CC2377G | Short and long block bounds certified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2377-cycle-coherence/LAW.md) |
+| SA2378A | Oblivious Lipschitz model. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2378-slew-ambiguity/LAW.md) |
+| SA2378B | Sixth-power risk upper order. | PROVED | DERIVED | [Proof](../03-research/phase-2378-slew-ambiguity/LAW.md) |
+| SA2378C | Indistinguishable priors force sixth-power loss. | PROVED | DERIVED | [Proof](../03-research/phase-2378-slew-ambiguity/LAW.md) |
+| SA2378D | Matching sampling lower order. | PROVED | DERIVED | [Proof](../03-research/phase-2378-slew-ambiguity/LAW.md) |
+| SA2378E | Risk below .024 at 100000 shots. | PROVED | DERIVED | [Proof](../03-research/phase-2378-slew-ambiguity/LAW.md) |
+| SA2378F | Each latency error below .00001. | PROVED | DERIVED | [Proof](../03-research/phase-2378-slew-ambiguity/LAW.md) |
+| SA2378G | Rational margins certified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2378-slew-ambiguity/LAW.md) |
+| HC2379A | Shared terminal clock contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2379-half-cycle/LAW.md) |
+| HC2379B | Inverse-shot order at half width. | PROVED | DERIVED | [Proof](../03-research/phase-2379-half-cycle/LAW.md) |
+| HC2379C | Below half width positive minimax floor. | PROVED | DERIVED | [Proof](../03-research/phase-2379-half-cycle/LAW.md) |
+| HC2379D | Risk below .024 with 250 simultaneous copies. | PROVED | DERIVED | [Proof](../03-research/phase-2379-half-cycle/LAW.md) |
+| HC2379E | Each latency error below .00001. | PROVED | DERIVED | [Proof](../03-research/phase-2379-half-cycle/LAW.md) |
+| HC2379F | Full cycle necessary under free refresh. | NO-GO | DERIVED | [Proof](../03-research/phase-2379-half-cycle/LAW.md) |
+| HC2379G | Rational margins certified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2379-half-cycle/LAW.md) |
+| SC2380A | 99600 preparations. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2380-sliding-cycle/LAW.md) |
+| SC2380B | Bias at most .0704. | PROVED | DERIVED | [Proof](../03-research/phase-2380-sliding-cycle/LAW.md) |
+| SC2380C | Disk risk below .024. | PROVED | DERIVED | [Proof](../03-research/phase-2380-sliding-cycle/LAW.md) |
+| SC2380D | Each latency error below .00001. | PROVED | DERIVED | [Proof](../03-research/phase-2380-sliding-cycle/LAW.md) |
+| SC2380E | 76 percent fewer simultaneous copies at 4.15 times the ticks. | PROVED | DERIVED | [Proof](../03-research/phase-2380-sliding-cycle/LAW.md) |
+| SC2380F | Free bank offsets destroy identification. | NO-GO | DERIVED | [Proof](../03-research/phase-2380-sliding-cycle/LAW.md) |
+| SC2380G | Margins certified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2380-sliding-cycle/LAW.md) |
+| BC2381A | Ideal reference contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2381-bank-calibration/LAW.md) |
+| BC2381B | Common bank phases cancel without pilots. | PROVED | DERIVED | [Proof](../03-research/phase-2381-bank-calibration/LAW.md) |
+| BC2381C | Calibration failure below .000001. | PROVED | DERIVED | [Proof](../03-research/phase-2381-bank-calibration/LAW.md) |
+| BC2381D | Disk risk below .037. | PROVED | DERIVED | [Proof](../03-research/phase-2381-bank-calibration/LAW.md) |
+| BC2381E | Each error below .00001. | PROVED | DERIVED | [Proof](../03-research/phase-2381-bank-calibration/LAW.md) |
+| BC2381F | Bypass cannot identify unmatched science phase. | NO-GO | DERIVED | [Proof](../03-research/phase-2381-bank-calibration/LAW.md) |
+| BC2381G | Margins certified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2381-bank-calibration/LAW.md) |
+| LP2382A | 99600 science preparations. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2382-lane-products/LAW.md) |
+| LP2382B | Exact cancellation in means. | PROVED | DERIVED | [Proof](../03-research/phase-2382-lane-products/LAW.md) |
+| LP2382C | Forced disk risk below .14. | PROVED | DERIVED | [Proof](../03-research/phase-2382-lane-products/LAW.md) |
+| LP2382D | Quadratic mean above .406. | PROVED | DERIVED | [Proof](../03-research/phase-2382-lane-products/LAW.md) |
+| LP2382E | Each error below .00005. | PROVED | DERIVED | [Proof](../03-research/phase-2382-lane-products/LAW.md) |
+| LP2382F | Individual offsets not identified. | NO-GO | DERIVED | [Proof](../03-research/phase-2382-lane-products/LAW.md) |
+| LP2382G | Margins certified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2382-lane-products/LAW.md) |
+| VO2383A | Static nonnegative gains. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2383-visibility-overlap/LAW.md) |
+| VO2383B | Pointwise consistency at positive overlap. | PROVED | DERIVED | [Proof](../03-research/phase-2383-visibility-overlap/LAW.md) |
+| VO2383C | Missing overlap forces disk risk one. | NO-GO | DERIVED | [Proof](../03-research/phase-2383-visibility-overlap/LAW.md) |
+| VO2383D | Risk below .184 for R at least .90. | PROVED | DERIVED | [Proof](../03-research/phase-2383-visibility-overlap/LAW.md) |
+| VO2383E | Each error below .0001 under contract. | PROVED | DERIVED | [Proof](../03-research/phase-2383-visibility-overlap/LAW.md) |
+| VO2383F | Basic overlap radius vacuous at budget. | PROVED | DERIVED | [Proof](../03-research/phase-2383-visibility-overlap/LAW.md) |
+| VO2383G | Rational margins certified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2383-visibility-overlap/LAW.md) |
+| OA2384A | Composite overlap test. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2384-overlap-audit/LAW.md) |
+| OA2384B | Aligned signs dominate the binary subproblem. | PROVED | DERIVED | [Proof](../03-research/phase-2384-overlap-audit/LAW.md) |
+| OA2384C | Power below .664 at 100000 and .948 at 250000. | NO-GO | DERIVED | [Proof](../03-research/phase-2384-overlap-audit/LAW.md) |
+| OA2384D | Certify overlap above .20 with false positives below .05. | PROVED | DERIVED | [Proof](../03-research/phase-2384-overlap-audit/LAW.md) |
+| OA2384E | Uniform coverage at least .95. | PROVED | DERIVED | [Proof](../03-research/phase-2384-overlap-audit/LAW.md) |
+| OA2384F | No uniform power at cutoff. | NO-GO | DERIVED | [Proof](../03-research/phase-2384-overlap-audit/LAW.md) |
+| OA2384G | Enclosures verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2384-overlap-audit/LAW.md) |
+| AC2385A | 99000 preparations used. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2385-phase-confidence/LAW.md) |
+| AC2385B | Angular bias below .546 radians for positive overlap. | PROVED | DERIVED | [Proof](../03-research/phase-2385-phase-confidence/LAW.md) |
+| AC2385C | Projection variance below 1.46. | PROVED | DERIVED | [Proof](../03-research/phase-2385-phase-confidence/LAW.md) |
+| AC2385D | Uniform coverage at least .95. | PROVED | DERIVED | [Proof](../03-research/phase-2385-phase-confidence/LAW.md) |
+| AC2385E | Stable ideal joint success above .878. | PROVED | DERIVED | [Proof](../03-research/phase-2385-phase-confidence/LAW.md) |
+| AC2385F | No uniform narrow set. | NO-GO | DERIVED | [Proof](../03-research/phase-2385-phase-confidence/LAW.md) |
+| AC2385G | Rational margins verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2385-phase-confidence/LAW.md) |
+| MR2386A | Common visibility cycle. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2386-moving-resolution/LAW.md) |
+| MR2386B | Attainable angular and squared loss orders. | PROVED | DERIVED | [Proof](../03-research/phase-2386-moving-resolution/LAW.md) |
+| MR2386C | Low degree coefficients ignore phase. | PROVED | DERIVED | [Proof](../03-research/phase-2386-moving-resolution/LAW.md) |
+| MR2386D | Uniform adaptive information upper bound. | PROVED | DERIVED | [Proof](../03-research/phase-2386-moving-resolution/LAW.md) |
+| MR2386E | Matching diameter and risk orders. | PROVED | DERIVED | [Proof](../03-research/phase-2386-moving-resolution/LAW.md) |
+| MR2386F | Static shot exponent two precludes uniform positive-slew scaling. | NO-GO | DERIVED | [Proof](../03-research/phase-2386-moving-resolution/LAW.md) |
+| MR2386G | Arithmetic constants verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2386-moving-resolution/LAW.md) |
+| RC2387A | Clocked simple cycle. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2387-resolution-crossover/LAW.md) |
+| RC2387B | Uniform achievable cost. | PROVED | DERIVED | [Proof](../03-research/phase-2387-resolution-crossover/LAW.md) |
+| RC2387C | Uniform segment derivative moments. | PROVED | DERIVED | [Proof](../03-research/phase-2387-resolution-crossover/LAW.md) |
+| RC2387D | Depth-uniform derivative control. | PROVED | DERIVED | [Proof](../03-research/phase-2387-resolution-crossover/LAW.md) |
+| RC2387E | Matching joint order. | PROVED | DERIVED | [Proof](../03-research/phase-2387-resolution-crossover/LAW.md) |
+| RC2387F | Vanishing drift alone does not give static cost. | NO-GO | DERIVED | [Proof](../03-research/phase-2387-resolution-crossover/LAW.md) |
+| RC2387G | Scaling arithmetic verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2387-resolution-crossover/LAW.md) |
+| PD2388A | Independent dephasing contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2388-parallel-dephasing/LAW.md) |
+| PD2388B | Uniform parallel crossover. | PROVED | DERIVED | [Proof](../03-research/phase-2388-parallel-dephasing/LAW.md) |
+| PD2388C | Collective measurements retain the independent lower order. | PROVED | DERIVED | [Proof](../03-research/phase-2388-parallel-dephasing/LAW.md) |
+| PD2388D | Matching clock order. | PROVED | DERIVED | [Proof](../03-research/phase-2388-parallel-dephasing/LAW.md) |
+| PD2388E | Common-noise risk below .00065 versus independent minimax above .33 at stated parameters. | PROVED | DERIVED | [Proof](../03-research/phase-2388-parallel-dephasing/LAW.md) |
+| PD2388F | Marginal channel tomography cannot fix the cost. | NO-GO | DERIVED | [Proof](../03-research/phase-2388-parallel-dephasing/LAW.md) |
+| PD2388G | Arithmetic margins verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2388-parallel-dephasing/LAW.md) |
+| MC2389A | Product contrast q. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2389-memory-control/LAW.md) |
+| MC2389B | Mean q squared times drift factor and target. | PROVED | DERIVED | [Proof](../03-research/phase-2389-memory-control/LAW.md) |
+| MC2389C | Guarantees cross at half memory contrast. | PROVED | DERIVED | [Proof](../03-research/phase-2389-memory-control/LAW.md) |
+| MC2389D | Same-record confidence disk. | PROVED | DERIVED | [Proof](../03-research/phase-2389-memory-control/LAW.md) |
+| MC2389E | Fresh risk below .101 at 100000 calls. | PROVED | DERIVED | [Proof](../03-research/phase-2389-memory-control/LAW.md) |
+| MC2389F | Disk minimax one with unrestricted phase offset. | NO-GO | DERIVED | [Proof](../03-research/phase-2389-memory-control/LAW.md) |
+| MC2389G | Margins verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2389-memory-control/LAW.md) |
+| SR2390A | One logical use per tick. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2390-switched-reference/LAW.md) |
+| SR2390B | Inverse-budget risk below half pi. | PROVED | DERIVED | [Proof](../03-research/phase-2390-switched-reference/LAW.md) |
+| SR2390C | Minimax one at and above half pi. | PROVED | DERIVED | [Proof](../03-research/phase-2390-switched-reference/LAW.md) |
+| SR2390D | Both counts must scale linearly for inverse-budget risk at fixed low contrast. | PROVED | DERIVED | [Proof](../03-research/phase-2390-switched-reference/LAW.md) |
+| SR2390E | Fresh risk below .202 under tight cap. | PROVED | DERIVED | [Proof](../03-research/phase-2390-switched-reference/LAW.md) |
+| SR2390F | Unrestricted offset gives risk one. | NO-GO | DERIVED | [Proof](../03-research/phase-2390-switched-reference/LAW.md) |
+| SR2390G | Margins verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2390-switched-reference/LAW.md) |
+| PE2391A | Simultaneous logical channels. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2391-port-exchange/LAW.md) |
+| PE2391B | Minimax one when relative contrast can vanish or mismatch reaches half pi. | PROVED | DERIVED | [Proof](../03-research/phase-2391-port-exchange/LAW.md) |
+| PE2391C | Uniform consistency above half marginal contrast under arbitrary sign coupling and acute mismatch. | PROVED | DERIVED | [Proof](../03-research/phase-2391-port-exchange/LAW.md) |
+| PE2391D | Limiting fixed risk sine squared for acute mismatch and positive guaranteed contrast. | PROVED | DERIVED | [Proof](../03-research/phase-2391-port-exchange/LAW.md) |
+| PE2391E | Inverse-tick excess order for interior contrast. | PROVED | DERIVED | [Proof](../03-research/phase-2391-port-exchange/LAW.md) |
+| PE2391F | Reactive mismatch can restore fixed floor. | NO-GO | DERIVED | [Proof](../03-research/phase-2391-port-exchange/LAW.md) |
+| PE2391G | Margins verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2391-port-exchange/LAW.md) |
+| CE2392A | Four-electron flight contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2392-collision-exchange/LAW.md) |
+| CE2392B | Overlap differs from minus one by at most 176/K. | PROVED | DERIVED | [Proof](../03-research/phase-2392-collision-exchange/LAW.md) |
+| CE2392C | Connected occupation contribution at matched one-body data. | PROVED | DERIVED | [Proof](../03-research/phase-2392-collision-exchange/LAW.md) |
+| CE2392D | Risk below .0044 versus above .9998 across preparations. | PROVED | DERIVED | [Proof](../03-research/phase-2392-collision-exchange/LAW.md) |
+| CE2392E | Independent source test within 80000 injected electrons including probes. | PROVED | DERIVED | [Proof](../03-research/phase-2392-collision-exchange/LAW.md) |
+| CE2392F | Probe-only access cannot distinguish coherent from dephased source. | NO-GO | DERIVED | [Proof](../03-research/phase-2392-collision-exchange/LAW.md) |
+| CE2392G | Margins verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2392-collision-exchange/LAW.md) |
+| PP2393A | Six-electron contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2393-protected-probes/LAW.md) |
+| PP2393B | Exact local Pauli attenuation. | PROVED | DERIVED | [Proof](../03-research/phase-2393-protected-probes/LAW.md) |
+| PP2393C | Signed cosine CHSH law. | PROVED | DERIVED | [Proof](../03-research/phase-2393-protected-probes/LAW.md) |
+| PP2393D | Risk at most 1/490 for stated source. | PROVED | DERIVED | [Proof](../03-research/phase-2393-protected-probes/LAW.md) |
+| PP2393E | False alarm below .0005 and miss below .0002 under respective contracts. | PROVED | DERIVED | [Proof](../03-research/phase-2393-protected-probes/LAW.md) |
+| PP2393F | Diagonal access cannot separate the dephased rival. | NO-GO | DERIVED | [Proof](../03-research/phase-2393-protected-probes/LAW.md) |
+| PP2393G | Margins verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2393-protected-probes/LAW.md) |
+| AP2394A | Affine response with trusted inputs. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2394-affine-probe-calibration/LAW.md) |
+| AP2394B | Rank determines pooled fibres. | PROVED | DERIVED | [Proof](../03-research/phase-2394-affine-probe-calibration/LAW.md) |
+| AP2394C | Observable disk certificate. | PROVED | DERIVED | [Proof](../03-research/phase-2394-affine-probe-calibration/LAW.md) |
+| AP2394D | Risk below .0107 for conditioned exact transfer. | PROVED | DERIVED | [Proof](../03-research/phase-2394-affine-probe-calibration/LAW.md) |
+| AP2394E | Each error below .000004 under respective hypotheses. | PROVED | DERIVED | [Proof](../03-research/phase-2394-affine-probe-calibration/LAW.md) |
+| AP2394F | Quadratic mismatch floor. | NO-GO | DERIVED | [Proof](../03-research/phase-2394-affine-probe-calibration/LAW.md) |
+| AP2394G | Margins verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2394-affine-probe-calibration/LAW.md) |
+| AT2395A | Compact initial windows with finite collection. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2395-aperture-transfer/LAW.md) |
+| AT2395B | Vector error at most eight J per crossing. | PROVED | DERIVED | [Proof](../03-research/phase-2395-aperture-transfer/LAW.md) |
+| AT2395C | Score discrepancy at most sixteen epsilon plus thirty-two L squared. | PROVED | DERIVED | [Proof](../03-research/phase-2395-aperture-transfer/LAW.md) |
+| AT2395D | Mismatch below .092 at stated settings. | PROVED | DERIVED | [Proof](../03-research/phase-2395-aperture-transfer/LAW.md) |
+| AT2395E | Square-root carrier growth suffices at fixed width. | PROVED | DERIVED | [Proof](../03-research/phase-2395-aperture-transfer/LAW.md) |
+| AT2395F | Matched spectra can erase the signed score. | NO-GO | DERIVED | [Proof](../03-research/phase-2395-aperture-transfer/LAW.md) |
+| AT2395G | Rational margins verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2395-aperture-transfer/LAW.md) |
+| SC2396A | Finite transfer contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2396-slew-capture/LAW.md) |
+| SC2396B | Necessary slew pi over two at duration two for perfect transfer. | PROVED | DERIVED | [Proof](../03-research/phase-2396-slew-capture/LAW.md) |
+| SC2396C | Linear full-score tail penalty. | PROVED | DERIVED | [Proof](../03-research/phase-2396-slew-capture/LAW.md) |
+| SC2396D | Finite aperture discrepancy delta. | PROVED | DERIVED | [Proof](../03-research/phase-2396-slew-capture/LAW.md) |
+| SC2396E | Conditional risk below .024 with 99600 electrons. | PROVED | DERIVED | [Proof](../03-research/phase-2396-slew-capture/LAW.md) |
+| SC2396F | Slow ramp excludes perfect swap and finite audits cannot prove zero tails. | NO-GO | DERIVED | [Proof](../03-research/phase-2396-slew-capture/LAW.md) |
+| SC2396G | Rational checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2396-slew-capture/LAW.md) |
+| TR2397A | Thermal downstream channel. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2397-thermal-register/LAW.md) |
+| TR2397B | Exact difference of path laws. | PROVED | DERIVED | [Proof](../03-research/phase-2397-thermal-register/LAW.md) |
+| TR2397C | Sign rule maximizes balanced path success. | PROVED | DERIVED | [Proof](../03-research/phase-2397-thermal-register/LAW.md) |
+| TR2397D | Necessary efficiency above two to the minus one eighth. | PROVED | DERIVED | [Proof](../03-research/phase-2397-thermal-register/LAW.md) |
+| TR2397E | Conditional risk below .024 and local errors below .00004. | PROVED | DERIVED | [Proof](../03-research/phase-2397-thermal-register/LAW.md) |
+| TR2397F | Temperature alone gives no positive uniform contrast. | NO-GO | DERIVED | [Proof](../03-research/phase-2397-thermal-register/LAW.md) |
+| TR2397G | Rational controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2397-thermal-register/LAW.md) |
+| RR2398A | Matched local register contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2398-redundant-readout/LAW.md) |
+| RR2398B | Five bounded pulse layers suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2398-redundant-readout/LAW.md) |
+| RR2398C | Sharp fair cold threshold between .601 and .602. | PROVED | DERIVED | [Proof](../03-research/phase-2398-redundant-readout/LAW.md) |
+| RR2398D | Conditional risk below .024 at .85. | PROVED | DERIVED | [Proof](../03-research/phase-2398-redundant-readout/LAW.md) |
+| RR2398E | One survivor is blind before interacting decoding. | PROVED | DERIVED | [Proof](../03-research/phase-2398-redundant-readout/LAW.md) |
+| RR2398F | Passive label success at most half of one plus efficiency squared. | NO-GO | DERIVED | [Proof](../03-research/phase-2398-redundant-readout/LAW.md) |
+| RR2398G | Rational controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2398-redundant-readout/LAW.md) |
+| LD2399A | Finite spatial gate contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2399-local-decoder/LAW.md) |
+| LD2399B | Five layers without occupation tests. | PROVED | DERIVED | [Proof](../03-research/phase-2399-local-decoder/LAW.md) |
+| LD2399C | Range at most 36 and time ten. | PROVED | DERIVED | [Proof](../03-research/phase-2399-local-decoder/LAW.md) |
+| LD2399D | Cold error below .00011. | PROVED | DERIVED | [Proof](../03-research/phase-2399-local-decoder/LAW.md) |
+| LD2399E | Risk below .024 at .85 under stated assumptions. | PROVED | DERIVED | [Proof](../03-research/phase-2399-local-decoder/LAW.md) |
+| LD2399F | Uniform sign approximation fails on unrestricted inputs. | NO-GO | DERIVED | [Proof](../03-research/phase-2399-local-decoder/LAW.md) |
+| LD2399G | Rational margins verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2399-local-decoder/LAW.md) |
+| SD2400A | Matched potential family. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2400-screened-decoder/LAW.md) |
+| SD2400B | No extra pulse layer. | PROVED | DERIVED | [Proof](../03-research/phase-2400-screened-decoder/LAW.md) |
+| SD2400C | Quadratic branch error bound. | PROVED | DERIVED | [Proof](../03-research/phase-2400-screened-decoder/LAW.md) |
+| SD2400D | Continuum score error controlled. | PROVED | DERIVED | [Proof](../03-research/phase-2400-screened-decoder/LAW.md) |
+| SD2400E | Risk below .026 at .85 under stated assumptions. | PROVED | DERIVED | [Proof](../03-research/phase-2400-screened-decoder/LAW.md) |
+| SD2400F | Linear bias can return. | NO-GO | DERIVED | [Proof](../03-research/phase-2400-screened-decoder/LAW.md) |
+| SD2400G | Rational checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2400-screened-decoder/LAW.md) |
+| FC2401A | Common envelope and four screened profiles. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2401-fixed-coupler/LAW.md) |
+| FC2401B | Odd alternating sum is necessary and sufficient for local diagonal correction. | PROVED | DERIVED | [Proof](../03-research/phase-2401-fixed-coupler/LAW.md) |
+| FC2401C | Compact control error bounded by two leakage factors. | PROVED | DERIVED | [Proof](../03-research/phase-2401-fixed-coupler/LAW.md) |
+| FC2401D | Relative branch variance bounds the cold score error. | PROVED | DERIVED | [Proof](../03-research/phase-2401-fixed-coupler/LAW.md) |
+| FC2401E | Score error below .0048 under stated conditions. | PROVED | DERIVED | [Proof](../03-research/phase-2401-fixed-coupler/LAW.md) |
+| FC2401F | Common repulsion alone cannot entangle paths. | NO-GO | DERIVED | [Proof](../03-research/phase-2401-fixed-coupler/LAW.md) |
+| FC2401G | Rational checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2401-fixed-coupler/LAW.md) |
+| GG2402A | One gain and screening scale. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2402-guide-geometry/LAW.md) |
+| GG2402B | Equal pitches uniquely maximize center phase. | PROVED | DERIVED | [Proof](../03-research/phase-2402-guide-geometry/LAW.md) |
+| GG2402C | Relative near error below .0033. | PROVED | DERIVED | [Proof](../03-research/phase-2402-guide-geometry/LAW.md) |
+| GG2402D | Score error below .00157. | PROVED | DERIVED | [Proof](../03-research/phase-2402-guide-geometry/LAW.md) |
+| GG2402E | Conditional risk below .026. | PROVED | DERIVED | [Proof](../03-research/phase-2402-guide-geometry/LAW.md) |
+| GG2402F | Four gaps of span fail the exact center criterion at gain cap 1.10. | NO-GO | DERIVED | [Proof](../03-research/phase-2402-guide-geometry/LAW.md) |
+| GG2402G | Rational checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2402-guide-geometry/LAW.md) |
+| LR2403A | Unit pitch local model. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2403-local-routing/LAW.md) |
+| LR2403B | Endpoint error exceeds .438 at original peak and duration. | NO-GO | DERIVED | [Proof](../03-research/phase-2403-local-routing/LAW.md) |
+| LR2403C | Ten units with 4092 additional guides and stronger pulses. | PROVED | DERIVED | [Proof](../03-research/phase-2403-local-routing/LAW.md) |
+| LR2403D | Routing score error below .000001. | PROVED | DERIVED | [Proof](../03-research/phase-2403-local-routing/LAW.md) |
+| LR2403E | Conditional risk below .026 with increased drive cost. | PROVED | DERIVED | [Proof](../03-research/phase-2403-local-routing/LAW.md) |
+| LR2403F | Hard walls cannot transport labels. | NO-GO | DERIVED | [Proof](../03-research/phase-2403-local-routing/LAW.md) |
+| LR2403G | Rational checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2403-local-routing/LAW.md) |
+| SR2404A | Coherent long flight. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2404-slow-routing/LAW.md) |
+| SR2404B | 1554 units suffice at local caps. | PROVED | DERIVED | [Proof](../03-research/phase-2404-slow-routing/LAW.md) |
+| SR2404C | Forward displacement norm below .156. | PROVED | DERIVED | [Proof](../03-research/phase-2404-slow-routing/LAW.md) |
+| SR2404D | Spatial and thermal error below .0035. | PROVED | DERIVED | [Proof](../03-research/phase-2404-slow-routing/LAW.md) |
+| SR2404E | Conditional risk below .026. | PROVED | DERIVED | [Proof](../03-research/phase-2404-slow-routing/LAW.md) |
+| SR2404F | Single-chain success below .5023 on the stated benchmark. | NO-GO | DERIVED | [Proof](../03-research/phase-2404-slow-routing/LAW.md) |
+| SR2404G | Rational checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2404-slow-routing/LAW.md) |
+| DC2405A | Two complementary paths with spectators. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2405-dephasing-cone/LAW.md) |
+| DC2405B | Slow protocol survives rate at most 5e-8. | PROVED | DERIVED | [Proof](../03-research/phase-2405-dephasing-cone/LAW.md) |
+| DC2405C | Uniform two-phase variation bound. | PROVED | DERIVED | [Proof](../03-research/phase-2405-dephasing-cone/LAW.md) |
+| DC2405D | Minimax risk above .999 at .12 under stated caps. | PROVED | DERIVED | [Proof](../03-research/phase-2405-dephasing-cone/LAW.md) |
+| DC2405E | Bounded rate-distance product suffices with enlarged readout at fixed hopping. | PROVED | DERIVED | [Proof](../03-research/phase-2405-dephasing-cone/LAW.md) |
+| DC2405F | Single-chain clocks do not specify coherence survival. | NO-GO | DERIVED | [Proof](../03-research/phase-2405-dephasing-cone/LAW.md) |
+| DC2405G | Rational bounds verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2405-dephasing-cone/LAW.md) |
+| CF2406A | Quartic hopping contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2406-counterflow/LAW.md) |
+| CF2406B | Constant monitor on the logical sector is necessary and sufficient for full protection. | PROVED | DERIVED | [Proof](../03-research/phase-2406-counterflow/LAW.md) |
+| CF2406C | 516-unit redundant readout. | PROVED | DERIVED | [Proof](../03-research/phase-2406-counterflow/LAW.md) |
+| CF2406D | Score error below .0064. | PROVED | DERIVED | [Proof](../03-research/phase-2406-counterflow/LAW.md) |
+| CF2406E | Conditional risk below .026 versus tilted minimax above .999 across environments. | PROVED | DERIVED | [Proof](../03-research/phase-2406-counterflow/LAW.md) |
+| CF2406F | Perfect pinching discontinuity does not extend to finite-strength monitoring. | NO-GO | DERIVED | [Proof](../03-research/phase-2406-counterflow/LAW.md) |
+| CF2406G | Rational bounds verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2406-counterflow/LAW.md) |
+| RV2407A | One-body motion plus diagonal repulsion. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2407-repulsive-revival/LAW.md) |
+| RV2407B | Exact uniform quadrature with no terminal separation. | PROVED | DERIVED | [Proof](../03-research/phase-2407-repulsive-revival/LAW.md) |
+| RV2407C | 518 units and relative range 74. | PROVED | DERIVED | [Proof](../03-research/phase-2407-repulsive-revival/LAW.md) |
+| RV2407D | Observable range bound. | PROVED | DERIVED | [Proof](../03-research/phase-2407-repulsive-revival/LAW.md) |
+| RV2407E | Conditional risk below .026 at stated low rates. | PROVED | DERIVED | [Proof](../03-research/phase-2407-repulsive-revival/LAW.md) |
+| RV2407F | Bounded-time single hops lose endpoint contrast at high monitoring. | NO-GO | DERIVED | [Proof](../03-research/phase-2407-repulsive-revival/LAW.md) |
+| RV2407G | Exact arithmetic passes. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2407-repulsive-revival/LAW.md) |
+| MM2408A | Two-array continuum contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2408-monitored-mixing/LAW.md) |
+| MM2408B | Site sum is sufficient. | PROVED | DERIVED | [Proof](../03-research/phase-2408-monitored-mixing/LAW.md) |
+| MM2408C | Finite polynomial mixing estimate. | PROVED | DERIVED | [Proof](../03-research/phase-2408-monitored-mixing/LAW.md) |
+| MM2408D | Exact origin information and disk risk bound. | PROVED | DERIVED | [Proof](../03-research/phase-2408-monitored-mixing/LAW.md) |
+| MM2408E | Risk below .019 with linear strong-rate time. | PROVED | DERIVED | [Proof](../03-research/phase-2408-monitored-mixing/LAW.md) |
+| MM2408F | Independent clocks force risk above .999 at the stated budget. | NO-GO | DERIVED | [Proof](../03-research/phase-2408-monitored-mixing/LAW.md) |
+| MM2408G | Rational checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2408-monitored-mixing/LAW.md) |
+| MP2409A | Calibrated site measurements. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2409-mixed-pinching/LAW.md) |
+| MP2409B | Time-uniform risk obstruction for unbounded rate product. | PROVED | DERIVED | [Proof](../03-research/phase-2409-mixed-pinching/LAW.md) |
+| MP2409C | Exact damped spin coefficient equation. | PROVED | DERIVED | [Proof](../03-research/phase-2409-mixed-pinching/LAW.md) |
+| MP2409D | Bounded product suffices with linear duration. | PROVED | DERIVED | [Proof](../03-research/phase-2409-mixed-pinching/LAW.md) |
+| MP2409E | Risk below .021 at stated signals and rates. | PROVED | DERIVED | [Proof](../03-research/phase-2409-mixed-pinching/LAW.md) |
+| MP2409F | Uniform recovery fails for every positive fixed fraction. | NO-GO | DERIVED | [Proof](../03-research/phase-2409-mixed-pinching/LAW.md) |
+| MP2409G | Rational bounds pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2409-mixed-pinching/LAW.md) |
+| WT2410A | Calibrated disk experiment. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2410-weighted-tolerance/LAW.md) |
+| WT2410B | Relative harmonic discrepancy controls two moments. | PROVED | DERIVED | [Proof](../03-research/phase-2410-weighted-tolerance/LAW.md) |
+| WT2410C | Shorter certified plateau. | PROVED | DERIVED | [Proof](../03-research/phase-2410-weighted-tolerance/LAW.md) |
+| WT2410D | Squared amplitude controls gain. | PROVED | DERIVED | [Proof](../03-research/phase-2410-weighted-tolerance/LAW.md) |
+| WT2410E | Risk below .020 at 1e-8 and .027 at 1e-7. | PROVED | DERIVED | [Proof](../03-research/phase-2410-weighted-tolerance/LAW.md) |
+| WT2410F | Parity loses over 90 percent at the uniform origin benchmark. | NO-GO | DERIVED | [Proof](../03-research/phase-2410-weighted-tolerance/LAW.md) |
+| WT2410G | Exact arithmetic passes. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2410-weighted-tolerance/LAW.md) |
+| LB2411A | Calibrated grouped POVM. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2411-local-bins/LAW.md) |
+| LB2411B | Active Fisher contribution J. | PROVED | DERIVED | [Proof](../03-research/phase-2411-local-bins/LAW.md) |
+| LB2411C | Same gain with grouped records. | PROVED | DERIVED | [Proof](../03-research/phase-2411-local-bins/LAW.md) |
+| LB2411D | Fixed alphabet retains fixed fractional information. | PROVED | DERIVED | [Proof](../03-research/phase-2411-local-bins/LAW.md) |
+| LB2411E | Five bits suffice for .020 and four for .0205. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2411-local-bins/LAW.md) |
+| LB2411F | Exact equality requires D+1 successful symbols locally. | NO-GO | DERIVED | [Proof](../03-research/phase-2411-local-bins/LAW.md) |
+| LB2411G | Exact margins verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2411-local-bins/LAW.md) |
+| GC2412A | Unknown site-independent efficiency. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2412-grouped-capture/LAW.md) |
+| GC2412B | Five bits with finite duration. | PROVED | DERIVED | [Proof](../03-research/phase-2412-grouped-capture/LAW.md) |
+| GC2412C | Finite whole-record risk penalty. | PROVED | DERIVED | [Proof](../03-research/phase-2412-grouped-capture/LAW.md) |
+| GC2412D | Risk below .020 at joint efficiency floor. | PROVED | DERIVED | [Proof](../03-research/phase-2412-grouped-capture/LAW.md) |
+| GC2412E | Observable precision without supplied efficiency. | PROVED | DERIVED | [Proof](../03-research/phase-2412-grouped-capture/LAW.md) |
+| GC2412F | Classical grouping cannot erase physical mode rank unitarily. | NO-GO | DERIVED | [Proof](../03-research/phase-2412-grouped-capture/LAW.md) |
+| GC2412G | Exact bounds pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2412-grouped-capture/LAW.md) |
+| LE2413A | Static downstream flag kernel. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2413-local-equalization/LAW.md) |
+| LE2413B | Exact uniform joint addresses. | PROVED | DERIVED | [Proof](../03-research/phase-2413-local-equalization/LAW.md) |
+| LE2413C | 59540 time units before reset. | PROVED | DERIVED | [Proof](../03-research/phase-2413-local-equalization/LAW.md) |
+| LE2413D | Dimension-independent trace residual per step. | PROVED | DERIVED | [Proof](../03-research/phase-2413-local-equalization/LAW.md) |
+| LE2413E | Risk below .020 for the stated downstream bank. | PROVED | DERIVED | [Proof](../03-research/phase-2413-local-equalization/LAW.md) |
+| LE2413F | Upstream risk above .999999. | NO-GO | DERIVED | [Proof](../03-research/phase-2413-local-equalization/LAW.md) |
+| LE2413G | Arithmetic passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2413-local-equalization/LAW.md) |
+| TH2414A | Layer detailed balance. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2414-thermal-router/LAW.md) |
+| TH2414B | Exact error and heat law. | PROVED | DERIVED | [Proof](../03-research/phase-2414-thermal-router/LAW.md) |
+| TH2414C | Mean heat below 1.17 for the ideal edge. | PROVED | DERIVED | [Proof](../03-research/phase-2414-thermal-router/LAW.md) |
+| TH2414D | Variable lower bound .768 and constant lower bound 31.99. | PROVED | DERIVED | [Proof](../03-research/phase-2414-thermal-router/LAW.md) |
+| TH2414E | Risk below .020 in 77981 units. | PROVED | DERIVED | [Proof](../03-research/phase-2414-thermal-router/LAW.md) |
+| TH2414F | Peak 32 cannot meet edge target. | NO-GO | DERIVED | [Proof](../03-research/phase-2414-thermal-router/LAW.md) |
+| TH2414G | Rational bounds pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2414-thermal-router/LAW.md) |
+| TW2415A | Extra matched internal register. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2415-tagged-walk/LAW.md) |
+| TW2415B | Exact signed step rule. | PROVED | DERIVED | [Proof](../03-research/phase-2415-tagged-walk/LAW.md) |
+| TW2415C | Address variation at most twice edge error. | PROVED | DERIVED | [Proof](../03-research/phase-2415-tagged-walk/LAW.md) |
+| TW2415D | Multiplicative bias and risk bounds. | PROVED | DERIVED | [Proof](../03-research/phase-2415-tagged-walk/LAW.md) |
+| TW2415E | Risk below .020 at gap nine. | PROVED | DERIVED | [Proof](../03-research/phase-2415-tagged-walk/LAW.md) |
+| TW2415F | High average efficiency can zero the estimator. | NO-GO | DERIVED | [Proof](../03-research/phase-2415-tagged-walk/LAW.md) |
+| TW2415G | Rational checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2415-tagged-walk/LAW.md) |
+| RP2416A | Matched even products suffice as inputs. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2416-replica-pairing/LAW.md) |
+| RP2416B | Pair exchange isolates a product. | PROVED | DERIVED | [Proof](../03-research/phase-2416-replica-pairing/LAW.md) |
+| RP2416C | Products identify pairing modulo phase. | PROVED | DERIVED | [Proof](../03-research/phase-2416-replica-pairing/LAW.md) |
+| RP2416D | One copy fails against unrestricted even rivals. | NO-GO | DERIVED | [Proof](../03-research/phase-2416-replica-pairing/LAW.md) |
+| RP2416E | Shared drift defeats pairing attribution. | NO-GO | DERIVED | [Proof](../03-research/phase-2416-replica-pairing/LAW.md) |
+| RP2416F | Product risk at most 4/(3m). | PROVED | DERIVED | [Proof](../03-research/phase-2416-replica-pairing/LAW.md) |
+| RP2416G | All 16 columns agree. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2416-replica-pairing/LAW.md) |
+| RD2417A | Trusted pilots price the visibility nuisance. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2417-replica-drift/LAW.md) |
+| RD2417B | The scaled form is identifiable modulo phase. | PROVED | DERIVED | [Proof](../03-research/phase-2417-replica-drift/LAW.md) |
+| RD2417C | Inversion works at zero without an anchor. | PROVED | DERIVED | [Proof](../03-research/phase-2417-replica-drift/LAW.md) |
+| RD2417D | Signal squared risk costs order at least min(1,1/(b√N)). | PROVED | DERIVED | [Proof](../03-research/phase-2417-replica-drift/LAW.md) |
+| RD2417E | Calibration costs at least order min(1,1/(b²M)). | PROVED | DERIVED | [Proof](../03-research/phase-2417-replica-drift/LAW.md) |
+| RD2417F | Fixed-list rates match and tail truncation gives continuum consistency. | PROVED | DERIVED | [Proof](../03-research/phase-2417-replica-drift/LAW.md) |
+| RD2417G | 2500 rational tests passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2417-replica-drift/LAW.md) |
+| AR2418A | Positive density of common-mode pairs allowed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2418-aperture-rate/LAW.md) |
+| AR2418B | Operator noise costs order at most D^(3/2)/√N. | PROVED | DERIVED | [Proof](../03-research/phase-2418-aperture-rate/LAW.md) |
+| AR2418C | All sign states satisfy the tail bound. | PROVED | DERIVED | [Proof](../03-research/phase-2418-aperture-rate/LAW.md) |
+| AR2418D | Information at most 192Nb²t⁴/d². | PROVED | DERIVED | [Proof](../03-research/phase-2418-aperture-rate/LAW.md) |
+| AR2418E | Worst risk at least t²/32. | PROVED | DERIVED | [Proof](../03-research/phase-2418-aperture-rate/LAW.md) |
+| AR2418F | Continuum rates match for the specified class. | PROVED | DERIVED | [Proof](../03-research/phase-2418-aperture-rate/LAW.md) |
+| AR2418G | All finite controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2418-aperture-rate/LAW.md) |
+| CP2419A | Shared pairing allows arbitrary neutral nuisance. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2419-capped-pairing/LAW.md) |
+| CP2419B | Positivity requires t²≤1/(4d) for this mixture. | PROVED | DERIVED | [Proof](../03-research/phase-2419-capped-pairing/LAW.md) |
+| CP2419C | Information at most 96Nb²t⁴/d. | PROVED | DERIVED | [Proof](../03-research/phase-2419-capped-pairing/LAW.md) |
+| CP2419D | Lower exponent r/(2r+1) with r=max(s,1/2). | PROVED | DERIVED | [Proof](../03-research/phase-2419-capped-pairing/LAW.md) |
+| CP2419E | Quadratic score second moment ≤96D. | PROVED | DERIVED | [Proof](../03-research/phase-2419-capped-pairing/LAW.md) |
+| CP2419F | Shared continuum rates match for s≥1/2. | PROVED | DERIVED | [Proof](../03-research/phase-2419-capped-pairing/LAW.md) |
+| CP2419G | All finite controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2419-capped-pairing/LAW.md) |
+| PA2420A | No pair zeros required. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2420-pair-alignment/LAW.md) |
+| PA2420B | Unit wedge ensemble is isotropic. | PROVED | DERIVED | [Proof](../03-research/phase-2420-pair-alignment/LAW.md) |
+| PA2420C | Quadratic second moment is O(L). | PROVED | DERIVED | [Proof](../03-research/phase-2420-pair-alignment/LAW.md) |
+| PA2420D | Missed squared mass costs O(D/(b√N)+exp(−cD)). | PROVED | DERIVED | [Proof](../03-research/phase-2420-pair-alignment/LAW.md) |
+| PA2420E | Phase alignment costs O(D/(b√N)) before pilot surcharge. | PROVED | DERIVED | [Proof](../03-research/phase-2420-pair-alignment/LAW.md) |
+| PA2420F | Minimax orders match for s≥1/2. | PROVED | DERIVED | [Proof](../03-research/phase-2420-pair-alignment/LAW.md) |
+| PA2420G | Dimensions two through seven pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2420-pair-alignment/LAW.md) |
+| RF2421A | Fixed k includes two-counter design. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2421-rough-pairing/LAW.md) |
+| RF2421B | Sign alternatives work for every s>0. | PROVED | DERIVED | [Proof](../03-research/phase-2421-rough-pairing/LAW.md) |
+| RF2421C | Each rail needs only k partners and one orbital. | PROVED | DERIVED | [Proof](../03-research/phase-2421-rough-pairing/LAW.md) |
+| RF2421D | Average KL at most C_k t⁴/d. | PROVED | DERIVED | [Proof](../03-research/phase-2421-rough-pairing/LAW.md) |
+| RF2421E | Lower exponent s/(2s+1) holds throughout. | PROVED | DERIVED | [Proof](../03-research/phase-2421-rough-pairing/LAW.md) |
+| RF2421F | Fixed-floor rates match for all s>0. | PROVED | DERIVED | [Proof](../03-research/phase-2421-rough-pairing/LAW.md) |
+| RF2421G | Four exact grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2421-rough-pairing/LAW.md) |
+| HS2422A | Positive sign families share a neutral block. | PROVED | DERIVED | [Proof](../03-research/phase-2422-hidden-subspace/LAW.md) |
+| HS2422B | Mean KL ≤24k²b²t⁴/d. | PROVED | DERIVED | [Proof](../03-research/phase-2422-hidden-subspace/LAW.md) |
+| HS2422C | Visibility term at least order min(1,(Nb²)^(−2s/(6s+1))). | PROVED | DERIVED | [Proof](../03-research/phase-2422-hidden-subspace/LAW.md) |
+| HS2422D | Neutral quadratic variance ≤30D. | PROVED | DERIVED | [Proof](../03-research/phase-2422-hidden-subspace/LAW.md) |
+| HS2422E | Projected product noise scales as √(DR/N). | PROVED | DERIVED | [Proof](../03-research/phase-2422-hidden-subspace/LAW.md) |
+| HS2422F | Uniform shared-orbital rates match for 0<s<1/2. | PROVED | DERIVED | [Proof](../03-research/phase-2422-hidden-subspace/LAW.md) |
+| HS2422G | Five exact grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2422-hidden-subspace/LAW.md) |
+| AP2423A | Only cross exchange changes with the relative sign. | PROVED | DERIVED | [Proof](../03-research/phase-2423-alignment-price/LAW.md) |
+| AP2423B | Mixed minors bound transfer products. | PROVED | DERIVED | [Proof](../03-research/phase-2423-alignment-price/LAW.md) |
+| AP2423C | Alignment exponent is at most 4s/(8s+3). | PROVED | DERIVED | [Proof](../03-research/phase-2423-alignment-price/LAW.md) |
+| AP2423D | Quadratic variance is O(m²). | PROVED | DERIVED | [Proof](../03-research/phase-2423-alignment-price/LAW.md) |
+| AP2423E | Alignment costs O(D^(3/4)/(b√N)) before calibration. | PROVED | DERIVED | [Proof](../03-research/phase-2423-alignment-price/LAW.md) |
+| AP2423F | Full rates match with crossover at s=1/4. | PROVED | DERIVED | [Proof](../03-research/phase-2423-alignment-price/LAW.md) |
+| AP2423G | Finite controls passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2423-alignment-price/LAW.md) |
+| FM2424A | Joint instruments add a resource at equal mode count. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2424-four-mode-threshold/LAW.md) |
+| FM2424B | At most three modes preserve the alignment lower bound. | PROVED | DERIVED | [Proof](../03-research/phase-2424-four-mode-threshold/LAW.md) |
+| FM2424C | Four modes implement charge-neutral transfer quadratures. | PROVED | DERIVED | [Proof](../03-research/phase-2424-four-mode-threshold/LAW.md) |
+| FM2424D | Projected cross second moment ≤3L+36D. | PROVED | DERIVED | [Proof](../03-research/phase-2424-four-mode-threshold/LAW.md) |
+| FM2424E | Four-mode joint risk drops the passive alignment term. | PROVED | DERIVED | [Proof](../03-research/phase-2424-four-mode-threshold/LAW.md) |
+| FM2424F | Risk ratio has order N^(1/112) in the example. | PROVED | DERIVED | [Proof](../03-research/phase-2424-four-mode-threshold/LAW.md) |
+| FM2424G | Finite controls passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2424-four-mode-threshold/LAW.md) |
+| SN2425A | Known unflagged channel with passive fallback. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2425-sector-noise/LAW.md) |
+| SN2425B | Projected variance is O((D+eD^(3/2))/g²). | PROVED | DERIVED | [Proof](../03-research/phase-2425-sector-noise/LAW.md) |
+| SN2425C | Trace floor scales at least as uv/m. | PROVED | DERIVED | [Proof](../03-research/phase-2425-sector-noise/LAW.md) |
+| SN2425D | Coherent information costs a factor g² with two alternative floors. | PROVED | DERIVED | [Proof](../03-research/phase-2425-sector-noise/LAW.md) |
+| SN2425E | Upper and lower orders match uniformly. | PROVED | DERIVED | [Proof](../03-research/phase-2425-sector-noise/LAW.md) |
+| SN2425F | Ideal exponent returns at a≥1/14 in the example. | PROVED | DERIVED | [Proof](../03-research/phase-2425-sector-noise/LAW.md) |
+| SN2425G | Finite controls passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2425-sector-noise/LAW.md) |
+| CR2426A | Lossless loading and common scale assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2426-composite-revival/LAW.md) |
+| CR2426B | Amplitude bounded by (π abs(δ))^(n+1) times 2^(−n(n+1)/2). | PROVED | DERIVED | [Proof](../03-research/phase-2426-composite-revival/LAW.md) |
+| CR2426C | Contrast exceeds 0.98. | PROVED | DERIVED | [Proof](../03-research/phase-2426-composite-revival/LAW.md) |
+| CR2426D | Ideal joint order survives common scale errors. | PROVED | DERIVED | [Proof](../03-research/phase-2426-composite-revival/LAW.md) |
+| CR2426E | Subpolynomial pulse count suffices. | PROVED | DERIVED | [Proof](../03-research/phase-2426-composite-revival/LAW.md) |
+| CR2426F | Independent offsets invalidate common-error cancellation. | NO-GO | DERIVED | [Proof](../03-research/phase-2426-composite-revival/LAW.md) |
+| CR2426G | Finite controls passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2426-composite-revival/LAW.md) |
+| JP2427A | Bounded centered independent jitter assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2427-jitter-price/LAW.md) |
+| JP2427B | Full terminal pulse forces leakage at least 3v. | PROVED | DERIVED | [Proof](../03-research/phase-2427-jitter-price/LAW.md) |
+| JP2427C | Leakage at least (4/π²)(5/42)² v h²/m. | PROVED | DERIVED | [Proof](../03-research/phase-2427-jitter-price/LAW.md) |
+| JP2427D | Equal areas attain order v/m above 0.98 contrast. | PROVED | DERIVED | [Proof](../03-research/phase-2427-jitter-price/LAW.md) |
+| JP2427E | Order max(1,v√D) suffices and is necessary for the leakage target at high contrast. | PROVED | DERIVED | [Proof](../03-research/phase-2427-jitter-price/LAW.md) |
+| JP2427F | Subdivision alone can leave leakage at least 3v. | NO-GO | DERIVED | [Proof](../03-research/phase-2427-jitter-price/LAW.md) |
+| JP2427G | Finite controls passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2427-jitter-price/LAW.md) |
+| JX2428A | Two-point errors need no realized flag. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2428-jitter-pencil/LAW.md) |
+| JX2428B | Both responses share a rejecting basis. | PROVED | DERIVED | [Proof](../03-research/phase-2428-jitter-pencil/LAW.md) |
+| JX2428C | Cross modulus exceeds 0.31. | PROVED | DERIVED | [Proof](../03-research/phase-2428-jitter-pencil/LAW.md) |
+| JX2428D | Projected second moment is O(D). | PROVED | DERIVED | [Proof](../03-research/phase-2428-jitter-pencil/LAW.md) |
+| JX2428E | Ideal joint order survives fixed nonzero leakage. | PROVED | DERIVED | [Proof](../03-research/phase-2428-jitter-pencil/LAW.md) |
+| JX2428F | No exact common rejection for this cell at three symmetric points. | NO-GO | DERIVED | [Proof](../03-research/phase-2428-jitter-pencil/LAW.md) |
+| JX2428G | Finite controls passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2428-jitter-pencil/LAW.md) |
+| JL2429A | Residual vanishes exactly through two support points. | PROVED | DERIVED | [Proof](../03-research/phase-2429-jitter-law/LAW.md) |
+| JL2429B | Upper alignment term scales as (τ/X)^q. | PROVED | DERIVED | [Proof](../03-research/phase-2429-jitter-law/LAW.md) |
+| JL2429C | Every active cell has a spectral floor on its three-space. | PROVED | DERIVED | [Proof](../03-research/phase-2429-jitter-law/LAW.md) |
+| JL2429D | Split mass controls transfer overlap. | PROVED | DERIVED | [Proof](../03-research/phase-2429-jitter-law/LAW.md) |
+| JL2429E | Full direct-readout rates match uniformly in jitter law. | PROVED | DERIVED | [Proof](../03-research/phase-2429-jitter-law/LAW.md) |
+| JL2429F | Uniform width exponent 1/56 suffices in the example. | PROVED | DERIVED | [Proof](../03-research/phase-2429-jitter-law/LAW.md) |
+| JL2429G | Finite controls passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2429-jitter-law/LAW.md) |
+| SR2430A | Unknown bounded common scale assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2430-spectral-readout/LAW.md) |
+| SR2430B | One occupation cell has two energies. | PROVED | DERIVED | [Proof](../03-research/phase-2430-spectral-readout/LAW.md) |
+| SR2430C | Fixed phase with modulus above 0.33. | PROVED | DERIVED | [Proof](../03-research/phase-2430-spectral-readout/LAW.md) |
+| SR2430D | Projected second moment ≤9L+36D. | PROVED | DERIVED | [Proof](../03-research/phase-2430-spectral-readout/LAW.md) |
+| SR2430E | Strict exponent separation holds for the uniform example. | PROVED | DERIVED | [Proof](../03-research/phase-2430-spectral-readout/LAW.md) |
+| SR2430F | Fixed loading loses exact rejection for relative errors off revival. | NO-GO | DERIVED | [Proof](../03-research/phase-2430-spectral-readout/LAW.md) |
+| SR2430G | Finite controls passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2430-spectral-readout/LAW.md) |
+| DX2431A | Ideal loading and site symmetry assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2431-dark-exchange/LAW.md) |
+| DX2431B | Two orthogonal determinants form a reducing space. | PROVED | DERIVED | [Proof](../03-research/phase-2431-dark-exchange/LAW.md) |
+| DX2431C | Common hopping cancels with contrast above 0.996 at half area and five percent tolerance. | PROVED | DERIVED | [Proof](../03-research/phase-2431-dark-exchange/LAW.md) |
+| DX2431D | Integrated differential bound guarantees contrast above 0.79. | PROVED | DERIVED | [Proof](../03-research/phase-2431-dark-exchange/LAW.md) |
+| DX2431E | Ideal joint order survives independent control fluctuations under stated bounds. | PROVED | DERIVED | [Proof](../03-research/phase-2431-dark-exchange/LAW.md) |
+| DX2431F | Unequal onsite repulsions can leak out of the code. | NO-GO | DERIVED | [Proof](../03-research/phase-2431-dark-exchange/LAW.md) |
+| DX2431G | Finite controls passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2431-dark-exchange/LAW.md) |
+| IC2432A | Fixed-code bounded variation model specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2432-imbalance-control/LAW.md) |
+| IC2432B | Differential voltage exactly removes known imbalance. | PROVED | DERIVED | [Proof](../03-research/phase-2432-imbalance-control/LAW.md) |
+| IC2432C | Uniform transition amplitude is O(1/Ω). | PROVED | DERIVED | [Proof](../03-research/phase-2432-imbalance-control/LAW.md) |
+| IC2432D | O(D^(1/4)) hopping suffices for joint order. | PROVED | DERIVED | [Proof](../03-research/phase-2432-imbalance-control/LAW.md) |
+| IC2432E | Fixed-code uniform leakage target requires order D^(1/4) peak generator. | PROVED | DERIVED | [Proof](../03-research/phase-2432-imbalance-control/LAW.md) |
+| IC2432F | Amplitude alone permits nonvanishing leakage. | NO-GO | DERIVED | [Proof](../03-research/phase-2432-imbalance-control/LAW.md) |
+| IC2432G | Finite controls passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2432-imbalance-control/LAW.md) |
+| SB2433A | Same four signal modes with optional empty orbital. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2433-site-bypass/LAW.md) |
+| SB2433B | Physical projected mass dominates residual times coefficient energy. | PROVED | DERIVED | [Proof](../03-research/phase-2433-site-bypass/LAW.md) |
+| SB2433C | Star times clique energy is controlled by mixed energy. | PROVED | DERIVED | [Proof](../03-research/phase-2433-site-bypass/LAW.md) |
+| SB2433D | Without storage the residual term is necessary. | PROVED | DERIVED | [Proof](../03-research/phase-2433-site-bypass/LAW.md) |
+| SB2433E | Calibrated risk matches and unknown worst case is passive. | PROVED | DERIVED | [Proof](../03-research/phase-2433-site-bypass/LAW.md) |
+| SB2433F | Ideal rate holds with a single empty storage orbital. | PROVED | DERIVED | [Proof](../03-research/phase-2433-site-bypass/LAW.md) |
+| SB2433G | Finite checks passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2433-site-bypass/LAW.md) |
+| DB2434A | Unknown bounded iid phases assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2434-differential-bypass/LAW.md) |
+| DB2434B | Differential width costs squared leakage order. | PROVED | DERIVED | [Proof](../03-research/phase-2434-differential-bypass/LAW.md) |
+| DB2434C | Upper penalty uses min(w⁴,d²). | PROVED | DERIVED | [Proof](../03-research/phase-2434-differential-bypass/LAW.md) |
+| DB2434D | Mixed mass controls transfer products. | PROVED | DERIVED | [Proof](../03-research/phase-2434-differential-bypass/LAW.md) |
+| DB2434E | Worst-case order matches for five modes. | PROVED | DERIVED | [Proof](../03-research/phase-2434-differential-bypass/LAW.md) |
+| DB2434F | Ideal exponent returns at differential decay power 1/28 in the example. | PROVED | DERIVED | [Proof](../03-research/phase-2434-differential-bypass/LAW.md) |
+| DB2434G | Finite checks passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2434-differential-bypass/LAW.md) |
+| PC2435A | Fixed-law comparison specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2435-phase-criterion/LAW.md) |
+| PC2435B | Five-component Gram determines the test. | PROVED | DERIVED | [Proof](../03-research/phase-2435-phase-criterion/LAW.md) |
+| PC2435C | Finite ratio forces passive order. | PROVED | DERIVED | [Proof](../03-research/phase-2435-phase-criterion/LAW.md) |
+| PC2435D | Infinite ratio gives little-o improvement. | PROVED | DERIVED | [Proof](../03-research/phase-2435-phase-criterion/LAW.md) |
+| PC2435E | Positive definite Gram implies finite ratio. | PROVED | DERIVED | [Proof](../03-research/phase-2435-phase-criterion/LAW.md) |
+| PC2435F | Same three marginal laws allow passive or ideal orders. | PROVED | DERIVED | [Proof](../03-research/phase-2435-phase-criterion/LAW.md) |
+| PC2435G | Finite controls passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2435-phase-criterion/LAW.md) |
+| PD2436A | Finite ratio or exact witness exhausts the model. | PROVED | DERIVED | [Proof](../03-research/phase-2436-phase-dichotomy/LAW.md) |
+| PD2436B | Positive decompositions over parametrized ranges imply finite ratio. | PROVED | DERIVED | [Proof](../03-research/phase-2436-phase-dichotomy/LAW.md) |
+| PD2436C | Nonorthogonal factor spaces give an exact witness. | PROVED | DERIVED | [Proof](../03-research/phase-2436-phase-dichotomy/LAW.md) |
+| PD2436D | One relation gives a witness or passive certificate. | PROVED | DERIVED | [Proof](../03-research/phase-2436-phase-dichotomy/LAW.md) |
+| PD2436E | Repeated roots force a witness and simple roots decide the remaining case. | PROVED | DERIVED | [Proof](../03-research/phase-2436-phase-dichotomy/LAW.md) |
+| PD2436F | No intermediate risk order at fixed law under alignment domination. | PROVED | DERIVED | [Proof](../03-research/phase-2436-phase-dichotomy/LAW.md) |
+| PD2436G | Finite grids passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2436-phase-dichotomy/LAW.md) |
+| LF2437A | No additional pilot source assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2437-learned-frame/LAW.md) |
+| LF2437B | Ten entries estimated with bounded scores. | PROVED | DERIVED | [Proof](../03-research/phase-2437-learned-frame/LAW.md) |
+| LF2437C | Range error controlled for each fixed law. | PROVED | DERIVED | [Proof](../03-research/phase-2437-learned-frame/LAW.md) |
+| LF2437D | Selection eventually separates both branches on good events. | PROVED | DERIVED | [Proof](../03-research/phase-2437-learned-frame/LAW.md) |
+| LF2437E | Total pilot order N^(4/7) in the ideal example. | PROVED | DERIVED | [Proof](../03-research/phase-2437-learned-frame/LAW.md) |
+| LF2437F | Uniform branch decision fails. | NO-GO | DERIVED | [Proof](../03-research/phase-2437-learned-frame/LAW.md) |
+| LF2437G | Finite controls passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2437-learned-frame/LAW.md) |
+| UA2438A | Matched pilot law assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2438-uniform-adaptation/LAW.md) |
+| UA2438B | Unconditional pilot probability equals one quarter of split mass. | PROVED | DERIVED | [Proof](../03-research/phase-2438-uniform-adaptation/LAW.md) |
+| UA2438C | Smoothed count has bounded reciprocal cost. | PROVED | DERIVED | [Proof](../03-research/phase-2438-uniform-adaptation/LAW.md) |
+| UA2438D | Uniform upper order min(1,U+(λ/X)^q). | PROVED | DERIVED | [Proof](../03-research/phase-2438-uniform-adaptation/LAW.md) |
+| UA2438E | Oracle lower matches under the spectral condition. | PROVED | DERIVED | [Proof](../03-research/phase-2438-uniform-adaptation/LAW.md) |
+| UA2438F | Uniform optimal risk does not require branch identification. | PROVED | DERIVED | [Proof](../03-research/phase-2438-uniform-adaptation/LAW.md) |
+| UA2438G | Finite checks passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2438-uniform-adaptation/LAW.md) |
+| AF2439A | Trusted pilot rotations assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2439-adaptive-frames/LAW.md) |
+| AF2439B | Pilot probability equals L/4 for the witness family. | PROVED | DERIVED | [Proof](../03-research/phase-2439-adaptive-frames/LAW.md) |
+| AF2439C | At most 25 distinct settings per elimination round suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2439-adaptive-frames/LAW.md) |
+| AF2439D | Logarithmic overhead is absorbed in continuum risk. | PROVED | DERIVED | [Proof](../03-research/phase-2439-adaptive-frames/LAW.md) |
+| AF2439E | Uniform oracle order with unknown frame and components. | PROVED | DERIVED | [Proof](../03-research/phase-2439-adaptive-frames/LAW.md) |
+| AF2439F | Uniform exact branch testing remains impossible. | NO-GO | DERIVED | [Proof](../03-research/phase-2439-adaptive-frames/LAW.md) |
+| AF2439G | Finite controls passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2439-adaptive-frames/LAW.md) |
+| SM2440A | Moving two-branch law specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2440-singular-mixtures/LAW.md) |
+| SM2440B | Unknown-frame upper bound costs dispersion to power q after normalization. | PROVED | DERIVED | [Proof](../03-research/phase-2440-singular-mixtures/LAW.md) |
+| SM2440C | Rank is four in the interior and three at zero dispersion. | PROVED | DERIVED | [Proof](../03-research/phase-2440-singular-mixtures/LAW.md) |
+| SM2440D | A moving passive polynomial range suffices for a ratio bound. | PROVED | DERIVED | [Proof](../03-research/phase-2440-singular-mixtures/LAW.md) |
+| SM2440E | Uniform matched order holds without full rank. | PROVED | DERIVED | [Proof](../03-research/phase-2440-singular-mixtures/LAW.md) |
+| SM2440F | A revealed branch restores the joint order. | PROVED | DERIVED | [Proof](../03-research/phase-2440-singular-mixtures/LAW.md) |
+| SM2440G | Finite controls passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2440-singular-mixtures/LAW.md) |
+| PF2441A | Known classical flag law assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2441-partial-flags/LAW.md) |
+| PF2441B | Risk order min(1,U+d^(−2s)). | PROVED | DERIVED | [Proof](../03-research/phase-2441-partial-flags/LAW.md) |
+| PF2441C | Projected moment costs order D/H(D). | PROVED | DERIVED | [Proof](../03-research/phase-2441-partial-flags/LAW.md) |
+| PF2441D | Matched lower order holds for arbitrary posterior mixtures. | PROVED | DERIVED | [Proof](../03-research/phase-2441-partial-flags/LAW.md) |
+| PF2441E | Erasure fails exact finite-functional optimality. | NO-GO | DERIVED | [Proof](../03-research/phase-2441-partial-flags/LAW.md) |
+| PF2441F | Minimum information order N^(−1/14) bits per trial in balanced example. | PROVED | DERIVED | [Proof](../03-research/phase-2441-partial-flags/LAW.md) |
+| PF2441G | Finite controls passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2441-partial-flags/LAW.md) |
+| QF2442A | Classical branch with conditional quantum records assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2442-quantum-flags/LAW.md) |
+| QF2442B | Two projective settings attain a factor-two functional bound. | PROVED | DERIVED | [Proof](../03-research/phase-2442-quantum-flags/LAW.md) |
+| QF2442C | Separate readout achieves order min(1,U+d^(−2s)). | PROVED | DERIVED | [Proof](../03-research/phase-2442-quantum-flags/LAW.md) |
+| QF2442D | Direction-dependent measurements obey the one-trial affinity bound. | PROVED | DERIVED | [Proof](../03-research/phase-2442-quantum-flags/LAW.md) |
+| QF2442E | Collective memory cannot improve the rate order. | PROVED | DERIVED | [Proof](../03-research/phase-2442-quantum-flags/LAW.md) |
+| QF2442F | Optimal branch classification can lose the ideal exponent. | PROVED | DERIVED | [Proof](../03-research/phase-2442-quantum-flags/LAW.md) |
+| QF2442G | Finite controls passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2442-quantum-flags/LAW.md) |
+| CC2443A | Fresh qubits with known angle assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2443-coherent-control/LAW.md) |
+| CC2443B | The selected qubit outcome cancels split occupations. | PROVED | DERIVED | [Proof](../03-research/phase-2443-coherent-control/LAW.md) |
+| CC2443C | Projected cost O(D/u) competes with passive alignment. | PROVED | DERIVED | [Proof](../03-research/phase-2443-coherent-control/LAW.md) |
+| CC2443D | The defect is bounded by 8u. | PROVED | DERIVED | [Proof](../03-research/phase-2443-coherent-control/LAW.md) |
+| CC2443E | Collective decoding matches the separate order. | PROVED | DERIVED | [Proof](../03-research/phase-2443-coherent-control/LAW.md) |
+| CC2443F | Ideal exponent survives through coupling decay power 1/28. | PROVED | DERIVED | [Proof](../03-research/phase-2443-coherent-control/LAW.md) |
+| CC2443G | Finite controls passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2443-coherent-control/LAW.md) |
+| CD2444A | Known independent dephasing assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2444-control-dephasing/LAW.md) |
+| CD2444B | Transfer equals λu/4. | PROVED | DERIVED | [Proof](../03-research/phase-2444-control-dephasing/LAW.md) |
+| CD2444C | Projected moment order at most D/(g+D^(−1/2)). | PROVED | DERIVED | [Proof](../03-research/phase-2444-control-dephasing/LAW.md) |
+| CD2444D | One basis attains the stated upper rate. | PROVED | DERIVED | [Proof](../03-research/phase-2444-control-dephasing/LAW.md) |
+| CD2444E | Collective lower rate matches. | PROVED | DERIVED | [Proof](../03-research/phase-2444-control-dephasing/LAW.md) |
+| CD2444F | Ideal example exponent survives through combined power 1/28. | PROVED | DERIVED | [Proof](../03-research/phase-2444-control-dephasing/LAW.md) |
+| CD2444G | Exact finite grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2444-control-dephasing/LAW.md) |
+| TC2445A | Independent thermal channels assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2445-thermal-control/LAW.md) |
+| TC2445B | Transfer equals λ√h u/4. | PROVED | DERIVED | [Proof](../03-research/phase-2445-thermal-control/LAW.md) |
+| TC2445C | Sρ²≤2λ²h. | PROVED | DERIVED | [Proof](../03-research/phase-2445-thermal-control/LAW.md) |
+| TC2445D | Cell bound scales with g=uλ²h. | PROVED | DERIVED | [Proof](../03-research/phase-2445-thermal-control/LAW.md) |
+| TC2445E | Collective lower rate matches. | PROVED | DERIVED | [Proof](../03-research/phase-2445-thermal-control/LAW.md) |
+| TC2445F | Ideal example exponent survives through combined power 1/28. | PROVED | DERIVED | [Proof](../03-research/phase-2445-thermal-control/LAW.md) |
+| TC2445G | Exact finite grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2445-thermal-control/LAW.md) |
+| CE2446A | Independent known channels assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2446-channel-envelope/LAW.md) |
+| CE2446B | Risk at most constant times B(uR). | PROVED | DERIVED | [Proof](../03-research/phase-2446-channel-envelope/LAW.md) |
+| CE2446C | Pure defect costs at most 8 abs(αβ) u. | PROVED | DERIVED | [Proof](../03-research/phase-2446-channel-envelope/LAW.md) |
+| CE2446D | Risk at least constant times B(uT). | PROVED | DERIVED | [Proof](../03-research/phase-2446-channel-envelope/LAW.md) |
+| CE2446E | Tilt attains B(uz₀) in order. | PROVED | DERIVED | [Proof](../03-research/phase-2446-channel-envelope/LAW.md) |
+| CE2446F | Exponents 5/72 and 1/16 differ. | PROVED | DERIVED | [Proof](../03-research/phase-2446-channel-envelope/LAW.md) |
+| CE2446G | Exact finite grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2446-channel-envelope/LAW.md) |
+| WT2447A | Known independent channels assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2447-weighted-transfer/LAW.md) |
+| WT2447B | Weighted bound survives contractions. | PROVED | DERIVED | [Proof](../03-research/phase-2447-weighted-transfer/LAW.md) |
+| WT2447C | Alignment costs at least order d^(−2s). | PROVED | DERIVED | [Proof](../03-research/phase-2447-weighted-transfer/LAW.md) |
+| WT2447D | Projected moment O(D/F(D)). | PROVED | DERIVED | [Proof](../03-research/phase-2447-weighted-transfer/LAW.md) |
+| WT2447E | Capped U plus alignment rate matches. | PROVED | DERIVED | [Proof](../03-research/phase-2447-weighted-transfer/LAW.md) |
+| WT2447F | Fixed positive flip returns exponent 1/16 in example. | PROVED | DERIVED | [Proof](../03-research/phase-2447-weighted-transfer/LAW.md) |
+| WT2447G | Exact finite grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2447-weighted-transfer/LAW.md) |
+| DP2448A | Known independent channels assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2448-determinant-price/LAW.md) |
+| DP2448B | Linear contribution at most order cu. | PROVED | DERIVED | [Proof](../03-research/phase-2448-determinant-price/LAW.md) |
+| DP2448C | Leakage term at most order c²/(mδ) beyond quadratic and passive terms. | PROVED | DERIVED | [Proof](../03-research/phase-2448-determinant-price/LAW.md) |
+| DP2448D | Frame-free formula matches in order. | PROVED | DERIVED | [Proof](../03-research/phase-2448-determinant-price/LAW.md) |
+| DP2448E | Bit projectors optimize reduced law. | PROVED | DERIVED | [Proof](../03-research/phase-2448-determinant-price/LAW.md) |
+| DP2448F | Improvement above 1/6 and saturation from 2/9. | PROVED | DERIVED | [Proof](../03-research/phase-2448-determinant-price/LAW.md) |
+| DP2448G | Exact finite grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2448-determinant-price/LAW.md) |
+| CA2449A | Stationary unknown control and trusted probes assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2449-channel-calibration/LAW.md) |
+| CA2449B | Uniform squared effect error O(1/n). | PROVED | DERIVED | [Proof](../03-research/phase-2449-channel-calibration/LAW.md) |
+| CA2449C | Padded fitted envelope comparable on good event. | PROVED | DERIVED | [Proof](../03-research/phase-2449-channel-calibration/LAW.md) |
+| CA2449D | Oracle dimension recovered in order on good event. | PROVED | DERIVED | [Proof](../03-research/phase-2449-channel-calibration/LAW.md) |
+| CA2449E | Good-event bias costs O(mΔ). | PROVED | DERIVED | [Proof](../03-research/phase-2449-channel-calibration/LAW.md) |
+| CA2449F | Sublinear calibration preserves risk order. | PROVED | DERIVED | [Proof](../03-research/phase-2449-channel-calibration/LAW.md) |
+| CA2449G | Exact finite grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2449-channel-calibration/LAW.md) |
+| SC2450A | Trusted counts and stationary noise assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2450-source-calibration/LAW.md) |
+| SC2450B | One hit prepares a known probe. | PROVED | DERIVED | [Proof](../03-research/phase-2450-source-calibration/LAW.md) |
+| SC2450C | Electronic effect error at most 54r. | PROVED | DERIVED | [Proof](../03-research/phase-2450-source-calibration/LAW.md) |
+| SC2450D | Sublinear sampling controls effects. | PROVED | DERIVED | [Proof](../03-research/phase-2450-source-calibration/LAW.md) |
+| SC2450E | Additional risk O(τ). | PROVED | DERIVED | [Proof](../03-research/phase-2450-source-calibration/LAW.md) |
+| SC2450F | Oracle order matches. | PROVED | DERIVED | [Proof](../03-research/phase-2450-source-calibration/LAW.md) |
+| SC2450G | Exact finite grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2450-source-calibration/LAW.md) |
+| LC2451A | Common efficiency bounded below assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2451-lossy-counts/LAW.md) |
+| LC2451B | Effective visibility equals η²v. | PROVED | DERIVED | [Proof](../03-research/phase-2451-lossy-counts/LAW.md) |
+| LC2451C | Only hjr adds an order D weighted term. | PROVED | DERIVED | [Proof](../03-research/phase-2451-lossy-counts/LAW.md) |
+| LC2451D | Padded envelope stays comparable. | PROVED | DERIVED | [Proof](../03-research/phase-2451-lossy-counts/LAW.md) |
+| LC2451E | Oracle order matches. | PROVED | DERIVED | [Proof](../03-research/phase-2451-lossy-counts/LAW.md) |
+| LC2451F | Unmatched pilots fail uniformly at zero coupling. | NO-GO | DERIVED | [Proof](../03-research/phase-2451-lossy-counts/LAW.md) |
+| LC2451G | Exact finite grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2451-lossy-counts/LAW.md) |
+| ST2452A | Trusted pilot and stationary signal ports assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2452-shift-test/LAW.md) |
+| ST2452B | Shift vanishes exactly for trivial gate or erased branch coherence. | PROVED | DERIVED | [Proof](../03-research/phase-2452-shift-test/LAW.md) |
+| ST2452C | Z equals ηY. | PROVED | DERIVED | [Proof](../03-research/phase-2452-shift-test/LAW.md) |
+| ST2452D | Weighted scale error O(τ/g²) at positive contrast. | PROVED | DERIVED | [Proof](../03-research/phase-2452-shift-test/LAW.md) |
+| ST2452E | Oracle order at fixed positive contrast. | PROVED | DERIVED | [Proof](../03-research/phase-2452-shift-test/LAW.md) |
+| ST2452F | Zero shift prevents uniform scale recovery. | NO-GO | DERIVED | [Proof](../03-research/phase-2452-shift-test/LAW.md) |
+| ST2452G | Exact finite grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2452-shift-test/LAW.md) |
+| SI2453A | Relative spectral floors assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2453-shift-information/LAW.md) |
+| SI2453B | NJ diverging suffices with design and visibility bounds. | PROVED | DERIVED | [Proof](../03-research/phase-2453-shift-information/LAW.md) |
+| SI2453C | At most two left losses matter. | PROVED | DERIVED | [Proof](../03-research/phase-2453-shift-information/LAW.md) |
+| SI2453D | Single-trial chi-square O(J). | PROVED | DERIVED | [Proof](../03-research/phase-2453-shift-information/LAW.md) |
+| SI2453E | Bounded NJ prevents uniform consistency. | PROVED | DERIVED | [Proof](../03-research/phase-2453-shift-information/LAW.md) |
+| SI2453F | Shift norm alone fails. | NO-GO | DERIVED | [Proof](../03-research/phase-2453-shift-information/LAW.md) |
+| SI2453G | Exact finite grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2453-shift-information/LAW.md) |
+| PS2454A | Stationary qubit output assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2454-product-shift/LAW.md) |
+| PS2454B | Diverging Nj suffices with visibility budgets. | PROVED | DERIVED | [Proof](../03-research/phase-2454-product-shift/LAW.md) |
+| PS2454C | Cost bounded by twice pattern mass times I per ray after summing cells. | PROVED | DERIVED | [Proof](../03-research/phase-2454-product-shift/LAW.md) |
+| PS2454D | Bounded NI prevents consistency. | PROVED | DERIVED | [Proof](../03-research/phase-2454-product-shift/LAW.md) |
+| PS2454E | Binary floor law recovered at π. | PROVED | DERIVED | [Proof](../03-research/phase-2454-product-shift/LAW.md) |
+| PS2454F | Ng² divergence unnecessary for singular flags. | NO-GO | DERIVED | [Proof](../03-research/phase-2454-product-shift/LAW.md) |
+| PS2454G | Exact finite grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2454-product-shift/LAW.md) |
+| BS2455A | Unknown stationary channel assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2455-blind-shift/LAW.md) |
+| BS2455B | Six path rays suffice in order. | PROVED | DERIVED | [Proof](../03-research/phase-2455-blind-shift/LAW.md) |
+| BS2455C | One additional eigenray suffices. | PROVED | DERIVED | [Proof](../03-research/phase-2455-blind-shift/LAW.md) |
+| BS2455D | Rare direction learned for nonvanishing pairing mass. | PROVED | DERIVED | [Proof](../03-research/phase-2455-blind-shift/LAW.md) |
+| BS2455E | Weighted efficiency error vanishes. | PROVED | DERIVED | [Proof](../03-research/phase-2455-blind-shift/LAW.md) |
+| BS2455F | Collective threshold holds blindly. | PROVED | DERIVED | [Proof](../03-research/phase-2455-blind-shift/LAW.md) |
+| BS2455G | Exact finite grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2455-blind-shift/LAW.md) |
+| BR2456A | Stationary channel and fixed floor assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2456-blind-rate/LAW.md) |
+| BR2456B | Q≤4/√L. | PROVED | DERIVED | [Proof](../03-research/phase-2456-blind-rate/LAW.md) |
+| BR2456C | Failure O(1/(nPI)). | PROVED | DERIVED | [Proof](../03-research/phase-2456-blind-rate/LAW.md) |
+| BR2456D | Maximum weighted squared error has bounded expectation. | PROVED | DERIVED | [Proof](../03-research/phase-2456-blind-rate/LAW.md) |
+| BR2456E | Blind rate bounded by capped logarithmic expression. | PROVED | DERIVED | [Proof](../03-research/phase-2456-blind-rate/LAW.md) |
+| BR2456F | Improved exponent exceeds previous supplied-test guarantee. | PROVED | DERIVED | [Proof](../03-research/phase-2456-blind-rate/LAW.md) |
+| BR2456G | Exact finite grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2456-blind-rate/LAW.md) |
+| RF2457A | Class permits π and independent thinning. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2457-replica-floor/LAW.md) |
+| RF2457B | New pair probability dominates Q²/2. | PROVED | DERIVED | [Proof](../03-research/phase-2457-replica-floor/LAW.md) |
+| RF2457C | Calibration exponent 2s/(3s+3/2) with supplied floor. | PROVED | DERIVED | [Proof](../03-research/phase-2457-replica-floor/LAW.md) |
+| RF2457D | Pair second moment and triple mean controlled. | PROVED | DERIVED | [Proof](../03-research/phase-2457-replica-floor/LAW.md) |
+| RF2457E | Mean KL O(ρ²w³). | PROVED | DERIVED | [Proof](../03-research/phase-2457-replica-floor/LAW.md) |
+| RF2457F | Matching worst-case power when calibration dominates. | PROVED | DERIVED | [Proof](../03-research/phase-2457-replica-floor/LAW.md) |
+| RF2457G | Exact finite grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2457-replica-floor/LAW.md) |
+| AP2458A | Blind schedule with separate pilots assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2458-adaptation-price/LAW.md) |
+| AP2458B | Good selection controls truncation and scale. | PROVED | DERIVED | [Proof](../03-research/phase-2458-adaptation-price/LAW.md) |
+| AP2458C | Normalized upper order log(N)^β. | PROVED | DERIVED | [Proof](../03-research/phase-2458-adaptation-price/LAW.md) |
+| AP2458D | Mean KL controlled by block trace. | PROVED | DERIVED | [Proof](../03-research/phase-2458-adaptation-price/LAW.md) |
+| AP2458E | Matching worst-case logarithmic adaptation penalty. | PROVED | DERIVED | [Proof](../03-research/phase-2458-adaptation-price/LAW.md) |
+| AP2458F | One decision achieves bounded normalized risk. | PROVED | DERIVED | [Proof](../03-research/phase-2458-adaptation-price/LAW.md) |
+| AP2458G | Exact finite grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2458-adaptation-price/LAW.md) |
+| AW2459A | Independent control inputs assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2459-adaptive-wedges/LAW.md) |
+| AW2459B | Good fit captures at least half the squared mass. | PROVED | DERIVED | [Proof](../03-research/phase-2459-adaptive-wedges/LAW.md) |
+| AW2459C | Adaptive calibration costs at most order T^(−γ). | PROVED | DERIVED | [Proof](../03-research/phase-2459-adaptive-wedges/LAW.md) |
+| AW2459D | Uniform pair and triple estimates hold. | PROVED | DERIVED | [Proof](../03-research/phase-2459-adaptive-wedges/LAW.md) |
+| AW2459E | Per-trial KL bounded by C j m^(−h). | PROVED | DERIVED | [Proof](../03-research/phase-2459-adaptive-wedges/LAW.md) |
+| AW2459F | Matching adaptive weak-shift power. | PROVED | DERIVED | [Proof](../03-research/phase-2459-adaptive-wedges/LAW.md) |
+| AW2459G | Exact finite grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2459-adaptive-wedges/LAW.md) |
+| FD2460A | Independent trial inputs assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2460-feedback-depth/LAW.md) |
+| FD2460B | Two Hellinger bounds hold per trial. | PROVED | DERIVED | [Proof](../03-research/phase-2460-feedback-depth/LAW.md) |
+| FD2460C | Posterior overlap bounded by C(1+A)/d. | PROVED | DERIVED | [Proof](../03-research/phase-2460-feedback-depth/LAW.md) |
+| FD2460D | Batch recursion controls neighbor accumulation. | PROVED | DERIVED | [Proof](../03-research/phase-2460-feedback-depth/LAW.md) |
+| FD2460E | Risk at least t²/16 at low edge distance. | PROVED | DERIVED | [Proof](../03-research/phase-2460-feedback-depth/LAW.md) |
+| FD2460F | Sequential risk at least order N^(−s/(s+1)). | PROVED | DERIVED | [Proof](../03-research/phase-2460-feedback-depth/LAW.md) |
+| FD2460G | Exact finite grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2460-feedback-depth/LAW.md) |
+| GA2461A | Resolution-dependent diffuse envelope assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2461-growing-anchor/LAW.md) |
+| GA2461B | Projected lengths concentrate simultaneously. | PROVED | DERIVED | [Proof](../03-research/phase-2461-growing-anchor/LAW.md) |
+| GA2461C | First fit error O(ε m/D) off exponential failure. | PROVED | DERIVED | [Proof](../03-research/phase-2461-growing-anchor/LAW.md) |
+| GA2461D | Failure probability O(ε/r) above threshold. | PROVED | DERIVED | [Proof](../03-research/phase-2461-growing-anchor/LAW.md) |
+| GA2461E | Expected orbit loss O(ε). | PROVED | DERIVED | [Proof](../03-research/phase-2461-growing-anchor/LAW.md) |
+| GA2461F | Depth powers match on band class. | PROVED | DERIVED | [Proof](../03-research/phase-2461-growing-anchor/LAW.md) |
+| GA2461G | Exact finite grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2461-growing-anchor/LAW.md) |
+| AO2462A | Unknown multiplier under trace budget assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2462-aligned-occupation/LAW.md) |
+| AO2462B | Fixed depth costs constant batch fractions. | PROVED | DERIVED | [Proof](../03-research/phase-2462-aligned-occupation/LAW.md) |
+| AO2462C | Neutral mean equals compressed occupation column. | PROVED | DERIVED | [Proof](../03-research/phase-2462-aligned-occupation/LAW.md) |
+| AO2462D | A branch controls error at every stage. | PROVED | DERIVED | [Proof](../03-research/phase-2462-aligned-occupation/LAW.md) |
+| AO2462E | Expected squared loss O(ε). | PROVED | DERIVED | [Proof](../03-research/phase-2462-aligned-occupation/LAW.md) |
+| AO2462F | Matching depth powers on the union. | PROVED | DERIVED | [Proof](../03-research/phase-2462-aligned-occupation/LAW.md) |
+| AO2462G | Exact finite grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2462-aligned-occupation/LAW.md) |
+| SS2463A | Fixed rank and diffuse residual assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2463-spike-subspace/LAW.md) |
+| SS2463B | Restricted embedding and residual bounds hold. | PROVED | DERIVED | [Proof](../03-research/phase-2463-spike-subspace/LAW.md) |
+| SS2463C | First batch operator error O(ε) off exponential failure. | PROVED | DERIVED | [Proof](../03-research/phase-2463-spike-subspace/LAW.md) |
+| SS2463D | Low branch captures mass to O(ε) above threshold. | PROVED | DERIVED | [Proof](../03-research/phase-2463-spike-subspace/LAW.md) |
+| SS2463E | High branch controls residual mass without internal gaps. | PROVED | DERIVED | [Proof](../03-research/phase-2463-spike-subspace/LAW.md) |
+| SS2463F | Two-batch risk order ε matches. | PROVED | DERIVED | [Proof](../03-research/phase-2463-spike-subspace/LAW.md) |
+| SS2463G | Exact finite grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2463-spike-subspace/LAW.md) |
+| RL2464A | Full star nuisance allowed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2464-regularized-lift/LAW.md) |
+| RL2464B | Tail compression has norm O(1/l). | PROVED | DERIVED | [Proof](../03-research/phase-2464-regularized-lift/LAW.md) |
+| RL2464C | Direction energy V bounded uniformly. | PROVED | DERIVED | [Proof](../03-research/phase-2464-regularized-lift/LAW.md) |
+| RL2464D | Small V gives expected missed mass O(ε). | PROVED | DERIVED | [Proof](../03-research/phase-2464-regularized-lift/LAW.md) |
+| RL2464E | Large V gives expected missed mass O(ε). | PROVED | DERIVED | [Proof](../03-research/phase-2464-regularized-lift/LAW.md) |
+| RL2464F | Two-batch order matches for unrestricted star occupation. | PROVED | DERIVED | [Proof](../03-research/phase-2464-regularized-lift/LAW.md) |
+| RL2464G | Exact finite grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2464-regularized-lift/LAW.md) |
+| RR2465A | Clique pair and marginal envelopes assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2465-random-rows/LAW.md) |
+| RR2465B | Best of four has integrable inverse quality. | PROVED | DERIVED | [Proof](../03-research/phase-2465-random-rows/LAW.md) |
+| RR2465C | Failed captures cost O(ε). | PROVED | DERIVED | [Proof](../03-research/phase-2465-random-rows/LAW.md) |
+| RR2465D | Four-column span misses O(ε) mass. | PROVED | DERIVED | [Proof](../03-research/phase-2465-random-rows/LAW.md) |
+| RR2465E | Combined squared loss O(ε). | PROVED | DERIVED | [Proof](../03-research/phase-2465-random-rows/LAW.md) |
+| RR2465F | Combined minimax order matches. | PROVED | DERIVED | [Proof](../03-research/phase-2465-random-rows/LAW.md) |
+| RR2465G | Exact finite grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2465-random-rows/LAW.md) |
+| OB2466A | Pair envelope and fixed scale count assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2466-orbital-bands/LAW.md) |
+| OB2466B | Bounded band count without gaps. | PROVED | DERIVED | [Proof](../03-research/phase-2466-orbital-bands/LAW.md) |
+| OB2466C | Small-ball exponent one quarter suffices. | PROVED | DERIVED | [Proof](../03-research/phase-2466-orbital-bands/LAW.md) |
+| OB2466D | Transfer mass at least c z⁴ r/k_i on good event. | PROVED | DERIVED | [Proof](../03-research/phase-2466-orbital-bands/LAW.md) |
+| OB2466E | Expected missed mass O(ε). | PROVED | DERIVED | [Proof](../03-research/phase-2466-orbital-bands/LAW.md) |
+| OB2466F | Combined two-batch order matches. | PROVED | DERIVED | [Proof](../03-research/phase-2466-orbital-bands/LAW.md) |
+| OB2466G | Exact finite grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2466-orbital-bands/LAW.md) |
+| SB2467A | Arbitrary marginal spectrum allowed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2467-scale-balance/LAW.md) |
+| SB2467B | Rank times upper edge bounded by C b. | PROVED | DERIVED | [Proof](../03-research/phase-2467-scale-balance/LAW.md) |
+| SB2467C | Uniform quarter-power small-ball bound. | PROVED | DERIVED | [Proof](../03-research/phase-2467-scale-balance/LAW.md) |
+| SB2467D | Failure term O(ε K⁴). | PROVED | DERIVED | [Proof](../03-research/phase-2467-scale-balance/LAW.md) |
+| SB2467E | Upper order ε below one quarter and ε log⁴(2+D) otherwise. | PROVED | DERIVED | [Proof](../03-research/phase-2467-scale-balance/LAW.md) |
+| SB2467F | Matching below one quarter. | PROVED | DERIVED | [Proof](../03-research/phase-2467-scale-balance/LAW.md) |
+| SB2467G | Exact finite grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2467-scale-balance/LAW.md) |
+| BT2468A | Three batches assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2468-band-training/LAW.md) |
+| BT2468B | Rank-weighted ceilings sum to at most eleven. | PROVED | DERIVED | [Proof](../03-research/phase-2468-band-training/LAW.md) |
+| BT2468C | Best good-band normalized mass has finite inverse moment. | PROVED | DERIVED | [Proof](../03-research/phase-2468-band-training/LAW.md) |
+| BT2468D | Normalized error O(ε) off exponential failure. | PROVED | DERIVED | [Proof](../03-research/phase-2468-band-training/LAW.md) |
+| BT2468E | Expected missed mass O(ε). | PROVED | DERIVED | [Proof](../03-research/phase-2468-band-training/LAW.md) |
+| BT2468F | No logarithmic cost in three-batch upper bound. | PROVED | DERIVED | [Proof](../03-research/phase-2468-band-training/LAW.md) |
+| BT2468G | Exact finite grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2468-band-training/LAW.md) |
+| NP2469A | Pair decomposition assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2469-neutral-pairs/LAW.md) |
+| NP2469B | Residual norm O(δ). | PROVED | DERIVED | [Proof](../03-research/phase-2469-neutral-pairs/LAW.md) |
+| NP2469C | Neutral column fluctuation controlled by reference population and b/m. | PROVED | DERIVED | [Proof](../03-research/phase-2469-neutral-pairs/LAW.md) |
+| NP2469D | Unknown multiplier costs O(ε) missed mass. | PROVED | DERIVED | [Proof](../03-research/phase-2469-neutral-pairs/LAW.md) |
+| NP2469E | Three batches achieve benchmark on union. | PROVED | DERIVED | [Proof](../03-research/phase-2469-neutral-pairs/LAW.md) |
+| NP2469F | Particle cap alone does not imply decomposition. | NO-GO | DERIVED | [Proof](../03-research/phase-2469-neutral-pairs/LAW.md) |
+| NP2469G | Exact finite grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2469-neutral-pairs/LAW.md) |
+| SC2470A | Combined shell and known visibility assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2470-spectral-capture/LAW.md) |
+| SC2470B | Projected squared loss O(Φ). | PROVED | DERIVED | [Proof](../03-research/phase-2470-spectral-capture/LAW.md) |
+| SC2470C | Risk O(ε+Φ). | PROVED | DERIVED | [Proof](../03-research/phase-2470-spectral-capture/LAW.md) |
+| SC2470D | Spectral class matches two-batch order. | PROVED | DERIVED | [Proof](../03-research/phase-2470-spectral-capture/LAW.md) |
+| SC2470E | Three-batch union guarantee holds. | PROVED | DERIVED | [Proof](../03-research/phase-2470-spectral-capture/LAW.md) |
+| SC2470F | Spectral certificate not automatic. | NO-GO | DERIVED | [Proof](../03-research/phase-2470-spectral-capture/LAW.md) |
+| SC2470G | Exact finite grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2470-spectral-capture/LAW.md) |
+| DS2471A | Known visibility assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2471-diagonal-screen/LAW.md) |
+| DS2471B | Selection misses only small diagonals on success. | PROVED | DERIVED | [Proof](../03-research/phase-2471-diagonal-screen/LAW.md) |
+| DS2471C | Quadratic variance bounded by CK times squared group mass. | PROVED | DERIVED | [Proof](../03-research/phase-2471-diagonal-screen/LAW.md) |
+| DS2471D | Expected selected loss O(K/√N). | PROVED | DERIVED | [Proof](../03-research/phase-2471-diagonal-screen/LAW.md) |
+| DS2471E | Risk O(ε+B). | PROVED | DERIVED | [Proof](../03-research/phase-2471-diagonal-screen/LAW.md) |
+| DS2471F | B need not be O(ε). | NO-GO | DERIVED | [Proof](../03-research/phase-2471-diagonal-screen/LAW.md) |
+| DS2471G | Exact grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2471-diagonal-screen/LAW.md) |
+| CF2472A | Known visibility assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2472-complement-fit/LAW.md) |
+| CF2472B | Selected line misses O(ε) in expectation on success. | PROVED | DERIVED | [Proof](../03-research/phase-2472-complement-fit/LAW.md) |
+| CF2472C | Complement approximation costs O(Ψ). | PROVED | DERIVED | [Proof](../03-research/phase-2472-complement-fit/LAW.md) |
+| CF2472D | Risk O(ε+Ψ). | PROVED | DERIVED | [Proof](../03-research/phase-2472-complement-fit/LAW.md) |
+| CF2472E | Both separate certificates can lose in order. | PROVED | DERIVED | [Proof](../03-research/phase-2472-complement-fit/LAW.md) |
+| CF2472F | Joint residual can exceed ε by unbounded factors. | NO-GO | DERIVED | [Proof](../03-research/phase-2472-complement-fit/LAW.md) |
+| CF2472G | Exact grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2472-complement-fit/LAW.md) |
+| RF2473A | Bounded rank and spectral balance assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2473-reference-frames/LAW.md) |
+| RF2473B | Row operator error O(j ε b_i). | PROVED | DERIVED | [Proof](../03-research/phase-2473-reference-frames/LAW.md) |
+| RF2473C | Fitted partner spaces cover a fixed direction with positive probability. | PROVED | DERIVED | [Proof](../03-research/phase-2473-reference-frames/LAW.md) |
+| RF2473D | Uniform directional success above threshold. | PROVED | DERIVED | [Proof](../03-research/phase-2473-reference-frames/LAW.md) |
+| RF2473E | Expected squared orbit risk O(ε). | PROVED | DERIVED | [Proof](../03-research/phase-2473-reference-frames/LAW.md) |
+| RF2473F | Rank alone fails uniform sampling coverage. | NO-GO | DERIVED | [Proof](../03-research/phase-2473-reference-frames/LAW.md) |
+| RF2473G | Exact grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2473-reference-frames/LAW.md) |
+| AX2474A | Fixed visibility and unit efficiency assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2474-asymmetric-exchange/LAW.md) |
+| AX2474B | Selection uses no population envelope. | PROVED | DERIVED | [Proof](../03-research/phase-2474-asymmetric-exchange/LAW.md) |
+| AX2474C | Mean preserved with inverse response cost. | PROVED | DERIVED | [Proof](../03-research/phase-2474-asymmetric-exchange/LAW.md) |
+| AX2474D | Common ratio gains at most fourfold in raw moment. | PROVED | DERIVED | [Proof](../03-research/phase-2474-asymmetric-exchange/LAW.md) |
+| AX2474E | Reference floor survives unequal predictable ratios. | PROVED | DERIVED | [Proof](../03-research/phase-2474-asymmetric-exchange/LAW.md) |
+| AX2474F | Uniform divided variance bound fails. | NO-GO | DERIVED | [Proof](../03-research/phase-2474-asymmetric-exchange/LAW.md) |
+| AX2474G | Exact grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2474-asymmetric-exchange/LAW.md) |
+| CA2475A | Visibility and efficiency fixed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2475-contraction-area/LAW.md) |
+| CA2475B | Expected scaled Gram determinant is 4m/(m+1). | PROVED | DERIVED | [Proof](../03-research/phase-2475-contraction-area/LAW.md) |
+| CA2475C | Operator error O(j ε) on good centers. | PROVED | DERIVED | [Proof](../03-research/phase-2475-contraction-area/LAW.md) |
+| CA2475D | Span approximation costs O(j ε). | PROVED | DERIVED | [Proof](../03-research/phase-2475-contraction-area/LAW.md) |
+| CA2475E | Two-batch minimax order ε holds in A. | PROVED | DERIVED | [Proof](../03-research/phase-2475-contraction-area/LAW.md) |
+| CA2475F | Single row lower frame bound fails at rank three. | NO-GO | DERIVED | [Proof](../03-research/phase-2475-contraction-area/LAW.md) |
+| CA2475G | Exact grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2475-contraction-area/LAW.md) |
+| ST2476A | Known rank bound and small remainder assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2476-stacked-contractions/LAW.md) |
+| ST2476B | Weighted frame variance bounded by 2q² μ. | PROVED | DERIVED | [Proof](../03-research/phase-2476-stacked-contractions/LAW.md) |
+| ST2476C | Stacked operator dominates S up to O_q(j ε). | PROVED | DERIVED | [Proof](../03-research/phase-2476-stacked-contractions/LAW.md) |
+| ST2476D | Common coefficients control individual energies. | PROVED | DERIVED | [Proof](../03-research/phase-2476-stacked-contractions/LAW.md) |
+| ST2476E | Risk O_q(α) and benchmark under marginal control. | PROVED | DERIVED | [Proof](../03-research/phase-2476-stacked-contractions/LAW.md) |
+| ST2476F | Weighted fluctuation need not vanish. | NO-GO | DERIVED | [Proof](../03-research/phase-2476-stacked-contractions/LAW.md) |
+| ST2476G | Exact grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2476-stacked-contractions/LAW.md) |
+| OB2477A | Fixed rank and small trace remainder assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2477-occupation-blocks/LAW.md) |
+| OB2477B | Block tolerances sum to O(ε). | PROVED | DERIVED | [Proof](../03-research/phase-2477-occupation-blocks/LAW.md) |
+| OB2477C | Weighted variance bounded by 3q²/d. | PROVED | DERIVED | [Proof](../03-research/phase-2477-occupation-blocks/LAW.md) |
+| OB2477D | Common coefficients control local energies. | PROVED | DERIVED | [Proof](../03-research/phase-2477-occupation-blocks/LAW.md) |
+| OB2477E | Three-batch risk O_q(ε). | PROVED | DERIVED | [Proof](../03-research/phase-2477-occupation-blocks/LAW.md) |
+| OB2477F | Cap does not imply trace approximation. | NO-GO | DERIVED | [Proof](../03-research/phase-2477-occupation-blocks/LAW.md) |
+| OB2477G | Exact grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2477-occupation-blocks/LAW.md) |
+| DC2478A | Shape access depends on smoothness. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2478-diffuse-calibration/LAW.md) |
+| DC2478B | Expected intensity error O(m ε). | PROVED | DERIVED | [Proof](../03-research/phase-2478-diffuse-calibration/LAW.md) |
+| DC2478C | Expected tolerance sum O(ε). | PROVED | DERIVED | [Proof](../03-research/phase-2478-diffuse-calibration/LAW.md) |
+| DC2478D | Aggregate expected bias cost O(ε). | PROVED | DERIVED | [Proof](../03-research/phase-2478-diffuse-calibration/LAW.md) |
+| DC2478E | Risk O(ε) for A. | PROVED | DERIVED | [Proof](../03-research/phase-2478-diffuse-calibration/LAW.md) |
+| DC2478F | Individual intensities can be unidentifiable. | NO-GO | DERIVED | [Proof](../03-research/phase-2478-diffuse-calibration/LAW.md) |
+| DC2478G | Exact grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2478-diffuse-calibration/LAW.md) |
+| BE2479A | Fixed spikes and diffuse bounds assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2479-blind-exchange/LAW.md) |
+| BE2479B | Row errors O(j b) on good groups. | PROVED | DERIVED | [Proof](../03-research/phase-2479-blind-exchange/LAW.md) |
+| BE2479C | Large quotient gives O(j b) loss. | PROVED | DERIVED | [Proof](../03-research/phase-2479-blind-exchange/LAW.md) |
+| BE2479D | Weak exchange bounds regularized coefficient norm. | PROVED | DERIVED | [Proof](../03-research/phase-2479-blind-exchange/LAW.md) |
+| BE2479E | Blind risk O(ε) for A. | PROVED | DERIVED | [Proof](../03-research/phase-2479-blind-exchange/LAW.md) |
+| BE2479F | Cap does not imply diffuse class. | NO-GO | DERIVED | [Proof](../03-research/phase-2479-blind-exchange/LAW.md) |
+| BE2479G | Exact grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2479-blind-exchange/LAW.md) |
+| GC2480A | Known visibility and unit efficiency assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2480-gaussian-contraction/LAW.md) |
+| GC2480B | Squared Frobenius fluctuation at most 3/d in expectation. | PROVED | DERIVED | [Proof](../03-research/phase-2480-gaussian-contraction/LAW.md) |
+| GC2480C | Constant probability embedding at inverse square root cutoff. | PROVED | DERIVED | [Proof](../03-research/phase-2480-gaussian-contraction/LAW.md) |
+| GC2480D | Small V gives O(j b) approximation. | PROVED | DERIVED | [Proof](../03-research/phase-2480-gaussian-contraction/LAW.md) |
+| GC2480E | Sequential lower order attained through s=1/8. | PROVED | DERIVED | [Proof](../03-research/phase-2480-gaussian-contraction/LAW.md) |
+| GC2480F | One-sided Gaussian lemma fails. | NO-GO | DERIVED | [Proof](../03-research/phase-2480-gaussian-contraction/LAW.md) |
+| GC2480G | Exact grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2480-gaussian-contraction/LAW.md) |
+| TM2481A | Known visibility and unit efficiency assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2481-two-marginals/LAW.md) |
+| TM2481B | Expected Gram error bounded by C L √ρ. | PROVED | DERIVED | [Proof](../03-research/phase-2481-two-marginals/LAW.md) |
+| TM2481C | Stacked map norm at most ρ. | PROVED | DERIVED | [Proof](../03-research/phase-2481-two-marginals/LAW.md) |
+| TM2481D | Constant probability embedding at logarithmic cutoff. | PROVED | DERIVED | [Proof](../03-research/phase-2481-two-marginals/LAW.md) |
+| TM2481E | Sequential lower order attained for fixed 0<s<1/4. | PROVED | DERIVED | [Proof](../03-research/phase-2481-two-marginals/LAW.md) |
+| TM2481F | Constant cutoff fails uniform one-center embedding. | NO-GO | DERIVED | [Proof](../03-research/phase-2481-two-marginals/LAW.md) |
+| TM2481G | Exact grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2481-two-marginals/LAW.md) |
+| RV2482A | Known visibility and unit efficiency assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2482-recursive-variance/LAW.md) |
+| RV2482B | All three bounds persist. | PROVED | DERIVED | [Proof](../03-research/phase-2482-recursive-variance/LAW.md) |
+| RV2482C | Expected error O(√(lρ)+lρ). | PROVED | DERIVED | [Proof](../03-research/phase-2482-recursive-variance/LAW.md) |
+| RV2482D | Single logarithm suffices. | PROVED | DERIVED | [Proof](../03-research/phase-2482-recursive-variance/LAW.md) |
+| RV2482E | Endpoint upper logarithmic exponent 1/5. | PROVED | DERIVED | [Proof](../03-research/phase-2482-recursive-variance/LAW.md) |
+| RV2482F | Sublogarithmic cutoff fails uniform embedding. | NO-GO | DERIVED | [Proof](../03-research/phase-2482-recursive-variance/LAW.md) |
+| RV2482G | Exact grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2482-recursive-variance/LAW.md) |
+| DR2483A | Fixed informative flag assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2483-directional-ridge/LAW.md) |
+| DR2483B | Expected squared residual at most six times ridge times expected energy. | PROVED | DERIVED | [Proof](../03-research/phase-2483-directional-ridge/LAW.md) |
+| DR2483C | Directional control holds with constant probability. | PROVED | DERIVED | [Proof](../03-research/phase-2483-directional-ridge/LAW.md) |
+| DR2483D | Empirical lift perturbation O(a) in mean square. | PROVED | DERIVED | [Proof](../03-research/phase-2483-directional-ridge/LAW.md) |
+| DR2483E | Endpoint upper factor double logarithm to power 1/5. | PROVED | DERIVED | [Proof](../03-research/phase-2483-directional-ridge/LAW.md) |
+| DR2483F | Crossed derivative term can be negative. | NO-GO | DERIVED | [Proof](../03-research/phase-2483-directional-ridge/LAW.md) |
+| DR2483G | Exact grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2483-directional-ridge/LAW.md) |
+| DT2484A | Fixed informative flag assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2484-distinct-trials/LAW.md) |
+| DT2484B | Vectorized covariance bounded by C m d. | PROVED | DERIVED | [Proof](../03-research/phase-2484-distinct-trials/LAW.md) |
+| DT2484C | Reordered product bound holds through K. | PROVED | DERIVED | [Proof](../03-research/phase-2484-distinct-trials/LAW.md) |
+| DT2484D | Empirical lift perturbation O(a) without splitting penalty. | PROVED | DERIVED | [Proof](../03-research/phase-2484-distinct-trials/LAW.md) |
+| DT2484E | Sequential order N^(−1/5) at s=1/4. | PROVED | DERIVED | [Proof](../03-research/phase-2484-distinct-trials/LAW.md) |
+| DT2484F | Repeated indices bias the ordinary power. | NO-GO | DERIVED | [Proof](../03-research/phase-2484-distinct-trials/LAW.md) |
+| DT2484G | Exact grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2484-distinct-trials/LAW.md) |
+| DP2485A | Fixed mode budget and flag assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2485-dense-pairs/LAW.md) |
+| DP2485B | Expected squared contraction norm O(1/m). | PROVED | DERIVED | [Proof](../03-research/phase-2485-dense-pairs/LAW.md) |
+| DP2485C | All neutral sector changes controlled. | PROVED | DERIVED | [Proof](../03-research/phase-2485-dense-pairs/LAW.md) |
+| DP2485D | Conditional neighbor sum bounded by C t⁴(a+m/D). | PROVED | DERIVED | [Proof](../03-research/phase-2485-dense-pairs/LAW.md) |
+| DP2485E | Sequential rate matches three batches across the shell. | PROVED | DERIVED | [Proof](../03-research/phase-2485-dense-pairs/LAW.md) |
+| DP2485F | Uniform projection estimate fails at full access. | NO-GO | DERIVED | [Proof](../03-research/phase-2485-dense-pairs/LAW.md) |
+| DP2485G | Exact grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2485-dense-pairs/LAW.md) |
+| PL2486A | Unknown uniform efficiencies assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2486-paid-loss/LAW.md) |
+| PL2486B | Scaled orbit risk bounded by passive and pilot terms. | PROVED | DERIVED | [Proof](../03-research/phase-2486-paid-loss/LAW.md) |
+| PL2486C | Weighted efficiency price O((1+NI)^(−g)). | PROVED | DERIVED | [Proof](../03-research/phase-2486-paid-loss/LAW.md) |
+| PL2486D | Three-term rate matches sequentially. | PROVED | DERIVED | [Proof](../03-research/phase-2486-paid-loss/LAW.md) |
+| PL2486E | Endpoint requires pilot and control orders N^(1/5) and N^(3/5) in total information. | PROVED | DERIVED | [Proof](../03-research/phase-2486-paid-loss/LAW.md) |
+| PL2486F | Separate pilots cannot restore absolute scale. | NO-GO | DERIVED | [Proof](../03-research/phase-2486-paid-loss/LAW.md) |
+| PL2486G | Exact grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2486-paid-loss/LAW.md) |
+| CP2487A | Trusted permutations and positive joint floor assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2487-correlated-ports/LAW.md) |
+| CP2487B | Scaled orbit estimation retains passive power. | PROVED | DERIVED | [Proof](../03-research/phase-2487-correlated-ports/LAW.md) |
+| CP2487C | Joint survival is calibrated at charged cost. | PROVED | DERIVED | [Proof](../03-research/phase-2487-correlated-ports/LAW.md) |
+| CP2487D | Extra frequency cost absorbed into passive rate. | PROVED | DERIVED | [Proof](../03-research/phase-2487-correlated-ports/LAW.md) |
+| CP2487E | Four-term worst-case order matches. | PROVED | DERIVED | [Proof](../03-research/phase-2487-correlated-ports/LAW.md) |
+| CP2487F | Upstream squared radius is unavoidable. | NO-GO | DERIVED | [Proof](../03-research/phase-2487-correlated-ports/LAW.md) |
+| CP2487G | Exact grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2487-correlated-ports/LAW.md) |
+| OS2488A | Trusted upstream readout assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2488-orbital-standards/LAW.md) |
+| OS2488B | Weighted transmission cost O(r²(1+Kr)^(−2s)). | PROVED | DERIVED | [Proof](../03-research/phase-2488-orbital-standards/LAW.md) |
+| OS2488C | Upper rate adds calibration cost to downstream risk. | PROVED | DERIVED | [Proof](../03-research/phase-2488-orbital-standards/LAW.md) |
+| OS2488D | Mean neighbor distance bounded by square root of 2Kr/d. | PROVED | DERIVED | [Proof](../03-research/phase-2488-orbital-standards/LAW.md) |
+| OS2488E | Calibration cost matches against coherent probes. | PROVED | DERIVED | [Proof](../03-research/phase-2488-orbital-standards/LAW.md) |
+| OS2488F | No consistency at complete extinction. | NO-GO | DERIVED | [Proof](../03-research/phase-2488-orbital-standards/LAW.md) |
+| OS2488G | Exact grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2488-orbital-standards/LAW.md) |
+| NS2489A | Vacuum losses and fixed positive floors assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2489-noisy-standards/LAW.md) |
+| NS2489B | Per-orbital error separates both costs. | PROVED | DERIVED | [Proof](../03-research/phase-2489-noisy-standards/LAW.md) |
+| NS2489C | Upper bound pays both calibration terms. | PROVED | DERIVED | [Proof](../03-research/phase-2489-noisy-standards/LAW.md) |
+| NS2489D | Through term necessary with known detector. | PROVED | DERIVED | [Proof](../03-research/phase-2489-noisy-standards/LAW.md) |
+| NS2489E | Bypass term necessary and equal split order optimal. | PROVED | DERIVED | [Proof](../03-research/phase-2489-noisy-standards/LAW.md) |
+| NS2489F | Absolute scale ambiguous at fixed positive radii. | NO-GO | DERIVED | [Proof](../03-research/phase-2489-noisy-standards/LAW.md) |
+| NS2489G | Exact grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2489-noisy-standards/LAW.md) |
+| CR2490A | Independent phase-matched copies assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2490-charge-relations/LAW.md) |
+| CR2490B | Balanced products characterize record equality. | PROVED | DERIVED | [Proof](../03-research/phase-2490-charge-relations/LAW.md) |
+| CR2490C | Threshold budgets suffice modulo gauge. | PROVED | DERIVED | [Proof](../03-research/phase-2490-charge-relations/LAW.md) |
+| CR2490D | Both budgets necessary in worst case. | PROVED | DERIVED | [Proof](../03-research/phase-2490-charge-relations/LAW.md) |
+| CR2490E | Phase information turns positive at threshold on example. | PROVED | DERIVED | [Proof](../03-research/phase-2490-charge-relations/LAW.md) |
+| CR2490F | No fixed budget identifies all even states. | NO-GO | DERIVED | [Proof](../03-research/phase-2490-charge-relations/LAW.md) |
+| CR2490G | Exact grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2490-charge-relations/LAW.md) |
+| CV2491A | Uniform capture and iid rotations assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2491-critical-visibility/LAW.md) |
+| CV2491B | Only disjoint critical blocks carry phase. | PROVED | DERIVED | [Proof](../03-research/phase-2491-critical-visibility/LAW.md) |
+| CV2491C | Passive Fisher order matches unrestricted order. | PROVED | DERIVED | [Proof](../03-research/phase-2491-critical-visibility/LAW.md) |
+| CV2491D | Two effective trial counts give matching global risk. | PROVED | DERIVED | [Proof](../03-research/phase-2491-critical-visibility/LAW.md) |
+| CV2491E | Half survival costs factor 256 in eightfold events. | PROVED | DERIVED | [Proof](../03-research/phase-2491-critical-visibility/LAW.md) |
+| CV2491F | Ordinary pair pilots do not ensure consistency. | NO-GO | DERIVED | [Proof](../03-research/phase-2491-critical-visibility/LAW.md) |
+| CV2491G | Exact grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2491-critical-visibility/LAW.md) |
+| SP2492A | Fixed phase dimension and harmonic bounds assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2492-shared-phase/LAW.md) |
+| SP2492B | Relative and critical angles identify the quotient. | PROVED | DERIVED | [Proof](../03-research/phase-2492-shared-phase/LAW.md) |
+| SP2492C | One design achieves both information orders. | PROVED | DERIVED | [Proof](../03-research/phase-2492-shared-phase/LAW.md) |
+| SP2492D | Local Holevo functional equals weighted inverse with rank-one pilot cost. | PROVED | DERIVED | [Proof](../03-research/phase-2492-shared-phase/LAW.md) |
+| SP2492E | Simultaneous minimax orders match. | PROVED | DERIVED | [Proof](../03-research/phase-2492-shared-phase/LAW.md) |
+| SP2492F | Relative coordinates remain identifiable without a critical pilot. | NO-GO | DERIVED | [Proof](../03-research/phase-2492-shared-phase/LAW.md) |
+| SP2492G | Exact grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2492-shared-phase/LAW.md) |
+| BG2493A | Separate bundle model assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2493-bundle-gap/LAW.md) |
+| BG2493B | Two species admit sectorwise equality. | PROVED | DERIVED | [Proof](../03-research/phase-2493-bundle-gap/LAW.md) |
+| BG2493C | Squared commutator bounds trace loss. | PROVED | DERIVED | [Proof](../03-research/phase-2493-bundle-gap/LAW.md) |
+| BG2493D | Gap scales as survival to power 2Q+4 times B0^4. | PROVED | DERIVED | [Proof](../03-research/phase-2493-bundle-gap/LAW.md) |
+| BG2493E | Adaptive separate records retain the loss. | PROVED | DERIVED | [Proof](../03-research/phase-2493-bundle-gap/LAW.md) |
+| BG2493F | Weak commutation fails as separate readout criterion. | NO-GO | DERIVED | [Proof](../03-research/phase-2493-bundle-gap/LAW.md) |
+| BG2493G | Exact grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2493-bundle-gap/LAW.md) |
+| CB2494A | Uniform loss assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2494-counter-budget/LAW.md) |
+| CB2494B | Lower clicks give subleading information. | PROVED | DERIVED | [Proof](../03-research/phase-2494-counter-budget/LAW.md) |
+| CB2494C | Leading term uses l-fold coincidences. | PROVED | DERIVED | [Proof](../03-research/phase-2494-counter-budget/LAW.md) |
+| CB2494D | Counter rank bounds retained information. | PROVED | DERIVED | [Proof](../03-research/phase-2494-counter-budget/LAW.md) |
+| CB2494E | Limiting directional fraction at most 17/48. | PROVED | DERIVED | [Proof](../03-research/phase-2494-counter-budget/LAW.md) |
+| CB2494F | Identification budget fails leading equality. | NO-GO | DERIVED | [Proof](../03-research/phase-2494-counter-budget/LAW.md) |
+| CB2494G | Exact grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2494-counter-budget/LAW.md) |
+| FC2495A | Fixed basis and vacuum extension assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2495-full-counting/LAW.md) |
+| FC2495B | Sector density has a support floor. | PROVED | DERIVED | [Proof](../03-research/phase-2495-full-counting/LAW.md) |
+| FC2495C | First occupation test controls full record deficit. | PROVED | DERIVED | [Proof](../03-research/phase-2495-full-counting/LAW.md) |
+| FC2495D | Three rails force a uniform positive deficit. | PROVED | DERIVED | [Proof](../03-research/phase-2495-full-counting/LAW.md) |
+| FC2495E | A leading fraction is lost. | PROVED | DERIVED | [Proof](../03-research/phase-2495-full-counting/LAW.md) |
+| FC2495F | Vacuum extensions cannot restore equality. | NO-GO | DERIVED | [Proof](../03-research/phase-2495-full-counting/LAW.md) |
+| FC2495G | Exact grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2495-full-counting/LAW.md) |
+| SM2496A | Ordered continuum control assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2496-sea-memory/LAW.md) |
+| SM2496B | Signal coherences acquire history overlaps. | PROVED | DERIVED | [Proof](../03-research/phase-2496-sea-memory/LAW.md) |
+| SM2496C | Nonzero partial overlap retains the passive gap. | PROVED | DERIVED | [Proof](../03-research/phase-2496-sea-memory/LAW.md) |
+| SM2496D | Parity kicks shift leading Fisher power to seven with ordered swap. | PROVED | DERIVED | [Proof](../03-research/phase-2496-sea-memory/LAW.md) |
+| SM2496E | Seven passive outputs attain the seventh power. | PROVED | DERIVED | [Proof](../03-research/phase-2496-sea-memory/LAW.md) |
+| SM2496F | Equal-tag exchange alone fails to witness quantum memory. | NO-GO | DERIVED | [Proof](../03-research/phase-2496-sea-memory/LAW.md) |
+| SM2496G | Exact grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2496-sea-memory/LAW.md) |
+| PM2497A | Trusted channel test assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2497-phase-mixtures/LAW.md) |
+| PM2497B | All original tag pairs admit common classical phases. | PROVED | DERIVED | [Proof](../03-research/phase-2497-phase-mixtures/LAW.md) |
+| PM2497C | Phase mixtures have positive residual floor. | PROVED | DERIVED | [Proof](../03-research/phase-2497-phase-mixtures/LAW.md) |
+| PM2497D | Controlled rotations violate the floor for n at least six. | PROVED | DERIVED | [Proof](../03-research/phase-2497-phase-mixtures/LAW.md) |
+| PM2497E | 3000 ideal probe trials suffice for both error bounds below 0.001. | PROVED | DERIVED | [Proof](../03-research/phase-2497-phase-mixtures/LAW.md) |
+| PM2497F | Noncommuting original kicks fail to witness nonclassical phases. | NO-GO | DERIVED | [Proof](../03-research/phase-2497-phase-mixtures/LAW.md) |
+| PM2497G | Exact grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2497-phase-mixtures/LAW.md) |
+| CH2498A | Matched bypass model assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2498-calibrated-histories/LAW.md) |
+| CH2498B | Passive pair readout isolates the coherence. | PROVED | DERIVED | [Proof](../03-research/phase-2498-calibrated-histories/LAW.md) |
+| CH2498C | Paid source calibration suffices at inverse flag and squared visibility order. | PROVED | DERIVED | [Proof](../03-research/phase-2498-calibrated-histories/LAW.md) |
+| CH2498D | Signal order is necessary even collectively. | PROVED | DERIVED | [Proof](../03-research/phase-2498-calibrated-histories/LAW.md) |
+| CH2498E | Bypass order is necessary for small unknown visibility. | PROVED | DERIVED | [Proof](../03-research/phase-2498-calibrated-histories/LAW.md) |
+| CH2498F | 100000 trials cannot guarantee two five percent errors. | NO-GO | DERIVED | [Proof](../03-research/phase-2498-calibrated-histories/LAW.md) |
+| CH2498G | Exact grids pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2498-calibrated-histories/LAW.md) |
+| PL2499A | C-only channel assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2499-pooled-phase-limit/LAW.md) |
+| PL2499B | Small sectors match exactly. | PROVED | DERIVED | [Proof](../03-research/phase-2499-pooled-phase-limit/LAW.md) |
+| PL2499C | All remaining entries have error below 0.109. | PROVED | DERIVED | [Proof](../03-research/phase-2499-pooled-phase-limit/LAW.md) |
+| PL2499D | Weighted cost factor below 0.908. | PROVED | DERIVED | [Proof](../03-research/phase-2499-pooled-phase-limit/LAW.md) |
+| PL2499E | Collective variation is bounded via purification. | PROVED | DERIVED | [Proof](../03-research/phase-2499-pooled-phase-limit/LAW.md) |
+| PL2499F | Two five percent errors remain impossible at 100000 trials. | NO-GO | DERIVED | [Proof](../03-research/phase-2499-pooled-phase-limit/LAW.md) |
+| PL2499G | Rational enclosures pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2499-pooled-phase-limit/LAW.md) |
+| CT2500A | High coherence and survival assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2500-coherent-threshold/LAW.md) |
+| CT2500B | Complement has a sharp classical floor. | PROVED | DERIVED | [Proof](../03-research/phase-2500-coherent-threshold/LAW.md) |
+| CT2500C | Sea probability at most 0.0277 with good calibration. | PROVED | DERIVED | [Proof](../03-research/phase-2500-coherent-threshold/LAW.md) |
+| CT2500D | 20000 bypass attempts price the unknown phase. | PROVED | DERIVED | [Proof](../03-research/phase-2500-coherent-threshold/LAW.md) |
+| CT2500E | 100000 total bundles suffice for two errors below five percent. | PROVED | DERIVED | [Proof](../03-research/phase-2500-coherent-threshold/LAW.md) |
+| CT2500F | No source-independent verdict holds. | NO-GO | DERIVED | [Proof](../03-research/phase-2500-coherent-threshold/LAW.md) |
+| CT2500G | Rational enclosures pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2500-coherent-threshold/LAW.md) |
+| PD2501A | Passive decoder with coherent storage assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2501-passive-decoder/LAW.md) |
+| PD2501B | Clean sector realizes the tetrahedral projector. | PROVED | DERIVED | [Proof](../03-research/phase-2501-passive-decoder/LAW.md) |
+| PD2501C | Acceptance has an exact leakage polynomial. | PROVED | DERIVED | [Proof](../03-research/phase-2501-passive-decoder/LAW.md) |
+| PD2501D | Conditional probabilities separate at 95 percent survival. | PROVED | DERIVED | [Proof](../03-research/phase-2501-passive-decoder/LAW.md) |
+| PD2501E | 100000 bundles suffice for both errors below five percent. | PROVED | DERIVED | [Proof](../03-research/phase-2501-passive-decoder/LAW.md) |
+| PD2501F | Exact projection by these flags fails at partial loss. | NO-GO | DERIVED | [Proof](../03-research/phase-2501-passive-decoder/LAW.md) |
+| PD2501G | Rational enclosures pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2501-passive-decoder/LAW.md) |
+| RB2502A | Timed model assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2502-response-budget/LAW.md) |
+| RB2502B | One delayed eight-mode register suffices. | PROVED | DERIVED | [Proof](../03-research/phase-2502-response-budget/LAW.md) |
+| RB2502C | Worst-case rank-two time is sharp for arbitrary targets. | PROVED | DERIVED | [Proof](../03-research/phase-2502-response-budget/LAW.md) |
+| RB2502D | Asymmetric storage changes acceptance and contrast. | PROVED | DERIVED | [Proof](../03-research/phase-2502-response-budget/LAW.md) |
+| RB2502E | Both errors below five percent within stated deadline. | PROVED | DERIVED | [Proof](../03-research/phase-2502-response-budget/LAW.md) |
+| RB2502F | Pure rejection model fails at partial capture. | NO-GO | DERIVED | [Proof](../03-research/phase-2502-response-budget/LAW.md) |
+| RB2502G | Rational bounds pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2502-response-budget/LAW.md) |
+| LR2503A | Conditional detector model defined. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2503-local-readout/LAW.md) |
+| LR2503B | Eight layers suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2503-local-readout/LAW.md) |
+| LR2503C | Missed bath controls have bounded weight. | PROVED | DERIVED | [Proof](../03-research/phase-2503-local-readout/LAW.md) |
+| LR2503D | Conditional event errors remain separated. | PROVED | DERIVED | [Proof](../03-research/phase-2503-local-readout/LAW.md) |
+| LR2503E | Both errors below five percent at fixed budget. | PROVED | DERIVED | [Proof](../03-research/phase-2503-local-readout/LAW.md) |
+| LR2503F | Loss cannot generally precede the interaction. | NO-GO | DERIVED | [Proof](../03-research/phase-2503-local-readout/LAW.md) |
+| LR2503G | Rational bounds pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2503-local-readout/LAW.md) |
+| PR2504A | Stationary monitoring model assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2504-paid-readout/LAW.md) |
+| PR2504B | False certification below 0.017344. | PROVED | DERIVED | [Proof](../03-research/phase-2504-paid-readout/LAW.md) |
+| PR2504C | Conditional events separate at replacement floors. | PROVED | DERIVED | [Proof](../03-research/phase-2504-paid-readout/LAW.md) |
+| PR2504D | All four arms fit 100000 slots counting bypass as one arm. | PROVED | DERIVED | [Proof](../03-research/phase-2504-paid-readout/LAW.md) |
+| PR2504E | Both errors below five percent at specified power margins. | PROVED | DERIVED | [Proof](../03-research/phase-2504-paid-readout/LAW.md) |
+| PR2504F | Individual ceiling cannot be certified uniformly. | NO-GO | DERIVED | [Proof](../03-research/phase-2504-paid-readout/LAW.md) |
+| PR2504G | Rational bounds pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2504-paid-readout/LAW.md) |
+| JM2505A | Drive independence assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2505-joint-monitor/LAW.md) |
+| JM2505B | Unknown loading permits one-sided storage checks. | PROVED | DERIVED | [Proof](../03-research/phase-2505-joint-monitor/LAW.md) |
+| JM2505C | Exchange coherence is testable concurrently. | PROVED | DERIVED | [Proof](../03-research/phase-2505-joint-monitor/LAW.md) |
+| JM2505D | False joint claim below 0.028175. | PROVED | DERIVED | [Proof](../03-research/phase-2505-joint-monitor/LAW.md) |
+| JM2505E | Miss below 0.019242 at stated margins. | PROVED | DERIVED | [Proof](../03-research/phase-2505-joint-monitor/LAW.md) |
+| JM2505F | Idle tests alone cannot certify transfer. | NO-GO | DERIVED | [Proof](../03-research/phase-2505-joint-monitor/LAW.md) |
+| JM2505G | Rational bounds pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2505-joint-monitor/LAW.md) |
+| AM2506A | Conditional noise model stated. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2506-active-monitor/LAW.md) |
+| AM2506B | Accepted no-mask command indices are uniform. | PROVED | DERIVED | [Proof](../03-research/phase-2506-active-monitor/LAW.md) |
+| AM2506C | Failure bounds average jump probability. | PROVED | DERIVED | [Proof](../03-research/phase-2506-active-monitor/LAW.md) |
+| AM2506D | False certification below 0.029603. | PROVED | DERIVED | [Proof](../03-research/phase-2506-active-monitor/LAW.md) |
+| AM2506E | Joint errors below five percent at stated margins. | PROVED | DERIVED | [Proof](../03-research/phase-2506-active-monitor/LAW.md) |
+| AM2506F | Input-dependent transfer fails. | NO-GO | DERIVED | [Proof](../03-research/phase-2506-active-monitor/LAW.md) |
+| AM2506G | Rational bounds pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2506-active-monitor/LAW.md) |
+| TD2507A | Command effect independent of lift assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2507-twirled-drive/LAW.md) |
+| TD2507B | Twelve choices remove cross terms. | PROVED | DERIVED | [Proof](../03-research/phase-2507-twirled-drive/LAW.md) |
+| TD2507C | Active failures bound classification risk. | PROVED | DERIVED | [Proof](../03-research/phase-2507-twirled-drive/LAW.md) |
+| TD2507D | Measured probabilities separate at stated floors. | PROVED | DERIVED | [Proof](../03-research/phase-2507-twirled-drive/LAW.md) |
+| TD2507E | Joint errors below five percent under power margins. | PROVED | DERIVED | [Proof](../03-research/phase-2507-twirled-drive/LAW.md) |
+| TD2507F | Untrusted controls can defeat transfer. | NO-GO | DERIVED | [Proof](../03-research/phase-2507-twirled-drive/LAW.md) |
+| TD2507G | Rational bounds pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2507-twirled-drive/LAW.md) |
+| UP2508A | Active support and private lifts assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2508-unoriented-probes/LAW.md) |
+| UP2508B | Both subspaces have the same flat floor. | PROVED | DERIVED | [Proof](../03-research/phase-2508-unoriented-probes/LAW.md) |
+| UP2508C | Classification separation suffices without orientation. | PROVED | DERIVED | [Proof](../03-research/phase-2508-unoriented-probes/LAW.md) |
+| UP2508D | Power holds with coarse orientation and low probe failure. | PROVED | DERIVED | [Proof](../03-research/phase-2508-unoriented-probes/LAW.md) |
+| UP2508E | Both errors below five percent at stated margins. | PROVED | DERIVED | [Proof](../03-research/phase-2508-unoriented-probes/LAW.md) |
+| UP2508F | Low failure cannot certify orientation. | NO-GO | DERIVED | [Proof](../03-research/phase-2508-unoriented-probes/LAW.md) |
+| UP2508G | Exact controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2508-unoriented-probes/LAW.md) |
+| PF2509A | Pooled design specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2509-phase-frontier/LAW.md) |
+| PF2509B | Calibrated local angle and visibility are identifiable. | PROVED | DERIVED | [Proof](../03-research/phase-2509-phase-frontier/LAW.md) |
+| PF2509C | Symmetric offsets attain the fixed-cost pooled optimum. | PROVED | DERIVED | [Proof](../03-research/phase-2509-phase-frontier/LAW.md) |
+| PF2509D | Local estimator attains inverse information for known visibility. | PROVED | DERIVED | [Proof](../03-research/phase-2509-phase-frontier/LAW.md) |
+| PF2509E | Joint decision remains inside budget. | PROVED | DERIVED | [Proof](../03-research/phase-2509-phase-frontier/LAW.md) |
+| PF2509F | Common coordinate is invisible to these records. | NO-GO | DERIVED | [Proof](../03-research/phase-2509-phase-frontier/LAW.md) |
+| PF2509G | Exact controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2509-phase-frontier/LAW.md) |
+| CA2510A | Gauge moment relation assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2510-common-angle/LAW.md) |
+| CA2510B | Three statistics fit the same bypass. | PROVED | DERIVED | [Proof](../03-research/phase-2510-common-angle/LAW.md) |
+| CA2510C | The accepted vector recovers the shifted sum. | PROVED | DERIVED | [Proof](../03-research/phase-2510-common-angle/LAW.md) |
+| CA2510D | Mean angle radius 0.613 modulo pi. | PROVED | DERIVED | [Proof](../03-research/phase-2510-common-angle/LAW.md) |
+| CA2510E | Combined errors below five percent in the stated regime. | PROVED | DERIVED | [Proof](../03-research/phase-2510-common-angle/LAW.md) |
+| CA2510F | Exact unreferenced common recovery fails. | NO-GO | DERIVED | [Proof](../03-research/phase-2510-common-angle/LAW.md) |
+| CA2510G | Rational checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2510-common-angle/LAW.md) |
+| SR2511A | Independent bundle model assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2511-sharp-reference/LAW.md) |
+| SR2511B | Entire moment disk attained. | PROVED | DERIVED | [Proof](../03-research/phase-2511-sharp-reference/LAW.md) |
+| SR2511C | Unreferenced population radius is alpha over two. | PROVED | DERIVED | [Proof](../03-research/phase-2511-sharp-reference/LAW.md) |
+| SR2511D | Matched pilot and signal powers are minimax. | PROVED | DERIVED | [Proof](../03-research/phase-2511-sharp-reference/LAW.md) |
+| SR2511E | At least 10229 independent standards needed for endpoint test. | PROVED | DERIVED | [Proof](../03-research/phase-2511-sharp-reference/LAW.md) |
+| SR2511F | Separate A-diagonal pilots cannot resolve endpoints. | NO-GO | DERIVED | [Proof](../03-research/phase-2511-sharp-reference/LAW.md) |
+| SR2511G | Integer certificate passes. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2511-sharp-reference/LAW.md) |
+| SS2512A | Equal resource experiment specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2512-shared-standard/LAW.md) |
+| SS2512B | Sixfold readout identifies both phases at oriented positive coherence. | PROVED | DERIVED | [Proof](../03-research/phase-2512-shared-standard/LAW.md) |
+| SS2512C | Below eight only cross pairs sense common shifts. | PROVED | DERIVED | [Proof](../03-research/phase-2512-shared-standard/LAW.md) |
+| SS2512D | Sixfold coefficient is 32/9 times visibility and survival factors. | PROVED | DERIVED | [Proof](../03-research/phase-2512-shared-standard/LAW.md) |
+| SS2512E | Oriented rate crosses at locking of survival order. | PROVED | DERIVED | [Proof](../03-research/phase-2512-shared-standard/LAW.md) |
+| SS2512F | Unknown orientation defeats sixth power for fixed imperfect locking. | NO-GO | DERIVED | [Proof](../03-research/phase-2512-shared-standard/LAW.md) |
+| SS2512G | Rational controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2512-shared-standard/LAW.md) |
+| LF2513A | High-coherence minimax class specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2513-locking-frontier/LAW.md) |
+| LF2513B | Cross risk bounded by sixth-power cost plus squared locking defect. | PROVED | DERIVED | [Proof](../03-research/phase-2513-locking-frontier/LAW.md) |
+| LF2513C | No prior locking magnitude is required. | PROVED | DERIVED | [Proof](../03-research/phase-2513-locking-frontier/LAW.md) |
+| LF2513D | Uniform eighth-power comparison holds on a mixed subfamily. | PROVED | DERIVED | [Proof](../03-research/phase-2513-locking-frontier/LAW.md) |
+| LF2513E | Three-regime minimax law holds uniformly. | PROVED | DERIVED | [Proof](../03-research/phase-2513-locking-frontier/LAW.md) |
+| LF2513F | Near-perfect locking alone fails uniformly. | NO-GO | DERIVED | [Proof](../03-research/phase-2513-locking-frontier/LAW.md) |
+| LF2513G | Exact controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2513-locking-frontier/LAW.md) |
+| DR2514A | Fresh trials and private quadratures assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2514-drifting-reference/LAW.md) |
+| DR2514B | Empirical vector errors have uniform second moments. | PROVED | DERIVED | [Proof](../03-research/phase-2514-drifting-reference/LAW.md) |
+| DR2514C | The strategy needs no path budget. | PROVED | DERIVED | [Proof](../03-research/phase-2514-drifting-reference/LAW.md) |
+| DR2514D | Admissible deterministic paths force both terms. | PROVED | DERIVED | [Proof](../03-research/phase-2514-drifting-reference/LAW.md) |
+| DR2514E | Minimax order persists under bounded empirical dispersion. | PROVED | DERIVED | [Proof](../03-research/phase-2514-drifting-reference/LAW.md) |
+| DR2514F | Separated plug-in loses an order of squared bias. | NO-GO | DERIVED | [Proof](../03-research/phase-2514-drifting-reference/LAW.md) |
+| DR2514G | Exact controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2514-drifting-reference/LAW.md) |
+| AS2515A | Arc experiment specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2515-arc-skew/LAW.md) |
+| AS2515B | Offset equals half the third centered moment up to fifth order. | PROVED | DERIVED | [Proof](../03-research/phase-2515-arc-skew/LAW.md) |
+| AS2515C | Sharp low-sector radius has leading coefficient 2/(3 sqrt(3)). | PROVED | DERIVED | [Proof](../03-research/phase-2515-arc-skew/LAW.md) |
+| AS2515D | Passive upper risk includes sixth power of width. | PROVED | DERIVED | [Proof](../03-research/phase-2515-arc-skew/LAW.md) |
+| AS2515E | Uniform minimax order matches. | PROVED | DERIVED | [Proof](../03-research/phase-2515-arc-skew/LAW.md) |
+| AS2515F | Variance cannot identify the offset. | NO-GO | DERIVED | [Proof](../03-research/phase-2515-arc-skew/LAW.md) |
+| AS2515G | Exact controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2515-arc-skew/LAW.md) |
+| WA2516A | Worst ratio defined. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2516-width-adaptation/LAW.md) |
+| WA2516B | Internal angles concentrate exponentially. | PROVED | DERIVED | [Proof](../03-research/phase-2516-width-adaptation/LAW.md) |
+| WA2516C | Passive adaptation costs at most logarithmic order. | PROVED | DERIVED | [Proof](../03-research/phase-2516-width-adaptation/LAW.md) |
+| WA2516D | Low sectors differ only at fourth-moment scale. | PROVED | DERIVED | [Proof](../03-research/phase-2516-width-adaptation/LAW.md) |
+| WA2516E | Collective lower ratio matches along a sequence. | PROVED | DERIVED | [Proof](../03-research/phase-2516-width-adaptation/LAW.md) |
+| WA2516F | Uniform constant adaptation fails. | NO-GO | DERIVED | [Proof](../03-research/phase-2516-width-adaptation/LAW.md) |
+| WA2516G | Exact controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2516-width-adaptation/LAW.md) |
+| MP2517A | Calibrated side channel assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2517-monitor-price/LAW.md) |
+| MP2517B | Empirical harmonics concentrate under causal drift. | PROVED | DERIVED | [Proof](../03-research/phase-2517-monitor-price/LAW.md) |
+| MP2517C | Supplied-width risk order is attainable. | PROVED | DERIVED | [Proof](../03-research/phase-2517-monitor-price/LAW.md) |
+| MP2517D | Monitored second moment has a uniform bound. | PROVED | DERIVED | [Proof](../03-research/phase-2517-monitor-price/LAW.md) |
+| MP2517E | Necessary order matches on an informative sequence. | PROVED | DERIVED | [Proof](../03-research/phase-2517-monitor-price/LAW.md) |
+| MP2517F | Unmatched probes can fail completely. | NO-GO | DERIVED | [Proof](../03-research/phase-2517-monitor-price/LAW.md) |
+| MP2517G | Exact controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2517-monitor-price/LAW.md) |
+| EM2518A | Controlled voltage model assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2518-electronic-monitor/LAW.md) |
+| EM2518B | Four static offsets cancel in the half-angle. | PROVED | DERIVED | [Proof](../03-research/phase-2518-electronic-monitor/LAW.md) |
+| EM2518C | Four electrons per monitored slot suffice at fixed visibility floor. | PROVED | DERIVED | [Proof](../03-research/phase-2518-electronic-monitor/LAW.md) |
+| EM2518D | Noisy members require matching slot order on a sequence. | PROVED | DERIVED | [Proof](../03-research/phase-2518-electronic-monitor/LAW.md) |
+| EM2518E | Fourth frequency needs four single-pass electrons for unbiased raw scores. | PROVED | DERIVED | [Proof](../03-research/phase-2518-electronic-monitor/LAW.md) |
+| EM2518F | Common-mode coupling cannot monitor the angle. | NO-GO | DERIVED | [Proof](../03-research/phase-2518-electronic-monitor/LAW.md) |
+| EM2518G | Rational controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2518-electronic-monitor/LAW.md) |
+| MM2519A | Common probe mismatch assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2519-monitor-mismatch/LAW.md) |
+| MM2519B | Bias changes by O(r(d+r²)). | PROVED | DERIVED | [Proof](../03-research/phase-2519-monitor-mismatch/LAW.md) |
+| MM2519C | Order b mismatch permits adaptation. | PROVED | DERIVED | [Proof](../03-research/phase-2519-monitor-mismatch/LAW.md) |
+| MM2519D | Divergent relative tolerance forces divergent risk ratio along the sequence. | PROVED | DERIVED | [Proof](../03-research/phase-2519-monitor-mismatch/LAW.md) |
+| MM2519E | Vanishing absolute mismatch alone fails. | NO-GO | DERIVED | [Proof](../03-research/phase-2519-monitor-mismatch/LAW.md) |
+| MM2519F | Rational controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2519-monitor-mismatch/LAW.md) |
+| JA2520A | Mean and half difference modulo pi. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2520-joint-angles/LAW.md) |
+| JA2520B | Holevo functional equals weighted inverse efficient information trace. | PROVED | DERIVED | [Proof](../03-research/phase-2520-joint-angles/LAW.md) |
+| JA2520C | One passive schedule supplies both information orders. | PROVED | DERIVED | [Proof](../03-research/phase-2520-joint-angles/LAW.md) |
+| JA2520D | Skew can remove mean information through seven survivors. | PROVED | DERIVED | [Proof](../03-research/phase-2520-joint-angles/LAW.md) |
+| JA2520E | Joint causal rates match collective lower bounds up to constants. | PROVED | DERIVED | [Proof](../03-research/phase-2520-joint-angles/LAW.md) |
+| JA2520F | Exact rational controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2520-joint-angles/LAW.md) |
+| PG2521A | Local eight-rail experiment specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2521-passive-gap/LAW.md) |
+| PG2521B | Only one free angular speed remains at eight. | PROVED | DERIVED | [Proof](../03-research/phase-2521-passive-gap/LAW.md) |
+| PG2521C | The minimum occurs at jitter speed minus one. | PROVED | DERIVED | [Proof](../03-research/phase-2521-passive-gap/LAW.md) |
+| PG2521D | Passive unitary counting misses the leading coefficient. | NO-GO | DERIVED | [Proof](../03-research/phase-2521-passive-gap/LAW.md) |
+| PG2521E | Coefficient lies in [1.711084,1.711085) for the test angle. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2521-passive-gap/LAW.md) |
+| AB2522A | Effects resolve identity by determinants. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2522-ancilla-bound/LAW.md) |
+| AB2522B | Noise controls squared score response uniformly. | PROVED | DERIVED | [Proof](../03-research/phase-2522-ancilla-bound/LAW.md) |
+| AB2522C | Harmonic combination bounds each block. | PROVED | DERIVED | [Proof](../03-research/phase-2522-ancilla-bound/LAW.md) |
+| AB2522D | Slater auxiliaries and feedback retain strict loss. | NO-GO | DERIVED | [Proof](../03-research/phase-2522-ancilla-bound/LAW.md) |
+| AB2522E | Deficit at least 8.2041 percent at test angle. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2522-ancilla-bound/LAW.md) |
+| BD2523A | Common tangent specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2523-batch-depth/LAW.md) |
+| BD2523B | Through five survivors the nominal state is a Slater mixture for small survival. | PROVED | DERIVED | [Proof](../03-research/phase-2523-batch-depth/LAW.md) |
+| BD2523C | Six survivors need more than a Slater mixture. | NO-GO | DERIVED | [Proof](../03-research/phase-2523-batch-depth/LAW.md) |
+| BD2523D | Saturation requires batch size times sixth power of survival to diverge. | PROVED | DERIVED | [Proof](../03-research/phase-2523-batch-depth/LAW.md) |
+| BD2523E | 932 occupancy profiles pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2523-batch-depth/LAW.md) |
+| HP2524A | Two rails and trusted downstream modes specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2524-heralded-pair/LAW.md) |
+| HP2524B | Residual coherence survives without a number oracle. | PROVED | DERIVED | [Proof](../03-research/phase-2524-heralded-pair/LAW.md) |
+| HP2524C | Vacuum-only destructive branches cannot keep fixed separation. | NO-GO | DERIVED | [Proof](../03-research/phase-2524-heralded-pair/LAW.md) |
+| HP2524D | Fixed separation is attainable at eighth order. | PROVED | DERIVED | [Proof](../03-research/phase-2524-heralded-pair/LAW.md) |
+| HP2524E | Product filters obey eighth-order upper bound. | PROVED | DERIVED | [Proof](../03-research/phase-2524-heralded-pair/LAW.md) |
+| HP2524F | Diagonal weights pass exact checks. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2524-heralded-pair/LAW.md) |
+| HP2524G | Adaptive Slater processing after the first stage preserves the exponent limit. | PROVED | DERIVED | [Proof](../03-research/phase-2524-heralded-pair/LAW.md) |
+| UH2525A | No first-stage restriction imposed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2525-universal-herald/LAW.md) |
+| UH2525B | Rectangular branches obey a bilinear transfer identity. | PROVED | DERIVED | [Proof](../03-research/phase-2525-universal-herald/LAW.md) |
+| UH2525C | A free low sector gives two additional powers of survival. | PROVED | DERIVED | [Proof](../03-research/phase-2525-universal-herald/LAW.md) |
+| UH2525D | Two-rail prefactor bounded by 20 z² over 3 times inverse squared loss and threshold. | PROVED | DERIVED | [Proof](../03-research/phase-2525-universal-herald/LAW.md) |
+| UH2525E | No faster exponent at fixed witness threshold up to .30. | NO-GO | DERIVED | [Proof](../03-research/phase-2525-universal-herald/LAW.md) |
+| UH2525F | Twenty exact systems and sixty removal terms checked. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2525-universal-herald/LAW.md) |
+| SB2526A | Independent nominal inputs specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2526-sparse-batches/LAW.md) |
+| SB2526B | False herald charge depends on actual occupancy. | PROVED | DERIVED | [Proof](../03-research/phase-2526-sparse-batches/LAW.md) |
+| SB2526C | Matching success orders below polynomial exponent four. | PROVED | DERIVED | [Proof](../03-research/phase-2526-sparse-batches/LAW.md) |
+| SB2526D | No exponent advantage in matched range. | NO-GO | DERIVED | [Proof](../03-research/phase-2526-sparse-batches/LAW.md) |
+| SB2526E | Finite controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2526-sparse-batches/LAW.md) |
+| CB2527A | Independent heterogeneous nominal inputs specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2527-critical-batches/LAW.md) |
+| CB2527B | Exact scalar envelope uses squared sums of square roots. | PROVED | DERIVED | [Proof](../03-research/phase-2527-critical-batches/LAW.md) |
+| CB2527C | Upper order S8 plus squared S6 and lower order S8 before clipping. | PROVED | DERIVED | [Proof](../03-research/phase-2527-critical-batches/LAW.md) |
+| CB2527D | No order advantage at critical depth. | NO-GO | DERIVED | [Proof](../03-research/phase-2527-critical-batches/LAW.md) |
+| CB2527E | Rational controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2527-critical-batches/LAW.md) |
+| DS2528A | Nominal iid model specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2528-direct-scores/LAW.md) |
+| DS2528B | Exact mean and leading contrast coexist. | PROVED | DERIVED | [Proof](../03-research/phase-2528-direct-scores/LAW.md) |
+| DS2528C | Efficient commutator has nonzero block limit. | PROVED | DERIVED | [Proof](../03-research/phase-2528-direct-scores/LAW.md) |
+| DS2528D | Relative loss has quadratic order and finite-copy exact equality fails. | NO-GO | DERIVED | [Proof](../03-research/phase-2528-direct-scores/LAW.md) |
+| DS2528E | Ideal two-body gates implement the record. | PROVED | DERIVED | [Proof](../03-research/phase-2528-direct-scores/LAW.md) |
+| DS2528F | Rational controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2528-direct-scores/LAW.md) |
+| PS2529A | The single A exchange restriction in PG2521C was false. | RETRACTED | KILLED | [Proof](../03-research/phase-2529-paid-scores/LAW.md) |
+| PS2529B | Holding the fourth harmonic fixed restores the coefficient. | PROVED | DERIVED | [Proof](../03-research/phase-2529-paid-scores/LAW.md) |
+| PS2529C | Observable coordinates specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2529-paid-scores/LAW.md) |
+| PS2529D | A vanishing trial fraction calibrates both scales. | PROVED | DERIVED | [Proof](../03-research/phase-2529-paid-scores/LAW.md) |
+| PS2529E | Both scaled risks attain inverse leading constants. | PROVED | DERIVED | [Proof](../03-research/phase-2529-paid-scores/LAW.md) |
+| PS2529F | Rational controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2529-paid-scores/LAW.md) |
+| PY2530A | Ideal counting and known efficiency assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2530-pilot-yield/LAW.md) |
+| PY2530B | The original pilot expects fewer than .12 hits in 100000 attempts. | NO-GO | DERIVED | [Proof](../03-research/phase-2530-pilot-yield/LAW.md) |
+| PY2530C | Twelve pairs per group share a number-preserving basis. | PROVED | DERIVED | [Proof](../03-research/phase-2530-pilot-yield/LAW.md) |
+| PY2530D | At 90 percent capture 50000 trials give .44 radian slow-angle accuracy with failure below .036274. | PROVED | DERIVED | [Proof](../03-research/phase-2530-pilot-yield/LAW.md) |
+| PY2530E | Exact controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2530-pilot-yield/LAW.md) |
+| JB2531A | Matched jitter model assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2531-joint-budget/LAW.md) |
+| JB2531B | Disjoint word exchanges share a basis. | PROVED | DERIVED | [Proof](../03-research/phase-2531-joint-budget/LAW.md) |
+| JB2531C | Conditional signs have phase-independent visibility. | PROVED | DERIVED | [Proof](../03-research/phase-2531-joint-budget/LAW.md) |
+| JB2531D | Joint errors at most .067 and .0175 radians with probability above .962152. | PROVED | DERIVED | [Proof](../03-research/phase-2531-joint-budget/LAW.md) |
+| JB2531E | Unmatched jitter can prevent identification. | NO-GO | DERIVED | [Proof](../03-research/phase-2531-joint-budget/LAW.md) |
+| JB2531F | Exact finite confidence and risk checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2531-joint-budget/LAW.md) |
+| PC2532A | Controlled density interactions assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2532-parity-compiler/LAW.md) |
+| PC2532B | Five bits suffice and are necessary for fixed linear labels. | PROVED | DERIVED | [Proof](../03-research/phase-2532-parity-compiler/LAW.md) |
+| PC2532C | Routing preserves both target coherences. | PROVED | DERIVED | [Proof](../03-research/phase-2532-parity-compiler/LAW.md) |
+| PC2532D | Ten layers and up to 42 meter electrons suffice per bundle. | PROVED | DERIVED | [Proof](../03-research/phase-2532-parity-compiler/LAW.md) |
+| PC2532E | Joint error limits .10 and .0225 radians hold above .982008 confidence. | PROVED | DERIVED | [Proof](../03-research/phase-2532-parity-compiler/LAW.md) |
+| PC2532F | Rational controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2532-parity-compiler/LAW.md) |
+| MF2533A | One passive layer benchmark specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2533-matching-frontier/LAW.md) |
+| MF2533B | Weighted endpoint bound controls information. | PROVED | DERIVED | [Proof](../03-research/phase-2533-matching-frontier/LAW.md) |
+| MF2533C | Single matching ceiling below .034026 per trial. | PROVED | DERIVED | [Proof](../03-research/phase-2533-matching-frontier/LAW.md) |
+| MF2533D | At least 1.470 information ratio uniformly over phase. | PROVED | DERIVED | [Proof](../03-research/phase-2533-matching-frontier/LAW.md) |
+| MF2533E | Trial feedback cannot close the single-layer gap. | NO-GO | DERIVED | [Proof](../03-research/phase-2533-matching-frontier/LAW.md) |
+| MF2533F | 733 exact profiles checked. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2533-matching-frontier/LAW.md) |
+| CA2534A | Stationary matched channels assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2534-clocked-advantage/LAW.md) |
+| CA2534B | Two roles share an unknown complex gain. | PROVED | DERIVED | [Proof](../03-research/phase-2534-clocked-advantage/LAW.md) |
+| CA2534C | Clocked ratio exceeds 1.082 if the cycle ratio is at most 1.25. | PROVED | DERIVED | [Proof](../03-research/phase-2534-clocked-advantage/LAW.md) |
+| CA2534D | Joint errors at most .09 and .047 radians with failure below .004502. | PROVED | DERIVED | [Proof](../03-research/phase-2534-clocked-advantage/LAW.md) |
+| CA2534E | Role-specific phase can erase efficient information. | NO-GO | DERIVED | [Proof](../03-research/phase-2534-clocked-advantage/LAW.md) |
+| CA2534F | Exact controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2534-clocked-advantage/LAW.md) |
+| PW2535A | Two passive layers allowed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2535-passive-walsh/LAW.md) |
+| PW2535B | Two layers implement parallel conditional signs. | PROVED | DERIVED | [Proof](../03-research/phase-2535-passive-walsh/LAW.md) |
+| PW2535C | Walsh acceptance and visibility given by PW2535C. | PROVED | DERIVED | [Proof](../03-research/phase-2535-passive-walsh/LAW.md) |
+| PW2535D | Both efficient diagonal entries exceed .052188. | PROVED | DERIVED | [Proof](../03-research/phase-2535-passive-walsh/LAW.md) |
+| PW2535E | The passive one-layer ceiling fails at depth two. | NO-GO | DERIVED | [Proof](../03-research/phase-2535-passive-walsh/LAW.md) |
+| PW2535F | Exact rational controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2535-passive-walsh/LAW.md) |
+| CC2536A | Matched stationary sign channel assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2536-clock-crossover/LAW.md) |
+| CC2536B | Finite cycle information enclosed. | PROVED | DERIVED | [Proof](../03-research/phase-2536-clock-crossover/LAW.md) |
+| CC2536C | Both efficient matrices bounded on both sides. | PROVED | DERIVED | [Proof](../03-research/phase-2536-clock-crossover/LAW.md) |
+| CC2536D | Mean crossover in [1.586365,1.586366]. | PROVED | DERIVED | [Proof](../03-research/phase-2536-clock-crossover/LAW.md) |
+| CC2536E | Both angle pairs have finite confidence guarantees. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2536-clock-crossover/LAW.md) |
+| CC2536F | Neither receiver wins the mean for all timings. | NO-GO | DERIVED | [Proof](../03-research/phase-2536-clock-crossover/LAW.md) |
+| LC2537A | Trusted shift model specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2537-leakage-clock/LAW.md) |
+| LC2537B | Slope two can alias the Walsh line. | NO-GO | DERIVED | [Proof](../03-research/phase-2537-leakage-clock/LAW.md) |
+| LC2537C | Uniform grid metric enclosure holds. | PROVED | DERIVED | [Proof](../03-research/phase-2537-leakage-clock/LAW.md) |
+| LC2537D | Calibration projection remains controlled. | PROVED | DERIVED | [Proof](../03-research/phase-2537-leakage-clock/LAW.md) |
+| LC2537E | Mean crossover enclosed in [1.284168,1.957479]. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2537-leakage-clock/LAW.md) |
+| LC2537F | Gate tolerances suffice conditionally. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2537-leakage-clock/LAW.md) |
+| LC2537G | Optimal maximum wrapped step is 14 grid units. | PROVED | DERIVED | [Proof](../03-research/phase-2537-leakage-clock/LAW.md) |
+| TP2538A | Forty probes per axis and reader assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2538-translation-price/LAW.md) |
+| TP2538B | Displaced grid metric bounded. | PROVED | DERIVED | [Proof](../03-research/phase-2538-translation-price/LAW.md) |
+| TP2538C | Local loss factor bounded by 1+C/40. | PROVED | DERIVED | [Proof](../03-research/phase-2538-translation-price/LAW.md) |
+| TP2538D | Mean crossover enclosed in [1.252143,1.996104]. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2538-translation-price/LAW.md) |
+| TP2538E | At least 81 million independent probes needed for the specified test. | NO-GO | DERIVED | [Proof](../03-research/phase-2538-translation-price/LAW.md) |
+| TP2538F | Rational checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2538-translation-price/LAW.md) |
+| AC2539A | Forty probes per axis and visit assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2539-aggregate-calibration/LAW.md) |
+| AC2539B | False acceptance at mean ≥30 bounded by exp(−20/3). | PROVED | DERIVED | [Proof](../03-research/phase-2539-aggregate-calibration/LAW.md) |
+| AC2539C | Two radii follow from class wedges. | PROVED | DERIVED | [Proof](../03-research/phase-2539-aggregate-calibration/LAW.md) |
+| AC2539D | Both false report bounds below .007. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2539-aggregate-calibration/LAW.md) |
+| AC2539E | Unmatched paths can hide opposite signals. | NO-GO | DERIVED | [Proof](../03-research/phase-2539-aggregate-calibration/LAW.md) |
+| AC2539F | Rational checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2539-aggregate-calibration/LAW.md) |
+| PI2540A | Independent dark and sine records assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2540-pooled-information/LAW.md) |
+| PI2540B | False certificate below .05. | PROVED | DERIVED | [Proof](../03-research/phase-2540-pooled-information/LAW.md) |
+| PI2540C | Relative numerator norm error at most 65r. | PROVED | DERIVED | [Proof](../03-research/phase-2540-pooled-information/LAW.md) |
+| PI2540D | Contrast ordered at 40 and both directions at 1024 dark probes. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2540-pooled-information/LAW.md) |
+| PI2540E | Dark record lacks regularity at zero. | NO-GO | DERIVED | [Proof](../03-research/phase-2540-pooled-information/LAW.md) |
+| PI2540F | Rational checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2540-pooled-information/LAW.md) |
+| RQ2541A | Relative error at most .02 radians assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2541-relative-quadrature/LAW.md) |
+| RQ2541B | Score bias below qRa+3ε. | PROVED | DERIVED | [Proof](../03-research/phase-2541-relative-quadrature/LAW.md) |
+| RQ2541C | Uniform wedge bounds obtained. | PROVED | DERIVED | [Proof](../03-research/phase-2541-relative-quadrature/LAW.md) |
+| RQ2541D | Joint failure at most .001346 in 97660 bundles. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2541-relative-quadrature/LAW.md) |
+| RQ2541E | Worst failure at least half below .01 rad. | NO-GO | DERIVED | [Proof](../03-research/phase-2541-relative-quadrature/LAW.md) |
+| RQ2541F | Rational checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2541-relative-quadrature/LAW.md) |
+| TF2542A | Oriented step between π/3 and 2π/3 assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2542-three-setting-fibres/LAW.md) |
+| TF2542B | Ideal angles identified even at zero center. | PROVED | DERIVED | [Proof](../03-research/phase-2542-three-setting-fibres/LAW.md) |
+| TF2542C | Upper radius scales as leakage plus inverse square root of sample size. | PROVED | DERIVED | [Proof](../03-research/phase-2542-three-setting-fibres/LAW.md) |
+| TF2542D | Joint risk at most .003868 for 96000 bundles. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2542-three-setting-fibres/LAW.md) |
+| TF2542E | Matching leakage and sampling obstructions for one axis. | NO-GO | DERIVED | [Proof](../03-research/phase-2542-three-setting-fibres/LAW.md) |
+| TF2542F | Rational checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2542-three-setting-fibres/LAW.md) |
+| TA2543A | A separated first step and stationary response assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2543-two-axis-fibres/LAW.md) |
+| TA2543B | A 24-cell filter isolates each target. | PROVED | DERIVED | [Proof](../03-research/phase-2543-two-axis-fibres/LAW.md) |
+| TA2543C | Both angular fibres are stable for fixed separation. | PROVED | DERIVED | [Proof](../03-research/phase-2543-two-axis-fibres/LAW.md) |
+| TA2543D | Fixed confidence minimax order is inverse square root. | PROVED | DERIVED | [Proof](../03-research/phase-2543-two-axis-fibres/LAW.md) |
+| TA2543E | Two 120 degree steps permit identical laws at distinct contrasts. | NO-GO | DERIVED | [Proof](../03-research/phase-2543-two-axis-fibres/LAW.md) |
+| TA2543F | Spectral and gain checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2543-two-axis-fibres/LAW.md) |
+| BR2544A | 99328 bundles assumed with stable steps. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2544-binomial-reconstruction/LAW.md) |
+| BR2544B | Desired term exceeds .965^9 times nominal amplitude. | PROVED | DERIVED | [Proof](../03-research/phase-2544-binomial-reconstruction/LAW.md) |
+| BR2544C | Uniform joint risk bounded by summed Bernstein tails. | PROVED | DERIVED | [Proof](../03-research/phase-2544-binomial-reconstruction/LAW.md) |
+| BR2544D | Root sample rate away from resonance without channel fit. | PROVED | DERIVED | [Proof](../03-research/phase-2544-binomial-reconstruction/LAW.md) |
+| BR2544E | Direct weights alone need not be consistent. | NO-GO | DERIVED | [Proof](../03-research/phase-2544-binomial-reconstruction/LAW.md) |
+| BR2544F | Joint risk at most .007687 for radii .15 and .08. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2544-binomial-reconstruction/LAW.md) |
+| IE2545A | Bounded conditional hopping assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2545-interacting-echo/LAW.md) |
+| IE2545B | Wick defect equals one quarter of cosine variance. | PROVED | DERIVED | [Proof](../03-research/phase-2545-interacting-echo/LAW.md) |
+| IE2545C | Mean factors are 1−p and ip. | PROVED | DERIVED | [Proof](../03-research/phase-2545-interacting-echo/LAW.md) |
+| IE2545D | Each joint failure below .01 at the tested coupling. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2545-interacting-echo/LAW.md) |
+| IE2545E | Every reduced system readout admits classical phase simulation. | NO-GO | DERIVED | [Proof](../03-research/phase-2545-interacting-echo/LAW.md) |
+| IE2545F | Rational controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2545-interacting-echo/LAW.md) |
+| TK2546A | Independent bit and refined readout assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2546-three-kick-memory/LAW.md) |
+| TK2546B | Mean factors are one and 1−2p. | PROVED | DERIVED | [Proof](../03-research/phase-2546-three-kick-memory/LAW.md) |
+| TK2546C | Corrected gain is −p versus zero under exogenous noise. | PROVED | DERIVED | [Proof](../03-research/phase-2546-three-kick-memory/LAW.md) |
+| TK2546D | False rejection ≤.024311 and alternative combined failure ≤.007654. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2546-three-kick-memory/LAW.md) |
+| TK2546E | Random quadratic internal motion reproduces system records. | NO-GO | DERIVED | [Proof](../03-research/phase-2546-three-kick-memory/LAW.md) |
+| TK2546F | Rational checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2546-three-kick-memory/LAW.md) |
+| SD2547A | Independent preparation and isolated gate dynamics assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2547-spectator-degree/LAW.md) |
+| SD2547B | Nonempty selectors vanish for mixed quadratic motion. | PROVED | DERIVED | [Proof](../03-research/phase-2547-spectator-degree/LAW.md) |
+| SD2547C | First selector equals 1/π and all odd sizes survive. | PROVED | DERIVED | [Proof](../03-research/phase-2547-spectator-degree/LAW.md) |
+| SD2547D | Small-transfer false rejection ≤.028321 and combined failure ≤.033528. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2547-spectator-degree/LAW.md) |
+| SD2547E | Adaptive classical feedback simulates the records. | NO-GO | DERIVED | [Proof](../03-research/phase-2547-spectator-degree/LAW.md) |
+| SD2547F | Rational bounds pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2547-spectator-degree/LAW.md) |
+| DB2548A | Delayed disclosure and pair control assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2548-delayed-basis/LAW.md) |
+| DB2548B | Sharp early correlation ceiling is 1/√2. | PROVED | DERIVED | [Proof](../03-research/phase-2548-delayed-basis/LAW.md) |
+| DB2548C | Pilot correlation exceeds .98 versus zero for independent quadratic motion. | PROVED | DERIVED | [Proof](../03-research/phase-2548-delayed-basis/LAW.md) |
+| DB2548D | False rejection ≤.012327 and combined failure ≤.009835. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2548-delayed-basis/LAW.md) |
+| DB2548E | Late occupation feedback reproduces records. | NO-GO | DERIVED | [Proof](../03-research/phase-2548-delayed-basis/LAW.md) |
+| DB2548F | Rational checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2548-delayed-basis/LAW.md) |
+| CE2549A | Trusted parity hardware and independent settings assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2549-coherent-eraser/LAW.md) |
+| CE2549B | Dephased Bell pair has coherence above .98. | PROVED | DERIVED | [Proof](../03-research/phase-2549-coherent-eraser/LAW.md) |
+| CE2549C | Local ceiling 1/2 and Gaussian ceiling 1/(2√2). | PROVED | DERIVED | [Proof](../03-research/phase-2549-coherent-eraser/LAW.md) |
+| CE2549D | False rejection ≤.007477 and combined failure ≤.019961. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2549-coherent-eraser/LAW.md) |
+| CE2549E | Alternative entangling circuit reproduces pilots. | NO-GO | DERIVED | [Proof](../03-research/phase-2549-coherent-eraser/LAW.md) |
+| CE2549F | Rational checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2549-coherent-eraser/LAW.md) |
+| SB2550A | Coherent number-preserving decoder assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2550-shared-bell-record/LAW.md) |
+| SB2550B | Both lines survive as output coherences. | PROVED | DERIVED | [Proof](../03-research/phase-2550-shared-bell-record/LAW.md) |
+| SB2550C | Conditional score mean tracks each phase. | PROVED | DERIVED | [Proof](../03-research/phase-2550-shared-bell-record/LAW.md) |
+| SB2550D | False rejection ≤.007214 and combined failure ≤.001925. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2550-shared-bell-record/LAW.md) |
+| SB2550E | Direct isometry reproduces analyzer inputs. | NO-GO | DERIVED | [Proof](../03-research/phase-2550-shared-bell-record/LAW.md) |
+| SB2550F | Rational checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2550-shared-bell-record/LAW.md) |
+| CD2551A | Independent .998 splitter detection assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2551-coherent-decoder/LAW.md) |
+| CD2551B | Ideal decoder implements a path isometry. | PROVED | DERIVED | [Proof](../03-research/phase-2551-coherent-decoder/LAW.md) |
+| CD2551C | Score bias below .007619. | PROVED | DERIVED | [Proof](../03-research/phase-2551-coherent-decoder/LAW.md) |
+| CD2551D | Combined failure ≤.019435. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2551-coherent-decoder/LAW.md) |
+| CD2551E | Missing correction erases phase. | NO-GO | DERIVED | [Proof](../03-research/phase-2551-coherent-decoder/LAW.md) |
+| CD2551F | Rational checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2551-coherent-decoder/LAW.md) |
+| NR2552A | Tracial bank and ideal meter detection assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2552-charge-eraser/LAW.md) |
+| NR2552B | Sharp closed-bank success 1−2^(1−m). | PROVED | DERIVED | [Proof](../03-research/phase-2552-charge-eraser/LAW.md) |
+| NR2552C | Six tail modes preserve visibility above .98. | PROVED | DERIVED | [Proof](../03-research/phase-2552-charge-eraser/LAW.md) |
+| NR2552D | Combined failure ≤.022084. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2552-charge-eraser/LAW.md) |
+| NR2552E | Half the unfiltered pair weight cannot entangle. | NO-GO | DERIVED | [Proof](../03-research/phase-2552-charge-eraser/LAW.md) |
+| NR2552F | Rational checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2552-charge-eraser/LAW.md) |
+| RM2553A | Independent erasure and reversal assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2553-repeated-meters/LAW.md) |
+| RM2553B | Stopped instrument bounded by exit and timeout risk. | PROVED | DERIVED | [Proof](../03-research/phase-2553-repeated-meters/LAW.md) |
+| RM2553C | Expected isolated cost at least 3.119412 at computed risk. | PROVED | DERIVED | [Proof](../03-research/phase-2553-repeated-meters/LAW.md) |
+| RM2553D | Combined failure ≤.020116. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2553-repeated-meters/LAW.md) |
+| RM2553E | Common report faults allow .02 irreducible fair-bit error. | NO-GO | DERIVED | [Proof](../03-research/phase-2553-repeated-meters/LAW.md) |
+| RM2553F | Rational checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2553-repeated-meters/LAW.md) |
+| CP2554A | Independent group budgets assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2554-collective-checks/LAW.md) |
+| CP2554B | Undetected first-pass errors require two failures. | PROVED | DERIVED | [Proof](../03-research/phase-2554-collective-checks/LAW.md) |
+| CP2554C | Overflow bounded by two concentration tails. | PROVED | DERIVED | [Proof](../03-research/phase-2554-collective-checks/LAW.md) |
+| CP2554D | Joint failure ≤.015698. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2554-collective-checks/LAW.md) |
+| CP2554E | Isolated calls ≥24.955296 versus collective ≤18.756. | NO-GO | DERIVED | [Proof](../03-research/phase-2554-collective-checks/LAW.md) |
+| CP2554F | Rational checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2554-collective-checks/LAW.md) |
+| DC2555A | Central equatorial control allowed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2555-direct-control/LAW.md) |
+| DC2555B | Calibrated adaptive product transcript simulated. | PROVED | DERIVED | [Proof](../03-research/phase-2555-direct-control/LAW.md) |
+| DC2555C | Sharp matched multiplier d times squared gain. | PROVED | DERIVED | [Proof](../03-research/phase-2555-direct-control/LAW.md) |
+| DC2555D | Joint failure ≤.009727 at .09 radians. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2555-direct-control/LAW.md) |
+| DC2555E | Independent attachment cannot prove strict advantage over direct controls. | NO-GO | DERIVED | [Proof](../03-research/phase-2555-direct-control/LAW.md) |
+| DC2555F | Rational checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2555-direct-control/LAW.md) |
+| SM2556A | Upstream density phases assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2556-sea-mask/LAW.md) |
+| SM2556B | Four translation points necessary and sufficient. | PROVED | DERIVED | [Proof](../03-research/phase-2556-sea-mask/LAW.md) |
+| SM2556C | Signal-only worst success ≤.130461. | PROVED | DERIVED | [Proof](../03-research/phase-2556-sea-mask/LAW.md) |
+| SM2556D | Joint worst success ≥.979489. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2556-sea-mask/LAW.md) |
+| SM2556E | Classical randomization reproduces the experiment. | NO-GO | DERIVED | [Proof](../03-research/phase-2556-sea-mask/LAW.md) |
+| SM2556F | Rational checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2556-sea-mask/LAW.md) |
+| SC2557A | Positive-band incidence assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2557-chiral-crossing/LAW.md) |
+| SC2557B | Finite approximation costs at most .001 under the length condition. | PROVED | DERIVED | [Proof](../03-research/phase-2557-chiral-crossing/LAW.md) |
+| SC2557C | Signal-only success ≤.004819 in worst case. | PROVED | DERIVED | [Proof](../03-research/phase-2557-chiral-crossing/LAW.md) |
+| SC2557D | Joint failure ≤.035853. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2557-chiral-crossing/LAW.md) |
+| SC2557E | Common equal coupling preserves contrast. | NO-GO | DERIVED | [Proof](../03-research/phase-2557-chiral-crossing/LAW.md) |
+| SC2557F | Rational checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2557-chiral-crossing/LAW.md) |
+| FC2558A | Finite-depth independent channels assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2558-filled-crossing/LAW.md) |
+| FC2558B | Static coupling has a finite-region approximation. | PROVED | DERIVED | [Proof](../03-research/phase-2558-filled-crossing/LAW.md) |
+| FC2558C | Uniform signal-only contraction derived. | PROVED | DERIVED | [Proof](../03-research/phase-2558-filled-crossing/LAW.md) |
+| FC2558D | Joint failure ≤.033408 versus signal-only worst success ≤.005377. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2558-filled-crossing/LAW.md) |
+| FC2558E | Fixed raw count capacity saturates. | NO-GO | DERIVED | [Proof](../03-research/phase-2558-filled-crossing/LAW.md) |
+| FC2558F | Rational checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2558-filled-crossing/LAW.md) |
+| SC2559A | Global co-rotating control assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2559-smooth-current/LAW.md) |
+| SC2559B | Two-edge characteristic error below 10^−100 in range. | PROVED | DERIVED | [Proof](../03-research/phase-2559-smooth-current/LAW.md) |
+| SC2559C | Finite readout gain exceeds .927670. | PROVED | DERIVED | [Proof](../03-research/phase-2559-smooth-current/LAW.md) |
+| SC2559D | Joint failure ≤.028003 versus signal-only worst success ≤.003812. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2559-smooth-current/LAW.md) |
+| SC2559E | Naive convergence and bounded thinned variance fail. | NO-GO | DERIVED | [Proof](../03-research/phase-2559-smooth-current/LAW.md) |
+| SC2559F | Rational checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2559-smooth-current/LAW.md) |
+| CL2560A | Exact interaction-picture controls assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2560-current-loop/LAW.md) |
+| CL2560B | Identity versus controlled Z. | PROVED | DERIVED | [Proof](../03-research/phase-2560-current-loop/LAW.md) |
+| CL2560C | At least 32 filled levels give norm error below 10^−7. | PROVED | DERIVED | [Proof](../03-research/phase-2560-current-loop/LAW.md) |
+| CL2560D | Combined failure ≤.008247. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2560-current-loop/LAW.md) |
+| CL2560E | Endpoint cannot identify a unique mediator. | NO-GO | DERIVED | [Proof](../03-research/phase-2560-current-loop/LAW.md) |
+| CL2560F | Rational checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2560-current-loop/LAW.md) |
+| LC2561A | Signed conditional density drives assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2561-local-current/LAW.md) |
+| LC2561B | Full ladder averaging error bounded explicitly. | PROVED | DERIVED | [Proof](../03-research/phase-2561-local-current/LAW.md) |
+| LC2561C | Both boundaries controlled at grade 32. | PROVED | DERIVED | [Proof](../03-research/phase-2561-local-current/LAW.md) |
+| LC2561D | Combined failure ≤.008490. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2561-local-current/LAW.md) |
+| LC2561E | Single transition reproduces ideal endpoint. | NO-GO | DERIVED | [Proof](../03-research/phase-2561-local-current/LAW.md) |
+| LC2561F | Rational checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2561-local-current/LAW.md) |
+| SL2562A | Inverse drives and trusted controls assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2562-signed-loop/LAW.md) |
+| SL2562B | Any common two-level blocks give mean ≤1/4 before errors. | PROVED | DERIVED | [Proof](../03-research/phase-2562-signed-loop/LAW.md) |
+| SL2562C | Nominal detected mean .485. | PROVED | DERIVED | [Proof](../03-research/phase-2562-signed-loop/LAW.md) |
+| SL2562D | Rival false rejection ≤.000044 and combined failure ≤.008492. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2562-signed-loop/LAW.md) |
+| SL2562E | Four levels reproduce both settings. | NO-GO | DERIVED | [Proof](../03-research/phase-2562-signed-loop/LAW.md) |
+| SL2562F | Rational checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2562-signed-loop/LAW.md) |
+| LD2563A | Exact Weyl drives assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2563-loop-dimension/LAW.md) |
+| LD2563B | Minimum three for signed data. | PROVED | DERIVED | [Proof](../03-research/phase-2563-loop-dimension/LAW.md) |
+| LD2563C | Mean bounded by sqrt(d/m), perfect minimum m. | PROVED | DERIVED | [Proof](../03-research/phase-2563-loop-dimension/LAW.md) |
+| LD2563D | Each risk below 340 ppm under stated margins. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2563-loop-dimension/LAW.md) |
+| LD2563E | Finite clock simulates rational grid. | NO-GO | DERIVED | [Proof](../03-research/phase-2563-loop-dimension/LAW.md) |
+| LD2563F | Exact checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2563-loop-dimension/LAW.md) |
+| GC2564A | Setting-blind exponential loss assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2564-grid-cost/LAW.md) |
+| GC2564B | Three-level mean at most sqrt(.75)+.01. | PROVED | DERIVED | [Proof](../03-research/phase-2564-grid-cost/LAW.md) |
+| GC2564C | Storage and drive penalties scale as cR+b/R. | PROVED | DERIVED | [Proof](../03-research/phase-2564-grid-cost/LAW.md) |
+| GC2564D | Mean above .96 under specified lifetime. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2564-grid-cost/LAW.md) |
+| GC2564E | At gamma D at least .09 the mean misses .92. | NO-GO | DERIVED | [Proof](../03-research/phase-2564-grid-cost/LAW.md) |
+| GC2564F | Cost checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2564-grid-cost/LAW.md) |
+| SG2565A | Matched input and axes assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2565-shared-grid/LAW.md) |
+| SG2565B | Both phase and complex response identified for v positive. | PROVED | DERIVED | [Proof](../03-research/phase-2565-shared-grid/LAW.md) |
+| SG2565C | Local information supremum v²/2 with open complex nuisance. | PROVED | DERIVED | [Proof](../03-research/phase-2565-shared-grid/LAW.md) |
+| SG2565D | Joint failure below .0021 for stated confidence procedure. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2565-shared-grid/LAW.md) |
+| SG2565E | No improvement over direct optimum. | NO-GO | DERIVED | [Proof](../03-research/phase-2565-shared-grid/LAW.md) |
+| SG2565F | Rational controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2565-shared-grid/LAW.md) |
+| RG2566A | Stationary matched responses assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2566-resolved-grid/LAW.md) |
+| RG2566B | Physical open response patches exist. | PROVED | DERIVED | [Proof](../03-research/phase-2566-resolved-grid/LAW.md) |
+| RG2566C | Identity fraction plus harmonic active terms. | PROVED | DERIVED | [Proof](../03-research/phase-2566-resolved-grid/LAW.md) |
+| RG2566D | Only reduced price wins among these allocations. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2566-resolved-grid/LAW.md) |
+| RG2566E | No gain if all squared standard contrasts are at most p v². | NO-GO | DERIVED | [Proof](../03-research/phase-2566-resolved-grid/LAW.md) |
+| RG2566F | Rational controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2566-resolved-grid/LAW.md) |
+| AG2567A | Matched fresh states and inverse drives assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2567-adjoint-grid/LAW.md) |
+| AG2567B | Known-response local bound attained in the limit. | PROVED | DERIVED | [Proof](../03-research/phase-2567-adjoint-grid/LAW.md) |
+| AG2567C | Pointwise efficiency with signal pilots. | PROVED | DERIVED | [Proof](../03-research/phase-2567-adjoint-grid/LAW.md) |
+| AG2567D | Joint failure below .00078 under stated contrasts. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2567-adjoint-grid/LAW.md) |
+| AG2567E | Open reverse bias destroys active efficient gain. | NO-GO | DERIVED | [Proof](../03-research/phase-2567-adjoint-grid/LAW.md) |
+| AG2567F | Rational controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2567-adjoint-grid/LAW.md) |
+| PT2568A | Private matched controls assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2568-pair-twirl/LAW.md) |
+| PT2568B | Mean x² Re g for arbitrary fixed pair channel. | PROVED | DERIVED | [Proof](../03-research/phase-2568-pair-twirl/LAW.md) |
+| PT2568C | Common dephasing may preserve full transfer. | PROVED | DERIVED | [Proof](../03-research/phase-2568-pair-twirl/LAW.md) |
+| PT2568D | Joint failure below .000264 under stated margins. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2568-pair-twirl/LAW.md) |
+| PT2568E | Sign or swap errors confound phase in the pair score. | NO-GO | DERIVED | [Proof](../03-research/phase-2568-pair-twirl/LAW.md) |
+| PT2568F | Rational checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2568-pair-twirl/LAW.md) |
+| PI2569A | Retained balanced pair assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2569-pair-information/LAW.md) |
+| PI2569B | Separable pair phase ceiling 4t² attained locally. | PROVED | DERIVED | [Proof](../03-research/phase-2569-pair-information/LAW.md) |
+| PI2569C | Joint ceiling 4t²/p attained by compatible counters. | PROVED | DERIVED | [Proof](../03-research/phase-2569-pair-information/LAW.md) |
+| PI2569D | Ratio two at half odd mass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2569-pair-information/LAW.md) |
+| PI2569E | Ratio four possible and no strict interaction witness. | NO-GO | DERIVED | [Proof](../03-research/phase-2569-pair-information/LAW.md) |
+| PI2569F | Exact controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2569-pair-information/LAW.md) |
+| OC2570A | Independent labels and number resolution assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2570-overlap-cost/LAW.md) |
+| OC2570B | Even split sign estimates exchange overlap. | PROVED | DERIVED | [Proof](../03-research/phase-2570-overlap-cost/LAW.md) |
+| OC2570C | Ratio κ²/p with simultaneous calibration. | PROVED | DERIVED | [Proof](../03-research/phase-2570-overlap-cost/LAW.md) |
+| OC2570D | Joint error below .000132 for stated certificate. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2570-overlap-cost/LAW.md) |
+| OC2570E | Same counts allow ratios 1.62 and .72. | NO-GO | DERIVED | [Proof](../03-research/phase-2570-overlap-cost/LAW.md) |
+| OC2570F | Exact controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2570-overlap-cost/LAW.md) |
+| RA2571A | Trusted origin assumed for calibration. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2571-rail-audit/LAW.md) |
+| RA2571B | Exact two-focus contrast region. | PROVED | DERIVED | [Proof](../03-research/phase-2571-rail-audit/LAW.md) |
+| RA2571C | Fixed-response ratio abs(y)²/(p x²). | PROVED | DERIVED | [Proof](../03-research/phase-2571-rail-audit/LAW.md) |
+| RA2571D | Both specified risks below .005. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2571-rail-audit/LAW.md) |
+| RA2571E | Unknown angle removes active information locally. | NO-GO | DERIVED | [Proof](../03-research/phase-2571-rail-audit/LAW.md) |
+| RA2571F | Rational controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2571-rail-audit/LAW.md) |
+| PE2572A | Stationary standards assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2572-paid-exchange/LAW.md) |
+| PE2572B | Best local rate max(x²,r²/(4p)). | PROVED | DERIVED | [Proof](../03-research/phase-2572-paid-exchange/LAW.md) |
+| PE2572C | Finite chord risk comparison for unknown phases. | PROVED | DERIVED | [Proof](../03-research/phase-2572-paid-exchange/LAW.md) |
+| PE2572D | Risk ratio below .784 for stated family. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2572-paid-exchange/LAW.md) |
+| PE2572E | Free drift gives four-port minimax risk two. | NO-GO | DERIVED | [Proof](../03-research/phase-2572-paid-exchange/LAW.md) |
+| PE2572F | Rational controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2572-paid-exchange/LAW.md) |
+| SS2573A | Classical common randomness assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2573-separable-source/LAW.md) |
+| SS2573B | Original strong point needs no inter-source entanglement. | PROVED | DERIVED | [Proof](../03-research/phase-2573-separable-source/LAW.md) |
+| SS2573C | Full separability iff abs(y)+abs(x−y)≤.5 for balanced contrasts. | PROVED | DERIVED | [Proof](../03-research/phase-2573-separable-source/LAW.md) |
+| SS2573D | Paid ratio below .577 against rail-only separable strategies. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2573-separable-source/LAW.md) |
+| SS2573E | Label-aware local rate exceeds four-port rate in the example. | NO-GO | DERIVED | [Proof](../03-research/phase-2573-separable-source/LAW.md) |
+| SS2573F | Rational controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2573-separable-source/LAW.md) |
+| HE2574A | PPT memory and ideal banks assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2574-hidden-exchange/LAW.md) |
+| HE2574B | Fringe a/2 with phase-blind marginal inputs. | PROVED | DERIVED | [Proof](../03-research/phase-2574-hidden-exchange/LAW.md) |
+| HE2574C | PPT phase information at most T a²/(2d). | PROVED | DERIVED | [Proof](../03-research/phase-2574-hidden-exchange/LAW.md) |
+| HE2574D | Paid minimax ratio below .418. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2574-hidden-exchange/LAW.md) |
+| HE2574E | Disclosure destroys dimension suppression. | NO-GO | DERIVED | [Proof](../03-research/phase-2574-hidden-exchange/LAW.md) |
+| HE2574F | Exact controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2574-hidden-exchange/LAW.md) |
+| LE2575A | Stationary delay and independent survival assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2575-leaked-exchange/LAW.md) |
+| LE2575B | Transpose multiplier bounded by output count. | PROVED | DERIVED | [Proof](../03-research/phase-2575-leaked-exchange/LAW.md) |
+| LE2575C | Transposed information a²/(d+1). | PROVED | DERIVED | [Proof](../03-research/phase-2575-leaked-exchange/LAW.md) |
+| LE2575D | Risk ratio below .927 for stated alternatives. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2575-leaked-exchange/LAW.md) |
+| LE2575E | Equal bits give different local capabilities. | NO-GO | DERIVED | [Proof](../03-research/phase-2575-leaked-exchange/LAW.md) |
+| LE2575F | Exact controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2575-leaked-exchange/LAW.md) |
+| AF2576A | Independent flags and unknown common offset assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2576-arbitrary-flags/LAW.md) |
+| AF2576B | Transposed information lies between H and H/(1−a²). | PROVED | DERIVED | [Proof](../03-research/phase-2576-arbitrary-flags/LAW.md) |
+| AF2576C | Paid risk at least 1/(1+TC/4). | PROVED | DERIVED | [Proof](../03-research/phase-2576-arbitrary-flags/LAW.md) |
+| AF2576D | Any binary flag gives ratio below .645. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2576-arbitrary-flags/LAW.md) |
+| AF2576E | Diagonal formula is not a general upper bound. | NO-GO | DERIVED | [Proof](../03-research/phase-2576-arbitrary-flags/LAW.md) |
+| AF2576F | Exact controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2576-arbitrary-flags/LAW.md) |
+| FM2577A | Classical stationary memory assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2577-frequency-memory/LAW.md) |
+| FM2577B | Local risk bounded by disclosed run information. | PROVED | DERIVED | [Proof](../03-research/phase-2577-frequency-memory/LAW.md) |
+| FM2577C | Weighted tail exponent retains squared refresh factor. | PROVED | DERIVED | [Proof](../03-research/phase-2577-frequency-memory/LAW.md) |
+| FM2577D | Ratio below .875 through .015 copy probability. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2577-frequency-memory/LAW.md) |
+| FM2577E | Frozen source violates independent information ceiling. | NO-GO | DERIVED | [Proof](../03-research/phase-2577-frequency-memory/LAW.md) |
+| FM2577F | Exact controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2577-frequency-memory/LAW.md) |
+| CB2578A | Positive real overlap assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2578-coherent-bath/LAW.md) |
+| CB2578B | Conditional vector stays aligned with phase. | PROVED | DERIVED | [Proof](../03-research/phase-2578-coherent-bath/LAW.md) |
+| CB2578C | Martingale risk bound without mixing. | PROVED | DERIVED | [Proof](../03-research/phase-2578-coherent-bath/LAW.md) |
+| CB2578D | Ratio below .705 at specified margins. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2578-coherent-bath/LAW.md) |
+| CB2578E | Orthogonal records can erase phase. | NO-GO | DERIVED | [Proof](../03-research/phase-2578-coherent-bath/LAW.md) |
+| CB2578F | Exact controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2578-coherent-bath/LAW.md) |
+| SB2579A | Uniform complement overlap assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2579-shared-bath/LAW.md) |
+| SB2579B | Reduced channel is a mixture of local phase products. | PROVED | DERIVED | [Proof](../03-research/phase-2579-shared-bath/LAW.md) |
+| SB2579C | Noncommuting example has overlap 16/17. | PROVED | DERIVED | [Proof](../03-research/phase-2579-shared-bath/LAW.md) |
+| SB2579D | Risk ratio below .564 in stated model. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2579-shared-bath/LAW.md) |
+| SB2579E | Flagged channel can entangle product inputs. | NO-GO | DERIVED | [Proof](../03-research/phase-2579-shared-bath/LAW.md) |
+| SB2579F | Exact controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2579-shared-bath/LAW.md) |
+| PH2580A | Scalar complement phases assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2580-public-history/LAW.md) |
+| PH2580B | Source-specific local simulation survives public routing. | PROVED | DERIVED | [Proof](../03-research/phase-2580-public-history/LAW.md) |
+| PH2580C | Constant differential shift cancels on standards. | PROVED | DERIVED | [Proof](../03-research/phase-2580-public-history/LAW.md) |
+| PH2580D | Ratio below .501 under stated conditions. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2580-public-history/LAW.md) |
+| PH2580E | High overlap admits negative partial transpose on hidden source. | NO-GO | DERIVED | [Proof](../03-research/phase-2580-public-history/LAW.md) |
+| PH2580F | Exact controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2580-public-history/LAW.md) |
+| SR2581A | Independent two-slot blocks assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2581-signed-risk/LAW.md) |
+| SR2581B | One negative eigenvalue per block. | PROVED | DERIVED | [Proof](../03-research/phase-2581-signed-risk/LAW.md) |
+| SR2581C | Signed correction scales as (M−1)/k². | PROVED | DERIVED | [Proof](../03-research/phase-2581-signed-risk/LAW.md) |
+| SR2581D | Local risk above .01 and joint below .0044. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2581-signed-risk/LAW.md) |
+| SR2581E | Transpose cannot serve as an unrestricted state. | NO-GO | DERIVED | [Proof](../03-research/phase-2581-signed-risk/LAW.md) |
+| SR2581F | Exact controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2581-signed-risk/LAW.md) |
+| BS2582A | Common unknown feedback assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2582-both-slots/LAW.md) |
+| BS2582B | Common transfer H cancels in angle difference. | PROVED | DERIVED | [Proof](../03-research/phase-2582-both-slots/LAW.md) |
+| BS2582C | Ideal paid information T a²/8. | PROVED | DERIVED | [Proof](../03-research/phase-2582-both-slots/LAW.md) |
+| BS2582D | Risk upper below .00216 after initial miss. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2582-both-slots/LAW.md) |
+| BS2582E | Unmatched feedback biases pooling. | NO-GO | DERIVED | [Proof](../03-research/phase-2582-both-slots/LAW.md) |
+| BS2582F | Exact controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2582-both-slots/LAW.md) |
+| PD2583A | Independent loss and common baseline assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2583-parity-drift/LAW.md) |
+| PD2583B | Mean independent of odd feedback. | PROVED | DERIVED | [Proof](../03-research/phase-2583-parity-drift/LAW.md) |
+| PD2583C | Sharp tagged local rate N p q²(1+A)/4. | PROVED | DERIVED | [Proof](../03-research/phase-2583-parity-drift/LAW.md) |
+| PD2583D | Risk below .00220 under preset feedback. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2583-parity-drift/LAW.md) |
+| PD2583E | Free baseline destroys identifiability. | NO-GO | DERIVED | [Proof](../03-research/phase-2583-parity-drift/LAW.md) |
+| PD2583F | Exact controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2583-parity-drift/LAW.md) |
+| RO2584A | Baseline independent of order assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2584-random-order/LAW.md) |
+| RO2584B | Real transfer equals mean cosine times squared contrast. | PROVED | DERIVED | [Proof](../03-research/phase-2584-random-order/LAW.md) |
+| RO2584C | Uniform finite bound for positive cosine mean. | PROVED | DERIVED | [Proof](../03-research/phase-2584-random-order/LAW.md) |
+| RO2584D | Risk below .00889 for RMS at most .8 radians. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2584-random-order/LAW.md) |
+| RO2584E | Zero cosine permits minimax risk two. | NO-GO | DERIVED | [Proof](../03-research/phase-2584-random-order/LAW.md) |
+| RO2584F | Rational controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2584-random-order/LAW.md) |
+| IR2585A | Shared baseline within each block assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2585-intrablock-reference/LAW.md) |
+| IR2585B | Relative harmonic weights 1/8 and 1/(8d²). | PROVED | DERIVED | [Proof](../03-research/phase-2585-intrablock-reference/LAW.md) |
+| IR2585C | Local risk at least twice the all-blind weight. | PROVED | DERIVED | [Proof](../03-research/phase-2585-intrablock-reference/LAW.md) |
+| IR2585D | Ratio below .002832 for stated family. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2585-intrablock-reference/LAW.md) |
+| IR2585E | Mean cosine zero admits minimax risk two. | NO-GO | DERIVED | [Proof](../03-research/phase-2585-intrablock-reference/LAW.md) |
+| IR2585F | Exact controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2585-intrablock-reference/LAW.md) |
+| OD2586A | Classical origin logs assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2586-origin-disclosure/LAW.md) |
+| OD2586B | Worst local risk at least 1/126. | PROVED | DERIVED | [Proof](../03-research/phase-2586-origin-disclosure/LAW.md) |
+| OD2586C | Local information order h/d + 1/d² at fixed contrast. | PROVED | DERIVED | [Proof](../03-research/phase-2586-origin-disclosure/LAW.md) |
+| OD2586D | Risk ratio below .590. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2586-origin-disclosure/LAW.md) |
+| OD2586E | Equal bits give different dimension orders. | NO-GO | DERIVED | [Proof](../03-research/phase-2586-origin-disclosure/LAW.md) |
+| OD2586F | Rational controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2586-origin-disclosure/LAW.md) |
+| PT2587A | Known phase kernel and matched packets assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2587-phase-triangle/LAW.md) |
+| PT2587B | Exactly one shift per unanchored component. | PROVED | DERIVED | [Proof](../03-research/phase-2587-phase-triangle/LAW.md) |
+| PT2587C | Symmetric Holevo functional equals weighted inverse score trace. | PROVED | DERIVED | [Proof](../03-research/phase-2587-phase-triangle/LAW.md) |
+| PT2587D | Ideal example fixed fraction 543/1972. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2587-phase-triangle/LAW.md) |
+| PT2587E | Common signal phase becomes invisible. | NO-GO | DERIVED | [Proof](../03-research/phase-2587-phase-triangle/LAW.md) |
+| PT2587F | Exact controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2587-phase-triangle/LAW.md) |
+| CT2588A | Second edge strength at least κ assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2588-calibrated-triangle/LAW.md) |
+| CT2588B | Finite fixed-count risk upper bound. | PROVED | DERIVED | [Proof](../03-research/phase-2588-calibrated-triangle/LAW.md) |
+| CT2588C | Collective and fixed minimax rates match up to constants. | PROVED | DERIVED | [Proof](../03-research/phase-2588-calibrated-triangle/LAW.md) |
+| CT2588D | Symmetric efficient matrices scale by nm/(n+m). | PROVED | DERIVED | [Proof](../03-research/phase-2588-calibrated-triangle/LAW.md) |
+| CT2588E | Free relative drift prevents consistency. | NO-GO | DERIVED | [Proof](../03-research/phase-2588-calibrated-triangle/LAW.md) |
+| CT2588F | Exact examples pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2588-calibrated-triangle/LAW.md) |
+| ST2589A | Independent sea and mode densities assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2589-sea-triangle/LAW.md) |
+| ST2589B | Two determinant coefficients govern each edge. | PROVED | DERIVED | [Proof](../03-research/phase-2589-sea-triangle/LAW.md) |
+| ST2589C | Resolved settings attain quantum fibres. | PROVED | DERIVED | [Proof](../03-research/phase-2589-sea-triangle/LAW.md) |
+| ST2589D | Slot one is hidden then recovered at all finite temperatures. | PROVED | DERIVED | [Proof](../03-research/phase-2589-sea-triangle/LAW.md) |
+| ST2589E | Pointwise recovery is not uniform at high temperature. | NO-GO | DERIVED | [Proof](../03-research/phase-2589-sea-triangle/LAW.md) |
+| ST2589F | Exact controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2589-sea-triangle/LAW.md) |
+| TP2590A | Common offsets and matched retention assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2590-triple-price/LAW.md) |
+| TP2590B | Calibrated Holevo cost equals inverse efficient score trace. | PROVED | DERIVED | [Proof](../03-research/phase-2590-triple-price/LAW.md) |
+| TP2590C | Rates match at w cubed and w squared. | PROVED | DERIVED | [Proof](../03-research/phase-2590-triple-price/LAW.md) |
+| TP2590D | Rational score checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2590-triple-price/LAW.md) |
+| TP2590E | Hidden rate improves to fifth power of survival. | NO-GO | DERIVED | [Proof](../03-research/phase-2590-triple-price/LAW.md) |
+| TP2590F | Exact controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2590-triple-price/LAW.md) |
+| FC2591A | Capture precedes receiver action. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2591-full-capture/LAW.md) |
+| FC2591B | Three orthogonal types per slot exhaust the output. | PROVED | DERIVED | [Proof](../03-research/phase-2591-full-capture/LAW.md) |
+| FC2591C | Optimal powers five and four with paid calibration. | PROVED | DERIVED | [Proof](../03-research/phase-2591-full-capture/LAW.md) |
+| FC2591D | Sector weights checked exactly. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2591-full-capture/LAW.md) |
+| FC2591E | Crossover at squared detuning of order efficiency. | NO-GO | DERIVED | [Proof](../03-research/phase-2591-full-capture/LAW.md) |
+| FC2591F | Exact controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2591-full-capture/LAW.md) |
+| OD2592A | Common control access assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2592-order-dominance/LAW.md) |
+| OD2592B | Both 01 terms have equal positive contrast. | PROVED | DERIVED | [Proof](../03-research/phase-2592-order-dominance/LAW.md) |
+| OD2592C | Strict dominance for intermediate survival. | PROVED | DERIVED | [Proof](../03-research/phase-2592-order-dominance/LAW.md) |
+| OD2592D | First diagonal ratio 40003/4003 at example. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2592-order-dominance/LAW.md) |
+| OD2592E | Diagonal controls cannot improve fourth power. | NO-GO | DERIVED | [Proof](../03-research/phase-2592-order-dominance/LAW.md) |
+| OD2592F | Rational checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2592-order-dominance/LAW.md) |
+| RC2593A | Extra passive routing assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2593-rotated-control/LAW.md) |
+| RC2593B | Information at most order three at fixed dimension. | PROVED | DERIVED | [Proof](../03-research/phase-2593-rotated-control/LAW.md) |
+| RC2593C | Third order is achievable for both coordinates. | PROVED | DERIVED | [Proof](../03-research/phase-2593-rotated-control/LAW.md) |
+| RC2593D | First-phase crossover 1/(2d²). | NUMERICAL | DERIVED | [Proof](../03-research/phase-2593-rotated-control/LAW.md) |
+| RC2593E | Binary linearization fails at two. | NO-GO | DERIVED | [Proof](../03-research/phase-2593-rotated-control/LAW.md) |
+| RC2593F | Exact controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2593-rotated-control/LAW.md) |
+| BE2594A | Frequency-blind paths assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2594-bank-exchange/LAW.md) |
+| BE2594B | Information ≤4320η³ per coordinate. | PROVED | DERIVED | [Proof](../03-research/phase-2594-bank-exchange/LAW.md) |
+| BE2594C | Matched minimax order uniform in d. | PROVED | DERIVED | [Proof](../03-research/phase-2594-bank-exchange/LAW.md) |
+| BE2594D | Ratio 25/24 at efficiency 4/5. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2594-bank-exchange/LAW.md) |
+| BE2594E | Orthogonal mismatch permits double occupancy. | NO-GO | DERIVED | [Proof](../03-research/phase-2594-bank-exchange/LAW.md) |
+| BE2594F | Rational examples pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2594-bank-exchange/LAW.md) |
+| PM2595A | Double occupation requires linear coupling. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2595-mismatch/LAW.md) |
+| PM2595B | K sets mean and H sets noise. | PROVED | DERIVED | [Proof](../03-research/phase-2595-mismatch/LAW.md) |
+| PM2595C | Efficient information nmJ/(n+m) at quadrature. | PROVED | DERIVED | [Proof](../03-research/phase-2595-mismatch/LAW.md) |
+| PM2595D | Threshold between .992 and .993 at efficiency .8. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2595-mismatch/LAW.md) |
+| PM2595E | Squared chord risk at least sin²δ under offset ambiguity. | NO-GO | DERIVED | [Proof](../03-research/phase-2595-mismatch/LAW.md) |
+| PM2595F | Rational bracket passes. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2595-mismatch/LAW.md) |
+| CP2596A | Score drift exogenous. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2596-coherence-price/LAW.md) |
+| CP2596B | Adaptive information capped by min(TJ,8T(B−1)J²/3). | PROVED | DERIVED | [Proof](../03-research/phase-2596-coherence-price/LAW.md) |
+| CP2596C | Matching risk order at fixed arc width. | PROVED | DERIVED | [Proof](../03-research/phase-2596-coherence-price/LAW.md) |
+| CP2596D | Order crossover at B=164 in example. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2596-coherence-price/LAW.md) |
+| CP2596E | Public schedules risk at least sin²Δ. | NO-GO | DERIVED | [Proof](../03-research/phase-2596-coherence-price/LAW.md) |
+| CP2596F | Rational pair and crossover pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2596-coherence-price/LAW.md) |
+| FR2597A | Exogenous source drift assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2597-full-reset/LAW.md) |
+| FR2597B | Positive simulation only draws angles on triple survival or higher. | PROVED | DERIVED | [Proof](../03-research/phase-2597-full-reset/LAW.md) |
+| FR2597C | Collective minimax order matches private score schedule. | PROVED | DERIVED | [Proof](../03-research/phase-2597-full-reset/LAW.md) |
+| FR2597D | Minimum relative density 9/73 at a=4/5. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2597-full-reset/LAW.md) |
+| FR2597E | Single-slot source resets erase the angle in the mixture. | NO-GO | DERIVED | [Proof](../03-research/phase-2597-full-reset/LAW.md) |
+| FR2597F | Rational checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2597-full-reset/LAW.md) |
+| SR2598A | Equal path routing assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2598-shared-reset/LAW.md) |
+| SR2598B | One schedule attains all harmonic upper orders. | PROVED | DERIVED | [Proof](../03-research/phase-2598-shared-reset/LAW.md) |
+| SR2598C | Matching collective lower orders for every harmonic. | PROVED | DERIVED | [Proof](../03-research/phase-2598-shared-reset/LAW.md) |
+| SR2598D | Scales 1/1024, 1/16 and 257/1024. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2598-shared-reset/LAW.md) |
+| SR2598E | Single-slot absolute obstruction fails under independent selectors. | NO-GO | DERIVED | [Proof](../03-research/phase-2598-shared-reset/LAW.md) |
+| SR2598F | 256 cases pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2598-shared-reset/LAW.md) |
+| SS2599A | Known window boundaries assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2599-sparse-standards/LAW.md) |
+| SS2599B | Joint simulator costs order W per shot at most. | PROVED | DERIVED | [Proof](../03-research/phase-2599-sparse-standards/LAW.md) |
+| SS2599C | Common information bounded by C W(K+D). | PROVED | DERIVED | [Proof](../03-research/phase-2599-sparse-standards/LAW.md) |
+| SS2599D | Fixed budget achieves matching order for every harmonic. | PROVED | DERIVED | [Proof](../03-research/phase-2599-sparse-standards/LAW.md) |
+| SS2599E | Sparse K+D cannot match known-origin order when TW diverges. | NO-GO | DERIVED | [Proof](../03-research/phase-2599-sparse-standards/LAW.md) |
+| SS2599F | Three pair moments and 199 weights checked. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2599-sparse-standards/LAW.md) |
+| HC2600A | No independent standards allowed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2600-hidden-coherence/LAW.md) |
+| HC2600B | Dense resets retain known-boundary minimax order. | PROVED | DERIVED | [Proof](../03-research/phase-2600-hidden-coherence/LAW.md) |
+| HC2600C | Hidden pair information scale W² times sum of squared probabilities. | PROVED | DERIVED | [Proof](../03-research/phase-2600-hidden-coherence/LAW.md) |
+| HC2600D | Effective sums 256 and 4096. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2600-hidden-coherence/LAW.md) |
+| HC2600E | Near matches alone permit constant risk. | NO-GO | DERIVED | [Proof](../03-research/phase-2600-hidden-coherence/LAW.md) |
+| HC2600F | Discrete pair and window tests pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2600-hidden-coherence/LAW.md) |
+| RM2601A | Every two-shot origin marginal agrees. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2601-recurrence-memory/LAW.md) |
+| RM2601B | Chi-square bounded by overlap moment minus one. | PROVED | DERIVED | [Proof](../03-research/phase-2601-recurrence-memory/LAW.md) |
+| RM2601C | Locked schedule reaches oracle order above logarithmic scale. | PROVED | DERIVED | [Proof](../03-research/phase-2601-recurrence-memory/LAW.md) |
+| RM2601D | Second moments 16/3 and 8/3. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2601-recurrence-memory/LAW.md) |
+| RM2601E | Pair marginals cannot determine consistency. | NO-GO | DERIVED | [Proof](../03-research/phase-2601-recurrence-memory/LAW.md) |
+| RM2601F | Exact rational checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2601-recurrence-memory/LAW.md) |
+| GM2602A | Fixed accuracy under geometric refresh. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2602-geometric-memory/LAW.md) |
+| GM2602B | Log budget lower order log(2+ℓ)+τℓ. | PROVED | DERIVED | [Proof](../03-research/phase-2602-geometric-memory/LAW.md) |
+| GM2602C | Log budget upper order log(2+ℓ)+τℓ. | PROVED | DERIVED | [Proof](../03-research/phase-2602-geometric-memory/LAW.md) |
+| GM2602D | Shared refresh coins increase the example overlap bound. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2602-geometric-memory/LAW.md) |
+| GM2602E | Short mean dwell alone does not force linear cost. | NO-GO | DERIVED | [Proof](../03-research/phase-2602-geometric-memory/LAW.md) |
+| GM2602F | Four rational cases agree. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2602-geometric-memory/LAW.md) |
+| BS2603A | Source visibility and lower sea gap supplied. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2603-blind-stopping/LAW.md) |
+| BS2603B | Uniform selection bound below 1/10000. | PROVED | DERIVED | [Proof](../03-research/phase-2603-blind-stopping/LAW.md) |
+| BS2603C | Expected log budget matches known-scale order. | PROVED | DERIVED | [Proof](../03-research/phase-2603-blind-stopping/LAW.md) |
+| BS2603D | Exponent coefficient 1/262144. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2603-blind-stopping/LAW.md) |
+| BS2603E | Uniform finite cap impossible. | NO-GO | DERIVED | [Proof](../03-research/phase-2603-blind-stopping/LAW.md) |
+| BS2603F | Rational accounting passes. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2603-blind-stopping/LAW.md) |
+| SC2604A | Stable transfer required. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2604-self-calibration/LAW.md) |
+| SC2604B | Pilot costs at most order ℓ/U in expectation. | PROVED | DERIVED | [Proof](../03-research/phase-2604-self-calibration/LAW.md) |
+| SC2604C | Joint risk below 1/16 at matching log cost. | PROVED | DERIVED | [Proof](../03-research/phase-2604-self-calibration/LAW.md) |
+| SC2604D | Risk envelope 3253/80000. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2604-self-calibration/LAW.md) |
+| SC2604E | Pilot cannot separate visibility and sea contrast. | NO-GO | DERIVED | [Proof](../03-research/phase-2604-self-calibration/LAW.md) |
+| SC2604F | 96 rational scales pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2604-self-calibration/LAW.md) |
+| UT2605A | Equal gain across routes unnecessary. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2605-unequal-transfer/LAW.md) |
+| UT2605B | Joint risk below 1/16. | PROVED | DERIVED | [Proof](../03-research/phase-2605-unequal-transfer/LAW.md) |
+| UT2605C | Expected pooled cost O(Lb/U). | PROVED | DERIVED | [Proof](../03-research/phase-2605-unequal-transfer/LAW.md) |
+| UT2605D | Rational envelopes pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2605-unequal-transfer/LAW.md) |
+| UT2605E | Blind fixed score needs iterated log overhead along a sequence. | NO-GO | DERIVED | [Proof](../03-research/phase-2605-unequal-transfer/LAW.md) |
+| UT2605F | 63 ratios and 504 inequalities pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2605-unequal-transfer/LAW.md) |
+| WR2606A | Independent locations with equal selectors. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2606-weak-reference/LAW.md) |
+| WR2606B | Row second moment at most 1+C V. | PROVED | DERIVED | [Proof](../03-research/phase-2606-weak-reference/LAW.md) |
+| WR2606C | Matching iterated logarithm along weak scales. | PROVED | DERIVED | [Proof](../03-research/phase-2606-weak-reference/LAW.md) |
+| WR2606D | Quarter-turn products agree. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2606-weak-reference/LAW.md) |
+| WR2606E | Data-only pilot is blind to reference visibility. | NO-GO | DERIVED | [Proof](../03-research/phase-2606-weak-reference/LAW.md) |
+| WR2606F | Two rational contrasts pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2606-weak-reference/LAW.md) |
+| PF2607A | Switchable common path assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2607-pilot-frontier/LAW.md) |
+| PF2607B | Expected pilots O(b/H). | PROVED | DERIVED | [Proof](../03-research/phase-2607-pilot-frontier/LAW.md) |
+| PF2607C | Ordinary row order O(1/V) restored. | PROVED | DERIVED | [Proof](../03-research/phase-2607-pilot-frontier/LAW.md) |
+| PF2607D | Joint risk envelope below 1/16. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2607-pilot-frontier/LAW.md) |
+| PF2607E | VR+HP at least order b along a sequence. | NO-GO | DERIVED | [Proof](../03-research/phase-2607-pilot-frontier/LAW.md) |
+| PF2607F | 63 nested scales pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2607-pilot-frontier/LAW.md) |
+| FT2608A | Fresh calibrated flags assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2608-flagged-transfer/LAW.md) |
+| FT2608B | Expected pilots O(b/(HD)) for D positive. | PROVED | DERIVED | [Proof](../03-research/phase-2608-flagged-transfer/LAW.md) |
+| FT2608C | VR+HDP at least order b along a sequence. | PROVED | DERIVED | [Proof](../03-research/phase-2608-flagged-transfer/LAW.md) |
+| FT2608D | Conditional resource drops from 1/4 to 1/8. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2608-flagged-transfer/LAW.md) |
+| FT2608E | Averaged visibility alone cannot price pilot access. | NO-GO | DERIVED | [Proof](../03-research/phase-2608-flagged-transfer/LAW.md) |
+| FT2608F | Rational checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2608-flagged-transfer/LAW.md) |
+| DN2609A | Early flag precedes all axes and scores. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2609-delayed-noise/LAW.md) |
+| DN2609B | Early equality at zero iff the two logarithmic derivatives commute. | PROVED | DERIVED | [Proof](../03-research/phase-2609-delayed-noise/LAW.md) |
+| DN2609C | Exact factor two at zero including joint early compression. | PROVED | DERIVED | [Proof](../03-research/phase-2609-delayed-noise/LAW.md) |
+| DN2609D | Per-hit zero values 1/4 and 1/8. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2609-delayed-noise/LAW.md) |
+| DN2609E | Advance disclosure erases this advantage. | NO-GO | DERIVED | [Proof](../03-research/phase-2609-delayed-noise/LAW.md) |
+| DN2609F | Three rational contrasts pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2609-delayed-noise/LAW.md) |
+| CC2610A | Independent axes and ideal memory assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2610-collective-contrast/LAW.md) |
+| CC2610B | Joint t information bounded by m p*/(1−t²). | PROVED | DERIVED | [Proof](../03-research/phase-2610-collective-contrast/LAW.md) |
+| CC2610C | Sharp early r information nq p*/(4−r²). | PROVED | DERIVED | [Proof](../03-research/phase-2610-collective-contrast/LAW.md) |
+| CC2610D | 12 two-hit cases pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2610-collective-contrast/LAW.md) |
+| CC2610E | No gain for known axes. | NO-GO | DERIVED | [Proof](../03-research/phase-2610-collective-contrast/LAW.md) |
+| CC2610F | 36 storage comparisons pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2610-collective-contrast/LAW.md) |
+| CC2610G | Strict delayed gain iff ν²>4p*/[4−(1−p*)r²] under the stated unital storage model. | PROVED | DERIVED | [Proof](../03-research/phase-2610-collective-contrast/LAW.md) |
+| HY2611A | Isotropic independent noise assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2611-hybrid-code/LAW.md) |
+| HY2611B | One-cell optimum max(pA,B). | PROVED | DERIVED | [Proof](../03-research/phase-2611-hybrid-code/LAW.md) |
+| HY2611C | Strict biased-axis gain with two cells. | PROVED | DERIVED | [Proof](../03-research/phase-2611-hybrid-code/LAW.md) |
+| HY2611D | Relative gain 5254/149575. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2611-hybrid-code/LAW.md) |
+| HY2611E | No gain for this code at balanced center. | NO-GO | DERIVED | [Proof](../03-research/phase-2611-hybrid-code/LAW.md) |
+| HY2611F | 18 parallel comparisons pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2611-hybrid-code/LAW.md) |
+| BC2612A | Matched hit probability assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2612-balanced-coding/LAW.md) |
+| BC2612B | Nonconstant strength improves on equal mean at finite contrast. | PROVED | DERIVED | [Proof](../03-research/phase-2612-balanced-coding/LAW.md) |
+| BC2612C | Strict finite-sample unbiased variance gain near t=1/5. | PROVED | DERIVED | [Proof](../03-research/phase-2612-balanced-coding/LAW.md) |
+| BC2612D | Relative gain 1483/301840. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2612-balanced-coding/LAW.md) |
+| BC2612E | Gain disappears at erasure 1483/152403. | NO-GO | DERIVED | [Proof](../03-research/phase-2612-balanced-coding/LAW.md) |
+| BC2612F | Uniform certificate gap positive. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2612-balanced-coding/LAW.md) |
+| PR2613A | Known contrast and stable phase convention. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2613-phase-risk/LAW.md) |
+| PR2613B | Normalized single-cell optimum max(l,1/(2−u)). | PROVED | DERIVED | [Proof](../03-research/phase-2613-phase-risk/LAW.md) |
+| PR2613C | Strict coded phase gain at l=1/(2−u). | PROVED | DERIVED | [Proof](../03-research/phase-2613-phase-risk/LAW.md) |
+| PR2613D | Relative asymptotic saving 2/1371. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2613-phase-risk/LAW.md) |
+| PR2613E | Separate encoders cannot match coded risk at the crossing. | NO-GO | DERIVED | [Proof](../03-research/phase-2613-phase-risk/LAW.md) |
+| PR2613F | Uniform scaled risk tends to 1/(qt²H). | PROVED | DERIVED | [Proof](../03-research/phase-2613-phase-risk/LAW.md) |
+| CT2614A | Three streams with stable common origin assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2614-calibrated-torus/LAW.md) |
+| CT2614B | Separate minimax coefficient Z(M)². | PROVED | DERIVED | [Proof](../03-research/phase-2614-calibrated-torus/LAW.md) |
+| CT2614C | Angular and magnitude scores orthogonal at alignment. | PROVED | DERIVED | [Proof](../03-research/phase-2614-calibrated-torus/LAW.md) |
+| CT2614D | Uniform positive gain on [0.19,0.21]. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2614-calibrated-torus/LAW.md) |
+| CT2614E | Independent offsets allow opposite aliases. | NO-GO | DERIVED | [Proof](../03-research/phase-2614-calibrated-torus/LAW.md) |
+| CT2614F | Joint risk coefficient at most Z(H)². | PROVED | DERIVED | [Proof](../03-research/phase-2614-calibrated-torus/LAW.md) |
+| DP2615A | Fourth stream assumes a calibrated zero. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2615-direct-phase/LAW.md) |
+| DP2615B | Direct edge helps iff I_d(1/I₁+1/I₂)>1. | PROVED | DERIVED | [Proof](../03-research/phase-2615-direct-phase/LAW.md) |
+| DP2615C | Coded bound improves when all monitored gains are positive. | PROVED | DERIVED | [Proof](../03-research/phase-2615-direct-phase/LAW.md) |
+| DP2615D | Direct reduction between 19.7656 and 19.7657 percent. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2615-direct-phase/LAW.md) |
+| DP2615E | Direct improvement vanishes with unrestricted independent offset. | NO-GO | DERIVED | [Proof](../03-research/phase-2615-direct-phase/LAW.md) |
+| DP2615F | Direct setting alone cannot replace origin calibration. | PROVED | DERIVED | [Proof](../03-research/phase-2615-direct-phase/LAW.md) |
+| RP2616A | Common offset across settings required. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2616-reversal-price/LAW.md) |
+| RP2616B | Standard and reversal give I/4 and I respectively. | PROVED | DERIVED | [Proof](../03-research/phase-2616-reversal-price/LAW.md) |
+| RP2616C | Effective information q²v⁴/(1+q). | PROVED | DERIVED | [Proof](../03-research/phase-2616-reversal-price/LAW.md) |
+| RP2616D | Static standard saves about 9.93 percent. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2616-reversal-price/LAW.md) |
+| RP2616E | Nonreciprocal offsets defeat uncalibrated reversal. | NO-GO | DERIVED | [Proof](../03-research/phase-2616-reversal-price/LAW.md) |
+| RP2616F | Two-use direct stream excluded at tested point. | PROVED | DERIVED | [Proof](../03-research/phase-2616-reversal-price/LAW.md) |
+| CW2617A | Benchmark threshold c=625/1568. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2617-coherence-window/LAW.md) |
+| CW2617B | Conditional caps through three previous hits. | PROVED | DERIVED | [Proof](../03-research/phase-2617-coherence-window/LAW.md) |
+| CW2617C | Four uses cannot improve leading risk. | PROVED | DERIVED | [Proof](../03-research/phase-2617-coherence-window/LAW.md) |
+| CW2617D | Six uses suffice. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2617-coherence-window/LAW.md) |
+| CW2617E | Five-shot sum rescaling cannot win. | NO-GO | DERIVED | [Proof](../03-research/phase-2617-coherence-window/LAW.md) |
+| CW2617F | Minimum in {5,6} at benchmark. | PROVED | DERIVED | [Proof](../03-research/phase-2617-coherence-window/LAW.md) |
+| FU2618A | Five direct uses per offset. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2618-five-use/LAW.md) |
+| FU2618B | Four-hit gain below 30 in normalized units. | PROVED | DERIVED | [Proof](../03-research/phase-2618-five-use/LAW.md) |
+| FU2618C | Mixed three-hit envelope below 8 and conditional mean below 3. | PROVED | DERIVED | [Proof](../03-research/phase-2618-five-use/LAW.md) |
+| FU2618D | One-hit continuation below .395751. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2618-five-use/LAW.md) |
+| FU2618E | Five uses cannot improve leading risk. | NO-GO | DERIVED | [Proof](../03-research/phase-2618-five-use/LAW.md) |
+| FU2618F | Exact threshold six stable direct uses. | PROVED | DERIVED | [Proof](../03-research/phase-2618-five-use/LAW.md) |
+| FA2619A | Monitor speed bound I/4. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2619-finite-alignment/LAW.md) |
+| FA2619B | Hit information at most J−Kz. | PROVED | DERIVED | [Proof](../03-research/phase-2619-finite-alignment/LAW.md) |
+| FA2619C | History information at most A. | PROVED | DERIVED | [Proof](../03-research/phase-2619-finite-alignment/LAW.md) |
+| FA2619D | Aligned ratio at least 1.042105. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2619-finite-alignment/LAW.md) |
+| FA2619E | Ratio below .998179 at 100000. | NO-GO | DERIVED | [Proof](../03-research/phase-2619-finite-alignment/LAW.md) |
+| FA2619F | Exclusion through 104942. | PROVED | DERIVED | [Proof](../03-research/phase-2619-finite-alignment/LAW.md) |
+| TS2620A | Instantaneous feedback assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2620-terminal-steering/LAW.md) |
+| TS2620B | Oracle maximum q gᵀH⁻¹g. | PROVED | DERIVED | [Proof](../03-research/phase-2620-terminal-steering/LAW.md) |
+| TS2620C | Orthogonal last axis optimal on balanced prefix. | PROVED | DERIVED | [Proof](../03-research/phase-2620-terminal-steering/LAW.md) |
+| TS2620D | Gain exceeds 886 ppm of price. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2620-terminal-steering/LAW.md) |
+| TS2620E | Modified uniform ratio below .523881. | NO-GO | DERIVED | [Proof](../03-research/phase-2620-terminal-steering/LAW.md) |
+| TS2620F | Precise locking reverses preference. | PROVED | DERIVED | [Proof](../03-research/phase-2620-terminal-steering/LAW.md) |
+| FE2621A | Arbitrary reverse axes admitted. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2621-feedback-envelope/LAW.md) |
+| FE2621B | Collective information envelope for all reverse trees. | PROVED | DERIVED | [Proof](../03-research/phase-2621-feedback-envelope/LAW.md) |
+| FE2621C | Two-hit penalty at least .849 times squared cosine in normalized units. | PROVED | DERIVED | [Proof](../03-research/phase-2621-feedback-envelope/LAW.md) |
+| FE2621D | Price ratio ceiling 1.013377 at 100000. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2621-feedback-envelope/LAW.md) |
+| FE2621E | No crossing through 65667. | NO-GO | DERIVED | [Proof](../03-research/phase-2621-feedback-envelope/LAW.md) |
+| FE2621F | Second axis localization uncharged. | PROVED | DERIVED | [Proof](../03-research/phase-2621-feedback-envelope/LAW.md) |
+| JL2622A | Both adaptive axes admitted. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2622-joint-localization/LAW.md) |
+| JL2622B | Loss at least half W times squared sine per sign. | PROVED | DERIVED | [Proof](../03-research/phase-2622-joint-localization/LAW.md) |
+| JL2622C | Mean normalized speed at least .928. | PROVED | DERIVED | [Proof](../03-research/phase-2622-joint-localization/LAW.md) |
+| JL2622D | Two score certificates pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2622-joint-localization/LAW.md) |
+| JL2622E | No crossing through 88599. | NO-GO | DERIVED | [Proof](../03-research/phase-2622-joint-localization/LAW.md) |
+| JL2622F | Ratio enclosure below 1.004268 at 100000. | PROVED | DERIVED | [Proof](../03-research/phase-2622-joint-localization/LAW.md) |
+| SL2623A | Five reversals required on a forward hit. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2623-sequential-loss/LAW.md) |
+| SL2623B | Orthogonal losses add across depths. | PROVED | DERIVED | [Proof](../03-research/phase-2623-sequential-loss/LAW.md) |
+| SL2623C | Third depth mean speed at least .870 for three hits. | PROVED | DERIVED | [Proof](../03-research/phase-2623-sequential-loss/LAW.md) |
+| SL2623D | All rational certificates pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2623-sequential-loss/LAW.md) |
+| SL2623E | Price ratio below .999771 through 100000. | NO-GO | DERIVED | [Proof](../03-research/phase-2623-sequential-loss/LAW.md) |
+| SL2623F | Smaller budgets covered. | PROVED | DERIVED | [Proof](../03-research/phase-2623-sequential-loss/LAW.md) |
+| CS2624A | Two continuous phases and unknown visibility. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2624-calibrated-separation/LAW.md) |
+| CS2624B | Information coefficients P+T and 2P+T. | PROVED | DERIVED | [Proof](../03-research/phase-2624-calibrated-separation/LAW.md) |
+| CS2624C | Finite lower bound and sharp leading obstruction. | PROVED | DERIVED | [Proof](../03-research/phase-2624-calibrated-separation/LAW.md) |
+| CS2624D | Zero drift leading reduction exceeds 36.8593 percent. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2624-calibrated-separation/LAW.md) |
+| CS2624E | Separate pairs cannot match joint leading risk. | NO-GO | DERIVED | [Proof](../03-research/phase-2624-calibrated-separation/LAW.md) |
+| CS2624F | Balance is leading optimal at zero drift. | PROVED | DERIVED | [Proof](../03-research/phase-2624-calibrated-separation/LAW.md) |
+| PR2625A | Number conserving feed-forward assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2625-passive-routing/LAW.md) |
+| PR2625B | Each edge survives with probability w²(1−2s/3). | PROVED | DERIVED | [Proof](../03-research/phase-2625-passive-routing/LAW.md) |
+| PR2625C | Matched packets attain the pair ceiling. | PROVED | DERIVED | [Proof](../03-research/phase-2625-passive-routing/LAW.md) |
+| PR2625D | Leading reduction exceeds 14.3493 percent. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2625-passive-routing/LAW.md) |
+| PR2625E | Sharp routed coefficient with phase drift. | PROVED | DERIVED | [Proof](../03-research/phase-2625-passive-routing/LAW.md) |
+| PR2625F | No advantage at purity one half in this protocol. | NO-GO | DERIVED | [Proof](../03-research/phase-2625-passive-routing/LAW.md) |
+| FT2626A | 99996 incident electrons in the matched model. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2626-finite-torus/LAW.md) |
+| FT2626B | Exact Fourier recursion on each edge. | PROVED | DERIVED | [Proof](../03-research/phase-2626-finite-torus/LAW.md) |
+| FT2626C | Multinomial marginal cosine formula. | PROVED | DERIVED | [Proof](../03-research/phase-2626-finite-torus/LAW.md) |
+| FT2626D | Uniform drift risk below .025581070. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2626-finite-torus/LAW.md) |
+| FT2626E | Strict finite minimax separation from S. | PROVED | DERIVED | [Proof](../03-research/phase-2626-finite-torus/LAW.md) |
+| FT2626F | No strict minimax advantage down to zero. | NO-GO | DERIVED | [Proof](../03-research/phase-2626-finite-torus/LAW.md) |
+| LC2627A | Fixed dimension and independent blocks. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2627-loop-calibration/LAW.md) |
+| LC2627B | Real full score Gram even with complex loops. | PROVED | KNOWN | [Proof](../03-research/phase-2627-loop-calibration/LAW.md) |
+| LC2627C | G_S=T+P and G_J=T+2P. | PROVED | DERIVED | [Proof](../03-research/phase-2627-loop-calibration/LAW.md) |
+| LC2627D | Opposite nonzero imaginary score traces. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2627-loop-calibration/LAW.md) |
+| LC2627E | Sharp constant r² plus maximum trace inverse. | PROVED | DERIVED | [Proof](../03-research/phase-2627-loop-calibration/LAW.md) |
+| LC2627F | Full local rank with four aliases. | NO-GO | DERIVED | [Proof](../03-research/phase-2627-loop-calibration/LAW.md) |
+| IP2628A | Even order at least four. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2628-invisible-phases/LAW.md) |
+| IP2628B | Minimum s+1 slots. | PROVED | DERIVED | [Proof](../03-research/phase-2628-invisible-phases/LAW.md) |
+| IP2628C | Sharp binary second-smallest magnitude bound 1/(d−2). | PROVED | DERIVED | [Proof](../03-research/phase-2628-invisible-phases/LAW.md) |
+| IP2628D | Exact checks at 5 through 11 odd slots. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2628-invisible-phases/LAW.md) |
+| IP2628E | Capture cost scales as η to power −2s. | PROVED | DERIVED | [Proof](../03-research/phase-2628-invisible-phases/LAW.md) |
+| IP2628F | Two missing classes prevent global inversion. | NO-GO | DERIVED | [Proof](../03-research/phase-2628-invisible-phases/LAW.md) |
+| MR2629A | Projected density gates assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2629-mediated-record/LAW.md) |
+| MR2629B | Odd weight at least one half without postselection. | PROVED | DERIVED | [Proof](../03-research/phase-2629-mediated-record/LAW.md) |
+| MR2629C | All proper marginals blind yet globally identifiable. | PROVED | DERIVED | [Proof](../03-research/phase-2629-mediated-record/LAW.md) |
+| MR2629D | Exact checks for 5 to 11 odd slots. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2629-mediated-record/LAW.md) |
+| MR2629E | Sample power η to −2d. | PROVED | DERIVED | [Proof](../03-research/phase-2629-mediated-record/LAW.md) |
+| MR2629F | Retained record cannot identify the mediator uniquely. | NO-GO | DERIVED | [Proof](../03-research/phase-2629-mediated-record/LAW.md) |
+| CS2630A | Independent matched losses assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2630-capture-support/LAW.md) |
+| CS2630B | Cost equals twice changed slots plus minimum spectator order. | PROVED | DERIVED | [Proof](../03-research/phase-2630-capture-support/LAW.md) |
+| CS2630C | Polynomial local risk plus exponential alias cost. | PROVED | DERIVED | [Proof](../03-research/phase-2630-capture-support/LAW.md) |
+| CS2630D | Powers 5,9,13 checked. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2630-capture-support/LAW.md) |
+| CS2630E | Triangular and five-slot powers five and nine. | PROVED | DERIVED | [Proof](../03-research/phase-2630-capture-support/LAW.md) |
+| CS2630F | Local order eight does not imply global recovery below nine. | NO-GO | DERIVED | [Proof](../03-research/phase-2630-capture-support/LAW.md) |
+| PO2631A | Fixed k simultaneous signs. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2631-paired-optimum/LAW.md) |
+| PO2631B | Exact support criterion without a rank restriction. | PROVED | DERIVED | [Proof](../03-research/phase-2631-paired-optimum/LAW.md) |
+| PO2631C | Value error at most 4 C_k ε for compact contrast. | PROVED | DERIVED | [Proof](../03-research/phase-2631-paired-optimum/LAW.md) |
+| PO2631D | Three-counter benchmark 55/64. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2631-paired-optimum/LAW.md) |
+| PO2631E | Exact all-k value for opposite symbols with common spectators. | PROVED | DERIVED | [Proof](../03-research/phase-2631-paired-optimum/LAW.md) |
+| PO2631F | All passive settings blind to the gauge pair. | NO-GO | DERIVED | [Proof](../03-research/phase-2631-paired-optimum/LAW.md) |
+| SF2632A | Two continuous phases on the ordered sea. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2632-sea-frontier/LAW.md) |
+| SF2632B | Exact diagonal frontier F(t). | PROVED | DERIVED | [Proof](../03-research/phase-2632-sea-frontier/LAW.md) |
+| SF2632C | Full surviving-field J and Holevo functional. | PROVED | DERIVED | [Proof](../03-research/phase-2632-sea-frontier/LAW.md) |
+| SF2632D | Interior optimum near .788218. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2632-sea-frontier/LAW.md) |
+| SF2632E | Matching leading minimax constants and finite rates. | PROVED | DERIVED | [Proof](../03-research/phase-2632-sea-frontier/LAW.md) |
+| SF2632F | Positive coupling does not ensure uniform reconstruction. | NO-GO | DERIVED | [Proof](../03-research/phase-2632-sea-frontier/LAW.md) |
+| RW2633A | Bounded temperature and ideal projected pulses. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2633-repulsive-witness/LAW.md) |
+| RW2633B | Repulsion creates, rotates and suppresses signed contrast. | PROVED | DERIVED | [Proof](../03-research/phase-2633-repulsive-witness/LAW.md) |
+| RW2633C | Local ceiling one half and Gaussian ceiling one over twice root two. | PROVED | DERIVED | [Proof](../03-research/phase-2633-repulsive-witness/LAW.md) |
+| RW2633D | Joint model failure below .000044197. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2633-repulsive-witness/LAW.md) |
+| RW2633E | Nonzero fourth connected score at fixed one-body matrix. | PROVED | DERIVED | [Proof](../03-research/phase-2633-repulsive-witness/LAW.md) |
+| RW2633F | No unique microscopic inference. | NO-GO | DERIVED | [Proof](../03-research/phase-2633-repulsive-witness/LAW.md) |
+| PW2634A | Normalized creation with a positive vacancy floor. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2634-packet-windows/LAW.md) |
+| PW2634B | One reconfigurable counter identifies the band density. | PROVED | DERIVED | [Proof](../03-research/phase-2634-packet-windows/LAW.md) |
+| PW2634C | Collective and contamination lower bounds. | PROVED | DERIVED | [Proof](../03-research/phase-2634-packet-windows/LAW.md) |
+| PW2634D | 288 endpoint identities passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2634-packet-windows/LAW.md) |
+| PW2634E | Sharp trace risk order with calibration. | PROVED | DERIVED | [Proof](../03-research/phase-2634-packet-windows/LAW.md) |
+| PW2634F | Every fixed finite menu admits indistinguishable Pauli partners. | NO-GO | DERIVED | [Proof](../03-research/phase-2634-packet-windows/LAW.md) |
+| DI2635A | Finite controlled span with calibrated entrance. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2635-dressed-inversion/LAW.md) |
+| DI2635B | Degree h requires at most h+1 counters. | PROVED | DERIVED | [Proof](../03-research/phase-2635-dressed-inversion/LAW.md) |
+| DI2635C | Degree ceiling is necessary for universal input recovery. | PROVED | DERIVED | [Proof](../03-research/phase-2635-dressed-inversion/LAW.md) |
+| DI2635D | Two counters needed for universal sea example. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2635-dressed-inversion/LAW.md) |
+| DI2635E | Paid minimax order preserved. | PROVED | DERIVED | [Proof](../03-research/phase-2635-dressed-inversion/LAW.md) |
+| DI2635F | Universal failure need not imply packet ambiguity. | NO-GO | DERIVED | [Proof](../03-research/phase-2635-dressed-inversion/LAW.md) |
+| SC2636A | Programmable bounded-rms pilots assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2636-source-calibration/LAW.md) |
+| SC2636B | Bounded feature weights suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2636-source-calibration/LAW.md) |
+| SC2636C | Pilot noise decays faster than bin bias. | PROVED | DERIVED | [Proof](../03-research/phase-2636-source-calibration/LAW.md) |
+| SC2636D | 60 rational rows passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2636-source-calibration/LAW.md) |
+| SC2636E | Matching logarithmic minimax order. | PROVED | DERIVED | [Proof](../03-research/phase-2636-source-calibration/LAW.md) |
+| SC2636F | Absolute bath actions unidentifiable. | NO-GO | DERIVED | [Proof](../03-research/phase-2636-source-calibration/LAW.md) |
+| BB2637A | Known bounds only. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2637-blind-blocking/LAW.md) |
+| BB2637B | Uniform nonconstant anchor exists. | PROVED | DERIVED | [Proof](../03-research/phase-2637-blind-blocking/LAW.md) |
+| BB2637C | Uniform error O(H^(-1/12) log² H) in expectation. | PROVED | DERIVED | [Proof](../03-research/phase-2637-blind-blocking/LAW.md) |
+| BB2637D | Ranks 11 and 6 verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2637-blind-blocking/LAW.md) |
+| BB2637E | Matching logarithmic minimax order. | PROVED | DERIVED | [Proof](../03-research/phase-2637-blind-blocking/LAW.md) |
+| BB2637F | Constant laws lose the profile without transmission. | NO-GO | DERIVED | [Proof](../03-research/phase-2637-blind-blocking/LAW.md) |
+| PT2638A | Independent accepted copies with reported bits. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2638-packet-tangents/LAW.md) |
+| PT2638B | Finite menu has a uniform inverse. | PROVED | DERIVED | [Proof](../03-research/phase-2638-packet-tangents/LAW.md) |
+| PT2638C | Squared trace risk order 1/N plus squared contamination. | PROVED | DERIVED | [Proof](../03-research/phase-2638-packet-tangents/LAW.md) |
+| PT2638D | 202 exact Schur checks passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2638-packet-tangents/LAW.md) |
+| PT2638E | Quarter information for balanced matched trials with free offsets. | PROVED | DERIVED | [Proof](../03-research/phase-2638-packet-tangents/LAW.md) |
+| PT2638F | No mandatory universal factor four. | NO-GO | DERIVED | [Proof](../03-research/phase-2638-packet-tangents/LAW.md) |
+| PR2639A | Distinct control classes. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2639-pair-reference/LAW.md) |
+| PR2639B | Passive contrast sF. | PROVED | DERIVED | [Proof](../03-research/phase-2639-pair-reference/LAW.md) |
+| PR2639C | Exchange contrast sT with cosine optimum. | PROVED | DERIVED | [Proof](../03-research/phase-2639-pair-reference/LAW.md) |
+| PR2639D | 1089 Gram checks passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2639-pair-reference/LAW.md) |
+| PR2639E | Fourfold quadrature Fisher ratio for the specified two-pair standard. | PROVED | DERIVED | [Proof](../03-research/phase-2639-pair-reference/LAW.md) |
+| PR2639F | Coherence alone cannot help number-definite partners. | NO-GO | DERIVED | [Proof](../03-research/phase-2639-pair-reference/LAW.md) |
+| NE2640A | Signed pulse assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2640-neutral-exchange/LAW.md) |
+| NE2640B | Only the middle sector remains. | PROVED | DERIVED | [Proof](../03-research/phase-2640-neutral-exchange/LAW.md) |
+| NE2640C | Exact paired parity with one bit. | PROVED | DERIVED | [Proof](../03-research/phase-2640-neutral-exchange/LAW.md) |
+| NE2640D | 256 entries verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2640-neutral-exchange/LAW.md) |
+| NE2640E | Information above 0.9801 against 0.5 at zero. | PROVED | DERIVED | [Proof](../03-research/phase-2640-neutral-exchange/LAW.md) |
+| NE2640F | No binary advantage on two invariant input modes. | NO-GO | DERIVED | [Proof](../03-research/phase-2640-neutral-exchange/LAW.md) |
+| TM2641A | Equal post-capture resources except added mode and control. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2641-third-mode/LAW.md) |
+| TM2641B | Opposite conditional coherences have magnitude F abs(ab)/(tu). | PROVED | DERIVED | [Proof](../03-research/phase-2641-third-mode/LAW.md) |
+| TM2641C | Strict advantage with three input modes and two bits. | PROVED | DERIVED | [Proof](../03-research/phase-2641-third-mode/LAW.md) |
+| TM2641D | 100 identities passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2641-third-mode/LAW.md) |
+| TM2641E | Success exceeds 0.6687343023 given Paper 02 bounds. | PROVED | DERIVED | [Proof](../03-research/phase-2641-third-mode/LAW.md) |
+| TM2641F | No improvement on reducing inputs. | NO-GO | DERIVED | [Proof](../03-research/phase-2641-third-mode/LAW.md) |
+| TC2642A | Fixed decision and shape assumptions. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2642-third-certificate/LAW.md) |
+| TC2642B | Residual Gram from graph data. | PROVED | DERIVED | [Proof](../03-research/phase-2642-third-certificate/LAW.md) |
+| TC2642C | Exact effective visibility threshold. | PROVED | DERIVED | [Proof](../03-research/phase-2642-third-certificate/LAW.md) |
+| TC2642D | Success in [0.6719315786,0.6719315788]. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2642-third-certificate/LAW.md) |
+| TC2642E | Gain exceeds 0.00185 under stated tolerances. | PROVED | DERIVED | [Proof](../03-research/phase-2642-third-certificate/LAW.md) |
+| TC2642F | Power below 0.695 at size 0.05 and 100000 trials. | NO-GO | DERIVED | [Proof](../03-research/phase-2642-third-certificate/LAW.md) |
+| FW2643A | Full two-packet family. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2643-four-words/LAW.md) |
+| FW2643B | Determinant is one harmonic. | PROVED | DERIVED | [Proof](../03-research/phase-2643-four-words/LAW.md) |
+| FW2643C | Passive determinant magnitude exceeds 0.000171. | PROVED | DERIVED | [Proof](../03-research/phase-2643-four-words/LAW.md) |
+| FW2643D | One of two settings achieves both criteria. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2643-four-words/LAW.md) |
+| FW2643E | Paid consistent inversion. | PROVED | DERIVED | [Proof](../03-research/phase-2643-four-words/LAW.md) |
+| FW2643F | Three categories cannot suffice at one setting. | NO-GO | DERIVED | [Proof](../03-research/phase-2643-four-words/LAW.md) |
+| PT2644A | Full-word fixed benchmark allowed oracle calibration. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2644-peak-tomography/LAW.md) |
+| PT2644B | All affine coefficients from the graph blocks. | PROVED | DERIVED | [Proof](../03-research/phase-2644-peak-tomography/LAW.md) |
+| PT2644C | Fixed peak worst-case root risk exceeds 0.09. | PROVED | DERIVED | [Proof](../03-research/phase-2644-peak-tomography/LAW.md) |
+| PT2644D | Peak identifiable and both scheduled singular floors exceed 0.26. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2644-peak-tomography/LAW.md) |
+| PT2644E | Worst-case root risk below 0.082 in 99999 trials. | PROVED | DERIVED | [Proof](../03-research/phase-2644-peak-tomography/LAW.md) |
+| PT2644F | Passive schedule also beats fixed peak. | NO-GO | DERIVED | [Proof](../03-research/phase-2644-peak-tomography/LAW.md) |
+| PE2645A | Common local metric fixed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2645-precision-ellipsoid/LAW.md) |
+| PE2645B | Exact convex hull of two quadratic images. | PROVED | DERIVED | [Proof](../03-research/phase-2645-precision-ellipsoid/LAW.md) |
+| PE2645C | Optimal balanced normalized precision is lambda over one plus twice lambda. | PROVED | DERIVED | [Proof](../03-research/phase-2645-precision-ellipsoid/LAW.md) |
+| PE2645D | Ideal long-axis squared length between 1.030076 and 1.030077. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2645-precision-ellipsoid/LAW.md) |
+| PE2645E | Quarter information for paired displacement. | PROVED | DERIVED | [Proof](../03-research/phase-2645-precision-ellipsoid/LAW.md) |
+| PE2645F | Complete sign randomization removes gain. | NO-GO | DERIVED | [Proof](../03-research/phase-2645-precision-ellipsoid/LAW.md) |
+| PM2646A | Equal three-mode support. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2646-passive-tilt/LAW.md) |
+| PM2646B | Exact passive target feasibility per plane. | PROVED | DERIVED | [Proof](../03-research/phase-2646-passive-tilt/LAW.md) |
+| PM2646C | Passive full information dominates prior balanced controlled design. | PROVED | DERIVED | [Proof](../03-research/phase-2646-passive-tilt/LAW.md) |
+| PM2646D | Full matrix ratio above 1.1598. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2646-passive-tilt/LAW.md) |
+| PM2646E | Quarter factors preserve ordering. | PROVED | DERIVED | [Proof](../03-research/phase-2646-passive-tilt/LAW.md) |
+| PM2646F | No matched-access advantage for the old balanced strategy. | NO-GO | DERIVED | [Proof](../03-research/phase-2646-passive-tilt/LAW.md) |
+| SD2647A | Two conditional analyzers allowed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2647-sector-design/LAW.md) |
+| SD2647B | Exact scalar spectral test per plane. | PROVED | DERIVED | [Proof](../03-research/phase-2647-sector-design/LAW.md) |
+| SD2647C | Exact global variational characterization. | PROVED | DERIVED | [Proof](../03-research/phase-2647-sector-design/LAW.md) |
+| SD2647D | Passive rival above 0.523265 exceeds tested controlled design. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2647-sector-design/LAW.md) |
+| SD2647E | Both strict inequalities survive common reference costs. | PROVED | DERIVED | [Proof](../03-research/phase-2647-sector-design/LAW.md) |
+| SD2647F | Passive class cannot strictly dominate optional control. | NO-GO | DERIVED | [Proof](../03-research/phase-2647-sector-design/LAW.md) |
+| SC2648A | Fixed support and directional focus. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2648-sector-ceiling/LAW.md) |
+| SC2648B | Independent sector bases attain directional quantum information. | PROVED | DERIVED | [Proof](../03-research/phase-2648-sector-ceiling/LAW.md) |
+| SC2648C | Uniform positive passive gap. | PROVED | DERIVED | [Proof](../03-research/phase-2648-sector-ceiling/LAW.md) |
+| SC2648D | 31 leaves certify squared commutator above one millionth. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2648-sector-ceiling/LAW.md) |
+| SC2648E | Over 35 percent directional loss at capture. | PROVED | DERIVED | [Proof](../03-research/phase-2648-sector-ceiling/LAW.md) |
+| SC2648F | No passive directional saturation even with three bits. | NO-GO | DERIVED | [Proof](../03-research/phase-2648-sector-ceiling/LAW.md) |
+| CS2649A | Same support with stronger neutral control. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2649-score-compression/LAW.md) |
+| CS2649B | Legal assignment with two reported bits. | PROVED | DERIVED | [Proof](../03-research/phase-2649-score-compression/LAW.md) |
+| CS2649C | Global passive bound per direction. | PROVED | DERIVED | [Proof](../03-research/phase-2649-score-compression/LAW.md) |
+| CS2649D | X and Y strictly separated. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2649-score-compression/LAW.md) |
+| CS2649E | Strictness persists near the center. | PROVED | DERIVED | [Proof](../03-research/phase-2649-score-compression/LAW.md) |
+| CS2649F | Z ordering remains unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2649-score-compression/LAW.md) |
+| JS2650A | One shared two-bit analyzer. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2650-joint-scores/LAW.md) |
+| JS2650B | Affine joint inversion and efficient Y score. | PROVED | DERIVED | [Proof](../03-research/phase-2650-joint-scores/LAW.md) |
+| JS2650C | Strict Y and weighted YZ gains. | PROVED | DERIVED | [Proof](../03-research/phase-2650-joint-scores/LAW.md) |
+| JS2650D | Efficient Y exceeds 0.178182 before faults. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2650-joint-scores/LAW.md) |
+| JS2650E | Y standard deviation below 0.015 with 100000 trials. | PROVED | DERIVED | [Proof](../03-research/phase-2650-joint-scores/LAW.md) |
+| JS2650F | X variance exceeds 1.48 for paid locally unbiased joint estimation. | NO-GO | DERIVED | [Proof](../03-research/phase-2650-joint-scores/LAW.md) |
+| BR2651A | Fixed total of 100000. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2651-balanced-repair/LAW.md) |
+| BR2651B | Fixed root risk above 0.18 even for biased estimators. | PROVED | DERIVED | [Proof](../03-research/phase-2651-balanced-repair/LAW.md) |
+| BR2651C | Two settings suffice with paid calibration. | PROVED | DERIVED | [Proof](../03-research/phase-2651-balanced-repair/LAW.md) |
+| BR2651D | Root risk below 0.047 controlled and 0.059 passive. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2651-balanced-repair/LAW.md) |
+| BR2651E | Robust root bounds 0.075 and 0.097. | PROVED | DERIVED | [Proof](../03-research/phase-2651-balanced-repair/LAW.md) |
+| BR2651F | Sector rotation is unnecessary for this separation. | NO-GO | DERIVED | [Proof](../03-research/phase-2651-balanced-repair/LAW.md) |
+| EF2652A | No compact contrast assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2652-essential-frames/LAW.md) |
+| EF2652B | Spectral inequalities determine the tail cone. | PROVED | DERIVED | [Proof](../03-research/phase-2652-essential-frames/LAW.md) |
+| EF2652C | Exact supremum and criterion for attainment. | PROVED | DERIVED | [Proof](../03-research/phase-2652-essential-frames/LAW.md) |
+| EF2652D | Six exact bin tests passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2652-essential-frames/LAW.md) |
+| EF2652E | Certified reduction for simultaneous matrix multipliers plus compact terms. | PROVED | DERIVED | [Proof](../03-research/phase-2652-essential-frames/LAW.md) |
+| EF2652F | Supremum one with no finite attaining frame. | NO-GO | DERIVED | [Proof](../03-research/phase-2652-essential-frames/LAW.md) |
+| QC2653A | No extra ports or feedback. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2653-quadratic-conversion/LAW.md) |
+| QC2653B | Two-word events admit passive optimizers. | PROVED | DERIVED | [Proof](../03-research/phase-2653-quadratic-conversion/LAW.md) |
+| QC2653C | Positive singleton majorant is tight. | PROVED | DERIVED | [Proof](../03-research/phase-2653-quadratic-conversion/LAW.md) |
+| QC2653D | Opposite half difference is less than 0.167842. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2653-quadratic-conversion/LAW.md) |
+| QC2653E | Quadratic optimum equals the passive success. | PROVED | DERIVED | [Proof](../03-research/phase-2653-quadratic-conversion/LAW.md) |
+| QC2653F | No passive simulation on all invariant inputs. | NO-GO | DERIVED | [Proof](../03-research/phase-2653-quadratic-conversion/LAW.md) |
+| JH2654A | Known controls assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2654-joint-holevo/LAW.md) |
+| JH2654B | Signed imaginary sector terms enter. | PROVED | DERIVED | [Proof](../03-research/phase-2654-joint-holevo/LAW.md) |
+| JH2654C | Strict correction for nonzero mean commutator. | PROVED | DERIVED | [Proof](../03-research/phase-2654-joint-holevo/LAW.md) |
+| JH2654D | Joint upper below 5.613537. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2654-joint-holevo/LAW.md) |
+| JH2654E | Selected excess exceeds 0.019599. | PROVED | DERIVED | [Proof](../03-research/phase-2654-joint-holevo/LAW.md) |
+| JH2654F | Aperture to triple loss below 4.608537. | PROVED | DERIVED | [Proof](../03-research/phase-2654-joint-holevo/LAW.md) |
+| FM2655A | Known calibration assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2655-four-mode-cost/LAW.md) |
+| FM2655B | The fourth mode is orthogonal. | PROVED | DERIVED | [Proof](../03-research/phase-2655-four-mode-cost/LAW.md) |
+| FM2655C | Endpoint sectors admit a bordered determinant. | PROVED | DERIVED | [Proof](../03-research/phase-2655-four-mode-cost/LAW.md) |
+| FM2655D | Uncentered Gram bounds the Holevo cost. | PROVED | DERIVED | [Proof](../03-research/phase-2655-four-mode-cost/LAW.md) |
+| FM2655E | Four-mode upper below 3.935083. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2655-four-mode-cost/LAW.md) |
+| FM2655F | Ideal restriction loss exceeds 0.059071. | PROVED | DERIVED | [Proof](../03-research/phase-2655-four-mode-cost/LAW.md) |
+| DC2656A | Common centered product assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2656-drift-contrast/LAW.md) |
+| DC2656B | Exact inverse residual energy law. | PROVED | DERIVED | [Proof](../03-research/phase-2656-drift-contrast/LAW.md) |
+| DC2656C | Balanced blocks attain maximal residual. | PROVED | DERIVED | [Proof](../03-research/phase-2656-drift-contrast/LAW.md) |
+| DC2656D | Zero residual forbids local unbiasedness. | NO-GO | DERIVED | [Proof](../03-research/phase-2656-drift-contrast/LAW.md) |
+| DC2656E | Balanced affine energy 25000 at 100000. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2656-drift-contrast/LAW.md) |
+| DC2656F | Normalized joint gap exceeds 0.236284. | PROVED | DERIVED | [Proof](../03-research/phase-2656-drift-contrast/LAW.md) |
+| OS2657A | Known affine response assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2657-offset-stability/LAW.md) |
+| OS2657B | Cost scales within one plus or minus the radius. | PROVED | DERIVED | [Proof](../03-research/phase-2657-offset-stability/LAW.md) |
+| OS2657C | Radius 0.007 preserves strict ordering without signal-only bias. | PROVED | DERIVED | [Proof](../03-research/phase-2657-offset-stability/LAW.md) |
+| OS2657D | Weighted risk bounded by squared bias plus 8.424/R. | PROVED | DERIVED | [Proof](../03-research/phase-2657-offset-stability/LAW.md) |
+| OS2657E | Squared bias floor and matching residual rate. | PROVED | DERIVED | [Proof](../03-research/phase-2657-offset-stability/LAW.md) |
+| OS2657F | Scaled local gap exceeds 0.0035. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2657-offset-stability/LAW.md) |
+| PC2658A | Stable response class assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2658-passive-contrast/LAW.md) |
+| PC2658B | A single passive basis identifies both axes. | PROVED | DERIVED | [Proof](../03-research/phase-2658-passive-contrast/LAW.md) |
+| PC2658C | Squared matrix error at most 2/m. | PROVED | DERIVED | [Proof](../03-research/phase-2658-passive-contrast/LAW.md) |
+| PC2658D | RMS bounded by bias plus calibrated noise. | PROVED | DERIVED | [Proof](../03-research/phase-2658-passive-contrast/LAW.md) |
+| PC2658E | Rate matches squared bias plus inverse budget up to saturation. | PROVED | DERIVED | [Proof](../03-research/phase-2658-passive-contrast/LAW.md) |
+| PC2658F | At zero bias RMS below 0.0422 for 100000 trials. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2658-passive-contrast/LAW.md) |
+| HD2659A | Real blocking and ideal upper model assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2659-hidden-diameter/LAW.md) |
+| HD2659B | Every menu leaves the stated spectral distance. | PROVED | DERIVED | [Proof](../03-research/phase-2659-hidden-diameter/LAW.md) |
+| HD2659C | Passive designs approach the lower diameter. | PROVED | DERIVED | [Proof](../03-research/phase-2659-hidden-diameter/LAW.md) |
+| HD2659D | Squared risk at least q times one minus q. | PROVED | DERIVED | [Proof](../03-research/phase-2659-hidden-diameter/LAW.md) |
+| HD2659E | Two responses give squared diameter 5/9 at the specified budget. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2659-hidden-diameter/LAW.md) |
+| HD2659F | Finite-menu injection fails above minimum duration. | NO-GO | DERIVED | [Proof](../03-research/phase-2659-hidden-diameter/LAW.md) |
+| SD2660A | Buffered independent copies assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2660-screened-diameter/LAW.md) |
+| SD2660B | One off-diagonal row separates imaginary tails. | PROVED | DERIVED | [Proof](../03-research/phase-2660-screened-diameter/LAW.md) |
+| SD2660C | Each row test needs one probability. | PROVED | DERIVED | [Proof](../03-research/phase-2660-screened-diameter/LAW.md) |
+| SD2660D | One occupation suffices around time zero. | PROVED | DERIVED | [Proof](../03-research/phase-2660-screened-diameter/LAW.md) |
+| SD2660E | The ideal infimal diameter persists. | PROVED | DERIVED | [Proof](../03-research/phase-2660-screened-diameter/LAW.md) |
+| SD2660F | Fixed-shot discrimination vanishes in the shrinking limit. | PROVED | DERIVED | [Proof](../03-research/phase-2660-screened-diameter/LAW.md) |
+| SA2661A | Known channel and paid intercept assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2661-slew-aperture/LAW.md) |
+| SA2661B | Sharp leading short-arm contrast is quadratic. | PROVED | DERIVED | [Proof](../03-research/phase-2661-slew-aperture/LAW.md) |
+| SA2661C | Risk upper scales with inverse N h^4 before saturation. | PROVED | DERIVED | [Proof](../03-research/phase-2661-slew-aperture/LAW.md) |
+| SA2661D | Matching minimax order for adaptive counts. | PROVED | DERIVED | [Proof](../03-research/phase-2661-slew-aperture/LAW.md) |
+| SA2661E | Perturbation below 1/64 in example. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2661-slew-aperture/LAW.md) |
+| SA2661F | No universal fourth-power ceiling. | NO-GO | DERIVED | [Proof](../03-research/phase-2661-slew-aperture/LAW.md) |
+| PS2662A | Global speed includes dark gaps. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2662-phase-speed/LAW.md) |
+| PS2662B | Directional coefficient equals twice integrated absolute primitive before transmission. | PROVED | DERIVED | [Proof](../03-research/phase-2662-phase-speed/LAW.md) |
+| PS2662C | Linear phase ramps give uniform singular scaling. | PROVED | DERIVED | [Proof](../03-research/phase-2662-phase-speed/LAW.md) |
+| PS2662D | Matched minimax crossover with paid standards. | PROVED | DERIVED | [Proof](../03-research/phase-2662-phase-speed/LAW.md) |
+| PS2662E | Risk coefficient 2/525 before response penalty. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2662-phase-speed/LAW.md) |
+| PS2662F | On-lobe caps alone do not enforce crossover. | NO-GO | DERIVED | [Proof](../03-research/phase-2662-phase-speed/LAW.md) |
+| DR2663A | Independent phase jumps excluded. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2663-dark-reset/LAW.md) |
+| DR2663B | Exact L1 distance characterizes phase. | PROVED | DERIVED | [Proof](../03-research/phase-2663-dark-reset/LAW.md) |
+| DR2663C | Maximum phase equals slew times duration times pole time times log cosh of quarter scaled duration. | PROVED | DERIVED | [Proof](../03-research/phase-2663-dark-reset/LAW.md) |
+| DR2663D | Phase order is gap duration to power m+2. | PROVED | DERIVED | [Proof](../03-research/phase-2663-dark-reset/LAW.md) |
+| DR2663E | One-pole remote information scales as sixth power. | PROVED | DERIVED | [Proof](../03-research/phase-2663-dark-reset/LAW.md) |
+| DR2663F | Unit case phase between 0.030929803620 and 0.030929803621. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2663-dark-reset/LAW.md) |
+| RF2664A | Reset tolerance scaled by slew and gap cubed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2664-residual-frontier/LAW.md) |
+| RF2664B | Two moments control phase uniformly. | PROVED | DERIVED | [Proof](../03-research/phase-2664-residual-frontier/LAW.md) |
+| RF2664C | Critical tolerance coefficient is K/32. | PROVED | DERIVED | [Proof](../03-research/phase-2664-residual-frontier/LAW.md) |
+| RF2664D | Sixth-power contribution survives uncertain rate. | PROVED | DERIVED | [Proof](../03-research/phase-2664-residual-frontier/LAW.md) |
+| RF2664E | Delay raises the example leading factor to 1/48. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2664-residual-frontier/LAW.md) |
+| RF2664F | Subcubic residual magnitude loses the cubic phase coefficient. | NO-GO | DERIVED | [Proof](../03-research/phase-2664-residual-frontier/LAW.md) |
+| PL2665A | Electronic trials remain independent. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2665-periodic-line/LAW.md) |
+| PL2665B | Geometric residual criterion for repeated commands. | PROVED | DERIVED | [Proof](../03-research/phase-2665-periodic-line/LAW.md) |
+| PL2665C | Repeated control attains the leading signed optimum. | PROVED | DERIVED | [Proof](../03-research/phase-2665-periodic-line/LAW.md) |
+| PL2665D | Fourth and sixth powers persist per fixed cycle. | PROVED | DERIVED | [Proof](../03-research/phase-2665-periodic-line/LAW.md) |
+| PL2665E | Leading example phase retains 7/12 of fresh value. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2665-periodic-line/LAW.md) |
+| PL2665F | Second endpoint violates the cap. | NO-GO | DERIVED | [Proof](../03-research/phase-2665-periodic-line/LAW.md) |
+| AL2666A | Known conditional likelihood for the Fisher comparison. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2666-alternating-line/LAW.md) |
+| AL2666B | Pointwise plus envelope bounds every cycle. | PROVED | DERIVED | [Proof](../03-research/phase-2666-alternating-line/LAW.md) |
+| AL2666C | Leading squared phase optimum attained. | PROVED | DERIVED | [Proof](../03-research/phase-2666-alternating-line/LAW.md) |
+| AL2666D | Leading ratio 289/49. | PROVED | DERIVED | [Proof](../03-research/phase-2666-alternating-line/LAW.md) |
+| AL2666E | Conditional Fisher gain exceeds five on a common menu. | PROVED | DERIVED | [Proof](../03-research/phase-2666-alternating-line/LAW.md) |
+| AL2666F | Rational lower factor exceeds five. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2666-alternating-line/LAW.md) |
+| AR2667A | Shared apparatus nuisance assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2667-absolute-risk/LAW.md) |
+| AR2667B | Paid local ratio exceeds 1.12 in the asymptotic design regime. | PROVED | DERIVED | [Proof](../03-research/phase-2667-absolute-risk/LAW.md) |
+| AR2667C | One-bit affinity at least one minus half squared oscillation. | PROVED | DERIVED | [Proof](../03-research/phase-2667-absolute-risk/LAW.md) |
+| AR2667D | Risk fraction at least one minus N times squared phase range. | PROVED | DERIVED | [Proof](../03-research/phase-2667-absolute-risk/LAW.md) |
+| AR2667E | Risk above 0.9933 of baseline in example. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2667-absolute-risk/LAW.md) |
+| AR2667F | Relative gain alone fails absolute test. | NO-GO | DERIVED | [Proof](../03-research/phase-2667-absolute-risk/LAW.md) |
+| SQ2668A | Shared port and stable standards assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2668-sea-quadrature/LAW.md) |
+| SQ2668B | Symmetric gain exceeds 0.38. | PROVED | DERIVED | [Proof](../03-research/phase-2668-sea-quadrature/LAW.md) |
+| SQ2668C | Peak and slew below 2.6 and 22. | PROVED | DERIVED | [Proof](../03-research/phase-2668-sea-quadrature/LAW.md) |
+| SQ2668D | RMS below 0.077. | PROVED | DERIVED | [Proof](../03-research/phase-2668-sea-quadrature/LAW.md) |
+| SQ2668E | Real signal-span worst RMS above 0.299. | PROVED | DERIVED | [Proof](../03-research/phase-2668-sea-quadrature/LAW.md) |
+| SQ2668F | Rational margins verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2668-sea-quadrature/LAW.md) |
+| CR2669A | Both designs may use the same hopping control. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2669-complex-rival/LAW.md) |
+| CR2669B | The difference measures both quadratures across two settings. | PROVED | DERIVED | [Proof](../03-research/phase-2669-complex-rival/LAW.md) |
+| CR2669C | Every central sea probability exceeds 0.129. | PROVED | DERIVED | [Proof](../03-research/phase-2669-complex-rival/LAW.md) |
+| CR2669D | Full conditional sea record is simulated. | PROVED | DERIVED | [Proof](../03-research/phase-2669-complex-rival/LAW.md) |
+| CR2669E | Signal RMS below 0.0183. | PROVED | DERIVED | [Proof](../03-research/phase-2669-complex-rival/LAW.md) |
+| CR2669F | Fixed sea design fails universal signal advantage. | NO-GO | DERIVED | [Proof](../03-research/phase-2669-complex-rival/LAW.md) |
+| EB2670A | Deadline controls the accessible imaginary component. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2670-exchange-budget/LAW.md) |
+| EB2670B | A compact convex test decides simulation. | PROVED | DERIVED | [Proof](../03-research/phase-2670-exchange-budget/LAW.md) |
+| EB2670C | Ideal threshold sine is 7/15. | PROVED | DERIVED | [Proof](../03-research/phase-2670-exchange-budget/LAW.md) |
+| EB2670D | Finite deadline strictly between 0.98 and 1. | PROVED | DERIVED | [Proof](../03-research/phase-2670-exchange-budget/LAW.md) |
+| EB2670E | Signal RMS above 0.12 at hold at most 0.1. | PROVED | DERIVED | [Proof](../03-research/phase-2670-exchange-budget/LAW.md) |
+| EB2670F | Bracket and risk inequalities verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2670-exchange-budget/LAW.md) |
+| OE2671A | No hold outside aperture. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2671-overlap-exchange/LAW.md) |
+| OE2671B | One-unit row error below eight times ten to minus seven. | PROVED | DERIVED | [Proof](../03-research/phase-2671-overlap-exchange/LAW.md) |
+| OE2671C | One-unit terminal pulse suffices for simulation. | PROVED | DERIVED | [Proof](../03-research/phase-2671-overlap-exchange/LAW.md) |
+| OE2671D | RMS below 0.0183 within budget. | PROVED | DERIVED | [Proof](../03-research/phase-2671-overlap-exchange/LAW.md) |
+| OE2671E | Absolute action at most 0.005 cannot simulate. | NO-GO | DERIVED | [Proof](../03-research/phase-2671-overlap-exchange/LAW.md) |
+| OE2671F | Rational margins pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2671-overlap-exchange/LAW.md) |
+| AI2672A | Per-history action capped. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2672-action-information/LAW.md) |
+| AI2672B | Root probability displacement at most A. | PROVED | DERIVED | [Proof](../03-research/phase-2672-action-information/LAW.md) |
+| AI2672C | Directional Fisher at most 24 A squared divided by the vacancy floor. | PROVED | DERIVED | [Proof](../03-research/phase-2672-action-information/LAW.md) |
+| AI2672D | Explicit biased minimax lower bound. | PROVED | DERIVED | [Proof](../03-research/phase-2672-action-information/LAW.md) |
+| AI2672E | Fitted RMS and efficient local guarantees use separate designs. | PROVED | DERIVED | [Proof](../03-research/phase-2672-action-information/LAW.md) |
+| AI2672F | Local factor exceeds two at action 0.03. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2672-action-information/LAW.md) |
+| CB2673A | Real signed controls and known delay assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2673-cascade-budget/LAW.md) |
+| CB2673B | The undriven two-row law is preserved. | PROVED | DERIVED | [Proof](../03-research/phase-2673-cascade-budget/LAW.md) |
+| CB2673C | Peak below 2.25 and slew below 19. | PROVED | DERIVED | [Proof](../03-research/phase-2673-cascade-budget/LAW.md) |
+| CB2673D | Sea RMS below 0.049 under stable residual action. | PROVED | DERIVED | [Proof](../03-research/phase-2673-cascade-budget/LAW.md) |
+| CB2673E | At 3 GHz the aperture lasts 54 to 55 ns. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2673-cascade-budget/LAW.md) |
+| CB2673F | No joint device validation. | OPEN | DERIVED | [Proof](../03-research/phase-2673-cascade-budget/LAW.md) |
+| TP2674A | Independent barrier phase allowed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2674-tunnel-phase/LAW.md) |
+| TP2674B | One bit equals the signal quadrature marginal. | PROVED | DERIVED | [Proof](../03-research/phase-2674-tunnel-phase/LAW.md) |
+| TP2674C | Speed below one and variation below 4.44 radians. | PROVED | DERIVED | [Proof](../03-research/phase-2674-tunnel-phase/LAW.md) |
+| TP2674D | Every sea word law is reproduced. | PROVED | DERIVED | [Proof](../03-research/phase-2674-tunnel-phase/LAW.md) |
+| TP2674E | RMS below 0.0183 and common shifts remain blind. | PROVED | DERIVED | [Proof](../03-research/phase-2674-tunnel-phase/LAW.md) |
+| TP2674F | Kernel margin exceeds 0.001. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2674-tunnel-phase/LAW.md) |
+| PB2675A | Blind comparator fixed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2675-phase-budget/LAW.md) |
+| PB2675B | Time-pooled spectral median minimizes the common shift. | PROVED | DERIVED | [Proof](../03-research/phase-2675-phase-budget/LAW.md) |
+| PB2675C | Reference separation and action bound center Fisher. | PROVED | DERIVED | [Proof](../03-research/phase-2675-phase-budget/LAW.md) |
+| PB2675D | Capped square sum controls minimax risk. | PROVED | DERIVED | [Proof](../03-research/phase-2675-phase-budget/LAW.md) |
+| PB2675E | Uniform RMS 0.046 requires capped budget above 10.5. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2675-phase-budget/LAW.md) |
+| PB2675F | Equal cost permits zero and positive information. | NO-GO | DERIVED | [Proof](../03-research/phase-2675-phase-budget/LAW.md) |
+| CP2676A | Four complex orbitals suffice per candidate. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2676-counter-pencil/LAW.md) |
+| CP2676B | Singles and parity exhaust decoding with singleton words. | PROVED | DERIVED | [Proof](../03-research/phase-2676-counter-pencil/LAW.md) |
+| CP2676C | Three norms plus the single-sign baseline suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2676-counter-pencil/LAW.md) |
+| CP2676D | Three matrices of order at most six suffice per first pair for Paper 02. | PROVED | DERIVED | [Proof](../03-research/phase-2676-counter-pencil/LAW.md) |
+| CP2676E | Strict spectral witnesses yield physical rows under ideal control. | PROVED | DERIVED | [Proof](../03-research/phase-2676-counter-pencil/LAW.md) |
+| CP2676F | 4096 exact decoder checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2676-counter-pencil/LAW.md) |
+| CI2677A | Gauge-invariant input contract fixed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2677-charge-paths/LAW.md) |
+| CI2677B | Ratios are locked or free. | PROVED | DERIVED | [Proof](../03-research/phase-2677-charge-paths/LAW.md) |
+| CI2677C | Every isolated event score is passively bounded. | PROVED | DERIVED | [Proof](../03-research/phase-2677-charge-paths/LAW.md) |
+| CI2677D | Only neutral interference can improve. | PROVED | DERIVED | [Proof](../03-research/phase-2677-charge-paths/LAW.md) |
+| CI2677E | Exact strict threshold at fixed directions. | PROVED | DERIVED | [Proof](../03-research/phase-2677-charge-paths/LAW.md) |
+| CI2677F | 21 overlap and 4096 scalar controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2677-charge-paths/LAW.md) |
+| CD2678A | Common spectator and ideal controls assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2678-complement-disk/LAW.md) |
+| CD2678B | Two anticommuting coherences leave all one-body data fixed. | PROVED | DERIVED | [Proof](../03-research/phase-2678-complement-disk/LAW.md) |
+| CD2678C | Passive center Fisher trace is at most 2/3 per copy. | PROVED | DERIVED | [Proof](../03-research/phase-2678-complement-disk/LAW.md) |
+| CD2678D | Paired trace exceeds 0.999 at WT=2000 with fixed background. | PROVED | DERIVED | [Proof](../03-research/phase-2678-complement-disk/LAW.md) |
+| CD2678E | Paired worst risk is below 78% of passive minimax risk at 100000 copies. | PROVED | DERIVED | [Proof](../03-research/phase-2678-complement-disk/LAW.md) |
+| CD2678F | Six sector states and disjoint risk enclosures verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2678-complement-disk/LAW.md) |
+| RC2679A | Fixed response experiment specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2679-rotation-calibration/LAW.md) |
+| RC2679B | Sharp full-line passive center Fisher trace 1/2. | PROVED | DERIVED | [Proof](../03-research/phase-2679-rotation-calibration/LAW.md) |
+| RC2679C | Uniform passive risk floor established. | PROVED | DERIVED | [Proof](../03-research/phase-2679-rotation-calibration/LAW.md) |
+| RC2679D | Finite risk with noisy standards and unknown phase. | PROVED | DERIVED | [Proof](../03-research/phase-2679-rotation-calibration/LAW.md) |
+| RC2679E | Three percent flips retain gain above 0.86. | PROVED | DERIVED | [Proof](../03-research/phase-2679-rotation-calibration/LAW.md) |
+| RC2679F | Four percent flips pass the refined comparison. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2679-rotation-calibration/LAW.md) |
+| LD2680A | Matched channel and fixed errors specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2680-lossy-disk/LAW.md) |
+| LD2680B | Slope scales by squared bit contrast. | PROVED | DERIVED | [Proof](../03-research/phase-2680-lossy-disk/LAW.md) |
+| LD2680C | Matched passive minimax floor obtained. | PROVED | DERIVED | [Proof](../03-research/phase-2680-lossy-disk/LAW.md) |
+| LD2680D | Stable inversion with imperfect turns. | PROVED | DERIVED | [Proof](../03-research/phase-2680-lossy-disk/LAW.md) |
+| LD2680E | Full-line paired trace wins but parity loses at quarter transmission. | PROVED | DERIVED | [Proof](../03-research/phase-2680-lossy-disk/LAW.md) |
+| LD2680F | Unknown detector joint minimax ratio below 0.95. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2680-lossy-disk/LAW.md) |
+| LO2681A | Uniform vacuum channel specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2681-loss-order/LAW.md) |
+| LO2681B | Finite-window slope fixed by total transmission. | PROVED | DERIVED | [Proof](../03-research/phase-2681-loss-order/LAW.md) |
+| LO2681C | Exact full-word Fisher law and efficient center estimator. | PROVED | DERIVED | [Proof](../03-research/phase-2681-loss-order/LAW.md) |
+| LO2681D | Distinct placements cannot simulate one another. | PROVED | DERIVED | [Proof](../03-research/phase-2681-loss-order/LAW.md) |
+| LO2681E | Quarter transmission reverses the passive comparison. | PROVED | DERIVED | [Proof](../03-research/phase-2681-loss-order/LAW.md) |
+| LO2681F | Joint minimax certificate survives unknown loss split. | PROVED | DERIVED | [Proof](../03-research/phase-2681-loss-order/LAW.md) |
+| LO2681G | 820 transmission pairs checked. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2681-loss-order/LAW.md) |
+| OA2682A | Aligned channel specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2682-orbital-attenuation/LAW.md) |
+| OA2682B | Trace distance contracts by D. | PROVED | DERIVED | [Proof](../03-research/phase-2682-orbital-attenuation/LAW.md) |
+| OA2682C | Full-line passive TV is two thirds of unrestricted TV for D positive. | PROVED | DERIVED | [Proof](../03-research/phase-2682-orbital-attenuation/LAW.md) |
+| OA2682D | Paired joint minimax advantage for D at least 0.9. | PROVED | DERIVED | [Proof](../03-research/phase-2682-orbital-attenuation/LAW.md) |
+| OA2682E | Equal transmissions do not determine recoverability. | NO-GO | DERIVED | [Proof](../03-research/phase-2682-orbital-attenuation/LAW.md) |
+| OA2682F | Conditional restoration costs squared minimum transmission. | PROVED | DERIVED | [Proof](../03-research/phase-2682-orbital-attenuation/LAW.md) |
+| OA2682G | 1296 filters checked and joint risk ratio below 0.94. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2682-orbital-attenuation/LAW.md) |
+| DH2683A | Local functional defined. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2683-disk-holevo/LAW.md) |
+| DH2683B | Three qubit blocks suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2683-disk-holevo/LAW.md) |
+| DH2683C | Exact separate cost throughout interior. | PROVED | DERIVED | [Proof](../03-research/phase-2683-disk-holevo/LAW.md) |
+| DH2683D | One scalar maximization gives the exact functional. | PROVED | DERIVED | [Proof](../03-research/phase-2683-disk-holevo/LAW.md) |
+| DH2683E | Factor two exactly at center with weighted cancellation. | PROVED | DERIVED | [Proof](../03-research/phase-2683-disk-holevo/LAW.md) |
+| DH2683F | Two-copy scaled risk below 3.004 versus separate lower bound four at lossless center. | PROVED | DERIVED | [Proof](../03-research/phase-2683-disk-holevo/LAW.md) |
+| DH2683G | 2100 quadratic controls and phase sums pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2683-disk-holevo/LAW.md) |
+| HP2684A | Common phase and noisy standards specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2684-heralded-pairs/LAW.md) |
+| HP2684B | Finite separate risk floor for the whole disk. | PROVED | DERIVED | [Proof](../03-research/phase-2684-heralded-pairs/LAW.md) |
+| HP2684C | Trace norm error below 0.000121. | PROVED | DERIVED | [Proof](../03-research/phase-2684-heralded-pairs/LAW.md) |
+| HP2684D | Binomial reciprocal bounds include failure. | PROVED | DERIVED | [Proof](../03-research/phase-2684-heralded-pairs/LAW.md) |
+| HP2684E | Paid uniform risk upper bound. | PROVED | DERIVED | [Proof](../03-research/phase-2684-heralded-pairs/LAW.md) |
+| HP2684F | Ratio below 0.984 on the transmission range. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2684-heralded-pairs/LAW.md) |
+| HP2684G | Untrusted orientation forces risk at least squared radius. | NO-GO | DERIVED | [Proof](../03-research/phase-2684-heralded-pairs/LAW.md) |
+| MT2685A | Finite storage interface specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2685-memory-timeout/LAW.md) |
+| MT2685B | Flag contamination controlled. | PROVED | DERIVED | [Proof](../03-research/phase-2685-memory-timeout/LAW.md) |
+| MT2685C | Unbiased conditional readout. | PROVED | DERIVED | [Proof](../03-research/phase-2685-memory-timeout/LAW.md) |
+| MT2685D | Reciprocal risks include all records. | PROVED | DERIVED | [Proof](../03-research/phase-2685-memory-timeout/LAW.md) |
+| MT2685E | Sufficient minimax test with finite lifetime. | PROVED | DERIVED | [Proof](../03-research/phase-2685-memory-timeout/LAW.md) |
+| MT2685F | Four intervals at 0.999 and six at 0.998 suffice. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2685-memory-timeout/LAW.md) |
+| MT2685G | Classical replacement cannot beat separate oracle. | NO-GO | DERIVED | [Proof](../03-research/phase-2685-memory-timeout/LAW.md) |
+| TM2686A | Combined calibration interface fixed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2686-twirled-memory/LAW.md) |
+| TM2686B | Exact gain reduction despite selection. | PROVED | DERIVED | [Proof](../03-research/phase-2686-twirled-memory/LAW.md) |
+| TM2686C | Unknown complex memory changes batch gains by at most 0.0018 on good records. | PROVED | DERIVED | [Proof](../03-research/phase-2686-twirled-memory/LAW.md) |
+| TM2686D | Paid minimax test needs no separate memory calibration. | PROVED | DERIVED | [Proof](../03-research/phase-2686-twirled-memory/LAW.md) |
+| TM2686E | Three intervals suffice under the specified bounds. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2686-twirled-memory/LAW.md) |
+| TM2686F | Averaging normalized branches can fail. | NO-GO | DERIVED | [Proof](../03-research/phase-2686-twirled-memory/LAW.md) |
+| TM2686G | Unrestricted tilt can erase the retained harmonic. | NO-GO | DERIVED | [Proof](../03-research/phase-2686-twirled-memory/LAW.md) |
+| RT2687A | Absolute and relative tasks fixed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2687-relative-control/LAW.md) |
+| RT2687B | Weighted harmonics bounded before conditioning. | PROVED | DERIVED | [Proof](../03-research/phase-2687-relative-control/LAW.md) |
+| RT2687C | Explicit residual bias at every radius. | PROVED | DERIVED | [Proof](../03-research/phase-2687-relative-control/LAW.md) |
+| RT2687D | Paid sufficient test for both tasks. | PROVED | DERIVED | [Proof](../03-research/phase-2687-relative-control/LAW.md) |
+| RT2687E | Three intervals suffice at 0.04 radian errors. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2687-relative-control/LAW.md) |
+| RT2687F | Unknown absolute orientation forces a nonvanishing risk floor. | NO-GO | DERIVED | [Proof](../03-research/phase-2687-relative-control/LAW.md) |
+| RT2687G | Independent unrestricted phase offsets erase relative identification. | NO-GO | DERIVED | [Proof](../03-research/phase-2687-relative-control/LAW.md) |
+| PT2688A | Fixed disk interface defined. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2688-passive-trine/LAW.md) |
+| PT2688B | Two fixed counters have minimax risk b squared. | PROVED | DERIVED | [Proof](../03-research/phase-2688-passive-trine/LAW.md) |
+| PT2688C | All slopes scale by the same known aperture factor. | PROVED | DERIVED | [Proof](../03-research/phase-2688-passive-trine/LAW.md) |
+| PT2688D | Three compatible counters identify both coordinates. | PROVED | DERIVED | [Proof](../03-research/phase-2688-passive-trine/LAW.md) |
+| PT2688E | Matching inverse-sample squared risk with affine offsets. | PROVED | DERIVED | [Proof](../03-research/phase-2688-passive-trine/LAW.md) |
+| PT2688F | Trine Gram and word bounds checked. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2688-passive-trine/LAW.md) |
+| IC2689A | Four-mode aperture defined. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2689-interacting-counters/LAW.md) |
+| IC2689B | Moment kernel gives exact conditional fibres. | PROVED | DERIVED | [Proof](../03-research/phase-2689-interacting-counters/LAW.md) |
+| IC2689C | Imaginary spectator coherence transfers a disk slope. | PROVED | DERIVED | [Proof](../03-research/phase-2689-interacting-counters/LAW.md) |
+| IC2689D | Two counters suffice with inverse-sample squared risk under a gain floor. | PROVED | DERIVED | [Proof](../03-research/phase-2689-interacting-counters/LAW.md) |
+| IC2689E | Finite carriers realize nonzero contrast on sharp and thermal spectator seas. | PROVED | DERIVED | [Proof](../03-research/phase-2689-interacting-counters/LAW.md) |
+| IC2689F | Diagonal spectator still requires three counters. | NO-GO | DERIVED | [Proof](../03-research/phase-2689-interacting-counters/LAW.md) |
+| IC2689G | 18 eight-mode checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2689-interacting-counters/LAW.md) |
+| FB2690A | Finite window contract specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2690-finite-carriers/LAW.md) |
+| FB2690B | Every normalized row has RMS below 13W. | PROVED | DERIVED | [Proof](../03-research/phase-2690-finite-carriers/LAW.md) |
+| FB2690C | Imaginary coherence exceeds 0.43 in magnitude. | PROVED | DERIVED | [Proof](../03-research/phase-2690-finite-carriers/LAW.md) |
+| FB2690D | Slope exceeds 0.083 times D. | PROVED | DERIVED | [Proof](../03-research/phase-2690-finite-carriers/LAW.md) |
+| FB2690E | Inverse sample squared risk order. | PROVED | DERIVED | [Proof](../03-research/phase-2690-finite-carriers/LAW.md) |
+| FB2690F | Fixed passive simulation fails and either missing angle spoils the readout. | NO-GO | DERIVED | [Proof](../03-research/phase-2690-finite-carriers/LAW.md) |
+| FB2690G | Exact inequalities pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2690-finite-carriers/LAW.md) |
+| PS2691A | Matched receiver comparison defined. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2691-passive-simulation/LAW.md) |
+| PS2691B | Balanced covariance is achieved below 13W RMS. | PROVED | DERIVED | [Proof](../03-research/phase-2691-passive-simulation/LAW.md) |
+| PS2691C | All four slopes enclosed. | PROVED | DERIVED | [Proof](../03-research/phase-2691-passive-simulation/LAW.md) |
+| PS2691D | Exact stochastic simulation on the disk. | PROVED | DERIVED | [Proof](../03-research/phase-2691-passive-simulation/LAW.md) |
+| PS2691E | Disjoint finite minimax bounds. | PROVED | DERIVED | [Proof](../03-research/phase-2691-passive-simulation/LAW.md) |
+| PS2691F | Universal advantage over labeled passive choices fails. | NO-GO | DERIVED | [Proof](../03-research/phase-2691-passive-simulation/LAW.md) |
+| PS2691G | Ratio below 0.81. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2691-passive-simulation/LAW.md) |
+| CR2692A | Interaction is the additional resource. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2692-complement-rotations/LAW.md) |
+| CR2692B | Ideal receiver saturates individual center trace one. | PROVED | DERIVED | [Proof](../03-research/phase-2692-complement-rotations/LAW.md) |
+| CR2692C | At most twelve density phases suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2692-complement-rotations/LAW.md) |
+| CR2692D | RMS below 10W with explicit trace error. | PROVED | DERIVED | [Proof](../03-research/phase-2692-complement-rotations/LAW.md) |
+| CR2692E | Strict separation and no labeled passive simulation. | PROVED | DERIVED | [Proof](../03-research/phase-2692-complement-rotations/LAW.md) |
+| CR2692F | Ratio below 0.79 ideally and 0.91 at total error 0.0002. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2692-complement-rotations/LAW.md) |
+| CR2692G | Passive pair cannot attain ideal center trace. | NO-GO | DERIVED | [Proof](../03-research/phase-2692-complement-rotations/LAW.md) |
+| QB2693A | Normalized score at most one. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2693-quadratic-boundary/LAW.md) |
+| QB2693B | Sharp full-line quadratic score ceiling sqrt(3)/2. | PROVED | DERIVED | [Proof](../03-research/phase-2693-quadratic-boundary/LAW.md) |
+| QB2693C | Projective readout on the four ideal modes obeys the same ceiling. | PROVED | DERIVED | [Proof](../03-research/phase-2693-quadratic-boundary/LAW.md) |
+| QB2693D | One vacuum orbital and at most 39 density phases suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2693-quadratic-boundary/LAW.md) |
+| QB2693E | Strict decision advantage survives finite aperture. | PROVED | DERIVED | [Proof](../03-research/phase-2693-quadratic-boundary/LAW.md) |
+| QB2693F | Trine ties randomized axes in center Fisher cost. | PROVED | DERIVED | [Proof](../03-research/phase-2693-quadratic-boundary/LAW.md) |
+| QB2693G | Normalized score above 0.9992. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2693-quadratic-boundary/LAW.md) |
+| LT2694A | Fixed common rotation assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2694-lossy-trine/LAW.md) |
+| LT2694B | Quadratic scores scale as efficiency squared. | PROVED | DERIVED | [Proof](../03-research/phase-2694-lossy-trine/LAW.md) |
+| LT2694C | Ideal trine score scales linearly. | PROVED | DERIVED | [Proof](../03-research/phase-2694-lossy-trine/LAW.md) |
+| LT2694D | Uniform expected cosine bound. | PROVED | DERIVED | [Proof](../03-research/phase-2694-lossy-trine/LAW.md) |
+| LT2694E | Strict separation in expectation. | PROVED | DERIVED | [Proof](../03-research/phase-2694-lossy-trine/LAW.md) |
+| LT2694F | Zero minimax without reference. | NO-GO | DERIVED | [Proof](../03-research/phase-2694-lossy-trine/LAW.md) |
+| LT2694G | Budget checked. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2694-lossy-trine/LAW.md) |
+| DI2695A | Common drift assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2695-drifting-inverse/LAW.md) |
+| DI2695B | Signal slopes contract by squared transmission. | PROVED | DERIVED | [Proof](../03-research/phase-2695-drifting-inverse/LAW.md) |
+| DI2695C | Risk bounded by 288 over N times squared inverse conditioning. | PROVED | DERIVED | [Proof](../03-research/phase-2695-drifting-inverse/LAW.md) |
+| DI2695D | Matching order in copy count and resultant. | PROVED | DERIVED | [Proof](../03-research/phase-2695-drifting-inverse/LAW.md) |
+| DI2695E | Unrestricted minimax equals squared radius. | NO-GO | DERIVED | [Proof](../03-research/phase-2695-drifting-inverse/LAW.md) |
+| DI2695F | Stationary advantage survives 90 percent transmission. | PROVED | DERIVED | [Proof](../03-research/phase-2695-drifting-inverse/LAW.md) |
+| DI2695G | Budget checked. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2695-drifting-inverse/LAW.md) |
+| CO2696A | Exogenous rotations assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2696-click-orders/LAW.md) |
+| CO2696B | Lower bound from eligible copies. | PROVED | DERIVED | [Proof](../03-research/phase-2696-click-orders/LAW.md) |
+| CO2696C | Single clicks suffice with interactions. | PROVED | DERIVED | [Proof](../03-research/phase-2696-click-orders/LAW.md) |
+| CO2696D | Finite aperture for positive transmission. | PROVED | DERIVED | [Proof](../03-research/phase-2696-click-orders/LAW.md) |
+| CO2696E | Matching upper powers. | PROVED | DERIVED | [Proof](../03-research/phase-2696-click-orders/LAW.md) |
+| CO2696F | Strict asymptotic separation. | PROVED | DERIVED | [Proof](../03-research/phase-2696-click-orders/LAW.md) |
+| CO2696G | Resource arithmetic checked. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2696-click-orders/LAW.md) |
+| FG2697A | Fixed design tolerances. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2697-finite-click-gap/LAW.md) |
+| FG2697B | Quadratic risk at least .008556. | PROVED | DERIVED | [Proof](../03-research/phase-2697-finite-click-gap/LAW.md) |
+| FG2697C | Moment bounds with false clicks. | PROVED | DERIVED | [Proof](../03-research/phase-2697-finite-click-gap/LAW.md) |
+| FG2697D | Risk below .0074. | PROVED | DERIVED | [Proof](../03-research/phase-2697-finite-click-gap/LAW.md) |
+| FG2697E | Strict finite separation. | PROVED | DERIVED | [Proof](../03-research/phase-2697-finite-click-gap/LAW.md) |
+| FG2697F | Unrestricted risk .01. | NO-GO | DERIVED | [Proof](../03-research/phase-2697-finite-click-gap/LAW.md) |
+| FG2697G | Finite gap checked. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2697-finite-click-gap/LAW.md) |
+| EP2698A | Static error model assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2698-eight-phases/LAW.md) |
+| EP2698B | Eight density phases suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2698-eight-phases/LAW.md) |
+| EP2698C | Slope norm at least .92. | PROVED | DERIVED | [Proof](../03-research/phase-2698-eight-phases/LAW.md) |
+| EP2698D | Block variance below .0083. | PROVED | DERIVED | [Proof](../03-research/phase-2698-eight-phases/LAW.md) |
+| EP2698E | Risk below .0083. | PROVED | DERIVED | [Proof](../03-research/phase-2698-eight-phases/LAW.md) |
+| EP2698F | Area tolerance .025 with ideal passive controls. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2698-eight-phases/LAW.md) |
+| EP2698G | Arithmetic verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2698-eight-phases/LAW.md) |
+| PL2699A | Known Markov controls assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2699-priced-loader/LAW.md) |
+| PL2699B | Finite peak and slew suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2699-priced-loader/LAW.md) |
+| PL2699C | Effective transmission .912. | PROVED | DERIVED | [Proof](../03-research/phase-2699-priced-loader/LAW.md) |
+| PL2699D | Mean error below .001 before drift. | PROVED | DERIVED | [Proof](../03-research/phase-2699-priced-loader/LAW.md) |
+| PL2699E | Risk below .0085. | PROVED | DERIVED | [Proof](../03-research/phase-2699-priced-loader/LAW.md) |
+| PL2699F | Explicit sufficient phase duration. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2699-priced-loader/LAW.md) |
+| PL2699G | Margin checked. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2699-priced-loader/LAW.md) |
+| LS2700A | First moment at least .9. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2700-loader-stability/LAW.md) |
+| LS2700B | Quadratic risk at least .0094887879. | PROVED | DERIVED | [Proof](../03-research/phase-2700-loader-stability/LAW.md) |
+| LS2700C | Trace error at most 96 times waveform error. | PROVED | DERIVED | [Proof](../03-research/phase-2700-loader-stability/LAW.md) |
+| LS2700D | Variance at most .0091. | PROVED | DERIVED | [Proof](../03-research/phase-2700-loader-stability/LAW.md) |
+| LS2700E | Risk below .0092. | PROVED | DERIVED | [Proof](../03-research/phase-2700-loader-stability/LAW.md) |
+| LS2700F | Risk at least .0097096 for nominal loading. | NO-GO | DERIVED | [Proof](../03-research/phase-2700-loader-stability/LAW.md) |
+| LS2700G | Gap verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2700-loader-stability/LAW.md) |
+| PB2701A | Exact inverse assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2701-protected-basis/LAW.md) |
+| PB2701B | Directional trace retention equals two thirds times the sine of the conjugate angle. | PROVED | DERIVED | [Proof](../03-research/phase-2701-protected-basis/LAW.md) |
+| PB2701C | Worst-direction optimum two thirds. | PROVED | DERIVED | [Proof](../03-research/phase-2701-protected-basis/LAW.md) |
+| PB2701D | Scalar modulus exceeds .613. | PROVED | DERIVED | [Proof](../03-research/phase-2701-protected-basis/LAW.md) |
+| PB2701E | Risk below .009435. | PROVED | DERIVED | [Proof](../03-research/phase-2701-protected-basis/LAW.md) |
+| PB2701F | Perfect preservation impossible. | NO-GO | DERIVED | [Proof](../03-research/phase-2701-protected-basis/LAW.md) |
+| PB2701G | Margin checked. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2701-protected-basis/LAW.md) |
+| PR2702A | Contrast is normalized by trace distance. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2702-private-bases/LAW.md) |
+| PR2702B | Mean multiplier m/(2m+1). | PROVED | DERIVED | [Proof](../03-research/phase-2702-private-bases/LAW.md) |
+| PR2702C | Matching minimax value. | PROVED | DERIVED | [Proof](../03-research/phase-2702-private-bases/LAW.md) |
+| PR2702D | Finite ensemble attains both moments. | PROVED | DERIVED | [Proof](../03-research/phase-2702-private-bases/LAW.md) |
+| PR2702E | Stored fraction above .298 at specified tolerance. | PROVED | DERIVED | [Proof](../03-research/phase-2702-private-bases/LAW.md) |
+| PR2702F | Setting-aware value zero. | NO-GO | DERIVED | [Proof](../03-research/phase-2702-private-bases/LAW.md) |
+| PR2702G | Arithmetic checked. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2702-private-bases/LAW.md) |
+| HC2703A | Higher coherence is assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2703-hidden-calibration/LAW.md) |
+| HC2703B | Mean errors .0085 and .0032. | PROVED | DERIVED | [Proof](../03-research/phase-2703-hidden-calibration/LAW.md) |
+| HC2703C | Second moment at most 455. | PROVED | DERIVED | [Proof](../03-research/phase-2703-hidden-calibration/LAW.md) |
+| HC2703D | Risk below .009344. | PROVED | DERIVED | [Proof](../03-research/phase-2703-hidden-calibration/LAW.md) |
+| HC2703E | Same bound insufficient at radius .1. | PROVED | DERIVED | [Proof](../03-research/phase-2703-hidden-calibration/LAW.md) |
+| HC2703F | Finite decoder duration sufficient. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2703-hidden-calibration/LAW.md) |
+| HC2703G | Risk certificate verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2703-hidden-calibration/LAW.md) |
+| MR2704A | Orientation must be inferred. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2704-matched-reference/LAW.md) |
+| MR2704B | Posterior means multiply. | PROVED | DERIVED | [Proof](../03-research/phase-2704-matched-reference/LAW.md) |
+| MR2704C | Sum of squared means grows at most linearly. | PROVED | DERIVED | [Proof](../03-research/phase-2704-matched-reference/LAW.md) |
+| MR2704D | Small-budget fractional gain has quadratic order for Q. | PROVED | DERIVED | [Proof](../03-research/phase-2704-matched-reference/LAW.md) |
+| MR2704E | Risk below .009903 versus at least .009963. | PROVED | DERIVED | [Proof](../03-research/phase-2704-matched-reference/LAW.md) |
+| MR2704F | Free-orientation comparison unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2704-matched-reference/LAW.md) |
+| MR2704G | Arithmetic verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2704-matched-reference/LAW.md) |
+| TO2705A | Missed bits report zero. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2705-thinned-oracle/LAW.md) |
+| TO2705B | Balanced experiment dominates Q. | PROVED | DERIVED | [Proof](../03-research/phase-2705-thinned-oracle/LAW.md) |
+| TO2705C | Physical angular budget bounded. | PROVED | DERIVED | [Proof](../03-research/phase-2705-thinned-oracle/LAW.md) |
+| TO2705D | Mean squared harmonic at most 25J²/18. | PROVED | DERIVED | [Proof](../03-research/phase-2705-thinned-oracle/LAW.md) |
+| TO2705E | Oracle risk above .009907. | PROVED | DERIVED | [Proof](../03-research/phase-2705-thinned-oracle/LAW.md) |
+| TO2705F | Strict gap at matched radius. | PROVED | DERIVED | [Proof](../03-research/phase-2705-thinned-oracle/LAW.md) |
+| TO2705G | Rational gap verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2705-thinned-oracle/LAW.md) |
+| LT2706A | Independent mask tags assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2706-loss-tags/LAW.md) |
+| LT2706B | The joint-retention indicator attains full mask information. | PROVED | DERIVED | [Proof](../03-research/phase-2706-loss-tags/LAW.md) |
+| LT2706C | Gap survives three percent random disclosure. | PROVED | DERIVED | [Proof](../03-research/phase-2706-loss-tags/LAW.md) |
+| LT2706D | Explicit oracle upper bound without upstream flags. | PROVED | DERIVED | [Proof](../03-research/phase-2706-loss-tags/LAW.md) |
+| LT2706E | Previous certificate insufficient for stronger tags. | PROVED | DERIVED | [Proof](../03-research/phase-2706-loss-tags/LAW.md) |
+| LT2706F | Priority and experimental interpretation open. | OPEN | DERIVED | [Proof](../03-research/phase-2706-loss-tags/LAW.md) |
+| LT2706G | Bounds verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2706-loss-tags/LAW.md) |
+| TA2707A | Availability distinct from occupation. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2707-tag-asymmetry/LAW.md) |
+| TA2707B | Ideal dual-port tag redundant. | PROVED | DERIVED | [Proof](../03-research/phase-2707-tag-asymmetry/LAW.md) |
+| TA2707C | Sample variance exceeds .008. | PROVED | DERIVED | [Proof](../03-research/phase-2707-tag-asymmetry/LAW.md) |
+| TA2707D | Fourth root moment below .159. | PROVED | DERIVED | [Proof](../03-research/phase-2707-tag-asymmetry/LAW.md) |
+| TA2707E | Fixed risk above .009732. | PROVED | DERIVED | [Proof](../03-research/phase-2707-tag-asymmetry/LAW.md) |
+| TA2707F | Fixed rule loses to tagged Q. | NO-GO | DERIVED | [Proof](../03-research/phase-2707-tag-asymmetry/LAW.md) |
+| TA2707G | Rational reversal checked. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2707-tag-asymmetry/LAW.md) |
+| TR2708A | Nonadaptive acquisition only. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2708-tagged-record-limit/LAW.md) |
+| TR2708B | First moment bounded by circular information. | PROVED | DERIVED | [Proof](../03-research/phase-2708-tagged-record-limit/LAW.md) |
+| TR2708C | Admissible attenuation factor .9208. | PROVED | DERIVED | [Proof](../03-research/phase-2708-tagged-record-limit/LAW.md) |
+| TR2708D | Full likelihood information bounded. | PROVED | DERIVED | [Proof](../03-research/phase-2708-tagged-record-limit/LAW.md) |
+| TR2708E | Worst risk exceeds .009732. | PROVED | DERIVED | [Proof](../03-research/phase-2708-tagged-record-limit/LAW.md) |
+| TR2708F | Reprocessing cannot restore dominance. | NO-GO | DERIVED | [Proof](../03-research/phase-2708-tagged-record-limit/LAW.md) |
+| TR2708G | Gap verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2708-tagged-record-limit/LAW.md) |
+| FE2709A | Separate classical requests. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2709-feedback-envelope/LAW.md) |
+| FE2709B | Allocation width 3000 insufficient. | PROVED | DERIVED | [Proof](../03-research/phase-2709-feedback-envelope/LAW.md) |
+| FE2709C | Binary and linear responses available. | PROVED | DERIVED | [Proof](../03-research/phase-2709-feedback-envelope/LAW.md) |
+| FE2709D | Finite aperture covered. | PROVED | DERIVED | [Proof](../03-research/phase-2709-feedback-envelope/LAW.md) |
+| FE2709E | 750 flexible requests insufficient with stated caps. | PROVED | DERIVED | [Proof](../03-research/phase-2709-feedback-envelope/LAW.md) |
+| FE2709F | Unrestricted feedback unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2709-feedback-envelope/LAW.md) |
+| FE2709G | Control margins checked. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2709-feedback-envelope/LAW.md) |
+| AP2710A | Matched signed click model. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2710-adaptive-product/LAW.md) |
+| AP2710B | Exact boundary minimax recursion. | PROVED | DERIVED | [Proof](../03-research/phase-2710-adaptive-product/LAW.md) |
+| AP2710C | Disk leading gain equals a product-walk value. | PROVED | DERIVED | [Proof](../03-research/phase-2710-adaptive-product/LAW.md) |
+| AP2710D | Preassigned value and unrestricted upper bound. | PROVED | DERIVED | [Proof](../03-research/phase-2710-adaptive-product/LAW.md) |
+| AP2710E | Strict leading gain at fixed N for sufficiently small radius. | PROVED | DERIVED | [Proof](../03-research/phase-2710-adaptive-product/LAW.md) |
+| AP2710F | Original noisy point unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2710-adaptive-product/LAW.md) |
+| AP2710G | Positive coefficient gap. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2710-adaptive-product/LAW.md) |
+| CA2711A | Matched ideal signed counts. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2711-crossed-allocation/LAW.md) |
+| CA2711B | Balanced fixed product optimum. | PROVED | DERIVED | [Proof](../03-research/phase-2711-crossed-allocation/LAW.md) |
+| CA2711C | Moment difference identity. | PROVED | DERIVED | [Proof](../03-research/phase-2711-crossed-allocation/LAW.md) |
+| CA2711D | Absolute imbalance exceeds .64. | PROVED | DERIVED | [Proof](../03-research/phase-2711-crossed-allocation/LAW.md) |
+| CA2711E | Uniform risk saving above .000000577. | PROVED | DERIVED | [Proof](../03-research/phase-2711-crossed-allocation/LAW.md) |
+| CA2711F | Tagged physical ordering open. | OPEN | DERIVED | [Proof](../03-research/phase-2711-crossed-allocation/LAW.md) |
+| CA2711G | Exact finite margins verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2711-crossed-allocation/LAW.md) |
+| NR2712A | Schedule-independent response assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2712-noisy-reallocation/LAW.md) |
+| NR2712B | Uniform second moment interval. | PROVED | DERIVED | [Proof](../03-research/phase-2712-noisy-reallocation/LAW.md) |
+| NR2712C | Joint second-moment change below .059. | PROVED | DERIVED | [Proof](../03-research/phase-2712-noisy-reallocation/LAW.md) |
+| NR2712D | Scaled gain exceeds .060 on triggers. | PROVED | DERIVED | [Proof](../03-research/phase-2712-noisy-reallocation/LAW.md) |
+| NR2712E | Uniform trigger floor above .00006. | PROVED | DERIVED | [Proof](../03-research/phase-2712-noisy-reallocation/LAW.md) |
+| NR2712F | Both midpoint splits remain obstructed. | NO-GO | DERIVED | [Proof](../03-research/phase-2712-noisy-reallocation/LAW.md) |
+| NR2712G | Risk constants checked. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2712-noisy-reallocation/LAW.md) |
+| EC2713A | Coherent lead interval assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2713-early-conversion/LAW.md) |
+| EC2713B | One-body multiplier five sevenths. | PROVED | DERIVED | [Proof](../03-research/phase-2713-early-conversion/LAW.md) |
+| EC2713C | Passive slope error below .009. | PROVED | DERIVED | [Proof](../03-research/phase-2713-early-conversion/LAW.md) |
+| EC2713D | Variance below .0086. | PROVED | DERIVED | [Proof](../03-research/phase-2713-early-conversion/LAW.md) |
+| EC2713E | Risk below .00934 against .0094887879. | PROVED | DERIVED | [Proof](../03-research/phase-2713-early-conversion/LAW.md) |
+| EC2713F | Two reserved basis intervals per trial. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2713-early-conversion/LAW.md) |
+| EC2713G | Risk gap checked. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2713-early-conversion/LAW.md) |
+| GD2714A | Integrated rate is the exposure. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2714-conversion-dephasing/LAW.md) |
+| GD2714B | Modulus at least .602 for exposure up to .08. | PROVED | DERIVED | [Proof](../03-research/phase-2714-conversion-dephasing/LAW.md) |
+| GD2714C | Variance below .00931. | PROVED | DERIVED | [Proof](../03-research/phase-2714-conversion-dephasing/LAW.md) |
+| GD2714D | Risk below .009479. | PROVED | DERIVED | [Proof](../03-research/phase-2714-conversion-dephasing/LAW.md) |
+| GD2714E | Exponential suppression during the second routing stage. | PROVED | DERIVED | [Proof](../03-research/phase-2714-conversion-dephasing/LAW.md) |
+| GD2714F | Adverse exposure 12 precludes uniform dominance. | NO-GO | DERIVED | [Proof](../03-research/phase-2714-conversion-dephasing/LAW.md) |
+| GD2714G | Both regimes verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2714-conversion-dephasing/LAW.md) |
+| IP2715A | Fault location known. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2715-idle-port/LAW.md) |
+| IP2715B | Five phases suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2715-idle-port/LAW.md) |
+| IP2715C | Pedestal t times one minus t over two. | PROVED | DERIVED | [Proof](../03-research/phase-2715-idle-port/LAW.md) |
+| IP2715D | Risk below .00945. | PROVED | DERIVED | [Proof](../03-research/phase-2715-idle-port/LAW.md) |
+| IP2715E | Strong sixth-port fault defeats this routing. | NO-GO | DERIVED | [Proof](../03-research/phase-2715-idle-port/LAW.md) |
+| IP2715F | Conditional timing requirements only. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2715-idle-port/LAW.md) |
+| IP2715G | Five-phase budget verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2715-idle-port/LAW.md) |
+| FL2716A | Unknown fault observable in diagnostic waits. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2716-fault-localization/LAW.md) |
+| FL2716B | Six edge tests isolate the vertex. | PROVED | DERIVED | [Proof](../03-research/phase-2716-fault-localization/LAW.md) |
+| FL2716C | Failure at most .00054. | PROVED | DERIVED | [Proof](../03-research/phase-2716-fault-localization/LAW.md) |
+| FL2716D | Risk below .009571. | PROVED | DERIVED | [Proof](../03-research/phase-2716-fault-localization/LAW.md) |
+| FL2716E | Oracle risk above .0095979. | PROVED | DERIVED | [Proof](../03-research/phase-2716-fault-localization/LAW.md) |
+| FL2716F | Idle match probability one sixth. | NO-GO | DERIVED | [Proof](../03-research/phase-2716-fault-localization/LAW.md) |
+| FL2716G | Exact inequalities checked. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2716-fault-localization/LAW.md) |
+| PP2717A | Private addressing assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2717-private-placement/LAW.md) |
+| PP2717B | Minimax hit probability 5/64. | PROVED | DERIVED | [Proof](../03-research/phase-2717-private-placement/LAW.md) |
+| PP2717C | Variance below .0106. | PROVED | DERIVED | [Proof](../03-research/phase-2717-private-placement/LAW.md) |
+| PP2717D | Mean imbalance squared at most 1/50000. | PROVED | DERIVED | [Proof](../03-research/phase-2717-private-placement/LAW.md) |
+| PP2717E | Risk below .00945. | PROVED | DERIVED | [Proof](../03-research/phase-2717-private-placement/LAW.md) |
+| PP2717F | Strong setting-aware fault defeats placement. | NO-GO | DERIVED | [Proof](../03-research/phase-2717-private-placement/LAW.md) |
+| PP2717G | Rational margins verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2717-private-placement/LAW.md) |
+| MP2718A | Matched capture assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2718-matched-packets/LAW.md) |
+| MP2718B | Independent planar bath drift realized. | PROVED | DERIVED | [Proof](../03-research/phase-2718-matched-packets/LAW.md) |
+| MP2718C | Two independent local coordinates per arm. | PROVED | DERIVED | [Proof](../03-research/phase-2718-matched-packets/LAW.md) |
+| MP2718D | Cost twice B. | PROVED | DERIVED | [Proof](../03-research/phase-2718-matched-packets/LAW.md) |
+| MP2718E | Cost four times B. | PROVED | DERIVED | [Proof](../03-research/phase-2718-matched-packets/LAW.md) |
+| MP2718F | Same optimal fraction. | PROVED | DERIVED | [Proof](../03-research/phase-2718-matched-packets/LAW.md) |
+| MP2718G | Three occupations verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2718-matched-packets/LAW.md) |
+| AG2719A | Common aperture assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2719-aperture-gap/LAW.md) |
+| AG2719B | Smooth equal transmission planes exist. | PROVED | DERIVED | [Proof](../03-research/phase-2719-aperture-gap/LAW.md) |
+| AG2719C | Oracle cost at least four times signal term. | PROVED | DERIVED | [Proof](../03-research/phase-2719-aperture-gap/LAW.md) |
+| AG2719D | Strict for ratio below three minus twice root two. | PROVED | DERIVED | [Proof](../03-research/phase-2719-aperture-gap/LAW.md) |
+| AG2719E | Rich drift contains ideal tangents in closure. | PROVED | DERIVED | [Proof](../03-research/phase-2719-aperture-gap/LAW.md) |
+| AG2719F | Factor two for rich drift. | PROVED | DERIVED | [Proof](../03-research/phase-2719-aperture-gap/LAW.md) |
+| AG2719G | 99 examples checked. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2719-aperture-gap/LAW.md) |
+| SR2720A | Signal-only design assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2720-stationary-replicas/LAW.md) |
+| SR2720B | Exact equal transmission and leakage ratio. | PROVED | DERIVED | [Proof](../03-research/phase-2720-stationary-replicas/LAW.md) |
+| SR2720C | Response h times target. | PROVED | DERIVED | [Proof](../03-research/phase-2720-stationary-replicas/LAW.md) |
+| SR2720D | Exact asymptotic design cost. | PROVED | DERIVED | [Proof](../03-research/phase-2720-stationary-replicas/LAW.md) |
+| SR2720E | Ratio at most 441/608. | PROVED | DERIVED | [Proof](../03-research/phase-2720-stationary-replicas/LAW.md) |
+| SR2720F | Oracle ratio tends to half. | PROVED | DERIVED | [Proof](../03-research/phase-2720-stationary-replicas/LAW.md) |
+| SR2720G | 990 examples checked. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2720-stationary-replicas/LAW.md) |
+| TC2721A | Common accepted copies assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2721-thermal-carrier/LAW.md) |
+| TC2721B | Finite carrier suffices. | PROVED | DERIVED | [Proof](../03-research/phase-2721-thermal-carrier/LAW.md) |
+| TC2721C | Separate cost at least four. | PROVED | DERIVED | [Proof](../03-research/phase-2721-thermal-carrier/LAW.md) |
+| TC2721D | Disk identifiable. | PROVED | DERIVED | [Proof](../03-research/phase-2721-thermal-carrier/LAW.md) |
+| TC2721E | Cost below nine quarters from 1000 copies. | PROVED | DERIVED | [Proof](../03-research/phase-2721-thermal-carrier/LAW.md) |
+| TC2721F | Sea assistance not established. | PROVED | DERIVED | [Proof](../03-research/phase-2721-thermal-carrier/LAW.md) |
+| TC2721G | Finite inequality verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2721-thermal-carrier/LAW.md) |
+| EE2722A | Stationary off-band drift assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2722-edge-erasure/LAW.md) |
+| EE2722B | Separate cost at least four over maximal vacancy. | PROVED | DERIVED | [Proof](../03-research/phase-2722-edge-erasure/LAW.md) |
+| EE2722C | Finite aperture suffices. | PROVED | DERIVED | [Proof](../03-research/phase-2722-edge-erasure/LAW.md) |
+| EE2722D | Uniform rotated second moments bounded. | PROVED | DERIVED | [Proof](../03-research/phase-2722-edge-erasure/LAW.md) |
+| EE2722E | Cost below six from 1000 copies. | PROVED | DERIVED | [Proof](../03-research/phase-2722-edge-erasure/LAW.md) |
+| EE2722F | Near-edge persistence established. | PROVED | DERIVED | [Proof](../03-research/phase-2722-edge-erasure/LAW.md) |
+| EE2722G | Margins verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2722-edge-erasure/LAW.md) |
+| BE2723A | Band envelope assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2723-blind-edge/LAW.md) |
+| BE2723B | Bias at most twenty times envelope. | PROVED | DERIVED | [Proof](../03-research/phase-2723-blind-edge/LAW.md) |
+| BE2723C | Scaled risk below 5.72. | PROVED | DERIVED | [Proof](../03-research/phase-2723-blind-edge/LAW.md) |
+| BE2723D | Adaptive trace bounded by H per shot. | PROVED | DERIVED | [Proof](../03-research/phase-2723-blind-edge/LAW.md) |
+| BE2723E | Scaled worst risk above 7.50. | PROVED | DERIVED | [Proof](../03-research/phase-2723-blind-edge/LAW.md) |
+| BE2723F | Finite minimax separation. | PROVED | DERIVED | [Proof](../03-research/phase-2723-blind-edge/LAW.md) |
+| BE2723G | Margins verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2723-blind-edge/LAW.md) |
+| SC2724A | Mean and slope bounds assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2724-sector-calibration/LAW.md) |
+| SC2724B | Compression errors bounded uniformly. | PROVED | DERIVED | [Proof](../03-research/phase-2724-sector-calibration/LAW.md) |
+| SC2724C | Trace error below one over 15000. | PROVED | DERIVED | [Proof](../03-research/phase-2724-sector-calibration/LAW.md) |
+| SC2724D | Failure below two to minus 72. | PROVED | DERIVED | [Proof](../03-research/phase-2724-sector-calibration/LAW.md) |
+| SC2724E | Scaled risk below 5.56. | PROVED | DERIVED | [Proof](../03-research/phase-2724-sector-calibration/LAW.md) |
+| SC2724F | Separate minimax above 9.35 for broad class. | PROVED | DERIVED | [Proof](../03-research/phase-2724-sector-calibration/LAW.md) |
+| SC2724G | Margins verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2724-sector-calibration/LAW.md) |
+| AP2725A | Two-copy access assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2725-adjacent-pairs/LAW.md) |
+| AP2725B | Common conditional mean. | PROVED | DERIVED | [Proof](../03-research/phase-2725-adjacent-pairs/LAW.md) |
+| AP2725C | Conditional information trace at most eight thirds. | PROVED | DERIVED | [Proof](../03-research/phase-2725-adjacent-pairs/LAW.md) |
+| AP2725D | All sector patterns charged. | PROVED | DERIVED | [Proof](../03-research/phase-2725-adjacent-pairs/LAW.md) |
+| AP2725E | Scaled risk below 8.86. | PROVED | DERIVED | [Proof](../03-research/phase-2725-adjacent-pairs/LAW.md) |
+| AP2725F | Specified measurement requires nonlocal effects. | PROVED | DERIVED | [Proof](../03-research/phase-2725-adjacent-pairs/LAW.md) |
+| AP2725G | Margins checked. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2725-adjacent-pairs/LAW.md) |
+| PP2726A | Four passive counts assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2726-passive-pairs/LAW.md) |
+| PP2726B | Rotated triplet frame attained. | PROVED | DERIVED | [Proof](../03-research/phase-2726-passive-pairs/LAW.md) |
+| PP2726C | Lone qubit read on fair axis. | PROVED | DERIVED | [Proof](../03-research/phase-2726-passive-pairs/LAW.md) |
+| PP2726D | Empty probability at most e squared. | PROVED | DERIVED | [Proof](../03-research/phase-2726-passive-pairs/LAW.md) |
+| PP2726E | Scaled risk below 8.860018. | PROVED | DERIVED | [Proof](../03-research/phase-2726-passive-pairs/LAW.md) |
+| PP2726F | Universal sector labels impossible here. | NO-GO | DERIVED | [Proof](../03-research/phase-2726-passive-pairs/LAW.md) |
+| PP2726G | 16 patterns verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2726-passive-pairs/LAW.md) |
+| TP2727A | Known channel assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2727-thinned-pairs/LAW.md) |
+| TP2727B | Unbiased score correction. | PROVED | DERIVED | [Proof](../03-research/phase-2727-thinned-pairs/LAW.md) |
+| TP2727C | Variance margins verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2727-thinned-pairs/LAW.md) |
+| TP2727D | Denominator ratio controlled. | PROVED | DERIVED | [Proof](../03-research/phase-2727-thinned-pairs/LAW.md) |
+| TP2727E | Scaled risk below 9.28. | PROVED | DERIVED | [Proof](../03-research/phase-2727-thinned-pairs/LAW.md) |
+| TP2727F | No sharp threshold inferred. | PROVED | DERIVED | [Proof](../03-research/phase-2727-thinned-pairs/LAW.md) |
+| TP2727G | Both endpoints verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2727-thinned-pairs/LAW.md) |
+| BC2728A | Zero pilot design assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2728-blind-counts/LAW.md) |
+| BC2728B | Triple to double retains one third. | PROVED | DERIVED | [Proof](../03-research/phase-2728-blind-counts/LAW.md) |
+| BC2728C | Good weight above cutoff. | PROVED | DERIVED | [Proof](../03-research/phase-2728-blind-counts/LAW.md) |
+| BC2728D | Scaled risk below 9.47. | PROVED | DERIVED | [Proof](../03-research/phase-2728-blind-counts/LAW.md) |
+| BC2728E | Separate risk above 9.72. | PROVED | DERIVED | [Proof](../03-research/phase-2728-blind-counts/LAW.md) |
+| BC2728F | No pilot required inside box. | PROVED | DERIVED | [Proof](../03-research/phase-2728-blind-counts/LAW.md) |
+| BC2728G | Margins verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2728-blind-counts/LAW.md) |
+| PC2729A | Equal allocation assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2729-projective-counts/LAW.md) |
+| PC2729B | Two linear fractional means. | PROVED | DERIVED | [Proof](../03-research/phase-2729-projective-counts/LAW.md) |
+| PC2729C | Uniform singular floor. | PROVED | DERIVED | [Proof](../03-research/phase-2729-projective-counts/LAW.md) |
+| PC2729D | Exact identification and inverse sample size upper risk. | PROVED | DERIVED | [Proof](../03-research/phase-2729-projective-counts/LAW.md) |
+| PC2729E | Matching lower rate. | PROVED | DERIVED | [Proof](../03-research/phase-2729-projective-counts/LAW.md) |
+| PC2729F | Regular information nonsingular. | PROVED | DERIVED | [Proof](../03-research/phase-2729-projective-counts/LAW.md) |
+| PC2729G | 49 cases verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2729-projective-counts/LAW.md) |
+| CD2730A | Common noisy access assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2730-count-deficit/LAW.md) |
+| CD2730B | Inverse information trace attained. | PROVED | DERIVED | [Proof](../03-research/phase-2730-count-deficit/LAW.md) |
+| CD2730C | Two-axis program lower bound. | PROVED | DERIVED | [Proof](../03-research/phase-2730-count-deficit/LAW.md) |
+| CD2730D | Sharp asymptotic cost. | PROVED | DERIVED | [Proof](../03-research/phase-2730-count-deficit/LAW.md) |
+| CD2730E | Strict loss at faithful points. | PROVED | DERIVED | [Proof](../03-research/phase-2730-count-deficit/LAW.md) |
+| CD2730F | No finite uniform claim. | PROVED | DERIVED | [Proof](../03-research/phase-2730-count-deficit/LAW.md) |
+| CD2730G | Both have support six. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2730-count-deficit/LAW.md) |
+| LD2731A | Conditional harmonic floor assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2731-labelled-drift/LAW.md) |
+| LD2731B | Upper rate with inverse squared coherence. | PROVED | DERIVED | [Proof](../03-research/phase-2731-labelled-drift/LAW.md) |
+| LD2731C | Exact rotation orbit at finite aperture. | PROVED | DERIVED | [Proof](../03-research/phase-2731-labelled-drift/LAW.md) |
+| LD2731D | Statistical lower rate. | PROVED | DERIVED | [Proof](../03-research/phase-2731-labelled-drift/LAW.md) |
+| LD2731E | Exact label confounding. | PROVED | DERIVED | [Proof](../03-research/phase-2731-labelled-drift/LAW.md) |
+| LD2731F | Sharp order and necessary sufficient consistency. | PROVED | DERIVED | [Proof](../03-research/phase-2731-labelled-drift/LAW.md) |
+| LD2731G | Identity and margins checked. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2731-labelled-drift/LAW.md) |
+| MB2732A | Moving blocking assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2732-moving-bath/LAW.md) |
+| MB2732B | Diagonal degree two and coherence degree one. | PROVED | DERIVED | [Proof](../03-research/phase-2732-moving-bath/LAW.md) |
+| MB2732C | Identical pair states at positive harmonic. | NO-GO | DERIVED | [Proof](../03-research/phase-2732-moving-bath/LAW.md) |
+| MB2732D | Uniform monotonicity before rotation. | PROVED | DERIVED | [Proof](../03-research/phase-2732-moving-bath/LAW.md) |
+| MB2732E | Upper rate under conditional alignment. | PROVED | DERIVED | [Proof](../03-research/phase-2732-moving-bath/LAW.md) |
+| MB2732F | Sharp order under alignment. | PROVED | DERIVED | [Proof](../03-research/phase-2732-moving-bath/LAW.md) |
+| MB2732G | Arithmetic verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2732-moving-bath/LAW.md) |
+| RR2733A | Relative channel assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2733-relative-reference/LAW.md) |
+| RR2733B | Common phase cancels. | PROVED | DERIVED | [Proof](../03-research/phase-2733-relative-reference/LAW.md) |
+| RR2733C | Uniform slope above 0.158. | PROVED | DERIVED | [Proof](../03-research/phase-2733-relative-reference/LAW.md) |
+| RR2733D | Paid relative upper rate. | PROVED | DERIVED | [Proof](../03-research/phase-2733-relative-reference/LAW.md) |
+| RR2733E | Matching lower rate. | PROVED | DERIVED | [Proof](../03-research/phase-2733-relative-reference/LAW.md) |
+| RR2733F | Mixed labels restore consistency. | PROVED | DERIVED | [Proof](../03-research/phase-2733-relative-reference/LAW.md) |
+| RR2733G | Eleven examples verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2733-relative-reference/LAW.md) |
+| SS2734A | Shared CAR sea assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2734-shared-sea/LAW.md) |
+| SS2734B | Response equals vacancy times planar input over success. | PROVED | DERIVED | [Proof](../03-research/phase-2734-shared-sea/LAW.md) |
+| SS2734C | Finite slope floor 0.01. | PROVED | DERIVED | [Proof](../03-research/phase-2734-shared-sea/LAW.md) |
+| SS2734D | Inverse sample size squared risk at fixed alignment. | PROVED | DERIVED | [Proof](../03-research/phase-2734-shared-sea/LAW.md) |
+| SS2734E | Nonzero exchange modifies success. | PROVED | DERIVED | [Proof](../03-research/phase-2734-shared-sea/LAW.md) |
+| SS2734F | Success alone does not ensure product response. | NO-GO | DERIVED | [Proof](../03-research/phase-2734-shared-sea/LAW.md) |
+| SS2734G | Vacancy and parity checks passed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2734-shared-sea/LAW.md) |
+| PI2735A | Parity family assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2735-parity-information/LAW.md) |
+| PI2735B | Identical half survival. | PROVED | DERIVED | [Proof](../03-research/phase-2735-parity-information/LAW.md) |
+| PI2735C | Optimal lossless ratio three. | PROVED | DERIVED | [Proof](../03-research/phase-2735-parity-information/LAW.md) |
+| PI2735D | Four counts attain directional optimum. | PROVED | DERIVED | [Proof](../03-research/phase-2735-parity-information/LAW.md) |
+| PI2735E | Strict finite-window separation. | PROVED | DERIVED | [Proof](../03-research/phase-2735-parity-information/LAW.md) |
+| PI2735F | Strict directional ordering for nonconstant phases. | PROVED | DERIVED | [Proof](../03-research/phase-2735-parity-information/LAW.md) |
+| PI2735G | Ratio lower bound 25209/7706. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2735-parity-information/LAW.md) |
+| TE2736A | Product preparation assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2736-thermal-exterior/LAW.md) |
+| TE2736B | Four environmental columns suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2736-thermal-exterior/LAW.md) |
+| TE2736C | Slope equals transmission squared times 3/16. | PROVED | DERIVED | [Proof](../03-research/phase-2736-thermal-exterior/LAW.md) |
+| TE2736D | Information ratio above 2.86. | PROVED | DERIVED | [Proof](../03-research/phase-2736-thermal-exterior/LAW.md) |
+| TE2736E | Two percent admixture retains separation. | PROVED | DERIVED | [Proof](../03-research/phase-2736-thermal-exterior/LAW.md) |
+| TE2736F | Product lower marginals match. | PROVED | DERIVED | [Proof](../03-research/phase-2736-thermal-exterior/LAW.md) |
+| TE2736G | Margins certified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2736-thermal-exterior/LAW.md) |
+| PS2737A | Number-conserving controls assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2737-parity-source/LAW.md) |
+| PS2737B | Both signs generated exactly. | PROVED | DERIVED | [Proof](../03-research/phase-2737-parity-source/LAW.md) |
+| PS2737C | One or four auxiliary modes are minimal in their classes. | PROVED | DERIVED | [Proof](../03-research/phase-2737-parity-source/LAW.md) |
+| PS2737D | Passive and closed two-body Gibbs preparations excluded. | PROVED | DERIVED | [Proof](../03-research/phase-2737-parity-source/LAW.md) |
+| PS2737E | Thermal exterior comparison applies. | PROVED | DERIVED | [Proof](../03-research/phase-2737-parity-source/LAW.md) |
+| PS2737F | A lower marginal can leak the sign. | PROVED | DERIVED | [Proof](../03-research/phase-2737-parity-source/LAW.md) |
+| PS2737G | Both signs verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2737-parity-source/LAW.md) |
+| LC2738A | Finite-range bounded interaction assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2738-local-collisions/LAW.md) |
+| LC2738B | Area divided by twice speed. | PROVED | DERIVED | [Proof](../03-research/phase-2738-local-collisions/LAW.md) |
+| LC2738C | Trace distance at most 0.002. | PROVED | DERIVED | [Proof](../03-research/phase-2738-local-collisions/LAW.md) |
+| LC2738D | Variation at most one over 124. | PROVED | DERIVED | [Proof](../03-research/phase-2738-local-collisions/LAW.md) |
+| LC2738E | Exact proper marginals. | PROVED | DERIVED | [Proof](../03-research/phase-2738-local-collisions/LAW.md) |
+| LC2738F | Ratio above two. | PROVED | DERIVED | [Proof](../03-research/phase-2738-local-collisions/LAW.md) |
+| LC2738G | Margins verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2738-local-collisions/LAW.md) |
+| LT2739A | Independent thermal lanes assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2739-local-transfer/LAW.md) |
+| LT2739B | Finite pulse transfers packet approximately. | PROVED | DERIVED | [Proof](../03-research/phase-2739-local-transfer/LAW.md) |
+| LT2739C | Half dual error at most 0.000014. | PROVED | DERIVED | [Proof](../03-research/phase-2739-local-transfer/LAW.md) |
+| LT2739D | Fisher perturbation at most six times endpoint distance. | PROVED | DERIVED | [Proof](../03-research/phase-2739-local-transfer/LAW.md) |
+| LT2739E | Directional ratio exceeds 2.8. | PROVED | DERIVED | [Proof](../03-research/phase-2739-local-transfer/LAW.md) |
+| LT2739F | Slice replacement costs infinite ideal sea displacement. | NO-GO | DERIVED | [Proof](../03-research/phase-2739-local-transfer/LAW.md) |
+| LT2739G | Margins verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2739-local-transfer/LAW.md) |
+| CM2740A | Causal unitary assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2740-causal-memory/LAW.md) |
+| CM2740B | Rank one cross transfer with logarithmic action. | PROVED | DERIVED | [Proof](../03-research/phase-2740-causal-memory/LAW.md) |
+| CM2740C | Trace class excess with finite moments. | PROVED | DERIVED | [Proof](../03-research/phase-2740-causal-memory/LAW.md) |
+| CM2740D | Column error below one millionth. | PROVED | DERIVED | [Proof](../03-research/phase-2740-causal-memory/LAW.md) |
+| CM2740E | Directional ratio exceeds 2.8. | PROVED | DERIVED | [Proof](../03-research/phase-2740-causal-memory/LAW.md) |
+| CM2740F | Spectator identity fails. | NO-GO | DERIVED | [Proof](../03-research/phase-2740-causal-memory/LAW.md) |
+| CM2740G | Rational margins verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2740-causal-memory/LAW.md) |
+| SF2741A | Pre-release damping assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2741-storage-frontier/LAW.md) |
+| SF2741B | Sharp action supremum. | PROVED | DERIVED | [Proof](../03-research/phase-2741-storage-frontier/LAW.md) |
+| SF2741C | Survival above 0.85. | PROVED | DERIVED | [Proof](../03-research/phase-2741-storage-frontier/LAW.md) |
+| SF2741D | Exact full directional information. | PROVED | DERIVED | [Proof](../03-research/phase-2741-storage-frontier/LAW.md) |
+| SF2741E | Ratio exceeds 1.05. | PROVED | DERIVED | [Proof](../03-research/phase-2741-storage-frontier/LAW.md) |
+| SF2741F | Long holds miss 0.85 target. | PROVED | DERIVED | [Proof](../03-research/phase-2741-storage-frontier/LAW.md) |
+| SF2741G | 150 intervals verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2741-storage-frontier/LAW.md) |
+| LR2742A | Constant branching assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2742-lossy-release/LAW.md) |
+| LR2742B | Positive band from one to 67 cycles per pulse. | PROVED | DERIVED | [Proof](../03-research/phase-2742-lossy-release/LAW.md) |
+| LR2742C | Explicit peak and slew caps. | PROVED | DERIVED | [Proof](../03-research/phase-2742-lossy-release/LAW.md) |
+| LR2742D | Trace-class excess and displacement bound. | PROVED | DERIVED | [Proof](../03-research/phase-2742-lossy-release/LAW.md) |
+| LR2742E | Ratio above 1.12. | PROVED | DERIVED | [Proof](../03-research/phase-2742-lossy-release/LAW.md) |
+| LR2742F | No necessity claim. | PROVED | DERIVED | [Proof](../03-research/phase-2742-lossy-release/LAW.md) |
+| LR2742G | 50 intervals verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2742-lossy-release/LAW.md) |
+| RL2743A | Matched thermal fields assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2743-reduced-loss/LAW.md) |
+| RL2743B | Conditional covariance affine in branching. | PROVED | DERIVED | [Proof](../03-research/phase-2743-reduced-loss/LAW.md) |
+| RL2743C | Mixed Gaussian trace bound applies branchwise. | CITED | DERIVED | [Proof](../03-research/phase-2743-reduced-loss/LAW.md) |
+| RL2743D | Linear bounds with two comparison survivals. | PROVED | DERIVED | [Proof](../03-research/phase-2743-reduced-loss/LAW.md) |
+| RL2743E | Ratios above 1.06 and 1.01 in respective regimes. | PROVED | DERIVED | [Proof](../03-research/phase-2743-reduced-loss/LAW.md) |
+| RL2743F | No square-root necessity. | PROVED | DERIVED | [Proof](../03-research/phase-2743-reduced-loss/LAW.md) |
+| RL2743G | 195 intervals verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2743-reduced-loss/LAW.md) |
+| ER2744A | Half occupation assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2744-edge-refill/LAW.md) |
+| ER2744B | Distance controlled by spread. | PROVED | DERIVED | [Proof](../03-research/phase-2744-edge-refill/LAW.md) |
+| ER2744C | Exact comparison weights. | PROVED | DERIVED | [Proof](../03-research/phase-2744-edge-refill/LAW.md) |
+| ER2744D | Ratio exceeds 1.12. | PROVED | DERIVED | [Proof](../03-research/phase-2744-edge-refill/LAW.md) |
+| ER2744E | Simultaneous sufficient scales. | PROVED | DERIVED | [Proof](../03-research/phase-2744-edge-refill/LAW.md) |
+| ER2744F | Mean alone cannot bound spread tightly. | PROVED | DERIVED | [Proof](../03-research/phase-2744-edge-refill/LAW.md) |
+| ER2744G | 5000 boxes verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2744-edge-refill/LAW.md) |
+| RG2745A | Aperture pairing assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2745-real-graph/LAW.md) |
+| RG2745B | Exact four-branch envelope. | PROVED | DERIVED | [Proof](../03-research/phase-2745-real-graph/LAW.md) |
+| RG2745C | Scalar determinant formula. | PROVED | DERIVED | [Proof](../03-research/phase-2745-real-graph/LAW.md) |
+| RG2745D | Joint quadratic lower bound. | PROVED | DERIVED | [Proof](../03-research/phase-2745-real-graph/LAW.md) |
+| RG2745E | Uniform margin 0.04. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2745-real-graph/LAW.md) |
+| RG2745F | Local no improvement. | PROVED | DERIVED | [Proof](../03-research/phase-2745-real-graph/LAW.md) |
+| RG2745G | Global comparison unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2745-real-graph/LAW.md) |
+| PC2746A | Paper 02 comparison assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2746-parity-cap/LAW.md) |
+| PC2746B | Real cross norm below .694 in Hilbert-Schmidt units. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2746-parity-cap/LAW.md) |
+| PC2746C | Only one and two tail terms survive. | PROVED | DERIVED | [Proof](../03-research/phase-2746-parity-cap/LAW.md) |
+| PC2746D | Squared entries admit a matching law. | PROVED | DERIVED | [Proof](../03-research/phase-2746-parity-cap/LAW.md) |
+| PC2746E | Quadratic penalty for cross rows. | PROVED | DERIVED | [Proof](../03-research/phase-2746-parity-cap/LAW.md) |
+| PC2746F | 9141 nodes certify parity below 1.115. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2746-parity-cap/LAW.md) |
+| PC2746G | Only singleton events or complements can improve. | PROVED | DERIVED | [Proof](../03-research/phase-2746-parity-cap/LAW.md) |
+| TF2747A | Unrestricted real frames assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2747-tight-frames/LAW.md) |
+| TF2747B | Signal volume bounded below by f minus one. | PROVED | DERIVED | [Proof](../03-research/phase-2747-tight-frames/LAW.md) |
+| TF2747C | Strong subsequential compactness above one. | PROVED | DERIVED | [Proof](../03-research/phase-2747-tight-frames/LAW.md) |
+| TF2747D | Compactness fails in general at one. | PROVED | DERIVED | [Proof](../03-research/phase-2747-tight-frames/LAW.md) |
+| TF2747E | Two resolvents recover the optimal tails. | PROVED | DERIVED | [Proof](../03-research/phase-2747-tight-frames/LAW.md) |
+| TF2747F | Compact search with at most 18 real parameters. | PROVED | DERIVED | [Proof](../03-research/phase-2747-tight-frames/LAW.md) |
+| TF2747G | 160 terms give pair error below 3e-14. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2747-tight-frames/LAW.md) |
+| CT2748A | Charge invariance assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2748-charge-test/LAW.md) |
+| CT2748B | Zero commutator forces passive plane. | PROVED | DERIVED | [Proof](../03-research/phase-2748-charge-test/LAW.md) |
+| CT2748C | Charge mixing requires a unit eigenvalue. | PROVED | DERIVED | [Proof](../03-research/phase-2748-charge-test/LAW.md) |
+| CT2748D | Signed cancellation loses coercivity. | NO-GO | DERIVED | [Proof](../03-research/phase-2748-charge-test/LAW.md) |
+| CT2748E | Both magnitudes at most 0.68 excluded for strict gain. | PROVED | DERIVED | [Proof](../03-research/phase-2748-charge-test/LAW.md) |
+| CT2748F | Both magnitudes at least 0.96 excluded for strict gain. | PROVED | DERIVED | [Proof](../03-research/phase-2748-charge-test/LAW.md) |
+| CT2748G | 75 cases and two endpoint bounds pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2748-charge-test/LAW.md) |
+| SR2749A | Paper 02 profiles assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2749-sea-response/LAW.md) |
+| SR2749B | Single row envelope. | PROVED | DERIVED | [Proof](../03-research/phase-2749-sea-response/LAW.md) |
+| SR2749C | Two row response bound. | PROVED | DERIVED | [Proof](../03-research/phase-2749-sea-response/LAW.md) |
+| SR2749D | Compressed bath recurrence. | PROVED | DERIVED | [Proof](../03-research/phase-2749-sea-response/LAW.md) |
+| SR2749E | Opposite response below 0.939057. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2749-sea-response/LAW.md) |
+| SR2749F | Strict improvement needs unequal magnitudes and same-sign transport. | PROVED | DERIVED | [Proof](../03-research/phase-2749-sea-response/LAW.md) |
+| SR2749G | Same-sign Schur comparison pending. | OPEN | DERIVED | [Proof](../03-research/phase-2749-sea-response/LAW.md) |
+| CC2750A | Strict improvement assumed for exclusion. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2750-coupled-cost/LAW.md) |
+| CC2750B | Two common amplitudes remain. | PROVED | DERIVED | [Proof](../03-research/phase-2750-coupled-cost/LAW.md) |
+| CC2750C | Joint two by two exclusion. | PROVED | DERIVED | [Proof](../03-research/phase-2750-coupled-cost/LAW.md) |
+| CC2750D | Sector moment constraint on skew magnitudes. | PROVED | DERIVED | [Proof](../03-research/phase-2750-coupled-cost/LAW.md) |
+| CC2750E | Two volume tests. | PROVED | DERIVED | [Proof](../03-research/phase-2750-coupled-cost/LAW.md) |
+| CC2750F | 835 residual cells out of 5253. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2750-coupled-cost/LAW.md) |
+| CC2750G | Full comparison pending. | OPEN | DERIVED | [Proof](../03-research/phase-2750-coupled-cost/LAW.md) |
+| GD2751A | Fixed Paper 02 comparison. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2751-gram-defect/LAW.md) |
+| GD2751B | Negative signal mass controlled by tail overlap. | PROVED | DERIVED | [Proof](../03-research/phase-2751-gram-defect/LAW.md) |
+| GD2751C | Two cross entry bounds. | PROVED | DERIVED | [Proof](../03-research/phase-2751-gram-defect/LAW.md) |
+| GD2751D | Exact scalar score balance. | PROVED | DERIVED | [Proof](../03-research/phase-2751-gram-defect/LAW.md) |
+| GD2751E | Shared charge weights constrained. | PROVED | DERIVED | [Proof](../03-research/phase-2751-gram-defect/LAW.md) |
+| GD2751F | 207 residual cells out of 835. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2751-gram-defect/LAW.md) |
+| GD2751G | Joint response still pending. | OPEN | DERIVED | [Proof](../03-research/phase-2751-gram-defect/LAW.md) |
+| SG2752A | Two-counter Paper 02 contract assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2752-sector-gap/LAW.md) |
+| SG2752B | Symmetric negative graph. | PROVED | DERIVED | [Proof](../03-research/phase-2752-sector-gap/LAW.md) |
+| SG2752C | Graph norm recursion. | PROVED | DERIVED | [Proof](../03-research/phase-2752-sector-gap/LAW.md) |
+| SG2752D | Diagonal graph amplitude bounded by line mixing. | PROVED | DERIVED | [Proof](../03-research/phase-2752-sector-gap/LAW.md) |
+| SG2752E | Strict separation forces charge invariance. | PROVED | DERIVED | [Proof](../03-research/phase-2752-sector-gap/LAW.md) |
+| SG2752F | 224 retained cells all pass with coefficient gap above 0.006. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2752-sector-gap/LAW.md) |
+| SG2752G | Global equality with Paper 02 under the stated contract. | PROVED | DERIVED | [Proof](../03-research/phase-2752-sector-gap/LAW.md) |
+| CP2753A | Phase lock assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2753-common-pair/LAW.md) |
+| CP2753B | Global projection forbids pairing at fixed global normal data. | NO-GO | DERIVED | [Proof](../03-research/phase-2753-common-pair/LAW.md) |
+| CP2753C | Dense common pairing directions. | PROVED | DERIVED | [Proof](../03-research/phase-2753-common-pair/LAW.md) |
+| CP2753D | Nonzero common pairing is admissible on the continuum window. | PROVED | DERIVED | [Proof](../03-research/phase-2753-common-pair/LAW.md) |
+| CP2753E | Passive optimum unchanged. | PROVED | DERIVED | [Proof](../03-research/phase-2753-common-pair/LAW.md) |
+| CP2753F | Strict quadratic advantage with common pairing. | PROVED | DERIVED | [Proof](../03-research/phase-2753-common-pair/LAW.md) |
+| CP2753G | 63 exact event checks. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2753-common-pair/LAW.md) |
+| MH2754A | Ideal chiral control assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2754-matched-holes/LAW.md) |
+| MH2754B | Equal and opposite window restrictions. | PROVED | DERIVED | [Proof](../03-research/phase-2754-matched-holes/LAW.md) |
+| MH2754C | Matched modes can target the optimum. | PROVED | DERIVED | [Proof](../03-research/phase-2754-matched-holes/LAW.md) |
+| MH2754D | Normal change cancels while pairing adds or cancels. | PROVED | DERIVED | [Proof](../03-research/phase-2754-matched-holes/LAW.md) |
+| MH2754E | Finite added energy and unchanged mean charge. | PROVED | DERIVED | [Proof](../03-research/phase-2754-matched-holes/LAW.md) |
+| MH2754F | Strict gain at arbitrarily small positive energy. | PROVED | DERIVED | [Proof](../03-research/phase-2754-matched-holes/LAW.md) |
+| MH2754G | Finite source bandwidth suffices for strict gain. | PROVED | DERIVED | [Proof](../03-research/phase-2754-matched-holes/LAW.md) |
+| ES2755A | Ideal phase and source assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2755-exterior-strength/LAW.md) |
+| ES2755B | Exterior overlap and spectral balance identities. | PROVED | DERIVED | [Proof](../03-research/phase-2755-exterior-strength/LAW.md) |
+| ES2755C | Squared residual above .0593. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2755-exterior-strength/LAW.md) |
+| ES2755D | First overlap above .332. | PROVED | DERIVED | [Proof](../03-research/phase-2755-exterior-strength/LAW.md) |
+| ES2755E | Second overlap above .690. | PROVED | DERIVED | [Proof](../03-research/phase-2755-exterior-strength/LAW.md) |
+| ES2755F | Ideal success exceeds .67388. | PROVED | DERIVED | [Proof](../03-research/phase-2755-exterior-strength/LAW.md) |
+| ES2755G | Both errors below .05 for 100000 scored trials. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2755-exterior-strength/LAW.md) |
+| HP2756A | Extra memory access assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2756-hole-port/LAW.md) |
+| HP2756B | Converted-port passive ceiling unchanged. | PROVED | DERIVED | [Proof](../03-research/phase-2756-hole-port/LAW.md) |
+| HP2756C | Explicit interference floor. | PROVED | DERIVED | [Proof](../03-research/phase-2756-hole-port/LAW.md) |
+| HP2756D | Converted trial exceeds .67390 after smoothing. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2756-hole-port/LAW.md) |
+| HP2756E | Finite exposure log 2500. | PROVED | DERIVED | [Proof](../03-research/phase-2756-hole-port/LAW.md) |
+| HP2756F | Raw passive access with filled noise simulates the decision. | NO-GO | DERIVED | [Proof](../03-research/phase-2756-hole-port/LAW.md) |
+| HP2756G | Width-50 arch costs over 800 million h/T. | PROVED | DERIVED | [Proof](../03-research/phase-2756-hole-port/LAW.md) |
+| EW2757A | Relaxed real exterior profiles assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2757-energy-wall/LAW.md) |
+| EW2757B | Exact multiplier and moment inequality. | PROVED | DERIVED | [Proof](../03-research/phase-2757-energy-wall/LAW.md) |
+| EW2757C | Potential test for concentration. | PROVED | DERIVED | [Proof](../03-research/phase-2757-energy-wall/LAW.md) |
+| EW2757D | Overlap .690 requires E above 31661. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2757-energy-wall/LAW.md) |
+| EW2757E | Relaxed loss constant pi^4/4. | PROVED | DERIVED | [Proof](../03-research/phase-2757-energy-wall/LAW.md) |
+| EW2757F | Fixed trial needs E above 13 for .67380. | PROVED | DERIVED | [Proof](../03-research/phase-2757-energy-wall/LAW.md) |
+| EW2757G | Constrained leading constant pending. | OPEN | DERIVED | [Proof](../03-research/phase-2757-energy-wall/LAW.md) |
+| DN2758A | Constrained energy problem specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2758-dark-node/LAW.md) |
+| DN2758B | First arcsine average is strictly negative. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2758-dark-node/LAW.md) |
+| DN2758C | Loss controls the smoothed derivative. | PROVED | DERIVED | [Proof](../03-research/phase-2758-dark-node/LAW.md) |
+| DN2758D | The limiting mode vanishes at the center. | PROVED | DERIVED | [Proof](../03-research/phase-2758-dark-node/LAW.md) |
+| DN2758E | Matching upper loss asymptotic. | PROVED | DERIVED | [Proof](../03-research/phase-2758-dark-node/LAW.md) |
+| DN2758F | Constrained loss constant pi^4. | PROVED | DERIVED | [Proof](../03-research/phase-2758-dark-node/LAW.md) |
+| DN2758G | Finite constrained threshold open. | OPEN | DERIVED | [Proof](../03-research/phase-2758-dark-node/LAW.md) |
+| EV2759A | Independent scored bits assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2759-even-wall/LAW.md) |
+| EV2759B | Even packet subtraction preserves concentration. | PROVED | DERIVED | [Proof](../03-research/phase-2759-even-wall/LAW.md) |
+| EV2759C | Interior debit .008 suffices. | PROVED | DERIVED | [Proof](../03-research/phase-2759-even-wall/LAW.md) |
+| EV2759D | Six wall certificates pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2759-even-wall/LAW.md) |
+| EV2759E | Success .67380 requires second-pair budget above 70678 h/T. | PROVED | DERIVED | [Proof](../03-research/phase-2759-even-wall/LAW.md) |
+| EV2759F | At budget 1000 the error sum exceeds .10649. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2759-even-wall/LAW.md) |
+| EV2759G | Full record comparison open. | OPEN | DERIVED | [Proof](../03-research/phase-2759-even-wall/LAW.md) |
+| WC2760A | Known label mixture assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2760-word-contrast/LAW.md) |
+| WC2760B | Excess success is affine in first occupation. | PROVED | DERIVED | [Proof](../03-research/phase-2760-word-contrast/LAW.md) |
+| WC2760C | Overlap .270 suffices for ideal excess above .000808. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2760-word-contrast/LAW.md) |
+| WC2760D | Same-angle scores fail both-error target. | PROVED | DERIVED | [Proof](../03-research/phase-2760-word-contrast/LAW.md) |
+| WC2760E | Both errors below .04 under stated calibration. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2760-word-contrast/LAW.md) |
+| WC2760F | Untrusted readout can mimic the marker. | NO-GO | DERIVED | [Proof](../03-research/phase-2760-word-contrast/LAW.md) |
+| WC2760G | Energy feasibility pending. | OPEN | DERIVED | [Proof](../03-research/phase-2760-word-contrast/LAW.md) |
+| JP2761A | Fixed-plane real second mode assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2761-packet-wall/LAW.md) |
+| JP2761B | Eight real constraints. | PROVED | DERIVED | [Proof](../03-research/phase-2761-packet-wall/LAW.md) |
+| JP2761C | No inverse Gram required. | PROVED | DERIVED | [Proof](../03-research/phase-2761-packet-wall/LAW.md) |
+| JP2761D | Interior row errors below .023. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2761-packet-wall/LAW.md) |
+| JP2761E | Concentration below .10248 at budget 1000. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2761-packet-wall/LAW.md) |
+| JP2761F | First occupation error sum exceeds .10722. | PROVED | DERIVED | [Proof](../03-research/phase-2761-packet-wall/LAW.md) |
+| JP2761G | Other records remain open. | OPEN | DERIVED | [Proof](../03-research/phase-2761-packet-wall/LAW.md) |
+| QG2762A | Trusted response assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2762-quadrature-gate/LAW.md) |
+| QG2762B | Raw second overlap above .0262. | PROVED | DERIVED | [Proof](../03-research/phase-2762-quadrature-gate/LAW.md) |
+| QG2762C | Balanced second mode below 1000 h/T with overlap above .026. | PROVED | DERIVED | [Proof](../03-research/phase-2762-quadrature-gate/LAW.md) |
+| QG2762D | First overlap above .332 remains available. | PROVED | DERIVED | [Proof](../03-research/phase-2762-quadrature-gate/LAW.md) |
+| QG2762E | Aligned success increment exceeds .000002358. | PROVED | DERIVED | [Proof](../03-research/phase-2762-quadrature-gate/LAW.md) |
+| QG2762F | Both errors below .044 with 90000 probes. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2762-quadrature-gate/LAW.md) |
+| QG2762G | Total hardware and calibration audit pending. | OPEN | DERIVED | [Proof](../03-research/phase-2762-quadrature-gate/LAW.md) |
+| ST2763A | Ten additions per block. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2763-shared-tangents/LAW.md) |
+| ST2763B | Projective response. | PROVED | DERIVED | [Proof](../03-research/phase-2763-shared-tangents/LAW.md) |
+| ST2763C | Target rank two. | PROVED | DERIVED | [Proof](../03-research/phase-2763-shared-tangents/LAW.md) |
+| ST2763D | Positive efficient Fisher matrix. | PROVED | DERIVED | [Proof](../03-research/phase-2763-shared-tangents/LAW.md) |
+| ST2763E | Axis dependence forces strict gap. | PROVED | DERIVED | [Proof](../03-research/phase-2763-shared-tangents/LAW.md) |
+| ST2763F | Strict continuum instance. | PROVED | DERIVED | [Proof](../03-research/phase-2763-shared-tangents/LAW.md) |
+| ST2763G | Rational checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2763-shared-tangents/LAW.md) |
+| SF2764A | Static accepted blocks. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2764-sector-frame/LAW.md) |
+| SF2764B | Conditional projective map. | PROVED | DERIVED | [Proof](../03-research/phase-2764-sector-frame/LAW.md) |
+| SF2764C | Smallest singular value at least v minus 48e. | PROVED | DERIVED | [Proof](../03-research/phase-2764-sector-frame/LAW.md) |
+| SF2764D | Conditional rank two. | PROVED | DERIVED | [Proof](../03-research/phase-2764-sector-frame/LAW.md) |
+| SF2764E | Strict local collective improvement. | PROVED | DERIVED | [Proof](../03-research/phase-2764-sector-frame/LAW.md) |
+| SF2764F | Sharp and thermal examples. | PROVED | DERIVED | [Proof](../03-research/phase-2764-sector-frame/LAW.md) |
+| SF2764G | Rational checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2764-sector-frame/LAW.md) |
+| ID2765A | Two additions per round. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2765-interacting-drift/LAW.md) |
+| ID2765B | Non-Wick shared covariance. | PROVED | DERIVED | [Proof](../03-research/phase-2765-interacting-drift/LAW.md) |
+| ID2765C | Risk at least t squared over four. | PROVED | DERIVED | [Proof](../03-research/phase-2765-interacting-drift/LAW.md) |
+| ID2765D | Drift floor with denominator 500. | PROVED | DERIVED | [Proof](../03-research/phase-2765-interacting-drift/LAW.md) |
+| ID2765E | Consistency iff root n times gamma diverges and offset over gamma vanishes. | PROVED | DERIVED | [Proof](../03-research/phase-2765-interacting-drift/LAW.md) |
+| ID2765F | Static and moving classes overlap. | PROVED | DERIVED | [Proof](../03-research/phase-2765-interacting-drift/LAW.md) |
+| ID2765G | Weights verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2765-interacting-drift/LAW.md) |
+| BD2766A | Trusted mixer required. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2766-before-drift/LAW.md) |
+| BD2766B | Exact vacancy response. | PROVED | DERIVED | [Proof](../03-research/phase-2766-before-drift/LAW.md) |
+| BD2766C | Slope above .01. | PROVED | DERIVED | [Proof](../03-research/phase-2766-before-drift/LAW.md) |
+| BD2766D | Inverse-sample upper order. | PROVED | DERIVED | [Proof](../03-research/phase-2766-before-drift/LAW.md) |
+| BD2766E | Four n extra pilot electrons suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2766-before-drift/LAW.md) |
+| BD2766F | Matching rate and opposite-order obstruction. | PROVED | DERIVED | [Proof](../03-research/phase-2766-before-drift/LAW.md) |
+| BD2766G | 48 rational string tests pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2766-before-drift/LAW.md) |
+| WN2767A | Separate nulls. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2767-weighted-nulls/LAW.md) |
+| WN2767B | Exact one minus twice minimum. | PROVED | DERIVED | [Proof](../03-research/phase-2767-weighted-nulls/LAW.md) |
+| WN2767C | Exact top singular value. | PROVED | DERIVED | [Proof](../03-research/phase-2767-weighted-nulls/LAW.md) |
+| WN2767D | Worst vertex formula. | PROVED | DERIVED | [Proof](../03-research/phase-2767-weighted-nulls/LAW.md) |
+| WN2767E | Uniform marginals insufficient. | NO-GO | DERIVED | [Proof](../03-research/phase-2767-weighted-nulls/LAW.md) |
+| WN2767F | False rejection below .00075 at floor .24. | PROVED | DERIVED | [Proof](../03-research/phase-2767-weighted-nulls/LAW.md) |
+| WN2767G | 324 cases pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2767-weighted-nulls/LAW.md) |
+| ES2768A | Fixed transmission. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2768-edge-slew/LAW.md) |
+| ES2768B | Global quadratic lower control above threshold. | PROVED | DERIVED | [Proof](../03-research/phase-2768-edge-slew/LAW.md) |
+| ES2768C | Linear strip mass or Lipschitz zero trace. | PROVED | DERIVED | [Proof](../03-research/phase-2768-edge-slew/LAW.md) |
+| ES2768D | Inverse-cap lower bound for nonzero edge. | PROVED | DERIVED | [Proof](../03-research/phase-2768-edge-slew/LAW.md) |
+| ES2768E | Inverse-cap upper bound. | PROVED | DERIVED | [Proof](../03-research/phase-2768-edge-slew/LAW.md) |
+| ES2768F | Dichotomy conditional on certified optimum. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2768-edge-slew/LAW.md) |
+| ES2768G | Rational examples pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2768-edge-slew/LAW.md) |
+| ER2769A | Positive frequency inside the verified interval. | PROVED | DERIVED | [Proof](../03-research/phase-2769-edge-rank/LAW.md) |
+| ER2769B | Right residue survives. | PROVED | DERIVED | [Proof](../03-research/phase-2769-edge-rank/LAW.md) |
+| ER2769C | Real cross determinant suffices. | PROVED | DERIVED | [Proof](../03-research/phase-2769-edge-rank/LAW.md) |
+| ER2769D | Component padding covers tails. | PROVED | DERIVED | [Proof](../03-research/phase-2769-edge-rank/LAW.md) |
+| ER2769E | Cross determinant magnitude at least 130 times ten to minus nine. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2769-edge-rank/LAW.md) |
+| ER2769F | Inverse-cap loss at the optimum. | PROVED | DERIVED | [Proof](../03-research/phase-2769-edge-rank/LAW.md) |
+| ER2769G | Physical prefactors unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2769-edge-rank/LAW.md) |
+| CP2770A | Independent caps. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2770-coupling-price/LAW.md) |
+| CP2770B | Sharp coupling floor with sufficient internal control. | PROVED | DERIVED | [Proof](../03-research/phase-2770-coupling-price/LAW.md) |
+| CP2770C | Zero Hamiltonian suffices for smooth captures. | PROVED | DERIVED | [Proof](../03-research/phase-2770-coupling-price/LAW.md) |
+| CP2770D | Success loss at most 64hM squared. | PROVED | DERIVED | [Proof](../03-research/phase-2770-coupling-price/LAW.md) |
+| CP2770E | Inverse coupling slew order uniform in Hamiltonian budget. | PROVED | DERIVED | [Proof](../03-research/phase-2770-coupling-price/LAW.md) |
+| CP2770F | Transmission derivative thresholds enclosed. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2770-coupling-price/LAW.md) |
+| CP2770G | Waveform constants pending. | OPEN | DERIVED | [Proof](../03-research/phase-2770-coupling-price/LAW.md) |
+| LC2771A | Sharp sea assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2771-linear-capture/LAW.md) |
+| LC2771B | Both optimal envelopes below ten to power sixteen. | PROVED | DERIVED | [Proof](../03-research/phase-2771-linear-capture/LAW.md) |
+| LC2771C | First-only formula. | PROVED | DERIVED | [Proof](../03-research/phase-2771-linear-capture/LAW.md) |
+| LC2771D | Fourth difference sea stencil. | PROVED | DERIVED | [Proof](../03-research/phase-2771-linear-capture/LAW.md) |
+| LC2771E | Success above .667412. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2771-linear-capture/LAW.md) |
+| LC2771F | Peak 4.15 and slew 866 suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2771-linear-capture/LAW.md) |
+| LC2771G | Thermal gap unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2771-linear-capture/LAW.md) |
+| TR2772A | Common herald probability. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2772-thermal-retention/LAW.md) |
+| TR2772B | Quadratic bath bound and suppressed signal change. | PROVED | DERIVED | [Proof](../03-research/phase-2772-thermal-retention/LAW.md) |
+| TR2772C | Uniform fixed-control success bracket. | PROVED | DERIVED | [Proof](../03-research/phase-2772-thermal-retention/LAW.md) |
+| TR2772D | Retained ceiling includes thermal reoptimization. | PROVED | DERIVED | [Proof](../03-research/phase-2772-thermal-retention/LAW.md) |
+| TR2772E | Attempt gap above .000754 through 1/75. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2772-thermal-retention/LAW.md) |
+| TR2772F | Cold approximation is nonuniform. | NO-GO | DERIVED | [Proof](../03-research/phase-2772-thermal-retention/LAW.md) |
+| TR2772G | Macroscopic gate pending. | OPEN | DERIVED | [Proof](../03-research/phase-2772-thermal-retention/LAW.md) |
+| CO2773A | Continuous coherence with fixed incident marginals. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2773-coherence-price/LAW.md) |
+| CO2773B | Sharp signal information. | PROVED | DERIVED | [Proof](../03-research/phase-2773-coherence-price/LAW.md) |
+| CO2773C | 22500 times accepted information times herald rate. | PROVED | DERIVED | [Proof](../03-research/phase-2773-coherence-price/LAW.md) |
+| CO2773D | Corrected sharp signal information near .17812. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2773-coherence-price/LAW.md) |
+| CO2773E | Signal to polygon ratio above 1.059. | PROVED | DERIVED | [Proof](../03-research/phase-2773-coherence-price/LAW.md) |
+| CO2773F | Binary advantage fails to imply Fisher advantage. | NO-GO | DERIVED | [Proof](../03-research/phase-2773-coherence-price/LAW.md) |
+| CO2773G | Fisher improvement unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2773-coherence-price/LAW.md) |
+| FP2774A | Matched local experiment. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2774-fisher-planes/LAW.md) |
+| FP2774B | Exact reflection-plane information. | PROVED | DERIVED | [Proof](../03-research/phase-2774-fisher-planes/LAW.md) |
+| FP2774C | Closed moment formulas. | PROVED | DERIVED | [Proof](../03-research/phase-2774-fisher-planes/LAW.md) |
+| FP2774D | Sharp information near .17910. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2774-fisher-planes/LAW.md) |
+| FP2774E | Peak 5.7 and slew 241 suffice. [Correction](../03-research/phase-2791-priced-response/LAW.md) | RETRACTED | DERIVED | [Proof](../03-research/phase-2774-fisher-planes/LAW.md) |
+| FP2774F | Strict advantage through 1/85. | PROVED | DERIVED | [Proof](../03-research/phase-2774-fisher-planes/LAW.md) |
+| FP2774G | Macroscopic gain unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2774-fisher-planes/LAW.md) |
+| VE2775A | Finite passive capture. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2775-vacancy-envelope/LAW.md) |
+| VE2775B | Common two-dimensional input. | PROVED | DERIVED | [Proof](../03-research/phase-2775-vacancy-envelope/LAW.md) |
+| VE2775C | Information at most twice determinant over trace. | PROVED | DERIVED | [Proof](../03-research/phase-2775-vacancy-envelope/LAW.md) |
+| VE2775D | Warm ceiling below .328120. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2775-vacancy-envelope/LAW.md) |
+| VE2775E | Warm two-plane ceiling below .311. | PROVED | DERIVED | [Proof](../03-research/phase-2775-vacancy-envelope/LAW.md) |
+| VE2775F | Finite compression error at most six eta over m. | PROVED | DERIVED | [Proof](../03-research/phase-2775-vacancy-envelope/LAW.md) |
+| VE2775G | Global value unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2775-vacancy-envelope/LAW.md) |
+| FL2776A | Common input. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2776-filled-loss/LAW.md) |
+| FL2776B | Common filled slot precedes every frame. | PROVED | DERIVED | [Proof](../03-research/phase-2776-filled-loss/LAW.md) |
+| FL2776C | Exact intermediate state. | PROVED | DERIVED | [Proof](../03-research/phase-2776-filled-loss/LAW.md) |
+| FL2776D | Exact three-dimensional inverse. | PROVED | DERIVED | [Proof](../03-research/phase-2776-filled-loss/LAW.md) |
+| FL2776E | Sharp upper below .18493. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2776-filled-loss/LAW.md) |
+| FL2776F | Warm two-mode ratio below 1.07. | PROVED | DERIVED | [Proof](../03-research/phase-2776-filled-loss/LAW.md) |
+| FL2776G | Ten percent excluded in this model. | NO-GO | DERIVED | [Proof](../03-research/phase-2776-filled-loss/LAW.md) |
+| SG2777A | Same-source benchmark. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2777-source-geometry/LAW.md) |
+| SG2777B | Longer pulse retains incident marginal ambiguity. | PROVED | DERIVED | [Proof](../03-research/phase-2777-source-geometry/LAW.md) |
+| SG2777C | Sharp switched information above .046927. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2777-source-geometry/LAW.md) |
+| SG2777D | Peak 3.5 and slew 62 suffice. [Correction](../03-research/phase-2791-priced-response/LAW.md) | RETRACTED | DERIVED | [Proof](../03-research/phase-2777-source-geometry/LAW.md) |
+| SG2777E | Ratio above 2.07 through 1/85. | PROVED | DERIVED | [Proof](../03-research/phase-2777-source-geometry/LAW.md) |
+| SG2777F | Absolute information is lower than before. | NO-GO | DERIVED | [Proof](../03-research/phase-2777-source-geometry/LAW.md) |
+| SG2777G | Operational risk open. | OPEN | DERIVED | [Proof](../03-research/phase-2777-source-geometry/LAW.md) |
+| PV2778A | Common bias and scale. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2778-paid-visibility/LAW.md) |
+| PV2778B | Uniform slope floor. | PROVED | DERIVED | [Proof](../03-research/phase-2778-paid-visibility/LAW.md) |
+| PV2778C | Finite worst-risk upper. | PROVED | DERIVED | [Proof](../03-research/phase-2778-paid-visibility/LAW.md) |
+| PV2778D | Off-center information formula. | PROVED | DERIVED | [Proof](../03-research/phase-2778-paid-visibility/LAW.md) |
+| PV2778E | Adaptive biased-estimator lower bound. | PROVED | DERIVED | [Proof](../03-research/phase-2778-paid-visibility/LAW.md) |
+| PV2778F | Risk below .001931 versus above .002044 through theta .01. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2778-paid-visibility/LAW.md) |
+| PV2778G | Marginal gate open. | OPEN | DERIVED | [Proof](../03-research/phase-2778-paid-visibility/LAW.md) |
+| TM2779A | One channel per trial. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2779-thermal-marginals/LAW.md) |
+| TM2779B | Energy laws agree. | PROVED | DERIVED | [Proof](../03-research/phase-2779-thermal-marginals/LAW.md) |
+| TM2779C | Fisher controlled without node floor. | PROVED | DERIVED | [Proof](../03-research/phase-2779-thermal-marginals/LAW.md) |
+| TM2779D | Hybrid risk above .002044 through .01. | PROVED | DERIVED | [Proof](../03-research/phase-2779-thermal-marginals/LAW.md) |
+| TM2779E | Marginal-only risk above .062. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2779-thermal-marginals/LAW.md) |
+| TM2779F | Equal occupations do not force equal coincidences. | NO-GO | DERIVED | [Proof](../03-research/phase-2779-thermal-marginals/LAW.md) |
+| TM2779G | Hardware comparator open. | OPEN | DERIVED | [Proof](../03-research/phase-2779-thermal-marginals/LAW.md) |
+| LC2780A | Declared real envelope class. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2780-local-coincidences/LAW.md) |
+| LC2780B | Widths one third through .4 fit caps. | PROVED | DERIVED | [Proof](../03-research/phase-2780-local-coincidences/LAW.md) |
+| LC2780C | Position-independent sea bounds. | PROVED | DERIVED | [Proof](../03-research/phase-2780-local-coincidences/LAW.md) |
+| LC2780D | Uniform probability and slope bounds. | PROVED | DERIVED | [Proof](../03-research/phase-2780-local-coincidences/LAW.md) |
+| LC2780E | Information below .018069 through 1/85. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2780-local-coincidences/LAW.md) |
+| LC2780F | Hybrid risk separation survives. | PROVED | DERIVED | [Proof](../03-research/phase-2780-local-coincidences/LAW.md) |
+| LC2780G | Unknown tolerance. | OPEN | DERIVED | [Proof](../03-research/phase-2780-local-coincidences/LAW.md) |
+| TB2781A | Declared transfer box. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2781-transfer-budget/LAW.md) |
+| TB2781B | Coupling coefficient 1.5 in operator norm. | PROVED | DERIVED | [Proof](../03-research/phase-2781-transfer-budget/LAW.md) |
+| TB2781C | Explicit slope and variance floors and ceilings. | PROVED | DERIVED | [Proof](../03-research/phase-2781-transfer-budget/LAW.md) |
+| TB2781D | Calibrated finite upper. | PROVED | DERIVED | [Proof](../03-research/phase-2781-transfer-budget/LAW.md) |
+| TB2781E | Monitored risk below .002035. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2781-transfer-budget/LAW.md) |
+| TB2781F | Sufficient two ps model at 100 ps. [Correction](../03-research/phase-2791-priced-response/LAW.md) | RETRACTED | DERIVED | [Proof](../03-research/phase-2781-transfer-budget/LAW.md) |
+| TB2781G | Uncontrolled shifts defeat the gap. | NO-GO | DERIVED | [Proof](../03-research/phase-2781-transfer-budget/LAW.md) |
+| PT2782A | Declared clock. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2782-pole-tails/LAW.md) |
+| PT2782B | Pulse error below .00017. [Correction](../03-research/phase-2791-priced-response/LAW.md) | RETRACTED | DERIVED | [Proof](../03-research/phase-2782-pole-tails/LAW.md) |
+| PT2782C | Drive slew below 6000. [Correction](../03-research/phase-2791-priced-response/LAW.md) | RETRACTED | DERIVED | [Proof](../03-research/phase-2782-pole-tails/LAW.md) |
+| PT2782D | Pilot transfer error below .0011. [Correction](../03-research/phase-2791-priced-response/LAW.md) | RETRACTED | DERIVED | [Proof](../03-research/phase-2782-pole-tails/LAW.md) |
+| PT2782E | Corrected slope floor. | PROVED | DERIVED | [Proof](../03-research/phase-2782-pole-tails/LAW.md) |
+| PT2782F | Monitored risk below .002026. [Correction](../03-research/phase-2791-priced-response/LAW.md) | RETRACTED | DERIVED | [Proof](../03-research/phase-2782-pole-tails/LAW.md) |
+| PT2782G | Equal guard unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2782-pole-tails/LAW.md) |
+| GC2783A | Two plane choices. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2783-guard-clock/LAW.md) |
+| GC2783B | Thermal scale changes with aperture. | PROVED | DERIVED | [Proof](../03-research/phase-2783-guard-clock/LAW.md) |
+| GC2783C | Extended risk above .002035. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2783-guard-clock/LAW.md) |
+| GC2783D | Risk below .002026. [Correction](../03-research/phase-2791-priced-response/LAW.md) | RETRACTED | DERIVED | [Proof](../03-research/phase-2783-guard-clock/LAW.md) |
+| GC2783E | Ten THz peak at 100 ps. | PROVED | DERIVED | [Proof](../03-research/phase-2783-guard-clock/LAW.md) |
+| GC2783F | Independent initialization assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2783-guard-clock/LAW.md) |
+| GC2783G | Slow transfer open. | OPEN | DERIVED | [Proof](../03-research/phase-2783-guard-clock/LAW.md) |
+| DT2784A | Only bright slots see the field. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2784-dark-transfer/LAW.md) |
+| DT2784B | Finite terminal angle margin at switch-off. | PROVED | DERIVED | [Proof](../03-research/phase-2784-dark-transfer/LAW.md) |
+| DT2784C | Warped field response exactly preserved. | PROVED | DERIVED | [Proof](../03-research/phase-2784-dark-transfer/LAW.md) |
+| DT2784D | Command peak 224 and slew 4400000 suffice. [Correction](../03-research/phase-2791-priced-response/LAW.md) | RETRACTED | DERIVED | [Proof](../03-research/phase-2784-dark-transfer/LAW.md) |
+| DT2784E | Risk below .002026 against .002035 floor. [Correction](../03-research/phase-2791-priced-response/LAW.md) | RETRACTED | DERIVED | [Proof](../03-research/phase-2784-dark-transfer/LAW.md) |
+| DT2784F | Hopping below 169 GHz at 100 ps. [Correction](../03-research/phase-2791-priced-response/LAW.md) | RETRACTED | DERIVED | [Proof](../03-research/phase-2784-dark-transfer/LAW.md) |
+| DT2784G | Original simultaneous caps unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2784-dark-transfer/LAW.md) |
+| EE2785A | Static hopping calibration assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2785-early-exchange/LAW.md) |
+| EE2785B | Two comparisons cost less than twice the tail energy bound. [Correction](../03-research/phase-2791-priced-response/LAW.md) | RETRACTED | DERIVED | [Proof](../03-research/phase-2785-early-exchange/LAW.md) |
+| EE2785C | Missed norm below .000335. [Correction](../03-research/phase-2791-priced-response/LAW.md) | RETRACTED | DERIVED | [Proof](../03-research/phase-2785-early-exchange/LAW.md) |
+| EE2785D | Stored response error at most q squared. | PROVED | DERIVED | [Proof](../03-research/phase-2785-early-exchange/LAW.md) |
+| EE2785E | Pilot error below .00147. [Correction](../03-research/phase-2791-priced-response/LAW.md) | RETRACTED | DERIVED | [Proof](../03-research/phase-2785-early-exchange/LAW.md) |
+| EE2785F | Risk below .002034525 at nominal 2 THz. [Correction](../03-research/phase-2791-priced-response/LAW.md) | RETRACTED | DERIVED | [Proof](../03-research/phase-2785-early-exchange/LAW.md) |
+| EE2785G | Hardware viability unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2785-early-exchange/LAW.md) |
+| TC2786A | Proxy requires an explicit temperature assumption. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2786-thermal-clock/LAW.md) |
+| TC2786B | No compatible dilation in the proxy. | NO-GO | DERIVED | [Proof](../03-research/phase-2786-thermal-clock/LAW.md) |
+| TC2786C | Capture norm below .127. | PROVED | DERIVED | [Proof](../03-research/phase-2786-thermal-clock/LAW.md) |
+| TC2786D | Endpoint distance bounded by D. | PROVED | DERIVED | [Proof](../03-research/phase-2786-thermal-clock/LAW.md) |
+| TC2786E | Risk bounded by reciprocal total information. | PROVED | DERIVED | [Proof](../03-research/phase-2786-thermal-clock/LAW.md) |
+| TC2786F | Risk exceeds .002775. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2786-thermal-clock/LAW.md) |
+| TC2786G | Delayed readout open. | OPEN | DERIVED | [Proof](../03-research/phase-2786-thermal-clock/LAW.md) |
+| WT2787A | Signal plane may add weak tails. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2787-weak-tails/LAW.md) |
+| WT2787B | Endpoint distance at most D. | PROVED | DERIVED | [Proof](../03-research/phase-2787-weak-tails/LAW.md) |
+| WT2787C | Information increment bounded by four D over squared mixture factor. | PROVED | DERIVED | [Proof](../03-research/phase-2787-weak-tails/LAW.md) |
+| WT2787D | 6.25 GHz peak with 40 ps ramp. [Correction](../03-research/phase-2791-priced-response/LAW.md) | RETRACTED | DERIVED | [Proof](../03-research/phase-2787-weak-tails/LAW.md) |
+| WT2787E | Reuse risk correction below one billionth. [Correction](../03-research/phase-2791-priced-response/LAW.md) | RETRACTED | DERIVED | [Proof](../03-research/phase-2787-weak-tails/LAW.md) |
+| WT2787F | Upper .002009006 versus lower .002028031. [Correction](../03-research/phase-2791-priced-response/LAW.md) | RETRACTED | DERIVED | [Proof](../03-research/phase-2787-weak-tails/LAW.md) |
+| WT2787G | Field input remains fast. | OPEN | DERIVED | [Proof](../03-research/phase-2787-weak-tails/LAW.md) |
+| CA2788A | Full-scale ramp is a proxy. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2788-capture-action/LAW.md) |
+| CA2788B | Rank r capture mass at most r times one minus exponential of negative action over r. | PROVED | DERIVED | [Proof](../03-research/phase-2788-capture-action/LAW.md) |
+| CA2788C | Action bounds endpoint distance independent of bank size. | PROVED | DERIVED | [Proof](../03-research/phase-2788-capture-action/LAW.md) |
+| CA2788D | Information at most distance over one minus squared coordinate. | PROVED | DERIVED | [Proof](../03-research/phase-2788-capture-action/LAW.md) |
+| CA2788E | Per-shot information at most .238D. | PROVED | DERIVED | [Proof](../03-research/phase-2788-capture-action/LAW.md) |
+| CA2788F | Even thirteen separate component budgets exclude .002035. | NO-GO | DERIVED | [Proof](../03-research/phase-2788-capture-action/LAW.md) |
+| CA2788G | Stationary capture open. | OPEN | DERIVED | [Proof](../03-research/phase-2788-capture-action/LAW.md) |
+| PR2789A | One continuous line and shared exterior budget assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2789-prebiased-routing/LAW.md) |
+| PR2789B | Mixing cost bounded by square root of duration times peak. | PROVED | DERIVED | [Proof](../03-research/phase-2789-prebiased-routing/LAW.md) |
+| PR2789C | Row norm bounded independently of prebias. | PROVED | DERIVED | [Proof](../03-research/phase-2789-prebiased-routing/LAW.md) |
+| PR2789D | More than 28.5 GHz necessary in the proxy. | NO-GO | DERIVED | [Proof](../03-research/phase-2789-prebiased-routing/LAW.md) |
+| PR2789E | Three slots reproduce the warped kernel. | PROVED | DERIVED | [Proof](../03-research/phase-2789-prebiased-routing/LAW.md) |
+| PR2789F | Constant input beats the weak-tail comparator with fast routing. [Correction](../03-research/phase-2791-priced-response/LAW.md) | RETRACTED | DERIVED | [Proof](../03-research/phase-2789-prebiased-routing/LAW.md) |
+| PR2789G | Joint control frontier unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2789-prebiased-routing/LAW.md) |
+| CC2790A | Empty bank interface assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2790-covariant-capture/LAW.md) |
+| CC2790B | Joint derivative norm invariant. | PROVED | DERIVED | [Proof](../03-research/phase-2790-covariant-capture/LAW.md) |
+| CC2790C | Sharp pointwise cost M. | PROVED | DERIVED | [Proof](../03-research/phase-2790-covariant-capture/LAW.md) |
+| CC2790D | Full peak density M over b attainable. | PROVED | DERIVED | [Proof](../03-research/phase-2790-covariant-capture/LAW.md) |
+| CC2790E | Zero slack can cost strictly more. | NO-GO | DERIVED | [Proof](../03-research/phase-2790-covariant-capture/LAW.md) |
+| CC2790F | Warped sufficient norm below 126.1 at 3.5. [Correction](../03-research/phase-2791-priced-response/LAW.md) | RETRACTED | DERIVED | [Proof](../03-research/phase-2790-covariant-capture/LAW.md) |
+| CC2790G | Statistical optimum open. | OPEN | DERIVED | [Proof](../03-research/phase-2790-covariant-capture/LAW.md) |
+| PC2791A | Peak only assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2791-priced-response/LAW.md) |
+| PC2791B | Old derivative bounds withdrawn for missing factor 16. | RETRACTED | DERIVED | [Proof](../03-research/phase-2791-priced-response/LAW.md) |
+| PC2791C | Serial and delayed budgets restored under stronger assumptions. | PROVED | DERIVED | [Proof](../03-research/phase-2791-priced-response/LAW.md) |
+| PC2791D | Peak .76 excluded. | PROVED | DERIVED | [Proof](../03-research/phase-2791-priced-response/LAW.md) |
+| PC2791E | Transmission .776 meets the target. | PROVED | DERIVED | [Proof](../03-research/phase-2791-priced-response/LAW.md) |
+| PC2791F | Peak below 308 and risk below .002011. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2791-priced-response/LAW.md) |
+| PC2791G | Lower-cost smooth plane open. | OPEN | DERIVED | [Proof](../03-research/phase-2791-priced-response/LAW.md) |
+| CL2792A | Exact continuous control assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2792-clamped-plane/LAW.md) |
+| CL2792B | Degree 33 candidate selected. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2792-clamped-plane/LAW.md) |
+| CL2792C | Both traces and slopes vanish. | PROVED | DERIVED | [Proof](../03-research/phase-2792-clamped-plane/LAW.md) |
+| CL2792D | Continuous optimal norm lift at fixed kernel. | PROVED | DERIVED | [Proof](../03-research/phase-2792-clamped-plane/LAW.md) |
+| CL2792E | Peak below 90 and slew below 236000. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2792-clamped-plane/LAW.md) |
+| CL2792F | Risk below .002003071. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2792-clamped-plane/LAW.md) |
+| CL2792G | Control split unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2792-clamped-plane/LAW.md) |
+| SP2793A | Peak only priced. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2793-static-port/LAW.md) |
+| SP2793B | Exact convex detuning objective. | PROVED | DERIVED | [Proof](../03-research/phase-2793-static-port/LAW.md) |
+| SP2793C | Joint convex upper and phase-relaxed lower bounds. | PROVED | DERIVED | [Proof](../03-research/phase-2793-static-port/LAW.md) |
+| SP2793D | Peak above 46.3 versus sufficient 51.5. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2793-static-port/LAW.md) |
+| SP2793E | Peak above 17.2 for arbitrary static mixing. | PROVED | DERIVED | [Proof](../03-research/phase-2793-static-port/LAW.md) |
+| SP2793F | Three slots force drift to preserve port. | PROVED | DERIVED | [Proof](../03-research/phase-2793-static-port/LAW.md) |
+| SP2793G | Robust extension open. | OPEN | DERIVED | [Proof](../03-research/phase-2793-static-port/LAW.md) |
+| GR2794A | Guard and two norm budgets fixed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2794-guard-recurrence/LAW.md) |
+| GR2794B | Terminal norm forces a peak floor. | PROVED | DERIVED | [Proof](../03-research/phase-2794-guard-recurrence/LAW.md) |
+| GR2794C | Dimension controls continuation independent of spectrum. | PROVED | DERIVED | [Proof](../03-research/phase-2794-guard-recurrence/LAW.md) |
+| GR2794D | Spectral width controls continuation independent of bank size. | PROVED | DERIVED | [Proof](../03-research/phase-2794-guard-recurrence/LAW.md) |
+| GR2794E | Terminal norm exceeds .065778. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2794-guard-recurrence/LAW.md) |
+| GR2794F | Static bypass requires at least seventeen slots and centered norm above 40. | NO-GO | DERIVED | [Proof](../03-research/phase-2794-guard-recurrence/LAW.md) |
+| GR2794G | Large-bank approximation open. | OPEN | DERIVED | [Proof](../03-research/phase-2794-guard-recurrence/LAW.md) |
+| FD2795A | Symmetric 32-unit guards assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2795-folded-delay/LAW.md) |
+| FD2795B | Static replacement costs at most root two times h. | PROVED | DERIVED | [Proof](../03-research/phase-2795-folded-delay/LAW.md) |
+| FD2795C | One common span covers all translates. | PROVED | DERIVED | [Proof](../03-research/phase-2795-folded-delay/LAW.md) |
+| FD2795D | Residual spectral mass bounded by squared error allowance. | PROVED | DERIVED | [Proof](../03-research/phase-2795-folded-delay/LAW.md) |
+| FD2795E | 32768 nonzero frequencies screened. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2795-folded-delay/LAW.md) |
+| FD2795F | At least 6753 static slots required. | NO-GO | DERIVED | [Proof](../03-research/phase-2795-folded-delay/LAW.md) |
+| FD2795G | Arbitrary-bank bypass open. | OPEN | DERIVED | [Proof](../03-research/phase-2795-folded-delay/LAW.md) |
+| PS2796A | One line and fixed target assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2796-port-supply/LAW.md) |
+| PS2796B | Logarithmic spectral budget at most P times squared port norm. | PROVED | DERIVED | [Proof](../03-research/phase-2796-port-supply/LAW.md) |
+| PS2796C | All translates share one controllability budget. | PROVED | DERIVED | [Proof](../03-research/phase-2796-port-supply/LAW.md) |
+| PS2796D | Response spectrum forces a port lower bound. | PROVED | DERIVED | [Proof](../03-research/phase-2796-port-supply/LAW.md) |
+| PS2796E | Two finite dual witnesses certified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2796-port-supply/LAW.md) |
+| PS2796F | Static capture requires squared port above 13.30. | NO-GO | DERIVED | [Proof](../03-research/phase-2796-port-supply/LAW.md) |
+| PS2796G | Separable banks with bounded coupling included. | PROVED | DERIVED | [Proof](../03-research/phase-2796-port-supply/LAW.md) |
+| CS2797A | Sharp minimax submodel selected. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2797-contrast-supply/LAW.md) |
+| CS2797B | Projected mass limited by incident spectral weights. | PROVED | DERIVED | [Proof](../03-research/phase-2797-contrast-supply/LAW.md) |
+| CS2797C | Dual upper bound for every price. | PROVED | DERIVED | [Proof](../03-research/phase-2797-contrast-supply/LAW.md) |
+| CS2797D | Risk floor uses arbitrary retained modes. | PROVED | DERIVED | [Proof](../03-research/phase-2797-contrast-supply/LAW.md) |
+| CS2797E | Every omitted penalty vanishes at tested prices. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2797-contrast-supply/LAW.md) |
+| CS2797F | Port norm at most .43 fails the calibrated target. | NO-GO | DERIVED | [Proof](../03-research/phase-2797-contrast-supply/LAW.md) |
+| CS2797G | Mass below 1.7921 but nominal risk undecided. | OPEN | DERIVED | [Proof](../03-research/phase-2797-contrast-supply/LAW.md) |
+| SV2798A | Sharp submodel retained. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2798-signed-vacuum/LAW.md) |
+| SV2798B | Each direction costs half the dual mass bound. | PROVED | DERIVED | [Proof](../03-research/phase-2798-signed-vacuum/LAW.md) |
+| SV2798C | Variation reduced by common determinant times smaller weight. | PROVED | DERIVED | [Proof](../03-research/phase-2798-signed-vacuum/LAW.md) |
+| SV2798D | Vacuum floor exponential in squared port. | PROVED | DERIVED | [Proof](../03-research/phase-2798-signed-vacuum/LAW.md) |
+| SV2798E | Signed endpoint distance bound proved. | PROVED | DERIVED | [Proof](../03-research/phase-2798-signed-vacuum/LAW.md) |
+| SV2798F | Risk above .0020539 through .57. | NO-GO | DERIVED | [Proof](../03-research/phase-2798-signed-vacuum/LAW.md) |
+| SV2798G | Nominal port unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2798-signed-vacuum/LAW.md) |
+| SE2799A | Finite retained interface assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2799-spectator-envelope/LAW.md) |
+| SE2799B | Projection tangent norm evaluated. | PROVED | DERIVED | [Proof](../03-research/phase-2799-spectator-envelope/LAW.md) |
+| SE2799C | Pair occupation controls arbitrary spectator extensions. | PROVED | DERIVED | [Proof](../03-research/phase-2799-spectator-envelope/LAW.md) |
+| SE2799D | Independent and correlated extensions differ. | PROVED | DERIVED | [Proof](../03-research/phase-2799-spectator-envelope/LAW.md) |
+| SE2799E | Large signed outputs have pair occupation norm below .93. | PROVED | DERIVED | [Proof](../03-research/phase-2799-spectator-envelope/LAW.md) |
+| SE2799F | Nominal floor exceeds .0002109. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2799-spectator-envelope/LAW.md) |
+| SE2799G | Nominal target open. | OPEN | DERIVED | [Proof](../03-research/phase-2799-spectator-envelope/LAW.md) |
+| FS2800A | Relaxed channel defined. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2800-flagged-score/LAW.md) |
+| FS2800B | Two inaccessible modes have prescribed overlaps. | PROVED | DERIVED | [Proof](../03-research/phase-2800-flagged-score/LAW.md) |
+| FS2800C | Sharp pointwise mixture information bound. | PROVED | DERIVED | [Proof](../03-research/phase-2800-flagged-score/LAW.md) |
+| FS2800D | Joint and local Fisher formulas derived. | PROVED | DERIVED | [Proof](../03-research/phase-2800-flagged-score/LAW.md) |
+| FS2800E | Local score attained with feedforward. | PROVED | DERIVED | [Proof](../03-research/phase-2800-flagged-score/LAW.md) |
+| FS2800F | Ratio above 1.70 at the midpoint. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2800-flagged-score/LAW.md) |
+| FS2800G | Relaxed bound weaker than prior nominal floor. | OPEN | DERIVED | [Proof](../03-research/phase-2800-flagged-score/LAW.md) |
+| EX2801A | Sharp submodel retained. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2801-exterior-score/LAW.md) |
+| EX2801B | Exterior Gram and occupation retain unequal losses. | PROVED | DERIVED | [Proof](../03-research/phase-2801-exterior-score/LAW.md) |
+| EX2801C | Both score denominators coincide. | PROVED | DERIVED | [Proof](../03-research/phase-2801-exterior-score/LAW.md) |
+| EX2801D | Uniform score bound for arbitrary retained modes. | PROVED | DERIVED | [Proof](../03-research/phase-2801-exterior-score/LAW.md) |
+| EX2801E | Score factor below .100729. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2801-exterior-score/LAW.md) |
+| EX2801F | Risk exceeds .00040505. | PROVED | DERIVED | [Proof](../03-research/phase-2801-exterior-score/LAW.md) |
+| EX2801G | Nominal feasibility open. | OPEN | DERIVED | [Proof](../03-research/phase-2801-exterior-score/LAW.md) |
+| ER2802A | Exterior probes unrestricted in norm before normalization. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2802-exterior-resolvent/LAW.md) |
+| ER2802B | Global problem reduces to a compact scalar interval. | PROVED | DERIVED | [Proof](../03-research/phase-2802-exterior-resolvent/LAW.md) |
+| ER2802C | Resolvent residual below ten to minus sixteen. | PROVED | DERIVED | [Proof](../03-research/phase-2802-exterior-resolvent/LAW.md) |
+| ER2802D | Aperture polynomial moments suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2802-exterior-resolvent/LAW.md) |
+| ER2802E | Optimal ideal factor between .100524818 and .100524819. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2802-exterior-resolvent/LAW.md) |
+| ER2802F | This path cannot certify .000406. | NO-GO | DERIVED | [Proof](../03-research/phase-2802-exterior-resolvent/LAW.md) |
+| ER2802G | Nominal port open. | OPEN | DERIVED | [Proof](../03-research/phase-2802-exterior-resolvent/LAW.md) |
+| IS2803A | Lost operators bound the measurement score. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2803-interior-score/LAW.md) |
+| IS2803B | Two residual vectors identified. | PROVED | DERIVED | [Proof](../03-research/phase-2803-interior-score/LAW.md) |
+| IS2803C | One projected residual exceeds .013. | PROVED | DERIVED | [Proof](../03-research/phase-2803-interior-score/LAW.md) |
+| IS2803D | Leading singular minimum exceeds .109. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2803-interior-score/LAW.md) |
+| IS2803E | Corrected exchange strictly improves the bound. | PROVED | DERIVED | [Proof](../03-research/phase-2803-interior-score/LAW.md) |
+| IS2803F | Risk above .00040604. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2803-interior-score/LAW.md) |
+| IS2803G | Stationary synthesis open. | OPEN | DERIVED | [Proof](../03-research/phase-2803-interior-score/LAW.md) |
+| LB2804A | Auxiliary continuum specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2804-lorentzian-bank/LAW.md) |
+| LB2804B | Terminal Gram identity. | PROVED | DERIVED | [Proof](../03-research/phase-2804-lorentzian-bank/LAW.md) |
+| LB2804C | Exact terminal norm. | PROVED | DERIVED | [Proof](../03-research/phase-2804-lorentzian-bank/LAW.md) |
+| LB2804D | Sharp two-mode efficiency. | PROVED | DERIVED | [Proof](../03-research/phase-2804-lorentzian-bank/LAW.md) |
+| LB2804E | Minimum b between 5 and 5.3. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2804-lorentzian-bank/LAW.md) |
+| LB2804F | Finite approximation bound. | PROVED | DERIVED | [Proof](../03-research/phase-2804-lorentzian-bank/LAW.md) |
+| LB2804G | Sufficient cutoff 10^23. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2804-lorentzian-bank/LAW.md) |
+| CE2805A | Exact aperture model. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2805-carrier-envelope/LAW.md) |
+| CE2805B | Information bounded by harmonic score. | PROVED | DERIVED | [Proof](../03-research/phase-2805-carrier-envelope/LAW.md) |
+| CE2805C | Carrier envelope. | PROVED | DERIVED | [Proof](../03-research/phase-2805-carrier-envelope/LAW.md) |
+| CE2805D | Exterior and rounding controlled. | PROVED | DERIVED | [Proof](../03-research/phase-2805-carrier-envelope/LAW.md) |
+| CE2805E | Sine information below .030471 and general below .059599. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2805-carrier-envelope/LAW.md) |
+| CE2805F | Risk above .001362999 and .000736595 respectively. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2805-carrier-envelope/LAW.md) |
+| CE2805G | Sine signed guarantee exceeds .0029. | NO-GO | DERIVED | [Proof](../03-research/phase-2805-carrier-envelope/LAW.md) |
+| SS2806A | Paid circular contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2806-sine-sea/LAW.md) |
+| SS2806B | Single mass lower envelope. | PROVED | DERIVED | [Proof](../03-research/phase-2806-sine-sea/LAW.md) |
+| SS2806C | Signed information formula. | PROVED | DERIVED | [Proof](../03-research/phase-2806-sine-sea/LAW.md) |
+| SS2806D | Information below .026627 on targets and .037 on pilots. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2806-sine-sea/LAW.md) |
+| SS2806E | Necessary risk inequality. | PROVED | DERIVED | [Proof](../03-research/phase-2806-sine-sea/LAW.md) |
+| SS2806F | All signed estimators miss target. | NO-GO | DERIVED | [Proof](../03-research/phase-2806-sine-sea/LAW.md) |
+| SS2806G | Quantum extension open. | OPEN | DERIVED | [Proof](../03-research/phase-2806-sine-sea/LAW.md) |
+| SQ2807A | Collective experiment defined. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2807-sine-quantum/LAW.md) |
+| SQ2807B | Full score law. | PROVED | DERIVED | [Proof](../03-research/phase-2807-sine-quantum/LAW.md) |
+| SQ2807C | Matrix lower control. | PROVED | DERIVED | [Proof](../03-research/phase-2807-sine-quantum/LAW.md) |
+| SQ2807D | Curvature certificate. | PROVED | DERIVED | [Proof](../03-research/phase-2807-sine-quantum/LAW.md) |
+| SQ2807E | Uniform pilot and target chords. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2807-sine-quantum/LAW.md) |
+| SQ2807F | Adaptive quantum risk test. | PROVED | DERIVED | [Proof](../03-research/phase-2807-sine-quantum/LAW.md) |
+| SQ2807G | Quantum sine risk exceeds .002060. | NO-GO | DERIVED | [Proof](../03-research/phase-2807-sine-quantum/LAW.md) |
+| SA2808A | Adaptive allocation defined. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2808-sine-allocation/LAW.md) |
+| SA2808B | Signed sea ratio. | PROVED | DERIVED | [Proof](../03-research/phase-2808-sine-allocation/LAW.md) |
+| SA2808C | Matrix enclosure. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2808-sine-allocation/LAW.md) |
+| SA2808D | Uniform score caps. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2808-sine-allocation/LAW.md) |
+| SA2808E | Allocation independent cost. | PROVED | DERIVED | [Proof](../03-research/phase-2808-sine-allocation/LAW.md) |
+| SA2808F | Risk exceeds .0020281. | NO-GO | DERIVED | [Proof](../03-research/phase-2808-sine-allocation/LAW.md) |
+| SA2808G | Other planes open. | OPEN | DERIVED | [Proof](../03-research/phase-2808-sine-allocation/LAW.md) |
+| PD2809A | Paid static design. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2809-plane-deformation/LAW.md) |
+| PD2809B | Derivative slack certified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2809-plane-deformation/LAW.md) |
+| PD2809C | Mass and slope enclosed. | PROVED | DERIVED | [Proof](../03-research/phase-2809-plane-deformation/LAW.md) |
+| PD2809D | Explicit covariance bound. | PROVED | DERIVED | [Proof](../03-research/phase-2809-plane-deformation/LAW.md) |
+| PD2809E | Ideal risk below .002016449. | PROVED | DERIVED | [Proof](../03-research/phase-2809-plane-deformation/LAW.md) |
+| PD2809F | Finite risk below .002017. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2809-plane-deformation/LAW.md) |
+| PD2809G | Strict separation at nominal coupling. | PROVED | DERIVED | [Proof](../03-research/phase-2809-plane-deformation/LAW.md) |
+| PS2810A | Same cap and paid commands. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2810-selective-storage/LAW.md) |
+| PS2810B | Contractive inverse. | PROVED | DERIVED | [Proof](../03-research/phase-2810-selective-storage/LAW.md) |
+| PS2810C | Terminal contraction certified. | PROVED | DERIVED | [Proof](../03-research/phase-2810-selective-storage/LAW.md) |
+| PS2810D | One-period truncation below four millionths. | PROVED | DERIVED | [Proof](../03-research/phase-2810-selective-storage/LAW.md) |
+| PS2810E | Operator error below six millionths. | PROVED | DERIVED | [Proof](../03-research/phase-2810-selective-storage/LAW.md) |
+| PS2810F | Finite risk transfer law. | PROVED | DERIVED | [Proof](../03-research/phase-2810-selective-storage/LAW.md) |
+| PS2810G | Finite risk below .002022501. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2810-selective-storage/LAW.md) |
+| CS2811A | Paid clamped contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2811-clamped-storage/LAW.md) |
+| CS2811B | Normalized derivative slack above .00005. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2811-clamped-storage/LAW.md) |
+| CS2811C | Joint endpoint formula. | PROVED | DERIVED | [Proof](../03-research/phase-2811-clamped-storage/LAW.md) |
+| CS2811D | Two-row tail bound. | PROVED | DERIVED | [Proof](../03-research/phase-2811-clamped-storage/LAW.md) |
+| CS2811E | Combined leakage below .000005731. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2811-clamped-storage/LAW.md) |
+| CS2811F | Risk below .002026006. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2811-clamped-storage/LAW.md) |
+| CS2811G | 49001 slots and peak below 4290. | PROVED | DERIVED | [Proof](../03-research/phase-2811-clamped-storage/LAW.md) |
+| TD2812A | Same comparison contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2812-tail-design/LAW.md) |
+| TD2812B | Three exact endpoint zeros. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2812-tail-design/LAW.md) |
+| TD2812C | Paired tail bound. | PROVED | DERIVED | [Proof](../03-research/phase-2812-tail-design/LAW.md) |
+| TD2812D | Combined error below .000006431. | PROVED | DERIVED | [Proof](../03-research/phase-2812-tail-design/LAW.md) |
+| TD2812E | Thermal trace norm priced. | PROVED | DERIVED | [Proof](../03-research/phase-2812-tail-design/LAW.md) |
+| TD2812F | Variation below .000004. | PROVED | DERIVED | [Proof](../03-research/phase-2812-tail-design/LAW.md) |
+| TD2812G | 23601 slots and risk below .002026550. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2812-tail-design/LAW.md) |
+| DS2813A | Three-slot driven contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2813-driven-slew/LAW.md) |
+| DS2813B | Degree 19 witness. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2813-driven-slew/LAW.md) |
+| DS2813C | Exact physical slew identity. | PROVED | DERIVED | [Proof](../03-research/phase-2813-driven-slew/LAW.md) |
+| DS2813D | Local joint price. | PROVED | DERIVED | [Proof](../03-research/phase-2813-driven-slew/LAW.md) |
+| DS2813E | Peak below 31 and slew below 2482. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2813-driven-slew/LAW.md) |
+| DS2813F | Risk below .001976011. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2813-driven-slew/LAW.md) |
+| DS2813G | Sufficient linear grid preserves risk below .001979849. | PROVED | DERIVED | [Proof](../03-research/phase-2813-driven-slew/LAW.md) |
+| PC2814A | Exact evaluator contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2814-polynomial-drive/LAW.md) |
+| PC2814B | Inverse disk bound. | PROVED | DERIVED | [Proof](../03-research/phase-2814-polynomial-drive/LAW.md) |
+| PC2814C | Five analytic coordinate bounds. | PROVED | DERIVED | [Proof](../03-research/phase-2814-polynomial-drive/LAW.md) |
+| PC2814D | 164 leaves through depth eight. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2814-polynomial-drive/LAW.md) |
+| PC2814E | C¹ error envelopes. | PROVED | DERIVED | [Proof](../03-research/phase-2814-polynomial-drive/LAW.md) |
+| PC2814F | 36560 words suffice. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2814-polynomial-drive/LAW.md) |
+| PC2814G | Risk below .001976938. | PROVED | DERIVED | [Proof](../03-research/phase-2814-polynomial-drive/LAW.md) |
+| DT2815A | Four real channels. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2815-drive-table/LAW.md) |
+| DT2815B | Combined row error bound. | PROVED | DERIVED | [Proof](../03-research/phase-2815-drive-table/LAW.md) |
+| DT2815C | Endpoint error below 40 times two to power minus 84. | PROVED | DERIVED | [Proof](../03-research/phase-2815-drive-table/LAW.md) |
+| DT2815D | Explicit C¹ table. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2815-drive-table/LAW.md) |
+| DT2815E | Combined error below two billionths. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2815-drive-table/LAW.md) |
+| DT2815F | Peak below 19 and slew below 915. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2815-drive-table/LAW.md) |
+| DT2815G | Robust risk below .001979849. | PROVED | DERIVED | [Proof](../03-research/phase-2815-drive-table/LAW.md) |
+| AF2816A | One-pole contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2816-actuator-frontier/LAW.md) |
+| AF2816B | Root feasibility law. | PROVED | DERIVED | [Proof](../03-research/phase-2816-actuator-frontier/LAW.md) |
+| AF2816C | Startup slope fixes threshold. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2816-actuator-frontier/LAW.md) |
+| AF2816D | Cutoff below 6.406 THz excluded at 2 ps for stated tolerance. | NO-GO | DERIVED | [Proof](../03-research/phase-2816-actuator-frontier/LAW.md) |
+| AF2816E | Command table verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2816-actuator-frontier/LAW.md) |
+| AF2816F | Sufficient mismatch box verified. | PROVED | DERIVED | [Proof](../03-research/phase-2816-actuator-frontier/LAW.md) |
+| AF2816G | Physical sensitivity open. | OPEN | DERIVED | [Proof](../03-research/phase-2816-actuator-frontier/LAW.md) |
+| PL2817A | Common static drift contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2817-pole-leakage/LAW.md) |
+| PL2817B | Joint norm remainder. | PROVED | DERIVED | [Proof](../03-research/phase-2817-pole-leakage/LAW.md) |
+| PL2817C | Separate guard columns. | PROVED | DERIVED | [Proof](../03-research/phase-2817-pole-leakage/LAW.md) |
+| PL2817D | Noncollinear sensitivities. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2817-pole-leakage/LAW.md) |
+| PL2817E | 400 ppm pole error fails for gain errors up to 50 ppm. | NO-GO | DERIVED | [Proof](../03-research/phase-2817-pole-leakage/LAW.md) |
+| PL2817F | 5 and 70 ppm simultaneous certificate. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2817-pole-leakage/LAW.md) |
+| PL2817G | First-order cancellation open. | OPEN | DERIVED | [Proof](../03-research/phase-2817-pole-leakage/LAW.md) |
+| GG2818A | Three-slot equivalence class. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2818-gain-gauge/LAW.md) |
+| GG2818B | One residual scalar generator. | PROVED | DERIVED | [Proof](../03-research/phase-2818-gain-gauge/LAW.md) |
+| GG2818C | Dark Gram above .04 I. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2818-gain-gauge/LAW.md) |
+| GG2818D | Dark rotations cannot change gain sensitivity. | NO-GO | DERIVED | [Proof](../03-research/phase-2818-gain-gauge/LAW.md) |
+| GG2818E | Cancellation requires integrated coefficient above .069. | PROVED | DERIVED | [Proof](../03-research/phase-2818-gain-gauge/LAW.md) |
+| GG2818F | Post pole derivative above .0038. | NO-GO | DERIVED | [Proof](../03-research/phase-2818-gain-gauge/LAW.md) |
+| GG2818G | 2000 ppm pole errors fail post guard. | NO-GO | DERIVED | [Proof](../03-research/phase-2818-gain-gauge/LAW.md) |
+| PS2819A | Gated contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2819-port-shutter/LAW.md) |
+| PS2819B | Gate cap and slew certified. | PROVED | DERIVED | [Proof](../03-research/phase-2819-port-shutter/LAW.md) |
+| PS2819C | Product bound on exterior leakage. | PROVED | DERIVED | [Proof](../03-research/phase-2819-port-shutter/LAW.md) |
+| PS2819D | Joint transfer bound. | PROVED | DERIVED | [Proof](../03-research/phase-2819-port-shutter/LAW.md) |
+| PS2819E | Exterior below 1.188 billionths. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2819-port-shutter/LAW.md) |
+| PS2819F | Risk below .002023842. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2819-port-shutter/LAW.md) |
+| PS2819G | Slow gate open. | OPEN | DERIVED | [Proof](../03-research/phase-2819-port-shutter/LAW.md) |
+| ER2820A | Full plateau class. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2820-exterior-ramps/LAW.md) |
+| ER2820B | Exact opening price. | PROVED | DERIVED | [Proof](../03-research/phase-2820-exterior-ramps/LAW.md) |
+| ER2820C | Joint two-sided control. | PROVED | DERIVED | [Proof](../03-research/phase-2820-exterior-ramps/LAW.md) |
+| ER2820D | Bright transition priced. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2820-exterior-ramps/LAW.md) |
+| ER2820E | Slope 16.8 suffices while 15.6 fails. | PROVED | DERIVED | [Proof](../03-research/phase-2820-exterior-ramps/LAW.md) |
+| ER2820F | Risk below .002017107. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2820-exterior-ramps/LAW.md) |
+| ER2820G | 80 fs edges meet the guard. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2820-exterior-ramps/LAW.md) |
+| SG2821A | Independent pole model. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2821-slow-gate/LAW.md) |
+| SG2821B | Exponential envelope. | PROVED | DERIVED | [Proof](../03-research/phase-2821-slow-gate/LAW.md) |
+| SG2821C | Weighted dark lag bound. | PROVED | DERIVED | [Proof](../03-research/phase-2821-slow-gate/LAW.md) |
+| SG2821D | Necessary opening action. | PROVED | DERIVED | [Proof](../03-research/phase-2821-slow-gate/LAW.md) |
+| SG2821E | T/4 feasible and 1.9T or more excluded. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2821-slow-gate/LAW.md) |
+| SG2821F | Risk below .002019265. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2821-slow-gate/LAW.md) |
+| SG2821G | 500 fs pole with 24 fs transitions. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2821-slow-gate/LAW.md) |
+| SO2822A | Command slope below 683. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2822-soft-opening/LAW.md) |
+| SO2822B | Reduced prehistory action bound. | PROVED | DERIVED | [Proof](../03-research/phase-2822-soft-opening/LAW.md) |
+| SO2822C | Lag controlled by cell sum. | PROVED | DERIVED | [Proof](../03-research/phase-2822-soft-opening/LAW.md) |
+| SO2822D | Quadratic overlap priced. | PROVED | DERIVED | [Proof](../03-research/phase-2822-soft-opening/LAW.md) |
+| SO2822E | Guard below 6.361 ppm. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2822-soft-opening/LAW.md) |
+| SO2822F | Risk below .002019327. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2822-soft-opening/LAW.md) |
+| SO2822G | Over 71 percent smaller certified slew cap. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2822-soft-opening/LAW.md) |
+| CK2823A | Nominal hold model. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2823-command-clock/LAW.md) |
+| CK2823B | Local tracking lower bound. | PROVED | DERIVED | [Proof](../03-research/phase-2823-command-clock/LAW.md) |
+| CK2823C | Adaptive disjoint certificate. | PROVED | DERIVED | [Proof](../03-research/phase-2823-command-clock/LAW.md) |
+| CK2823D | At least 402 changes. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2823-command-clock/LAW.md) |
+| CK2823E | Below 24 microkelvin at 20 GS/s. | PROVED | DERIVED | [Proof](../03-research/phase-2823-command-clock/LAW.md) |
+| CK2823F | Direct tracking excluded at 20 GS/s and 10 mK. | NO-GO | DERIVED | [Proof](../03-research/phase-2823-command-clock/LAW.md) |
+| CK2823G | No estimator exclusion inferred. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2823-command-clock/LAW.md) |
+| RC2824A | One ray per trial. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2824-ray-counts/LAW.md) |
+| RC2824B | One occupied channel with half background weight. | PROVED | DERIVED | [Proof](../03-research/phase-2824-ray-counts/LAW.md) |
+| RC2824C | Slope below .0449 times kernel norm for nonzero response. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2824-ray-counts/LAW.md) |
+| RC2824D | Uniform per-attempt information bound. | PROVED | DERIVED | [Proof](../03-research/phase-2824-ray-counts/LAW.md) |
+| RC2824E | Integrated score bound. | PROVED | DERIVED | [Proof](../03-research/phase-2824-ray-counts/LAW.md) |
+| RC2824F | At least 570 exceptions needed among 90000 informative attempts. | NO-GO | DERIVED | [Proof](../03-research/phase-2824-ray-counts/LAW.md) |
+| RC2824G | Cold-start single load excluded with aligned tails. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2824-ray-counts/LAW.md) |
+| GR2825A | Nominal two-vector model. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2825-guard-rigidity/LAW.md) |
+| GR2825B | Bounds at both edges. | PROVED | DERIVED | [Proof](../03-research/phase-2825-guard-rigidity/LAW.md) |
+| GR2825C | Second level below .020. | PROVED | DERIVED | [Proof](../03-research/phase-2825-guard-rigidity/LAW.md) |
+| GR2825D | Preload below .014. | PROVED | DERIVED | [Proof](../03-research/phase-2825-guard-rigidity/LAW.md) |
+| GR2825E | Nonvacuum probability at most .0020736. | PROVED | DERIVED | [Proof](../03-research/phase-2825-guard-rigidity/LAW.md) |
+| GR2825F | Risk above .0060475. | NO-GO | DERIVED | [Proof](../03-research/phase-2825-guard-rigidity/LAW.md) |
+| GR2825G | Clock alone remains undecided. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2825-guard-rigidity/LAW.md) |
+| CO2826A | Minimum spacing 1.041. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2826-clock-offsets/LAW.md) |
+| CO2826B | Switch dark block floor .76. | PROVED | DERIVED | [Proof](../03-research/phase-2826-clock-offsets/LAW.md) |
+| CO2826C | Residual forcing integral below .00012. | PROVED | DERIVED | [Proof](../03-research/phase-2826-clock-offsets/LAW.md) |
+| CO2826D | Field norm below .072 without near-left tick. | PROVED | DERIVED | [Proof](../03-research/phase-2826-clock-offsets/LAW.md) |
+| CO2826E | Field norm below .14 uniformly. | PROVED | DERIVED | [Proof](../03-research/phase-2826-clock-offsets/LAW.md) |
+| CO2826F | State distance bounded by covariance trace norm. | PROVED | DERIVED | [Proof](../03-research/phase-2826-clock-offsets/LAW.md) |
+| CO2826G | Risk above .0044549. | NO-GO | DERIVED | [Proof](../03-research/phase-2826-clock-offsets/LAW.md) |
+| HS2827A | Bounded exterior action model. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2827-held-shutter/LAW.md) |
+| HS2827B | Minimum 2/T for exact confinement. | PROVED | DERIVED | [Proof](../03-research/phase-2827-held-shutter/LAW.md) |
+| HS2827C | Interior action at most 50 times exterior with one change. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2827-held-shutter/LAW.md) |
+| HS2827D | Same ratio without an interior change. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2827-held-shutter/LAW.md) |
+| HS2827E | Trace distance bounded by both actions. | PROVED | DERIVED | [Proof](../03-research/phase-2827-held-shutter/LAW.md) |
+| HS2827F | Risk above .0021134. | NO-GO | DERIVED | [Proof](../03-research/phase-2827-held-shutter/LAW.md) |
+| HS2827G | Large hidden exposure remains open. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2827-held-shutter/LAW.md) |
+| HI2828A | Two efficiency conventions distinguished. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2828-hidden-storage/LAW.md) |
+| HI2828B | Exact silence removes all signal. | PROVED | DERIVED | [Proof](../03-research/phase-2828-hidden-storage/LAW.md) |
+| HI2828C | Combined grid tail at most 64g squared. | PROVED | DERIVED | [Proof](../03-research/phase-2828-hidden-storage/LAW.md) |
+| HI2828D | Positive separation through nine terms. | PROVED | DERIVED | [Proof](../03-research/phase-2828-hidden-storage/LAW.md) |
+| HI2828E | At least 152 static slots necessary. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2828-hidden-storage/LAW.md) |
+| HI2828F | Raw action above 780 with net efficiency. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2828-hidden-storage/LAW.md) |
+| HI2828G | Separate loss unresolved. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2828-hidden-storage/LAW.md) |
+| TL2829A | Uniform loss budget. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2829-terminal-loss/LAW.md) |
+| TL2829B | Exact spectral row threshold. | PROVED | DERIVED | [Proof](../03-research/phase-2829-terminal-loss/LAW.md) |
+| TL2829C | Infinite sum controlled by a two-column pencil. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2829-terminal-loss/LAW.md) |
+| TL2829D | Weighted tail controlled. | PROVED | DERIVED | [Proof](../03-research/phase-2829-terminal-loss/LAW.md) |
+| TL2829E | Threshold between .999994060215 and .999994557926. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2829-terminal-loss/LAW.md) |
+| TL2829F | Uniform dual bound. | PROVED | DERIVED | [Proof](../03-research/phase-2829-terminal-loss/LAW.md) |
+| TL2829G | At .8 full transfer error above .002912. | NO-GO | DERIVED | [Proof](../03-research/phase-2829-terminal-loss/LAW.md) |
+| LR2830A | Fixed allocation and affine nuisance. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2830-loss-readout/LAW.md) |
+| LR2830B | Contractive H normalization. | PROVED | DERIVED | [Proof](../03-research/phase-2830-loss-readout/LAW.md) |
+| LR2830C | F pair dominates passive in-span readouts. | PROVED | DERIVED | [Proof](../03-research/phase-2830-loss-readout/LAW.md) |
+| LR2830D | Ideal H midpoint near .030235. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2830-loss-readout/LAW.md) |
+| LR2830E | Strict midpoint improvement above two percent. | PROVED | DERIVED | [Proof](../03-research/phase-2830-loss-readout/LAW.md) |
+| LR2830F | Risk below .002462292. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2830-loss-readout/LAW.md) |
+| LR2830G | Target lies inside remaining risk interval. | OPEN | DERIVED | [Proof](../03-research/phase-2830-loss-readout/LAW.md) |
+| LP2831A | Same pilots and guard. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2831-loss-planes/LAW.md) |
+| LP2831B | Exact ideal best response. | PROVED | DERIVED | [Proof](../03-research/phase-2831-loss-planes/LAW.md) |
+| LP2831C | Length 28 retained. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2831-loss-planes/LAW.md) |
+| LP2831D | Contraction before physical loss. | PROVED | DERIVED | [Proof](../03-research/phase-2831-loss-planes/LAW.md) |
+| LP2831E | Combined error below 5.320 ppm. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2831-loss-planes/LAW.md) |
+| LP2831F | Sharp midpoint information above .0319524. | PROVED | DERIVED | [Proof](../03-research/phase-2831-loss-planes/LAW.md) |
+| LP2831G | Risk below .002330558. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2831-loss-planes/LAW.md) |
+| EX2832A | Finite-family upper experiment. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2832-exterior-relaxation/LAW.md) |
+| EX2832B | Weighted Cauchy upper bound. | PROVED | DERIVED | [Proof](../03-research/phase-2832-exterior-relaxation/LAW.md) |
+| EX2832C | Small Q implies small information. | PROVED | DERIVED | [Proof](../03-research/phase-2832-exterior-relaxation/LAW.md) |
+| EX2832D | Ideal ceiling .032096. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2832-exterior-relaxation/LAW.md) |
+| EX2832E | Terminal deficit below 13 ppm. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2832-exterior-relaxation/LAW.md) |
+| EX2832F | Finite response error below .000028816. | PROVED | DERIVED | [Proof](../03-research/phase-2832-exterior-relaxation/LAW.md) |
+| EX2832G | Witness above 98 percent of family supremum. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2832-exterior-relaxation/LAW.md) |
+| SC2833A | Infinite real Dirichlet family. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2833-sobolev-ceiling/LAW.md) |
+| SC2833B | A maximum exists. | PROVED | DERIVED | [Proof](../03-research/phase-2833-sobolev-ceiling/LAW.md) |
+| SC2833C | Gap-free dual inequality. | PROVED | DERIVED | [Proof](../03-research/phase-2833-sobolev-ceiling/LAW.md) |
+| SC2833D | Dual cost below .033732052. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2833-sobolev-ceiling/LAW.md) |
+| SC2833E | All omitted indices controlled. | PROVED | DERIVED | [Proof](../03-research/phase-2833-sobolev-ceiling/LAW.md) |
+| SC2833F | Ideal witness above 99.5 percent of optimum. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2833-sobolev-ceiling/LAW.md) |
+| SC2833G | Finite uniform transfer open. | OPEN | DERIVED | [Proof](../03-research/phase-2833-sobolev-ceiling/LAW.md) |
+| GT2834A | Finite-bank inverse test. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2834-guard-transfer/LAW.md) |
+| GT2834B | Joint endpoint norm below .001736. | PROVED | DERIVED | [Proof](../03-research/phase-2834-guard-transfer/LAW.md) |
+| GT2834C | Exact residual equation. | PROVED | DERIVED | [Proof](../03-research/phase-2834-guard-transfer/LAW.md) |
+| GT2834D | Energy below 180.402271. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2834-guard-transfer/LAW.md) |
+| GT2834E | Energy factor below 1.00381. | PROVED | DERIVED | [Proof](../03-research/phase-2834-guard-transfer/LAW.md) |
+| GT2834F | Information cost linear in defect. | PROVED | DERIVED | [Proof](../03-research/phase-2834-guard-transfer/LAW.md) |
+| GT2834G | Over 93 percent of near-symmetric supremum. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2834-guard-transfer/LAW.md) |
+| CP2835A | Fixed bank with guard cap. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2835-complex-parity/LAW.md) |
+| CP2835B | Uniform score norm bound. | PROVED | DERIVED | [Proof](../03-research/phase-2835-complex-parity/LAW.md) |
+| CP2835C | Gaussian tangent below .03441. | PROVED | DERIVED | [Proof](../03-research/phase-2835-complex-parity/LAW.md) |
+| CP2835D | Only even words can increase information. | PROVED | DERIVED | [Proof](../03-research/phase-2835-complex-parity/LAW.md) |
+| CP2835E | Uniform relative control. | PROVED | DERIVED | [Proof](../03-research/phase-2835-complex-parity/LAW.md) |
+| CP2835F | Relative increase below .228592. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2835-complex-parity/LAW.md) |
+| CP2835G | Finite ceiling .042465. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2835-complex-parity/LAW.md) |
+| SS2836A | Same sharp midpoint model. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2836-signed-sectors/LAW.md) |
+| SS2836B | Normalized determinant controls scores. | PROVED | DERIVED | [Proof](../03-research/phase-2836-signed-sectors/LAW.md) |
+| SS2836C | Double gain partly offset. | PROVED | DERIVED | [Proof](../03-research/phase-2836-signed-sectors/LAW.md) |
+| SS2836D | Rational enclosure criterion. | PROVED | DERIVED | [Proof](../03-research/phase-2836-signed-sectors/LAW.md) |
+| SS2836E | Gaussian upper bound fails under relaxed constraints. | NO-GO | DERIVED | [Proof](../03-research/phase-2836-signed-sectors/LAW.md) |
+| SS2836F | Signed increase below .0046. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2836-signed-sectors/LAW.md) |
+| SS2836G | Over 81 percent of complex optimum. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2836-signed-sectors/LAW.md) |
+| JO2837A | Midpoint occupation test. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2837-common-occupation/LAW.md) |
+| JO2837B | High derivative control. | PROVED | DERIVED | [Proof](../03-research/phase-2837-common-occupation/LAW.md) |
+| JO2837C | Low covariance below .35 L. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2837-common-occupation/LAW.md) |
+| JO2837D | Occupation .7 impossible. | NO-GO | DERIVED | [Proof](../03-research/phase-2837-common-occupation/LAW.md) |
+| JO2837E | Gaussian budget .03396. | PROVED | DERIVED | [Proof](../03-research/phase-2837-common-occupation/LAW.md) |
+| JO2837F | Over 89 percent of complex optimum. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2837-common-occupation/LAW.md) |
+| JO2837G | Occupation alone cannot rule out positive correction. | NO-GO | DERIVED | [Proof](../03-research/phase-2837-common-occupation/LAW.md) |
+| CF2838A | Shared field map assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2838-certificate-floor/LAW.md) |
+| CF2838B | Endpoint kernels coincide. | PROVED | DERIVED | [Proof](../03-research/phase-2838-certificate-floor/LAW.md) |
+| CF2838C | Entire nonzero singular ray excluded. | NO-GO | DERIVED | [Proof](../03-research/phase-2838-certificate-floor/LAW.md) |
+| CF2838D | Moment to slope price bounded below. | PROVED | DERIVED | [Proof](../03-research/phase-2838-certificate-floor/LAW.md) |
+| CF2838E | Exact relaxed formula floor. | PROVED | DERIVED | [Proof](../03-research/phase-2838-certificate-floor/LAW.md) |
+| CF2838F | At least 91619 informative trials for this formula. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2838-certificate-floor/LAW.md) |
+| CF2838G | Mode optimization alone cannot certify target. | NO-GO | DERIVED | [Proof](../03-research/phase-2838-certificate-floor/LAW.md) |
+| WD2839A | Admissible sharp point. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2839-weighted-denominator/LAW.md) |
+| WD2839B | Sharp ternary bounds. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2839-weighted-denominator/LAW.md) |
+| WD2839C | Mixed moments bounded. | PROVED | DERIVED | [Proof](../03-research/phase-2839-weighted-denominator/LAW.md) |
+| WD2839D | Inverse moment lower bound. | PROVED | DERIVED | [Proof](../03-research/phase-2839-weighted-denominator/LAW.md) |
+| WD2839E | Eighth moment clipping allowance. | PROVED | DERIVED | [Proof](../03-research/phase-2839-weighted-denominator/LAW.md) |
+| WD2839F | Actual center risk exceeds .002033233. | NO-GO | DERIVED | [Proof](../03-research/phase-2839-weighted-denominator/LAW.md) |
+| WD2839G | Thresholds through .03586 fail. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2839-weighted-denominator/LAW.md) |
+| PE2840A | Interior sharp point. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2840-pilot-exchange/LAW.md) |
+| PE2840B | Conditional defect at most .0001. | PROVED | DERIVED | [Proof](../03-research/phase-2840-pilot-exchange/LAW.md) |
+| PE2840C | Squared score covariance controlled. | PROVED | DERIVED | [Proof](../03-research/phase-2840-pilot-exchange/LAW.md) |
+| PE2840D | Quadratic floor for interior risk. | PROVED | DERIVED | [Proof](../03-research/phase-2840-pilot-exchange/LAW.md) |
+| PE2840E | Two-sided saving bound. | PROVED | DERIVED | [Proof](../03-research/phase-2840-pilot-exchange/LAW.md) |
+| PE2840F | Risk above .002035543 at x=.20. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2840-pilot-exchange/LAW.md) |
+| PE2840G | Constant threshold tuning fails. | NO-GO | DERIVED | [Proof](../03-research/phase-2840-pilot-exchange/LAW.md) |
+| MC2841A | Fixed data contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2841-mass-control/LAW.md) |
+| MC2841B | Sharp path information bounded. | PROVED | DERIVED | [Proof](../03-research/phase-2841-mass-control/LAW.md) |
+| MC2841C | Estimator-independent prior inequality. | PROVED | DERIVED | [Proof](../03-research/phase-2841-mass-control/LAW.md) |
+| MC2841D | Intercept variance control. | PROVED | DERIVED | [Proof](../03-research/phase-2841-mass-control/LAW.md) |
+| MC2841E | Hinge covariance bounded. | PROVED | DERIVED | [Proof](../03-research/phase-2841-mass-control/LAW.md) |
+| MC2841F | Uniform radius certificate. | PROVED | DERIVED | [Proof](../03-research/phase-2841-mass-control/LAW.md) |
+| MC2841G | Radius .23 passes. Full interval unresolved. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2841-mass-control/LAW.md) |
+| PG2842A | Static affine contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2842-polynomial-gain/LAW.md) |
+| PG2842B | Five recorded totals suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2842-polynomial-gain/LAW.md) |
+| PG2842C | Joint second moments enclosed. | PROVED | DERIVED | [Proof](../03-research/phase-2842-polynomial-gain/LAW.md) |
+| PG2842D | Joint moments through order eight. | PROVED | DERIVED | [Proof](../03-research/phase-2842-polynomial-gain/LAW.md) |
+| PG2842E | Uniform polynomial envelope. | PROVED | DERIVED | [Proof](../03-research/phase-2842-polynomial-gain/LAW.md) |
+| PG2842F | Full risk below .001995435. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2842-polynomial-gain/LAW.md) |
+| PG2842G | Fixed-record target attained. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2842-polynomial-gain/LAW.md) |
+| GC2843A | Specified comparator union. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2843-guarded-comparison/LAW.md) |
+| GC2843B | Uniform information cap. | PROVED | DERIVED | [Proof](../03-research/phase-2843-guarded-comparison/LAW.md) |
+| GC2843C | Adaptive risk bound. | PROVED | DERIVED | [Proof](../03-research/phase-2843-guarded-comparison/LAW.md) |
+| GC2843D | Savings over 3.37 percent. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2843-guarded-comparison/LAW.md) |
+| GC2843E | Local ratio exceeds 1.16. | PROVED | DERIVED | [Proof](../03-research/phase-2843-guarded-comparison/LAW.md) |
+| GC2843F | Thirty ideal layers suffice. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2843-guarded-comparison/LAW.md) |
+| GC2843G | Hardware feasibility remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2843-guarded-comparison/LAW.md) |
+| GD2844A | Extended control contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2844-guard-clock/LAW.md) |
+| GD2844B | Capture and routing duration 70.1. | PROVED | DERIVED | [Proof](../03-research/phase-2844-guard-clock/LAW.md) |
+| GD2844C | Guard response error preserved. | PROVED | DERIVED | [Proof](../03-research/phase-2844-guard-clock/LAW.md) |
+| GD2844D | Operator error bounded by integrated drift plus 1.5 times port L2 error. | PROVED | DERIVED | [Proof](../03-research/phase-2844-guard-clock/LAW.md) |
+| GD2844E | Two-row error below 6.440 ppm. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2844-guard-clock/LAW.md) |
+| GD2844F | Cubic comparison persists. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2844-guard-clock/LAW.md) |
+| GD2844G | Experimental feasibility open. | OPEN | DERIVED | [Proof](../03-research/phase-2844-guard-clock/LAW.md) |
+| RA2845A | No independent probe assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2845-routing-ambiguity/LAW.md) |
+| RA2845B | Discarded response bounded below. | PROVED | DERIVED | [Proof](../03-research/phase-2845-routing-ambiguity/LAW.md) |
+| RA2845C | Guard cap violated. | NO-GO | DERIVED | [Proof](../03-research/phase-2845-routing-ambiguity/LAW.md) |
+| RA2845D | Mean testing error above .4365. | PROVED | DERIVED | [Proof](../03-research/phase-2845-routing-ambiguity/LAW.md) |
+| RA2845E | Cubic pulse residual. | PROVED | DERIVED | [Proof](../03-research/phase-2845-routing-ambiguity/LAW.md) |
+| RA2845F | 500 ppm area error allowed at 80.6T. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2845-routing-ambiguity/LAW.md) |
+| RA2845G | Hardware audit open. | OPEN | DERIVED | [Proof](../03-research/phase-2845-routing-ambiguity/LAW.md) |
+| LP2846A | Ordered adaptive lossy query contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2846-lossy-probes/LAW.md) |
+| LP2846B | Quadratic overlap defect. | PROVED | DERIVED | [Proof](../03-research/phase-2846-lossy-probes/LAW.md) |
+| LP2846C | Adaptive defect at most twice squared r per call. | PROVED | DERIVED | [Proof](../03-research/phase-2846-lossy-probes/LAW.md) |
+| LP2846D | Variation and Fisher ceilings. | PROVED | DERIVED | [Proof](../03-research/phase-2846-lossy-probes/LAW.md) |
+| LP2846E | At least 1959161 calls. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2846-lossy-probes/LAW.md) |
+| LP2846F | Inverse square query order with direct access to inputs. | PROVED | DERIVED | [Proof](../03-research/phase-2846-lossy-probes/LAW.md) |
+| LP2846G | Coherent terminal audit fails. | NO-GO | DERIVED | [Proof](../03-research/phase-2846-lossy-probes/LAW.md) |
+| GL2847A | 365 ppm contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2847-leakage-risk/LAW.md) |
+| GL2847B | Widened moment inputs. | PROVED | DERIVED | [Proof](../03-research/phase-2847-leakage-risk/LAW.md) |
+| GL2847C | Risk below .002078762. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2847-leakage-risk/LAW.md) |
+| GL2847D | Purification distance below .00052. | PROVED | DERIVED | [Proof](../03-research/phase-2847-leakage-risk/LAW.md) |
+| GL2847E | Uniform local envelope. | PROVED | DERIVED | [Proof](../03-research/phase-2847-leakage-risk/LAW.md) |
+| GL2847F | Rival risk above .002147799. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2847-leakage-risk/LAW.md) |
+| GL2847G | Over 3.2 percent savings. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2847-leakage-risk/LAW.md) |
+| CS2848A | Fixed 365 ppm response ball. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2848-coupled-slopes/LAW.md) |
+| CS2848B | Signed slope error below .000130. | PROVED | DERIVED | [Proof](../03-research/phase-2848-coupled-slopes/LAW.md) |
+| CS2848C | Pilot mass gap below .000252. | PROVED | DERIVED | [Proof](../03-research/phase-2848-coupled-slopes/LAW.md) |
+| CS2848D | Balanced five-total rule. | PROVED | DERIVED | [Proof](../03-research/phase-2848-coupled-slopes/LAW.md) |
+| CS2848E | Variance lower bound above two. | PROVED | DERIVED | [Proof](../03-research/phase-2848-coupled-slopes/LAW.md) |
+| CS2848F | Risk below .002021337 on the ball. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2848-coupled-slopes/LAW.md) |
+| CS2848G | Sufficient coherent budget. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2848-coupled-slopes/LAW.md) |
+| DC2849A | Three blank slots and one port. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2849-driven-compression/LAW.md) |
+| DC2849B | Energy normalization implies strict port slack. | PROVED | DERIVED | [Proof](../03-research/phase-2849-driven-compression/LAW.md) |
+| DC2849C | Exact ideal aperture synthesis. | PROVED | DERIVED | [Proof](../03-research/phase-2849-driven-compression/LAW.md) |
+| DC2849D | Peak below 20 and slew below 3514. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2849-driven-compression/LAW.md) |
+| DC2849E | Second-order transfer bound. | PROVED | DERIVED | [Proof](../03-research/phase-2849-driven-compression/LAW.md) |
+| DC2849F | Three-slot paid target certified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2849-driven-compression/LAW.md) |
+| DC2849G | Timing feasibility open. | OPEN | DERIVED | [Proof](../03-research/phase-2849-driven-compression/LAW.md) |
+| CD2850A | Off-diagonal drive class. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2850-cubic-drive/LAW.md) |
+| CD2850B | Rounded reference enclosed. | PROVED | DERIVED | [Proof](../03-research/phase-2850-cubic-drive/LAW.md) |
+| CD2850C | Continuum transfer test. | PROVED | DERIVED | [Proof](../03-research/phase-2850-cubic-drive/LAW.md) |
+| CD2850D | 160 degree-16 segments. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2850-cubic-drive/LAW.md) |
+| CD2850E | Peak below 20 and slew below 3031. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2850-cubic-drive/LAW.md) |
+| CD2850F | Post-loss error below 353.425 ppm. | PROVED | DERIVED | [Proof](../03-research/phase-2850-cubic-drive/LAW.md) |
+| CD2850G | Physical filtering open. | OPEN | DERIVED | [Proof](../03-research/phase-2850-cubic-drive/LAW.md) |
+| FD2851A | Static actuator contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2851-filtered-drive/LAW.md) |
+| FD2851B | Exact tracking fails through 646. | NO-GO | DERIVED | [Proof](../03-research/phase-2851-filtered-drive/LAW.md) |
+| FD2851C | Rate 620 command feasible. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2851-filtered-drive/LAW.md) |
+| FD2851D | Integrated drive budget. | PROVED | DERIVED | [Proof](../03-research/phase-2851-filtered-drive/LAW.md) |
+| FD2851E | Common delay costs at most eight times displacement. | PROVED | DERIVED | [Proof](../03-research/phase-2851-filtered-drive/LAW.md) |
+| FD2851F | Post-loss error below 334.995 ppm. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2851-filtered-drive/LAW.md) |
+| FD2851G | Hardware validation open. | OPEN | DERIVED | [Proof](../03-research/phase-2851-filtered-drive/LAW.md) |
+| BR2852A | Rate 380 contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2852-balanced-ramp/LAW.md) |
+| BR2852B | Compact primitive and continuous command. | PROVED | DERIVED | [Proof](../03-research/phase-2852-balanced-ramp/LAW.md) |
+| BR2852C | Both caps verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2852-balanced-ramp/LAW.md) |
+| BR2852D | Correction below 136.215 ppm. | PROVED | DERIVED | [Proof](../03-research/phase-2852-balanced-ramp/LAW.md) |
+| BR2852E | Explicit mismatch envelope. | PROVED | DERIVED | [Proof](../03-research/phase-2852-balanced-ramp/LAW.md) |
+| BR2852F | Post-loss error below 353.274 ppm. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2852-balanced-ramp/LAW.md) |
+| BR2852G | Timing implementation open. | OPEN | DERIVED | [Proof](../03-research/phase-2852-balanced-ramp/LAW.md) |
+| SC2853A | Cubic playback assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2853-sampled-command/LAW.md) |
+| SC2853B | Continuous cubic command. | PROVED | DERIVED | [Proof](../03-research/phase-2853-sampled-command/LAW.md) |
+| SC2853C | Integral enclosure. | PROVED | DERIVED | [Proof](../03-research/phase-2853-sampled-command/LAW.md) |
+| SC2853D | Stable integral transfer. | PROVED | DERIVED | [Proof](../03-research/phase-2853-sampled-command/LAW.md) |
+| SC2853E | Below 364.064 ppm at 640 plus edge. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2853-sampled-command/LAW.md) |
+| SC2853F | Paid comparison retained. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2853-sampled-command/LAW.md) |
+| SC2853G | Fast edge remains. | OPEN | DERIVED | [Proof](../03-research/phase-2853-sampled-command/LAW.md) |
+| UC2854A | Rate 500 assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2854-uniform-clock/LAW.md) |
+| UC2854B | Primitive support preserved. | PROVED | DERIVED | [Proof](../03-research/phase-2854-uniform-clock/LAW.md) |
+| UC2854C | Intermediate error below 330.792 ppm. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2854-uniform-clock/LAW.md) |
+| UC2854D | Positive filter transfer bounded. | PROVED | DERIVED | [Proof](../03-research/phase-2854-uniform-clock/LAW.md) |
+| UC2854E | Total below 345.789 ppm. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2854-uniform-clock/LAW.md) |
+| UC2854F | Paid comparison retained. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2854-uniform-clock/LAW.md) |
+| UC2854G | Thermal intersection open. | OPEN | DERIVED | [Proof](../03-research/phase-2854-uniform-clock/LAW.md) |
+| TC2855A | Static errors assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2855-thermal-clock/LAW.md) |
+| TC2855B | Variation times displacement bounds the integral. | PROVED | DERIVED | [Proof](../03-research/phase-2855-thermal-clock/LAW.md) |
+| TC2855C | Below 364.235 ppm. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2855-thermal-clock/LAW.md) |
+| TC2855D | Exact specification interval. | PROVED | DERIVED | [Proof](../03-research/phase-2855-thermal-clock/LAW.md) |
+| TC2855E | 20 GS/s excluded at 10 mK for direct schedule. | NO-GO | DERIVED | [Proof](../03-research/phase-2855-thermal-clock/LAW.md) |
+| TC2855F | Two conditional budgets pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2855-thermal-clock/LAW.md) |
+| TC2855G | Autonomous synthesis open. | OPEN | DERIVED | [Proof](../03-research/phase-2855-thermal-clock/LAW.md) |
+| AB2856A | Classical ideal bank assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2856-autonomous-bank/LAW.md) |
+| AB2856B | Exact ungated linear emission fails. | NO-GO | DERIVED | [Proof](../03-research/phase-2856-autonomous-bank/LAW.md) |
+| AB2856C | Variation controls period error. | PROVED | DERIVED | [Proof](../03-research/phase-2856-autonomous-bank/LAW.md) |
+| AB2856D | Explicit gate and rounding costs. | PROVED | DERIVED | [Proof](../03-research/phase-2856-autonomous-bank/LAW.md) |
+| AB2856E | Below 359.039 ppm. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2856-autonomous-bank/LAW.md) |
+| AB2856F | Over 638 THz at 47 ps in this design. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2856-autonomous-bank/LAW.md) |
+| AB2856G | Necessary bandwidth open. | OPEN | DERIVED | [Proof](../03-research/phase-2856-autonomous-bank/LAW.md) |
+| CF2857A | Fixed command contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2857-clock-floor/LAW.md) |
+| CF2857B | Derivative bound independent of cancellations. | PROVED | DERIVED | [Proof](../03-research/phase-2857-clock-floor/LAW.md) |
+| CF2857C | Contractive sum of norms. | PROVED | DERIVED | [Proof](../03-research/phase-2857-clock-floor/LAW.md) |
+| CF2857D | Exact target formula. | PROVED | DERIVED | [Proof](../03-research/phase-2857-clock-floor/LAW.md) |
+| CF2857E | Target at least 18.717949 ppm. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2857-clock-floor/LAW.md) |
+| CF2857F | Through 6400 excluded for command tracking. | NO-GO | DERIVED | [Proof](../03-research/phase-2857-clock-floor/LAW.md) |
+| CF2857G | Operational obstruction open. | OPEN | DERIVED | [Proof](../03-research/phase-2857-clock-floor/LAW.md) |
+| FF2858A | Delivered tracking contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2858-filtered-floor/LAW.md) |
+| FF2858B | Sharp centered difference bound. | PROVED | DERIVED | [Proof](../03-research/phase-2858-filtered-floor/LAW.md) |
+| FF2858C | Bounded plateau test. | PROVED | DERIVED | [Proof](../03-research/phase-2858-filtered-floor/LAW.md) |
+| FF2858D | Uniform delivered lower bound formula. | PROVED | DERIVED | [Proof](../03-research/phase-2858-filtered-floor/LAW.md) |
+| FF2858E | At least 29.749691 ppm delivered. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2858-filtered-floor/LAW.md) |
+| FF2858F | Through 2700 excluded after filtering. | NO-GO | DERIVED | [Proof](../03-research/phase-2858-filtered-floor/LAW.md) |
+| FF2858G | Capture converse open. | OPEN | DERIVED | [Proof](../03-research/phase-2858-filtered-floor/LAW.md) |
+| RI2859A | Compact star drive contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2859-row-inverse/LAW.md) |
+| RI2859B | Inverse norm below twelve. | PROVED | DERIVED | [Proof](../03-research/phase-2859-row-inverse/LAW.md) |
+| RI2859C | Full rows identify drive. | PROVED | DERIVED | [Proof](../03-research/phase-2859-row-inverse/LAW.md) |
+| RI2859D | Two-thirds inverse modulus. | PROVED | DERIVED | [Proof](../03-research/phase-2859-row-inverse/LAW.md) |
+| RI2859E | Compact reference in paid ball. | PROVED | DERIVED | [Proof](../03-research/phase-2859-row-inverse/LAW.md) |
+| RI2859F | Larger uniform exponents fail. | PROVED | DERIVED | [Proof](../03-research/phase-2859-row-inverse/LAW.md) |
+| RI2859G | Bandwidth-changing count ambiguity open. | OPEN | DERIVED | [Proof](../03-research/phase-2859-row-inverse/LAW.md) |
+| CF2860A | Continuous tuning assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2860-count-fibres/LAW.md) |
+| CF2860B | Twelve real entries per temperature suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2860-count-fibres/LAW.md) |
+| CF2860C | A rank plateau exists. | PROVED | DERIVED | [Proof](../03-research/phase-2860-count-fibres/LAW.md) |
+| CF2860D | Distinct harmonic cutoffs with equal output. | PROVED | DERIVED | [Proof](../03-research/phase-2860-count-fibres/LAW.md) |
+| CF2860E | No prescribed smaller bank guaranteed. | PROVED | DERIVED | [Proof](../03-research/phase-2860-count-fibres/LAW.md) |
+| CF2860F | Transcript distance below .000145. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2860-count-fibres/LAW.md) |
+| CF2860G | Significant replacement open. | OPEN | DERIVED | [Proof](../03-research/phase-2860-count-fibres/LAW.md) |
+| BR2861A | Two band tests specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2861-band-removal/LAW.md) |
+| BR2861B | Sharper second moment bound. | PROVED | DERIVED | [Proof](../03-research/phase-2861-band-removal/LAW.md) |
+| BR2861C | Primitive controls bare deletion. | PROVED | DERIVED | [Proof](../03-research/phase-2861-band-removal/LAW.md) |
+| BR2861D | Square-root trial scaling. | PROVED | DERIVED | [Proof](../03-research/phase-2861-band-removal/LAW.md) |
+| BR2861E | Bare deletion distance below .007445. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2861-band-removal/LAW.md) |
+| BR2861F | 64999 rotations suffice. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2861-band-removal/LAW.md) |
+| BR2861G | Significant replacement unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2861-band-removal/LAW.md) |
+| PR2862A | Pilot-only contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2862-pilot-rank/LAW.md) |
+| PR2862B | Reference smaller singular value above .079. | PROVED | DERIVED | [Proof](../03-research/phase-2862-pilot-rank/LAW.md) |
+| PR2862C | Rival smaller singular value below .017. | PROVED | DERIVED | [Proof](../03-research/phase-2862-pilot-rank/LAW.md) |
+| PR2862D | Two-sided finite test. | PROVED | DERIVED | [Proof](../03-research/phase-2862-pilot-rank/LAW.md) |
+| PR2862E | Pilot distance above .92814. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2862-pilot-rank/LAW.md) |
+| PR2862F | DC and small transverse bands excluded for matching. | PROVED | DERIVED | [Proof](../03-research/phase-2862-pilot-rank/LAW.md) |
+| PR2862G | Nonzero threshold unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2862-pilot-rank/LAW.md) |
+| GS2863A | Degree one contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2863-guard-spectrum/LAW.md) |
+| GS2863B | Right block uniformly invertible. | PROVED | DERIVED | [Proof](../03-research/phase-2863-guard-spectrum/LAW.md) |
+| GS2863C | Uniform polynomial bound. | PROVED | DERIVED | [Proof](../03-research/phase-2863-guard-spectrum/LAW.md) |
+| GS2863D | Degree one inequalities certified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2863-guard-spectrum/LAW.md) |
+| GS2863E | Exclusive mass below .019. | PROVED | DERIVED | [Proof](../03-research/phase-2863-guard-spectrum/LAW.md) |
+| GS2863F | Distance above .9955. | NO-GO | DERIVED | [Proof](../03-research/phase-2863-guard-spectrum/LAW.md) |
+| GS2863G | Degree two open. | OPEN | DERIVED | [Proof](../03-research/phase-2863-guard-spectrum/LAW.md) |
+| TG2864A | Fixed architecture contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2864-two-guards/LAW.md) |
+| TG2864B | Two-guard coefficient multiplier 1100. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2864-two-guards/LAW.md) |
+| TG2864C | Peak below 2.11. | PROVED | DERIVED | [Proof](../03-research/phase-2864-two-guards/LAW.md) |
+| TG2864D | No prior initial invertibility needed. | PROVED | DERIVED | [Proof](../03-research/phase-2864-two-guards/LAW.md) |
+| TG2864E | Total occupation below .000819269. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2864-two-guards/LAW.md) |
+| TG2864F | Worst risk above .00727. | NO-GO | DERIVED | [Proof](../03-research/phase-2864-two-guards/LAW.md) |
+| TG2864G | Higher degree sufficiency open. | OPEN | DERIVED | [Proof](../03-research/phase-2864-two-guards/LAW.md) |
+| VG2865A | Degree three contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2865-volume-gap/LAW.md) |
+| VG2865B | Conditional guard inverse. | PROVED | DERIVED | [Proof](../03-research/phase-2865-volume-gap/LAW.md) |
+| VG2865C | Two-guard coefficient multiplier 10000. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2865-volume-gap/LAW.md) |
+| VG2865D | HS below .058 or operator norm above .99. | PROVED | DERIVED | [Proof](../03-research/phase-2865-volume-gap/LAW.md) |
+| VG2865E | Ball excluded and weak risk above .0037. | NO-GO | DERIVED | [Proof](../03-research/phase-2865-volume-gap/LAW.md) |
+| VG2865F | Strong branch costs above 5.8. | PROVED | DERIVED | [Proof](../03-research/phase-2865-volume-gap/LAW.md) |
+| VG2865G | Strong branch feasibility open. | OPEN | DERIVED | [Proof](../03-research/phase-2865-volume-gap/LAW.md) |
+| LE2866A | Right probe contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2866-late-energy/LAW.md) |
+| LE2866B | Uniform probe norm price. | PROVED | DERIVED | [Proof](../03-research/phase-2866-late-energy/LAW.md) |
+| LE2866C | Local dual certificate. | PROVED | DERIVED | [Proof](../03-research/phase-2866-late-energy/LAW.md) |
+| LE2866D | Evaluation pad below one billionth. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2866-late-energy/LAW.md) |
+| LE2866E | Late energy below 1.994240. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2866-late-energy/LAW.md) |
+| LE2866F | Degree three worst risk above .0037. | NO-GO | DERIVED | [Proof](../03-research/phase-2866-late-energy/LAW.md) |
+| LE2866G | Sufficiency open. | OPEN | DERIVED | [Proof](../03-research/phase-2866-late-energy/LAW.md) |
+| SB2867A | Normalized budget fixed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2867-spectral-budget/LAW.md) |
+| SB2867B | One guard trace constraint. | PROVED | DERIVED | [Proof](../03-research/phase-2867-spectral-budget/LAW.md) |
+| SB2867C | Exact two-constraint relaxation. | PROVED | DERIVED | [Proof](../03-research/phase-2867-spectral-budget/LAW.md) |
+| SB2867D | Cost bounds nonvacuum weight. | PROVED | DERIVED | [Proof](../03-research/phase-2867-spectral-budget/LAW.md) |
+| SB2867E | Adaptive all-degree risk inequality. | PROVED | DERIVED | [Proof](../03-research/phase-2867-spectral-budget/LAW.md) |
+| SB2867F | Cost through .065 excluded, relaxation saturates at degree 128 and cost 25. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2867-spectral-budget/LAW.md) |
+| SB2867G | Sharper oracle open. | OPEN | DERIVED | [Proof](../03-research/phase-2867-spectral-budget/LAW.md) |
+| SP2868A | Endpoint contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2868-signal-price/LAW.md) |
+| SP2868B | Common mass can miss small contrast. | NO-GO | DERIVED | [Proof](../03-research/phase-2868-signal-price/LAW.md) |
+| SP2868C | Quantum information bounded by contrast over one minus squared label. | PROVED | DERIVED | [Proof](../03-research/phase-2868-signal-price/LAW.md) |
+| SP2868D | Thermal contrast bounds response price. | PROVED | DERIVED | [Proof](../03-research/phase-2868-signal-price/LAW.md) |
+| SP2868E | Contrast-weighted adaptive risk law. | PROVED | DERIVED | [Proof](../03-research/phase-2868-signal-price/LAW.md) |
+| SP2868F | Average price through .57 excluded. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2868-signal-price/LAW.md) |
+| SP2868G | Quadratic price open. | OPEN | DERIVED | [Proof](../03-research/phase-2868-signal-price/LAW.md) |
+| SE2869A | Midpoint formula survives singular endpoints. | PROVED | DERIVED | [Proof](../03-research/phase-2869-score-envelope/LAW.md) |
+| SE2869B | Sharp two-cap envelope. | PROVED | DERIVED | [Proof](../03-research/phase-2869-score-envelope/LAW.md) |
+| SE2869C | Two dual regimes. | PROVED | DERIVED | [Proof](../03-research/phase-2869-score-envelope/LAW.md) |
+| SE2869D | Attainment and failure of a uniform quadratic distance bound. | PROVED | DERIVED | [Proof](../03-research/phase-2869-score-envelope/LAW.md) |
+| SE2869E | Adaptive risk transfer. | PROVED | DERIVED | [Proof](../03-research/phase-2869-score-envelope/LAW.md) |
+| SE2869F | Two conditional risk exclusions. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2869-score-envelope/LAW.md) |
+| SE2869G | Device-specific improvement open. | OPEN | DERIVED | [Proof](../03-research/phase-2869-score-envelope/LAW.md) |
+| VP2870A | Two-mode endpoint contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2870-vacancy-price/LAW.md) |
+| VP2870B | Endpoint simulation for actual rows. | PROVED | DERIVED | [Proof](../03-research/phase-2870-vacancy-price/LAW.md) |
+| VP2870C | Exact asymmetric simulation score. | PROVED | DERIVED | [Proof](../03-research/phase-2870-vacancy-price/LAW.md) |
+| VP2870D | Joint caps from spectral cost. | PROVED | DERIVED | [Proof](../03-research/phase-2870-vacancy-price/LAW.md) |
+| VP2870E | Adaptive transfer with a shot cap. | PROVED | DERIVED | [Proof](../03-research/phase-2870-vacancy-price/LAW.md) |
+| VP2870F | Average .70 excluded at cap one and .72 excluded uniformly. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2870-vacancy-price/LAW.md) |
+| VP2870G | Uncapped improvement open. | OPEN | DERIVED | [Proof](../03-research/phase-2870-vacancy-price/LAW.md) |
+| BC2871A | Expected average contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2871-burst-contrast/LAW.md) |
+| BC2871B | Concave squared drive allowance. | PROVED | DERIVED | [Proof](../03-research/phase-2871-burst-contrast/LAW.md) |
+| BC2871C | Sharp relaxed source norm. | PROVED | DERIVED | [Proof](../03-research/phase-2871-burst-contrast/LAW.md) |
+| BC2871D | Weighted norm below .001027588. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2871-burst-contrast/LAW.md) |
+| BC2871E | Adaptive risk bound from mean alone. | PROVED | DERIVED | [Proof](../03-research/phase-2871-burst-contrast/LAW.md) |
+| BC2871F | Average 1.6 excluded without extra shot cap. | NO-GO | DERIVED | [Proof](../03-research/phase-2871-burst-contrast/LAW.md) |
+| BC2871G | Joint saturation unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2871-burst-contrast/LAW.md) |
+| LE2872A | Two-mode common background contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2872-loss-envelope/LAW.md) |
+| LE2872B | One-sided remainder of trace at most n. | PROVED | DERIVED | [Proof](../03-research/phase-2872-loss-envelope/LAW.md) |
+| LE2872C | Sharp loss-aware information upper bound. | PROVED | DERIVED | [Proof](../03-research/phase-2872-loss-envelope/LAW.md) |
+| LE2872D | Sharp in general and strict for informative finite sea capture. | PROVED | DERIVED | [Proof](../03-research/phase-2872-loss-envelope/LAW.md) |
+| LE2872E | Adaptive transfer under mean constraint. | PROVED | DERIVED | [Proof](../03-research/phase-2872-loss-envelope/LAW.md) |
+| LE2872F | Mean 1.8 excluded. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2872-loss-envelope/LAW.md) |
+| LE2872G | Uniform sea separation open. | OPEN | DERIVED | [Proof](../03-research/phase-2872-loss-envelope/LAW.md) |
+| DL2873A | Comparison factor depends on spectral contrast. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2873-directional-loss/LAW.md) |
+| DL2873B | Single-sector operator inequality. | PROVED | DERIVED | [Proof](../03-research/phase-2873-directional-loss/LAW.md) |
+| DL2873C | Directional trace costs n and p. | PROVED | DERIVED | [Proof](../03-research/phase-2873-directional-loss/LAW.md) |
+| DL2873D | Uniform improvement for capped contrast. | PROVED | DERIVED | [Proof](../03-research/phase-2873-directional-loss/LAW.md) |
+| DL2873E | Contrast norm below .091. | PROVED | DERIVED | [Proof](../03-research/phase-2873-directional-loss/LAW.md) |
+| DL2873F | Mean 2.2 excluded. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2873-directional-loss/LAW.md) |
+| DL2873G | Sea-specific attribution open. | OPEN | DERIVED | [Proof](../03-research/phase-2873-directional-loss/LAW.md) |
+| MS2874A | Joint row contraction required. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2874-matched-sea/LAW.md) |
+| MS2874B | Strict suppression for informative reflection rows. | PROVED | DERIVED | [Proof](../03-research/phase-2874-matched-sea/LAW.md) |
+| MS2874C | Explicit commuting comparison. | PROVED | DERIVED | [Proof](../03-research/phase-2874-matched-sea/LAW.md) |
+| MS2874D | Uniform density perturbation below three millionths. | PROVED | DERIVED | [Proof](../03-research/phase-2874-matched-sea/LAW.md) |
+| MS2874E | Three times endpoint perturbation suffices. | PROVED | DERIVED | [Proof](../03-research/phase-2874-matched-sea/LAW.md) |
+| MS2874F | Matched finite receiver permits gain and loss. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2874-matched-sea/LAW.md) |
+| MS2874G | Unit aperture sign open. | OPEN | DERIVED | [Proof](../03-research/phase-2874-matched-sea/LAW.md) |
+| SS2875A | Weak capture assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2875-short-sea/LAW.md) |
+| SS2875B | Exact determinant correction. | PROVED | DERIVED | [Proof](../03-research/phase-2875-short-sea/LAW.md) |
+| SS2875C | Rank-one filling cannot help under weak capture. | PROVED | DERIVED | [Proof](../03-research/phase-2875-short-sea/LAW.md) |
+| SS2875D | Ordering extends to the full operator interval. | PROVED | DERIVED | [Proof](../03-research/phase-2875-short-sea/LAW.md) |
+| SS2875E | Captured mean below one tenth. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2875-short-sea/LAW.md) |
+| SS2875F | No matched midpoint gain on the unit aperture. | NO-GO | DERIVED | [Proof](../03-research/phase-2875-short-sea/LAW.md) |
+| SS2875G | Fixed count gain open. | OPEN | DERIVED | [Proof](../03-research/phase-2875-short-sea/LAW.md) |
+| FC2876A | Endpoint mixture assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2876-coincidence/LAW.md) |
+| FC2876B | Nonzero exchange slope exactly identifies the coordinate. | PROVED | DERIVED | [Proof](../03-research/phase-2876-coincidence/LAW.md) |
+| FC2876C | Smooth contractive family exists. | PROVED | DERIVED | [Proof](../03-research/phase-2876-coincidence/LAW.md) |
+| FC2876D | One of three settings has positive information. | PROVED | DERIVED | [Proof](../03-research/phase-2876-coincidence/LAW.md) |
+| FC2876E | Nine batches give a slope-dependent error bound. | PROVED | DERIVED | [Proof](../03-research/phase-2876-coincidence/LAW.md) |
+| FC2876F | Free terminal mixing excludes matched advantage. | NO-GO | DERIVED | [Proof](../03-research/phase-2876-coincidence/LAW.md) |
+| FC2876G | Control symmetry open. | OPEN | DERIVED | [Proof](../03-research/phase-2876-coincidence/LAW.md) |
+| DS2877A | Known scalar response assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2877-drive-symmetry/LAW.md) |
+| DS2877B | Every terminal rotation is implementable. | PROVED | DERIVED | [Proof](../03-research/phase-2877-drive-symmetry/LAW.md) |
+| DS2877C | Vector costs invariant, separate rails can break command symmetry. | PROVED | DERIVED | [Proof](../03-research/phase-2877-drive-symmetry/LAW.md) |
+| DS2877D | No optimized count gain for invariant budgets. | NO-GO | DERIVED | [Proof](../03-research/phase-2877-drive-symmetry/LAW.md) |
+| DS2877E | Eight times root one fifth times row error bounds gain. | PROVED | DERIVED | [Proof](../03-research/phase-2877-drive-symmetry/LAW.md) |
+| DS2877F | Gain bounded above by 6.4 times Cartesian step. | PROVED | DERIVED | [Proof](../03-research/phase-2877-drive-symmetry/LAW.md) |
+| DS2877G | Finite pilot comparison open. | OPEN | DERIVED | [Proof](../03-research/phase-2877-drive-symmetry/LAW.md) |
+| PA2878A | Stationary response assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2878-pilot-axis/LAW.md) |
+| PA2878B | Single sector score equals signed Bloch vector divided by capture. | PROVED | DERIVED | [Proof](../03-research/phase-2878-pilot-axis/LAW.md) |
+| PA2878C | Weighted vector error at most nine over pilot count plus one in denominator. | PROVED | DERIVED | [Proof](../03-research/phase-2878-pilot-axis/LAW.md) |
+| PA2878D | Expected weighted score error bounded by 9.154 over pilot count. | PROVED | DERIVED | [Proof](../03-research/phase-2878-pilot-axis/LAW.md) |
+| PA2878E | Expected normalized paired sensitivity has uniform additive control. | PROVED | DERIVED | [Proof](../03-research/phase-2878-pilot-axis/LAW.md) |
+| PA2878F | Normalized shortfall below 0.00630. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2878-pilot-axis/LAW.md) |
+| PA2878G | Finite coverage without disclosed slope. | PROVED | DERIVED | [Proof](../03-research/phase-2878-pilot-axis/LAW.md) |
+| BC2879A | Stationary two-orbital source assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2879-ball-capture/LAW.md) |
+| BC2879B | Nominal determinant at least 0.053584. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2879-ball-capture/LAW.md) |
+| BC2879C | Least singular value equals determinant modulus. | PROVED | DERIVED | [Proof](../03-research/phase-2879-ball-capture/LAW.md) |
+| BC2879D | Actual contrast exceeds 0.05316. | PROVED | DERIVED | [Proof](../03-research/phase-2879-ball-capture/LAW.md) |
+| BC2879E | Paired variance at most 0.3 plus eight row errors. | PROVED | DERIVED | [Proof](../03-research/phase-2879-ball-capture/LAW.md) |
+| BC2879F | Root mean squared trace distance below 0.0695. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2879-ball-capture/LAW.md) |
+| BC2879G | Relative multiparameter performance open. | OPEN | DERIVED | [Proof](../03-research/phase-2879-ball-capture/LAW.md) |
+| SM2880A | Known mixed center assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2880-shared-matrix/LAW.md) |
+| SM2880B | Positive spectral trace gives an exact domination test. | PROVED | DERIVED | [Proof](../03-research/phase-2880-shared-matrix/LAW.md) |
+| SM2880C | Two matrix bounds share one linear form. | PROVED | DERIVED | [Proof](../03-research/phase-2880-shared-matrix/LAW.md) |
+| SM2880D | One conditional direction spends the isotropic allowance. | PROVED | DERIVED | [Proof](../03-research/phase-2880-shared-matrix/LAW.md) |
+| SM2880E | All admissible fillings pass the test. | PROVED | DERIVED | [Proof](../03-research/phase-2880-shared-matrix/LAW.md) |
+| SM2880F | 810 paired identities checked. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2880-shared-matrix/LAW.md) |
+| SM2880G | No optimized local matrix gain at center. | NO-GO | DERIVED | [Proof](../03-research/phase-2880-shared-matrix/LAW.md) |
+| IO2881A | Physical weak capture assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2881-interior-order/LAW.md) |
+| IO2881B | Positive trace test in local coordinates. | PROVED | DERIVED | [Proof](../03-research/phase-2881-interior-order/LAW.md) |
+| IO2881C | Rank one and upper corner suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2881-interior-order/LAW.md) |
+| IO2881D | Rank-one filling passes. | PROVED | DERIVED | [Proof](../03-research/phase-2881-interior-order/LAW.md) |
+| IO2881E | Upper corner passes. | PROVED | DERIVED | [Proof](../03-research/phase-2881-interior-order/LAW.md) |
+| IO2881F | Three polynomials are nonnegative on the relaxed rectangle. | PROVED | DERIVED | [Proof](../03-research/phase-2881-interior-order/LAW.md) |
+| IO2881G | No pointwise local Fisher gain throughout the open ball. | NO-GO | DERIVED | [Proof](../03-research/phase-2881-interior-order/LAW.md) |
+| UD2882A | Unknown input assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2882-uniform-design/LAW.md) |
+| UD2882B | Formal directional inequality holds. | PROVED | DERIVED | [Proof](../03-research/phase-2882-uniform-design/LAW.md) |
+| UD2882C | Fixed aligned counts suffice throughout the interior. | PROVED | DERIVED | [Proof](../03-research/phase-2882-uniform-design/LAW.md) |
+| UD2882D | Positive radius for definite filling and strict capture. | PROVED | DERIVED | [Proof](../03-research/phase-2882-uniform-design/LAW.md) |
+| UD2882E | Uniform asymptotic adaptive domination on compact balls. | PROVED | DERIVED | [Proof](../03-research/phase-2882-uniform-design/LAW.md) |
+| UD2882F | Over one quarter guaranteed in stated example. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2882-uniform-design/LAW.md) |
+| UD2882G | Global nonaligned fixed ordering open. | OPEN | DERIVED | [Proof](../03-research/phase-2882-uniform-design/LAW.md) |
+| UD2882H | Two fixed axes suffice under two coefficient bounds. | PROVED | DERIVED | [Proof](../03-research/phase-2882-uniform-design/LAW.md) |
+| UD2882I | Three settings suffice under the apparatus inequality. | PROVED | DERIVED | [Proof](../03-research/phase-2882-uniform-design/LAW.md) |
+| UD2882J | Known covariant BC2879 transfer admits uniform Fisher and relative entropy domination. | PROVED | DERIVED | [Proof](../03-research/phase-2882-uniform-design/LAW.md) |
+| UD2882K | The signed map fails at a feasible high filling. | NO-GO | DERIVED | [Proof](../03-research/phase-2882-uniform-design/LAW.md) |
+| UD2882L | A quadratic test suffices uniformly in analyzer angle. | PROVED | DERIVED | [Proof](../03-research/phase-2882-uniform-design/LAW.md) |
+| UD2882M | A matrix cap suffices without simultaneous diagonalization. | PROVED | DERIVED | [Proof](../03-research/phase-2882-uniform-design/LAW.md) |
+| UD2882N | K is repaired and commuting transfers with U at least .07 pass. | PROVED | DERIVED | [Proof](../03-research/phase-2882-uniform-design/LAW.md) |
+| UD2882O | 486 offset moment pairs checked. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2882-uniform-design/LAW.md) |
+| UD2882P | Every fixed randomized empty basis has normalized sum at most one. | PROVED | DERIVED | [Proof](../03-research/phase-2882-uniform-design/LAW.md) |
+| UD2882Q | Two lower bounds survive leakage. | PROVED | DERIVED | [Proof](../03-research/phase-2882-uniform-design/LAW.md) |
+| UD2882R | Finite gate realizes the budget and exact signal transfer. | PROVED | DERIVED | [Proof](../03-research/phase-2882-uniform-design/LAW.md) |
+| UD2882S | Normalized sum exceeds 1.057453. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2882-uniform-design/LAW.md) |
+| UD2882T | Uniform fixed projective domination fails in the weak class. | NO-GO | DERIVED | [Proof](../03-research/phase-2882-uniform-design/LAW.md) |
+| PF2883A | Two local tasks retained. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2883-povm-frontier/LAW.md) |
+| PF2883B | Exact upper curve for empty POVMs. | PROVED | DERIVED | [Proof](../03-research/phase-2883-povm-frontier/LAW.md) |
+| PF2883C | Three effects attain the frontier. | PROVED | DERIVED | [Proof](../03-research/phase-2883-povm-frontier/LAW.md) |
+| PF2883D | Unique optimal sum location determined. | PROVED | DERIVED | [Proof](../03-research/phase-2883-povm-frontier/LAW.md) |
+| PF2883E | All filled terminal measurements obey a transverse ceiling. | PROVED | DERIVED | [Proof](../03-research/phase-2883-povm-frontier/LAW.md) |
+| PF2883F | Empty optimum above 1.9386 and filled sum below 1.268. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2883-povm-frontier/LAW.md) |
+| PF2883G | Projective advantage fails for general terminal POVMs. | NO-GO | DERIVED | [Proof](../03-research/phase-2883-povm-frontier/LAW.md) |
+| FC2884A | Same known transfer assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2884-filtered-counts/LAW.md) |
+| FC2884B | The rectangular bounds cover finite leakage. | PROVED | DERIVED | [Proof](../03-research/phase-2884-filtered-counts/LAW.md) |
+| FC2884C | Three effects form a fixed measurement. | PROVED | DERIVED | [Proof](../03-research/phase-2884-filtered-counts/LAW.md) |
+| FC2884D | The transfer preserves every payoff mean. | PROVED | DERIVED | [Proof](../03-research/phase-2884-filtered-counts/LAW.md) |
+| FC2884E | All 32 vertices certify variance ordering. | PROVED | DERIVED | [Proof](../03-research/phase-2884-filtered-counts/LAW.md) |
+| FC2884F | Uniform Fisher and mutual information order holds. | PROVED | DERIVED | [Proof](../03-research/phase-2884-filtered-counts/LAW.md) |
+| FC2884G | No filled information advantage for prescribed projective readout. | NO-GO | DERIVED | [Proof](../03-research/phase-2884-filtered-counts/LAW.md) |
+| FC2884H | Filled success beats its filtered counterpart for a pair. | PROVED | DERIVED | [Proof](../03-research/phase-2884-filtered-counts/LAW.md) |
+| FC2884I | No fixed empty POVM matches both tasks simultaneously. | PROVED | DERIVED | [Proof](../03-research/phase-2884-filtered-counts/LAW.md) |
+| CC2885A | Common readout assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2885-contrast-circle/LAW.md) |
+| CC2885B | Empty normalized population sensitivity plus squared contrast cannot exceed one. | PROVED | DERIVED | [Proof](../03-research/phase-2885-contrast-circle/LAW.md) |
+| CC2885C | Four effects attain the exact local frontier. | PROVED | DERIVED | [Proof](../03-research/phase-2885-contrast-circle/LAW.md) |
+| CC2885D | The filled analyzer lies outside the empty frontier at two interior populations. | PROVED | DERIVED | [Proof](../03-research/phase-2885-contrast-circle/LAW.md) |
+| CC2885E | A finite lower bound covers biased empty estimators. | PROVED | DERIVED | [Proof](../03-research/phase-2885-contrast-circle/LAW.md) |
+| CC2885F | Worst and prior risk separate at stated contrast floors. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2885-contrast-circle/LAW.md) |
+| CC2885G | Capture-optimized comparison open. | OPEN | DERIVED | [Proof](../03-research/phase-2885-contrast-circle/LAW.md) |
+| CR2886A | Capture may vary within the stated bounds. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2886-capture-reallocation/LAW.md) |
+| CR2886B | Both row caps and the trace budget hold. | PROVED | DERIVED | [Proof](../03-research/phase-2886-capture-reallocation/LAW.md) |
+| CR2886C | Higher binary contrast and explicit finite risk ceilings. | PROVED | DERIVED | [Proof](../03-research/phase-2886-capture-reallocation/LAW.md) |
+| CR2886D | The empty record simulates every filled diagonal law. | PROVED | DERIVED | [Proof](../03-research/phase-2886-capture-reallocation/LAW.md) |
+| CR2886E | Absolute contrast plus limiting rare coefficient is at most signal trace, sharply. | PROVED | DERIVED | [Proof](../03-research/phase-2886-capture-reallocation/LAW.md) |
+| CR2886F | Worst and prior risk ceilings of 553 and 277 billionths. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2886-capture-reallocation/LAW.md) |
+| CR2886G | The earlier separation fails under reallocation. | NO-GO | DERIVED | [Proof](../03-research/phase-2886-capture-reallocation/LAW.md) |
+| NR2887A | One task-independent decoder required. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2887-null-routing/LAW.md) |
+| NR2887B | Exact criteria for fixed and randomized capture. | PROVED | DERIVED | [Proof](../03-research/phase-2887-null-routing/LAW.md) |
+| NR2887C | Uniform total variation error exceeds one thousandth for fixed rows. | NO-GO | DERIVED | [Proof](../03-research/phase-2887-null-routing/LAW.md) |
+| NR2887D | Positive flows reproduce all target effects. | PROVED | DERIVED | [Proof](../03-research/phase-2887-null-routing/LAW.md) |
+| NR2887E | All unconditional trace slacks exceed .00449 for positive defaults. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2887-null-routing/LAW.md) |
+| NR2887F | Every word-based decision transfers under randomized capture. | PROVED | DERIVED | [Proof](../03-research/phase-2887-null-routing/LAW.md) |
+| NR2887G | Minimal switching and physical costs open. | OPEN | DERIVED | [Proof](../03-research/phase-2887-null-routing/LAW.md) |
+| TS2888A | Known transfer and general terminal POVMs assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2888-two-settings/LAW.md) |
+| TS2888B | A fair coin implements the target effects. | PROVED | DERIVED | [Proof](../03-research/phase-2888-two-settings/LAW.md) |
+| TS2888C | Two capture settings are necessary and sufficient. | PROVED | DERIVED | [Proof](../03-research/phase-2888-two-settings/LAW.md) |
+| TS2888D | Both empty settings reproduce exact columns with smooth edges. | PROVED | DERIVED | [Proof](../03-research/phase-2888-two-settings/LAW.md) |
+| TS2888E | A common scalar pole permits zero-boundary commands. | PROVED | DERIVED | [Proof](../03-research/phase-2888-two-settings/LAW.md) |
+| TS2888F | Empty command peak and slew below 3 and 53 respectively. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2888-two-settings/LAW.md) |
+| TS2888G | Two-counter implementation open. | OPEN | DERIVED | [Proof](../03-research/phase-2888-two-settings/LAW.md) |
+| OC2889A | Known effects and calibrated classical decoding assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2889-ordinary-counts/LAW.md) |
+| OC2889B | Two ordinary rows reproduce the four effects. | PROVED | DERIVED | [Proof](../03-research/phase-2889-ordinary-counts/LAW.md) |
+| OC2889C | A feasible root exists for every allowed leakage. | PROVED | DERIVED | [Proof](../03-research/phase-2889-ordinary-counts/LAW.md) |
+| OC2889D | Three binary settings suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2889-ordinary-counts/LAW.md) |
+| OC2889E | Click numerators retain positive margins. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2889-ordinary-counts/LAW.md) |
+| OC2889F | Binary minimum is three for nonzero Y and two otherwise. | PROVED | DERIVED | [Proof](../03-research/phase-2889-ordinary-counts/LAW.md) |
+| OC2889G | Both designs retain the empty command caps. | PROVED | DERIVED | [Proof](../03-research/phase-2889-ordinary-counts/LAW.md) |
+| PC2890A | Direct pilot access assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2890-pooled-calibration/LAW.md) |
+| PC2890B | Exact finite uniform simulation fails under unknown survival. | NO-GO | DERIVED | [Proof](../03-research/phase-2890-pooled-calibration/LAW.md) |
+| PC2890C | Two ordinary settings suffice at design survival .98. | PROVED | DERIVED | [Proof](../03-research/phase-2890-pooled-calibration/LAW.md) |
+| PC2890D | Scale bias below ten to the minus 27. | PROVED | DERIVED | [Proof](../03-research/phase-2890-pooled-calibration/LAW.md) |
+| PC2890E | Joint error bound retains shared calibration correlations. | PROVED | DERIVED | [Proof](../03-research/phase-2890-pooled-calibration/LAW.md) |
+| PC2890F | Released TV below .003845 and mean conditional TV below .051142. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2890-pooled-calibration/LAW.md) |
+| PC2890G | Weak-port calibration open. | OPEN | DERIVED | [Proof](../03-research/phase-2890-pooled-calibration/LAW.md) |
+| WP2891A | Single-electron weak access assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2891-weak-pilots/LAW.md) |
+| WP2891B | Both signal rows have identical laws across two worlds. | PROVED | DERIVED | [Proof](../03-research/phase-2891-weak-pilots/LAW.md) |
+| WP2891C | Binomial pilot TV bounds every adaptive history. | PROVED | DERIVED | [Proof](../03-research/phase-2891-weak-pilots/LAW.md) |
+| WP2891D | Half the testing gap lower bounds uniform error. | PROVED | DERIVED | [Proof](../03-research/phase-2891-weak-pilots/LAW.md) |
+| WP2891E | Uniform error above .087843 for the original allocation. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2891-weak-pilots/LAW.md) |
+| WP2891F | At least 124 alternative signal trials necessary at prior tolerance. | PROVED | DERIVED | [Proof](../03-research/phase-2891-weak-pilots/LAW.md) |
+| WP2891G | Sufficiency of additional directions open. | OPEN | DERIVED | [Proof](../03-research/phase-2891-weak-pilots/LAW.md) |
+| PS2892A | Inclination cap and common survival assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2892-phase-scan/LAW.md) |
+| PS2892B | Four binary settings identify all four unknown coordinates. | PROVED | DERIVED | [Proof](../03-research/phase-2892-phase-scan/LAW.md) |
+| PS2892C | Two product binomial counts attain the pair testing ceiling. | PROVED | DERIVED | [Proof](../03-research/phase-2892-phase-scan/LAW.md) |
+| PS2892D | Half the testing gap bounds transcript error. | PROVED | DERIVED | [Proof](../03-research/phase-2892-phase-scan/LAW.md) |
+| PS2892E | Exact integer TV enclosure with bounded rounding losses. | PROVED | DERIVED | [Proof](../03-research/phase-2892-phase-scan/LAW.md) |
+| PS2892F | The obstruction crosses tolerance between .097849 and .097850. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2892-phase-scan/LAW.md) |
+| PS2892G | Phase-complete and balanced scans fail the requested tolerance. | NO-GO | DERIVED | [Proof](../03-research/phase-2892-phase-scan/LAW.md) |
+| FR2893A | Preprogrammed nonidentical settings allowed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2893-frozen-calibration/LAW.md) |
+| FR2893B | Programs match with probability at least .727. | PROVED | DERIVED | [Proof](../03-research/phase-2893-frozen-calibration/LAW.md) |
+| FR2893C | Bad program probability below .037096 under the error hypothesis. | PROVED | DERIVED | [Proof](../03-research/phase-2893-frozen-calibration/LAW.md) |
+| FR2893D | Good matched programs have separated count phases. | PROVED | DERIVED | [Proof](../03-research/phase-2893-frozen-calibration/LAW.md) |
+| FR2893E | Uniform TV error exceeds .0055. | NO-GO | DERIVED | [Proof](../03-research/phase-2893-frozen-calibration/LAW.md) |
+| FR2893F | Cosine ceiling below .466555 and required value above .468. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2893-frozen-calibration/LAW.md) |
+| FR2893G | Adaptive general case open. | OPEN | DERIVED | [Proof](../03-research/phase-2893-frozen-calibration/LAW.md) |
+| AA2894A | Two diagonal worlds selected. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2894-adaptive-affinity/LAW.md) |
+| AA2894B | The minimum history affinity is exactly the product of extremal bit affinities. | PROVED | DERIVED | [Proof](../03-research/phase-2894-adaptive-affinity/LAW.md) |
+| AA2894C | Target affinity has an explicit product upper bound. | PROVED | DERIVED | [Proof](../03-research/phase-2894-adaptive-affinity/LAW.md) |
+| AA2894D | A bounded witness transfers affinity separation to TV. | PROVED | DERIVED | [Proof](../03-research/phase-2894-adaptive-affinity/LAW.md) |
+| AA2894E | Uniform TV exceeds .00038466 with unrestricted classical feedback. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2894-adaptive-affinity/LAW.md) |
+| AA2894F | Exact finite testing recursion established. | PROVED | DERIVED | [Proof](../03-research/phase-2894-adaptive-affinity/LAW.md) |
+| AA2894G | The .003845 adaptive tolerance remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2894-adaptive-affinity/LAW.md) |
+| BC2895A | A legal two-count experiment is available. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2895-binary-ceiling/LAW.md) |
+| BC2895B | Binary deficiency equals the largest prior-weighted classification gap. | PROVED | DERIVED | [Proof](../03-research/phase-2895-binary-ceiling/LAW.md) |
+| BC2895C | Full target correction below .0000051. | PROVED | DERIVED | [Proof](../03-research/phase-2895-binary-ceiling/LAW.md) |
+| BC2895D | All priors covered with explicit errors. | PROVED | DERIVED | [Proof](../03-research/phase-2895-binary-ceiling/LAW.md) |
+| BC2895E | Fixed acquisition deficiency lies between .001455 and .001476. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2895-binary-ceiling/LAW.md) |
+| BC2895F | This pair cannot exclude tolerance .003845. | NO-GO | DERIVED | [Proof](../03-research/phase-2895-binary-ceiling/LAW.md) |
+| BC2895G | Unknown-family tolerance open. | OPEN | DERIVED | [Proof](../03-research/phase-2895-binary-ceiling/LAW.md) |
+| SP2896A | Local comparison assumes one common acquisition. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2896-shared-pilots/LAW.md) |
+| SP2896B | A common supporting line bounds population and coherence with feedback. | PROVED | DERIVED | [Proof](../03-research/phase-2896-shared-pilots/LAW.md) |
+| SP2896C | The supporting line is attainable on the feasible segment. | PROVED | DERIVED | [Proof](../03-research/phase-2896-shared-pilots/LAW.md) |
+| SP2896D | The pilot threshold is exact when the mixture is feasible. | PROVED | DERIVED | [Proof](../03-research/phase-2896-shared-pilots/LAW.md) |
+| SP2896E | Minimum 21580 pilots at the center with 80000 signals. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2896-shared-pilots/LAW.md) |
+| SP2896F | Exact joint local matching fails at the current split. | NO-GO | DERIVED | [Proof](../03-research/phase-2896-shared-pilots/LAW.md) |
+| SP2896G | Adaptive transcript tolerance remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2896-shared-pilots/LAW.md) |
+| HP2897A | Product strings are required. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2897-hidden-phases/LAW.md) |
+| HP2897B | Evaluator retains the TV guarantee. | PROVED | DERIVED | [Proof](../03-research/phase-2897-hidden-phases/LAW.md) |
+| HP2897C | The averaged slope has a uniform bound. | PROVED | DERIVED | [Proof](../03-research/phase-2897-hidden-phases/LAW.md) |
+| HP2897D | Feedback preserves the bound. | PROVED | DERIVED | [Proof](../03-research/phase-2897-hidden-phases/LAW.md) |
+| HP2897E | Four cells control the lower bound. | PROVED | DERIVED | [Proof](../03-research/phase-2897-hidden-phases/LAW.md) |
+| HP2897F | TV exceeds .000632542. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2897-hidden-phases/LAW.md) |
+| HP2897G | The .003845 decision remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2897-hidden-phases/LAW.md) |
+| PR2898A | A hidden joint readout table is allowed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2898-port-randomization/LAW.md) |
+| PR2898B | Only one signed coefficient survives. | PROVED | DERIVED | [Proof](../03-research/phase-2898-port-randomization/LAW.md) |
+| PR2898C | Both fixed null ceilings scale by absolute gain. | PROVED | DERIVED | [Proof](../03-research/phase-2898-port-randomization/LAW.md) |
+| PR2898D | Either change can invalidate the Gaussian ceiling. | NO-GO | DERIVED | [Proof](../03-research/phase-2898-port-randomization/LAW.md) |
+| PR2898E | A common moment admits a paid confidence set under drift. | PROVED | DERIVED | [Proof](../03-research/phase-2898-port-randomization/LAW.md) |
+| PR2898F | 100000 port attempts suffice for stated bounds. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2898-port-randomization/LAW.md) |
+| PR2898G | Drift robust calibrated test remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2898-port-randomization/LAW.md) |
+| UP2899A | Matched potential outcomes assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2899-unsigned-pilot/LAW.md) |
+| UP2899B | Signed pilot pooling fails. | NO-GO | DERIVED | [Proof](../03-research/phase-2899-unsigned-pilot/LAW.md) |
+| UP2899C | The uniform coefficient .52 is sharp. | PROVED | DERIVED | [Proof](../03-research/phase-2899-unsigned-pilot/LAW.md) |
+| UP2899D | One contrast tests the union. | PROVED | DERIVED | [Proof](../03-research/phase-2899-unsigned-pilot/LAW.md) |
+| UP2899E | Mean contrast follows from visibility. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2899-unsigned-pilot/LAW.md) |
+| UP2899F | Ideal graph miss and null false alarm each below 1/50000. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2899-unsigned-pilot/LAW.md) |
+| UP2899G | Upstream paid inversion remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2899-unsigned-pilot/LAW.md) |
+| AF2900A | One use includes failure. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2900-attempt-frame/LAW.md) |
+| AF2900B | A nonsingular average permits identification. | PROVED | DERIVED | [Proof](../03-research/phase-2900-attempt-frame/LAW.md) |
+| AF2900C | Trine attains the sharp linear proxy. | PROVED | DERIVED | [Proof](../03-research/phase-2900-attempt-frame/LAW.md) |
+| AF2900D | The confidence region has finite attempt coverage. | PROVED | DERIVED | [Proof](../03-research/phase-2900-attempt-frame/LAW.md) |
+| AF2900E | Example radius below .163 with 100000 attempts. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2900-attempt-frame/LAW.md) |
+| AF2900F | Two standards fail for general affine responses. | NO-GO | DERIVED | [Proof](../03-research/phase-2900-attempt-frame/LAW.md) |
+| AF2900G | Low vacancy minimax rate pending. | OPEN | DERIVED | [Proof](../03-research/phase-2900-attempt-frame/LAW.md) |
+| VR2901A | Aperture accuracy tracks vacancy. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2901-vacancy-risk/LAW.md) |
+| VR2901B | Normalized second moments cost inverse cumulative floor. | PROVED | DERIVED | [Proof](../03-research/phase-2901-vacancy-risk/LAW.md) |
+| VR2901C | Paid trine calibration has inverse vacancy risk. | PROVED | DERIVED | [Proof](../03-research/phase-2901-vacancy-risk/LAW.md) |
+| VR2901D | Collective processing cannot improve the order. | PROVED | DERIVED | [Proof](../03-research/phase-2901-vacancy-risk/LAW.md) |
+| VR2901E | Self-normalization has an explicit bias allowance. | PROVED | DERIVED | [Proof](../03-research/phase-2901-vacancy-risk/LAW.md) |
+| VR2901F | Both constants verified. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2901-vacancy-risk/LAW.md) |
+| VR2901G | The nonideal exponent is open. | OPEN | DERIVED | [Proof](../03-research/phase-2901-vacancy-risk/LAW.md) |
+| LC2902A | The order of attenuation and processing is fixed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2902-loss-crossover/LAW.md) |
+| LC2902B | Locked counts need one survival power. | PROVED | DERIVED | [Proof](../03-research/phase-2902-loss-crossover/LAW.md) |
+| LC2902C | Twirl uses two survival powers. | PROVED | DERIVED | [Proof](../03-research/phase-2902-loss-crossover/LAW.md) |
+| LC2902D | Paid upper risk has the claimed crossover. | PROVED | DERIVED | [Proof](../03-research/phase-2902-loss-crossover/LAW.md) |
+| LC2902E | A mixed blocker populates the same output sector. | PROVED | DERIVED | [Proof](../03-research/phase-2902-loss-crossover/LAW.md) |
+| LC2902F | Both survival powers and vacancy rates match. | PROVED | DERIVED | [Proof](../03-research/phase-2902-loss-crossover/LAW.md) |
+| LC2902G | Sector masses and constants pass exact checks. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2902-loss-crossover/LAW.md) |
+| AP2903A | Noise and support effects have prior optical precedents. | CITED | DERIVED | [Proof](../03-research/phase-2903-aperture-price/LAW.md) |
+| AP2903B | Exact fixed-bath directional Fisher information follows. | PROVED | DERIVED | [Proof](../03-research/phase-2903-aperture-price/LAW.md) |
+| AP2903C | Both frames may be designed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2903-aperture-price/LAW.md) |
+| AP2903D | Four modes meet tolerance with logarithmic bandwidth. | PROVED | DERIVED | [Proof](../03-research/phase-2903-aperture-price/LAW.md) |
+| AP2903E | Logarithmic order is necessary for matching. | PROVED | DERIVED | [Proof](../03-research/phase-2903-aperture-price/LAW.md) |
+| AP2903F | BT 128 suffices at vacancy 1/64. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2903-aperture-price/LAW.md) |
+| AP2903G | Weaker tolerance pending. | OPEN | DERIVED | [Proof](../03-research/phase-2903-aperture-price/LAW.md) |
+| WB2904A | Access is local after addition. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2904-window-blockade/LAW.md) |
+| WB2904B | Square-root vacancy tolerance suffices for both upper rates. | PROVED | DERIVED | [Proof](../03-research/phase-2904-window-blockade/LAW.md) |
+| WB2904C | The successful local state is fixed. | PROVED | DERIVED | [Proof](../03-research/phase-2904-window-blockade/LAW.md) |
+| WB2904D | Vacancy exceeds the sixth power floor or equals it. | PROVED | DERIVED | [Proof](../03-research/phase-2904-window-blockade/LAW.md) |
+| WB2904E | Uniform risk is one below the aperture floor. | NO-GO | DERIVED | [Proof](../03-research/phase-2904-window-blockade/LAW.md) |
+| WB2904F | BT 104 suffices for matching at 1/64. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2904-window-blockade/LAW.md) |
+| WB2904G | Uniformly energy-limited obstruction remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2904-window-blockade/LAW.md) |
+| PB2905A | A hard edge is imposed on all bath occupations. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2905-positive-bath/LAW.md) |
+| PB2905B | Compressed local gates are dense. | PROVED | DERIVED | [Proof](../03-research/phase-2905-positive-bath/LAW.md) |
+| PB2905C | The second moment depends quadratically on inverse filter norm cost. | PROVED | DERIVED | [Proof](../03-research/phase-2905-positive-bath/LAW.md) |
+| PB2905D | All averaged slopes remain invertible. | PROVED | DERIVED | [Proof](../03-research/phase-2905-positive-bath/LAW.md) |
+| PB2905E | The fixed-frame risk order is inverse linear in attempts. | PROVED | DERIVED | [Proof](../03-research/phase-2905-positive-bath/LAW.md) |
+| PB2905F | The stated coefficient is conservative. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2905-positive-bath/LAW.md) |
+| PB2905G | The scheme cannot retain bounded filter cost. | PROVED | DERIVED | [Proof](../03-research/phase-2905-positive-bath/LAW.md) |
+| FF2906A | One gate per successful trial assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2906-filled-filters/LAW.md) |
+| FF2906B | Four smooth gates share one positive weight. | PROVED | DERIVED | [Proof](../03-research/phase-2906-filled-filters/LAW.md) |
+| FF2906C | The unknown sea term cancels under common efficiency. | PROVED | DERIVED | [Proof](../03-research/phase-2906-filled-filters/LAW.md) |
+| FF2906D | Risk scales with the filter cost over attempts. | PROVED | DERIVED | [Proof](../03-research/phase-2906-filled-filters/LAW.md) |
+| FF2906E | The same gates incur matching filter cost at fixed floor. | PROVED | DERIVED | [Proof](../03-research/phase-2906-filled-filters/LAW.md) |
+| FF2906F | Single-axis benchmark tabulated. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2906-filled-filters/LAW.md) |
+| FF2906G | Bounded-control thermal performance remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2906-filled-filters/LAW.md) |
+| TG2907A | Thermal occupation is included subject to the floor. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2907-thermal-gates/LAW.md) |
+| TG2907B | Exponential weighting gives dense local control. | PROVED | DERIVED | [Proof](../03-research/phase-2907-thermal-gates/LAW.md) |
+| TG2907C | The calibrated slope survives thermal holes. | PROVED | DERIVED | [Proof](../03-research/phase-2907-thermal-gates/LAW.md) |
+| TG2907D | Every positive slack permits consistency. | PROVED | DERIVED | [Proof](../03-research/phase-2907-thermal-gates/LAW.md) |
+| TG2907E | An adverse frame matches the inverse squared slack exponent. | PROVED | DERIVED | [Proof](../03-research/phase-2907-thermal-gates/LAW.md) |
+| TG2907F | Polarization checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2907-thermal-gates/LAW.md) |
+| TG2907G | Slower tails remain open. | OPEN | DERIVED | [Proof](../03-research/phase-2907-thermal-gates/LAW.md) |
+| EH2908A | No uniform energy cap imposed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2908-exterior-holes/LAW.md) |
+| EH2908B | Fast exterior tests span all incident overlaps. | PROVED | DERIVED | [Proof](../03-research/phase-2908-exterior-holes/LAW.md) |
+| EH2908C | Exterior hole Gram is scalar on inputs. | PROVED | DERIVED | [Proof](../03-research/phase-2908-exterior-holes/LAW.md) |
+| EH2908D | The bath obeys both tail estimates. | PROVED | DERIVED | [Proof](../03-research/phase-2908-exterior-holes/LAW.md) |
+| EH2908E | All pair labels have identical delivered records. | PROVED | DERIVED | [Proof](../03-research/phase-2908-exterior-holes/LAW.md) |
+| EH2908F | The finite splitting matches the Gram formula. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2908-exterior-holes/LAW.md) |
+| EH2908G | Stationarity is unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2908-exterior-holes/LAW.md) |
+| SC2909A | The vacancy floor is imposed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2909-stationary-contrast/LAW.md) |
+| SC2909B | Stationary terms cancel and compact-band tests are dense. | PROVED | DERIVED | [Proof](../03-research/phase-2909-stationary-contrast/LAW.md) |
+| SC2909C | A compact-band positive update remains. | PROVED | DERIVED | [Proof](../03-research/phase-2909-stationary-contrast/LAW.md) |
+| SC2909D | Static and orthogonal-reference slopes are bounded below. | PROVED | DERIVED | [Proof](../03-research/phase-2909-stationary-contrast/LAW.md) |
+| SC2909E | Finite lists give inverse-attempt risk for fixed design. | PROVED | DERIVED | [Proof](../03-research/phase-2909-stationary-contrast/LAW.md) |
+| SC2909F | Rational controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2909-stationary-contrast/LAW.md) |
+| SC2909G | Stationary interacting case is open. | OPEN | DERIVED | [Proof](../03-research/phase-2909-stationary-contrast/LAW.md) |
+| TS2910A | The exterior factors conditionally. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2910-translated-spin/LAW.md) |
+| TS2910B | The response equals vacancy times the disk coordinate. | PROVED | DERIVED | [Proof](../03-research/phase-2910-translated-spin/LAW.md) |
+| TS2910C | Trace-norm inversion holds on the cross block. | PROVED | DERIVED | [Proof](../03-research/phase-2910-translated-spin/LAW.md) |
+| TS2910D | Finite settings suffice at positive slack. | PROVED | DERIVED | [Proof](../03-research/phase-2910-translated-spin/LAW.md) |
+| TS2910E | Risk has inverse-attempt order at fixed design. | PROVED | DERIVED | [Proof](../03-research/phase-2910-translated-spin/LAW.md) |
+| TS2910F | The coefficient is below 3000. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2910-translated-spin/LAW.md) |
+| TS2910G | An explicit non-Gaussian source is pending. | OPEN | DERIVED | [Proof](../03-research/phase-2910-translated-spin/LAW.md) |
+| SP2911A | A stationary interacting mode model is specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2911-stationary-pairs/LAW.md) |
+| SP2911B | The connected fourth moment retains two thirds of the cell value. | PROVED | DERIVED | [Proof](../03-research/phase-2911-stationary-pairs/LAW.md) |
+| SP2911C | Both coherent signs exceed the convex Gaussian ceiling. | PROVED | DERIVED | [Proof](../03-research/phase-2911-stationary-pairs/LAW.md) |
+| SP2911D | Vacancy depends on the relative pair phase. | PROVED | DERIVED | [Proof](../03-research/phase-2911-stationary-pairs/LAW.md) |
+| SP2911E | The same analyzer has different information in all three controls. | PROVED | DERIVED | [Proof](../03-research/phase-2911-stationary-pairs/LAW.md) |
+| SP2911F | The certified Fisher intervals are disjoint and the background witness survives. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2911-stationary-pairs/LAW.md) |
+| SP2911G | A classical mimic remains to be tested. | OPEN | DERIVED | [Proof](../03-research/phase-2911-stationary-pairs/LAW.md) |
+| SW2912A | Fixed spin records admit a stationary Slater mixture. | NO-GO | DERIVED | [Proof](../03-research/phase-2912-shared-witness/LAW.md) |
+| SW2912B | Known efficiency and empty reference assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2912-shared-witness/LAW.md) |
+| SW2912C | Doubles test the unconditional Bell coherence. | PROVED | DERIVED | [Proof](../03-research/phase-2912-shared-witness/LAW.md) |
+| SW2912D | Same attempts identify both coordinates. | PROVED | DERIVED | [Proof](../03-research/phase-2912-shared-witness/LAW.md) |
+| SW2912E | Dimensionless aperture 8192 suffices for the specified tolerance. | PROVED | DERIVED | [Proof](../03-research/phase-2912-shared-witness/LAW.md) |
+| SW2912F | Under the alternative joint failure is below .005 at radius .23. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2912-shared-witness/LAW.md) |
+| SW2912G | Hardware verdict remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2912-shared-witness/LAW.md) |
+| AA2913A | One program copy is charged. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2913-addition-audit/LAW.md) |
+| AA2913B | Unit prefactor is impossible. | NO-GO | DERIVED | [Proof](../03-research/phase-2913-addition-audit/LAW.md) |
+| AA2913C | One half is attainable abstractly. | PROVED | DERIVED | [Proof](../03-research/phase-2913-addition-audit/LAW.md) |
+| AA2913D | The two-stage circuit reaches one quarter. | PROVED | DERIVED | [Proof](../03-research/phase-2913-addition-audit/LAW.md) |
+| AA2913E | The 2912 threshold cannot transfer. | NO-GO | DERIVED | [Proof](../03-research/phase-2913-addition-audit/LAW.md) |
+| AA2913F | The corrected amplitudes agree. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2913-addition-audit/LAW.md) |
+| AA2913G | A direct experiment is pending. | OPEN | DERIVED | [Proof](../03-research/phase-2913-addition-audit/LAW.md) |
+| RP2914A | Six known counters assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2914-retained-ports/LAW.md) |
+| RP2914B | Port amplitude and slew are finite. | PROVED | DERIVED | [Proof](../03-research/phase-2914-retained-ports/LAW.md) |
+| RP2914C | Both score means are identified. | PROVED | DERIVED | [Proof](../03-research/phase-2914-retained-ports/LAW.md) |
+| RP2914D | Joint error below .001 at radius .085. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2914-retained-ports/LAW.md) |
+| RP2914E | Both scores admit a separate simulation. | NO-GO | DERIVED | [Proof](../03-research/phase-2914-retained-ports/LAW.md) |
+| RP2914F | An independent state induces a program POVM. | PROVED | DERIVED | [Proof](../03-research/phase-2914-retained-ports/LAW.md) |
+| RP2914G | A genuine information advantage remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2914-retained-ports/LAW.md) |
+| PC2915A | Each attempt selects one plane. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2915-plane-ceiling/LAW.md) |
+| PC2915B | Same-cell overlap is below .77. | PROVED | DERIVED | [Proof](../03-research/phase-2915-plane-ceiling/LAW.md) |
+| PC2915C | The slope and double probability obey joint inequalities. | PROVED | DERIVED | [Proof](../03-research/phase-2915-plane-ceiling/LAW.md) |
+| PC2915D | The affine likelihood yields a trace ceiling. | PROVED | DERIVED | [Proof](../03-research/phase-2915-plane-ceiling/LAW.md) |
+| PC2915E | Lossless trace is below .45p. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2915-plane-ceiling/LAW.md) |
+| PC2915F | One-body-only records are blind. | NO-GO | DERIVED | [Proof](../03-research/phase-2915-plane-ceiling/LAW.md) |
+| PC2915G | The achievable comparison remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2915-plane-ceiling/LAW.md) |
+| JT2916A | The experiment uses four train modes. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2916-joint-trace/LAW.md) |
+| JT2916B | Exact fourth overlap controls the contrast. | PROVED | DERIVED | [Proof](../03-research/phase-2916-joint-trace/LAW.md) |
+| JT2916C | Peak and derivative caps suffice for the capture. | PROVED | DERIVED | [Proof](../03-research/phase-2916-joint-trace/LAW.md) |
+| JT2916D | The trace lower bound charges reference shots. | PROVED | DERIVED | [Proof](../03-research/phase-2916-joint-trace/LAW.md) |
+| JT2916E | Trace ratio exceeds 1.24. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2916-joint-trace/LAW.md) |
+| JT2916F | The gain is relative to all single planes. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2916-joint-trace/LAW.md) |
+| JT2916G | Finite risk ordering pending. | OPEN | DERIVED | [Proof](../03-research/phase-2916-joint-trace/LAW.md) |
+| FO2917A | Calibration covers polarity only. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2917-finite-order/LAW.md) |
+| FO2917B | Adaptive trace admits a uniform chord bound. | PROVED | DERIVED | [Proof](../03-research/phase-2917-finite-order/LAW.md) |
+| FO2917C | The prior gives a minimax risk floor. | PROVED | DERIVED | [Proof](../03-research/phase-2917-finite-order/LAW.md) |
+| FO2917D | Polarity error is exponentially bounded. | PROVED | DERIVED | [Proof](../03-research/phase-2917-finite-order/LAW.md) |
+| FO2917E | The projected estimator has bounded uniform risk. | PROVED | DERIVED | [Proof](../03-research/phase-2917-finite-order/LAW.md) |
+| FO2917F | The finite squared risk intervals separate. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2917-finite-order/LAW.md) |
+| FO2917G | Full physical verdict is open. | OPEN | DERIVED | [Proof](../03-research/phase-2917-finite-order/LAW.md) |
+| SF2918A | Four known continuum modes suffice. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2918-single-pair-frontier/LAW.md) |
+| SF2918B | Transverse counts attain the qubit bound. | PROVED | DERIVED | [Proof](../03-research/phase-2918-single-pair-frontier/LAW.md) |
+| SF2918C | Three-mode optimum is eta squared over two minus eta. | PROVED | DERIVED | [Proof](../03-research/phase-2918-single-pair-frontier/LAW.md) |
+| SF2918D | Two-mode optimum is the squared transmission ratio. | PROVED | DERIVED | [Proof](../03-research/phase-2918-single-pair-frontier/LAW.md) |
+| SF2918E | The center frontier is attained. | PROVED | DERIVED | [Proof](../03-research/phase-2918-single-pair-frontier/LAW.md) |
+| SF2918F | Rational controls pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2918-single-pair-frontier/LAW.md) |
+| SF2918G | Finite three-mode separation pending. | OPEN | DERIVED | [Proof](../03-research/phase-2918-single-pair-frontier/LAW.md) |
+| FR2919A | Source and reset are assumptions. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2919-finite-pair-risk/LAW.md) |
+| FR2919B | BT 328 suffices for the source approximation. | PROVED | DERIVED | [Proof](../03-research/phase-2919-finite-pair-risk/LAW.md) |
+| FR2919C | An unknown common scale largely cancels. | PROVED | DERIVED | [Proof](../03-research/phase-2919-finite-pair-risk/LAW.md) |
+| FR2919D | The reference block prices an unknown rotation. | PROVED | DERIVED | [Proof](../03-research/phase-2919-finite-pair-risk/LAW.md) |
+| FR2919E | Explicit upper and lower risks follow. | PROVED | DERIVED | [Proof](../03-research/phase-2919-finite-pair-risk/LAW.md) |
+| FR2919F | The 100000-attempt bounds separate. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2919-finite-pair-risk/LAW.md) |
+| FR2919G | Within-trial ordering remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2919-finite-pair-risk/LAW.md) |
+| AT2920A | The first instrument is projective. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2920-adaptive-triple/LAW.md) |
+| AT2920B | Three sequential counts are covered. | PROVED | DERIVED | [Proof](../03-research/phase-2920-adaptive-triple/LAW.md) |
+| AT2920C | The conditional score has an analytic bound. | PROVED | DERIVED | [Proof](../03-research/phase-2920-adaptive-triple/LAW.md) |
+| AT2920D | Feedforward recovers half the gap. | PROVED | DERIVED | [Proof](../03-research/phase-2920-adaptive-triple/LAW.md) |
+| AT2920E | The original comparison is unresolved under feedforward. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2920-adaptive-triple/LAW.md) |
+| AT2920F | Risk separates under .01 radian alignment up to sign. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2920-adaptive-triple/LAW.md) |
+| AT2920G | Full angle comparison pending. | OPEN | DERIVED | [Proof](../03-research/phase-2920-adaptive-triple/LAW.md) |
+| PB2921A | Either attempt type costs one. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2921-phase-budget/LAW.md) |
+| PB2921B | The radial envelope controls target and reference scores. | PROVED | DERIVED | [Proof](../03-research/phase-2921-phase-budget/LAW.md) |
+| PB2921C | One risk floor charges both tasks. | PROVED | DERIVED | [Proof](../03-research/phase-2921-phase-budget/LAW.md) |
+| PB2921D | Reference chord error admits a finite bound. | PROVED | DERIVED | [Proof](../03-research/phase-2921-phase-budget/LAW.md) |
+| PB2921E | Upper risk includes all rejected trials. | PROVED | DERIVED | [Proof](../03-research/phase-2921-phase-budget/LAW.md) |
+| PB2921F | The certified separation exceeds .00000127. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2921-phase-budget/LAW.md) |
+| PB2921G | Arbitrary partial taps remain open. | OPEN | DERIVED | [Proof](../03-research/phase-2921-phase-budget/LAW.md) |
+| PP2922A | The remaining plane is fixed per branch. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2922-partial-port/LAW.md) |
+| PP2922B | A linear majorant applies to filtered outcomes. | PROVED | DERIVED | [Proof](../03-research/phase-2922-partial-port/LAW.md) |
+| PP2922C | The no-click effect retains the coherent remainder. | PROVED | DERIVED | [Proof](../03-research/phase-2922-partial-port/LAW.md) |
+| PP2922D | Full first counting attains the center maximum. | PROVED | DERIVED | [Proof](../03-research/phase-2922-partial-port/LAW.md) |
+| PP2922E | Reference and target charges remain valid. | PROVED | DERIVED | [Proof](../03-research/phase-2922-partial-port/LAW.md) |
+| PP2922F | A strict finite separation survives. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2922-partial-port/LAW.md) |
+| PP2922G | Fully sequential triple remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2922-partial-port/LAW.md) |
+| SC2923A | Different final directions are permitted. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2923-sequential-counts/LAW.md) |
+| SC2923B | A disk-wide gradient cap holds. | PROVED | DERIVED | [Proof](../03-research/phase-2923-sequential-counts/LAW.md) |
+| SC2923C | Only one leaf needs an excess term. | PROVED | DERIVED | [Proof](../03-research/phase-2923-sequential-counts/LAW.md) |
+| SC2923D | Three adaptive taps attain no more than the previous optimum. | PROVED | DERIVED | [Proof](../03-research/phase-2923-sequential-counts/LAW.md) |
+| SC2923E | A common angle still admits an integrated floor. | PROVED | DERIVED | [Proof](../03-research/phase-2923-sequential-counts/LAW.md) |
+| SC2923F | The modeled risk separation exceeds .000000599. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2923-sequential-counts/LAW.md) |
+| SC2923G | Equal-cost operating advantage remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2923-sequential-counts/LAW.md) |
+| RB2924A | Depth differs per pair. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2924-readout-budget/LAW.md) |
+| RB2924B | Signed products retain their mean. | PROVED | DERIVED | [Proof](../03-research/phase-2924-readout-budget/LAW.md) |
+| RB2924C | The same visibility floor applies. | PROVED | DERIVED | [Proof](../03-research/phase-2924-readout-budget/LAW.md) |
+| RB2924D | Overflow adds bounded risk. | PROVED | DERIVED | [Proof](../03-research/phase-2924-readout-budget/LAW.md) |
+| RB2924E | The hard aggregate budget still separates risks. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2924-readout-budget/LAW.md) |
+| RB2924F | The unrestricted class includes this procedure. | NO-GO | DERIVED | [Proof](../03-research/phase-2924-readout-budget/LAW.md) |
+| RB2924G | Physical preparation remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2924-readout-budget/LAW.md) |
+| TE2925A | Only captured levels enter. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2925-thermal-emitter/LAW.md) |
+| TE2925B | The noise mode is proportional to f/G. | PROVED | DERIVED | [Proof](../03-research/phase-2925-thermal-emitter/LAW.md) |
+| TE2925C | The drives have bounded slew. | PROVED | DERIVED | [Proof](../03-research/phase-2925-thermal-emitter/LAW.md) |
+| TE2925D | Both vacuum bounds transfer. | PROVED | DERIVED | [Proof](../03-research/phase-2925-thermal-emitter/LAW.md) |
+| TE2925E | Trace distance costs at most the square root of total occupation. | PROVED | DERIVED | [Proof](../03-research/phase-2925-thermal-emitter/LAW.md) |
+| TE2925F | The restricted risk gap survives. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2925-thermal-emitter/LAW.md) |
+| TE2925G | Preparation remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2925-thermal-emitter/LAW.md) |
+| JW2926A | Conditional output null specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2926-joint-witness/LAW.md) |
+| JW2926B | A linear coherence bound holds for Gaussian mixtures. | PROVED | DERIVED | [Proof](../03-research/phase-2926-joint-witness/LAW.md) |
+| JW2926C | The disk is identifiable with a finite risk bound. | PROVED | DERIVED | [Proof](../03-research/phase-2926-joint-witness/LAW.md) |
+| JW2926D | False rejection is at most five percent. | PROVED | DERIVED | [Proof](../03-research/phase-2926-joint-witness/LAW.md) |
+| JW2926E | A finite miss bound holds on the rim. | PROVED | DERIVED | [Proof](../03-research/phase-2926-joint-witness/LAW.md) |
+| JW2926F | Miss probability below .040721 at the rim. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2926-joint-witness/LAW.md) |
+| JW2926G | Unrestricted tables reproduce the transcript. | NO-GO | DERIVED | [Proof](../03-research/phase-2926-joint-witness/LAW.md) |
+| CL2927A | Eight levels per attempt suffice under the supply model. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2927-charge-loader/LAW.md) |
+| CL2927B | Five bounded slots implement preparation. | PROVED | DERIVED | [Proof](../03-research/phase-2927-charge-loader/LAW.md) |
+| CL2927C | Leakage is quadratic near the ideal angle. | PROVED | DERIVED | [Proof](../03-research/phase-2927-charge-loader/LAW.md) |
+| CL2927D | Common attenuation cancels in the comparison. | PROVED | DERIVED | [Proof](../03-research/phase-2927-charge-loader/LAW.md) |
+| CL2927E | The score tolerates bounded angle error. | PROVED | DERIVED | [Proof](../03-research/phase-2927-charge-loader/LAW.md) |
+| CL2927F | Miss probability below .048414 on the rim. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2927-charge-loader/LAW.md) |
+| CL2927G | Readout robustness remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2927-charge-loader/LAW.md) |
+| RR2928A | The old rule misses too often at two ppm. | NO-GO | DERIVED | [Proof](../03-research/phase-2928-robust-readout/LAW.md) |
+| RR2928B | Common independent confusion preserves the null. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2928-robust-readout/LAW.md) |
+| RR2928C | False rejection at most five percent. | PROVED | DERIVED | [Proof](../03-research/phase-2928-robust-readout/LAW.md) |
+| RR2928D | Positive products admit a finite miss bound. | PROVED | DERIVED | [Proof](../03-research/phase-2928-robust-readout/LAW.md) |
+| RR2928E | A finite error bound survives. | PROVED | DERIVED | [Proof](../03-research/phase-2928-robust-readout/LAW.md) |
+| RR2928F | Miss probability below .045046 at the rim. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2928-robust-readout/LAW.md) |
+| RR2928G | The replacement promise remains unverified. | OPEN | DERIVED | [Proof](../03-research/phase-2928-robust-readout/LAW.md) |
+| FR2929A | The private interface uses 24 transmitted bits. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2929-flagged-record/LAW.md) |
+| FR2929B | Substitution passes with probability 15 over 16777215. | PROVED | DERIVED | [Proof](../03-research/phase-2929-flagged-record/LAW.md) |
+| FR2929C | Unconditional size at most five percent. | PROVED | DERIVED | [Proof](../03-research/phase-2929-flagged-record/LAW.md) |
+| FR2929D | The joint miss bound needs no fault ceiling. | PROVED | DERIVED | [Proof](../03-research/phase-2929-flagged-record/LAW.md) |
+| FR2929E | Completion weighted risk is bounded. | PROVED | DERIVED | [Proof](../03-research/phase-2929-flagged-record/LAW.md) |
+| FR2929F | Joint miss below .044566 at 72500 attempts. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2929-flagged-record/LAW.md) |
+| FR2929G | Flags cannot identify upstream corruption. | NO-GO | DERIVED | [Proof](../03-research/phase-2929-flagged-record/LAW.md) |
+| MP2930A | Diagonal joint sensor specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2930-masked-probes/LAW.md) |
+| MP2930B | Common assignment loss follows from the probe angle. | PROVED | DERIVED | [Proof](../03-research/phase-2930-masked-probes/LAW.md) |
+| MP2930C | Additive errors yield a matrix-independent flip law after masking. | PROVED | DERIVED | [Proof](../03-research/phase-2930-masked-probes/LAW.md) |
+| MP2930D | The earlier flag reduction holds before the sensor. | PROVED | DERIVED | [Proof](../03-research/phase-2930-masked-probes/LAW.md) |
+| MP2930E | The serial schedule uses at most 184 gate slots. | PROVED | DERIVED | [Proof](../03-research/phase-2930-masked-probes/LAW.md) |
+| MP2930F | Both errors below five percent under throughput promises. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2930-masked-probes/LAW.md) |
+| MP2930G | Fractional detuning can invalidate key independence. | NO-GO | DERIVED | [Proof](../03-research/phase-2930-masked-probes/LAW.md) |
+| PD2931A | Poisson storage model specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2931-probe-drift/LAW.md) |
+| PD2931B | Only the changed singleton evades exponential suppression. | PROVED | DERIVED | [Proof](../03-research/phase-2931-probe-drift/LAW.md) |
+| PD2931C | Single errors reduce to homogeneous confusion up to quadratic cost. | PROVED | DERIVED | [Proof](../03-research/phase-2931-probe-drift/LAW.md) |
+| PD2931D | Both score bounds survive predictable drift. | PROVED | DERIVED | [Proof](../03-research/phase-2931-probe-drift/LAW.md) |
+| PD2931E | Reconstruction risk allows changing error rates. | PROVED | DERIVED | [Proof](../03-research/phase-2931-probe-drift/LAW.md) |
+| PD2931F | Both errors below five percent under stated contracts. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2931-probe-drift/LAW.md) |
+| PD2931G | A hidden stored flip can pass with no flag. | NO-GO | DERIVED | [Proof](../03-research/phase-2931-probe-drift/LAW.md) |
+| DT2932A | A charge-constrained detector is assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2932-direct-twirl/LAW.md) |
+| DT2932B | Contrast and leakage have the same linear coefficient. | PROVED | DERIVED | [Proof](../03-research/phase-2932-direct-twirl/LAW.md) |
+| DT2932C | Complement rotations are unrestricted. | PROVED | DERIVED | [Proof](../03-research/phase-2932-direct-twirl/LAW.md) |
+| DT2932D | Size and fixed-interface reconstruction transfer. | PROVED | DERIVED | [Proof](../03-research/phase-2932-direct-twirl/LAW.md) |
+| DT2932E | The full-event cost is quadratic in small errors. | PROVED | DERIVED | [Proof](../03-research/phase-2932-direct-twirl/LAW.md) |
+| DT2932F | Miss below .046202 on the rim at 290000 readings. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2932-direct-twirl/LAW.md) |
+| DT2932G | An unrestricted upward fault can destroy power. | NO-GO | DERIVED | [Proof](../03-research/phase-2932-direct-twirl/LAW.md) |
+| PS2933A | Continuous equatorial experiment specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2933-parity-spectrum/LAW.md) |
+| PS2933B | One signed coefficient controls the entire response derivative. | PROVED | DERIVED | [Proof](../03-research/phase-2933-parity-spectrum/LAW.md) |
+| PS2933C | Three marks suffice for fixed nuisance. | PROVED | DERIVED | [Proof](../03-research/phase-2933-parity-spectrum/LAW.md) |
+| PS2933D | Sharp worst-direction Fisher optimum and equality conditions. | PROVED | DERIVED | [Proof](../03-research/phase-2933-parity-spectrum/LAW.md) |
+| PS2933E | Discarding routing keys can destroy all phase information. | PROVED | DERIVED | [Proof](../03-research/phase-2933-parity-spectrum/LAW.md) |
+| PS2933F | Exact checks through nine arms. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2933-parity-spectrum/LAW.md) |
+| PS2933G | Upward rates are not identified by equatorial data. | NO-GO | DERIVED | [Proof](../03-research/phase-2933-parity-spectrum/LAW.md) |
+| PR2934A | Two records differ by permutation metadata. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2934-paid-routing/LAW.md) |
+| PR2934B | Six candidate corrections suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2934-paid-routing/LAW.md) |
+| PR2934C | One pilot learns both direction and response. | PROVED | DERIVED | [Proof](../03-research/phase-2934-paid-routing/LAW.md) |
+| PR2934D | A uniform finite risk bound holds. | PROVED | DERIVED | [Proof](../03-research/phase-2934-paid-routing/LAW.md) |
+| PR2934E | Erased risk remains at least the disk risk less thermal correction. | PROVED | DERIVED | [Proof](../03-research/phase-2934-paid-routing/LAW.md) |
+| PR2934F | Retained risk below .008523 versus erased above .014331. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2934-paid-routing/LAW.md) |
+| PR2934G | Calibration alone cannot restore erased information. | NO-GO | DERIVED | [Proof](../03-research/phase-2934-paid-routing/LAW.md) |
+| VR2935A | Only the even coherence enters. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2935-visible-response/LAW.md) |
+| VR2935B | Equal complementary response averages exactly characterize blindness. | PROVED | DERIVED | [Proof](../03-research/phase-2935-visible-response/LAW.md) |
+| VR2935C | The empirical maximum certifies a response. | PROVED | DERIVED | [Proof](../03-research/phase-2935-visible-response/LAW.md) |
+| VR2935D | Clipped scalar gain minimizes the relaxed envelope. | PROVED | DERIVED | [Proof](../03-research/phase-2935-visible-response/LAW.md) |
+| VR2935E | Joint selected risk is controlled. | PROVED | DERIVED | [Proof](../03-research/phase-2935-visible-response/LAW.md) |
+| VR2935F | Risk below .005265 in the former visibility regime. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2935-visible-response/LAW.md) |
+| VR2935G | All six old marks can vanish despite identifiable coherence. | PROVED | DERIVED | [Proof](../03-research/phase-2935-visible-response/LAW.md) |
+| OR2936A | Reference and target conditional means share a coefficient. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2936-online-routing/LAW.md) |
+| OR2936B | Pathwise regret is bounded per epoch. | PROVED | DERIVED | [Proof](../03-research/phase-2936-online-routing/LAW.md) |
+| OR2936C | Joint error is controlled without a visibility promise. | PROVED | DERIVED | [Proof](../03-research/phase-2936-online-routing/LAW.md) |
+| OR2936D | Persistent comparator response guarantees throughput. | PROVED | DERIVED | [Proof](../03-research/phase-2936-online-routing/LAW.md) |
+| OR2936E | Mean response vanishes but tracking succeeds. | PROVED | DERIVED | [Proof](../03-research/phase-2936-online-routing/LAW.md) |
+| OR2936F | Risk below .008320 for the three-epoch example. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2936-online-routing/LAW.md) |
+| OR2936G | The full retained experiment becomes blind. | NO-GO | DERIVED | [Proof](../03-research/phase-2936-online-routing/LAW.md) |
+| MR2937A | The model includes negative persistence. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2937-memory-rate/LAW.md) |
+| MR2937B | Both means scale by signed persistence. | PROVED | DERIVED | [Proof](../03-research/phase-2937-memory-rate/LAW.md) |
+| MR2937C | Risk scales inversely with sample count times squared persistence. | PROVED | DERIVED | [Proof](../03-research/phase-2937-memory-rate/LAW.md) |
+| MR2937D | Adaptive equatorial information has the same order ceiling. | PROVED | DERIVED | [Proof](../03-research/phase-2937-memory-rate/LAW.md) |
+| MR2937E | Consistency requires and suffices that N r² diverge in the comparison. | PROVED | DERIVED | [Proof](../03-research/phase-2937-memory-rate/LAW.md) |
+| MR2937F | Persistence .8 suffices for separation at 72500 attempts. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2937-memory-rate/LAW.md) |
+| MR2937G | Persistence alone is insufficient outside the specified model. | NO-GO | DERIVED | [Proof](../03-research/phase-2937-memory-rate/LAW.md) |
+| TL2938A | No mixing assumption is imposed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2938-transition-law/LAW.md) |
+| TL2938B | Population edge moments expose the transition matrix. | PROVED | DERIVED | [Proof](../03-research/phase-2938-transition-law/LAW.md) |
+| TL2938C | Empirical response controls row discrepancy up to martingale noise. | PROVED | DERIVED | [Proof](../03-research/phase-2938-transition-law/LAW.md) |
+| TL2938D | Squared risk is at most inverse N delta squared up to constants. | PROVED | DERIVED | [Proof](../03-research/phase-2938-transition-law/LAW.md) |
+| TL2938E | The adaptive equatorial lower rate matches. | PROVED | DERIVED | [Proof](../03-research/phase-2938-transition-law/LAW.md) |
+| TL2938F | Exact decoder and constant checks pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2938-transition-law/LAW.md) |
+| TL2938G | Equal spectra and repeats allow different identifiability. | NO-GO | DERIVED | [Proof](../03-research/phase-2938-transition-law/LAW.md) |
+| MW2939A | Affine outcome maps specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2939-memory-witness/LAW.md) |
+| MW2939B | One nonzero contrast identifies both coordinates. | PROVED | DERIVED | [Proof](../03-research/phase-2939-memory-witness/LAW.md) |
+| MW2939C | Length 2d²−1 suffices. | PROVED | DERIVED | [Proof](../03-research/phase-2939-memory-witness/LAW.md) |
+| MW2939D | Complete positivity permits equality. | PROVED | DERIVED | [Proof](../03-research/phase-2939-memory-witness/LAW.md) |
+| MW2939E | A simultaneous confidence bound prices the scan. | PROVED | DERIVED | [Proof](../03-research/phase-2939-memory-witness/LAW.md) |
+| MW2939F | Adaptive TV is bounded by a convergent path sum. | PROVED | DERIVED | [Proof](../03-research/phase-2939-memory-witness/LAW.md) |
+| MW2939G | TV below .00172 at 100000 shots for the example. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2939-memory-witness/LAW.md) |
+| CC2940A | Eight bounded score ensembles specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2940-compressed-context/LAW.md) |
+| CC2940B | A visible response survives except with probability at most 2L/G. | PROVED | DERIVED | [Proof](../03-research/phase-2940-compressed-context/LAW.md) |
+| CC2940C | Finite confidence depends on measured norm. | PROVED | DERIVED | [Proof](../03-research/phase-2940-compressed-context/LAW.md) |
+| CC2940D | A two-slot context recovers the internal mark. | PROVED | DERIVED | [Proof](../03-research/phase-2940-compressed-context/LAW.md) |
+| CC2940E | Continuous risk below .003823 in the sign example. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2940-compressed-context/LAW.md) |
+| CC2940F | A large reachable contrast can require exponential search. | NO-GO | DERIVED | [Proof](../03-research/phase-2940-compressed-context/LAW.md) |
+| CC2940G | Quantum conditioning remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2940-compressed-context/LAW.md) |
+| LA2941A | A trusted late-axis contract is specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2941-late-axis/LAW.md) |
+| LA2941B | The immediate Fisher trace loses a factor two at zero. | PROVED | DERIVED | [Proof](../03-research/phase-2941-late-axis/LAW.md) |
+| LA2941C | All immediate classical records obey a minimax floor. | PROVED | DERIVED | [Proof](../03-research/phase-2941-late-axis/LAW.md) |
+| LA2941D | A uniform risk bound includes count failures. | PROVED | DERIVED | [Proof](../03-research/phase-2941-late-axis/LAW.md) |
+| LA2941E | Stored upper below .000335 and immediate lower above .000401. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2941-late-axis/LAW.md) |
+| LA2941F | Classical false rejection below .000028 with trusted flags. | PROVED | DERIVED | [Proof](../03-research/phase-2941-late-axis/LAW.md) |
+| LA2941G | Early disclosure removes the demonstrated advantage. | NO-GO | DERIVED | [Proof](../03-research/phase-2941-late-axis/LAW.md) |
+| UF2942A | Untrusted declarations defeat the old norm test. | NO-GO | DERIVED | [Proof](../03-research/phase-2942-untrusted-flags/LAW.md) |
+| UF2942B | A normalized delay budget suffices under ideal terminal gates. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2942-untrusted-flags/LAW.md) |
+| UF2942C | Contrast exceeds .95 on accurate pilots. | PROVED | DERIVED | [Proof](../03-research/phase-2942-untrusted-flags/LAW.md) |
+| UF2942D | Sharp unit-success score ceiling .0375. | PROVED | DERIVED | [Proof](../03-research/phase-2942-untrusted-flags/LAW.md) |
+| UF2942E | Size and miss bounds include omissions. | PROVED | DERIVED | [Proof](../03-research/phase-2942-untrusted-flags/LAW.md) |
+| UF2942F | Size below .010012 and miss below .006676. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2942-untrusted-flags/LAW.md) |
+| UF2942G | The stated ceiling requires an access contract. | NO-GO | DERIVED | [Proof](../03-research/phase-2942-untrusted-flags/LAW.md) |
+| SC2943A | No upper transmission assumption for size. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2943-spherical-challenge/LAW.md) |
+| SC2943B | The equatorial law can be simulated at .225 delivery. | NO-GO | DERIVED | [Proof](../03-research/phase-2943-spherical-challenge/LAW.md) |
+| SC2943C | The spherical score ceiling is minimax over axis laws. | PROVED | DERIVED | [Proof](../03-research/phase-2943-spherical-challenge/LAW.md) |
+| SC2943D | A finite ceiling covers direction errors. | PROVED | DERIVED | [Proof](../03-research/phase-2943-spherical-challenge/LAW.md) |
+| SC2943E | Five terminal slots and disclosure are priced. | PROVED | DERIVED | [Proof](../03-research/phase-2943-spherical-challenge/LAW.md) |
+| SC2943F | Size below .010009 and miss below .008003 in 72500 attempts. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2943-spherical-challenge/LAW.md) |
+| SC2943G | Physical leakage remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2943-spherical-challenge/LAW.md) |
+| LF2944A | Basis messages are permitted under a conditional budget. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2944-leakage-frontier/LAW.md) |
+| LF2944B | The continuous immediate score has an exact variational law. | PROVED | DERIVED | [Proof](../03-research/phase-2944-leakage-frontier/LAW.md) |
+| LF2944C | Validation and Fisher ceilings tolerate basis leakage. | PROVED | DERIVED | [Proof](../03-research/phase-2944-leakage-frontier/LAW.md) |
+| LF2944D | Noncommuting gate errors preserve the bounds within budget. | PROVED | DERIVED | [Proof](../03-research/phase-2944-leakage-frontier/LAW.md) |
+| LF2944E | A normalized sufficient timing interval is specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2944-leakage-frontier/LAW.md) |
+| LF2944F | Risk and test separations survive .00032 nats of basis leakage. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2944-leakage-frontier/LAW.md) |
+| LF2944G | Separate marginal information bounds fail. | NO-GO | DERIVED | [Proof](../03-research/phase-2944-leakage-frontier/LAW.md) |
+| JL2945A | Sign and direction may leak together. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2945-joint-leakage/LAW.md) |
+| JL2945B | A four-outcome variational expression is exact. | PROVED | DERIVED | [Proof](../03-research/phase-2945-joint-leakage/LAW.md) |
+| JL2945C | The joint optimum strictly exceeds the axis-only value at positive finite budgets. | PROVED | DERIVED | [Proof](../03-research/phase-2945-joint-leakage/LAW.md) |
+| JL2945D | A computable ceiling survives posterior sign bias. | PROVED | DERIVED | [Proof](../03-research/phase-2945-joint-leakage/LAW.md) |
+| JL2945E | Immediate information is bounded with biased labels. | PROVED | DERIVED | [Proof](../03-research/phase-2945-joint-leakage/LAW.md) |
+| JL2945F | Size below .010009 and miss below .030976 with paid estimation. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2945-joint-leakage/LAW.md) |
+| JL2945G | A physical leakage guarantee remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2945-joint-leakage/LAW.md) |
+| QS2946A | Mean energy controls excitation under a gap. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2946-quantum-spill/LAW.md) |
+| QS2946B | A vacuum-compressed score bounds arbitrary joint POVMs. | PROVED | DERIVED | [Proof](../03-research/phase-2946-quantum-spill/LAW.md) |
+| QS2946C | Worst excess has square-root or linear order depending on coherence. | PROVED | DERIVED | [Proof](../03-research/phase-2946-quantum-spill/LAW.md) |
+| QS2946D | A Fisher ceiling holds for label-only side states. | PROVED | DERIVED | [Proof](../03-research/phase-2946-quantum-spill/LAW.md) |
+| QS2946E | Stored and immediate risks separate at .000081 gap units. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2946-quantum-spill/LAW.md) |
+| QS2946F | Energy alone is insufficient without spectral and source conditions. | NO-GO | DERIVED | [Proof](../03-research/phase-2946-quantum-spill/LAW.md) |
+| QS2946G | Per-history occupation remains unmeasured. | OPEN | DERIVED | [Proof](../03-research/phase-2946-quantum-spill/LAW.md) |
+| DS2947A | Uniform detection is assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2947-diverted-spill/LAW.md) |
+| DS2947B | The product controls false certification. | PROVED | DERIVED | [Proof](../03-research/phase-2947-diverted-spill/LAW.md) |
+| DS2947C | Power survives rare honest clicks. | PROVED | DERIVED | [Proof](../03-research/phase-2947-diverted-spill/LAW.md) |
+| DS2947D | A prior bound controls priced estimation. | PROVED | DERIVED | [Proof](../03-research/phase-2947-diverted-spill/LAW.md) |
+| DS2947E | Expected monitor readings equal 61625. | PROVED | DERIVED | [Proof](../03-research/phase-2947-diverted-spill/LAW.md) |
+| DS2947F | Priced risks separate at the chosen cost. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2947-diverted-spill/LAW.md) |
+| DS2947G | Unseen modes defeat factor domination. | NO-GO | DERIVED | [Proof](../03-research/phase-2947-diverted-spill/LAW.md) |
+| FS2948A | Finite coverage suffices under a tail assumption. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2948-filtered-spill/LAW.md) |
+| FS2948B | A determinant gives worst blind probability. | PROVED | DERIVED | [Proof](../03-research/phase-2948-filtered-spill/LAW.md) |
+| FS2948C | Volterra tail equals one over six times inverse cell count. | PROVED | DERIVED | [Proof](../03-research/phase-2948-filtered-spill/LAW.md) |
+| FS2948D | Alarm compensation survives finite coverage. | PROVED | DERIVED | [Proof](../03-research/phase-2948-filtered-spill/LAW.md) |
+| FS2948E | Priced information bound survives under product assumptions. | PROVED | DERIVED | [Proof](../03-research/phase-2948-filtered-spill/LAW.md) |
+| FS2948F | 256 monitored modes suffice conditionally. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2948-filtered-spill/LAW.md) |
+| FS2948G | Operator norm alone fails. | NO-GO | DERIVED | [Proof](../03-research/phase-2948-filtered-spill/LAW.md) |
+| CS2949A | An isolated reset interval is assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2949-causal-spill/LAW.md) |
+| CS2949B | The map including storage is unitary. | PROVED | DERIVED | [Proof](../03-research/phase-2949-causal-spill/LAW.md) |
+| CS2949C | The sharp gain supremum is pi over two. | PROVED | DERIVED | [Proof](../03-research/phase-2949-causal-spill/LAW.md) |
+| CS2949D | Reset takes pi over twice the exchange rate. | PROVED | DERIVED | [Proof](../03-research/phase-2949-causal-spill/LAW.md) |
+| CS2949E | The thermal budget is summable. | PROVED | DERIVED | [Proof](../03-research/phase-2949-causal-spill/LAW.md) |
+| CS2949F | Added TV is below 130 parts per billion. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2949-causal-spill/LAW.md) |
+| CS2949G | Flat thermal occupation defeats vacuum comparison. | NO-GO | DERIVED | [Proof](../03-research/phase-2949-causal-spill/LAW.md) |
+| CC2950A | A trusted commitment schedule is assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2950-cell-capture/LAW.md) |
+| CC2950B | The desired pulse fixes its capture coupling. | PROVED | DERIVED | [Proof](../03-research/phase-2950-cell-capture/LAW.md) |
+| CC2950C | The specified peak rate times T lies between 596 and 599. | PROVED | DERIVED | [Proof](../03-research/phase-2950-cell-capture/LAW.md) |
+| CC2950D | Tapering retains a small blind tail. | PROVED | DERIVED | [Proof](../03-research/phase-2950-cell-capture/LAW.md) |
+| CC2950E | Effective efficiency is at least .665. | PROVED | DERIVED | [Proof](../03-research/phase-2950-cell-capture/LAW.md) |
+| CC2950F | The priced advantage survives. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2950-cell-capture/LAW.md) |
+| CC2950G | A speed floor holds for any single-level pulse. | NO-GO | DERIVED | [Proof](../03-research/phase-2950-cell-capture/LAW.md) |
+| ST2951A | No private routing decision is required. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2951-static-tap/LAW.md) |
+| ST2951B | The sharp factorial moment supremum is one over the factorial of twice the order. | PROVED | DERIVED | [Proof](../03-research/phase-2951-static-tap/LAW.md) |
+| ST2951C | A binary click controls reader presence up to a tail. | PROVED | DERIVED | [Proof](../03-research/phase-2951-static-tap/LAW.md) |
+| ST2951D | The product remains valid with coherent splitting. | PROVED | DERIVED | [Proof](../03-research/phase-2951-static-tap/LAW.md) |
+| ST2951E | Late records preserve the priced bound. | PROVED | DERIVED | [Proof](../03-research/phase-2951-static-tap/LAW.md) |
+| ST2951F | The static tap preserves priced separation. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2951-static-tap/LAW.md) |
+| ST2951G | The tap ratio alone is insufficient. | NO-GO | DERIVED | [Proof](../03-research/phase-2951-static-tap/LAW.md) |
+| CT2952A | The model includes correlations with failure sectors. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2952-correlated-tap/LAW.md) |
+| CT2952B | Endpoint variation controls measured Fisher information. | PROVED | DERIVED | [Proof](../03-research/phase-2952-correlated-tap/LAW.md) |
+| CT2952C | The full record admits a local Fisher ceiling. | PROVED | DERIVED | [Proof](../03-research/phase-2952-correlated-tap/LAW.md) |
+| CT2952D | The disk prior gives an explicit priced bound. | PROVED | DERIVED | [Proof](../03-research/phase-2952-correlated-tap/LAW.md) |
+| CT2952E | The allowed class includes entanglement. | PROVED | DERIVED | [Proof](../03-research/phase-2952-correlated-tap/LAW.md) |
+| CT2952F | Local symmetry preserves the original split and general affinity permits a smaller split. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2952-correlated-tap/LAW.md) |
+| CT2952G | Rare alarms alone cannot bound local information. | NO-GO | DERIVED | [Proof](../03-research/phase-2952-correlated-tap/LAW.md) |
+| CP2953A | A fixed-charge interaction generates conditional rotations. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2953-capacitive-spill/LAW.md) |
+| CP2953B | The encoded source retains correlations. | PROVED | DERIVED | [Proof](../03-research/phase-2953-capacitive-spill/LAW.md) |
+| CP2953C | The auxiliary capture probability is below seven ppm. | PROVED | DERIVED | [Proof](../03-research/phase-2953-capacitive-spill/LAW.md) |
+| CP2953D | Local symmetry preserves the immediate ceiling. | PROVED | DERIVED | [Proof](../03-research/phase-2953-capacitive-spill/LAW.md) |
+| CP2953E | A bounded drift costs at most .008R in RMS error. | PROVED | DERIVED | [Proof](../03-research/phase-2953-capacitive-spill/LAW.md) |
+| CP2953F | The drift-adjusted upper risk is below the immediate floor. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2953-capacitive-spill/LAW.md) |
+| CP2953G | Signal data alone cannot identify unrestricted target drift. | NO-GO | DERIVED | [Proof](../03-research/phase-2953-capacitive-spill/LAW.md) |
+| DE2954A | The comparison prices local bits explicitly. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2954-drift-eraser/LAW.md) |
+| DE2954B | Even collective downstream disk risk exceeds .001987. | NO-GO | DERIVED | [Proof](../03-research/phase-2954-drift-eraser/LAW.md) |
+| DE2954C | Local X measurement removes the attenuation. | PROVED | DERIVED | [Proof](../03-research/phase-2954-drift-eraser/LAW.md) |
+| DE2954D | Cosine and disk coordinates are identifiable. | PROVED | DERIVED | [Proof](../03-research/phase-2954-drift-eraser/LAW.md) |
+| DE2954E | The immediate minimax floor persists. | PROVED | DERIVED | [Proof](../03-research/phase-2954-drift-eraser/LAW.md) |
+| DE2954F | Local access separates priced disk risk and bounds cosine error. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2954-drift-eraser/LAW.md) |
+| DE2954G | Signed angles remain aliased. | NO-GO | DERIVED | [Proof](../03-research/phase-2954-drift-eraser/LAW.md) |
+| AE2955A | The design uses 99500 attempts. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2955-aligned-eraser/LAW.md) |
+| AE2955B | The aligned contrast exceeds .993 on the good event. | PROVED | DERIVED | [Proof](../03-research/phase-2955-aligned-eraser/LAW.md) |
+| AE2955C | A common symmetric bit channel results. | PROVED | DERIVED | [Proof](../03-research/phase-2955-aligned-eraser/LAW.md) |
+| AE2955D | The angle is identifiable modulo a full turn. | PROVED | DERIVED | [Proof](../03-research/phase-2955-aligned-eraser/LAW.md) |
+| AE2955E | Combined risk separates at the chosen weight. | PROVED | DERIVED | [Proof](../03-research/phase-2955-aligned-eraser/LAW.md) |
+| AE2955F | Circular squared risk is below .003374. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2955-aligned-eraser/LAW.md) |
+| AE2955G | Relative sign ambiguity defeats signed reconstruction. | NO-GO | DERIVED | [Proof](../03-research/phase-2955-aligned-eraser/LAW.md) |
+| FL2956A | The complete allocation uses 99998 attempts. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2956-frame-link/LAW.md) |
+| FL2956B | Reference projection has a finite error allowance. | PROVED | DERIVED | [Proof](../03-research/phase-2956-frame-link/LAW.md) |
+| FL2956C | Common offsets cancel and sine sign is identified. | PROVED | DERIVED | [Proof](../03-research/phase-2956-frame-link/LAW.md) |
+| FL2956D | Circular loss admits a finite certificate. | PROVED | DERIVED | [Proof](../03-research/phase-2956-frame-link/LAW.md) |
+| FL2956E | The immediate floor persists. | PROVED | DERIVED | [Proof](../03-research/phase-2956-frame-link/LAW.md) |
+| FL2956F | Combined bounds separate below the shot cap. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2956-frame-link/LAW.md) |
+| FL2956G | Uncontrolled link changes defeat sign recovery. | NO-GO | DERIVED | [Proof](../03-research/phase-2956-frame-link/LAW.md) |
+| AR2957A | A new attempted interface is assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2957-attempted-records/LAW.md) |
+| AR2957B | Arbitrary fixed classical confusion reduces to one contrast per setting. | PROVED | DERIVED | [Proof](../03-research/phase-2957-attempted-records/LAW.md) |
+| AR2957C | The trusted Gaussian maximum is the leading singular value times delivery. | PROVED | DERIVED | [Proof](../03-research/phase-2957-attempted-records/LAW.md) |
+| AR2957D | Three standards suffice for the full-rank chart. | PROVED | DERIVED | [Proof](../03-research/phase-2957-attempted-records/LAW.md) |
+| AR2957E | Squared risk has inverse effective attempted count order up to saturation. | PROVED | DERIVED | [Proof](../03-research/phase-2957-attempted-records/LAW.md) |
+| AR2957F | The common-kernel Gaussian ceiling is below .38 at floor .24. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2957-attempted-records/LAW.md) |
+| AR2957G | Both independent audits remain open. | OPEN | DERIVED | [Proof](../03-research/phase-2957-attempted-records/LAW.md) |
+| MW2958A | The conditional observation contract is explicit. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2958-matched-witness/LAW.md) |
+| MW2958B | One rejection event controls the union. | PROVED | DERIVED | [Proof](../03-research/phase-2958-matched-witness/LAW.md) |
+| MW2958C | Four angles are trained within .17 on the good event. | PROVED | DERIVED | [Proof](../03-research/phase-2958-matched-witness/LAW.md) |
+| MW2958D | The biased score exceeds threshold. | PROVED | DERIVED | [Proof](../03-research/phase-2958-matched-witness/LAW.md) |
+| MW2958E | The chiral source obeys the conditional model. | PROVED | DERIVED | [Proof](../03-research/phase-2958-matched-witness/LAW.md) |
+| MW2958F | Both failure bounds are below one percent. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2958-matched-witness/LAW.md) |
+| MW2958G | Neither observed fairness nor unique mediation follows. | NO-GO | DERIVED | [Proof](../03-research/phase-2958-matched-witness/LAW.md) |
+| HT2959A | A product of direct sums specifies access. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2959-herald-tangents/LAW.md) |
+| HT2959B | A common minimizer characterizes equality. | PROVED | DERIVED | [Proof](../03-research/phase-2959-herald-tangents/LAW.md) |
+| HT2959C | One Gram penalty and a pseudoinverse give exact cost. | PROVED | DERIVED | [Proof](../03-research/phase-2959-herald-tangents/LAW.md) |
+| HT2959D | The faithful attempted menu has a strict Holevo gap. | PROVED | DERIVED | [Proof](../03-research/phase-2959-herald-tangents/LAW.md) |
+| HT2959E | Separate projections can miss informative flags. | NO-GO | DERIVED | [Proof](../03-research/phase-2959-herald-tangents/LAW.md) |
+| HT2959F | The two-cell example gives 28/3 and 5. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2959-herald-tangents/LAW.md) |
+| HT2959G | No general noisy-rank guarantee yet. | OPEN | DERIVED | [Proof](../03-research/phase-2959-herald-tangents/LAW.md) |
+| NT2960A | Common downstream nuisance is allowed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2960-noisy-tangents/LAW.md) |
+| NT2960B | Efficient rank equals recorded slope rank. | PROVED | DERIVED | [Proof](../03-research/phase-2960-noisy-tangents/LAW.md) |
+| NT2960C | Residual variance gives a Fisher floor. | PROVED | DERIVED | [Proof](../03-research/phase-2960-noisy-tangents/LAW.md) |
+| NT2960D | Two surviving contrasts ensure rank. | PROVED | DERIVED | [Proof](../03-research/phase-2960-noisy-tangents/LAW.md) |
+| NT2960E | Strict ideal separation survives estimable garbling. | PROVED | DERIVED | [Proof](../03-research/phase-2960-noisy-tangents/LAW.md) |
+| NT2960F | A one-bit signed channel suffices with flags and axes. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2960-noisy-tangents/LAW.md) |
+| NT2960G | An equally small alphabet can have rank one. | NO-GO | DERIVED | [Proof](../03-research/phase-2960-noisy-tangents/LAW.md) |
+| RP2961A | The allocation uses 100000 pairs. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2961-rank-power/LAW.md) |
+| RP2961B | A dimension-free confidence radius controls rank. | PROVED | DERIVED | [Proof](../03-research/phase-2961-rank-power/LAW.md) |
+| RP2961C | The two tests certify an information floor jointly. | PROVED | DERIVED | [Proof](../03-research/phase-2961-rank-power/LAW.md) |
+| RP2961D | High vacancy permits certification within budget. | PROVED | DERIVED | [Proof](../03-research/phase-2961-rank-power/LAW.md) |
+| RP2961E | Power is below .18 at weak vacancy for the specified bit record. | NO-GO | DERIVED | [Proof](../03-research/phase-2961-rank-power/LAW.md) |
+| RP2961F | Synthetic decisions and budget inequalities pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2961-rank-power/LAW.md) |
+| RP2961G | The benefit of sector access remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2961-rank-power/LAW.md) |
+| SP2962A | One extra bit uses the same four counters. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2962-sector-power/LAW.md) |
+| SP2962B | Linear scaling requires loss of vacancy order or smaller. | PROVED | DERIVED | [Proof](../03-research/phase-2962-sector-power/LAW.md) |
+| SP2962C | False positives compete with vacancy. | PROVED | DERIVED | [Proof](../03-research/phase-2962-sector-power/LAW.md) |
+| SP2962D | Neither change alone achieves the two error targets. | NO-GO | DERIVED | [Proof](../03-research/phase-2962-sector-power/LAW.md) |
+| SP2962E | Both changes give linear testing cost. | PROVED | DERIVED | [Proof](../03-research/phase-2962-sector-power/LAW.md) |
+| SP2962F | Both error bounds fall below one percent. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2962-sector-power/LAW.md) |
+| SP2962G | The full-output ceiling remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2962-sector-power/LAW.md) |
+| VC2963A | Two nuisance parameters remain unknown. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2963-vacancy-ceiling/LAW.md) |
+| VC2963B | One informative qubit block is sufficient. | PROVED | DERIVED | [Proof](../03-research/phase-2963-vacancy-ceiling/LAW.md) |
+| VC2963C | The central information is t times squared vacancy over L. | PROVED | DERIVED | [Proof](../03-research/phase-2963-vacancy-ceiling/LAW.md) |
+| VC2963D | Even collective risk has an inverse information floor. | PROVED | DERIVED | [Proof](../03-research/phase-2963-vacancy-ceiling/LAW.md) |
+| VC2963E | Four counters match the minimax order without oracle nuisance. | PROVED | DERIVED | [Proof](../03-research/phase-2963-vacancy-ceiling/LAW.md) |
+| VC2963F | The gain identity holds at all test points. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2963-vacancy-ceiling/LAW.md) |
+| VC2963G | Full captured access cannot restore linear order at fixed loss. | NO-GO | DERIVED | [Proof](../03-research/phase-2963-vacancy-ceiling/LAW.md) |
+| DA2964A | The monitor cannot access the window complement. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2964-drain-access/LAW.md) |
+| DA2964B | The retained drain gives exact central information. | PROVED | DERIVED | [Proof](../03-research/phase-2964-drain-access/LAW.md) |
+| DA2964C | An alarm retains the primary fraction of full information. | PROVED | DERIVED | [Proof](../03-research/phase-2964-drain-access/LAW.md) |
+| DA2964D | The clean singular mass determines the linear coefficient. | PROVED | DERIVED | [Proof](../03-research/phase-2964-drain-access/LAW.md) |
+| DA2964E | Simple counts match collective risk order with calibration. | PROVED | DERIVED | [Proof](../03-research/phase-2964-drain-access/LAW.md) |
+| DA2964F | Exact endpoint and interior examples pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2964-drain-access/LAW.md) |
+| DA2964G | A fixed missed fraction kills linear order. | NO-GO | DERIVED | [Proof](../03-research/phase-2964-drain-access/LAW.md) |
+| AC2965A | The contract separates signal bandwidth and control rate. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2965-aperture-cost/LAW.md) |
+| AC2965B | The fourth eigenvalue is the sharp common intensity supremum. | PROVED | DERIVED | [Proof](../03-research/phase-2965-aperture-cost/LAW.md) |
+| AC2965C | A scalar monotone equation determines feasibility. | PROVED | DERIVED | [Proof](../03-research/phase-2965-aperture-cost/LAW.md) |
+| AC2965D | A rational enclosure controls the continuum. | PROVED | DERIVED | [Proof](../03-research/phase-2965-aperture-cost/LAW.md) |
+| AC2965E | The threshold lies between 5.519 and 5.521. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2965-aperture-cost/LAW.md) |
+| AC2965F | Efficiency .968 cannot reach half the ideal information. | NO-GO | DERIVED | [Proof](../03-research/phase-2965-aperture-cost/LAW.md) |
+| AC2965G | Rate-constrained capture remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2965-aperture-cost/LAW.md) |
+| AA2966A | A single net transmission enters the splitter. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2966-aperture-action/LAW.md) |
+| AA2966B | A spectral log sum is the exact infimum. | PROVED | DERIVED | [Proof](../03-research/phase-2966-aperture-action/LAW.md) |
+| AA2966C | Four empty levels suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2966-aperture-action/LAW.md) |
+| AA2966D | Zero-ended Lipschitz loading retains the target. | PROVED | DERIVED | [Proof](../03-research/phase-2966-aperture-action/LAW.md) |
+| AA2966E | The threshold action lies between 17 and 17.5 at BT six. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2966-aperture-action/LAW.md) |
+| AA2966F | Finite action excludes the ideal threshold. | NO-GO | DERIVED | [Proof](../03-research/phase-2966-aperture-action/LAW.md) |
+| AA2966G | Sharp peak and slew remain unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2966-aperture-action/LAW.md) |
+| JC2967A | Three caps define the accessible bank. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2967-joint-control/LAW.md) |
+| JC2967B | Peak five and slew twenty fail at BT six. | PROVED | DERIVED | [Proof](../03-research/phase-2967-joint-control/LAW.md) |
+| JC2967C | Small generator inflation suffices in finite dimension. | PROVED | DERIVED | [Proof](../03-research/phase-2967-joint-control/LAW.md) |
+| JC2967D | A finite optimization converges with explicit error. | PROVED | DERIVED | [Proof](../03-research/phase-2967-joint-control/LAW.md) |
+| JC2967E | Effective and laboratory slew differ. | PROVED | DERIVED | [Proof](../03-research/phase-2967-joint-control/LAW.md) |
+| JC2967F | The scalar exclusion and mesh allowances replay. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2967-joint-control/LAW.md) |
+| JC2967G | Practical tight computation remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2967-joint-control/LAW.md) |
+| TD2968A | The objective is common intensity. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2968-temporal-dual/LAW.md) |
+| TD2968B | Two prefix inequalities bound all bank sizes. | PROVED | DERIVED | [Proof](../03-research/phase-2968-temporal-dual/LAW.md) |
+| TD2968C | The fourth concentration eigenvalue has strictly positive derivative. | PROVED | DERIVED | [Proof](../03-research/phase-2968-temporal-dual/LAW.md) |
+| TD2968D | Peak and slew orders match simultaneously. | PROVED | DERIVED | [Proof](../03-research/phase-2968-temporal-dual/LAW.md) |
+| TD2968E | At BT six peak five and slew 26 fail despite action slack. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2968-temporal-dual/LAW.md) |
+| TD2968F | Late compensation alone cannot restore the target. | NO-GO | DERIVED | [Proof](../03-research/phase-2968-temporal-dual/LAW.md) |
+| TD2968G | The return-channel comparison is open. | OPEN | DERIVED | [Proof](../03-research/phase-2968-temporal-dual/LAW.md) |
+| DR2969A | Read at twice the aperture duration. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2969-delayed-return/LAW.md) |
+| DR2969B | Terminal Gram equals E plus transmitted complement. | PROVED | DERIVED | [Proof](../03-research/phase-2969-delayed-return/LAW.md) |
+| DR2969C | Clipped spectral sum gives first action infimum. | PROVED | DERIVED | [Proof](../03-research/phase-2969-delayed-return/LAW.md) |
+| DR2969D | Perfect return permits bounded peak. | PROVED | DERIVED | [Proof](../03-research/phase-2969-delayed-return/LAW.md) |
+| DR2969E | Transmission .99 permits intensity .985 at W six. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2969-delayed-return/LAW.md) |
+| DR2969F | Bounded first peak fails uniformly. | NO-GO | DERIVED | [Proof](../03-research/phase-2969-delayed-return/LAW.md) |
+| DR2969G | Joint risk review pending. | OPEN | DERIVED | [Proof](../03-research/phase-2969-delayed-return/LAW.md) |
+| SF2970A | Matched settings and readout specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2970-signed-frame/LAW.md) |
+| SF2970B | Local and Gaussian bounds hold simultaneously. | PROVED | DERIVED | [Proof](../03-research/phase-2970-signed-frame/LAW.md) |
+| SF2970C | The attempted score resolves both coordinates for positive slope. | PROVED | DERIVED | [Proof](../03-research/phase-2970-signed-frame/LAW.md) |
+| SF2970D | Finite confidence includes all calibration trials. | PROVED | DERIVED | [Proof](../03-research/phase-2970-signed-frame/LAW.md) |
+| SF2970E | Radius below .083 and dual rejection for the high-component region at 100000 attempts. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2970-signed-frame/LAW.md) |
+| SF2970F | Worst squared risk at least one at fair flips. | NO-GO | DERIVED | [Proof](../03-research/phase-2970-signed-frame/LAW.md) |
+| SF2970G | Source audit pending. | OPEN | DERIVED | [Proof](../03-research/phase-2970-signed-frame/LAW.md) |
+| RE2971A | A common preparation port is assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2971-repulsive-encoder/LAW.md) |
+| RE2971B | The signed map rotates and contracts by the half-angle law. | PROVED | DERIVED | [Proof](../03-research/phase-2971-repulsive-encoder/LAW.md) |
+| RE2971C | Finite energy envelopes realize the selected bath port. | PROVED | DERIVED | [Proof](../03-research/phase-2971-repulsive-encoder/LAW.md) |
+| RE2971D | Thermal comparison covers the whole trial sequence. | PROVED | DERIVED | [Proof](../03-research/phase-2971-repulsive-encoder/LAW.md) |
+| RE2971E | Radius below .083 and dual rejection above the specified component threshold within 100000 attempts. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2971-repulsive-encoder/LAW.md) |
+| RE2971F | No signal in the signed means at zero area. | NO-GO | DERIVED | [Proof](../03-research/phase-2971-repulsive-encoder/LAW.md) |
+| RE2971G | Off-diagonal tolerance remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2971-repulsive-encoder/LAW.md) |
+| CB2972A | Dimensionless geometry fixed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2972-coulomb-boxes/LAW.md) |
+| CB2972B | Point-charge mean error starts at fourth order. | PROVED | DERIVED | [Proof](../03-research/phase-2972-coulomb-boxes/LAW.md) |
+| CB2972C | All orbital excitations included in the vector bound. | PROVED | DERIVED | [Proof](../03-research/phase-2972-coulomb-boxes/LAW.md) |
+| CB2972D | The reserve suffices for the .097 certificate. | PROVED | DERIVED | [Proof](../03-research/phase-2972-coulomb-boxes/LAW.md) |
+| CB2972E | Gate error below .0008. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2972-coulomb-boxes/LAW.md) |
+| CB2972F | Equal symmetric distances prevent the projected controlled phase. | NO-GO | DERIVED | [Proof](../03-research/phase-2972-coulomb-boxes/LAW.md) |
+| CB2972G | Finite barriers remain open. | OPEN | DERIVED | [Proof](../03-research/phase-2972-coulomb-boxes/LAW.md) |
+| TC2973A | Finite barrier Hamiltonian specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2973-tunnel-control/LAW.md) |
+| TC2973B | One-coordinate residual below ten to the negative tenth. | PROVED | DERIVED | [Proof](../03-research/phase-2973-tunnel-control/LAW.md) |
+| TC2973C | Complement resolvent gap at least 898. | PROVED | DERIVED | [Proof](../03-research/phase-2973-tunnel-control/LAW.md) |
+| TC2973D | All excitations and tunneling included in a finite ramp bound. | PROVED | DERIVED | [Proof](../03-research/phase-2973-tunnel-control/LAW.md) |
+| TC2973E | Operator error below .00085. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2973-tunnel-control/LAW.md) |
+| TC2973F | Short prescribed area cannot attain the cross phase. | NO-GO | DERIVED | [Proof](../03-research/phase-2973-tunnel-control/LAW.md) |
+| TC2973G | Static geometry tolerance pending. | OPEN | DERIVED | [Proof](../03-research/phase-2973-tunnel-control/LAW.md) |
+| FT2974A | The trine uses the same gate as the target. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2974-fixed-trine/LAW.md) |
+| FT2974B | Mean contrast stays within .16 of one half. | PROVED | DERIVED | [Proof](../03-research/phase-2974-fixed-trine/LAW.md) |
+| FT2974C | The selected gain retains squared half-angle cosine. | PROVED | DERIVED | [Proof](../03-research/phase-2974-fixed-trine/LAW.md) |
+| FT2974D | Observable simultaneous confidence rule includes calibration. | PROVED | DERIVED | [Proof](../03-research/phase-2974-fixed-trine/LAW.md) |
+| FT2974E | Radius below .089 and high-component dual rejection within 100000 attempts. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2974-fixed-trine/LAW.md) |
+| FT2974F | Scalar gain misses sign and can vanish. | NO-GO | DERIVED | [Proof](../03-research/phase-2974-fixed-trine/LAW.md) |
+| FT2974G | Pillar audit pending. | OPEN | DERIVED | [Proof](../03-research/phase-2974-fixed-trine/LAW.md) |
+| DC2975A | Direct comparison specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2975-direct-comparison/LAW.md) |
+| DC2975B | Direct center matrix is dJ I/2. | PROVED | DERIVED | [Proof](../03-research/phase-2975-direct-comparison/LAW.md) |
+| DC2975C | Exact Fisher ratio includes every outcome. | PROVED | DERIVED | [Proof](../03-research/phase-2975-direct-comparison/LAW.md) |
+| DC2975D | Trace is stable to ten times uniform disk TV. | PROVED | DERIVED | [Proof](../03-research/phase-2975-direct-comparison/LAW.md) |
+| DC2975E | Center ratio below .975 and direct radius below .080. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2975-direct-comparison/LAW.md) |
+| DC2975F | The signed record does not universally improve information. | NO-GO | DERIVED | [Proof](../03-research/phase-2975-direct-comparison/LAW.md) |
+| DC2975G | Hidden packet reconstruction remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2975-direct-comparison/LAW.md) |
+| HC2976A | Common output contract defined. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2976-hidden-counter/LAW.md) |
+| HC2976B | One counter or the whole output signal is blind. | PROVED | DERIVED | [Proof](../03-research/phase-2976-hidden-counter/LAW.md) |
+| HC2976C | Sharp two-counter center trace is one third. | PROVED | DERIVED | [Proof](../03-research/phase-2976-hidden-counter/LAW.md) |
+| HC2976D | Finite aperture scores recover both coordinates. | PROVED | DERIVED | [Proof](../03-research/phase-2976-hidden-counter/LAW.md) |
+| HC2976E | Radius below .143 at confidence above .95. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2976-hidden-counter/LAW.md) |
+| HC2976F | Upstream direct access beats the joint center ceiling. | NO-GO | DERIVED | [Proof](../03-research/phase-2976-hidden-counter/LAW.md) |
+| HC2976G | Equilibrium comparison remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2976-hidden-counter/LAW.md) |
+| EC2977A | A real aperture mode has half occupation. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2977-equilibrium-counter/LAW.md) |
+| EC2977B | Signal blindness and a two-tag reduction hold. | PROVED | DERIVED | [Proof](../03-research/phase-2977-equilibrium-counter/LAW.md) |
+| EC2977C | Coincidence and gradient obey the active singular bounds. | PROVED | DERIVED | [Proof](../03-research/phase-2977-equilibrium-counter/LAW.md) |
+| EC2977D | Center trace one third is sharp even with bath coherences. | PROVED | DERIVED | [Proof](../03-research/phase-2977-equilibrium-counter/LAW.md) |
+| EC2977E | Finite window trace 997/3003 is attainable with ideal readout. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2977-equilibrium-counter/LAW.md) |
+| EC2977F | Equilibrium alone does not ensure blindness. | NO-GO | DERIVED | [Proof](../03-research/phase-2977-equilibrium-counter/LAW.md) |
+| EC2977G | Multimode locality remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2977-equilibrium-counter/LAW.md) |
+| LP2978A | Local parity is defined on the chosen representation. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2978-local-parity/LAW.md) |
+| LP2978B | At most r counters are blind even with exterior mixing. | PROVED | DERIVED | [Proof](../03-research/phase-2978-local-parity/LAW.md) |
+| LP2978C | Exactly r plus one counters suffice with a spanning menu. | PROVED | DERIVED | [Proof](../03-research/phase-2978-local-parity/LAW.md) |
+| LP2978D | A simple crossing on each independent line realizes any positive multiplicity. | PROVED | DERIVED | [Proof](../03-research/phase-2978-local-parity/LAW.md) |
+| LP2978E | Three counters give radius below .24 at 95 percent coverage in the example. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2978-local-parity/LAW.md) |
+| LP2978F | Small shifts restore injectivity with poor conditioning. | NO-GO | DERIVED | [Proof](../03-research/phase-2978-local-parity/LAW.md) |
+| LP2978G | Finite-energy realization unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2978-local-parity/LAW.md) |
+| SZ2979A | Excess kinetic energy is finite. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2979-smooth-zero/LAW.md) |
+| SZ2979B | Smooth nontrivial zero to pi ramps cannot erase exactly. | NO-GO | DERIVED | [Proof](../03-research/phase-2979-smooth-zero/LAW.md) |
+| SZ2979C | A real overlap crosses zero. | PROVED | DERIVED | [Proof](../03-research/phase-2979-smooth-zero/LAW.md) |
+| SZ2979D | Exactly r plus one passive counters suffice and are necessary. | PROVED | DERIVED | [Proof](../03-research/phase-2979-smooth-zero/LAW.md) |
+| SZ2979E | Three counters give radius below .21 at confidence above .95. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2979-smooth-zero/LAW.md) |
+| SZ2979F | At overlap .0001 two lines limit low-order TV below .09 for 100000 attempts. | PROVED | DERIVED | [Proof](../03-research/phase-2979-smooth-zero/LAW.md) |
+| SZ2979G | Nonnegative overshoot unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2979-smooth-zero/LAW.md) |
+| PZ2980A | One-sign impulse contract specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2980-positive-zero/LAW.md) |
+| PZ2980B | Every positive overshoot budget admits an exact zero. | PROVED | DERIVED | [Proof](../03-research/phase-2980-positive-zero/LAW.md) |
+| PZ2980C | Kinetic cost scales inversely with overshoot. | PROVED | DERIVED | [Proof](../03-research/phase-2980-positive-zero/LAW.md) |
+| PZ2980D | The counter threshold persists at exact zeros with explicit residual tolerance. | PROVED | DERIVED | [Proof](../03-research/phase-2980-positive-zero/LAW.md) |
+| PZ2980E | Two-line radius below .27 with above 95 percent confidence. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2980-positive-zero/LAW.md) |
+| PZ2980F | A large tagged gain cannot certify blindness. | NO-GO | DERIVED | [Proof](../03-research/phase-2980-positive-zero/LAW.md) |
+| PZ2980G | Certified settings pending. | OPEN | DERIVED | [Proof](../03-research/phase-2980-positive-zero/LAW.md) |
+| OB2981A | Explicit pulse and kinetic cost specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2981-operating-box/LAW.md) |
+| OB2981B | Operator error below ten to the negative eighth. | PROVED | DERIVED | [Proof](../03-research/phase-2981-operating-box/LAW.md) |
+| OB2981C | The rectangle contains a zero and is uniformly near blind. | PROVED | DERIVED | [Proof](../03-research/phase-2981-operating-box/LAW.md) |
+| OB2981D | Direct testing requires more than half the inverse squared visibility. | PROVED | DERIVED | [Proof](../03-research/phase-2981-operating-box/LAW.md) |
+| OB2981E | Residual below .000045 and two-line validation accuracy below .50000325 at 100000 attempts. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2981-operating-box/LAW.md) |
+| OB2981F | The box cannot certify exact cancellation at every setting. | NO-GO | DERIVED | [Proof](../03-research/phase-2981-operating-box/LAW.md) |
+| OB2981G | Finite duration remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2981-operating-box/LAW.md) |
+| KP2982A | Positive smooth spatial potential with finite temporal slew. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2982-kinetic-pulse/LAW.md) |
+| KP2982B | Endpoint error and work bounds are independent of ring size. | PROVED | DERIVED | [Proof](../03-research/phase-2982-kinetic-pulse/LAW.md) |
+| KP2982C | Continuum overlap and tag retain their phases. | PROVED | DERIVED | [Proof](../03-research/phase-2982-kinetic-pulse/LAW.md) |
+| KP2982D | Finite switching preserves the exact threshold at tuned zeros. | PROVED | DERIVED | [Proof](../03-research/phase-2982-kinetic-pulse/LAW.md) |
+| KP2982E | Motion errors below .000002 and .004 respectively. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2982-kinetic-pulse/LAW.md) |
+| KP2982F | Fixed caps cannot achieve the impulsive limit. | NO-GO | DERIVED | [Proof](../03-research/phase-2982-kinetic-pulse/LAW.md) |
+| KP2982G | Hardware-scale speeds remain unresolved. | OPEN | DERIVED | [Proof](../03-research/phase-2982-kinetic-pulse/LAW.md) |
+| OS2983A | Dual trial paths specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2983-overlap-speed/LAW.md) |
+| OS2983B | Residual norm linear in phase fraction. | PROVED | DERIVED | [Proof](../03-research/phase-2983-overlap-speed/LAW.md) |
+| OS2983C | Leading scalar cost scales with gradient energy. | PROVED | DERIVED | [Proof](../03-research/phase-2983-overlap-speed/LAW.md) |
+| OS2983D | Independent tag margin controls reconstruction. | PROVED | DERIVED | [Proof](../03-research/phase-2983-overlap-speed/LAW.md) |
+| OS2983E | Fixed profiles permit 20000 and 300 times the earlier certified durations. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2983-overlap-speed/LAW.md) |
+| OS2983F | The stated vector bound alone misses all three margins. | NO-GO | DERIVED | [Proof](../03-research/phase-2983-overlap-speed/LAW.md) |
+| OS2983G | Direct tag estimate remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2983-overlap-speed/LAW.md) |
+| PM2984A | The tag modifies one test column. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2984-parity-minor/LAW.md) |
+| PM2984B | Unrestricted maximum omits the smallest singular value. | PROVED | DERIVED | [Proof](../03-research/phase-2984-parity-minor/LAW.md) |
+| PM2984C | Summed spectator deficits admit a scalar bound. | PROVED | DERIVED | [Proof](../03-research/phase-2984-parity-minor/LAW.md) |
+| PM2984D | A separate first-column bound controls insertion. | PROVED | DERIVED | [Proof](../03-research/phase-2984-parity-minor/LAW.md) |
+| PM2984E | Slowest radius bound improves from .840 to .381. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2984-parity-minor/LAW.md) |
+| PM2984F | Global optimality does not transfer automatically. | NO-GO | DERIVED | [Proof](../03-research/phase-2984-parity-minor/LAW.md) |
+| PM2984G | At a zero the phase-aligned sum of the transition singular vectors is locally optimal. | PROVED | DERIVED | [Proof](../03-research/phase-2984-parity-minor/LAW.md) |
+| LT2985A | Complex gain can be probed without the transition operator. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2985-learned-parity/LAW.md) |
+| LT2985B | Rank-one approximation error is controlled by overlap over pivot. | PROVED | DERIVED | [Proof](../03-research/phase-2985-learned-parity/LAW.md) |
+| LT2985C | Three fixed modes cover the leading-mode path. | PROVED | DERIVED | [Proof](../03-research/phase-2985-learned-parity/LAW.md) |
+| LT2985D | Gain regret and reconstruction include selection. | PROVED | DERIVED | [Proof](../03-research/phase-2985-learned-parity/LAW.md) |
+| LT2985E | Radii below .324, .408 and .580 with selection. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2985-learned-parity/LAW.md) |
+| LT2985F | Rank alone supplies no dimension-free learning budget. | NO-GO | DERIVED | [Proof](../03-research/phase-2985-learned-parity/LAW.md) |
+| LT2985G | Physical oracle approximation pending. | OPEN | DERIVED | [Proof](../03-research/phase-2985-learned-parity/LAW.md) |
+| OG2986A | Oracle and fixed design specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2986-oracle-gap/LAW.md) |
+| OG2986B | The nominal filter has projective sine distance at most .031. | PROVED | DERIVED | [Proof](../03-research/phase-2986-oracle-gap/LAW.md) |
+| OG2986C | Even complement and mixing have uniform bounds. | PROVED | DERIVED | [Proof](../03-research/phase-2986-oracle-gap/LAW.md) |
+| OG2986D | Fixed and selected gains admit continuum oracle guarantees. | PROVED | DERIVED | [Proof](../03-research/phase-2986-oracle-gap/LAW.md) |
+| OG2986E | Fixed gain fractions exceed .9944, .7889 and .5408. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2986-oracle-gap/LAW.md) |
+| OG2986F | Unrestricted misalignment destroys menu guarantees. | NO-GO | DERIVED | [Proof](../03-research/phase-2986-oracle-gap/LAW.md) |
+| OG2986G | Causal mode synthesis remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2986-oracle-gap/LAW.md) |
+| SA2987A | Finite cell coupling model specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2987-spatial-array/LAW.md) |
+| SA2987B | Nominal spatial filter has sine distance below .078. | PROVED | DERIVED | [Proof](../03-research/phase-2987-spatial-array/LAW.md) |
+| SA2987C | Vector error below .00436. | PROVED | DERIVED | [Proof](../03-research/phase-2987-spatial-array/LAW.md) |
+| SA2987D | Two arrays require 32 levels and 30 routing pulses. | PROVED | DERIVED | [Proof](../03-research/phase-2987-spatial-array/LAW.md) |
+| SA2987E | Slow pulse radius below .369 at stated confidence. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2987-spatial-array/LAW.md) |
+| SA2987F | Full transfer requires absolute area at least pi over two. | NO-GO | DERIVED | [Proof](../03-research/phase-2987-spatial-array/LAW.md) |
+| SA2987G | Coarser contacts remain open. | OPEN | DERIVED | [Proof](../03-research/phase-2987-spatial-array/LAW.md) |
+| OA2988A | Eight memories per line specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2988-overlapping-array/LAW.md) |
+| OA2988B | The target forms an exact singular pair of norm one. | PROVED | DERIVED | [Proof](../03-research/phase-2988-overlapping-array/LAW.md) |
+| OA2988C | Motion costs at most duration times curvature over square root two. | PROVED | DERIVED | [Proof](../03-research/phase-2988-overlapping-array/LAW.md) |
+| OA2988D | Sixteen levels and fourteen rotations suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2988-overlapping-array/LAW.md) |
+| OA2988E | Matched capture cuts slew 900-fold with slow radius below .363. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2988-overlapping-array/LAW.md) |
+| OA2988F | Unit column strengths violate unit coupling budget. | NO-GO | DERIVED | [Proof](../03-research/phase-2988-overlapping-array/LAW.md) |
+| OA2988G | Common-unit comparison remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2988-overlapping-array/LAW.md) |
+| JB2989A | Sequential controls and conditional resource ledger specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2989-joint-budget/LAW.md) |
+| JB2989B | Uniform disk squared risk below .014. | PROVED | DERIVED | [Proof](../03-research/phase-2989-joint-budget/LAW.md) |
+| JB2989C | Downstream signal-only minimax risk exceeds .59 on the subrectangle. | PROVED | DERIVED | [Proof](../03-research/phase-2989-joint-budget/LAW.md) |
+| JB2989D | Full-box center Fisher ratio exceeds 1.017. | PROVED | DERIVED | [Proof](../03-research/phase-2989-joint-budget/LAW.md) |
+| JB2989E | Subrectangle directional center ratio exceeds 1500. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2989-joint-budget/LAW.md) |
+| JB2989F | Upstream access defeats a universal inference claim. | NO-GO | DERIVED | [Proof](../03-research/phase-2989-joint-budget/LAW.md) |
+| JB2989G | Independent medium remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2989-joint-budget/LAW.md) |
+| ST2990A | Semibounded transit model with extreme carrier specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2990-static-transit/LAW.md) |
+| ST2990B | The free-branch overlap is independent of launch position in the linear comparison. | PROVED | DERIVED | [Proof](../03-research/phase-2990-static-transit/LAW.md) |
+| ST2990C | Finite positive curvature has a uniform vector error estimate. | PROVED | DERIVED | [Proof](../03-research/phase-2990-static-transit/LAW.md) |
+| ST2990D | The lower bound grants every outgoing signal coordinate. | PROVED | DERIVED | [Proof](../03-research/phase-2990-static-transit/LAW.md) |
+| ST2990E | Uniform risk below .014 against signal-only minimax above .80. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2990-static-transit/LAW.md) |
+| ST2990F | Autonomy alone does not imply a universal advantage. | NO-GO | DERIVED | [Proof](../03-research/phase-2990-static-transit/LAW.md) |
+| ST2990G | Realistic preparation remains open. | OPEN | DERIVED | [Proof](../03-research/phase-2990-static-transit/LAW.md) |
+| TE2991A | Fix the downstream disk. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2991-transit-energy/LAW.md) |
+| TE2991B | Two insertions cost at most 800. | PROVED | DERIVED | [Proof](../03-research/phase-2991-transit-energy/LAW.md) |
+| TE2991C | Uniform branch error bound. | PROVED | DERIVED | [Proof](../03-research/phase-2991-transit-energy/LAW.md) |
+| TE2991D | Direct curved risk bounds. | PROVED | DERIVED | [Proof](../03-research/phase-2991-transit-energy/LAW.md) |
+| TE2991E | Ratio above 51. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2991-transit-energy/LAW.md) |
+| TE2991F | Ideal swap costs explicit. | PROVED | DERIVED | [Proof](../03-research/phase-2991-transit-energy/LAW.md) |
+| TE2991G | Local transfer open. | OPEN | DERIVED | [Proof](../03-research/phase-2991-transit-energy/LAW.md) |
+| PH2992A | Specify unknown throughput. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2992-partial-heralds/LAW.md) |
+| PH2992B | Connectivity suffices and is necessary uniformly. | PROVED | DERIVED | [Proof](../03-research/phase-2992-partial-heralds/LAW.md) |
+| PH2992C | Risk floor 1/3528 for disconnected groups. | NO-GO | DERIVED | [Proof](../03-research/phase-2992-partial-heralds/LAW.md) |
+| PH2992D | Four rays suffice. | PROVED | DERIVED | [Proof](../03-research/phase-2992-partial-heralds/LAW.md) |
+| PH2992E | Three examples pass. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2992-partial-heralds/LAW.md) |
+| PH2992F | Uniform inverse-budget upper bound. | PROVED | DERIVED | [Proof](../03-research/phase-2992-partial-heralds/LAW.md) |
+| PH2992G | Physical realization open. | OPEN | DERIVED | [Proof](../03-research/phase-2992-partial-heralds/LAW.md) |
+| MS2993A | Uniform settings with zeros. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2993-matched-sectors/LAW.md) |
+| MS2993B | Sharp minimum of m and u/2. | PROVED | DERIVED | [Proof](../03-research/phase-2993-matched-sectors/LAW.md) |
+| MS2993C | Sharp minimum of m and half even mass divided by sqrt(2). | PROVED | DERIVED | [Proof](../03-research/phase-2993-matched-sectors/LAW.md) |
+| MS2993D | Exact two thresholds. | PROVED | DERIVED | [Proof](../03-research/phase-2993-matched-sectors/LAW.md) |
+| MS2993E | Both exponents above 32 at .9. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2993-matched-sectors/LAW.md) |
+| MS2993F | Active-only Gaussian exclusion fails. | NO-GO | DERIVED | [Proof](../03-research/phase-2993-matched-sectors/LAW.md) |
+| MS2993G | Robust transfer open. | OPEN | DERIVED | [Proof](../03-research/phase-2993-matched-sectors/LAW.md) |
+| SC2994A | Activation is a nine-column map. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2994-sector-confusion/LAW.md) |
+| SC2994B | Sharp conic upper envelope. | PROVED | DERIVED | [Proof](../03-research/phase-2994-sector-confusion/LAW.md) |
+| SC2994C | Explicit Gaussian mixtures attain support. | PROVED | DERIVED | [Proof](../03-research/phase-2994-sector-confusion/LAW.md) |
+| SC2994D | Five checks bound Gaussian J below .04. | PROVED | DERIVED | [Proof](../03-research/phase-2994-sector-confusion/LAW.md) |
+| SC2994E | 100000 attempts with conditional tail controls. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2994-sector-confusion/LAW.md) |
+| SC2994F | Sector checks alone cannot guarantee power. | NO-GO | DERIVED | [Proof](../03-research/phase-2994-sector-confusion/LAW.md) |
+| SC2994G | Drifting confusion open. | OPEN | DERIVED | [Proof](../03-research/phase-2994-sector-confusion/LAW.md) |
+| RS2995A | Specify extra reference access. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2995-relational-sorter/LAW.md) |
+| RS2995B | Exact relative channel with squared conditional survival. | PROVED | DERIVED | [Proof](../03-research/phase-2995-relational-sorter/LAW.md) |
+| RS2995C | Both conditional ceilings at most half. | PROVED | DERIVED | [Proof](../03-research/phase-2995-relational-sorter/LAW.md) |
+| RS2995D | Two angles within .21 on concentration event. | PROVED | DERIVED | [Proof](../03-research/phase-2995-relational-sorter/LAW.md) |
+| RS2995E | Test exponent above six. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2995-relational-sorter/LAW.md) |
+| RS2995F | Unrestricted differential offsets destroy identification. | NO-GO | DERIVED | [Proof](../03-research/phase-2995-relational-sorter/LAW.md) |
+| RS2995G | Imperfect interface open. | OPEN | DERIVED | [Proof](../03-research/phase-2995-relational-sorter/LAW.md) |
+| HM2996A | Exact total gating assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2996-hidden-modes/LAW.md) |
+| HM2996B | Twice Bell weight bounded by P2 plus twice geometric mean of P0 and P4. | PROVED | DERIVED | [Proof](../03-research/phase-2996-hidden-modes/LAW.md) |
+| HM2996C | Sharp ceilings independent of label dimension. | PROVED | DERIVED | [Proof](../03-research/phase-2996-hidden-modes/LAW.md) |
+| HM2996D | Squared overlap multiplies local stabilizers. | PROVED | DERIVED | [Proof](../03-research/phase-2996-hidden-modes/LAW.md) |
+| HM2996E | Mean above .579 under specified tolerances. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2996-hidden-modes/LAW.md) |
+| HM2996F | One angle lost at zero overlap. | NO-GO | DERIVED | [Proof](../03-research/phase-2996-hidden-modes/LAW.md) |
+| HM2996G | Self-calibration open. | OPEN | DERIVED | [Proof](../03-research/phase-2996-hidden-modes/LAW.md) |
+| TF2997A | Specify loss and threshold assumptions. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2997-threshold-fanout/LAW.md) |
+| TF2997B | False singles bounded in every sector. | PROVED | DERIVED | [Proof](../03-research/phase-2997-threshold-fanout/LAW.md) |
+| TF2997C | Sharp half ceiling survives. | PROVED | DERIVED | [Proof](../03-research/phase-2997-threshold-fanout/LAW.md) |
+| TF2997D | Known imbalance cap suffices. | PROVED | DERIVED | [Proof](../03-research/phase-2997-threshold-fanout/LAW.md) |
+| TF2997E | Null exponent above six. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2997-threshold-fanout/LAW.md) |
+| TF2997F | Overlap alone is not identified. | NO-GO | DERIVED | [Proof](../03-research/phase-2997-threshold-fanout/LAW.md) |
+| TF2997G | Asymmetric detector errors open. | OPEN | DERIVED | [Proof](../03-research/phase-2997-threshold-fanout/LAW.md) |
+| PB2998A | Declare fixed mask interface. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2998-private-bins/LAW.md) |
+| PB2998B | Hypergeometric upper bound. | PROVED | DERIVED | [Proof](../03-research/phase-2998-private-bins/LAW.md) |
+| PB2998C | Four-body contribution below two fifths. | PROVED | DERIVED | [Proof](../03-research/phase-2998-private-bins/LAW.md) |
+| PB2998D | Half ceiling survives. | PROVED | DERIVED | [Proof](../03-research/phase-2998-private-bins/LAW.md) |
+| PB2998E | Null exponent above six. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2998-private-bins/LAW.md) |
+| PB2998F | Leakage defeats test and dead masks defeat power. | NO-GO | DERIVED | [Proof](../03-research/phase-2998-private-bins/LAW.md) |
+| PB2998G | Drifting validation open. | OPEN | DERIVED | [Proof](../03-research/phase-2998-private-bins/LAW.md) |
+| OA2999A | One adaptive stream defined. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-2999-online-angles/LAW.md) |
+| OA2999B | Predictable means lie on the target rays. | PROVED | DERIVED | [Proof](../03-research/phase-2999-online-angles/LAW.md) |
+| OA2999C | Joint angular failure at most eight times exp(-11). | PROVED | DERIVED | [Proof](../03-research/phase-2999-online-angles/LAW.md) |
+| OA2999D | Positive simultaneous power for high visibility. | PROVED | DERIVED | [Proof](../03-research/phase-2999-online-angles/LAW.md) |
+| OA2999E | Loss 42987/25 per arm. | NUMERICAL | DERIVED | [Proof](../03-research/phase-2999-online-angles/LAW.md) |
+| OA2999F | Uniform short reports impossible. | NO-GO | DERIVED | [Proof](../03-research/phase-2999-online-angles/LAW.md) |
+| OA2999G | Tradeoff open. | OPEN | DERIVED | [Proof](../03-research/phase-2999-online-angles/LAW.md) |
+| IF3000A | Two local models fixed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-3000-information-frontier/LAW.md) |
+| IF3000B | Sharp compressed local bound. | PROVED | DERIVED | [Proof](../03-research/phase-3000-information-frontier/LAW.md) |
+| IF3000C | Symmetric dither attains the bound locally. | PROVED | DERIVED | [Proof](../03-research/phase-3000-information-frontier/LAW.md) |
+| IF3000D | Positive definite gain in the interior. | PROVED | DERIVED | [Proof](../03-research/phase-3000-information-frontier/LAW.md) |
+| IF3000E | Ratios exceed 1.533 and 1.868. | NUMERICAL | DERIVED | [Proof](../03-research/phase-3000-information-frontier/LAW.md) |
+| IF3000F | No first-order sensitivity at maximal mean. | NO-GO | DERIVED | [Proof](../03-research/phase-3000-information-frontier/LAW.md) |
+| IF3000G | Full frontier open. | OPEN | DERIVED | [Proof](../03-research/phase-3000-information-frontier/LAW.md) |
+| GD3001A | Local signed design specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-3001-global-design/LAW.md) |
+| GD3001B | Rational Fisher diagonals. | PROVED | DERIVED | [Proof](../03-research/phase-3001-global-design/LAW.md) |
+| GD3001C | Uniform polynomial slack suffices. | PROVED | DERIVED | [Proof](../03-research/phase-3001-global-design/LAW.md) |
+| GD3001D | Feasible local design. | PROVED | DERIVED | [Proof](../03-research/phase-3001-global-design/LAW.md) |
+| GD3001E | Optimum between .09001282333 and .09001282335. | NUMERICAL | DERIVED | [Proof](../03-research/phase-3001-global-design/LAW.md) |
+| GD3001F | Symmetric benchmark strictly suboptimal. | NO-GO | DERIVED | [Proof](../03-research/phase-3001-global-design/LAW.md) |
+| GD3001G | Robust optimum and priority open. | OPEN | DERIVED | [Proof](../03-research/phase-3001-global-design/LAW.md) |
+| PF3002A | Two phase disk losses defined. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-3002-paid-frontier/LAW.md) |
+| PF3002B | Mean pilot duration below 359 nonzero draws. | PROVED | DERIVED | [Proof](../03-research/phase-3002-paid-frontier/LAW.md) |
+| PF3002C | Explicit finite risk upper bounds. | PROVED | DERIVED | [Proof](../03-research/phase-3002-paid-frontier/LAW.md) |
+| PF3002D | Constrained lower bound for biased estimators. | PROVED | DERIVED | [Proof](../03-research/phase-3002-paid-frontier/LAW.md) |
+| PF3002E | Risk below .001985 versus above .002103. | NUMERICAL | DERIVED | [Proof](../03-research/phase-3002-paid-frontier/LAW.md) |
+| PF3002F | Current unrestricted bound fails to separate. | NO-GO | DERIVED | [Proof](../03-research/phase-3002-paid-frontier/LAW.md) |
+| PF3002G | Unrestricted advantage open. | OPEN | DERIVED | [Proof](../03-research/phase-3002-paid-frontier/LAW.md) |
+| SS3003A | No startup restriction. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-3003-signed-start/LAW.md) |
+| SS3003B | Pilot inference laws unchanged. | PROVED | DERIVED | [Proof](../03-research/phase-3003-signed-start/LAW.md) |
+| SS3003C | Score constraint met with positive startup credit. | PROVED | DERIVED | [Proof](../03-research/phase-3003-signed-start/LAW.md) |
+| SS3003D | Explicit risk bounds. | PROVED | DERIVED | [Proof](../03-research/phase-3003-signed-start/LAW.md) |
+| SS3003E | Over fifteen percent risk reduction. | NUMERICAL | DERIVED | [Proof](../03-research/phase-3003-signed-start/LAW.md) |
+| SS3003F | Every compressed start has risk above .001604. | PROVED | DERIVED | [Proof](../03-research/phase-3003-signed-start/LAW.md) |
+| SS3003G | Unknown gain open. | OPEN | DERIVED | [Proof](../03-research/phase-3003-signed-start/LAW.md) |
+| UG3004A | Uniform box specified. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-3004-unknown-gain/LAW.md) |
+| UG3004B | Fixed rule meets the witness requirement. | PROVED | DERIVED | [Proof](../03-research/phase-3004-unknown-gain/LAW.md) |
+| UG3004C | Uniform finite risk formulas. | PROVED | DERIVED | [Proof](../03-research/phase-3004-unknown-gain/LAW.md) |
+| UG3004D | Pointwise nuisance comparison with the oracle. | PROVED | DERIVED | [Proof](../03-research/phase-3004-unknown-gain/LAW.md) |
+| UG3004E | Risk ratio below .897. | NUMERICAL | DERIVED | [Proof](../03-research/phase-3004-unknown-gain/LAW.md) |
+| UG3004F | Uniform strict improvement fails with zero overlap. | NO-GO | DERIVED | [Proof](../03-research/phase-3004-unknown-gain/LAW.md) |
+| UG3004G | Operational checks open. | OPEN | DERIVED | [Proof](../03-research/phase-3004-unknown-gain/LAW.md) |
+| OG3005A | Two inequalities suffice. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-3005-observable-gain/LAW.md) |
+| OG3005B | No fitted gain required. | PROVED | DERIVED | [Proof](../03-research/phase-3005-observable-gain/LAW.md) |
+| OG3005C | Two coordinate loss bounds. | PROVED | DERIVED | [Proof](../03-research/phase-3005-observable-gain/LAW.md) |
+| OG3005D | Score requirement holds. | PROVED | DERIVED | [Proof](../03-research/phase-3005-observable-gain/LAW.md) |
+| OG3005E | Ratio below .931 throughout. | NUMERICAL | DERIVED | [Proof](../03-research/phase-3005-observable-gain/LAW.md) |
+| OG3005F | False certification below five percent. | PROVED | DERIVED | [Proof](../03-research/phase-3005-observable-gain/LAW.md) |
+| OG3005G | Nominal power open. | OPEN | DERIVED | [Proof](../03-research/phase-3005-observable-gain/LAW.md) |
+| IP3006A | Effective gain absorbs independent flips. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-3006-issuance-power/LAW.md) |
+| IP3006B | Exact binomial mixture. | PROVED | DERIVED | [Proof](../03-research/phase-3006-issuance-power/LAW.md) |
+| IP3006C | False certification below .05. | PROVED | DERIVED | [Proof](../03-research/phase-3006-issuance-power/LAW.md) |
+| IP3006D | Nominal issuance above .638. | PROVED | DERIVED | [Proof](../03-research/phase-3006-issuance-power/LAW.md) |
+| IP3006E | Four sign-error tolerances bounded. | NUMERICAL | DERIVED | [Proof](../03-research/phase-3006-issuance-power/LAW.md) |
+| IP3006F | No recovery at half flips. | NO-GO | DERIVED | [Proof](../03-research/phase-3006-issuance-power/LAW.md) |
+| IP3006G | Model validation open. | OPEN | DERIVED | [Proof](../03-research/phase-3006-issuance-power/LAW.md) |
+| SA3007A | Two trusted interfaces defined. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-3007-setting-audit/LAW.md) |
+| SA3007B | 21 extra bits preserve the estimator bound. | PROVED | DERIVED | [Proof](../03-research/phase-3007-setting-audit/LAW.md) |
+| SA3007C | Conditional audit variance identity. | PROVED | DERIVED | [Proof](../03-research/phase-3007-setting-audit/LAW.md) |
+| SA3007D | Added risk at most one over 25600. | PROVED | DERIVED | [Proof](../03-research/phase-3007-setting-audit/LAW.md) |
+| SA3007E | Clean expectation below 1210 and ratio below .963. | NUMERICAL | DERIVED | [Proof](../03-research/phase-3007-setting-audit/LAW.md) |
+| SA3007F | Downstream duplicates cannot restore the gap. | NO-GO | DERIVED | [Proof](../03-research/phase-3007-setting-audit/LAW.md) |
+| SA3007G | Hardware validation open. | OPEN | DERIVED | [Proof](../03-research/phase-3007-setting-audit/LAW.md) |
+| AS3008A | Trusted interface defined. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-3008-analyzer-symmetry/LAW.md) |
+| AS3008B | One contrast survives exactly. | PROVED | DERIVED | [Proof](../03-research/phase-3008-analyzer-symmetry/LAW.md) |
+| AS3008C | Both null comparisons retain explicit conditions. | PROVED | DERIVED | [Proof](../03-research/phase-3008-analyzer-symmetry/LAW.md) |
+| AS3008D | False certificate below five percent. | PROVED | DERIVED | [Proof](../03-research/phase-3008-analyzer-symmetry/LAW.md) |
+| AS3008E | Ratio below .931 and nominal issuance above .59. | NUMERICAL | DERIVED | [Proof](../03-research/phase-3008-analyzer-symmetry/LAW.md) |
+| AS3008F | Absolute offset unidentifiable. | NO-GO | DERIVED | [Proof](../03-research/phase-3008-analyzer-symmetry/LAW.md) |
+| AS3008G | Pre-frame errors open. | OPEN | DERIVED | [Proof](../03-research/phase-3008-analyzer-symmetry/LAW.md) |
+| CO3009A | 500 calibration pairs and 20 orientation pairs. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-3009-collective-offset/LAW.md) |
+| CO3009B | Calibration costs at most squared pi over 502 squared. | PROVED | DERIVED | [Proof](../03-research/phase-3009-collective-offset/LAW.md) |
+| CO3009C | Expected score bound including covariance. | PROVED | DERIVED | [Proof](../03-research/phase-3009-collective-offset/LAW.md) |
+| CO3009D | Risk calculus covers adaptive angle. | PROVED | DERIVED | [Proof](../03-research/phase-3009-collective-offset/LAW.md) |
+| CO3009E | Ratio below .993 and nominal risk below .001441. | NUMERICAL | DERIVED | [Proof](../03-research/phase-3009-collective-offset/LAW.md) |
+| CO3009F | Independent 500 probes cost at least 1/501. | NO-GO | DERIVED | [Proof](../03-research/phase-3009-collective-offset/LAW.md) |
+| CO3009G | Physical implementation open. | OPEN | DERIVED | [Proof](../03-research/phase-3009-collective-offset/LAW.md) |
+| DR3010A | Exchangeable erasure task. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-3010-distributed-reference/LAW.md) |
+| DR3010B | Exact exchangeable-erasure minimax value. Independent symmetric loss specializes to the [known optical matrix](../04-papers/04-shared-records/SOURCE-CHECK.md). | PROVED | DERIVED | [Proof](../03-research/phase-3010-distributed-reference/LAW.md) |
+| DR3010C | Sharp for arbitrary missing positions up to a cap. | PROVED | DERIVED | [Proof](../03-research/phase-3010-distributed-reference/LAW.md) |
+| DR3010D | 251 preparation levels and 512 Fourier levels suffice. | PROVED | DERIVED | [Proof](../03-research/phase-3010-distributed-reference/LAW.md) |
+| DR3010E | Nominal separation at five percent independent loss or up to 32 missing. | NUMERICAL | DERIVED | [Proof](../03-research/phase-3010-distributed-reference/LAW.md) |
+| DR3010F | Rounded additive proof fails at 33 missing. | NO-GO | DERIVED | [Proof](../03-research/phase-3010-distributed-reference/LAW.md) |
+| DR3010G | Hardware remains open. | OPEN | DERIVED | [Proof](../03-research/phase-3010-distributed-reference/LAW.md) |
+| RD3011A | Only total drift enters. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-3011-reference-drift/LAW.md) |
+| RD3011B | Sharp minimax chord risk. | PROVED | DERIVED | [Proof](../03-research/phase-3011-reference-drift/LAW.md) |
+| RD3011C | Variance budget for common diffusion. | PROVED | DERIVED | [Proof](../03-research/phase-3011-reference-drift/LAW.md) |
+| RD3011D | Fixed drift cannot be attributed. | NO-GO | DERIVED | [Proof](../03-research/phase-3011-reference-drift/LAW.md) |
+| RD3011E | 6.16 mrad survives with five percent loss. | NUMERICAL | DERIVED | [Proof](../03-research/phase-3011-reference-drift/LAW.md) |
+| RD3011F | Summed half diamond error 4e-8 suffices per station. | PROVED | DERIVED | [Proof](../03-research/phase-3011-reference-drift/LAW.md) |
+| RD3011G | Readout remains open. | OPEN | DERIVED | [Proof](../03-research/phase-3011-reference-drift/LAW.md) |
+| RC3012A | Selective density phases assumed. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-3012-rail-compression/LAW.md) |
+| RC3012B | Optimal Fourier score at exact settings. | PROVED | DERIVED | [Proof](../03-research/phase-3012-rail-compression/LAW.md) |
+| RC3012C | 380239 pair phases suffice. | PROVED | DERIVED | [Proof](../03-research/phase-3012-rail-compression/LAW.md) |
+| RC3012D | Score factor at least cos(e)^998. | PROVED | DERIVED | [Proof](../03-research/phase-3012-rail-compression/LAW.md) |
+| RC3012E | Five mrad drift and 110 microradian mixing errors suffice at five percent loss. | NUMERICAL | DERIVED | [Proof](../03-research/phase-3012-rail-compression/LAW.md) |
+| RC3012F | Mixing bounds alone fail. | NO-GO | DERIVED | [Proof](../03-research/phase-3012-rail-compression/LAW.md) |
+| RC3012G | Device feasibility remains open. | OPEN | DERIVED | [Proof](../03-research/phase-3012-rail-compression/LAW.md) |
+| TR3013A | Timed interaction contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-3013-timed-register/LAW.md) |
+| TR3013B | Shift sum corrected to 256 pi. Parallel time below 14 pi/G at P=G. | PROVED | DERIVED | [Proof](../03-research/phase-3013-timed-register/LAW.md) |
+| TR3013C | Exact adjacent prefix kernel. | PROVED | DERIVED | [Proof](../03-research/phase-3013-timed-register/LAW.md) |
+| TR3013D | Differential coefficient at most 21042.167. | PROVED | DERIVED | [Proof](../03-research/phase-3013-timed-register/LAW.md) |
+| TR3013E | Nominal risk below .001601112 at stated rates. | NUMERICAL | DERIVED | [Proof](../03-research/phase-3013-timed-register/LAW.md) |
+| TR3013F | Common drift substitution fails in both directions. | NO-GO | DERIVED | [Proof](../03-research/phase-3013-timed-register/LAW.md) |
+| TR3013G | Physical operation remains open. | OPEN | DERIVED | [Proof](../03-research/phase-3013-timed-register/LAW.md) |
+| EF3014A | Continuous Markov model. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-3014-exchange-fold/LAW.md) |
+| EF3014B | At most 499 fold intervals and a final transform. | PROVED | DERIVED | [Proof](../03-research/phase-3014-exchange-fold/LAW.md) |
+| EF3014C | Exact common attenuation before final transform. | PROVED | DERIVED | [Proof](../03-research/phase-3014-exchange-fold/LAW.md) |
+| EF3014D | Prefix exposure bounds noncommuting diffusion. | PROVED | DERIVED | [Proof](../03-research/phase-3014-exchange-fold/LAW.md) |
+| EF3014E | Nominal risk below .001600466 at stated rates. | NUMERICAL | DERIVED | [Proof](../03-research/phase-3014-exchange-fold/LAW.md) |
+| EF3014F | Register noise cannot generally be postponed. | NO-GO | DERIVED | [Proof](../03-research/phase-3014-exchange-fold/LAW.md) |
+| EF3014G | Selective control remains open. | OPEN | DERIVED | [Proof](../03-research/phase-3014-exchange-fold/LAW.md) |
+| ER3015A | Integrated perturbation contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-3015-exchange-randomization/LAW.md) |
+| ER3015B | At most 1498 intervals per station. | PROVED | DERIVED | [Proof](../03-research/phase-3015-exchange-randomization/LAW.md) |
+| ER3015C | Trace cost at most 4040 times common exposure. | PROVED | DERIVED | [Proof](../03-research/phase-3015-exchange-randomization/LAW.md) |
+| ER3015D | Quadratic averaged error for fixed central couplings. | PROVED | DERIVED | [Proof](../03-research/phase-3015-exchange-randomization/LAW.md) |
+| ER3015E | Nominal upper bound below .001599387 at specified rates. | NUMERICAL | DERIVED | [Proof](../03-research/phase-3015-exchange-randomization/LAW.md) |
+| ER3015F | Command-dependent errors can retain linear response. | NO-GO | DERIVED | [Proof](../03-research/phase-3015-exchange-randomization/LAW.md) |
+| ER3015G | Full-time detuning remains open. | OPEN | DERIVED | [Proof](../03-research/phase-3015-exchange-randomization/LAW.md) |
+| SW3016A | Single detuning allowance. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-3016-symmetric-wrappers/LAW.md) |
+| SW3016B | At most 2496 time units h. | PROVED | DERIVED | [Proof](../03-research/phase-3016-symmetric-wrappers/LAW.md) |
+| SW3016C | Linear wrapper detuning term vanishes in the spectator comparison. | PROVED | DERIVED | [Proof](../03-research/phase-3016-symmetric-wrappers/LAW.md) |
+| SW3016D | Coherent trace cost at most 14a² per fold. | PROVED | DERIVED | [Proof](../03-research/phase-3016-symmetric-wrappers/LAW.md) |
+| SW3016E | Nominal upper risk below .001592939 at specified rates. | NUMERICAL | DERIVED | [Proof](../03-research/phase-3016-symmetric-wrappers/LAW.md) |
+| SW3016F | Smooth time variation defeats first-order cancellation. | NO-GO | DERIVED | [Proof](../03-research/phase-3016-symmetric-wrappers/LAW.md) |
+| SW3016G | Waiting phases remain open. | OPEN | DERIVED | [Proof](../03-research/phase-3016-symmetric-wrappers/LAW.md) |
+| WI3017A | Rank-dependent phase contract. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-3017-waiting-identifiability/LAW.md) |
+| WI3017B | Compression forgets the ordering of total phases. | PROVED | DERIVED | [Proof](../03-research/phase-3017-waiting-identifiability/LAW.md) |
+| WI3017C | Two anchors and the first failure time do not identify phase. | NO-GO | DERIVED | [Proof](../03-research/phase-3017-waiting-identifiability/LAW.md) |
+| WI3017D | Quadratic centered error bound. | PROVED | DERIVED | [Proof](../03-research/phase-3017-waiting-identifiability/LAW.md) |
+| WI3017E | Driven comparison survives centered drift plus mean displacement. | PROVED | DERIVED | [Proof](../03-research/phase-3017-waiting-identifiability/LAW.md) |
+| WI3017F | Nominal upper below .001602439 at stated idle rate. | NUMERICAL | DERIVED | [Proof](../03-research/phase-3017-waiting-identifiability/LAW.md) |
+| WI3017G | Continuation remains open. | OPEN | DERIVED | [Proof](../03-research/phase-3017-waiting-identifiability/LAW.md) |
+| FR3018A | Conditional ideal experiment. | CONDITIONAL | DERIVED | [Proof](../03-research/phase-3018-failure-register/LAW.md) |
+| FR3018B | Absolute phase identifiable. | PROVED | DERIVED | [Proof](../03-research/phase-3018-failure-register/LAW.md) |
+| FR3018C | Continuous bounded offsets identifiable. | PROVED | DERIVED | [Proof](../03-research/phase-3018-failure-register/LAW.md) |
+| FR3018D | Distance at most square root of N times squared gap. | NO-GO | DERIVED | [Proof](../03-research/phase-3018-failure-register/LAW.md) |
+| FR3018E | 200 blocks fail on the close pair. | NUMERICAL | DERIVED | [Proof](../03-research/phase-3018-failure-register/LAW.md) |
+| FR3018F | Parametric upper rate for fixed calibrated inputs. | PROVED | DERIVED | [Proof](../03-research/phase-3018-failure-register/LAW.md) |
+| FR3018G | Useful finite-shot diagnostic open. | OPEN | DERIVED | [Proof](../03-research/phase-3018-failure-register/LAW.md) |

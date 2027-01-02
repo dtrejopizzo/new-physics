@@ -1,0 +1,46 @@
+# Delayed basis memory for a continuous electronic coherence
+## Record check
+[Design](DESIGN.md), [screen](bibliography/), [classical sign example](../phase-2940-compressed-context/LAW.md), [early disclosure](../../02-foundations/LATE-SIGN.md), [loader](../phase-2927-charge-loader/LAW.md). Reopen 2940-7 by introducing a trusted late command. This is a different experiment from passive tomography with public settings. Budgets and thermal gap selected after analytic screening.
+
+## LA2941A · CONDITIONAL · Experiment and resources
+Use the four synchronized continuum lanes and linear capture of [2925](../phase-2925-thermal-emitter/LAW.md) with inaccessible loss ports, comparison reset empty, p≥.9, η between .5 and .64. The common transmission is physically upstream of either receiver. Use CL2927 with exact entangling angle and fixed common phase φ. Permit additional fixed coherence attenuation so the effective complex multiplier u after storage satisfies .99≤|u|≤1. Storage preserves charge, and any storage attenuation is identical for both late bases and for references and targets. Assume no logical phase rotation after encoding (or a known corrected one). At the hard point take ideal storage and φ=0. Use 72500 attempts, four binary occupations per attempt, 5000 references and 31250 targets per coordinate j=1,2. Each fresh reference has z=1, each target has the same unknown z=x+iy, |z|≤R=.12.
+
+Before emission privately encode as follows. Rotate the logical phase by −π/2 for j=2, then independently apply either identity or logical X with equal probabilities and forget the coin. This averages a complex coherence with its conjugate. The unknown phase and any source dephasing occur before this operation. Add a private fair sign ξ by a possible π rotation and send the remaining real component on a private fair logical axis K=X or Y by a possible π/2 rotation. Logical X exchanges the two rails on each arm simultaneously, preserving the ordering of the two electrons by arm. Number phases and rail swaps can use the bounded pulses of CL2927B (at most three phase slots and one parallel swap slot, padding all branches equally). Assume no command leakage by timing, environment, source labels or phase coins. Neither receiver ever gets the forgotten coin.
+
+At the deadline the immediate receiver may perform any POVM on the current four captured modes, with independent auxiliaries, adaptive classical history and unlimited classical output. Only classical data may survive the deadline. The stored receiver retains the modes. Reveal K after the deadline, require a binary response before revealing ξ, and charge failures. Each attempt finishes before the next. In the comparison, both parties may be given a trusted nondemolition flag indicating survival of both particles. It can be inferred by the honest receiver from the final occupation sum. Independent verification of the flag for an untrusted receiver is an additional assumption for F. No collective memory across attempts, advance key or preshared quantum bypass is admitted.
+
+## LA2941B · PROVED · Signal law and classical information ceiling
+In the vacuum comparison the successful code density before storage is (I+ξ t_j σ_K)/2, with t_j the jth component of the phase-rotated, source-attenuated z. This follows by A. The success probability s=pη²≥.225 is independent of settings. Losing either particle destroys the off-diagonal term and leaves equal populations, so other sectors carry no parameter information. On success the stored receiver measures XX for K=X or XY for K=Y using local rail rotations and occupation differences. Restricted to 00,11 these products act as the respective logical Pauli matrices. The product multiplied by ξ has mean the jth component of uz.
+
+For the immediate lower bound use s=.225, ideal coherence and known nuisances. Even allowing full classical outcomes at estimation, write the compressed POVM as w(dm)(I+m·σ), with w the half-trace probability measure and |m|≤1 by positivity. Given K,ξ the density is 1+ξ θ_j m_K relative to w, θ=(x,y). Average the Fisher trace over sign and axis to obtain
+
+    ∫ Σ_{k=X,Y} m_k²/[2(1−θ_j²m_k²)] dw ≤ 1/[2(1−R²)].
+
+The axis is unknown when choosing the POVM. The same bound applies conditionally at each past history. Multiplying by s and summing is valid by orthogonality of conditional scores, even granting all N attempts as targets. The stored receiver instead has unit conditional information at zero on the requested coordinate. A projective X receiver already saturates the averaged classical trace ceiling at zero. No bound here applies to receivers keeping coherent side information.
+
+## LA2941C · PROVED · Immediate minimax floor
+Use disk density 3(1−|θ|²/R²)²/(πR²). Its integrated squared log-gradient is 24/R² by radial integration (the variable |θ|²/R² has density 3(1−t)²). Integrating by parts against the joint record and prior gives expected inner product of estimation error with joint score equal to two, since the prior vanishes on the boundary. The score has mean-square norm at most Ns/[2(1−R²)]+24/R² by B and conditional centering. Cauchy–Schwarz gives risk at least four divided by this quantity. Projection onto the disk allows bounded estimates and the conditional densities are differentiable with denominators bounded away from zero. This bound includes measure-and-prepare channels: even revealing their full classical intermediate record permits simulation of later response statistics.
+
+## LA2941D · PROVED · Paid quantum estimate
+Use successful signed products to form complex empirical means U on references and B on targets from the two coordinates separately. If a reference count is below 900, either target count zero, or |U|<a=.8, return zero. Otherwise project B/U onto the disk. Conditional on counts the means are independent with expectations u and uz. Let g=.99. Count failures cost probability at most
+
+    2 exp(−(5000s₀−900)²/(2·5000s₀))+2 exp(−31250s₀),   s₀=.225,
+
+by binomial Chernoff. For acceptable counts let X be the component of U in direction u. Hoeffding along that direction gives Pr(X<a)≤exp(−900(g−a)²/2). On X≥a, condition on U. Centering of B eliminates the cross term in |B−Uz|². The contribution of the reference error is at most R² E|U−u|²/a². For the target term bound 1/|U|² by 1/X² and Taylor expand at |u|. The quadratic upper polynomial is
+
+    1/|u|²−2(X−|u|)/|u|³+3(X−|u|)²/a⁴.
+
+It is nonnegative everywhere by its discriminant, so its unrestricted expectation is an upper bound, with linear term zero. Write I(n)=1/[(n+1)s₀]+3/[(n+1)s₀]². Averaging the reciprocal counts as in MR2937C bounds each complex variance contribution by 2I(n). The product of target and reference variance bounds factors by independence of counts. Thus the good contribution is at most
+
+    2I(31250)[1/g²+6I(5000)/a⁴]+2R² I(5000)/a².
+
+Charge the bad events by 4R². The radial event is a proof device only.
+
+## LA2941E · NUMERICAL · Thermal separation
+[Exact replay](checks/control.py) and [output](experiments/control.txt) charge ε=8N exp(−25)+10^−8 by CL2927F and TE2925E. The original gap of 20 k_B Θ gave overlapping risk bounds (about .000333 lower and .000404 upper). Require instead at least 25 k_B Θ per auxiliary level. Subtract 4R²ε in C and add it in D. Immediate minimax risk exceeds .000401 while the stored procedure has worst-case risk below .000335. These are separate bounds, not exact risks. The operating point assumes coherent storage through the announcement and ideal control, without a priced physical delay.
+
+## LA2941F · PROVED · Same references test classical retention
+With trusted flags, use the same 10000 references and reject classical retention if both counts are ≥900 and |U|≥.90. Every accepted event needs a reported sign, with omissions replaced by a fixed sign. For any immediate receiver the two sign-conditioned outcome probabilities differ linearly in m_K. After averaging ξ and K the expected signed response in either coordinate has absolute value ≤∫(|m_X|+|m_Y|)dw/2≤1/√2 even granting perfect input contrast. This holds given arbitrary earlier classical records. Condition on the independent flag schedule. For each of 16 evenly spaced directions, the predictable projected mean contribution is ≤1/√2 by Cauchy–Schwarz. The projected martingale fluctuations obey Hoeffding with squared weight sum ≤1/900. The nearest direction has cosine >.98. Thus false rejection is bounded by 16 exp(−900(.98·.90−.708)²/2)+ε, below .000028. Under A the miss bound is the reference count tail plus exp(−900(g−.90)²/2)+ε, below .026130. The test is source- and timing-dependent. It does not establish Bell nonlocality or failure of arbitrary classical tables with leaked keys.
+
+## LA2941G · NO-GO · Timing control
+If K arrives early, measure the appropriate product immediately and retain the classical answer. Additional known attenuation can be simulated by sign flips. This reproduces the ideal stored record at the hard point. Also, if direct access to the unencoded state is allowed, the receiver can choose the desired coordinate at once. The separation prices late basis access in a controlled source protocol, not a universal gain over conventional tomography. Next price storage duration, response and independently trustworthy acceptance flags.

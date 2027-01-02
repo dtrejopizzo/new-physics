@@ -1,0 +1,10 @@
+mean upper milli 53177 cap 57
+mean upper milli 273182 cap 288
+overflow ppm upper 1
+bias upper ppm 11722
+short ppm upper 66
+alignment ppm upper 7636
+angles ppm upper 434
+miss ppm upper 112
+false ppm upper 21003
+combined ppm upper 8247

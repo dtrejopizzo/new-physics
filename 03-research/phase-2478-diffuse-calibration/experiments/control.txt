@@ -1,0 +1,1 @@
+497 partitions and 99 scale comparisons passed

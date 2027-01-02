@@ -1,0 +1,8 @@
+frequencies [(-2, 0), (-2, 2), (-1, -1), (-1, 1), (0, -2), (0, 0), (0, 2), (1, -1), (1, 1), (2, -2), (2, 0)]
+Parity mean 73337 81469
+Parity contrast 276268 306900
+Walsh mean 41619 57109
+Walsh contrast 20809 28555
+crossover 0 1284168 1957479
+crossover 2 9675129 14747954
+Minimax cyclic step (14, 11, 14)

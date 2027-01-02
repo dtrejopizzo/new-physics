@@ -1,0 +1,1 @@
+100000-slot floor 56809/244140625 direction inverse and mean checks OK

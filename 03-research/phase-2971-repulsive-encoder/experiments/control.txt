@@ -1,0 +1,2 @@
+slope lower 8170498336221968952459821/12800000000000000000000000 TV < 1e-8, joint failure < .05, radius < .083
+per lane peak <= 600, slew <= 110000000 in normalized units

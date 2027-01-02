@@ -1,0 +1,3 @@
+phase speed < 1, variation < 4.44
+minimum kernel probability exceeds 0.001: 276567463/149242537500
+paid RMS < 0.0183

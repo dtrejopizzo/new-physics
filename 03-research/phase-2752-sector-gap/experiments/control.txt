@@ -1,0 +1,3 @@
+determinant volume retained [324, 3775, 1154]
+Gram score retained [611, 319, 224]
+minimum margin millionths and indices (6168, 67, 97)

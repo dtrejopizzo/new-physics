@@ -1,0 +1,6 @@
+57883 35968
+Bounds per million 17344 3820 1372 38777 39476
+exact shortage with angular tail 8276
+combined alternative 47752
+joint upper per million 36927
+Acceptance coefficients [(0, 6), (2, 8), (4, 16)]

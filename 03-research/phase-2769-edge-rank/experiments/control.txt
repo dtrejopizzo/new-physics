@@ -1,0 +1,1 @@
+intervals 576 absolute cross determinant times 1e9 exceeds 130

@@ -1,0 +1,2 @@
+t 1/4 fixed-frequency conditional cost 12 full cost 28/3
+t 1/2 fixed-frequency conditional cost 6 full cost 5

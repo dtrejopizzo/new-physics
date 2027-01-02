@@ -1,0 +1,2 @@
+grid index 51607 gap floor ppb 1460138
+fixed design deficiency ppb 1455038 1475239

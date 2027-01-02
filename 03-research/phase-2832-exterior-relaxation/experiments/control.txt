@@ -1,0 +1,3 @@
+relaxation and ideal ceiling billionths 32618204 32095400
+tails L2 and weighted, feedback and error in billionths 23973 57233610 1243 28816
+boosted ideal, finite ceiling billionths 32097486 32534875

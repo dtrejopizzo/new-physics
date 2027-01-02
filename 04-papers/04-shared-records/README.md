@@ -1,6 +1,6 @@
-# What survives a shared quantum record?
+# Quantum Uncertainty and Electron Phase Reconstruction from Shared Measurement Records
 
-Read the [15-page working paper](main.pdf), its [standalone source](main.tex), then the [complete question and outcome register for phases 001–2016](../../03-research/README.md). Working synthesis, independent proof and priority review pending. This synthesis is an exception requested before the four publication gates have passed. It is not a journal submission.
+Read the [27-page working paper](main.pdf), its [standalone source](main.tex), then the [complete question and outcome register for phases 001–3018](../../03-research/README.md). Working synthesis, independent proof and priority review pending. This synthesis is an exception requested before the four publication gates have passed. It is not a journal submission.
 
 ## Result and provenance
 
@@ -13,6 +13,18 @@ Theorem 6.1 states the finite-curvature equality test for one common delayed ins
 * Finite transfer, collective comparison, decision sufficiency and paired packets — [1954](../../03-research/phase-1954-testing-profile/), [1999](../../03-research/phase-1999-attainable-orientation/), [2000](../../03-research/phase-2000-restriction-equality/), [2001](../../03-research/phase-2001-common-return/), [2016](../../03-research/phase-2016-paired-fibres/).
 
 See [audit](../../05-meta-and-planning/27-PILLAR-I-AUDIT.md), [handoff](../../05-meta-and-planning/29-PILLAR-I-HANDOFF.md), [claim ledger](../../05-meta-and-planning/CLAIMS.md) and [attempts](../../05-meta-and-planning/ROUTES-INDEX.md). The earlier handoff's GS access note is historical.
+
+## Revision 2 · 2 January 2027
+
+Expanded the 15-page 31 December working draft. Theorem 6.1 retains the algebraic equality criterion. Sections 8–10 add sharp signed-count tests, a continuum inverse, erasure calibration, the failed-register reconstruction and the restricted downstream comparison. Theorem 10.1 gives a direct Dirichlet projection argument for Lipschitz scores. Theorem 10.3 separates its statistical proof from the transit model inputs.
+
+Read the [source and priority note](SOURCE-CHECK.md) before citing the erasure optimum. Internal scope decisions for [I](../../05-meta-and-planning/29-PILLAR-I-HANDOFF.md), [II](../../05-meta-and-planning/38-PILLAR-II-HANDOFF.md) and [III](../../05-meta-and-planning/37-PILLAR-III-HANDOFF.md) are distinct from independent review. The [IV audit](../../05-meta-and-planning/42-MATCHED-AUDIT.md) records the hardware and comparator limits.
+
+* Unconditional Gaussian and local witness, Section 8 — [091](../../03-research/phase-091-paired-mixture-witness/), [2633](../../03-research/phase-2633-repulsive-witness/), [2767](../../03-research/phase-2767-weighted-nulls/).
+* Calibrated packet, reference and inverse, Section 9 — [2634](../../03-research/phase-2634-packet-windows/), [2763](../../03-research/phase-2763-shared-tangents/), [3010](../../03-research/phase-3010-distributed-reference/), [3017](../../03-research/phase-3017-waiting-identifiability/), [3018](../../03-research/phase-3018-failure-register/).
+* Coupling, edge and thermal controls, Section 10 — [2768](../../03-research/phase-2768-edge-slew/), [2769](../../03-research/phase-2769-edge-rank/), [2770](../../03-research/phase-2770-coupling-price/), [2772](../../03-research/phase-2772-thermal-retention/), [2791](../../03-research/phase-2791-priced-response/).
+* Direct comparison and imposed transit, Section 10 — [2975](../../03-research/phase-2975-direct-comparison/), [2989](../../03-research/phase-2989-joint-budget/), [2990](../../03-research/phase-2990-static-transit/), [2991](../../03-research/phase-2991-transit-energy/).
+* Readout limitations and error tests, Sections 9–10 — [3012](../../03-research/phase-3012-rail-compression/), [3013](../../03-research/phase-3013-timed-register/), [3014](../../03-research/phase-3014-exchange-fold/), [3015](../../03-research/phase-3015-exchange-randomization/), [3016](../../03-research/phase-3016-symmetric-wrappers/).
 
 ## Source checks and build
 

@@ -1,0 +1,2 @@
+# Bibliography
+2027-01-01. Project/context hybrid instrument, hybrid memory and partial measurement search surfaced [072](../../phase-072-hybrid-memory/FINAL-MEMO.md) and [1433](../../phase-1433-graded-information/FINAL-MEMO.md). Cached GS physics index 1828-physics-audit.md partial measurement and noisy storage title screen surfaced 2006.13970. No external theorem used. Priority and full text open. Read after design.

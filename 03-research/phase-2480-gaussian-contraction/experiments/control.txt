@@ -1,0 +1,1 @@
+78 exterior grids and 199 exponent checks passed

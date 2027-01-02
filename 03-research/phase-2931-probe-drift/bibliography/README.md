@@ -1,0 +1,4 @@
+# bibliography
+Phase 2931 local bibliography for probe drift. Read after design.
+
+2027-01-02. GS cached physics title query pulse errors and robust pulses. Queried idx/2308 and retrieved tex/2308/arXiv_src_2308_064.tex.tar.xz, 2308.08691/main.tex SHA256 8037bc3d71c48fd1dd5ed304016f9954d9e7e43c02dec0a52efc97fb389e5ff7. Ido Kaplan, Haim Suchowski and Yaron Oz, [Correlation Thresholds For Effective Composite Pulse Quantum Error Mitigation](https://doi.org/10.48550/arXiv.2308.08691), 2023 preprint, revision unspecified. CITED / KNOWN — abstract and lines 75–85 discuss correlation assumptions in composite segmentation. Full source retrieved, targeted inspection. Here the random matrix rows are independent before rank conditioning and pulse parameters may be shared across rows. No hardware bound or priority inferred.

@@ -1,0 +1,4 @@
+separate action ceilings 25 100/3 joint 50/3
+illustrative mesh 10000000 inflation ceiling ppm 11662
+illustrative mesh 100000000 inflation ceiling ppm 1167
+illustrative mesh 1000000000 inflation ceiling ppm 117

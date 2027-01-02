@@ -1,0 +1,2 @@
+# bibliography
+Phase 2391. After design. 2027-01-01 local GS physics index /tmp/1828-physics-audit.md, differential phase and collective dephasing title searches. Kukita, Matsuzaki and Kondo (2021), Heisenberg-limited quantum metrology using collective dephasing [preprint](https://arxiv.org/abs/2103.11612), related topic only. Local routes, project and context searched for simultaneous reference and differential interferometry. [1277](../../phase-1277-matched-reference-separation/FINAL-MEMO.md) already prices reference matching. Full sources and priority open.

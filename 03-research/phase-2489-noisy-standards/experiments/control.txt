@@ -1,0 +1,2 @@
+1350 rational transmission and budget checks passed
+32 exact square-root contrasts passed

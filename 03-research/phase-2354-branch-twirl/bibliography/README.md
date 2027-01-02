@@ -1,0 +1,2 @@
+# bibliography
+Phase 2354. After design. 2027-01-01 local GS physics snapshot 1828-physics-audit.md screened for randomized compiling and Pauli twirls. Akel Hashim et al., [Randomized compiling for scalable quantum computing on a noisy superconducting quantum processor](https://arxiv.org/abs/2010.00215), 2020, title metadata only. Different application. Full texts, live refresh and independent priority pending.

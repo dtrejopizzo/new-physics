@@ -1,0 +1,5 @@
+queries 10000 testing error lower millionths 460042
+queries 100000 testing error lower millionths 374845
+necessary queries 1959161
+necessary transmission ppm lower 998725
+direct counting sufficient queries 18000000

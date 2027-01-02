@@ -1,0 +1,3 @@
+noise upper / 10^12 9958918
+coherent upper / 10^12 17115701
+total upper / 10^12 1592938813

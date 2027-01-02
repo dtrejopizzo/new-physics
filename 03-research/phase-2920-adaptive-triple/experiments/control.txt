@@ -1,0 +1,5 @@
+transmission, fixed, adaptive, complete 2/5 1/10 13/100 4/25
+transmission, fixed, adaptive, complete 1/2 1/6 5/24 1/4
+transmission, fixed, adaptive, complete 4/5 8/15 44/75 16/25
+transmission, fixed, adaptive, complete 1 1 1 1
+risk floor and ceiling times 1e9 185309 181281

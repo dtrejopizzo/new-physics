@@ -1,0 +1,6 @@
+risk lower billionths 2065215
+risk ratio floor thousandths 1034
+local information lower thousandths 458032
+local rival upper thousandths 394691
+local ratio floor thousandths 1160
+routing layers, dimensionless duration 30 21/10

@@ -1,0 +1,2 @@
+# Bibliography
+2027-01-01. Project/context collective early, early compression and delayed monitor search found [930](../../phase-930-noisy-environment-monitor/FINAL-MEMO.md) and 2609. Cached GS physics index 1828-physics-audit.md Fisher information channels and measurements title search found 2003.03015 and 2003.08373. No external theorem used. Full text, measurement-channel additivity and priority review open. Read after design.

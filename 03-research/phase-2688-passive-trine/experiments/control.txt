@@ -1,0 +1,3 @@
+twice slopes before division by six: [(-1, 1), (-1, -2), (2, 1)]
+[[6, -3, -3], [-3, 6, -3], [-3, -3, 6]]
+Gram, eight word norms and two drift moments OK

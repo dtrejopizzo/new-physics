@@ -1,0 +1,2 @@
+91999 count inequalities; scaled paired risk < 0.00003754
+scaled separate lower > 0.00003818; ratio < 0.984

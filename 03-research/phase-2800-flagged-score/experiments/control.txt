@@ -1,0 +1,4 @@
+y 0 local joint envelope ppm floors 229461 390838 418842
+y 1/2 local joint envelope ppm floors 255402 521118 692632
+y 3/4 local joint envelope ppm floors 297433 893345 1274886
+path 37/125 risk billionths lower 167948

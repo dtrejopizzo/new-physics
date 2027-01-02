@@ -1,0 +1,2 @@
+fair threshold in (.601,.602), fixed fallback crossing in (.585,.586)
+station survival 391/400 risk < .024, each local error < .00008

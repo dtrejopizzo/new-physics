@@ -1,0 +1,1 @@
+risk upper 1/490 false alarm < .0005, miss < .0002, electrons 96000

@@ -1,0 +1,4 @@
+slots 3 selected row exposure power 5
+slots 5 selected row exposure power 9
+slots 7 selected row exposure power 13
+triangle 01,02 minimum electron counts 5 4

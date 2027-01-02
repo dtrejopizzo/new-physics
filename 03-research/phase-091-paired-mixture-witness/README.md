@@ -21,3 +21,5 @@ CLOSED
 ## Reading order
 
 [Design](DESIGN.md), [sources](bibliography/), [proof](FINAL-MEMO.md), [checks](checks/), [experiments](experiments/).
+
+Discussed in [Paper 04](../../04-papers/04-shared-records/).

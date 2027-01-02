@@ -1,0 +1,42 @@
+# Information at the first accessible charge relation
+## Record check
+[Design](DESIGN.md), [screen](bibliography/). Reopen [CR2490D–E](../phase-2490-charge-relations/LAW.md) at its joint threshold, allowing phase noise. The pilot resource here exceeds [RD2417](../phase-2417-replica-drift/LAW.md)'s ordinary pair standard.
+
+## CV2491A · CONDITIONAL · Experiment
+Fix Q≥2, R=2Q−1 replicas per trial and k=2Q² compatible counters. Prepare the equal mixture of (O+A)/√2 and (B+exp(iφ) C)/√2 on each replica. O is vacuum and A,B,C are disjoint determinants of sizes 2Q,2,2Q. The target is exp(iθ), θ=Qφ modulo 2π, with squared chord loss. Apply iid rail rotations exp(iαN/2) with a common unknown stationary angle law, then an independent uniform common charge twirl per trial. Write a=E exp(iQα), b=E exp(i(Q−1)α), v=|a|^(Q−1)|b|^Q, ψ=arg(b^Q conjugate(a)^(Q−1)). Assume v≥v₀ with 0<v₀≤4^(−R) for the worst-case lower bound.
+Use independent vacuum capture of equal survival η on each occupied orbital, 0<η≤1, with ideal passive operations after capture. CR2490D's compact positive-band realization permits equalization to any positive survival no larger than the smallest restricted Gram eigenvalue by mixing normalized captured modes with independent vacuum and discarding complementary ports. This assumes known mode shapes and controlled equalization. There is no uniform lower bound on that eigenvalue. Allow N_s signal trials and M separate trusted trials of the same mixture at φ=0 with the same jitter law and survival η_p>0. No joint mixing of pilots with signals. Survival values need not enter the phase estimator. Trial counts refer to R-copy bundles. Constants below may depend on Q.
+
+## CV2491B · PROVED · Exact phase blocks
+The single-copy diagonal probabilities after capture on O,A,B,C are respectively
+    d₀=[1+2(1−η)^(2Q)+(1−η)²]/4, d_A=d_C=η^(2Q)/4, d_B=η²/4.
+Partial determinants also occur. Loss cannot leave a coherence between partial determinants because the two sides of each original coherence share no occupied orbital. The surviving |A⟩⟨O| and |C⟩⟨B| coefficients are a η^Q/4 and exp(iφ)b η^(Q+1)/4. This follows by expanding each incident creator into transmitted and lost modes and matching the environment strings.
+By the integer relation of CR2490D the only θ-dependent entries use every rail. For each choice S of Q−1 rails the strings X=(A on S,B elsewhere) and Y=(O on S,C elsewhere) have populations
+    p=η^k/4^R,    q=η^k (4d₀)^(Q−1)/4^R,
+and ⟨Y|ρ|X⟩=c exp(i(θ+ψ)) with c=v η^k/4^R, fixing the even rail order. These are disjoint reducing two-dimensional blocks. In X, changing a subset of A to O and B to C conserves charge only for the empty or complete change. The same holds in Y in reverse. The remaining block depends on |a|,|b| and η but on neither phase, since all other balanced products have zero net multiplicity for each harmonic. There are H=binomial(R,Q) such blocks.
+
+## CV2491C · PROVED · Information and a passive measurement
+For the combined angle θ+ψ the symmetric logarithmic derivative on each block is 2ρ'/(p+q), where prime denotes angular derivative. Indeed the off-diagonal derivative anticommutes with the off-diagonal part and its anticommutator with the diagonal is (p+q)ρ'. Set it to zero elsewhere. Its squared expectation is therefore
+    J(η)=4H c²/(p+q).
+This upper bounds every classical Fisher information by Cauchy applied to the real trace derivative of each effect, and the local spectral measurement of the derivative operator attains it with unrestricted effects. In particular J is comparable to v² η^k at fixed Q. The two-angle quantum information matrix for independent signal and pilot trials is
+    N_s J(η) [[1,1],[1,1]] + M J(η_p) [[0,0],[0,1]]
+in coordinates (θ,ψ) at fixed magnitudes. Scores commute since each contribution is on a separate trial and the two signal derivatives coincide. The inverse effective information for θ is 1/(N_s J(η))+1/(M J(η_p)) when both are positive. This is a local benchmark, not an assertion of passive saturation.
+Choose one pair X,Y and order their disjoint occupied orbitals x_i,y_i for i=1,...,k. Measure occupations on (x_i+z_i y_i)/√2 with independent uniform cube roots z_i. Multiply the all-click indicator by 2^k times the Fourier character isolating the desired off-diagonal, correcting the deterministic determinant sign. Indeed the exterior expansion of the two k-fold wedges leaves exactly one term with the selected exponent at every slot. The resulting normal monomial replaces all X orbitals by Y or conversely. Its expectation equals the corresponding critical entry: on each rail the required annihilated set is the full A or C (or the adjoint assignment), and the only available off-diagonal connects the designated two determinants. No common occupied spectators occur in that coherence. Choose conjugation to give mean c exp(i(θ+ψ)).
+Uniform attenuation commutes with passive rotations. All k selected modes must survive, so the indicator mean is ≤η^k for each setting and the complex score second moment ≤4^k η^k. The derivative of its expectation has magnitude c. Cauchy on the score against the likelihood derivative gives passive Fisher information ≥c²/(4^k η^k) including the recorded random settings. Thus the passive order agrees with the unrestricted one. The constants are not uniform in Q.
+
+## CV2491D · PROVED · Global circle risk
+Normalize the independent signal and pilot score averages to unit modulus with arbitrary convention at zero. Multiply the signal result by the conjugate pilot result. Normalization at a nonzero mean costs at most twice the absolute error divided by the mean modulus by triangle inequality. By C and bounded loss the risk is at most a Q-dependent constant times
+    min(1, 1/(N_s η^k v₀²) + 1/(M η_p^k v₀²)).
+A missing budget gives an infinite reciprocal. This bound uses all failed trials and requires no postselection oracle.
+For the reverse inequality put h=v₀^(1/R)≤1/4. The density
+    [1+2h cos(Qα−β)+2h cos((Q−1)α)]/(2π)
+is nonnegative and yields a=h exp(iβ), b=h. To vary θ alone hold β fixed. To change θ by Δ while keeping the signal state identical, also change β by Δ/(Q−1). All other entries remain fixed by B. This second comparison changes only the pilot state.
+For either affected trial type the squared Frobenius distance between density square roots is ≤C_Q η^k v₀² Δ² with the appropriate survival. Indeed both critical matrices have minimum eigenvalue ≥p−c≥p/2 by the small visibility choice. The square-root Sylvester bound in FD2460B applied only to these blocks gives the claim. Product square-root distances squared add as upper bounds since the overlaps multiply and lie in [0,1]. Total variation after any measurement is bounded by this root distance by reverse triangle on square-root effects and Cauchy. Take Δ a sufficiently small Q-dependent constant times the minimum of one and the inverse square root of the affected effective trial count. Then variation is at most 1/2 and nearest-point testing gives a constant times Δ² in squared chord risk. Taking the larger comparison proves the matching order, even granting collective decoding of the twirled trials.
+
+## CV2491E · PROVED · Physical reading
+For Q=2 the first observable angle is 2φ, R=3 and k=8. At fixed visibility reducing η from one to one half cuts the mean number of surviving all-click events for a fixed setting by exactly 256 under uniform thinning. The risk law charges inverse eighth-power survival rather than inverse sixteenth-power survival because the score variance also decreases. This is an asymptotic order for the stated source, not a numerical prediction of the optimal detector's shot count.
+
+## CV2491F · NO-GO · Ordinary pair pilots
+In D's second comparison the first Fourier moment of the jitter law stays fixed: it is h for Q=2 and zero for Q>2. Therefore even unlimited independent pilots supported on vacuum and one pair per rail see the same delivered state after jitter, including before common twirling. The signal laws coincide for distinct target phases. Such pilots alone cannot guarantee consistency for this family. At v=0 the signal itself is phase blind by B, even with a known law.
+
+## CV2491G · NUMERICAL · Checks
+[Exact controls](checks/control.py) verify the combinatorics, positivity and survival powers. Sharp passive constants, correlated jitter and interacting backgrounds remain open. Independent priority has not been established.

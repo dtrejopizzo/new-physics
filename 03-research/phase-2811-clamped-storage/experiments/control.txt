@@ -1,0 +1,3 @@
+24 ppm d2 one info 3944 67660 37311 gram 1012 peak2 136 slew2 32163
+combined error upper trillionths 5730573
+finite risk upper billionths 2026006

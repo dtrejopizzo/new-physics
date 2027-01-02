@@ -1,0 +1,2 @@
+100 information upper ppm 17608 double probability floor ppm 10201
+85 information upper ppm 18069 double probability floor ppm 10120

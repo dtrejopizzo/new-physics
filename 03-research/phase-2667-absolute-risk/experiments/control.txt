@@ -1,0 +1,2 @@
+paid local ratio exceeds 56245/49996
+oscillation below 247/960000 risk fraction above 9154991/9216000

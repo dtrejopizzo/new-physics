@@ -1,0 +1,2 @@
+# Bibliography
+Local 2828 bibliography for storage. Read after design. 2027-01-02 GS cached physics title screen for cryogenic waveform, passive quantum memory and Fourier uncertainty principle. Thermal perturbative stability of passive memories is a different task. Reuse [clock reference](../../phase-2823-command-clock/bibliography/). No imported result. Priority open, especially quantitative inequalities for exponential sums.

@@ -1,0 +1,1 @@
+fixed radius 4/47 adaptive lower bound 1121580100000/4354212371047

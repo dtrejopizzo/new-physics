@@ -1,0 +1,2 @@
+score error upper 178207623/6699218750 mismatch upper 121715806509/1339843750000
+energy per electron upper 1225070001/3500

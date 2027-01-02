@@ -1,0 +1,4 @@
+# bibliography
+Phase 2943 local bibliography for spherical challenge. Read after design.
+
+2027-01-02. GS cached physics titles searched for steering, losses and detection loopholes. Retrieved idx/2202 and tex/2202/arXiv_src_2202_092.tex.tar.xz, 2202.09294/main.tex SHA256 fbc95233ed6946231a7b8910a62333a9109c4c3e53fda4fe9fbfca7789f84e62. Vatshal Srivastav, Natalia Herrera Valencia, Will McCutcheon, Saroch Leedumrongwatthanakun, Sébastien Designolle, Roope Uola, Nicolas Brunner and Mehul Malik, [Noise-Robust and Loss-Tolerant Quantum Steering with Qudits](https://doi.org/10.48550/arXiv.2202.09294), 2022 preprint, revision unspecified. CITED / KNOWN — lines 83–86 and 130 discuss a high-dimensional photonic steering experiment. Full source retrieved, targeted comparison only. Closely related loss-dependent qubit steering bounds and the classical cap strategy require full historical priority review. No novelty claim for spherical geometry.

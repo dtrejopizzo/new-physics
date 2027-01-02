@@ -1,0 +1,3 @@
+# Gaussian comparison
+Read after design. On 2027-01-01 searched the GS physics index (1828-physics-audit cache) for Gaussian fermion testing, trace distance and distinguishability. Retrieved full arxiv-version-main-with-appendix.tex from gs://arxiv-kb-tex/tex/2409/arXiv_src_2409_067.tex.tar.xz SHA256 d2a6a837dc7ad77fda80a0b4feb4c08ea5a8fb291a59baf2dd73effadb5abd07 (revision unspecified).
+CITED / KNOWN — Xingjian Lyu and Kaifeng Bu, Fermionic Gaussian Testing and Non-Gaussian Measures via Convolution, 2024 [preprint](https://arxiv.org/abs/2409.08180), Wick's theorem lemma, TeX lines 1425–1431. Comparator for the moment expansion. Targeted section check only. Priority on conditional orbital rotations, adaptive discrimination and fermionic receivers remains open.

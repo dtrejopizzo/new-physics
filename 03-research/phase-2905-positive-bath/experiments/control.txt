@@ -1,0 +1,9 @@
+risk coefficient 23595/4
+a, eta, filter cap, coefficient over N 1 1 1 6000
+a, eta, filter cap, coefficient over N 1 1 10 600000
+a, eta, filter cap, coefficient over N 1 4/5 1 7500
+a, eta, filter cap, coefficient over N 1 4/5 10 750000
+a, eta, filter cap, coefficient over N 1/64 1 1 24576000
+a, eta, filter cap, coefficient over N 1/64 1 10 2457600000
+a, eta, filter cap, coefficient over N 1/64 4/5 1 30720000
+a, eta, filter cap, coefficient over N 1/64 4/5 10 3072000000

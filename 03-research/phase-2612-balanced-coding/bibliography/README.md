@@ -1,0 +1,2 @@
+# Bibliography
+2027-01-01. Project/context balanced hidden axes, equal axis probabilities and repetition encoding search found [1723](../../phase-1723-diagonal-refresh/FINAL-MEMO.md) and 2611. GS cached physics index 1828-physics-audit.md metrology and error correction title search surfaced Practical Limits of Error Correction for Quantum Metrology (2101.02823). Full-text and priority audit open. No external theorem used. Read after design.

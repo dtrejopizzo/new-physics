@@ -1,0 +1,2 @@
+0 [[Fraction(3, 16), Fraction(3, 16)], [Fraction(1, 16), Fraction(1, 16)]] 3
+1/100 [[Fraction(88209, 486592), Fraction(88209, 493184)], [Fraction(9801, 179264), Fraction(297, 6016)]] 25209/7706

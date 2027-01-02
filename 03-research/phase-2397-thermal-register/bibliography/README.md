@@ -1,0 +1,2 @@
+# bibliography
+Phase 2397. After design. 2027-01-01 local GS physics snapshot /tmp/1828-physics-audit.md searched for detection loophole and detector efficiency. Sen et al. (2020) Detection loophole in measurement-device-independent entanglement witness [preprint](https://arxiv.org/abs/2004.09101), adjacent title only. Routes, context and project searched for thermal register, thermal dark and thermal readout. Full text and priority pending.

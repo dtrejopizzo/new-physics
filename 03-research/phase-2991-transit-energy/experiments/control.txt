@@ -1,0 +1,2 @@
+curvature < .00007, response > .107, signal risk > .77, joint risk < .015, ratio > 51
+carrier 25000000000000000000, excess energy < 4

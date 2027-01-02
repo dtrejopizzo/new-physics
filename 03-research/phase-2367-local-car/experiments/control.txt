@@ -1,0 +1,2 @@
+one line minimum sector 1 sufficient budget 1/200000000000
+one line minimum sector 2 sufficient budget 1/50000000000

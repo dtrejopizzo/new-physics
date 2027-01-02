@@ -1,0 +1,11 @@
+bias upper ppm 8050
+short ppm upper 1277
+alignment ppm upper 256
+angles ppm upper 298
+miss ppm upper 20254
+false ppm upper 7214
+combined ppm upper 22084
+7 success 63/64
+8 success 127/128
+9 success 255/256
+10 success 511/512

@@ -1,0 +1,4 @@
+# Bibliography
+Read after design. Phase 2719 bibliography for aperture access.
+
+2027-01-01 GS physics index cache 1828-physics-audit.md, collective measurement and multiparameter qubit estimation. CITED / KNOWN Yink Loong Len, Multiparameter estimation for qubit states with collective measurements: a case study (2021 [preprint](https://arxiv.org/abs/2109.07430), revision unspecified), full MPEfQS.tex fetched from gs://arxiv-kb-tex/tex/2109/arXiv_src_2109_043.tex.tar.xz SHA256 08e22ba1ce11be4c84daa2fc27152fcf3c0deda4425860c1f74f02deda37fc70. Lines 84–99 address planar radius and direction, so collective planar precision is prior art. Here use Cartesian center derivatives with unknown bath. See also [Suzuki](../../phase-2718-matched-packets/bibliography/). Local search scalar compression, isometric capture and off-band tangents. No exhaustive priority clearance.

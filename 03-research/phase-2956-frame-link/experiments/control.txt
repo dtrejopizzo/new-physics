@@ -1,0 +1,6 @@
+total TV upper ppb 11425
+reader residual upper ppb 39543 peak rate times T upper 599
+gain ppb 441704 size and miss upper ppm 10012 6246
+locally gauge invariant reader permille 40 priced floor ppm 738
+trials 99998 stored upper ppm 675 link failure ppm 14
+circular MSE ppb 2996235 combined upper ppm 705

@@ -1,0 +1,4 @@
+# bibliography
+Phase 2959 local bibliography for herald tangents. Read after design.
+
+2027-01-02. GS cached physics index /tmp/1828-physics-audit.md searched postselection metrology, Fisher information and nuisance parameters. GS idx/2412 to tex/2412/arXiv_src_2412_048.tex.tar.xz, 2412.04838/main.tex SHA256 8f851dfe04c425d98df7712b12728178b9e7769a49923857b3776dae1f80e937. Zi-Rui Zhong, Xia-Lin Su, Xiang-Ming Hu and Qing-Lin Wu, [Transfer of Fisher Information in Quantum Postselection Metrology](https://doi.org/10.48550/arXiv.2412.04838), 2024 preprint, revision unspecified. CITED Fig. 1 caption line 119 separates weighted branch terms and postselection information. Branch bookkeeping is prior art. Full source retrieved, targeted comparison only. No independent priority clearance on nuisance or Holevo results.

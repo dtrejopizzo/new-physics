@@ -1,0 +1,2 @@
+# bibliography
+Phase 2387. After design. 2027-01-01 GS local physics snapshot 1828-physics-audit.md, phase tracking title query. DiMario and Becerra (2020), [2007.02796](https://arxiv.org/abs/2007.02796), adjacent optical tracking title only. Routes, research and context searched for weak visibility, interpolated knots and joint slew. Live refresh and full source checks pending. Check nonlinear filtering sensitivity and orbit estimation before priority review.

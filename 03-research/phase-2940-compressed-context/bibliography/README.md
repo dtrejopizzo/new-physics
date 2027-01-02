@@ -1,0 +1,4 @@
+# bibliography
+Phase 2940 local bibliography for compressed context. Read after design.
+
+2027-01-02. Searched cached GS physics titles for temporal tomography, process shadows and randomized process measurements. Retrieved idx/2103 and tex/2103/arXiv_src_2103_087.tex.tar.xz, 2103.13973/main.tex SHA256 7f9e30ff9e759a6340a5ea17a7ff584fd500a96d8cd6e4e88323f98fbfaef325 and sup.tex 3c3d016f85060415d4f45766411d874f4a86e48738b5664ecad4f2892b467e92. Quoc Hoan Tran and Kohei Nakajima, [Learning Temporal Quantum Tomography](https://doi.org/10.48550/arXiv.2103.13973), 2021 preprint, revision unspecified. CITED / KNOWN — lines 130–135 introduce a recurrent reservoir approach to temporal tomography. Full source retrieved, targeted comparison. The polynomial zero test below is standard Schwartz–Zippel reasoning. Priority on randomized automata equivalence, hidden pattern search and compressed calibration is unresolved.

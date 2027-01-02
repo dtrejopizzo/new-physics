@@ -1,0 +1,1 @@
+202 Schur checks; balanced J=(9/8)I; trace inverse=16/9

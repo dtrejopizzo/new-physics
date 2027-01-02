@@ -1,0 +1,6 @@
+empty lower floor in billionths 97/100 641
+empty lower floor in billionths 9/10 442
+filled upper ceiling in billionths 1/125 593
+filled upper ceiling in billionths 1/250 297
+R floor ppm and empty D ceiling 789595 459/1000
+R floor ppm and empty D ceiling 712355 537/1000

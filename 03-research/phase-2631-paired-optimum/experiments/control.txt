@@ -1,0 +1,6 @@
+1 3/4 Lipschitz 1/2
+2 3/4 Lipschitz 4
+3 55/64 Lipschitz 33
+4 55/64 Lipschitz 320
+5 227/256 Lipschitz 3670
+6 227/256 Lipschitz 49008

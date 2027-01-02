@@ -1,0 +1,3 @@
+all weight polynomials match for M=4..14
+mean bound 869757/10000000000 spread charge 4054799/1600000000000
+upper risk in trillionths 1602438871

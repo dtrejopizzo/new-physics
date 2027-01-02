@@ -1,0 +1,3 @@
+# bibliography
+Phase 2477 local bibliography. Read after design.
+2027-01-01. Routes reviewed. Repository and 01-context searched for rectangular lift, bandwise lift and high-occupation orbitals before. ST2476, OB2466B and BT2468 supply the direct methods. GS physics snapshot /tmp/1828-physics-audit.md queried for low.rank.*tomography. Zhen Qin, Casey Jameson, Zhexuan Gong, Michael B. Wakin and Zhihui Zhu, [Optimal Allocation of Pauli Measurements for Low-rank Quantum State Tomography](https://arxiv.org/abs/2411.04452), preprint title lead only. No external theorem imported. Full-text comparison and independent priority open.

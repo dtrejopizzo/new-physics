@@ -1,0 +1,1 @@
+100 weights and 3200 quotient perturbations passed

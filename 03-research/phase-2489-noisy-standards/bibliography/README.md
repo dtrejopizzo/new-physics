@@ -1,0 +1,3 @@
+# bibliography
+Local phase 2489 bibliography. Read after design.
+2027-01-01. Routes reviewed. Repository and 01-context searched for noisy calibration port, bypass standard and upstream heralding. OS2488 is the direct comparator. GS physics snapshot /tmp/1828-physics-audit.md screened for detector.*efficien. Dario Gatto, Paolo Facchi and Vincenzo Tamma, [Heisenberg-limited estimation robust to detector inefficiency in a multi-parameter Mach-Zehnder network with squeezed light](https://arxiv.org/abs/2104.02417), preprint title lead only. No external theorem used. Full-text comparison and independent priority open.

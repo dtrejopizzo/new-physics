@@ -1,0 +1,4 @@
+540210 540211
+lines 1 necessary N for 95 percent success exceeds 12500000
+lines 2 necessary N for 95 percent success exceeds 312500000000000
+uniform overlap <= 1121753/25000000000 edge <= 27011/3125000000

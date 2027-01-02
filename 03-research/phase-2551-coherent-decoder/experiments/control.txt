@@ -1,0 +1,8 @@
+bias upper ppm 7619
+short ppm upper 370
+alignment ppm upper 247
+angles ppm upper 270
+miss ppm upper 18549
+false ppm upper 7214
+combined ppm upper 19435
+retained orbital and rejected sectors OK

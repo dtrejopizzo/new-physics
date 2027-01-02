@@ -1,0 +1,5 @@
+flag masses 13/25 4/25 8/25 pair probability per edge 1088/15625
+separate, routed, joint 3936256/322265625 139264/9765625 6234112/322265625
+leading reduction ppm floor 143493
+required squared overlap factor 961/1122
+normalized zero drift risk 9765625/104448

@@ -1,0 +1,4 @@
+# bibliography
+Phase 2960 local bibliography for noisy tangents. Read after design.
+
+2027-01-02. GS cached physics index /tmp/1828-physics-audit.md searched correlated readout, correlated measurement errors and readout error mitigation. GS idx/2106 to tex/2106/arXiv_src_2106_036.tex.tar.xz, 2106.05800/Measurement_Error_Smoothing_Paper.tex SHA256 0ab8f7c5322672d276adccdca73855af47ba54db4c858051af719f092ec09de3. Alistair W. R. Smith, Kiran E. Khosla, Chris N. Self and M. S. Kim, [Qubit Readout Error Mitigation with Bit-flip Averaging](https://doi.org/10.48550/arXiv.2106.05800), 2021 preprint, revision unspecified. CITED lines 57 and 68 discuss symmetrizing response by random bit flips. Full TeX retrieved, targeted comparison. Our rank argument uses the resulting effects without matrix inversion. No priority clearance.

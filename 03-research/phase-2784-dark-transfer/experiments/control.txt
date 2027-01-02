@@ -1,0 +1,1 @@
+peak GHz <169 | command <=224 | slew <=4400000 | e,d,exterior pass

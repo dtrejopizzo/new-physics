@@ -1,0 +1,4 @@
+# bibliography
+Phase 2942 local bibliography for untrusted flags. Read after design.
+
+2027-01-02. GS cached physics titles searched for detection loopholes and loss-tolerant memory. Queried idx/2004, retrieved tex/2004/arXiv_src_2004_031.tex.tar.xz, 2004.09101/natun-parichay.tex SHA256 01ceeeb6995bf23019b69cb38bc0ad83b10aa6e8c78485c4c6f1f555932bfb41. Kornikar Sen, Chirag Srivastava, Shiladitya Mal, Aditi Sen De and Ujjwal Sen, [Detection loophole in measurement-device-independent entanglement witness](https://doi.org/10.48550/arXiv.2004.09101), 2020 preprint, revision unspecified. CITED / KNOWN — abstract line 63 and discussion line 86 concern faulty detection in entanglement tests. Full source retrieved, targeted comparison. Here the claim is a timed single-attempt storage test with trusted inputs. No novelty inference. Compare [earlier memory source](../../phase-2941-late-axis/bibliography/).

@@ -1,0 +1,5 @@
+pilot plus TV ppm ceiling 2234
+response 2/3 empirical floor ppm 104578 risk upper ppm 9658
+response 9/10 empirical floor ppm 156930 risk upper ppm 5265
+response 1 empirical floor ppm 179367 risk upper ppm 4129
+zero fallback envelope ppm 14529

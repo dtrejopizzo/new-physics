@@ -1,0 +1,2 @@
+# bibliography
+Phase 2402. After design. 2027-01-01 local GS physics index /tmp/1828-physics-audit.md searched for quantum wires, coupled waveguides and screened Coulomb titles. Farout, Sever and Ikhdair (2020), Approximate solution of the time-dependent Kratzer plus screened Coulomb potential in Feinberg-Horodecki equation [preprint](https://arxiv.org/abs/2007.14799), keyword match only. Local routes, context and project searched for Yukawa, transverse width and guide geometry. No full text or priority clearance.

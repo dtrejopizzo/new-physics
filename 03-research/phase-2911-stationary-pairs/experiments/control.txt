@@ -1,0 +1,8 @@
+cos, vacancy, singles, center Fisher along selected axis -1 67/400 641/2500 4489/64100
+cos, vacancy, singles, center Fisher along selected axis 0 127/400 821/2500 16129/82100
+cos, vacancy, singles, center Fisher along selected axis 1 187/400 1001/2500 3179/9100
+Gaussian ceiling, alternative floor, threshold 8/25 187/500 347/1000
+40000 trials each error below 1/1000000
+finite Fisher millibounds 51 94
+finite Fisher millibounds 165 233
+finite Fisher millibounds 308 395

@@ -1,0 +1,2 @@
+# bibliography
+Phase 2404. After design. 2027-01-01 GS local physics snapshot /tmp/1828-physics-audit.md searched for perfect state transfer titles. Singh (2020) A switching approach for perfect state transfer over a scalable and routing enabled network architecture with superconducting qubits [preprint](https://arxiv.org/abs/2007.02682), adjacent title only. Local project, routes and context searched for mirror routing, moving aperture and long flight. No full text or priority clearance.

@@ -1,0 +1,2 @@
+# Orientation and inference
+Read after design. 2027-01-01 GS physics index cache 1828-physics-audit.md searched for quantum reference frames. Anne-Catherine de la Hamette and Thomas D. Galley, [Quantum reference frames for general symmetry groups](https://arxiv.org/abs/2004.14292), 2020 preprint metadata only. General terminology, no bound imported. Local search including context for posterior product and independent angles found 2120 on a different rotation model. Priority open for sequential Bayesian estimation of a phase difference and reference costs.

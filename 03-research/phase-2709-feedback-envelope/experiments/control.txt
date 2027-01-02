@@ -1,0 +1,3 @@
+103000 0 9716746 lower in billionths
+99250 750 9716605 lower in billionths
+0 100000 4819516 lower in billionths

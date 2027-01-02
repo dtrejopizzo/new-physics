@@ -1,0 +1,6 @@
+vacuum ppm floors 3279 1794
+single determinant lower trillionths 12482432
+gap peak slew action 3/4 2 42 1
+pole inverse ceilings 3 53
+gap peak slew action 3/500 33 19000 11
+pole inverse ceilings 231 345950

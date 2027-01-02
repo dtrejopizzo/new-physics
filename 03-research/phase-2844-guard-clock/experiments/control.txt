@@ -1,0 +1,4 @@
+clock, connected plus routing 68 701/10
+operator error ppm 177/200
+HS ceiling billionths 6440
+endpoint TV ceiling billionths 3864

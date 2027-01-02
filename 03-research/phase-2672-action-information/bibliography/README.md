@@ -1,0 +1,3 @@
+# Speed comparison
+Read after design. 2027-01-01, GS physics index 1828-physics-audit, quantum speed limits. Retrieved full OpQSL_manuscript.tex from gs://arxiv-kb-tex/tex/2002/arXiv_src_2002_036.tex.tar.xz SHA256 3c26c22134bb825b100e7814bbf5ad73df971fc3d1ede23d5f6b5c4b5bec808d.
+CITED / KNOWN — Yanyan Shao, Bo Liu, Mao Zhang, Haidong Yuan and Jing Liu, Operational definition of a quantum speed limit (2020 preprint [2002.10822](https://arxiv.org/abs/2002.10822), GS revision unspecified), abstract lines 63–78. Target-state time criterion, distinct from the present perturbation of record laws. Independent priority review remains open for information bounds, statistical comparisons and weighted Bayesian inequalities.

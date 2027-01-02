@@ -1,0 +1,2 @@
+mean error <= 19/266200 gap >= 268 full error <= 1316177/1694000000
+reserved drift 1/5000, total < 1/1000

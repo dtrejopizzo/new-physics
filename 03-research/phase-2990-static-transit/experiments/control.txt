@@ -1,0 +1,2 @@
+residual < 1e-10, delay error < .0001, overlap upper 15823/500000
+signal risk > .80, joint risk < .014, ratio > 57

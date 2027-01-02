@@ -1,0 +1,2 @@
+36 binomial sums checked
+risk coefficient 8320/3

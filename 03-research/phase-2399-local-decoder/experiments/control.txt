@@ -1,0 +1,2 @@
+leakage norm upper 1269/2800000 cold score error upper 17713971/171500000000
+total below .00064, extra time 10, interaction range at most 36

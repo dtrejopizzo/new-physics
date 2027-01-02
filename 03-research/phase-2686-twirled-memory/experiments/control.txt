@@ -1,0 +1,8 @@
+deadline 1 ratio upper (millionths) 1086429
+deadline 2 ratio upper (millionths) 1012291
+deadline 3 ratio upper (millionths) 985589
+deadline 4 ratio upper (millionths) 975998
+deadline 5 ratio upper (millionths) 972579
+deadline 6 ratio upper (millionths) 971386
+deadline 7 ratio upper (millionths) 970997
+deadline 8 ratio upper (millionths) 970897

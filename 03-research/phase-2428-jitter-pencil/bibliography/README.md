@@ -1,0 +1,2 @@
+# bibliography
+Phase 2428. After design. 2027-01-01 GS physics snapshot /tmp/1828-physics-audit.md screened for singlet readout and Hubbard dimer. Kidd et al. (2020) [Thermalisation in a Bose-Hubbard dimer with modulated tunneling](https://arxiv.org/abs/2006.05046) is a distant bosonic title only. Project including context and routes searched for singlet leakage, dark doublon, split readout and pencils. No full-text priority clearance.

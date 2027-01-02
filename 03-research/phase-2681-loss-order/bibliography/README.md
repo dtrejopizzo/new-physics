@@ -1,0 +1,2 @@
+# Conversion and loss
+Read after design. 2027-01-01 GS physics index cache search for fermionic Gaussian systems, rechecked full TeX hash against [GS location](../../phase-2640-neutral-exchange/bibliography/). CITED / KNOWN · Lucas Hackl and Eugenio Bianchi, Bosonic and fermionic Gaussian states from Kähler structures, 2020 preprint [2010.15518](https://arxiv.org/abs/2010.15518), revision unspecified, lines 920–927 on linear conversion. Priority for loss placement, Blackwell comparisons and receiver information remains open.

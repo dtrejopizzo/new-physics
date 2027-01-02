@@ -1,0 +1,4 @@
+polarization identities 243
+slope loss factor 65/256 risk coefficient 33280/3
+slack 1/100 risk floor at N=100000 eta=.8 1/256
+slack 1/1000 risk floor at N=100000 eta=.8 1/32

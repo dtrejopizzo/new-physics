@@ -1,0 +1,3 @@
+# Design
+## Record check
+[Fixed gate](../phase-2691-passive-simulation/LAW.md), [local theory](../phase-2683-disk-holevo/LAW.md), [sources](bibliography/). Replace a single diagonal stage by a fixed circuit of density gates and orbital rotations. Read one complementary block on X and two on Y. Test full-line simulation and finite-window risk with paid phase calibration against arbitrary passive settings. Same positive band source and WT=4000, ideal incident transmission and ideal effects. Count density phases and certify RMS of capture rows. Do not attribute improvement to the earlier single gate.

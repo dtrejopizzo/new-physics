@@ -1,0 +1,8 @@
+curvature 657
+combined error upper trillionths 6430408
+midpoint ideal information millionths 29394
+risk upper billionths 2531897
+midpoint ideal information millionths 30235
+risk upper billionths 2462292
+fixed allocation worst risk lower billionths 1639472
+midpoint signed FI lower, old upper, polar upper billionths 30221649 29420001 30262801

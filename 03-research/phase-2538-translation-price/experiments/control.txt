@@ -1,0 +1,11 @@
+frequencies [(-2, 0), (-2, 2), (-1, -1), (-1, 1), (0, -2), (0, 0), (0, 2), (1, -1), (1, 1), (2, -2), (2, 0)]
+Parity mean 72024 82057
+Parity contrast 271322 309115
+Walsh mean 41108 57522
+Walsh contrast 20554 28761
+crossover 0 1252143 1996104
+crossover 2 9433847 15038964
+bundles, total monitors, per axis/reader/node 97660 15625600 15200
+bundles, total monitors, per axis/reader/node 78128 12500480 12160
+bundles, total monitors, per axis/reader/node 48830 7812800 7600
+necessary probes per challenged node 81000000

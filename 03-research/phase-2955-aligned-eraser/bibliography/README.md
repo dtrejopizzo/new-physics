@@ -1,0 +1,4 @@
+# bibliography
+Phase 2955 local bibliography for aligned eraser. Read after design.
+
+2027-01-02. GS cached physics index /tmp/1828-physics-audit.md searched measurement twirling, readout twirling, coherent readout errors and randomization. GS idx/2509 to tex/2509/arXiv_src_2509_119.tex.tar.xz, 2509.17298/maintext.tex SHA256 8f051c2abdd1be7b5d61caa8bcaa3724bc1595326564f947671f6a0fe380d581. Xiao-Yue Xu, Chen Ding and Wan-Su Bao, [Efficient Measurement Error Mitigation with Subsystem-Balanced Pauli Twirling](https://doi.org/10.48550/arXiv.2509.17298), 2025 preprint, revision unspecified. CITED lines 165–171 discuss diagonal preservation and cancellation of off-diagonal Pauli transfer entries. Our elementary single-observable randomization is derived below. Full TeX retrieved, targeted comparison. No priority claim for twirling or orientation tomography. Joint budget priority OPEN.

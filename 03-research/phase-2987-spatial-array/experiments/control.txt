@@ -1,0 +1,3 @@
+tag lower 890903/1000000 radius ceiling in thousandths 189
+tag lower 39163/50000 radius ceiling in thousandths 251
+tag lower 1325369/2000000 radius ceiling in thousandths 369

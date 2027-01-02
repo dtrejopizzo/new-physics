@@ -1,0 +1,2 @@
+# Bibliography
+2027-01-02 GS cached physics index /tmp/1828-physics-audit.md screened for coherent errors, composite pulses and detector tomography. Hayk Gevorgyan and Nikolay V. Vitanov, Ultrahigh-fidelity composite rotational quantum gates, preprint 2012.14692 (2020), abstract in the index, discusses arbitrary composite rotations and pulse-area compensation. Version and full TeX not checked. Treat BB1-style compensation as prior technique. No theorem imported or novelty inferred. Read after design.

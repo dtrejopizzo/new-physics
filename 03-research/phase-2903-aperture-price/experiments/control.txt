@@ -1,0 +1,5 @@
+1/a 1 m 9 BT 80 C ceiling in hundredths 233 slew multiplier 149/2
+1/a 64 m 15 BT 128 C ceiling in hundredths 264 slew multiplier 239/2
+1/a 640 m 18 BT 152 C ceiling in hundredths 276 slew multiplier 142
+1/a 6400 m 22 BT 184 C ceiling in hundredths 290 slew multiplier 172
+two informative eigenvalues checked

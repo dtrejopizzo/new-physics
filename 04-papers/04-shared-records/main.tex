@@ -14,14 +14,24 @@
 \newcommand{\id}{\mathrm{id}}
 \newcommand{\norm}[1]{\left\lVert #1\right\rVert}
 \setlength{\emergencystretch}{3em}
-\title{What survives a shared quantum record?\\[5pt]\large Restriction, modular curvature and memory in electron phase reconstruction}
+\hypersetup{pdftitle={Quantum Uncertainty and Electron Phase Reconstruction from Shared Measurement Records},pdfauthor={dtrejopizzo}}
+\title{Quantum Uncertainty and Electron Phase\\Reconstruction from Shared Measurement Records}
 \author{dtrejopizzo}
-\date{Research synthesis 04 \quad 31 December 2026\\\small Working manuscript, independent review pending}
+\date{Research synthesis 04 \quad 2 January 2027\\\small Working manuscript, independent review pending}
 \begin{document}
 \maketitle
 \begin{abstract}
-An electron is measured before the experimenter knows which feature of its state will be requested. What must the apparatus retain? We separate loss of access to an algebra, a mismatch between entropy curvature and symmetric score variance, and the price of answering different questions from one stored record. For finitely many finite-curvature directions at a faithful normal state we give a normal variational certificate and characterize exact saturation by common recovery and a matrix dimension condition inside the accessible centralizer. The input may be type III. Two Pauli tasks illustrate why success probability and Fisher information require different constants. We connect this analysis to occupation correlations, continuous packet identification and control constraints. A fixed one-body density admits distinct phase sensitivities, and a calibrated aperture can identify a ray while having arbitrarily poor uniform stability. We distinguish these conclusions from a universal uncertainty law and from an experimental demonstration.
+\normalsize
+How much phase information remains when a detector must store its output before the question is known? For finitely many finite-curvature directions at a faithful normal state, we separate restriction loss, modular mismatch and the cost of a shared record. Equality requires common recovery and a dimension bound on a sufficient algebra of scores in the accessible centralizer. The ambient algebra may be type III. We then distinguish two explanations of fermionic count correlations by sharp unconditional bounds and derive a calibrated inverse for a partially occupied band. A sequential electron reference exhibits a different obstruction. Two phases give identical stopped records, yet measuring the register on failure restores identifiability. For a close pair separated by $\gamma$, the distinguishability after $N$ independent blocks is still bounded by $\sqrt N\,\gamma^2$ under the original stopping instrument. Finally we bound the error of a finite-mode approximation under a derivative budget. For a prescribed downstream experiment, the ratio of signal-only to joint squared risks exceeds $51$ under ideal extended access. A matched hardware advantage remains unestablished.
 \end{abstract}
+\medskip
+\noindent\textbf{Three ways to read the results.}
+\begin{itemize}
+\item For the algebraic criterion, start with Theorem~\ref{main} and its equality conditions. The classical record corresponds to memory dimension one.
+\item For the electron experiment, compare the unconditional witness in Theorem~\ref{th:null} with the calibrated packet inverse in Theorem~\ref{th:aperture}. They require different controls.
+\item For the limits of inference, read Theorems~\ref{th:alias} and~\ref{th:rare} together. The last section on bandwidth specifies the comparison still needed for a physical receiver.
+\end{itemize}
+\clearpage
 \tableofcontents
 \clearpage
 \section{An experiment with a question asked late}
@@ -231,7 +241,7 @@ Indeed, for a common radius $R$ the compact proof in Section 3 applies to this f
 Let $p$ be the central projection of $\N^{**}$ corresponding to the normal quotient onto $\N$. By Kaplansky density choose positive contractions $e_j$ tending strongly to $p$ in the universal representation. Test the inequality with $e_j H(\cdot)e_j$. The normal functionals on the right see the original branch in the limit, while the left sees its normal part alone. This remains true for an integrated right side in Section 3 by norm approximation of the continuous input family by finite sums and finite matrix coordinates. Thus the normal part is feasible. Its cost cannot drop below the primal and the singular positive mass is zero. For a fixed optimal price, a strategy is optimal exactly when its slack with clipped posterior reports tends to zero.
 
 \subsection{A diffuse control}
-On $L^\infty(0,1)\,\overline\otimes\,M_2$ with integrated normalized trace and no restriction take scores $t^{-1/4}X,t^{-1/4}Z$. They have squared norms two each and the modular operator is identity. Thus $K=W=4$. Retaining the coordinate and qubit attains four. With only classical storage grant the coordinate for free, which can only increase Fisher information by conditional Jensen. In each fibre the squared Bloch components of a normalized effect sum to at most one. Integrating gives $F_1\le\int_0^1t^{-1/2}dt=2$, attained by keeping $t$ and measuring $X$. Both mean commutators vanish in trace. The sharing cost is strictly positive nonetheless. A fixed type III spectator changes neither value by slicing. The example has a diffuse center. The general proof above did not use this decomposition of the input.
+Consider the diffuse algebra $L^\infty(0,1)\,\overline\otimes\,M_2$. Use the integrated normalized trace, grant full access and take scores $t^{-1/4}X,t^{-1/4}Z$. They have squared norms two each and the modular operator is identity. Thus $K=W=4$. Retaining the coordinate and qubit attains four. With only classical storage grant the coordinate for free, which can only increase Fisher information by conditional Jensen. In each fibre the squared Bloch components of a normalized effect sum to at most one. Integrating gives $F_1\le\int_0^1t^{-1/2}dt=2$, attained by keeping $t$ and measuring $X$. Both mean commutators vanish in trace. The sharing cost is strictly positive nonetheless. A fixed type III spectator changes neither value by slicing. The example has a diffuse center. The general proof above did not use this decomposition of the input.
 
 \section{What the local theorem predicts and what it misses}
 \subsection{From bounded rewards to information}
@@ -267,6 +277,22 @@ For pointwise locally unbiased estimation in identity weight coordinates, phases
 \]
 for real $K$. The last equality follows from skew block reduction. Every quadratic form in parentheses is positive definite on the real column space. A zero on a paired block requires either both columns zero or $x_i=\pm i x_j$, impossible for a nonzero pair fixed by the antilinear Tomita involution. Each form is weakly lower semicontinuous. The maximum is coercive and strictly convex by using an active form at the midpoint. Thus there is a unique completed minimizer. Since $\mathcal C_\N\subseteq\mathcal C_\M$, equality of these minima holds precisely when the full minimizer lies in the smaller completed set. This comparison uses neither shared classical decoding nor a claim of uniform finite-sample attainability. A completed column may require approximants of increasing operator norm.
 
+\subsection{A common scale for decision and estimation costs}
+For a concrete comparison consider the faithful qubit family
+$\rho(x,y)=(I+xX+yY+rZ)/2$ near $(0,0)$, with $|r|<1$ and the Pauli matrices in right-handed order. The symmetric scores are $X,Y$ and their information matrix is the identity. Local unbiasedness and centering force the two Hermitian estimators in the collective functional to be $X+a(Z-rI),Y+b(Z-rI)$. Thus
+\[
+ \Psi=2+(1-r^2)(a^2+b^2)+2|r|,
+ \qquad \min\Psi=2+2|r|.
+\]
+Here the imaginary entry comes from $XY=iZ$ and the cross terms with the centered $Z$ have zero expectation. This evaluates the Holevo functional; attainability by a specified finite apparatus is a further question.
+
+A common classical record from one copy has a different constraint. Write its effects relative to their half-trace measure $d\mu$ as $I+v\cdot(X,Y,Z)$ with $|v|\le1$, $\int v\,d\mu=0$. Its Fisher matrix $J$ satisfies
+\[
+ \tr J=\int\frac{v_x^2+v_y^2}{1+rv_z}\,d\mu
+ \le\int(1-rv_z)\,d\mu=1,
+\]
+since $1-v_z^2\le1-r^2v_z^2$. For nonsingular $J$, $\tr J^{-1}\ge4/\tr J$. Randomly measuring $X$ or $Y$ with equal probabilities gives $J=I/2$ and attains cost four: report twice the signed result in the measured coordinate and zero in the other. This also follows directly from projecting any locally unbiased estimator onto the scores. At $r=0$ the expected commutator vanishes, yet the classical simultaneous cost is twice the collective functional. The distinction persists even when the observer has the full algebra.
+
 \section{Pillar II. What carries phase in a many-body input?}
 \subsection{Counting, pairing and the limits of a witness}
 For orthogonal modes set $n_j=a_j^\dagger a_j$. The operators commute and are projections. For any outcome string the exact probability is the expectation of the product of $n_j$ on occupied indices and $1-n_j$ elsewhere. Expanding gives inclusion--exclusion on joint occupations. In an even quasifree state the moments are Pfaffians of ordered two-point contractions. For two distinct modes this reduces to
@@ -279,6 +305,44 @@ where the residual defines the ordered connected correction and is zero under Wi
 
 A single commuting count distribution always admits a classical mixture of independent deterministic bits. Put mass $p(x)$ at the product distribution with success probabilities $x_j\in\{0,1\}$. This reproduces every probability exactly. Negative covariance excludes models constrained to nonnegative pair correlations, but unrestricted mixtures survive. A contextuality claim requires linked settings with shared model restrictions. Projected scattering tests in phases 091--093 are relevant only with their source, locality and error assumptions. Neither a violated free model nor a better classifier identifies an elementary constituent of an electron.
 
+\subsection{A four-counter test with two distinct classical assumptions}
+\label{sec:witness}
+Four-mode Gaussian fidelity and convex-Gaussian membership have an existing theory \cite{ogk,versh}. We need the unconditional count bound because the rejected sectors carry experimental weight. A useful test must specify what is held fixed when the analyser changes. Capture four orthogonal modes in order $A_0,A_1,B_0,B_1$. For each setting $x,y\in\{0,1\}$ rotate the two local rails and return the difference of their counts, denoted $A_x,B_y$. Empty and doubly occupied sides return zero. Keep every trial. The two axes on each site are orthogonal Pauli directions on its one-electron space. Conditional on all shared preparation information and the past let $p_{xy}$ be the setting law. Define
+\[
+ S=\sum_{xy}p_{xy}(-1)^{xy}\langle A_x B_y\rangle,\qquad
+ C=\begin{pmatrix}p_{00}&p_{01}\\p_{10}&-p_{11}\end{pmatrix}.
+\]
+The device model below assumes a common captured state before the settings, no communication during the choices, and identical mode definitions across settings.
+
+\begin{theorem}[Two sharp ceilings]\label{th:null}
+For local response functions with shared randomness the largest conditional mean is $1-2\min p_{xy}$. For a convex mixture of parity-invariant fermionic quasifree states measured with the specified analysers the maximum is $\|C\|_{\rm op}$. With uniform settings the respective values are $1/2$ and $1/(2\sqrt 2)$.
+\end{theorem}
+\begin{proof}
+Randomize zero responses into fair signs for the purpose of computing a mean. A deterministic signed product table must lose an odd number of settings. Losing just a least probable setting is possible since the corresponding unsigned sign matrix factors into row and column signs.
+
+For the second claim first bound the unconditional weight $F$ of any maximally entangled two-rail Bell vector. Local passive rotations reduce it to $(|00\rangle-|11\rangle)/\sqrt2$ in the one-per-side sector. Denote total number probabilities by $p_j^{(N)}$. We claim
+\[
+ 2F\le p_2^{(N)}+2\sqrt{p_0^{(N)}p_4^{(N)}}\le1.
+\]
+Indeed orthogonal reduction of the real skew Majorana covariance into two-planes gives independent occupation bits in the transformed basis: the Wick contractions factor between planes and determine every monomial. Thus the state is a mixture of pure Gaussian occupation words. Odd words have zero overlap. For an even pure word let $a,z_{ij},b$ be its vacuum, ordered two-particle and full amplitudes. Then
+\[
+ ab=z_{12}z_{34}-z_{13}z_{24}+z_{14}z_{23}.
+\]
+For $a\ne0$ the annihilation coefficients of its four vacuum equations are invertible, since a pure creator cannot kill the vacuum component. Row reduction and the canonical anticommutators give annihilators $a_i-\sum_j Z_{ij}a_j^\dagger$ with $Z$ skew. Commuting through the exponential gives the unique joint vacuum $a\exp(\sum_{i<j}Z_{ij}a_i^\dagger a_j^\dagger)|0\rangle$; expansion gives the identity. For $a=0$ choose a nonzero even word coefficient and rotate its occupied modes in disjoint pairs by pair creation minus annihilation. The mixed derivative of the vacuum amplitude at zero is that coefficient up to sign. Arbitrarily small quadratic rotations therefore suffice for continuity. Now bound the cross term of $2F=|z_{13}-z_{24}|^2$ using the identity and $2|uv|\le |u|^2+|v|^2$. Averaging uses Cauchy--Schwarz on the vacuum and full amplitudes.
+
+The score operator vanishes outside the one-per-side sector. A real singular value decomposition of $C$ rotates the two local axis pairs. Each planar basis change extends to a proper spatial rotation by choosing the third axis sign. The resulting two Pauli products commute, with Bell eigenvalues $\pm s_1\pm s_2$ for $s_1\ge s_2$. Each Bell weight is at most $1/2$, so the mean is at most the half sum of the top two eigenvalues, $s_1$. A product of one occupied orbital on each side along the leading singular directions attains it.
+\end{proof}
+
+The distinction affects experiment design. If $p_{xy}\ge q$ conditionally, $0\le q\le1/4$, the local ceiling is $1-2q$. Convexity of the spectral norm reduces the second ceiling to a vertex with one weight $1-3q$ and three weights $q$. All vertices have squared Frobenius norm $f=(1-3q)^2+3q^2$ and absolute determinant $d=q(1-2q)$, giving $\sqrt{(f+\sqrt{f^2-4d^2})/2}$. A fair histogram alone gives no conditional floor.
+
+\paragraph{What a repulsive interaction can change.}
+Prepare one balanced electron on each side. The Hamiltonian $U(t)n_{A_1}n_{B_1}$ with $U\ge0$ and $\int U(t)\,dt=\pi\hbar$ flips just the last of the four equal amplitudes. The resulting coefficient matrix has orthogonal rows of squared norm $1/2$. It is a Bell vector, and local basis changes can select the top Bell eigenvector above. With independent uniform transmission $\eta$ on both sides and no dark counts, the uniform mean is $\eta^2/\sqrt2$. It exceeds the local ceiling for $\eta>2^{-1/4}$ and the trusted Gaussian ceiling for $\eta>1/\sqrt2$. The first test needs the local model assumptions, the second needs trusted analysers. A violation does not by itself identify an interaction Hamiltonian.
+
+For a continuum embedding take normalized packets on four orthogonal channels of $L^2(I)$ and use their mode number projections. Their product is bounded on Fock space and generates exactly the unitary just used. The complementary modes may be in an independent even state. The Gaussian bound also applies to any quasifree continuum input restricted to these four modes by the Wick rule. A packet-selective interaction is a nonlocal kernel in time. Its realization with a spatially local conductor is a separate hypothesis.
+
+\paragraph{Finite records.}
+If every conditional null mean is bounded by $c$, then for $n$ trials the probability of an average above $c+t$ is at most $\exp(-nt^2/2)$. Indeed the conditional centered log moment generating function has second derivative at most one, the variance of a tilted law on $[-1,1]$. Integrating twice, iterating conditional expectations and choosing exponent $t$ proves the bound. At $n=10^5$ a margin $.01$ gives $e^{-5}$ for one prespecified test. Selecting the axes on these same trials would require a new bound.
+
 \subsection{An interaction law with a classical control}
 Phase 607 embeds translated disjoint smooth pulses $e_j$ into a chiral $L^2$ envelope with vacuum complement. The zero-field occupation interaction is $U\sum_j(n_j-1/2)(n_{j+1}-1/2)$ on finite chains with free endpoints. In spins $s_j=2n_j-1$ the transition law is $(1+r s_j s_{j+1})/2$ with $r=-\tanh(\beta U/4)$, by equal row sums. Endpoint consistency defines the infinite train. The one-body density on the train is $I/2$ for every $r$, since the mixture is diagonal and spin means vanish. Iterating the conditional mean gives $\mathbb E s_i s_j=r^{|i-j|}$.
 
@@ -288,13 +352,13 @@ Attempt addition of $(e_i+e^{i\theta}e_j)/\sqrt2$ with a failure flag for blocki
 \]
 For $r=-0.9$ the ratios to independent occupation are $0.10,1.81,0.271$ at separations one to three. These ratios concern information per attempt, not success percentages. The calculation explains why unchanged one-body data need not fix phase sensitivity. It uses a classically simulable correlated preparation and compact temporal pulses. Strict positive energy and coherent interacting propagation require separate arguments.
 
-\section{Pillar III. An unknown packet rather than a promised sign}
+\section{Pillar III. Continuous phase reconstruction}
 Let $B$ be a compact detuning interval of positive length. On two paired rails take measurable $u,v$ with $|u|^2+|v|^2=1$ and
 \[
  b_1(\xi)=u(\xi)a(\xi)+v(\xi)c^\dagger(-\xi),\qquad
  b_2(-\xi)=u(\xi)c(-\xi)-v(\xi)a^\dagger(\xi).
 \]
-Fields are smeared with square-integrable functions. The doubled matrix has rows $(u,v),(-\bar v,\bar u)$, hence preserves CAR. The anomalous vacuum contraction is $-uv$. This describes an algebraic transformation, with no global Fock implementation assumed.
+Smear each field against a square-integrable test function. The resulting two-component transformation has rows $(u,v),(-\bar v,\bar u)$, hence preserves CAR. The anomalous vacuum contraction is $-uv$. This describes an algebraic transformation, with no global Fock implementation assumed.
 
 Take the signal band empty on off runs, and inject either a normalized unknown $f$ or a known normalized pilot $p$ nonzero almost everywhere. Other modes have a common even product background relative to the signal band. Let $W$ be Fourier transformation with kernel $e^{-i\xi t}/\sqrt{2\pi}$ restricted to an open bounded time interval. Put $Jg(-\xi)=\overline{g(\xi)}$ and $V(-\xi)=v(\xi)$. For each normalized temporal gate $h$ the two count changes from off are
 \[
@@ -311,19 +375,255 @@ Polarization of each quadratic form determines its rank-one kernel, hence an ape
 \end{proof}
 This result uses repeated preparations. A single count cannot determine a continuum of probabilities. Even with a fixed balanced converter, two orthogonal band packets multiplied by the same large linear spectral phase translate out of the aperture. The excess probabilities approach zero uniformly in unit gates by Cauchy--Schwarz. For any fixed $N$, choose translation so the largest per-trial difference is below $\epsilon/N$. Coupling successive conditional Bernoulli laws bounds total variation by $\epsilon$ even for adaptive choices. The two rays are still unit distance apart in half trace norm. The triangle inequality on the coupled equal records forces maximal expected error at least $(1-\epsilon)/2$. Exact identification therefore gives no uniform vanishing risk on the unrestricted band sphere.
 
-\section{Pillar IV. The missing physical comparison}
+\subsection{What the background calibration removes}
+\label{sec:packet}
+Here is a different continuum experiment with a partially occupied band. Use $\widehat f(t)=(2\pi)^{-1/2}\int_B e^{-it\xi}f(\xi)\,d\xi$ in angular-frequency units. The known gauge-invariant quasifree background has occupation $F$ and hole multiplier $L=1-F\ge lI>0$ on $B$. For an incident density operator $\rho=\sum p_i|f_i\rangle\langle f_i|$, condition creation on success. The accepted expectation of $X$ is
+\[
+ \omega_\rho(X)=\frac{\sum_i p_i\omega(a(f_i)X a^\dagger(f_i))}{d_\rho},
+ \qquad d_\rho=\tr(L\rho).
+\]
+This normalization reweights the mixture. Counting only accepted preparations would underestimate the expected number of independent attempts by a factor $1/d_\rho$.
+
+\begin{theorem}[Calibrated finite aperture]\label{th:aperture}
+Suppose the same independently resampled random phase screen multiplies temporal coherences on all trial types in expectation by $D(t,s)$, continuous and nonzero on a known open square inside the aperture. Permit complex one-mode counting on that square's time interval, separate background trials and a known pilot whose filtered amplitude is nonzero there. Exact probabilities identify the incident density operator.
+\end{theorem}
+\begin{proof}
+In a mode count the four-point contraction with the two creation-experiment endpoints paired together gives the off count times $d_\rho$. The remaining contraction for a unit mode $g$ is $\sum p_i|\langle g,\widehat{Lf_i}\rangle|^2$ before screening. Hence the off-subtracted kernel is
+\[
+ D(t,s)K_T(t,s),\qquad T=L\rho L/d_\rho,\quad
+ K_T(t,s)=\frac1{2\pi}\int_{B^2} e^{-it\xi+is\zeta}T(\xi,\zeta)\,d\xi\,d\zeta .
+\]
+Polarization of counts determines this product almost everywhere. The pilot supplies its own product with known kernel, so division first recovers $D$ and then $K_T$ there. Trace class implies a square-integrable kernel, hence integrability on the bounded band. Compact support gives an entire extension in each variable. Continuity and successive one-variable uniqueness determine the full kernel. Fourier inversion gives $T$ and
+\[
+ \rho=L^{-1}TL^{-1}/\tr(L^{-1}TL^{-1}).
+\]
+\end{proof}
+This experiment pays for the pilot and the off state. A single fixed list of one-mode counts generally fails on the full mixed family. On an $m$-dimensional subspace impose the real linear constraints of zero trace, zero change of $d_\rho$ and zero change of every unnormalized excess probability. If $m^2$ exceeds the number of constraints a nonzero Hermitian perturbation exists. Adding and subtracting a sufficiently small multiple at $I_m/m$ preserves positivity and all reported probabilities. This argument concerns the specified list of counts. It makes no statement about all adaptive or stored measurements.
+
+\subsection{A finite-sample distinction between nuisance and signal}
+If signal and nuisance scores are columns $S,T$ in the real centered $L^2$ space of a regular calibrated record, the information surviving nuisance adjustment is
+\[
+ I_{\rm eff}= S^*(1-P_T)S,\qquad P_T=T(T^*T)^+T^* .
+\]
+Here $+$ denotes the Moore--Penrose inverse for finitely many columns. Indeed the quadratic form at $v$ is $\min_w\|Sv-Tw\|^2$. Independent pilot and off records add rows to these maps with square roots of their trial counts. In particular a signal angle $\phi+\delta$ with information $a$ and a separate calibration of $\delta$ with information $b$ leave $ab/(a+b)$ for $\phi$ when $a+b>0$. Without calibration the signal score can lie entirely in the nuisance space. If per-trial informations are $u,v>0$ and the two trial counts sum to $N$, minimizing $1/(nu)+1/((N-n)v)$ gives $n/N=\sqrt{v}/(\sqrt{u}+\sqrt{v})$ before integer rounding. This is a local allocation calculation. The next example has a singularity for which a regular allocation calculation alone is misleading.
+
+\subsection{A reference that survives flagged losses}\label{sec:reference}
+Joint estimation of phase and diffusion is a related metrological task \cite{vid}. Here the cost is periodic, erasure positions are given, and the question concerns a sequential instrument. We now specify what is stored when an electron counter fails. The reference consists of $n$ distinguishable orthogonal packet slots, each containing one electron on two rails. In fixed slot order this is a qubit tensor product. A common unknown phase $\delta$ acts once on each rail-one occupation. A subset of $m$ slots is erased by partial trace. Its positions are reported. Given $m$ the subset is uniform and independent of the state, with size law $\pi_m$. A phase-independent ancilla is allowed. The cost for a unit estimate is $2-2\cos(\widehat\delta-\delta)$.
+
+\begin{theorem}[Parallel reference risk]\label{th:reference}
+Set $P_j(l|m)=\binom jl\binom{n-j}{m-l}/\binom nm$, using zero for impossible selections, and
+\[
+ w_j=\sum_m\pi_m\sum_l\sqrt{P_j(l|m)P_{j+1}(l|m)}.
+\]
+The minimax cost over parallel inputs and joint readouts equals the smallest eigenvalue of the tridiagonal matrix with diagonal $2$ and adjacent entries $-w_j$, $0\le j<n$.
+\end{theorem}
+\begin{proof}
+Purify the input and denote the norms in the total weight sectors by $b_j$. Integration over a uniform phase retains only adjacent sectors in the first harmonic. For an erased subset $E$ expand sector $j$ by the erased bit word $z$, with residual vectors $v_{j,E,z}$. The first moment of any phase POVM is contractive by scalar Cauchy--Schwarz on its matrix elements. Partial trace therefore bounds the harmonic by the sum of adjacent products of residual norms. For fixed $m,l$ apply Cauchy--Schwarz jointly over uniform $E$ and all words with $l$ ones. The averaged squared norm in sector $j$ in that group is $b_j^2P_j(l|m)$, by sampling a weight-$j$ string without replacement. The uniform-prior score is at most $\sum_j w_j b_jb_{j+1}$, yielding the claimed lower bound on worst risk.
+
+Take a minimizing unit vector with nonnegative entries, possible by replacing coefficients with their moduli. Prepare $\sum_j b_j|D_j^n\rangle$ where $D_j^n$ is the normalized equal superposition of weight-$j$ strings. For each erased word of weight $l$ the residual direction is $D_{j-l}^{n-m}$ with coefficient $b_j\sqrt{\binom{n-m}{j-l}/\binom nj}$ before phase factors. Thus the grouped bound is exact. Measure the surviving weight register on a Fourier grid of length at least $n-m+2$, padding unused entries with zeros. Orthogonality leaves adjacent terms without wrap. The score is real relative to the true phase and constant in $\delta$, so the lower bound is attained.
+\end{proof}
+\paragraph{Prior result and equivalence.}
+For independent equal erasure probability $r$, the spectral problem above agrees with the two-arm lossy phase estimation result of Kołodyński and Demkowicz-Dobrzański \cite{kd}. Indeed
+\[
+ \pi_m P_j(l|m)=
+ \binom jl\binom{n-j}{m-l} r^m(1-r)^{n-m}.
+\]
+This is the product of the two arm loss probabilities. Taking adjacent square-root products and summing gives exactly their off-diagonal matrix entries, with the cost matrix here equal to $2I$ minus their matrix. Their distinguishable-probe analysis is also relevant. We treat the independent-loss optimum as prior work. We use the direct argument for a general exchangeable erasure-size law and to specify the record kept after the projection. Local Fisher analyses of lossy interferometers \cite{dd,kz} have a different objective.
+
+At no loss $w_j=1$. Substitution of the orthogonal sine eigenvectors gives $2-2\cos(\pi/(n+2))$. With independent erasure probability below one, every adjacent weight is positive. A nonnegative ground vector has no zero component, since the eigenvector equation would force both neighbours to vanish. This strict positivity is used below.
+
+\subsection{The phase information in a rejected register}\label{sec:failure}
+Condition on $3\le M\le500$ survivors. Allow unknown additional waiting phases $\beta_i$ with $\beta_1=\beta_2=0$, $\alpha_i=\delta+\beta_i$ and
+\[
+ |\beta_i|\le5\epsilon(i-2)_+,\qquad \epsilon=7\,10^{-8}\ {\rm radians}.
+\]
+This example concerns a continuously variable vector of phases. A fixed set of offsets is repeated across trials. In each pure component indexed by the erased word, the input amplitude of a string $x$ is $d_{|x|}\exp(i\sum_i x_i\alpha_i)$ with known positive real $d_j$. Suppress the mixture index.
+
+Use the first electron as a count register. At step $t$ on the ordered pair $|j,0\rangle,|j-1,1\rangle$ of register and incoming bit apply
+\[
+ \begin{pmatrix}\sqrt{1-j/t}&\sqrt{j/t}\\
+ -\sqrt{j/t}&\sqrt{1-j/t}\end{pmatrix},\qquad 1\le j\le t .
+\]
+Leave the weight-zero state fixed. Count the bit. On zero continue, on one stop. For equal phases the normalized weight-$j$ vector splits with coefficients given by the first row, so every step succeeds. On success through $M$ read the register in the Fourier grid of Theorem~\ref{th:reference}. Initially consider a failure rule reporting only its location.
+
+\begin{theorem}[An alias and a separating readout]\label{th:alias}
+For $M\ge4$ the stopped record does not identify $\delta$, even including the failure time. Measuring the register at failure as well identifies $\delta$ from exact laws. Measuring a randomly selected unused bit at its scheduled time in a random transverse basis additionally identifies all the waiting phases modulo $2\pi$.
+\end{theorem}
+\begin{proof}
+The accepted amplitude at weight $j$ is the original normalized Dicke coefficient times the uniform average of $\exp(i\sum_{i\in S}\alpha_i)$ over size-$j$ subsets. Indeed the accepting bra has norm at most one and unit overlap with the corresponding normalized symmetric vector. Take $0<\gamma\le5\epsilon$ and compare
+\[
+\begin{array}{c|ccccc}
+\delta & \alpha_1&\alpha_2&\alpha_3&\alpha_4&\alpha_{i>4}\\ \hline
+0&0&0&\gamma&\gamma&0\\
+\gamma&\gamma&\gamma&0&0&0
+\end{array}
+\]
+Both satisfy the waiting constraints. Their full multisets agree. For every prefix through four the two lists are related by $\alpha'_i=\gamma-\alpha_i$, so prefix averages have equal moduli. Longer prefixes have equal multisets. Survival through any prefix is the probability of its symmetric projection. Tracing the suffix and projecting by prefix weight makes this a weighted sum of squared moduli of those averages. Thus the first-failure distributions also coincide.
+
+Let $t$ now be the first index whose phase differs from $\delta$. There is no earlier failure. For any fixed suffix string $x$ of weight $l$, prefix weight $1\le k<t$ gives the following amplitude on failure with register $k-1$:
+\[
+ d_{k+l}\frac{\sqrt{\binom tk k(t-k)}}{t}
+ e^{i(k-1)\delta}(e^{i\alpha_t}-e^{i\delta})
+ e^{i\sum_{i>t}x_i\alpha_i}.
+\]
+This follows by applying the second row to the two incoming binomial amplitudes. The endpoint weights never fail. Since $t\ge3$, at least two adjacent terms are nonzero. Their consecutive products have argument $\delta$ in the positive first harmonic. Averaging over unused bits and erased words cannot cancel these positive magnitudes. The earliest location with positive failure mass therefore supplies $\delta$ by a Fourier measurement. If none exists, the successful harmonic suffices.
+
+For each later bit the same formula gives a nonzero coherence with argument $\alpha_i$ upon tracing all other indices. Random measurements of the two transverse Pauli components determine these coherences. It remains to identify $\alpha_t$. Rotate the unnormalized successful first moment by $-\delta$ and put $z=e^{i(\alpha_t-\delta)}$. This moment has form $A+Bz+C\bar z$ with known coefficients. For each adjacent product the larger and smaller subsets are sampled independently at sizes $j+1,j$. The probabilities that only the larger or only the smaller contains $t$ are
+\[
+ b=(M-j)(j+1)/M^2,\qquad c=j(M-j-1)/M^2 .
+\]
+All other phase sums in their difference have magnitude bounded by $L=\sum|\beta_i|\le .04348785$. Thus each positive weight contributes at least $b(1-L^2/2)$ to the real part of $B$ and at most $c$ to the modulus bound for $C$. Since $b-c=1/M>L^2/2$, the real-linear determinant $|B|^2-|C|^2$ is positive. This proves uniqueness.
+\end{proof}
+
+\begin{theorem}[A finite-sample obstruction]\label{th:rare}
+For the two rows above, even arbitrary joint measurements after the first failure or the fourth success give total variation at most $\sqrt{N}\gamma^2$ on $N$ independent blocks. All phases act at the input. Retain the initial folds and their irreversible branch decisions. Later measurements cannot query the unknown field again.
+\end{theorem}
+\begin{proof}
+Let $A,B$ count ones on slots $(3,4)$ and $(1,2)$ respectively. On a common purification of the symmetric input apply $e^{i\gamma(A-1)}$ or $e^{i\gamma(B-1)}$, ignoring global phases. Write $P$ for symmetry on the first four slots. The $P$ components agree by permutation. On $1-P$ the sum of the two vectors has norm at most $\gamma^2$ since the constant and linear terms lie in $P$ and both centered generators have norm one. The remainder estimate follows by two integrations of the exponential. Negating the second vector on $1-P$ leaves the instrument law unchanged: success through four annihilates the complement and earlier failures annihilate $P$. The modified vectors differ by at most $\gamma^2$, hence their real overlap is at least $1-\gamma^4/2$. Tensoring and using the pure-state half trace distance $\sqrt{1-|\langle u,v\rangle|^2}$ gives the bound by Bernoulli's inequality. Measurement cannot increase this distance.
+\end{proof}
+
+At $\gamma=3.5\,10^{-7}$ radians even dedicating $10^5$ pairs to $200$ blocks of $500$ gives a distance below $2\,10^{-12}$ conditional on at least four survivors per block. With independent five percent loss add at most $200\sum_{k=0}^3\binom{500}{k}19^k/20^{500}$ for smaller records if the alternatives may depend on the flags. The success probability for equal priors is at most one half plus half the distance. The phases are very close. This does not imply a large absolute estimation loss.
+
+\paragraph{An intervention with a cost.}
+Introduce a known $\pi$ phase on slot three. Failure at three then has the common factor of modulus at least $2\cos(L/2)$ in the amplitude formula, and the final inverse simply replaces $z$ by $-z$. At fixed $M$ and known positive coefficients each required unnormalized moment is estimated with variance $O(N^{-1})$ using bounded variables and inverse selection probabilities. The nonzero magnitudes have positive minima by compactness. Normalization changes an error by at most twice its modulus divided by the true magnitude. The coefficient maps are finite polynomials on unit circles. Invert only above half the deterministic determinant floor, using a fixed unit fallback otherwise. The fallback probability is $O(N^{-1})$ by the mean-square bound, and the inverse is Lipschitz on the retained bounded set. Thus expected squared chord loss is $O(N^{-1})$ per coordinate. The constants depend on the calibrated input. This intervention changes the record whose performance was optimized in Theorem~\ref{th:reference}.
+
+\section{Pillar IV. Bandwidth and the cost of readout}
 The optimizing aperture modes in Paper 02 can have an edge factor
 $\exp(i\sigma\log((1+y)/(1-y)))$ in normalized time $y=2t/T$. Its instantaneous angular speed is $4|\sigma|/[T(1-y^2)]$. For a control directly tracking this phase at nonzero amplitude under a hard cap $\Omega_{\max}$, the retained central fraction can be at most
 $\sqrt{1-4|\sigma|/(T\Omega_{\max})}$ when the radicand is positive. At or below threshold there is no interval of positive length for nonzero $\sigma$. This is a necessary condition for literal tracking only. A complex-amplitude slew constraint permits tapering and is a different optimization.
 
 One concrete comparison fixes the same source family, nuisance set, temperature and detector efficiency for every strategy. For example impose $\sum_j\int_I|\dot g_j|^2dt\le B^2$ on normalized orthogonal $H^1_0(I)$ gates. This is a mean-square bandwidth budget. It differs from a strict Fourier cutoff, which is incompatible with a nonzero compact time support by analytic uniqueness. Price every off, pilot, training and signal use in $N\le10^5$. Compare the worst expected loss for the resulting strategy class against optimized marginal and signal-plane procedures with the same constraints. For local parameters with nonsingular nuisance Fisher block the effective matrix is $I_{ff}-I_{f\nu}I_{\nu\nu}^{-1}I_{\nu f}$ by orthogonal projection of scores. Blind nuisance directions and nonregular packet classes require a separate risk analysis. Neither the unbounded translation example nor a favorable two-mode probability determines this frontier.
 
+\subsection{A compact bandwidth frontier and an explicit truncation test}
+Fix $k$ and an interval of length $T$. Write $G:\mathbb C^k\to L^2(I)$ for the column isometry of gates, and impose the derivative budget above with zero endpoint traces. Suppose a fixed score $J$ is $L_J$-Lipschitz in Hilbert--Schmidt distance. One example is a sum of bounded linear functionals of the compressed covariance $G^*CG$ with $0\le C\le I$: adding and subtracting $G^*CH$ gives $\|G^*CG-H^*CH\|_2\le2\|G-H\|_2$, where the subscript denotes Hilbert--Schmidt norm. Ratios involving vanishing probabilities require their own continuity proof.
+
+\begin{theorem}[Two-sided finite-mode comparison]\label{th:band}
+Let $\lambda_j=(j\pi/T)^2$. The feasible set is nonempty exactly when $B^2\ge\sum_{j=1}^k\lambda_j$. In this case the maximum $V(B)$ exists. If $V_m(B)$ restricts the gates to the first $m\ge k$ Dirichlet modes, then for $\epsilon_m=B/\sqrt{\lambda_{m+1}}<1$,
+\[
+ 0\le V(B)-V_m(B)\le \sqrt2\,L_J\epsilon_m .
+\]
+\end{theorem}
+\begin{proof}
+Write the derivative energy as $\sum_j\lambda_j p_j$ in the sine basis. The squared row norms $p_j$ of the isometry satisfy $0\le p_j\le1$ and sum to $k$. Filling the lowest modes minimizes the sum. The squared tail beyond $m$ is at most $\epsilon_m^2$. This gives total boundedness in $L^2$ column norm; limits preserve orthogonality and the budget by the finite partial sums. Thus the maximum exists.
+
+Let $P_m$ be the sine projection and $A=G^*P_mG$. Its eigenvalues are positive since $\tr(I-A)\le\epsilon_m^2<1$. Put $H=P_mGA^{-1/2}$. To see why normalization does not overspend the budget, take a unitary column basis diagonalizing $A$. In each column the normalized low component has energy at most $\lambda_m$ and any normalized high component at least $\lambda_{m+1}$. The original energy is their convex average. Summing proves feasibility of $H$. Finally
+\[
+ \|G-H\|_2^2=2\tr(I-A^{1/2})\le2\tr(I-A).
+\]
+Apply this to a maximizer and use the Lipschitz bound.
+\end{proof}
+The estimate controls the continuum truncation error. It does not solve the remaining finite optimization. In particular the physical dimension of $B$ is inverse time for unit-normalized modes. A local polynomial derivative on a rescaled subinterval must be divided by its length before the physical time conversion. Omitting that factor on sixteen equal cells underestimates the squared derivative by $256$. We exclude earlier device-frequency estimates affected by this error.
+
+\subsection{How to implement the fold and where the model stops}
+Write $r_j$ for the register annihilators and $b_0,b_1$ for the active bit annihilators. On their fixed one-electron groups a possible angular Hamiltonian is
+\[
+ H/\hbar=i\sum_{j=1}^t g_j(u)
+ \big(r_j^\dagger r_{j-1} b_0^\dagger b_1-
+ b_1^\dagger b_0 r_{j-1}^\dagger r_j\big).
+\]
+Each term exchanges one register step for one bit excitation. The pairs of basis states are disjoint. Real rates of integrals $\arcsin\sqrt{j/t}$ implement the rotations above. They conserve the register index plus the total remaining bit count $Q$. Selective control of all these pair hoppings is a substantive assumption.
+
+For a nonnegative area $a$ with zero endpoint controls, rate cap $G_0$ and derivative cap $S_0$, the minimum time is
+\[
+ \tau(a)=\begin{cases}
+ 2\sqrt{a/S_0},&a\le G_0^2/S_0,\\
+ a/G_0+G_0/S_0,&a>G_0^2/S_0 .
+ \end{cases}
+\]
+Indeed every admissible waveform lies below $\min(G_0,S_0u,S_0(\tau-u))$ and that envelope attains the area. Scale one envelope of area $\pi/2$ for all blocks. A worst-case $500$-slot readout requires $499$ folds plus a final transform. If the Euclidean caps on all rates and derivatives together are $P,L$, replacing the two caps by $\min(G_0,P/\sqrt{500})$ and $\min(S_0,L/\sqrt{500})$ suffices. The Fourier transform can use a one-body Hermitian logarithm of norm at most $\pi$ if arbitrary multiport control is available.
+
+\paragraph{A noise test.}
+In an interval of duration $h$ let common diffusion contribute $-D_c[Q,[Q,\rho]]$ to the master equation. On a matrix element between adjacent total charges it acts as the scalar $-D_c$, including while the exchange is driven. Along the accepted path the first harmonic is attenuated by $\exp[-(M-1)hD_c]$ before the final transform. A separate term $-D_r[R,[R,\rho]]$ for register index $R$ cannot in general be moved to the end. Start a single block in the equal superposition. An ideal $\pi/4$ rotation puts the entire population in the first path, where subsequent index diffusion does nothing. During the drive the purity derivative from that diffusion is $-2D_r\|[R,\rho]\|_2^2$, strictly negative initially for $D_r>0$. The final population cannot be unity. This test distinguishes two noise models without inferring either rate from the output of the other.
+
+\subsection{The price of switching two capture channels}\label{sec:switch}
+The packet derivative and the actuator derivative describe different resources. Normalize time to $s\in[0,1]$ and write $B$ here for a two-component coupling and $H$ for the Hermitian register control. The terminal propagator and transfer column satisfy
+\[
+ V'=V(BB^*/2+iH),\quad V(1)=I,\quad R=VB,\quad
+ \int_0^1 RR^*\,ds=\eta I,\qquad 0<\eta<1 .
+\]
+The registers start empty. Assume complex controls vanishing at both ends with Lipschitz budgets $D_B,D_H$. In physical time $D_B=T^{3/2}\sup\|\dot B_{\rm phys}\|$ and $D_H=T^2\sup\|\dot H_{\rm phys}\|$, with the Hamiltonian in angular units.
+
+\begin{theorem}[Sharp transmission threshold]\label{th:switch}
+Put $A=-2\log(1-\eta)$. Every such device satisfies $D_B\ge\sqrt{12A}$. Equality is attainable if $D_H\ge12A\sqrt{1/16+\pi^2/A^2}$.
+\end{theorem}
+\begin{proof}
+We have $(VV^*)'=RR^*$ and $V(0)V(0)^*=(1-\eta)I$. The logarithmic determinant derivative is $\|B\|^2$. Integrating and applying $\|B(s)\|\le D_B\min(s,1-s)$ gives $A\le D_B^2/12$. Set
+\[
+ b=\sqrt{12A}\min(s,1-s),\quad B=(b,0)^\top,\quad
+ H=\omega b^2 X,\qquad \omega=\sqrt{1/16+\pi^2/A^2}.
+\]
+The angular generators are proportional to one fixed matrix. With $X,Z$ the Pauli matrices,
+$V(0)=e^{-A/4}\exp[A(-Z/4-i\omega X)]=-e^{-A/4}I$
+since the traceless factor inside the parentheses squares to $-(\pi/A)^2 I$. The derivative of $b^2$ is bounded in magnitude by $12A$ almost everywhere. This proves both feasibility and sharpness.
+\end{proof}
+
+At $\eta=.8$ the threshold lies between $6.215022$ and $6.215023$ in normalized units. It guarantees transmission, with no requirement on the phase information retained. For a prescribed Lipschitz response $R$ vanishing at both endpoints, solve $V'=RR^*V^{-*}/2$ backwards from $I$ and put $B=V^{-1}R$. Here $V^{-*}=(V^*)^{-1}$. Then $VV^*=I-\int_s^1 RR^*\ge(1-\eta)I$ and $VV^*\le I$, which ensures global continuation. This implements the response at $H=0$. For $m=(1-\eta)^{-1/2}$, differentiating gives the sufficient cap
+\[
+ D_B=m\|R'\|_\infty+\tfrac12m^3\|R\|_\infty^3.
+\]
+This construction assumes both complex coupling directions are programmable.
+
+\paragraph{Why the edge matters.}
+For the particular zero-temperature optimizer of Paper 02 the accompanying edge analysis (phases 2768--2770) gives a conditional two-sided order $c/D_B\le f_*-f_{D_B}\le C/D_B$ for sufficiently large $D_B$, where $f$ denotes that experiment's optimized contrast. The dependencies matter. The stationary graph certificate supplies quadratic contrast loss in plane distance near the optimum. A nonzero grouped logarithmic edge coefficient gives squared mass of order $a$ on a terminal strip of width $a$, whereas a switched transfer has norm bounded pointwise by $D_B s$ at distance $s$ from the initial edge, and analogously at the other edge. Taking $a$ a sufficiently small multiple of $1/D_B$ separates these masses. Conversely tapering and renormalizing on strips of that order costs squared distance of the same order and the inverse construction above prices the response. The nonzero coefficient test and the uniform graph comparison are specific inputs from the proof register. The threshold alone supplies neither a numerical contrast prefactor nor a temperature-independent asymptotic.
+
+\paragraph{Temperature and observation time.}
+For the scaled Paper 02 source use ordinary frequency $z=\nu T$, Planck constant $h_{\rm P}$ and $\theta=k_{\rm B}\Theta T/h_{\rm P}$. On the normalized interval let $Q$ denote inverse Fourier transformation followed by restriction. The Fermi multiplier $F_\theta=(1+e^{z/\theta})^{-1}$ differs from the sharp step by an odd function. Pairing opposite frequencies bounds the difference kernel at lag $s$ by $4\pi |s|\theta^2$ using $|\sin x|\le |x|$. Its Hilbert--Schmidt norm is at most $4\pi\theta^2/\sqrt6$. For a unit packet supported above $1/20$ with $|f(1/20+x)|\le4x$, put $E=e^{-1/(20\theta)}$. Then the addition failure probability is at most $32\theta^3E$ by integration, and $\|QF_\theta f\|\le4\theta^2 E$ by the Fourier integral. Both background and herald rate must therefore be priced. At fixed positive temperature, increasing $T$ instead sends $\theta$ to infinity. Dominated convergence on each Fourier vector gives the compressed signed half-step as the limiting difference from the sharp sea. Its norm is $1/2$, since modulation of a fixed aperture vector moves its spectral mass arbitrarily far into either half-line. The small-temperature estimate cannot be used uniformly in aperture length.
+
+\subsection{A large conditional gain and its access boundary}\label{sec:transit}
+Here the parameter $z$ is a point of the complex unit disk of rail coherences. Compare two receivers after the same imposed interaction. One receives the entire outgoing signal including recoil, unlimited independent ancillas and arbitrary collective measurements. The other also reads two outgoing bath ports. The alternatives share their spatial envelope. The following sufficient test isolates the statistical content of the transit example from its hardware assumptions.
+
+\begin{theorem}[A downstream risk comparison]\label{th:downstream}
+Suppose the two opposite unit endpoints admit normalized purifications $(A\pm B)/\sqrt2$ with orthogonal signal rails, where the bath in $A$ is $\Omega$ and the norm of the projection of $B$ onto that bath vector is at most $v$. Orthogonal block labels with opposite sign conventions are allowed. Suppose independent joint shots give a complex score with both components in $[-1,1]$ and mean $Gz$, with the same unknown $|G|\ge g>0$ on reference and target. For $N=m+n$ and $Nv^2\le1$, the respective minimax squared disk risks satisfy
+\[
+ R_{\rm signal}\ge(1-Nv^2)^2,\qquad
+ R_{\rm joint}\le \frac{2/n+2/m}{(3g/4)^2}+4e^{-mg^2/64}.
+\]
+\end{theorem}
+\begin{proof}
+Reflect the bath of the minus purification by $2|\Omega\rangle\langle\Omega|-I$. This preserves its signal marginal and gives overlap at least $1-v^2$ with the plus purification by rail orthogonality. For any joint signal POVM on $N$ copies, Cauchy--Schwarz applied to each effect gives classical affinity at least $(1-v^2)^N$. For equal endpoint priors and outcome densities $p,q$, the posterior mean has squared risk $\int 2pq/(p+q)$. Cauchy--Schwarz bounds this below by $(\int\sqrt{pq})^2$. Bernoulli's inequality proves the first claim.
+
+Let $H$ average $m$ known $z=1$ scores and $Y$ average $n$ target scores. Report zero if $|H|<3g/4$, otherwise project $Y/H$ onto the closed disk. On acceptance squared error is bounded by $|Y-Hz|^2/(3g/4)^2$. Independence and centering give unconditional numerator expectation at most $2/n+2/m$. Rejection implies $|H-G|>g/4$. Applying the two-sided bounded-mean inequality to each coordinate at threshold $g/(4\sqrt2)$ gives the remaining term. Reference shots and failures have been included.
+\end{proof}
+
+\paragraph{Numerical scope.}
+The conditional continuum calculation in phases 2989--2991 uses two fresh zero-temperature rings and an imposed transit. In its dimensionless units the signal generator contains $\beta p^2+p+1/(4\beta)$, $p=-i\partial_x$ on the line, with operator domain $H^2(\mathbb R)$ for the generator. The initial envelope is $\sqrt{8/(3a)}\sin^2(\pi(x+a)/a)$ on $[-a,0]$ and zero elsewhere. The derivative vanishes at both ends. The transit estimate uses $a=2\,10^{-10}$, $\beta=10^{-20}$, duration parameter $10^{-5}$, plateau width in $[.539,.541]$ and phase within $.001$ of $\pi$. Its certified inputs for sufficiently large rings are
+\[
+ v\le .032^2+.00007,\quad g=.107,\quad
+ m=45000,\quad n=55000 .
+\]
+The response calculation assumes transmission $.997$, independent readout flips of probability $.01$, and extended mode transfers. Substitution gives $R_{\rm signal}>.77$ and $R_{\rm joint}<.015$, a risk ratio above $51$. For the exponential term one can lower bound $e^x$ by its Taylor sum through degree twenty at $x=mg^2/64$.
+
+This is a large separation for a fixed downstream boundary, including every signal-only spatial readout. It uses an extreme carrier energy $1/(4\beta)=2.5\,10^{19}$ in the chosen energy unit. The incident mean adds $4\beta\pi^2/(3a^2)$ by integrating the squared derivative of the real envelope. The port construction assumes access to extended free orbits. An upstream receiver allowed to bypass the interaction lies outside the lower bound. In the related bypass control of phase 2989 the direct calibrated risk upper bound falls below $.0013$. Comparing two upper bounds cannot establish a ranking. These distinctions prevent extrapolation of the factor $51$ to arbitrary laboratory receivers.
+
+\subsection{What would decide the device question?}
+For a matched design specify the incident state family, the temperature and chemical potential entering $F$, losses, allowed memory, calibration budget, pulse caps and cost of failures before comparing instruments. Compare minimax risks for the same target, or information on the same identifiable tangent space. The local Fisher ratio can diverge along a direction to which one receiver is blind. Such a ratio alone does not establish a useful finite-sample improvement. A positive device verdict requires a feasible implementation and a bound against every allowed marginal and signal-subspace receiver at the same resources. Conversely a limitation of one exchange circuit cannot establish a ceiling for all causal receivers. Neither verdict follows from the present analysis.
+
 \section{Conclusions and audit boundary}
+\begin{center}
+\small
+\begin{tabular}{@{}p{.16\linewidth}p{.39\linewidth}p{.36\linewidth}@{}}
+\hline
+Question & Result & What could invalidate its use\\ \hline
+Access & \raggedright Common recovery and a score algebra of bounded degree characterize equality. & \raggedright Directions outside the finite-curvature domain require another test.\tabularnewline[4pt]
+Counts & \raggedright For fair settings the trusted Gaussian score cannot exceed $1/(2\sqrt2)$. & \raggedright Setting-dependent preparation or postselection changes the null.\tabularnewline[4pt]
+Phase & \raggedright The rejected register separates phases hidden by the stopping log. & \raggedright A rare informative branch may be absent throughout a finite experiment.\tabularnewline[4pt]
+Controls & \raggedright A derivative budget gives a two-sided continuum approximation for Lipschitz scores. & \raggedright A probability denominator near zero may destroy uniform continuity.\tabularnewline \hline
+\end{tabular}
+\end{center}
+
 The clearest conclusion is operational. A single apparatus may lose information even when restriction is reversible, and retaining optimal precision for one family may still destroy other decisions. Equation~\eqref{loss} identifies the extra hypotheses required for equality. It supplies no universal constant relating a canonical variance product to every measurement risk. In particular the ordinary Gram inequality already holds at finite aperture whenever its domain conditions hold.
 
-The phase record spans 001--2016. This article organizes the results by logical dependence. The companion register points to the proofs, unsuccessful routes, calibration studies and numerical controls. Individual antecedents include minimax theory \cite{tanaka}, instrument simulation \cite{ioannou}, metrological filtering \cite{salvati}, recovery inequalities \cite{hollands} and entropy integral formulas \cite{frenkel}. Independent verification of the synthesis and comparison with sufficient subalgebras and compression theory remain open. Internal completion of the specified first pillar does not certify priority. The interacting and paired models have yet to meet one common experimental calibration, continuous minimax and bandwidth test. No claim of experimental validation follows.
+The same information boundary appears at three levels. Theorem~\ref{main} asks whether one stored system suffices for several local questions. Theorem~\ref{th:null} shows why a count test depends on which preparations and settings the apparatus shares. Theorems~\ref{th:alias} and~\ref{th:rare} exhibit an exact change of identifiable parameters when a single register is retained, together with a quantitative obstruction to exploiting it. Theorem~\ref{th:band} controls a continuum truncation. Theorem~\ref{th:downstream} makes the benefit of a bath port quantitative under an imposed transit. None of these reductions assumes that time gating creates a relativistic horizon or that a measurement of phase assigns simultaneous sharp values to position and momentum.
 
-\begin{thebibliography}{9}
+The accompanying proof register covers phases 001--3018. Individual antecedents include minimax theory \cite{tanaka}, instrument simulation \cite{ioannou}, metrological filtering \cite{salvati}, recovery inequalities \cite{hollands} and entropy integral formulas \cite{frenkel}. Independent verification of the synthesis and comparison with sufficient subalgebras and compression theory remain open. The matched device comparison remains open.
+
+\begin{thebibliography}{12}\raggedright
+\bibitem{kd} J. Kołodyński and R. Demkowicz-Dobrzański, Phase estimation without a priori knowledge in the presence of loss, preprint \href{https://doi.org/10.48550/arXiv.1006.0734}{1006.0734} (2010), minimum-cost matrix and distinguishability appendix.
+\bibitem{dd} R. Demkowicz-Dobrzański et al., Quantum phase estimation with lossy interferometers, preprint \href{https://doi.org/10.48550/arXiv.0904.0456}{0904.0456} (2009), distinguishable probes.
+\bibitem{kz} A. B. Klimov et al., Optimal lossy quantum interferometry in phase space, preprint \href{https://doi.org/10.48550/arXiv.1705.00065}{1705.00065} (2017), phase-space Fisher bounds.
+\bibitem{ogk} M. Oszmaniec, J. Gutt and M. Kuś, Classical simulation of fermionic linear optics augmented with noisy ancillas, preprint \href{https://doi.org/10.48550/arXiv.1406.1577}{1406.1577} (2014), four-mode concurrence and fidelity.
+\bibitem{versh} A. Vershynina, Complete criterion for convex-Gaussian-state detection, preprint \href{https://doi.org/10.48550/arXiv.1409.8480}{1409.8480v2} (2014).
+\bibitem{vid} M.-D. Vidrighin et al., Joint estimation of phase and phase diffusion for quantum metrology, \href{https://doi.org/10.1038/ncomms4532}{Nature Communications 5, 3532} (2014), Eqs.~(5)--(10).
 \bibitem{tanaka} F. Tanaka, Quantum Minimax Theorem, preprint 1410.3639 (2014), minimax and least favorable priors.
 \bibitem{ioannou} M. Ioannou et al., Simulability of high-dimensional quantum measurements, preprint 2202.12980 (2022), instrument simulation and continuous settings.
 \bibitem{salvati} F. Salvati et al., Compression of metrological quantum information in the presence of noise, preprint 2307.08648 (2023), probability-weighted filtering.

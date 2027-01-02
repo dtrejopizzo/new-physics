@@ -1,0 +1,2 @@
+# bibliography
+Phase 2373. After design. 2027-01-01 GS local physics snapshot 1828-physics-audit.md, quantum channel discrimination. Mark M. Wilde (2020), [Coherent Quantum Channel Discrimination](https://arxiv.org/abs/2001.02668), title only, adjacent query model. Routes, context and project searched for unshifted n=1, latency frontier and vacancy certificates. No live refresh or full-text comparison. Priority open.

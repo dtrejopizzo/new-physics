@@ -1,0 +1,1 @@
+441 effect and floor cases, 101 exponent checks passed

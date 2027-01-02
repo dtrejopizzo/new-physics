@@ -1,0 +1,2 @@
+# bibliography
+Phase 2432. After design. 2027-01-01 GS physics snapshot /tmp/1828-physics-audit.md searched for asymmetric Hubbard and Hubbard dimer. Zavatti, Bellomia and Capone (2026) [Quantum magic of strongly correlated fermions — the Hubbard dimer](https://arxiv.org/abs/2605.18494), title lead only. Project including routes and context screened for onsite imbalance, site imbalance and asymmetric Hubbard. Full texts and priority open.

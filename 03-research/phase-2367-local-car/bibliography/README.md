@@ -1,0 +1,2 @@
+# bibliography
+Phase 2367. After design. 2027-01-01 GS local physics snapshot 1828-physics-audit.md. Nuclearity and chiral fermion title searches. Panebianco and Wegener (2021), [Entanglement Entropy in CFT and Modular Nuclearity](https://arxiv.org/abs/2108.09074), adjacent modular topic, title only. No live refresh or source-text comparison. Check energy nuclearity, local phase space conditions and fermionic energy inequalities before priority review.

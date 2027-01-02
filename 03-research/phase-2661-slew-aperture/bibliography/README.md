@@ -1,0 +1,3 @@
+# Pulse comparison
+Read after design. GS physics index 1828-physics-audit screened 2027-01-01 for capture, waveguide absorption and quantum memory pulses. Retrieved full main-resub_v2.tex from gs://arxiv-kb-tex/tex/2008/arXiv_src_2008_074.tex.tar.xz, SHA256 facaecbbc5a3b51f01c7af5c01cb4f70ba524b0a72da2cffa8e06e80649a54ec.
+CITED / KNOWN — Kai Shinbrough, Benjamin Hunt and Virginia O. Lorenz, Optimization of Broadband Λ-type Quantum Memory Using Gaussian Pulses, 2020 preprint [2008.13638](https://arxiv.org/abs/2008.13638), GS revision unspecified, lines 38–54. Numerical photonic Gaussian-pulse optimization, different channel and objective. See [electronic model](../../phase-2240-response-transfer/LAW.md). No independent priority conclusion.

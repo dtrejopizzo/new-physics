@@ -1,0 +1,4 @@
+guard amplitude lower billionths 9509
+equal prior testing error lower thousandths 436
+composite residual trillionths upper 10116
+total normalized time 403/5

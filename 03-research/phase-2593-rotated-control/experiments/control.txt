@@ -1,0 +1,4 @@
+bands 1 crossover 1/2
+bands 2 crossover 1/8
+bands 8 crossover 1/128
+bands 128 crossover 1/32768

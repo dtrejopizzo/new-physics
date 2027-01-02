@@ -1,0 +1,33 @@
+# The fixed sea experiment is a classical processing of signal quadratures
+## Record check
+[SQ2668](../phase-2668-sea-quadrature/LAW.md), [PC2658](../phase-2658-passive-contrast/LAW.md), [sources](bibliography/). Reopen 2668-5 with coherent mixing after capture. Priority open.
+
+## CR2669A · CONDITIONAL · Matched resources
+Use the same disk, heralding, temperature range, common Markov port, taper χ, nominal weight η=4/5, two simultaneous captures and two reported occupations as SQ2668. Fix both reset occupations at 1/2. Both receivers have the same additional two units of coherent holding time, and access to a post-capture hopping Hamiltonian ℏJ(t)σ_x in the one-particle sector with |J|,|J′|≤1 in detuning units, starting and ending at zero. No detuning or external coherent input. This is an added control relative to the earlier all-real measurement class. Compare the specific unmodified SQ2668 receiver (idle during the hold) to a signal-only construction. No optimization over modified sea measurements is claimed.
+
+## CR2669B · PROVED · Signal measurement
+Capture the two real rows √η χ(e₀,e_j) for setting j=1,2, using SQ2668C. The same Bessel bounds apply on the narrower spectral support and imply the same peak and slew caps. Disconnect the field, drive J(t)=(π/4) min(t,2−t) for 0≤t≤2 and count. Commutativity in time gives rotation (I−iσ_x)/√2. Its first occupation tests (e₀+i e_j)/√2 in the untapered signal coordinates, the other the opposite quadrature up to phase. With T the first minus second count, the central mean vanishes exactly: both real even capture rows have real spectral representations, the sea and central blocked packet give real covariance there and the reset contribution is real. Thus E T=(Aθ)_j. With no taper and an empty code band A=2η I. The signal arm uses only apodized incident orbitals. The taper is part of both capture maps; it introduces small spectral tails.
+
+## CR2669C · PROVED · Uniform word margins
+Let V span the three signal and two translated band modes of SQ2668. For a unit vector there the squared norm outside |t|≤R=256 is below δ²=4·10⁻⁶. Indeed integrating the normalized inverse Fourier transform of cos(aξ) on [−1,1] for a=(2j+1)π/2 gives magnitude ≤√(2/π) a/(t²−a²) there. Translation preserves magnitude. Sum squared tails over the basis by Cauchy–Schwarz, using Σa²=37(π/2)² and a<8. The bound is
+
+    4·37(π/2)² / [3π R³ (1−64/R²)²].
+
+Let F₀ be the projection onto the lower reflected band. On V, F differs from F₀ in norm by at most ε=10⁻¹⁰ and F₀ preserves V. For any two unit rows in V replacing F by its ideal compression and adding the taper costs at most 3δ²+3ε per entry: expand χ=1−(1−χ), bound each mixed term by δ²+ε using the tail of F₀ applied to the other row, and the quadratic term by δ². The half-filled reset adds at most δ²/2 error since its covariance is (I−η Gram)/2 and 1−χ² is supported in the tail. For the packet increment Δ and each coordinate derivative, replacing the blocked packet by the ideal one costs ≤4ε as in SQ2668B. Tapering the ideal operator costs ≤3δ² by invariance of V. Thus each entry of K, Δ and its derivatives differs from ideal by less than d=0.00002, including after the signal rotation since complex unit rows in V obey the same estimates.
+
+For sea setting j the ideal off covariance has diagonal 0.3 and upper entry −0.2i. The ideal increment at zero has diagonal 2/15 and zero off diagonal, with upper derivative −0.4i in coordinate j only. The four probabilities in order 11,10,01,00 therefore have intercepts 0.13, 91/300, 91/300, 79/300 and signed slopes (−,+,+,−) times 0.16 along j by the rank-one update formula in SQ2668B. Each word intercept and each slope component changes by at most 16d: the determinant costs 4d, the four adjugate products 8d, and two marginal means at most 4d, since individual factors have modulus at most one. Write actual words as p_w+D_w θ. Then p_w>0.129. For the signal difference matrix A each entry changes by ≤2d, so both operator and maximum column sum error are ≤4d.
+
+## CR2669D · PROVED · Exact channel for fixed apparatus
+For a requested sea setting j choose signal setting j with probability 19/20 and the other with probability 1/20. Denote these probabilities by q_k. Put B_w=D_w A⁻¹. Each component differs from its ideal value (signed 0.1 in the main coordinate and zero otherwise) by ≤(16d+0.1·4d)/(1.6−4d)<0.001. This follows by multiplying the row difference by A and using the maximum column sum bound for the inverse.
+
+Given label k and difference t, output word w with probability
+
+    p_w + t B_{wk}/q_k.
+
+These sum to one because the slopes sum to zero. The absolute correction is bounded by max(0.101/0.95,0.001/0.05)<0.9 p_w. Averaging gives exactly p_w+D_w θ on the entire disk. The kernel is independent of θ but may depend on the true apparatus. It reproduces all four words, including coincidences. Use it separately after each accepted preparation and choose the next requested setting from the simulated history for adaptive schedules. Herald failures are identical. At fixed apparatus any decision performance from these sea records is attainable with the signal resource. Moreover the kernel contains a common 10 percent draw from p. Exposing that independent coin and using conditional expectation of the score on the remaining branch bounds sea Fisher by 0.9 times labeled signal Fisher at interior regular points. This comparison does not assume an estimator can learn the exact kernel from finite pilots.
+
+## CR2669E · PROVED · Paid calibration
+Use the direct signal difference in the SQ2668D allocation, without simulation. Its range is [−1,1] and sym A≥1.599 I by C. Use the projected signed-standard estimator with this floor. With 17999 target and 4·8000 standard trials per setting, plus two retries shared across settings, the RMS bound is below 0.0183 by the same variance argument. Specifically the two numerator terms are below 0.0132 and 0.0159, and exhaustion contributes at most 0.09(100000 ε)³ to squared risk. The different upper bounds alone do not order actual risks. D supplies the separate known-apparatus comparison.
+
+## CR2669F · NO-GO · Scope
+[Checks](checks/), [output](experiments/control.txt). The fixed half-reset sea design cannot yield an information advantage against all signal strategies once both have the specified coherent hold. SQ2668's real-only result stands. This does not exclude regimes without that hold, more general readout of the sea, different reset populations, unknown-apparatus advantages, or strong finite-aperture loss. Physical implementation and priority remain open.

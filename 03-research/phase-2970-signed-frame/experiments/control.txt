@@ -1,0 +1,2 @@
+attempts 100000 slope > 0.63, radius < 0.083, simultaneous failure < 0.05
+signed patterns [(0, 0, 1, -1), (0, 1, 1, 1), (1, 0, 1, 1), (1, 1, -1, 1)]
